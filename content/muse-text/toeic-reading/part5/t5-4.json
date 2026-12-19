@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-091",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The ------- of the new packaging reduced damage during shipping.",
+   "options": [
+    "durability",
+    "durable",
+    "durably",
+    "endure"
+   ],
+   "answer": 0,
+   "cue": "of the new packaging",
+   "explain": {
+    "correct": "Làm chủ ngữ trước “of” cần danh từ “durability” nghĩa là độ bền của bao bì.",
+    "distractors": [
+     "“durable” là tính từ, không làm chủ ngữ đứng trước cụm “of”.",
+     "“durably” là trạng từ, không thể làm chủ ngữ của câu này.",
+     "“endure” là động từ, không phù hợp vị trí chủ ngữ trước “of”."
+    ]
+   }
+  },
+  {
+   "id": "T5-092",
+   "level": "B2",
+   "skill": "verb-form",
+   "q": "Finished boxes ------- by warehouse staff before shipment each afternoon.",
+   "options": [
+    "inspect",
+    "are inspected",
+    "inspects",
+    "inspecting"
+   ],
+   "answer": 1,
+   "cue": "by warehouse staff",
+   "explain": {
+    "correct": "Hộp được nhân viên kiểm tra nên dùng bị động hiện tại “are inspected”.",
+    "distractors": [
+     "“inspect” là chủ động, nhưng hộp không tự kiểm tra nhân viên kho.",
+     "“inspects” vừa chủ động vừa sai hòa hợp với chủ ngữ số nhiều “boxes”.",
+     "“inspecting” thiếu trợ động từ và không tạo cấu trúc bị động cần thiết."
+    ]
+   }
+  },
+  {
+   "id": "T5-093",
+   "level": "B2",
+   "skill": "preposition",
+   "q": "The new safety rules apply ------- all workers on the production floor.",
+   "options": [
+    "between",
+    "during",
+    "to",
+    "without"
+   ],
+   "answer": 2,
+   "cue": "all workers on the production floor",
+   "explain": {
+    "correct": "Cụm “apply to” nghĩa là áp dụng cho mọi công nhân trên sàn sản xuất.",
+    "distractors": [
+     "“apply between” không diễn tả đối tượng mà quy định áp dụng cho.",
+     "“during” chỉ thời gian, không nối quy định với nhóm công nhân.",
+     "“without” nghĩa là không có, trái với ý quy định áp dụng cho công nhân."
+    ]
+   }
+  },
+  {
+   "id": "T5-094",
+   "level": "B2",
+   "skill": "conjunction",
+   "q": "Production continued ------- the backup generator supplied power during the outage.",
+   "options": [
+    "although",
+    "unless",
+    "whereas",
+    "because"
+   ],
+   "answer": 3,
+   "cue": "the backup generator supplied power",
+   "explain": {
+    "correct": "Máy phát dự phòng cấp điện là lý do sản xuất tiếp tục nên dùng “because”.",
+    "distractors": [
+     "“although” chỉ tương phản, nhưng có điện dự phòng không tương phản với sản xuất.",
+     "“unless” nghĩa là trừ khi, biến nguyên nhân thành điều kiện trái ý câu.",
+     "“whereas” đối chiếu hai tình huống, không giải thích nguyên nhân sản xuất tiếp tục."
+    ]
+   }
+  },
+  {
+   "id": "T5-095",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "Emma reviewed the shipment and signed ------- name on the delivery form.",
+   "options": [
+    "her",
+    "she",
+    "hers",
+    "herself"
+   ],
+   "answer": 0,
+   "cue": "name on the delivery form",
+   "explain": {
+    "correct": "Trước danh từ “name” cần tính từ sở hữu “her” chỉ tên của Emma.",
+    "distractors": [
+     "“she” là đại từ chủ ngữ, không đứng trước danh từ để chỉ sở hữu.",
+     "“hers” đứng độc lập thay danh từ, không đứng ngay trước “name”.",
+     "“herself” là đại từ phản thân, không bổ nghĩa sở hữu cho “name”."
+    ]
+   }
+  },
+  {
+   "id": "T5-096",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "Workers must wear gloves to ------- their hands from sharp metal edges.",
+   "options": [
+    "produce",
+    "protect",
+    "deliver",
+    "measure"
+   ],
+   "answer": 1,
+   "cue": "their hands from sharp metal edges",
+   "explain": {
+    "correct": "Đeo găng tay để bảo vệ tay khỏi cạnh kim loại sắc nên dùng “protect”.",
+    "distractors": [
+     "“produce their hands” nghĩa là sản xuất ra tay, vô lý trong ngữ cảnh an toàn.",
+     "“deliver their hands” nghĩa là giao tay đi, không phải mục đích đeo găng.",
+     "“measure their hands” là đo tay, không liên quan đến cạnh kim loại sắc."
+    ]
+   }
+  },
+  {
+   "id": "T5-097",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "The factory plans to ------- production by adding a second night shift.",
+   "options": [
+    "decrease",
+    "cancel",
+    "increase",
+    "delay"
+   ],
+   "answer": 2,
+   "cue": "by adding a second night shift",
+   "explain": {
+    "correct": "Thêm ca đêm nhằm tăng sản lượng nên động từ đúng là “increase production”.",
+    "distractors": [
+     "“decrease production” là giảm sản xuất, trái với việc thêm một ca đêm.",
+     "“cancel production” là hủy sản xuất, mâu thuẫn với kế hoạch thêm ca.",
+     "“delay production” là trì hoãn sản xuất, không phải kết quả của thêm ca đêm."
+    ]
+   }
+  },
+  {
+   "id": "T5-098",
+   "level": "B2",
+   "skill": "comparison",
+   "q": "The new machine produces parts ------- than the older model did.",
+   "options": [
+    "fast",
+    "fastest",
+    "more fast",
+    "faster"
+   ],
+   "answer": 3,
+   "cue": "than the older model",
+   "explain": {
+    "correct": "So sánh tốc độ hai máy với “than” dùng trạng từ so sánh hơn “faster”.",
+    "distractors": [
+     "“fast” là dạng nguyên cấp, không dùng với “than” trong so sánh hơn.",
+     "“fastest” là so sánh nhất, cần ngữ cảnh nhất trong nhóm chứ không có “than”.",
+     "“more fast” sai cấu trúc vì trạng từ ngắn dùng đuôi “-er” thành “faster”."
+    ]
+   }
+  },
+  {
+   "id": "T5-099",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The manager ------- approved the shipment has signed the quality report.",
+   "options": [
+    "who",
+    "which",
+    "where",
+    "whose"
+   ],
+   "answer": 0,
+   "cue": "approved the shipment",
+   "explain": {
+    "correct": "“manager” chỉ người và làm chủ ngữ của “approved” nên dùng “who”.",
+    "distractors": [
+     "“which” dùng cho vật, không dùng cho người quản lý trong câu này.",
+     "“where” chỉ nơi chốn, không làm chủ ngữ của động từ “approved”.",
+     "“whose” chỉ sở hữu và cần danh từ theo sau, không hợp cấu trúc này."
+    ]
+   }
+  },
+  {
+   "id": "T5-100",
+   "level": "B2",
+   "skill": "quantifier",
+   "q": "Only a ------- workers are trained to operate the new press.",
+   "options": [
+    "little",
+    "few",
+    "much",
+    "any"
+   ],
+   "answer": 1,
+   "cue": "workers are trained",
+   "explain": {
+    "correct": "“workers” đếm được số nhiều nên dùng “a few” nghĩa là một số ít công nhân.",
+    "distractors": [
+     "“a little” dùng với danh từ không đếm được, không dùng với “workers”.",
+     "“a much” sai cấu trúc và “much” không đi với danh từ đếm được.",
+     "“a any” sai cấu trúc, “any” không đứng sau mạo từ “a” như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-101",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "Technicians calibrated the sensors ------- to ensure accurate temperature readings.",
+   "options": [
+    "careful",
+    "care",
+    "carefully",
+    "carefulness"
+   ],
+   "answer": 2,
+   "cue": "calibrated the sensors",
+   "explain": {
+    "correct": "Bổ nghĩa cho động từ “calibrated” cần trạng từ “carefully” nghĩa là cẩn thận.",
+    "distractors": [
+     "“careful” là tính từ, không bổ nghĩa trực tiếp cho động từ “calibrated”.",
+     "“care” là danh từ hoặc động từ, không chỉ cách hiệu chuẩn cảm biến.",
+     "“carefulness” là danh từ, không thể bổ nghĩa cho động từ trong câu."
+    ]
+   }
+  },
+  {
+   "id": "T5-102",
+   "level": "B2",
+   "skill": "verb-form",
+   "q": "By the time the audit starts tomorrow, we ------- all inventory records.",
+   "options": [
+    "have update",
+    "updates",
+    "updating",
+    "will have updated"
+   ],
+   "answer": 3,
+   "cue": "By the time the audit starts tomorrow",
+   "explain": {
+    "correct": "Việc cập nhật hoàn thành trước mốc tương lai nên dùng tương lai hoàn thành “will have updated”.",
+    "distractors": [
+     "“have update” sai dạng phân từ, phải là “updated” sau “have”.",
+     "“updates” là hiện tại đơn và sai hòa hợp với chủ ngữ “we”.",
+     "“updating” là dạng V-ing, thiếu trợ động từ để làm vị ngữ hoàn chỉnh."
+    ]
+   }
+  },
+  {
+   "id": "T5-103",
+   "level": "B2",
+   "skill": "preposition",
+   "q": "The shipment was delayed ------- a shortage of packaging materials.",
+   "options": [
+    "due to",
+    "because",
+    "despite",
+    "instead of"
+   ],
+   "answer": 0,
+   "cue": "a shortage of packaging materials",
+   "explain": {
+    "correct": "Trước cụm danh từ chỉ nguyên nhân dùng “due to” nghĩa là do thiếu vật liệu đóng gói.",
+    "distractors": [
+     "“because” cần mệnh đề có chủ ngữ và động từ, không đứng trước cụm danh từ.",
+     "“despite” chỉ tương phản, nhưng thiếu vật liệu là nguyên nhân gây chậm trễ.",
+     "“instead of” nghĩa là thay vì, không giải thích nguyên nhân lô hàng bị chậm."
+    ]
+   }
+  },
+  {
+   "id": "T5-104",
+   "level": "B2",
+   "skill": "conjunction",
+   "q": "------- output rose this month, the defect rate remained unchanged.",
+   "options": [
+    "Because",
+    "Although",
+    "Unless",
+    "So that"
+   ],
+   "answer": 1,
+   "cue": "the defect rate remained unchanged",
+   "explain": {
+    "correct": "Sản lượng tăng nhưng tỷ lệ lỗi không đổi là tương phản nên dùng “Although”.",
+    "distractors": [
+     "“Because” chỉ nguyên nhân, nhưng sản lượng tăng không gây tỷ lệ lỗi không đổi.",
+     "“Unless” nghĩa là trừ khi, tạo điều kiện không hợp quan hệ tương phản.",
+     "“So that” chỉ mục đích, không thể mở đầu mệnh đề sản lượng tăng ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-105",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The two supervisors compared ------- notes after inspecting the assembly line.",
+   "options": [
+    "they",
+    "them",
+    "their",
+    "theirs"
+   ],
+   "answer": 2,
+   "cue": "notes after inspecting",
+   "explain": {
+    "correct": "Trước danh từ “notes” cần tính từ sở hữu “their” chỉ của hai giám sát viên.",
+    "distractors": [
+     "“they” là đại từ chủ ngữ, không đứng trước danh từ để chỉ sở hữu.",
+     "“them” là đại từ tân ngữ, không bổ nghĩa sở hữu cho “notes”.",
+     "“theirs” đứng độc lập thay danh từ, không đứng ngay trước “notes”."
+    ]
+   }
+  },
+  {
+   "id": "T5-106",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "A small ------- in the seal can allow dust into the machine.",
+   "options": [
+    "schedule",
+    "invoice",
+    "meeting",
+    "crack"
+   ],
+   "answer": 3,
+   "cue": "in the seal",
+   "explain": {
+    "correct": "Vết nứt nhỏ trong gioăng cho bụi vào máy nên danh từ đúng là “crack”.",
+    "distractors": [
+     "“schedule” là lịch trình, không thể nằm trong gioăng và cho bụi vào.",
+     "“invoice” là hóa đơn, không phải khe hở trong gioăng máy.",
+     "“meeting” là cuộc họp, không liên quan đến bụi lọt vào máy."
+    ]
+   }
+  },
+  {
+   "id": "T5-107",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "Managers must ------- a decision before ordering more raw materials.",
+   "options": [
+    "make",
+    "do",
+    "build",
+    "write"
+   ],
+   "answer": 0,
+   "cue": "a decision before ordering",
+   "explain": {
+    "correct": "Cụm cố định “make a decision” nghĩa là đưa ra quyết định trước khi đặt nguyên liệu.",
+    "distractors": [
+     "“do a decision” không phải cụm cố định đúng trong tiếng Anh chuẩn.",
+     "“build a decision” sai kết hợp từ, “build” dùng cho việc xây dựng.",
+     "“write a decision” sai kết hợp từ, không diễn tả việc quyết định."
+    ]
+   }
+  },
+  {
+   "id": "T5-108",
+   "level": "B2",
+   "skill": "comparison",
+   "q": "This warehouse is twice as ------- as our previous storage facility.",
+   "options": [
+    "larger",
+    "large",
+    "largest",
+    "largely"
+   ],
+   "answer": 1,
+   "cue": "twice as",
+   "explain": {
+    "correct": "Cấu trúc “as ... as” dùng tính từ nguyên cấp “large” để so sánh kích thước.",
+    "distractors": [
+     "“larger” là so sánh hơn, không đứng giữa hai từ “as” trong cấu trúc này.",
+     "“largest” là so sánh nhất, không hợp cấu trúc “twice as ... as”.",
+     "“largely” là trạng từ, không bổ nghĩa cho chủ ngữ kho hàng như tính từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-109",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The warehouse ------- we store spare parts is near the factory.",
+   "options": [
+    "which",
+    "who",
+    "where",
+    "whose"
+   ],
+   "answer": 2,
+   "cue": "we store spare parts",
+   "explain": {
+    "correct": "Kho là nơi lưu phụ tùng nên dùng trạng từ quan hệ “where”.",
+    "distractors": [
+     "“which” cần giới từ “in” đi kèm vì mệnh đề đã có tân ngữ “spare parts”.",
+     "“who” dùng cho người, không dùng cho kho hàng chỉ nơi chốn.",
+     "“whose” chỉ sở hữu và cần danh từ theo sau, không hợp mệnh đề này."
+    ]
+   }
+  },
+  {
+   "id": "T5-110",
+   "level": "B2",
+   "skill": "quantifier",
+   "q": "How ------- steel is needed for next month's production run?",
+   "options": [
+    "many",
+    "few",
+    "several",
+    "much"
+   ],
+   "answer": 3,
+   "cue": "steel is needed",
+   "explain": {
+    "correct": "“steel” không đếm được nên hỏi lượng cần thiết bằng “How much”.",
+    "distractors": [
+     "“many” dùng với danh từ đếm được số nhiều, không dùng với “steel”.",
+     "“few” dùng với danh từ đếm được, trái với “steel” không đếm được.",
+     "“several” cần danh từ đếm được số nhiều, không đi với “steel”."
+    ]
+   }
+  },
+  {
+   "id": "T5-111",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The supervisor gave ------- instructions for handling damaged cartons.",
+   "options": [
+    "clear",
+    "clearly",
+    "clarity",
+    "clears"
+   ],
+   "answer": 0,
+   "cue": "instructions for handling damaged cartons",
+   "explain": {
+    "correct": "Trước danh từ “instructions” cần tính từ “clear” nghĩa là rõ ràng.",
+    "distractors": [
+     "“clearly” là trạng từ, không bổ nghĩa trực tiếp cho danh từ “instructions”.",
+     "“clarity” là danh từ, không đứng trước “instructions” làm tính từ bổ nghĩa.",
+     "“clears” là động từ chia ngôi thứ ba, không phù hợp vị trí trước danh từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-112",
+   "level": "B2",
+   "skill": "verb-form",
+   "q": "------- protective gloves is required when handling sharp metal sheets.",
+   "options": [
+    "Wear",
+    "Wearing",
+    "Wears",
+    "Wore"
+   ],
+   "answer": 1,
+   "cue": "protective gloves is required",
+   "explain": {
+    "correct": "Làm chủ ngữ của “is required” cần danh động từ “Wearing” chỉ việc đeo găng tay.",
+    "distractors": [
+     "“Wear” là động từ nguyên mẫu, không làm chủ ngữ đứng đầu câu như vậy.",
+     "“Wears” là động từ chia ngôi thứ ba, không thể làm chủ ngữ của “is”.",
+     "“Wore” là động từ quá khứ, không làm chủ ngữ chỉ việc đeo găng tay."
+    ]
+   }
+  },
+  {
+   "id": "T5-113",
+   "level": "B2",
+   "skill": "preposition",
+   "q": "James is responsible ------- checking labels before boxes leave the warehouse.",
+   "options": [
+    "of",
+    "with",
+    "for",
+    "to"
+   ],
+   "answer": 2,
+   "cue": "checking labels before boxes leave",
+   "explain": {
+    "correct": "Cụm “responsible for” nghĩa là chịu trách nhiệm kiểm tra nhãn trước khi hộp rời kho.",
+    "distractors": [
+     "“responsible of” sai giới từ cố định đi với tính từ “responsible”.",
+     "“responsible with” không diễn tả trách nhiệm thực hiện việc kiểm tra nhãn.",
+     "“responsible to checking” sai cấu trúc, giới từ đúng trong cụm là “for”."
+    ]
+   }
+  },
+  {
+   "id": "T5-114",
+   "level": "B2",
+   "skill": "conjunction",
+   "q": "Please notify your supervisor ------- you notice a defect in any unit.",
+   "options": [
+    "although",
+    "unless",
+    "whereas",
+    "if"
+   ],
+   "answer": 3,
+   "cue": "you notice a defect",
+   "explain": {
+    "correct": "Báo cho giám sát viên trong trường hợp phát hiện lỗi nên dùng liên từ “if”.",
+    "distractors": [
+     "“although” chỉ tương phản, không diễn tả điều kiện phát hiện sản phẩm lỗi.",
+     "“unless” nghĩa là trừ khi, làm đảo ngược yêu cầu báo cáo khi có lỗi.",
+     "“whereas” đối chiếu hai tình huống, không tạo điều kiện để thông báo."
+    ]
+   }
+  },
+  {
+   "id": "T5-115",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The factory reduced ------- energy use by installing efficient lighting.",
+   "options": [
+    "its",
+    "it",
+    "itself",
+    "it's"
+   ],
+   "answer": 0,
+   "cue": "energy use by installing",
+   "explain": {
+    "correct": "Trước cụm danh từ “energy use” cần tính từ sở hữu “its” chỉ của nhà máy.",
+    "distractors": [
+     "“it” là đại từ chủ ngữ hoặc tân ngữ, không chỉ sở hữu trước danh từ.",
+     "“itself” là đại từ phản thân, không đứng trước “energy use” chỉ sở hữu.",
+     "“it's” là viết tắt của “it is”, không phải tính từ sở hữu."
+    ]
+   }
+  },
+  {
+   "id": "T5-116",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "Please ------- the damaged boxes from the others so they are not shipped.",
+   "options": [
+    "combine",
+    "separate",
+    "deliver",
+    "count"
+   ],
+   "answer": 1,
+   "cue": "the damaged boxes from the others",
+   "explain": {
+    "correct": "Tách hộp hư khỏi các hộp khác để không giao nhầm nên dùng “separate”.",
+    "distractors": [
+     "“combine” nghĩa là gộp lại, trái ngược với việc tách hộp hư ra.",
+     "“deliver the damaged boxes” là giao hộp hư đi, trái mục đích không xuất hàng.",
+     "“count” là đếm số hộp, không đi với “from the others” chỉ sự tách ra."
+    ]
+   }
+  },
+  {
+   "id": "T5-117",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "The team worked overtime to meet the production ------- for the large order.",
+   "options": [
+    "holiday",
+    "machine",
+    "deadline",
+    "invoice"
+   ],
+   "answer": 2,
+   "cue": "meet the production",
+   "explain": {
+    "correct": "Cụm “meet the deadline” nghĩa là kịp hạn chót sản xuất cho đơn hàng lớn.",
+    "distractors": [
+     "“meet the holiday” không phải cụm cố định chỉ hạn chót sản xuất.",
+     "“meet the machine” nghĩa là gặp máy móc, vô lý với việc làm thêm giờ.",
+     "“meet the invoice” sai kết hợp từ, hóa đơn không phải hạn chót cần kịp."
+    ]
+   }
+  },
+  {
+   "id": "T5-118",
+   "level": "B2",
+   "skill": "comparison",
+   "q": "Of all the suppliers, this company offers the ------- delivery times.",
+   "options": [
+    "shorter",
+    "short",
+    "more short",
+    "shortest"
+   ],
+   "answer": 3,
+   "cue": "Of all the suppliers",
+   "explain": {
+    "correct": "So sánh nhất trong mọi nhà cung cấp với “the” dùng “shortest”.",
+    "distractors": [
+     "“shorter” là so sánh hơn giữa hai đối tượng, không hợp “of all”.",
+     "“short” là dạng nguyên cấp, không diễn tả nhất trong mọi nhà cung cấp.",
+     "“more short” sai cấu trúc vì tính từ ngắn dùng đuôi “-est” cho so sánh nhất."
+    ]
+   }
+  },
+  {
+   "id": "T5-119",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "We hired an engineer ------- experience includes automated packaging systems.",
+   "options": [
+    "whose",
+    "who",
+    "whom",
+    "which"
+   ],
+   "answer": 0,
+   "cue": "experience includes automated packaging",
+   "explain": {
+    "correct": "“experience” là của kỹ sư nên dùng “whose” chỉ sở hữu trước danh từ.",
+    "distractors": [
+     "“who” làm chủ ngữ chỉ người, không đứng trước danh từ “experience” chỉ sở hữu.",
+     "“whom” làm tân ngữ chỉ người, không bổ nghĩa sở hữu cho “experience”.",
+     "“which” dùng cho vật và không chỉ sở hữu của kỹ sư ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-120",
+   "level": "B2",
+   "skill": "quantifier",
+   "q": "There are ------- defects in this batch, so it cannot be shipped.",
+   "options": [
+    "too much",
+    "too many",
+    "much",
+    "little"
+   ],
+   "answer": 1,
+   "cue": "defects in this batch",
+   "explain": {
+    "correct": "“defects” đếm được và quá nhiều nên không xuất hàng, dùng “too many”.",
+    "distractors": [
+     "“too much” dùng với danh từ không đếm được, không dùng với “defects”.",
+     "“much” không đi với danh từ đếm được số nhiều “defects” trong câu này.",
+     "“little” dùng với danh từ không đếm được và trái ý quá nhiều lỗi."
+    ]
+   }
+  }
+ ]
+}

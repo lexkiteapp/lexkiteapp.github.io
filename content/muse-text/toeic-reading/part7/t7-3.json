@@ -1,0 +1,694 @@
+{
+ "texts": [
+  {
+   "id": "T7-021",
+   "level": "B2",
+   "kind": "email",
+   "title": "Rooftop Beehives Arrive Friday",
+   "text": "Dear Ama,\n\nOur two rooftop beehives will arrive at the office this Friday morning before nine. A licensed beekeeper will place them behind the solar panels on the east side. Staff members may watch the installation from the terrace, but nobody should open the hive boxes. The beekeeper will give a short safety talk at lunchtime for anyone who feels curious.\n\nWe chose this project because the flowers on nearby balconies need more pollinators each spring. A small camera will let us follow the bees without disturbing them during working hours. Honey will not be sold, since the colonies need most of it for winter. If the colonies stay healthy, each team can taste a spoonful at the autumn fair.\n\nPlease keep sweet drinks covered on the terrace while the bees learn their new home. Anyone with a bee allergy should tell me privately so we can plan safe routes.\n\nBest regards,\nCarlos",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the email?",
+     "options": [
+      "To announce the arrival of rooftop beehives",
+      "To sell honey to office staff",
+      "To hire a licensed beekeeper",
+      "To close the terrace permanently"
+     ],
+     "answer": 0,
+     "cue": "Our two rooftop beehives will arrive",
+     "explain": {
+      "correct": "Email chủ yếu thông báo hai tổ ong sắp được đưa lên mái nhà.",
+      "distractors": [
+       "Mật ong không được bán mà để dành cho đàn ong qua mùa đông.",
+       "Người nuôi ong đã được mời sẵn, email không nhằm tuyển dụng.",
+       "Sân thượng vẫn dùng được, chỉ cần đậy kín đồ uống ngọt."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "Where will the beehives be placed?",
+     "options": [
+      "Beside the front entrance",
+      "Behind the solar panels",
+      "Inside the meeting room",
+      "Under the terrace tables"
+     ],
+     "answer": 1,
+     "cue": "behind the solar panels on the east side",
+     "explain": {
+      "correct": "Bài viết nói tổ ong đặt sau các tấm pin mặt trời phía đông.",
+      "distractors": [
+       "Lối vào chính không được nhắc tới trong email này.",
+       "Phòng họp không phải nơi đặt tổ ong theo bài.",
+       "Bàn ở sân thượng chỉ là nơi nhân viên quan sát việc lắp đặt."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about the honey?",
+     "options": [
+      "It will be sold every week.",
+      "It will be given away daily.",
+      "Most of it will stay with the bees.",
+      "It will be stored in the office."
+     ],
+     "answer": 2,
+     "cue": "the colonies need most of it for winter",
+     "explain": {
+      "correct": "Đàn ong cần phần lớn mật để qua đông nên mật được giữ lại.",
+      "distractors": [
+       "Email nói rõ mật ong sẽ không được bán cho bất kỳ ai.",
+       "Nhân viên chỉ nếm thử một thìa vào hội chợ mùa thu.",
+       "Không có thông tin nào về việc cất mật trong văn phòng."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-022",
+   "level": "B2",
+   "kind": "notice",
+   "title": "Ferry Luggage Rules Updated",
+   "text": "From Monday, passengers may bring one large suitcase and one small bag without extra charge. Extra suitcases will cost four dollars each and must be checked at the harbor desk. Bicycles remain free, but riders should use the marked lane beside the ticket office entrance. Please arrive at least twenty minutes early if you are checking heavy or fragile luggage.\n\nStaff will attach a colored tag to every checked bag before it enters the hold. Keep medicine, documents, and valuables with you because the hold stays locked during the crossing. Unclaimed bags will be kept at the harbor office for thirty days before being donated. These changes should shorten boarding lines and reduce confusion when several ferries leave close together.\n\nTravelers with strollers or wheelchairs can still ask crew members for help at any time. Thank you for packing thoughtfully and for keeping the narrow gangway clear for everyone aboard.",
+   "questions": [
+    {
+     "type": "not-true",
+     "q": "Which of the following is NOT true?",
+     "options": [
+      "Extra suitcases cost four dollars each.",
+      "Bicycles can still travel free of charge.",
+      "Unclaimed bags are kept for thirty days.",
+      "Passengers may bring unlimited suitcases free of charge."
+     ],
+     "answer": 3,
+     "cue": "one large suitcase and one small bag without extra charge",
+     "explain": {
+      "correct": "Chỉ một va li lớn và một túi nhỏ mới được miễn phí.",
+      "distractors": [
+       "Thông báo nêu rõ mỗi va li thêm tốn bốn đô la.",
+       "Xe đạp vẫn miễn phí nhưng phải đi làn riêng đã đánh dấu.",
+       "Túi không ai nhận được giữ ba mươi ngày rồi đem tặng."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What should passengers do with valuables?",
+     "options": [
+      "Keep them with them during the crossing.",
+      "Check them at the harbor desk.",
+      "Leave them inside the locked hold.",
+      "Give them to a crew member."
+     ],
+     "answer": 0,
+     "cue": "Keep medicine, documents, and valuables with you",
+     "explain": {
+      "correct": "Hành khách được dặn giữ thuốc, giấy tờ và đồ quý bên mình.",
+      "distractors": [
+       "Quầy cảng chỉ tiếp nhận va li gửi thêm, không giữ đồ quý.",
+       "Khoang hành lý bị khóa suốt chuyến nên không nên để đồ quý ở đó.",
+       "Thủy thủ đoàn hỗ trợ di chuyển chứ không giữ đồ quý cho khách."
+      ]
+     }
+    },
+    {
+     "type": "purpose",
+     "q": "Why were these luggage changes introduced?",
+     "options": [
+      "To make ferry tickets cheaper",
+      "To shorten boarding lines and reduce confusion",
+      "To stop passengers bringing bicycles",
+      "To close the harbor office earlier"
+     ],
+     "answer": 1,
+     "cue": "shorten boarding lines and reduce confusion",
+     "explain": {
+      "correct": "Mục đích là rút ngắn hàng lên tàu và giảm nhầm lẫn cho khách.",
+      "distractors": [
+       "Giá vé không được nhắc tới trong thông báo về hành lý này.",
+       "Xe đạp vẫn được mang theo miễn phí theo quy định mới.",
+       "Văn phòng cảng vẫn giữ túi thất lạc nên không đóng sớm hơn."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-023",
+   "level": "B2",
+   "kind": "advertisement",
+   "title": "Repair Cafe Fixes Favorites",
+   "text": "Bring your broken lamp, torn jacket, or wobbly chair to our repair cafe this Saturday. Local volunteers will help you mend household items instead of throwing them away too soon. We provide sewing machines, basic tools, spare buttons, and friendly advice throughout the whole morning. Simple repairs are free, although visitors may donate toward replacement parts and shared tool costs.\n\nPlease book a thirty minute slot if your item needs electrical testing or careful soldering. Children are welcome with an adult and can try a safe woodworking activity nearby. Our cafe counter will serve soup, bread, and herbal tea while you wait your turn. Last month, neighbors repaired ninety items and kept two hundred kilograms from the landfill.\n\nWalk-ins are accepted after eleven if volunteer tables still have space for extra projects. Leave with a working favorite, new skills, and perhaps a friend from your street.",
+   "questions": [
+    {
+     "type": "main-idea",
+     "q": "What is mainly being advertised?",
+     "options": [
+      "A cooking class for children",
+      "A shop selling new furniture",
+      "A repair event run with local volunteers",
+      "A tour of a recycling factory"
+     ],
+     "answer": 2,
+     "cue": "volunteers will help you mend household items",
+     "explain": {
+      "correct": "Quảng cáo giới thiệu buổi sửa đồ cùng tình nguyện viên địa phương vào thứ Bảy.",
+      "distractors": [
+       "Trẻ em chỉ tham gia hoạt động gỗ an toàn, không học nấu ăn.",
+       "Sự kiện sửa đồ cũ chứ không bán đồ nội thất mới.",
+       "Bãi chôn lấp chỉ được nhắc qua lượng rác đã tránh được."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What should visitors do for electrical repairs?",
+     "options": [
+      "Arrive after eleven without booking.",
+      "Pay an entrance fee at the door.",
+      "Bring all their own tools.",
+      "Book a thirty minute slot in advance."
+     ],
+     "answer": 3,
+     "cue": "book a thirty minute slot",
+     "explain": {
+      "correct": "Đồ cần kiểm tra điện phải đặt trước khung ba mươi phút.",
+      "distractors": [
+       "Khách không đặt trước chỉ được nhận sau mười một giờ nếu còn chỗ.",
+       "Sửa đơn giản miễn phí, khách chỉ có thể tự nguyện quyên góp.",
+       "Quán cung cấp máy khâu và dụng cụ cơ bản cho khách dùng."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What will visitors probably gain besides a repaired item?",
+     "options": [
+      "New skills and possibly new friends",
+      "A free replacement chair",
+      "A job as a volunteer",
+      "A month of free meals"
+     ],
+     "answer": 0,
+     "cue": "Leave with a working favorite, new skills",
+     "explain": {
+      "correct": "Khách ra về với kỹ năng mới và có thể thêm bạn cùng phố.",
+      "distractors": [
+       "Quán sửa đồ cũ chứ không tặng ghế thay thế miễn phí.",
+       "Bài không nói khách sẽ được nhận làm tình nguyện viên.",
+       "Quầy chỉ phục vụ súp, bánh mì và trà trong buổi sáng."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-024",
+   "level": "B2",
+   "kind": "article",
+   "title": "Night Market Cuts Waste",
+   "text": "The night market beside the river has reduced its waste by half in one year. Vendors now serve food on washable plates that customers return to bright blue collection stations. A deposit system encourages visitors to bring back cups instead of dropping them near stalls. Leftover vegetables go to a community kitchen, while cooking oil is collected for safe recycling.\n\nMarket manager Ama says clear signs helped more than fines during the first difficult months. Shoppers can also refill water bottles for free at three fountains near the main entrances. Some vendors worried that washing plates would slow service during the busiest Friday evening crowds. Extra dishwashing staff solved that problem, and most stalls now report faster cleaning after closing.\n\nThe city plans to share this model with smaller markets in other districts next spring. Organizers hope visitors will copy these habits at festivals, schools, and neighborhood picnics as well.",
+   "questions": [
+    {
+     "type": "main-idea",
+     "q": "What is the article mainly about?",
+     "options": [
+      "A market moving beside a river",
+      "A night market greatly reducing its waste",
+      "Vendors raising prices on Friday evenings",
+      "A city cleaning a polluted river"
+     ],
+     "answer": 1,
+     "cue": "reduced its waste by half in one year",
+     "explain": {
+      "correct": "Bài viết kể chợ đêm giảm một nửa lượng rác trong một năm.",
+      "distractors": [
+       "Chợ vốn ở cạnh sông, bài không nói chợ chuyển địa điểm.",
+       "Giá bán không được nhắc tới trong toàn bộ bài viết này.",
+       "Sông chỉ là vị trí của chợ, không phải đối tượng được làm sạch."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What happens to leftover vegetables?",
+     "options": [
+      "They are sold again on Fridays.",
+      "They are thrown into the river.",
+      "They go to a community kitchen.",
+      "They are returned to the vendors."
+     ],
+     "answer": 2,
+     "cue": "Leftover vegetables go to a community kitchen",
+     "explain": {
+      "correct": "Rau còn thừa được chuyển tới bếp ăn cộng đồng để dùng tiếp.",
+      "distractors": [
+       "Bài không nói rau thừa được bán lại vào thứ Sáu.",
+       "Rau không bị vứt xuống sông mà được tái sử dụng có ích.",
+       "Người bán không nhận lại rau thừa theo nội dung bài viết."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What does Ama's comment suggest about changing behavior?",
+     "options": [
+      "Fines were the most effective tool.",
+      "Visitors ignored all the new signs.",
+      "Vendors opposed every new rule.",
+      "Clear guidance worked better than punishment."
+     ],
+     "answer": 3,
+     "cue": "clear signs helped more than fines",
+     "explain": {
+      "correct": "Biển chỉ dẫn rõ ràng hiệu quả hơn tiền phạt trong những tháng đầu.",
+      "distractors": [
+       "Ama nói biển báo giúp ích hơn tiền phạt, không phải ngược lại.",
+       "Khách trả lại cốc và đĩa nên không hề phớt lờ hướng dẫn.",
+       "Người bán lo rửa đĩa chậm nhưng không phản đối mọi quy định."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-025",
+   "level": "B2",
+   "kind": "memo",
+   "title": "Elevator Inspection Next Week",
+   "text": "To: All staff\nFrom: Building Office\n\nThe main elevator will be inspected next Tuesday and Wednesday between ten and three. During those hours, please use the stairs or the smaller elevator beside the loading dock. Deliveries heavier than fifty kilograms should be scheduled before ten or after three each day. Technicians will test the doors, cables, alarm, and emergency lighting on every floor of the building.\n\nIf the elevator passes, normal service will resume on Thursday morning without any further interruption. If repairs are needed, we will share a revised timetable before the end of Wednesday. Staff who cannot use stairs should contact the building office to arrange temporary desk space downstairs. Please do not prop open stairwell doors, because they must remain closed for fire safety.\n\nWe apologize for the noise and appreciate your patience while this required safety work continues. Questions about access can be sent to the building office during regular weekday office hours.",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the purpose of the memo?",
+     "options": [
+      "To explain arrangements during an elevator inspection",
+      "To hire elevator technicians for the building",
+      "To announce a move to a new building",
+      "To cancel all deliveries next week"
+     ],
+     "answer": 0,
+     "cue": "main elevator will be inspected next Tuesday",
+     "explain": {
+      "correct": "Bản ghi nhớ giải thích cách đi lại trong lúc kiểm tra thang máy chính.",
+      "distractors": [
+       "Kỹ thuật viên đã được bố trí, bản ghi nhớ không nhằm tuyển người.",
+       "Không có kế hoạch chuyển sang tòa nhà mới nào được nêu.",
+       "Giao hàng nặng chỉ cần đổi giờ chứ không bị hủy bỏ."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "When should heavy deliveries be scheduled?",
+     "options": [
+      "During the inspection hours",
+      "Before ten or after three",
+      "Only on Thursday morning",
+      "At lunchtime on Tuesday"
+     ],
+     "answer": 1,
+     "cue": "scheduled before ten or after three",
+     "explain": {
+      "correct": "Hàng nặng trên năm mươi ki lô phải giao trước mười giờ hoặc sau ba giờ.",
+      "distractors": [
+       "Giờ kiểm tra là lúc thang máy chính không dùng được bình thường.",
+       "Thứ Năm chỉ là lúc dịch vụ có thể trở lại bình thường.",
+       "Giờ trưa thứ Ba vẫn nằm trong khung kiểm tra thang máy."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which of the following is NOT true?",
+     "options": [
+      "Staff may use the stairs during inspection.",
+      "A smaller elevator is available near the loading dock.",
+      "Normal service is guaranteed to resume on Thursday.",
+      "Stairwell doors must stay closed for fire safety."
+     ],
+     "answer": 2,
+     "cue": "If the elevator passes, normal service will resume",
+     "explain": {
+      "correct": "Thang chỉ chạy lại thứ Năm nếu đạt kiểm tra, không được bảo đảm.",
+      "distractors": [
+       "Nhân viên được hướng dẫn dùng cầu thang trong giờ kiểm tra.",
+       "Thang máy nhỏ cạnh khu bốc hàng vẫn dùng được lúc đó.",
+       "Cửa cầu thang phải đóng để bảo đảm an toàn phòng cháy."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-026",
+   "level": "B2",
+   "kind": "text-chain",
+   "title": "Bakery Van Route Change",
+   "text": "[6:15 A.M.] Carlos: The bakery van will not start this morning, so deliveries may be late.\n[6:18 A.M.] Ama: I can take the first three cafes in my car right away.\n[6:20 A.M.] Carlos: Thank you, the bread boxes are already packed beside the kitchen door.\n[6:24 A.M.] Ama: I will leave in five minutes and call each cafe on the way.\n[6:31 A.M.] Carlos: A mechanic is coming at seven, so the van may run by eight.\n[6:35 A.M.] Ama: Then I will handle only the early orders and return before nine.\n[7:05 A.M.] Carlos: The first cafe confirmed delivery, and the others expect us before opening time.\n[7:10 A.M.] Ama: Great, I am heading back now with empty boxes for the next batch.",
+   "questions": [
+    {
+     "type": "chat-intent",
+     "q": "Why does Ama mention her car?",
+     "options": [
+      "To ask Carlos to repair it",
+      "To offer to sell it to the bakery",
+      "To complain about the early hour",
+      "To offer to deliver the early orders"
+     ],
+     "answer": 3,
+     "cue": "I can take the first three cafes in my car",
+     "explain": {
+      "correct": "Ama đề nghị dùng xe của mình giao ba quán đầu tiên ngay.",
+      "distractors": [
+       "Xe hỏng là xe tải của tiệm bánh, không phải xe của Ama.",
+       "Ama không hề đề nghị bán xe cho tiệm bánh trong tin nhắn.",
+       "Ama chủ động giúp đỡ chứ không than phiền về giờ sớm."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "When is the mechanic coming?",
+     "options": [
+      "At seven in the morning",
+      "At six in the morning",
+      "At eight in the morning",
+      "At nine in the morning"
+     ],
+     "answer": 0,
+     "cue": "A mechanic is coming at seven",
+     "explain": {
+      "correct": "Carlos nói thợ sửa xe sẽ đến lúc bảy giờ sáng.",
+      "distractors": [
+       "Sáu giờ mười lăm là lúc Carlos báo xe không nổ máy.",
+       "Tám giờ là lúc xe tải có thể chạy lại được.",
+       "Chín giờ là lúc Ama dự định quay về tiệm bánh."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "How will later deliveries probably be handled?",
+     "options": [
+      "They will be cancelled for the day.",
+      "The repaired van will handle them.",
+      "They will go by train instead.",
+      "They will wait until tomorrow morning."
+     ],
+     "answer": 1,
+     "cue": "the van may run by eight",
+     "explain": {
+      "correct": "Xe tải sửa xong có thể chạy lại nên sẽ giao các đơn sau.",
+      "distractors": [
+       "Các quán vẫn chờ giao bánh trước giờ mở cửa hôm nay.",
+       "Không có chuyến tàu nào được nhắc trong chuỗi tin nhắn.",
+       "Đơn hàng không bị hoãn sang sáng hôm sau theo nội dung."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-027",
+   "level": "B2",
+   "kind": "letter",
+   "title": "Thank You, Orchard Volunteers",
+   "text": "Dear neighbors,\n\nThank you for spending three Saturday mornings planting young plum and fig trees with us. Together, we planted eighty trees, repaired the fence, and cleared paths for school groups. The new orchard will provide shade, fruit, and a quiet place for outdoor lessons. Local beekeepers will visit in spring to explain how pollinators help the blossoms become fruit.\n\nWe will share the first harvest with the food bank and nearby primary schools. Until then, watering teams will meet every Wednesday evening during the dry summer months. If you would like to join a team, please reply to this letter by Friday. Tools, gloves, and drinking water will be provided, so you only need comfortable shoes.\n\nYour kindness has turned an empty lot into a place the whole neighborhood can enjoy. We look forward to celebrating with you when the first blossoms open next spring.\n\nWarmly,\nAma",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the letter?",
+     "options": [
+      "To ask neighbors for money",
+      "To sell fruit from the orchard",
+      "To thank volunteers and invite further help",
+      "To complain about a broken fence"
+     ],
+     "answer": 2,
+     "cue": "Thank you for spending three Saturday mornings",
+     "explain": {
+      "correct": "Thư cảm ơn tình nguyện viên và mời tham gia đội tưới cây.",
+      "distractors": [
+       "Thư không xin tiền mà chỉ mời góp công tưới cây.",
+       "Trái cây vụ đầu sẽ chia sẻ chứ không đem bán.",
+       "Hàng rào đã được sửa xong cùng các tình nguyện viên."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "Who will receive the first harvest?",
+     "options": [
+      "Local beekeepers and gardeners",
+      "A tool shop in the neighborhood",
+      "The city office and its staff",
+      "The food bank and nearby schools"
+     ],
+     "answer": 3,
+     "cue": "share the first harvest with the food bank",
+     "explain": {
+      "correct": "Vụ thu hoạch đầu tiên dành cho ngân hàng thực phẩm và trường học gần đó.",
+      "distractors": [
+       "Người nuôi ong đến giảng về thụ phấn vào mùa xuân.",
+       "Cửa hàng dụng cụ không được nhắc tới trong lá thư này.",
+       "Văn phòng thành phố không nằm trong danh sách nhận trái cây."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What was the orchard site before the project?",
+     "options": [
+      "An empty lot",
+      "A parking garage",
+      "A school building",
+      "A busy market"
+     ],
+     "answer": 0,
+     "cue": "turned an empty lot into a place",
+     "explain": {
+      "correct": "Khu vườn từng là một bãi đất trống trước khi được trồng cây.",
+      "distractors": [
+       "Không có nhà để xe nào được nhắc trong lá thư cảm ơn.",
+       "Trường học chỉ là nơi nhận trái cây vụ đầu tiên.",
+       "Chợ bận rộn không phải là tình trạng trước đây của khu đất."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-028",
+   "level": "B2",
+   "kind": "announcement",
+   "title": "Studio Open Day Sunday",
+   "text": "Our pottery studio will open its doors to the public this Sunday from ten until four. Visitors can watch artists shape bowls, paint tiles, and load the large kiln safely. A free beginner workshop will run at eleven, with clay and aprons provided for everyone. Places are limited to twenty people, so please register at the front desk on arrival.\n\nChildren aged seven and older may join if an adult stays with them throughout. Finished pieces from local students will be displayed in the gallery beside the entrance hall. Some pieces will be for sale, and part of every purchase supports free community classes. Please wear closed shoes because the workshop floor may have water, clay, and sharp tools.\n\nThe studio is a five minute walk from the central bus station on River Street. We hope this open day inspires more neighbors to try making something by hand.",
+   "questions": [
+    {
+     "type": "detail",
+     "q": "When will the beginner workshop run?",
+     "options": [
+      "At ten in the morning",
+      "At eleven in the morning",
+      "At four in the afternoon",
+      "At seven in the evening"
+     ],
+     "answer": 1,
+     "cue": "beginner workshop will run at eleven",
+     "explain": {
+      "correct": "Buổi học miễn phí cho người mới bắt đầu lúc mười một giờ.",
+      "distractors": [
+       "Mười giờ là giờ mở cửa đón khách vào ngày chủ nhật.",
+       "Bốn giờ chiều là giờ kết thúc ngày mở cửa studio.",
+       "Bảy là độ tuổi tối thiểu của trẻ em, không phải giờ học."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which of the following is NOT true about the workshop?",
+     "options": [
+      "Clay and aprons are provided free.",
+      "Children need an adult with them.",
+      "Registration places are unlimited for visitors.",
+      "Some finished pieces will be for sale."
+     ],
+     "answer": 2,
+     "cue": "Places are limited to twenty people",
+     "explain": {
+      "correct": "Số chỗ chỉ giới hạn hai mươi người nên phải đăng ký tại quầy.",
+      "distractors": [
+       "Đất sét và tạp dề được cung cấp cho mọi người tham gia.",
+       "Trẻ từ bảy tuổi cần người lớn đi cùng suốt buổi học.",
+       "Một số tác phẩm của học viên sẽ được bày bán tại studio."
+      ]
+     }
+    },
+    {
+     "type": "purpose",
+     "q": "What is the purpose of the announcement?",
+     "options": [
+      "To hire new pottery artists",
+      "To announce the studio is closing",
+      "To sell a large kiln",
+      "To invite the public to an open day"
+     ],
+     "answer": 3,
+     "cue": "open its doors to the public this Sunday",
+     "explain": {
+      "correct": "Thông báo mời công chúng tới ngày mở cửa studio vào chủ nhật.",
+      "distractors": [
+       "Nghệ sĩ trình diễn sẵn có, thông báo không nhằm tuyển người.",
+       "Studio mở cửa đón khách chứ không thông báo đóng cửa.",
+       "Lò nung lớn chỉ được dùng trình diễn, không rao bán."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-029",
+   "level": "B2",
+   "kind": "email",
+   "title": "Seed Library Requests Ideas",
+   "text": "Dear James,\n\nOur seed library lent more than nine hundred packets to gardeners during its first year. Tomatoes and beans were popular, but many members also asked for herbs and native flowers. We are planning next season's collection and would love your suggestions before the end of January. Please tell us which varieties grew well in small pots, shade, or dry soil.\n\nWe especially need seeds that beginners can grow without expensive equipment or large outdoor spaces. A local nursery has offered to donate labels, envelopes, and a cabinet for storing packets. In return, we will host a Saturday talk by their gardener about saving seeds correctly. Members who return seeds should dry them fully and write the variety name clearly outside.\n\nYour experience with balcony gardening could help new members choose plants with greater confidence this year. Thank you for helping our neighborhood grow food and flowers in shared and private spaces.\n\nBest,\nAma",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the email?",
+     "options": [
+      "To ask for suggestions for the seed collection",
+      "To sell a cabinet for storing packets",
+      "To announce the seed library is closing",
+      "To hire a gardener for Saturday talks"
+     ],
+     "answer": 0,
+     "cue": "would love your suggestions before the end of January",
+     "explain": {
+      "correct": "Email xin gợi ý cho bộ sưu tập hạt giống mùa tới trước cuối tháng một.",
+      "distractors": [
+       "Tủ đựng gói hạt được vườn ươm tặng, không phải để bán.",
+       "Thư viện hạt giống đang mở rộng chứ không đóng cửa.",
+       "Người làm vườn của vườn ươm đến nói chuyện, không phải tuyển dụng."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What kind of seeds are especially needed?",
+     "options": [
+      "Rare seeds that cost a lot",
+      "Seeds that beginners can grow easily",
+      "Seeds for very large trees only",
+      "Seeds imported from distant countries"
+     ],
+     "answer": 1,
+     "cue": "seeds that beginners can grow without expensive equipment",
+     "explain": {
+      "correct": "Họ cần hạt dễ trồng cho người mới, không cần thiết bị đắt tiền.",
+      "distractors": [
+       "Thiết bị đắt tiền chính là điều họ muốn tránh cho người mới.",
+       "Cây lớn không phù hợp với chậu nhỏ và ban công được nhắc tới.",
+       "Nguồn gốc nhập khẩu không được nêu trong email này."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about James?",
+     "options": [
+      "He works at the local nursery.",
+      "He owns a large farm outside town.",
+      "He has experience with balcony gardening.",
+      "He dislikes herbs and native flowers."
+     ],
+     "answer": 2,
+     "cue": "Your experience with balcony gardening could help",
+     "explain": {
+      "correct": "Ama nhắc kinh nghiệm trồng cây ban công của James để nhờ tư vấn.",
+      "distractors": [
+       "Người làm vườn thuộc vườn ươm địa phương, không phải James.",
+       "James trồng ban công nên không sở hữu trang trại lớn ngoài thị trấn.",
+       "Thành viên khác hỏi rau thơm, không nói James ghét chúng."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-030",
+   "level": "B2",
+   "kind": "article",
+   "title": "Sensors Help Young Trees",
+   "text": "City gardeners are placing small soil sensors beside young trees along the busiest shopping streets. The sensors measure moisture every hour and send readings to a simple dashboard for staff. Instead of watering every tree on fixed days, crews now visit only those that are dry. This approach saved water during last summer while keeping newly planted trees healthier through heatwaves.\n\nEach sensor is buried below the mulch, so pedestrians rarely notice the small gray box. Gardeners still inspect leaves and trunks by eye because technology cannot spot every disease early. Schools near two test streets receive monthly charts showing how weather affects soil moisture levels. Students compare rainfall, shade, and tree growth, then present their findings to the parks department.\n\nThe city will add sensors to three hundred more trees if this year's results stay positive. Officials say careful watering matters more as summers become hotter and rain arrives less predictably.",
+   "questions": [
+    {
+     "type": "detail",
+     "q": "What do the sensors measure?",
+     "options": [
+      "Traffic on shopping streets",
+      "The color of tree leaves",
+      "The height of tree trunks",
+      "Moisture in the soil"
+     ],
+     "answer": 3,
+     "cue": "sensors measure moisture every hour",
+     "explain": {
+      "correct": "Cảm biến đo độ ẩm đất mỗi giờ rồi gửi số liệu cho nhân viên.",
+      "distractors": [
+       "Cảm biến đặt cạnh cây chứ không đếm lưu lượng giao thông.",
+       "Lá cây vẫn do người làm vườn kiểm tra bằng mắt thường.",
+       "Chiều cao thân cây không phải thứ cảm biến đo được."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "How has watering work changed for the crews?",
+     "options": [
+      "They respond to actual dryness instead of fixed days.",
+      "They water every tree every single day.",
+      "They have stopped watering young trees completely.",
+      "They only water trees near schools now."
+     ],
+     "answer": 0,
+     "cue": "crews now visit only those that are dry",
+     "explain": {
+      "correct": "Đội tưới chỉ đến cây khô thật sự thay vì theo lịch cố định.",
+      "distractors": [
+       "Tưới mọi cây mỗi ngày là cách làm cũ đã bị thay đổi.",
+       "Cây non vẫn được tưới khi đất khô theo số liệu cảm biến.",
+       "Trường học chỉ nhận biểu đồ, không phải nơi duy nhất được tưới."
+      ]
+     }
+    },
+    {
+     "type": "vocab",
+     "q": "What does the word approach mean in this article?",
+     "options": [
+      "A road leading into a city",
+      "A method of doing something",
+      "The time something arrives",
+      "A type of young tree"
+     ],
+     "answer": 1,
+     "cue": "This approach saved water during last summer",
+     "explain": {
+      "correct": "Từ này chỉ phương pháp tưới theo độ ẩm giúp tiết kiệm nước.",
+      "distractors": [
+       "Bài không nói về con đường nào dẫn vào thành phố.",
+       "Thời gian đến không liên quan tới cách tiết kiệm nước được nêu.",
+       "Cây non là đối tượng được chăm sóc, không phải nghĩa của từ."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

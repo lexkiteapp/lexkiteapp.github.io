@@ -1,0 +1,694 @@
+{
+ "texts": [
+  {
+   "id": "T7-001",
+   "level": "B1",
+   "kind": "email",
+   "title": "Friday Training Session Changes",
+   "text": "From: Ama Serwaa\nTo: Sales Team\nSubject: Friday Training Changes\n\nDear team,\n\nThis Friday, our product training session will start at two o'clock instead of ten in the morning. The meeting will take place in Room B on the second floor. Please bring your notebooks and the new price lists with you. Coffee and water will be available outside the room before we start.\n\nCarlos will show the team how to use the new ordering system. After his talk, everyone will practice in small groups for thirty minutes. If you cannot attend, please tell me before Thursday afternoon so I can send you the materials later.\n\nThank you for your hard work this month.\n\nBest regards,\nAma",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the email?",
+     "options": [
+      "To announce a change to a training session",
+      "To ask the team to order new products",
+      "To thank Carlos for his hard work",
+      "To invite clients to a product meeting"
+     ],
+     "answer": 0,
+     "cue": "our product training session will start at two o'clock instead of ten",
+     "explain": {
+      "correct": "Email chủ yếu thông báo thay đổi giờ buổi đào tạo vào thứ Sáu.",
+      "distractors": [
+       "Email không yêu cầu đội đặt hàng sản phẩm mới nào cả.",
+       "Carlos chỉ được nhắc là người hướng dẫn hệ thống đặt hàng.",
+       "Khách hàng không được mời tới buổi họp nào trong email."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What should team members bring to the session?",
+     "options": [
+      "Their computers and phones",
+      "Their notebooks and price lists",
+      "Coffee and water",
+      "The new ordering system"
+     ],
+     "answer": 1,
+     "cue": "Please bring your notebooks and the new price lists",
+     "explain": {
+      "correct": "Bài dặn mang theo sổ tay và bảng giá mới tới buổi đào tạo.",
+      "distractors": [
+       "Máy tính và điện thoại không được nhắc tới trong email này.",
+       "Cà phê và nước đã có sẵn ở ngoài phòng họp.",
+       "Hệ thống đặt hàng là nội dung được hướng dẫn, không phải đồ mang theo."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What should workers do if they cannot attend?",
+     "options": [
+      "Practice in small groups",
+      "Meet Carlos on Thursday",
+      "Tell Ama before Thursday afternoon",
+      "Send the materials to Ama"
+     ],
+     "answer": 2,
+     "cue": "please tell me before Thursday afternoon",
+     "explain": {
+      "correct": "Ai không tham dự được phải báo cho Ama trước chiều thứ Năm.",
+      "distractors": [
+       "Luyện tập theo nhóm nhỏ là hoạt động diễn ra trong buổi đào tạo.",
+       "Bài không nói gặp Carlos vào ngày thứ Năm tuần này.",
+       "Ama sẽ gửi tài liệu cho người vắng, không phải ngược lại."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-002",
+   "level": "B1",
+   "kind": "advertisement",
+   "title": "Bright Steps Language School",
+   "text": "Learn English with Confidence\n\nBright Steps Language School offers evening classes for busy adults in the city center. Our small classes have no more than ten students, so every learner gets personal attention. New courses in speaking and writing begin on the first Monday of next month.\n\nStudents can choose classes on Monday and Wednesday or Tuesday and Thursday. Each lesson lasts ninety minutes and includes practice with real-life conversations. The first lesson is free for all new students. If you join before Friday, you will also receive a free workbook and audio lessons for your phone. Our teachers have many years of experience teaching adults from different countries.\n\nVisit our office on Green Street to book your place today.",
+   "questions": [
+    {
+     "type": "detail",
+     "q": "How many students are in each class at most?",
+     "options": [
+      "Five",
+      "Twenty",
+      "Fifteen",
+      "Ten"
+     ],
+     "answer": 3,
+     "cue": "no more than ten students",
+     "explain": {
+      "correct": "Mỗi lớp nhỏ có tối đa mười học viên theo quảng cáo.",
+      "distractors": [
+       "Năm học viên ít hơn con số tối đa được nêu trong bài.",
+       "Hai mươi học viên vượt quá giới hạn của lớp học nhỏ này.",
+       "Mười lăm học viên cũng nhiều hơn mức tối đa mười người."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What is free for all new students?",
+     "options": [
+      "The first lesson",
+      "A workbook",
+      "Audio lessons",
+      "The full course"
+     ],
+     "answer": 0,
+     "cue": "The first lesson is free for all new students",
+     "explain": {
+      "correct": "Buổi học đầu tiên miễn phí cho mọi học viên mới đăng ký.",
+      "distractors": [
+       "Sách bài tập chỉ miễn phí khi đăng ký trước thứ Sáu.",
+       "Bài nghe cũng chỉ tặng khi đăng ký trước thứ Sáu.",
+       "Toàn bộ khóa học không hề được nói là miễn phí."
+      ]
+     }
+    },
+    {
+     "type": "purpose",
+     "q": "What is the purpose of the advertisement?",
+     "options": [
+      "To hire new English teachers",
+      "To attract students to evening classes",
+      "To sell phones to learners",
+      "To announce a new office opening"
+     ],
+     "answer": 1,
+     "cue": "offers evening classes for busy adults",
+     "explain": {
+      "correct": "Quảng cáo nhằm thu hút học viên tới các lớp buổi tối.",
+      "distractors": [
+       "Bài không tuyển giáo viên tiếng Anh mới cho trường học.",
+       "Điện thoại chỉ được nhắc là nơi nghe bài học âm thanh.",
+       "Văn phòng được nhắc để đăng ký, không phải khai trương mới."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-003",
+   "level": "B1",
+   "kind": "notice",
+   "title": "Office Parking Rules Update",
+   "text": "Notice to All Staff\n\nFrom next Monday, staff cars must be parked only in the blue spaces behind the main building. The spaces near the front door will be kept for visitors and delivery drivers. Please display your parking card clearly inside your car window at all times.\n\nWorkers who arrive after nine may use the public car park across the street. The company will pay half of the daily cost for these workers. Bicycles should be locked in the covered area beside the side entrance, not near the stairs.\n\nIf you lose your parking card, please contact the front desk for a replacement. Thank you for helping us keep the entrance safe and clear for everyone.",
+   "questions": [
+    {
+     "type": "main-idea",
+     "q": "What is the notice mainly about?",
+     "options": [
+      "Paying for public parking",
+      "Locking bicycles near stairs",
+      "New rules for staff parking",
+      "Replacing lost parking cards"
+     ],
+     "answer": 2,
+     "cue": "staff cars must be parked only in the blue spaces",
+     "explain": {
+      "correct": "Thông báo chủ yếu nói về quy định đỗ xe mới cho nhân viên.",
+      "distractors": [
+       "Trả tiền bãi xe công cộng chỉ là một chi tiết nhỏ.",
+       "Xe đạp phải khóa cạnh lối bên, không phải gần cầu thang.",
+       "Thay thẻ bị mất chỉ là thông tin phụ ở cuối bài."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "Where should visitors park their cars?",
+     "options": [
+      "In the blue spaces",
+      "Across the street",
+      "Beside the side entrance",
+      "Near the front door"
+     ],
+     "answer": 3,
+     "cue": "The spaces near the front door will be kept for visitors",
+     "explain": {
+      "correct": "Chỗ gần cửa chính được dành riêng cho khách và tài xế giao hàng.",
+      "distractors": [
+       "Chỗ màu xanh phía sau tòa nhà dành cho xe nhân viên.",
+       "Bãi xe bên kia đường dành cho nhân viên đến muộn.",
+       "Khu cạnh lối bên là nơi khóa xe đạp của nhân viên."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What will the company pay for some workers?",
+     "options": [
+      "Half of the daily parking cost",
+      "The full price of a bicycle",
+      "A new parking card every month",
+      "Bus tickets across the street"
+     ],
+     "answer": 0,
+     "cue": "The company will pay half of the daily cost",
+     "explain": {
+      "correct": "Công ty trả một nửa chi phí đỗ xe hằng ngày cho nhân viên đến muộn.",
+      "distractors": [
+       "Bài không nói công ty mua xe đạp cho nhân viên nào.",
+       "Thẻ đỗ xe mới chỉ cấp khi bị mất thẻ cũ.",
+       "Vé xe buýt không được nhắc tới trong thông báo này."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-004",
+   "level": "B1",
+   "kind": "memo",
+   "title": "New Staff Kitchen Rules",
+   "text": "To: All Employees\nFrom: Office Manager\nSubject: Kitchen Rules\n\nPlease help us keep the staff kitchen clean and pleasant for everyone. Wash your cups and plates after use, and do not leave food in the sink. The refrigerator will be cleaned every Friday afternoon, so please remove your food before three o'clock.\n\nOld food left in the refrigerator will be thrown away during the cleaning. Please write your name and the date on every box you store. The microwave should be covered with a lid when you heat strong-smelling food.\n\nIf the coffee machine is not working, please inform the office manager at once. Thank you for respecting these simple rules and your coworkers every day.",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "Why was this memo written?",
+     "options": [
+      "To buy a new coffee machine",
+      "To remind staff about kitchen rules",
+      "To invite staff to lunch",
+      "To close the staff kitchen"
+     ],
+     "answer": 1,
+     "cue": "Please help us keep the staff kitchen clean",
+     "explain": {
+      "correct": "Bản ghi nhớ nhắc nhân viên giữ bếp sạch và tuân thủ quy định.",
+      "distractors": [
+       "Máy cà phê chỉ được nhắc khi bị hỏng cần báo quản lý.",
+       "Bài không mời nhân viên ăn trưa cùng nhau lần nào.",
+       "Bếp nhân viên vẫn mở, không hề bị đóng cửa."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "When is the refrigerator cleaned?",
+     "options": [
+      "Every Monday morning",
+      "Every day at three",
+      "Every Friday afternoon",
+      "Once a month"
+     ],
+     "answer": 2,
+     "cue": "The refrigerator will be cleaned every Friday afternoon",
+     "explain": {
+      "correct": "Tủ lạnh được vệ sinh vào mỗi chiều thứ Sáu hằng tuần.",
+      "distractors": [
+       "Sáng thứ Hai không được nhắc tới trong bản ghi nhớ này.",
+       "Ba giờ là hạn lấy đồ ăn ra trước khi vệ sinh.",
+       "Việc vệ sinh diễn ra hằng tuần, không phải mỗi tháng một lần."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which of the following is NOT true?",
+     "options": [
+      "Staff should wash their cups after use.",
+      "Boxes in the refrigerator need names.",
+      "Old food will be thrown away.",
+      "Food can stay in the sink."
+     ],
+     "answer": 3,
+     "cue": "do not leave food in the sink",
+     "explain": {
+      "correct": "Bài cấm để thức ăn trong bồn rửa nên câu này sai.",
+      "distractors": [
+       "Nhân viên phải rửa cốc đĩa sau khi dùng xong.",
+       "Mỗi hộp để trong tủ lạnh cần ghi tên và ngày.",
+       "Đồ ăn cũ để lại sẽ bị vứt đi khi vệ sinh."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-005",
+   "level": "B1",
+   "kind": "text-chain",
+   "title": "Planning the Client Visit",
+   "text": "[7:42 A.M.] James: Good morning, Emma. Are we still meeting the client at ten today?\n[7:45 A.M.] Emma: Yes, but the meeting has moved to their office downtown.\n[7:47 A.M.] James: Should I bring the printed contracts with me?\n[7:50 A.M.] Emma: Please bring two copies and your laptop as well.\n[8:05 A.M.] James: The train is delayed, so I may arrive fifteen minutes late.\n[8:07 A.M.] Emma: No problem. I will start with the introduction and wait for you.\n[8:10 A.M.] James: Thanks. I will call you when I reach the station.\n[8:12 A.M.] Emma: Great. Do not forget the new price list for the client.",
+   "questions": [
+    {
+     "type": "chat-intent",
+     "q": "At 8:05 A.M., why does James send a message?",
+     "options": [
+      "To explain he may be late",
+      "To cancel the client meeting",
+      "To ask for a price list",
+      "To change the meeting place"
+     ],
+     "answer": 0,
+     "cue": "The train is delayed, so I may arrive fifteen minutes late",
+     "explain": {
+      "correct": "James nhắn để giải thích tàu trễ nên anh có thể đến muộn.",
+      "distractors": [
+       "Cuộc họp với khách vẫn diễn ra, không hề bị hủy bỏ.",
+       "Bảng giá do Emma nhắc James mang theo lúc cuối.",
+       "Địa điểm họp do Emma thông báo thay đổi từ trước đó."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "Where will the meeting take place?",
+     "options": [
+      "At James's office",
+      "At the train station",
+      "At the client's downtown office",
+      "At Emma's home"
+     ],
+     "answer": 2,
+     "cue": "the meeting has moved to their office downtown",
+     "explain": {
+      "correct": "Cuộc họp đã chuyển tới văn phòng của khách ở trung tâm.",
+      "distractors": [
+       "Văn phòng của James không phải địa điểm họp được chọn.",
+       "Ga tàu chỉ là nơi James sẽ gọi điện cho Emma.",
+       "Nhà của Emma không được nhắc tới trong đoạn chat."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What does Emma ask James to bring?",
+     "options": [
+      "One contract and coffee",
+      "Two contract copies and his laptop",
+      "Only the new price list",
+      "Printed maps of downtown"
+     ],
+     "answer": 1,
+     "cue": "Please bring two copies and your laptop",
+     "explain": {
+      "correct": "Emma dặn James mang hai bản hợp đồng và máy tính xách tay.",
+      "distractors": [
+       "Bài nói hai bản hợp đồng, cà phê không được nhắc tới.",
+       "Ngoài bảng giá, James còn phải mang hợp đồng và máy tính.",
+       "Bản đồ in khu trung tâm không xuất hiện trong đoạn chat."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-006",
+   "level": "B1",
+   "kind": "article",
+   "title": "Small Shops Go Digital",
+   "text": "Small shops in many towns are finding new ways to reach customers. Instead of waiting for visitors, owners now share product photos online every day. Customers can order bread, flowers, or gifts for pickup later that day. Some owners also offer short videos showing how their products are made. These videos help new customers trust the shop before visiting it.\n\nMaria Lopez owns a bakery near the station and takes orders by message. She says weekend orders have grown because busy parents plan ahead. However, she keeps a paper notebook for older customers who call.\n\nExperts say friendly service is the main reason people return locally. Technology helps, but a warm welcome still makes the biggest difference.",
+   "questions": [
+    {
+     "type": "main-idea",
+     "q": "What is the article mainly about?",
+     "options": [
+      "Why bakeries close on weekends",
+      "How to write a paper notebook",
+      "The history of small town shops",
+      "How small shops reach customers online"
+     ],
+     "answer": 3,
+     "cue": "owners now share product photos online",
+     "explain": {
+      "correct": "Bài viết nói cách các cửa hàng nhỏ tiếp cận khách qua mạng.",
+      "distractors": [
+       "Bài không giải thích vì sao tiệm bánh đóng cửa cuối tuần.",
+       "Sổ giấy chỉ là chi tiết nhỏ về khách lớn tuổi.",
+       "Lịch sử cửa hàng thị trấn nhỏ không được kể trong bài."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "Why have Maria's weekend orders grown?",
+     "options": [
+      "Her bread became cheaper",
+      "Busy parents can plan ahead",
+      "She closed her bakery early",
+      "Older customers stopped calling"
+     ],
+     "answer": 1,
+     "cue": "weekend orders have grown because busy parents plan ahead",
+     "explain": {
+      "correct": "Đơn cuối tuần tăng vì phụ huynh bận rộn có thể đặt trước.",
+      "distractors": [
+       "Giá bánh rẻ hơn không được nhắc tới trong bài viết này.",
+       "Maria không đóng tiệm bánh sớm vào cuối tuần nào cả.",
+       "Khách lớn tuổi vẫn gọi điện đặt hàng như trước đây."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about older customers?",
+     "options": [
+      "Some prefer ordering by phone",
+      "They dislike fresh bread",
+      "They only shop on weekends",
+      "They make videos for shops"
+     ],
+     "answer": 0,
+     "cue": "a paper notebook for older customers who call",
+     "explain": {
+      "correct": "Một số khách lớn tuổi thích gọi điện nên Maria ghi sổ giấy.",
+      "distractors": [
+       "Bài không nói khách lớn tuổi không thích bánh tươi ngon.",
+       "Khách lớn tuổi không chỉ mua sắm vào dịp cuối tuần.",
+       "Video do chủ cửa hàng làm, không phải khách lớn tuổi."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-007",
+   "level": "B1",
+   "kind": "letter",
+   "title": "Thank You for Your Hospitality",
+   "text": "Dear Mr. Carter,\n\nThank you for welcoming our team to your factory last week. We enjoyed seeing how your workers make furniture from recycled wood. The visit gave us many useful ideas for our own design project.\n\nWe were especially impressed by your training program for young workers. Your manager explained each step clearly and answered all our questions patiently. We hope to use some of these ideas in our workshop next spring.\n\nPlease thank your staff for the delicious lunch and the helpful tour. We would be happy to welcome you to our office soon. I will send you our report and some photos later this week.\n\nWith best wishes,\nEmma Wilson",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "Why did Emma write this letter?",
+     "options": [
+      "To complain about a factory tour",
+      "To ask for a job",
+      "To thank Mr. Carter for a visit",
+      "To order recycled furniture"
+     ],
+     "answer": 2,
+     "cue": "Thank you for welcoming our team to your factory",
+     "explain": {
+      "correct": "Emma viết thư cảm ơn ông Carter đã đón tiếp đoàn tham quan.",
+      "distractors": [
+       "Emma khen chuyến tham quan, không hề phàn nàn điều gì cả.",
+       "Emma không xin việc trong lá thư cảm ơn này.",
+       "Emma không đặt mua đồ nội thất tái chế nào cả."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What impressed Emma especially during the visit?",
+     "options": [
+      "The training program for young workers",
+      "The price of the furniture",
+      "The size of the factory",
+      "The office near the station"
+     ],
+     "answer": 0,
+     "cue": "especially impressed by your training program for young workers",
+     "explain": {
+      "correct": "Emma đặc biệt ấn tượng với chương trình đào tạo công nhân trẻ.",
+      "distractors": [
+       "Giá đồ nội thất không được nhắc tới trong lá thư này.",
+       "Kích thước nhà máy không phải điều Emma khen ngợi nhất.",
+       "Văn phòng gần ga không xuất hiện trong nội dung thư."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What will Emma send later this week?",
+     "options": [
+      "A lunch invitation",
+      "New design tools",
+      "A training program",
+      "A report and some photos"
+     ],
+     "answer": 3,
+     "cue": "I will send you our report and some photos",
+     "explain": {
+      "correct": "Emma sẽ gửi báo cáo và một số ảnh vào cuối tuần này.",
+      "distractors": [
+       "Lời mời ăn trưa không được Emma nhắc sẽ gửi đi.",
+       "Dụng cụ thiết kế mới không nằm trong kế hoạch gửi.",
+       "Chương trình đào tạo là của nhà máy ông Carter."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-008",
+   "level": "B1",
+   "kind": "announcement",
+   "title": "Community Garden Volunteer Day",
+   "text": "Announcement\n\nOur community garden will hold a volunteer day on Saturday morning. Volunteers will plant vegetables, repair the wooden fence, and clean the paths between the beds. Tools and gloves will be provided, so please wear comfortable shoes. Please also bring a bottle of water for the morning. New gardeners are very welcome, and experienced members will guide each group.\n\nWe will meet at the garden gate at nine o'clock. Children are welcome if they come with an adult. After work, everyone can share lunch under the large tree.\n\nIf it rains heavily, the event will move to the following Saturday. Please sign up at the community center before Thursday.",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the purpose of the announcement?",
+     "options": [
+      "To sell vegetables from the garden",
+      "To invite volunteers to help in the garden",
+      "To close the community center",
+      "To hire workers for Saturday"
+     ],
+     "answer": 1,
+     "cue": "Our community garden will hold a volunteer day",
+     "explain": {
+      "correct": "Thông báo mời tình nguyện viên tới giúp việc trong vườn cộng đồng.",
+      "distractors": [
+       "Rau trong vườn không được rao bán trong thông báo này.",
+       "Trung tâm cộng đồng là nơi đăng ký, không bị đóng cửa.",
+       "Bài kêu gọi tình nguyện viên, không tuyển nhân viên trả lương."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What should volunteers bring with them?",
+     "options": [
+      "Tools and gloves",
+      "Seeds and wooden fences",
+      "Lunch for everyone",
+      "A bottle of water"
+     ],
+     "answer": 3,
+     "cue": "Please also bring a bottle of water",
+     "explain": {
+      "correct": "Tình nguyện viên được dặn mang theo một chai nước uống.",
+      "distractors": [
+       "Dụng cụ và găng tay sẽ được ban tổ chức chuẩn bị sẵn.",
+       "Hạt giống và hàng rào gỗ không phải đồ mang theo.",
+       "Bữa trưa sẽ được chia sẻ sau khi làm việc xong."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What will happen if it rains heavily?",
+     "options": [
+      "The lunch will be cancelled",
+      "Children cannot come",
+      "The event will move to next Saturday",
+      "Volunteers will work indoors"
+     ],
+     "answer": 2,
+     "cue": "the event will move to the following Saturday",
+     "explain": {
+      "correct": "Nếu mưa lớn, sự kiện sẽ chuyển sang thứ Bảy tuần sau.",
+      "distractors": [
+       "Bữa trưa không bị hủy theo thông báo của ban tổ chức.",
+       "Trẻ em vẫn được đến nếu đi cùng người lớn.",
+       "Bài không nói tình nguyện viên sẽ làm việc trong nhà."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-009",
+   "level": "B1",
+   "kind": "email",
+   "title": "Hotel Booking Confirmation Details",
+   "text": "Dear Mr. Miller,\n\nThank you for booking a room at the Harbor View Hotel. Your double room will be ready from two o'clock on Friday afternoon. Breakfast is included in the price and is served in the restaurant from seven to ten.\n\nThe hotel has a small gym and a swimming pool on the ground floor. Guests can use both facilities free of charge during their stay. If you arrive by car, parking is available behind the hotel for a small daily fee. Our front desk is open day and night for your convenience.\n\nPlease contact us if you need an early check-in or an extra bed. We look forward to welcoming you this weekend.\n\nKind regards,\nReception Team",
+   "questions": [
+    {
+     "type": "detail",
+     "q": "When will the room be ready?",
+     "options": [
+      "From two o'clock on Friday",
+      "From seven o'clock on Friday",
+      "At ten o'clock on Saturday",
+      "After breakfast on Sunday"
+     ],
+     "answer": 0,
+     "cue": "Your double room will be ready from two o'clock",
+     "explain": {
+      "correct": "Phòng đôi sẵn sàng từ hai giờ chiều ngày thứ Sáu.",
+      "distractors": [
+       "Bảy giờ là giờ bắt đầu phục vụ bữa sáng tại nhà hàng.",
+       "Mười giờ thứ Bảy không phải giờ nhận phòng được nêu.",
+       "Sau bữa sáng chủ nhật không được nhắc trong email này."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "Which facilities can guests use for free?",
+     "options": [
+      "The restaurant and parking",
+      "The gym and swimming pool",
+      "The front desk and restaurant",
+      "The extra bed and parking"
+     ],
+     "answer": 1,
+     "cue": "Guests can use both facilities free of charge",
+     "explain": {
+      "correct": "Khách được dùng miễn phí phòng gym và hồ bơi của khách sạn.",
+      "distractors": [
+       "Bãi đỗ xe phải trả một khoản phí nhỏ mỗi ngày.",
+       "Quầy lễ tân và nhà hàng không phải tiện ích miễn phí này.",
+       "Giường phụ cần liên hệ trước, bãi xe thì mất phí."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about parking at the hotel?",
+     "options": [
+      "It is free for all guests",
+      "It is only for staff",
+      "Guests must pay a small fee",
+      "It is in front of the hotel"
+     ],
+     "answer": 2,
+     "cue": "parking is available behind the hotel for a small daily fee",
+     "explain": {
+      "correct": "Bãi xe phía sau khách sạn thu một khoản phí nhỏ mỗi ngày.",
+      "distractors": [
+       "Đỗ xe không miễn phí cho mọi khách lưu trú tại đây.",
+       "Bãi xe dành cho khách đi ô tô, không chỉ nhân viên.",
+       "Bãi xe nằm phía sau khách sạn, không phải phía trước."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-010",
+   "level": "B1",
+   "kind": "advertisement",
+   "title": "Fresh Meals Delivered Daily",
+   "text": "Fresh Box Kitchen\n\nTired of cooking after a long day at work? Fresh Box Kitchen delivers healthy, ready-made meals to your home or office. Choose from twelve different dishes each week, including vegetarian and low-salt options. Families can save money with our weekly plan for four people.\n\nOur cooks prepare every meal on the same morning it is delivered. We use vegetables from local farms and never add artificial colors. Order before noon and your dinner will arrive between five and seven in the evening.\n\nNew customers receive a free dessert with their first order this month. Visit our shop on River Road or call us to see this week's menu.",
+   "questions": [
+    {
+     "type": "detail",
+     "q": "When must customers order for same-day dinner?",
+     "options": [
+      "Before noon",
+      "Before seven in the morning",
+      "After five in the evening",
+      "One week in advance"
+     ],
+     "answer": 0,
+     "cue": "Order before noon and your dinner will arrive",
+     "explain": {
+      "correct": "Khách phải đặt trước buổi trưa để bữa tối giao cùng ngày.",
+      "distractors": [
+       "Bảy giờ sáng không phải hạn đặt hàng được nêu ra.",
+       "Năm giờ tối là lúc bắt đầu giao bữa ăn tối.",
+       "Đặt trước một tuần không phải yêu cầu của cửa hàng."
+      ]
+     }
+    },
+    {
+     "type": "purpose",
+     "q": "What is the purpose of the advertisement?",
+     "options": [
+      "To hire cooks for a kitchen",
+      "To promote a meal delivery service",
+      "To teach families to cook",
+      "To sell vegetables to farms"
+     ],
+     "answer": 1,
+     "cue": "delivers healthy, ready-made meals to your home",
+     "explain": {
+      "correct": "Quảng cáo giới thiệu dịch vụ giao bữa ăn sẵn tận nhà.",
+      "distractors": [
+       "Bài không tuyển đầu bếp cho bếp ăn nào trong tháng này.",
+       "Bài không dạy các gia đình cách nấu ăn tại nhà.",
+       "Rau được mua từ nông trại địa phương, không bán cho họ."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What do new customers receive this month?",
+     "options": [
+      "A free weekly plan",
+      "Twelve free dishes",
+      "A cooking lesson",
+      "A free dessert"
+     ],
+     "answer": 3,
+     "cue": "New customers receive a free dessert with their first order",
+     "explain": {
+      "correct": "Khách mới được tặng món tráng miệng với đơn hàng đầu tiên tháng này.",
+      "distractors": [
+       "Gói tuần giúp tiết kiệm tiền chứ không hề miễn phí.",
+       "Mười hai món là thực đơn lựa chọn, không phải quà tặng.",
+       "Buổi học nấu ăn không được nhắc tới trong quảng cáo."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

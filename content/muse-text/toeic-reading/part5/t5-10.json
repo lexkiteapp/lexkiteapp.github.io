@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-271",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "The treaty aims to reduce the ------- of coastal cities to flooding and erosion.",
+   "options": [
+    "vulnerable",
+    "vulnerably",
+    "vulnerability",
+    "vulnerate"
+   ],
+   "answer": 2,
+   "cue": "reduce the",
+   "explain": {
+    "correct": "Sau “the” và trước “of” cần danh từ “vulnerability” (tính dễ bị tổn thương).",
+    "distractors": [
+     "“vulnerable” là tính từ, không làm tân ngữ sau “the” ở đây.",
+     "“vulnerably” là trạng từ, sai từ loại trong cụm danh từ.",
+     "“vulnerate” là động từ hiếm, không đứng sau mạo từ “the”."
+    ]
+   }
+  },
+  {
+   "id": "T5-272",
+   "level": "C1",
+   "skill": "verb-form",
+   "q": "The cargo ship appears ------- in the strait during the storm last night.",
+   "options": [
+    "to damage",
+    "to damaging",
+    "to be damage",
+    "to have been damaged"
+   ],
+   "answer": 3,
+   "cue": "during the storm last night",
+   "explain": {
+    "correct": "“appears to have been damaged” là nguyên mẫu hoàn thành bị động cho sự việc đã qua.",
+    "distractors": [
+     "“to damage” là chủ động, trái ý tàu bị hư hại trong bão.",
+     "“to damaging” sai cấu trúc nguyên mẫu sau “appears”.",
+     "“to be damage” sai vì sau “be” cần phân từ “damaged”, không phải danh từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-273",
+   "level": "C1",
+   "skill": "preposition",
+   "q": "The port authority is responsible ------- inspecting containers that arrive from overseas.",
+   "options": [
+    "for",
+    "of",
+    "to",
+    "with"
+   ],
+   "answer": 0,
+   "cue": "is responsible",
+   "explain": {
+    "correct": "Cụm “be responsible for” nghĩa là chịu trách nhiệm về việc gì.",
+    "distractors": [
+     "“responsible of” không phải cụm giới từ chuẩn trong tiếng Anh.",
+     "“responsible to” chỉ đối tượng báo cáo, không hợp việc kiểm tra container.",
+     "“responsible with” sai giới từ đi kèm tính từ “responsible”."
+    ]
+   }
+  },
+  {
+   "id": "T5-274",
+   "level": "C1",
+   "skill": "conjunction",
+   "q": "The airline will not resume the route ------- demand recovers and fuel prices stabilize.",
+   "options": [
+    "since",
+    "until",
+    "whenever",
+    "whereas"
+   ],
+   "answer": 1,
+   "cue": "will not resume the route",
+   "explain": {
+    "correct": "“until” chỉ thời điểm điều kiện được đáp ứng thì hãng mới mở lại đường bay.",
+    "distractors": [
+     "“since” chỉ nguyên nhân hoặc mốc quá khứ, làm sai logic chờ đợi.",
+     "“whenever” nghĩa là bất cứ khi nào, trái ý chưa mở lại tuyến bay.",
+     "“whereas” tạo tương phản, không chỉ thời điểm khôi phục đường bay."
+    ]
+   }
+  },
+  {
+   "id": "T5-275",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "The solar cooperative financed the project -------, without relying on outside investors.",
+   "options": [
+    "it",
+    "its",
+    "itself",
+    "themselves"
+   ],
+   "answer": 2,
+   "cue": "without relying on outside investors",
+   "explain": {
+    "correct": "Chủ ngữ số ít “cooperative” tự tài trợ nên dùng đại từ phản thân “itself”.",
+    "distractors": [
+     "“it” là tân ngữ thường, không nhấn mạnh việc tự tài trợ như phản thân.",
+     "“its” là tính từ sở hữu, cần danh từ theo sau nên sai vị trí.",
+     "“themselves” là số nhiều, không hợp chủ ngữ số ít “cooperative”."
+    ]
+   }
+  },
+  {
+   "id": "T5-276",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "New regulations require factories to ------- harmful emissions, releasing far less pollution into nearby rivers.",
+   "options": [
+    "expand",
+    "ignore",
+    "conceal",
+    "curb"
+   ],
+   "answer": 3,
+   "cue": "releasing far less pollution",
+   "explain": {
+    "correct": "“curb” nghĩa là kiềm chế, giảm bớt, khớp việc thải ít ô nhiễm hơn.",
+    "distractors": [
+     "“expand” nghĩa là mở rộng, trái với việc giảm lượng thải.",
+     "“ignore” nghĩa là phớt lờ, không dẫn tới thải ít ô nhiễm hơn.",
+     "“conceal” nghĩa là che giấu, không làm giảm lượng phát thải thực tế."
+    ]
+   }
+  },
+  {
+   "id": "T5-277",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "Cargo ships take ------- of favorable winds to reduce fuel consumption on long voyages.",
+   "options": [
+    "advantage",
+    "benefit",
+    "profit",
+    "use"
+   ],
+   "answer": 0,
+   "cue": "take",
+   "explain": {
+    "correct": "Cụm cố định “take advantage of” nghĩa là tận dụng điều kiện thuận lợi.",
+    "distractors": [
+     "“take benefit of” không phải cụm cố định chuẩn trong tiếng Anh.",
+     "“take profit of” sai kết hợp từ; phải dùng “take advantage of”.",
+     "“take use of” không đúng; cụm chuẩn là “take advantage of” hoặc “make use of”."
+    ]
+   }
+  },
+  {
+   "id": "T5-278",
+   "level": "C1",
+   "skill": "comparison",
+   "q": "Electric buses are ------- to operate than diesel buses over their lifetime, despite higher purchase prices.",
+   "options": [
+    "cheap",
+    "cheaper",
+    "cheapest",
+    "cheaply"
+   ],
+   "answer": 1,
+   "cue": "than diesel buses",
+   "explain": {
+    "correct": "Trước “than” cần so sánh hơn “cheaper” để đối chiếu chi phí vận hành.",
+    "distractors": [
+     "“cheap” là dạng gốc, không đi với “than” khi so sánh.",
+     "“cheapest” là so sánh nhất, không dùng với “than” ở đây.",
+     "“cheaply” là trạng từ, không bổ nghĩa đúng sau “are”."
+    ]
+   }
+  },
+  {
+   "id": "T5-279",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The canal, ------- construction took a decade, now links two major trading ports.",
+   "options": [
+    "which",
+    "that",
+    "whose",
+    "whom"
+   ],
+   "answer": 2,
+   "cue": "construction took a decade",
+   "explain": {
+    "correct": "Trước danh từ “construction” cần “whose” để chỉ việc xây dựng của kênh đào.",
+    "distractors": [
+     "“which” không chỉ sở hữu trước danh từ “construction” như vậy.",
+     "“that” không dùng làm tính từ sở hữu quan hệ trong cấu trúc này.",
+     "“whom” chỉ người ở dạng tân ngữ, không hợp với “canal”."
+    ]
+   }
+  },
+  {
+   "id": "T5-280",
+   "level": "C1",
+   "skill": "quantifier",
+   "q": "------- of the electricity generated by the dam is exported to neighboring countries.",
+   "options": [
+    "Many",
+    "Few",
+    "Several",
+    "Much"
+   ],
+   "answer": 3,
+   "cue": "of the electricity",
+   "explain": {
+    "correct": "“electricity” không đếm được nên dùng “Much of” để chỉ phần lớn lượng điện.",
+    "distractors": [
+     "“Many” dùng với danh từ đếm được số nhiều, không hợp “electricity”.",
+     "“Few” dùng với danh từ đếm được, sai với “electricity”.",
+     "“Several” cần danh từ đếm được số nhiều, không đi với “electricity”."
+    ]
+   }
+  },
+  {
+   "id": "T5-281",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "The ------- of renewable energy sources has transformed rural electrification programs.",
+   "options": [
+    "availability",
+    "available",
+    "availably",
+    "avail"
+   ],
+   "answer": 0,
+   "cue": "The",
+   "explain": {
+    "correct": "Sau “The” và trước “of” cần danh từ “availability” (sự sẵn có).",
+    "distractors": [
+     "“available” là tính từ, không làm chủ ngữ sau “The” ở đây.",
+     "“availably” là trạng từ hiếm, sai từ loại trong cụm danh từ.",
+     "“avail” là động từ hoặc danh từ khác nghĩa, không hợp ngữ cảnh nguồn năng lượng."
+    ]
+   }
+  },
+  {
+   "id": "T5-282",
+   "level": "C1",
+   "skill": "verb-form",
+   "q": "Had the crew checked the weather forecast, they ------- the dangerous crossing.",
+   "options": [
+    "will avoid",
+    "would have avoided",
+    "avoid",
+    "avoided"
+   ],
+   "answer": 1,
+   "cue": "Had the crew checked",
+   "explain": {
+    "correct": "Điều kiện loại ba đảo ngữ “Had …” đi với “would have avoided” cho kết quả trái thực tế.",
+    "distractors": [
+     "“will avoid” là tương lai đơn, không hợp điều kiện quá khứ giả định.",
+     "“avoid” là hiện tại đơn, sai thì trong câu điều kiện loại ba.",
+     "“avoided” là quá khứ đơn, thiếu “would have” cho kết quả giả định."
+    ]
+   }
+  },
+  {
+   "id": "T5-283",
+   "level": "C1",
+   "skill": "preposition",
+   "q": "Shipping companies must remain in compliance ------- international maritime safety law.",
+   "options": [
+    "to",
+    "for",
+    "with",
+    "of"
+   ],
+   "answer": 2,
+   "cue": "in compliance",
+   "explain": {
+    "correct": "Cụm “in compliance with” nghĩa là tuân thủ luật hoặc quy định.",
+    "distractors": [
+     "“in compliance to” sai giới từ trong cụm cố định này.",
+     "“in compliance for” không diễn đạt quan hệ tuân thủ luật.",
+     "“in compliance of” không phải cụm chuẩn trong tiếng Anh."
+    ]
+   }
+  },
+  {
+   "id": "T5-284",
+   "level": "C1",
+   "skill": "conjunction",
+   "q": "------- solar panels have become cheaper, many households still cannot afford installation.",
+   "options": [
+    "Because",
+    "Unless",
+    "So that",
+    "Although"
+   ],
+   "answer": 3,
+   "cue": "still cannot afford installation",
+   "explain": {
+    "correct": "“Although” tạo nhượng bộ: pin mặt trời rẻ hơn nhưng nhiều hộ vẫn không đủ khả năng lắp.",
+    "distractors": [
+     "“Because” chỉ nguyên nhân, làm logic thành rẻ hơn nên không đủ tiền.",
+     "“Unless” nghĩa là trừ khi, không nối ý nhượng bộ này.",
+     "“So that” chỉ mục đích, không hợp vị trí đầu câu tương phản."
+    ]
+   }
+  },
+  {
+   "id": "T5-285",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "The two rail operators agreed to share track access with ------- during emergencies.",
+   "options": [
+    "each other",
+    "themselves",
+    "they",
+    "theirs"
+   ],
+   "answer": 0,
+   "cue": "The two rail operators",
+   "explain": {
+    "correct": "Hai bên chia sẻ lẫn nhau nên dùng đại từ tương hỗ “each other”.",
+    "distractors": [
+     "“themselves” nghĩa là tự chia sẻ với chính mình, trái ý hai bên cùng dùng.",
+     "\"they\" là đại từ chủ ngữ, không đứng sau giới từ \"with\" trong câu này.",
+     "“theirs” là đại từ sở hữu, không làm tân ngữ sau “with” ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-286",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "The new tariff is intended to ------- imports of carbon-intensive steel as part of a plan to cut emissions.",
+   "options": [
+    "encourage",
+    "discourage",
+    "facilitate",
+    "subsidize"
+   ],
+   "answer": 1,
+   "cue": "plan to cut emissions",
+   "explain": {
+    "correct": "“discourage” nghĩa là ngăn cản, làm giảm nhập khẩu thép gây nhiều khí thải.",
+    "distractors": [
+     "“encourage” nghĩa là khuyến khích, trái mục tiêu cắt giảm khí thải.",
+     "“facilitate” nghĩa là tạo thuận lợi, ngược với ý hạn chế nhập khẩu.",
+     "“subsidize” nghĩa là trợ cấp, sẽ thúc đẩy chứ không giảm nhập khẩu."
+    ]
+   }
+  },
+  {
+   "id": "T5-287",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "The ferry increased speed to make ------- for time lost during the storm.",
+   "options": [
+    "out",
+    "over",
+    "up",
+    "through"
+   ],
+   "answer": 2,
+   "cue": "make",
+   "explain": {
+    "correct": "Cụm “make up for” nghĩa là bù đắp thời gian đã mất.",
+    "distractors": [
+     "“make out for” không diễn đạt nghĩa bù đắp thời gian.",
+     "“make over for” sai giới từ và nghĩa trong cụm cố định.",
+     "“make through for” không phải cụm chuẩn chỉ sự bù đắp."
+    ]
+   }
+  },
+  {
+   "id": "T5-288",
+   "level": "C1",
+   "skill": "comparison",
+   "q": "The larger the vessel, ------- the turning circle it requires in a crowded harbor.",
+   "options": [
+    "wider",
+    "widest",
+    "the widest",
+    "the wider"
+   ],
+   "answer": 3,
+   "cue": "The larger the vessel",
+   "explain": {
+    "correct": "Cấu trúc “the larger …, the wider …” diễn đạt hai mức độ tăng song song.",
+    "distractors": [
+     "Thiếu “the” trước “wider” nên phá vỡ cấu trúc so sánh tương liên.",
+     "“widest” là so sánh nhất và thiếu “the”, sai cấu trúc song song.",
+     "“the widest” là so sánh nhất, không dùng trong cặp “the larger”."
+    ]
+   }
+  },
+  {
+   "id": "T5-289",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The ministry published guidelines ------- airlines must follow when reporting emissions.",
+   "options": [
+    "that",
+    "what",
+    "where",
+    "whose"
+   ],
+   "answer": 0,
+   "cue": "guidelines",
+   "explain": {
+    "correct": "“that” làm tân ngữ quan hệ thay cho “guidelines” trong mệnh đề “airlines must follow”.",
+    "distractors": [
+     "“what” không dùng làm đại từ quan hệ sau danh từ “guidelines”.",
+     "“where” chỉ nơi chốn, không làm tân ngữ của “follow”.",
+     "“whose” chỉ sở hữu và cần danh từ theo sau, không hợp cấu trúc."
+    ]
+   }
+  },
+  {
+   "id": "T5-290",
+   "level": "C1",
+   "skill": "quantifier",
+   "q": "The region has ------- natural gas reserves left, so it now imports most of its fuel.",
+   "options": [
+    "little",
+    "few",
+    "much",
+    "every"
+   ],
+   "answer": 1,
+   "cue": "natural gas reserves left",
+   "explain": {
+    "correct": "“reserves” đếm được và ngữ cảnh phải nhập khẩu cho thấy còn ít trữ lượng: “few”.",
+    "distractors": [
+     "“little” dùng với danh từ không đếm được, không hợp “reserves”.",
+     "“much” dùng với danh từ không đếm được, sai với “reserves”.",
+     "“every” cần danh từ số ít, không đi với “reserves” số nhiều."
+    ]
+   }
+  },
+  {
+   "id": "T5-291",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "Strict enforcement is essential for the ------- of international shipping lanes.",
+   "options": [
+    "safe",
+    "safely",
+    "safety",
+    "safest"
+   ],
+   "answer": 2,
+   "cue": "essential for the",
+   "explain": {
+    "correct": "Sau “the” và trước “of” cần danh từ “safety” (sự an toàn).",
+    "distractors": [
+     "“safe” là tính từ, không làm tân ngữ sau “the” ở đây.",
+     "“safely” là trạng từ, sai từ loại trong cụm danh từ.",
+     "“safest” là tính từ so sánh nhất, không đứng trước “of” như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-292",
+   "level": "C1",
+   "skill": "verb-form",
+   "q": "Never before ------- the port handled so many containers in a single month.",
+   "options": [
+    "have",
+    "did",
+    "is",
+    "has"
+   ],
+   "answer": 3,
+   "cue": "Never before",
+   "explain": {
+    "correct": "Sau “Never before” đảo ngữ, chủ ngữ số ít “the port” đi với “has handled”.",
+    "distractors": [
+     "“have” dùng cho chủ ngữ số nhiều, không hợp “the port”.",
+     "“did” cần động từ gốc “handle”, không đi với “handled”.",
+     "“is” cần dạng V-ing hoặc phân từ bị động, không hợp nghĩa chủ động."
+    ]
+   }
+  },
+  {
+   "id": "T5-293",
+   "level": "C1",
+   "skill": "preposition",
+   "q": "The wind farm is located ------- the coast, twenty kilometers out to sea from the nearest harbor.",
+   "options": [
+    "off",
+    "from",
+    "at",
+    "along"
+   ],
+   "answer": 0,
+   "cue": "twenty kilometers out to sea",
+   "explain": {
+    "correct": "“off the coast” nghĩa là ngoài khơi, khớp vị trí cách bờ hai mươi kilômét trên biển.",
+    "distractors": [
+     "“located from the coast” sai cấu trúc chỉ vị trí ngoài khơi.",
+     "“at the coast” chỉ ngay bờ biển, trái với “out to sea”.",
+     "“along the coast” chỉ dọc bờ biển, không phải ngoài khơi xa bờ."
+    ]
+   }
+  },
+  {
+   "id": "T5-294",
+   "level": "C1",
+   "skill": "conjunction",
+   "q": "The airline has not decided ------- to cancel the route or reduce its frequency.",
+   "options": [
+    "if",
+    "whether",
+    "unless",
+    "although"
+   ],
+   "answer": 1,
+   "cue": "or reduce its frequency",
+   "explain": {
+    "correct": "Cấu trúc “decide whether to … or …” diễn đạt lựa chọn giữa hai phương án.",
+    "distractors": [
+     "“decide if to” sai vì “if” không đi với nguyên mẫu lựa chọn như vậy.",
+     "“unless” nghĩa là trừ khi, không giới thiệu lựa chọn hai phương án.",
+     "“although” tạo nhượng bộ, không hợp cấu trúc lựa chọn với “or”."
+    ]
+   }
+  },
+  {
+   "id": "T5-295",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "Between you and -------, the emissions data from the refinery look unreliable.",
+   "options": [
+    "I",
+    "myself",
+    "me",
+    "mine"
+   ],
+   "answer": 2,
+   "cue": "Between you and",
+   "explain": {
+    "correct": "Sau giới từ “between”, tân ngữ phối hợp cần đại từ tân ngữ “me”.",
+    "distractors": [
+     "“I” là đại từ chủ ngữ, không đứng sau giới từ “between”.",
+     "“myself” là đại từ phản thân, không dùng khi không có chủ ngữ tương ứng.",
+     "“mine” là đại từ sở hữu, không chỉ người trong cụm “between you and …”."
+    ]
+   }
+  },
+  {
+   "id": "T5-296",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "The drought made water ------- in farming regions, forcing strict rationing of irrigation supplies.",
+   "options": [
+    "abundant",
+    "plentiful",
+    "excessive",
+    "scarce"
+   ],
+   "answer": 3,
+   "cue": "forcing strict rationing",
+   "explain": {
+    "correct": "“scarce” nghĩa là khan hiếm, khớp hạn hán và việc phân phối nước nghiêm ngặt.",
+    "distractors": [
+     "“abundant” nghĩa là dồi dào, trái với nhu cầu rationing nghiêm ngặt.",
+     "“plentiful” nghĩa là phong phú, ngược tình trạng hạn hán gây thiếu nước.",
+     "“excessive” nghĩa là quá nhiều, không giải thích việc phải rationing."
+    ]
+   }
+  },
+  {
+   "id": "T5-297",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "The country aims to become less ------- on imported fossil fuels within a decade.",
+   "options": [
+    "dependent",
+    "reliance",
+    "depend",
+    "dependence"
+   ],
+   "answer": 0,
+   "cue": "less",
+   "explain": {
+    "correct": "Tính từ “dependent” đi với “on” trong cụm “dependent on” nghĩa là phụ thuộc vào.",
+    "distractors": [
+     "“reliance” là danh từ, không đứng sau “less” trong cấu trúc “become less … on”.",
+     "“depend” là động từ, sai từ loại sau “less” ở đây.",
+     "“dependence” là danh từ, không bổ nghĩa đúng trong cụm tính từ này."
+    ]
+   }
+  },
+  {
+   "id": "T5-298",
+   "level": "C1",
+   "skill": "comparison",
+   "q": "This is by far ------- route between the two ports, saving nearly a day at sea.",
+   "options": [
+    "shorter",
+    "the shortest",
+    "shortest",
+    "most short"
+   ],
+   "answer": 1,
+   "cue": "by far",
+   "explain": {
+    "correct": "“by far the shortest” là cấu trúc so sánh nhất nhấn mạnh tuyến ngắn nhất.",
+    "distractors": [
+     "“shorter” là so sánh hơn, không đi với “by far” theo cấu trúc này.",
+     "Thiếu “the” trước “shortest” nên cụm danh từ chưa hoàn chỉnh.",
+     "“most short” sai dạng so sánh nhất của tính từ ngắn “short”."
+    ]
+   }
+  },
+  {
+   "id": "T5-299",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The decade ------- container shipping expanded fastest also saw major port automation.",
+   "options": [
+    "where",
+    "whose",
+    "when",
+    "whom"
+   ],
+   "answer": 2,
+   "cue": "The decade",
+   "explain": {
+    "correct": "“when” là trạng từ quan hệ chỉ thời gian, thay cho “in the decade”.",
+    "distractors": [
+     "“where” chỉ nơi chốn, không hợp với “decade” chỉ thời gian.",
+     "“whose” chỉ sở hữu và cần danh từ theo sau, không hợp cấu trúc.",
+     "“whom” chỉ người ở dạng tân ngữ, không thay cho mốc thời gian."
+    ]
+   }
+  },
+  {
+   "id": "T5-300",
+   "level": "C1",
+   "skill": "quantifier",
+   "q": "Hardly ------- of the oil spilled could be recovered before it reached the shore.",
+   "options": [
+    "some",
+    "many",
+    "much",
+    "any"
+   ],
+   "answer": 3,
+   "cue": "Hardly",
+   "explain": {
+    "correct": "Cấu trúc “hardly any of” nghĩa là hầu như không có chút dầu nào được thu hồi.",
+    "distractors": [
+     "“hardly some of” không phải cấu trúc chuẩn với nghĩa phủ định gần như hoàn toàn.",
+     "“many” dùng với danh từ đếm được, không hợp “oil” không đếm được.",
+     "“hardly much of” không phải cụm lượng từ chuẩn trong ngữ cảnh này."
+    ]
+   }
+  }
+ ]
+}

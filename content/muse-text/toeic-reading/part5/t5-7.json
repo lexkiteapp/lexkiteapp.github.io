@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-181",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The support team gave a ------- response to every customer complaint received yesterday.",
+   "options": [
+    "promptly",
+    "prompt",
+    "promptness",
+    "prompts"
+   ],
+   "answer": 1,
+   "cue": "gave a",
+   "explain": {
+    "correct": "Đáp án 'prompt' đúng vì trước danh từ response cần tính từ bổ nghĩa.",
+    "distractors": [
+     "'promptly' sai vì là trạng từ, không bổ nghĩa trực tiếp cho danh từ response.",
+     "'promptness' sai vì là danh từ, không đứng trước danh từ response như tính từ.",
+     "'prompts' sai vì là động từ chia ngôi thứ ba, sai vị trí trước response."
+    ]
+   }
+  },
+  {
+   "id": "T5-182",
+   "level": "B2",
+   "skill": "verb-form",
+   "q": "Technicians ------- the server twice before they finally identified the faulty cable.",
+   "options": [
+    "restart",
+    "restarts",
+    "restarting",
+    "had restarted"
+   ],
+   "answer": 3,
+   "cue": "before they finally identified",
+   "explain": {
+    "correct": "Đáp án 'had restarted' đúng vì việc khởi động lại xảy ra trước hành động quá khứ identified.",
+    "distractors": [
+     "'restart' sai vì là hiện tại đơn, không hợp chuỗi sự việc đã qua.",
+     "'restarts' sai vì là hiện tại ngôi thứ ba số ít, sai thì và chủ ngữ số nhiều.",
+     "'restarting' sai vì là dạng V-ing đứng một mình, không tạo vị ngữ hoàn chỉnh."
+    ]
+   }
+  },
+  {
+   "id": "T5-183",
+   "level": "B2",
+   "skill": "preposition",
+   "q": "Customers can download the updated manual ------- our support page at any time.",
+   "options": [
+    "from",
+    "at",
+    "by",
+    "under"
+   ],
+   "answer": 0,
+   "cue": "download the updated manual",
+   "explain": {
+    "correct": "Đáp án 'from' đúng vì tải tài liệu từ một trang dùng giới từ from.",
+    "distractors": [
+     "'at' sai vì chỉ vị trí tại trang, không diễn tả nguồn tải xuống.",
+     "'by' sai vì chỉ phương tiện hoặc hạn chót, không hợp nguồn tài liệu.",
+     "'under' sai vì nghĩa là ở dưới trang, hoàn toàn không hợp ngữ cảnh."
+    ]
+   }
+  },
+  {
+   "id": "T5-184",
+   "level": "B2",
+   "skill": "conjunction",
+   "q": "The printer stopped working, ------- the maintenance team replaced its worn roller immediately.",
+   "options": [
+    "because",
+    "although",
+    "so",
+    "unless"
+   ],
+   "answer": 2,
+   "cue": "stopped working",
+   "explain": {
+    "correct": "Đáp án 'so' đúng vì máy hỏng là nguyên nhân, đội bảo trì thay linh kiện là kết quả.",
+    "distractors": [
+     "'because' sai vì đảo ngược quan hệ nguyên nhân và kết quả trong câu.",
+     "'although' sai vì chỉ sự tương phản, nhưng hai vế không đối lập nhau.",
+     "'unless' sai vì chỉ điều kiện phủ định, không hợp quan hệ hai vế."
+    ]
+   }
+  },
+  {
+   "id": "T5-185",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "Emma asked the technician to show ------- how to reset the office router.",
+   "options": [
+    "she",
+    "her",
+    "hers",
+    "they"
+   ],
+   "answer": 1,
+   "cue": "Emma asked the technician",
+   "explain": {
+    "correct": "Đáp án 'her' đúng vì Emma là tân ngữ của show nên dùng đại từ tân ngữ her.",
+    "distractors": [
+     "'she' sai vì là đại từ chủ ngữ, không làm tân ngữ sau show.",
+     "'hers' sai vì là đại từ sở hữu độc lập, không đứng sau show như vậy.",
+     "'they' sai vì là đại từ số nhiều, không chỉ Emma một người."
+    ]
+   }
+  },
+  {
+   "id": "T5-186",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "Please ------- the damaged screen carefully to check for hidden cracks.",
+   "options": [
+    "invent",
+    "invite",
+    "ignore",
+    "inspect"
+   ],
+   "answer": 3,
+   "cue": "check for hidden cracks",
+   "explain": {
+    "correct": "Đáp án 'inspect' đúng vì kiểm tra vết nứt cần động từ inspect nghĩa là kiểm tra kỹ.",
+    "distractors": [
+     "'invent' sai vì nghĩa là phát minh, không liên quan việc kiểm tra màn hình.",
+     "'invite' sai vì nghĩa là mời, không dùng với màn hình bị hỏng.",
+     "'ignore' sai vì nghĩa là bỏ qua, trái ngược mục đích kiểm tra vết nứt."
+    ]
+   }
+  },
+  {
+   "id": "T5-187",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "Our help desk aims to ------- customer complaints within one business day.",
+   "options": [
+    "resolve",
+    "make",
+    "do",
+    "pay"
+   ],
+   "answer": 0,
+   "cue": "customer complaints",
+   "explain": {
+    "correct": "Đáp án 'resolve' đúng vì cụm cố định resolve complaints nghĩa là giải quyết khiếu nại.",
+    "distractors": [
+     "'make' sai vì make complaints nghĩa là đưa ra khiếu nại, ngược vai trò bộ phận hỗ trợ.",
+     "'do' sai vì không có cụm do complaints trong tiếng Anh chuẩn.",
+     "'pay' sai vì không có cụm pay complaints với nghĩa giải quyết khiếu nại."
+    ]
+   }
+  },
+  {
+   "id": "T5-188",
+   "level": "B2",
+   "skill": "comparison",
+   "q": "The new router is ------- than the older model during peak office hours.",
+   "options": [
+    "most reliable",
+    "reliably",
+    "more reliable",
+    "reliable"
+   ],
+   "answer": 2,
+   "cue": "than the older model",
+   "explain": {
+    "correct": "Đáp án 'more reliable' đúng vì so sánh hai mẫu máy và có than nên dùng more reliable.",
+    "distractors": [
+     "'most reliable' sai vì là so sánh nhất, không đi với than trong câu này.",
+     "'reliably' sai vì là trạng từ, không làm bổ ngữ so sánh sau is.",
+     "'reliable' sai vì là tính từ nguyên dạng, thiếu dạng so sánh trước than."
+    ]
+   }
+  },
+  {
+   "id": "T5-189",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The engineer ------- repaired our server last week will return tomorrow morning.",
+   "options": [
+    "which",
+    "who",
+    "whose",
+    "whom"
+   ],
+   "answer": 1,
+   "cue": "The engineer",
+   "explain": {
+    "correct": "Đáp án 'who' đúng vì mệnh đề quan hệ chỉ người làm chủ ngữ repaired nên dùng who.",
+    "distractors": [
+     "'which' sai vì dùng cho vật, không dùng cho engineer chỉ người.",
+     "'whose' sai vì chỉ sở hữu, nhưng sau chỗ trống là động từ repaired.",
+     "'whom' sai vì là tân ngữ, trong khi chỗ trống cần chủ ngữ của repaired."
+    ]
+   }
+  },
+  {
+   "id": "T5-190",
+   "level": "B2",
+   "skill": "quantifier",
+   "q": "There are ------- spare keyboards in storage, so every new employee can receive one.",
+   "options": [
+    "much",
+    "little",
+    "any",
+    "enough"
+   ],
+   "answer": 3,
+   "cue": "every new employee can receive one",
+   "explain": {
+    "correct": "Đáp án 'enough' đúng vì đủ bàn phím cho mọi nhân viên mới nên dùng enough.",
+    "distractors": [
+     "'much' sai vì dùng với danh từ không đếm được, keyboards đếm được số nhiều.",
+     "'little' sai vì dùng với danh từ không đếm được và nghĩa là rất ít.",
+     "'any' sai vì không dùng trong câu khẳng định there are như thế này."
+    ]
+   }
+  },
+  {
+   "id": "T5-191",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "Regular maintenance keeps the cooling system running ------- throughout the summer.",
+   "options": [
+    "efficiently",
+    "efficient",
+    "efficiency",
+    "efficiencies"
+   ],
+   "answer": 0,
+   "cue": "running",
+   "explain": {
+    "correct": "Đáp án 'efficiently' đúng vì bổ nghĩa cho động từ running cần trạng từ efficiently.",
+    "distractors": [
+     "'efficient' sai vì là tính từ, không bổ nghĩa cho động từ running.",
+     "'efficiency' sai vì là danh từ số ít, không bổ nghĩa cho running.",
+     "'efficiencies' sai vì là danh từ số nhiều, sai loại từ ở vị trí này."
+    ]
+   }
+  },
+  {
+   "id": "T5-192",
+   "level": "B2",
+   "skill": "verb-form",
+   "q": "Users must ------- their passwords before accessing the customer database from home.",
+   "options": [
+    "changes",
+    "changed",
+    "change",
+    "changing"
+   ],
+   "answer": 2,
+   "cue": "must",
+   "explain": {
+    "correct": "Đáp án 'change' đúng vì sau động từ khuyết thiếu must dùng động từ nguyên mẫu change.",
+    "distractors": [
+     "'changes' sai vì là dạng chia ngôi thứ ba, không đứng sau must.",
+     "'changed' sai vì là quá khứ hoặc phân từ, không đứng sau must.",
+     "'changing' sai vì là dạng V-ing, không đứng ngay sau must."
+    ]
+   }
+  },
+  {
+   "id": "T5-193",
+   "level": "B2",
+   "skill": "preposition",
+   "q": "The technician arrived ------- noon and repaired the broken elevator controls quickly.",
+   "options": [
+    "among",
+    "before",
+    "between",
+    "across"
+   ],
+   "answer": 1,
+   "cue": "noon",
+   "explain": {
+    "correct": "Đáp án 'before' đúng vì đến trước buổi trưa dùng before với mốc thời gian noon.",
+    "distractors": [
+     "'among' sai vì nghĩa là ở giữa nhiều vật, không dùng với mốc giờ.",
+     "'between' sai vì cần hai mốc thời gian đi kèm, câu chỉ có noon.",
+     "'across' sai vì nghĩa là băng qua, không dùng với mốc thời gian noon."
+    ]
+   }
+  },
+  {
+   "id": "T5-194",
+   "level": "B2",
+   "skill": "conjunction",
+   "q": "------- the network was down, employees used printed forms to record customer orders.",
+   "options": [
+    "Despite",
+    "Because of",
+    "Unless",
+    "While"
+   ],
+   "answer": 3,
+   "cue": "the network was down",
+   "explain": {
+    "correct": "Đáp án 'While' đúng vì mạng ngừng hoạt động trong lúc nhân viên dùng biểu mẫu giấy.",
+    "distractors": [
+     "'Despite' sai vì sau despite cần danh từ hoặc V-ing, không phải mệnh đề đầy đủ.",
+     "'Because of' sai vì sau because of cần cụm danh từ, không phải mệnh đề đầy đủ.",
+     "'Unless' sai vì nghĩa là trừ khi, làm quan hệ hai vế trở nên vô lý."
+    ]
+   }
+  },
+  {
+   "id": "T5-195",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "Carlos repaired the printer by ------- after reading the maintenance guide carefully.",
+   "options": [
+    "himself",
+    "him",
+    "his",
+    "he"
+   ],
+   "answer": 0,
+   "cue": "by",
+   "explain": {
+    "correct": "Đáp án 'himself' đúng vì cụm by himself nghĩa là tự mình, chỉ Carlos là nam.",
+    "distractors": [
+     "'him' sai vì by him nghĩa là gần anh ấy, không diễn tả tự mình sửa.",
+     "'his' sai vì là tính từ sở hữu, cần danh từ theo sau.",
+     "'he' sai vì là đại từ chủ ngữ, không đứng sau giới từ by."
+    ]
+   }
+  },
+  {
+   "id": "T5-196",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "The warranty covers parts that ------- because of a manufacturing defect during normal use.",
+   "options": [
+    "fall",
+    "fill",
+    "fail",
+    "feel"
+   ],
+   "answer": 2,
+   "cue": "manufacturing defect",
+   "explain": {
+    "correct": "Đáp án 'fail' đúng vì linh kiện hỏng do lỗi sản xuất dùng động từ fail.",
+    "distractors": [
+     "'fall' sai vì nghĩa là rơi xuống, không chỉ linh kiện ngừng hoạt động.",
+     "'fill' sai vì nghĩa là lấp đầy, không hợp với linh kiện bảo hành.",
+     "'feel' sai vì nghĩa là cảm thấy, chủ ngữ linh kiện không có cảm xúc."
+    ]
+   }
+  },
+  {
+   "id": "T5-197",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "Please ------- an appointment with a technician if the problem continues tomorrow.",
+   "options": [
+    "do",
+    "make",
+    "pay",
+    "ask"
+   ],
+   "answer": 1,
+   "cue": "an appointment",
+   "explain": {
+    "correct": "Đáp án 'make' đúng vì cụm cố định make an appointment nghĩa là đặt lịch hẹn.",
+    "distractors": [
+     "'do' sai vì không dùng do với appointment trong cụm đặt lịch hẹn.",
+     "'pay' sai vì không có cụm pay an appointment nghĩa là đặt lịch hẹn.",
+     "'ask' sai vì không dùng ask an appointment để nói đặt lịch hẹn."
+    ]
+   }
+  },
+  {
+   "id": "T5-198",
+   "level": "B2",
+   "skill": "comparison",
+   "q": "This service plan is the ------- of all the plans we reviewed for small offices.",
+   "options": [
+    "more affordable",
+    "affordably",
+    "affordability",
+    "most affordable"
+   ],
+   "answer": 3,
+   "cue": "of all the plans",
+   "explain": {
+    "correct": "Đáp án 'most affordable' đúng vì so sánh nhất trong tất cả các gói nên dùng most affordable.",
+    "distractors": [
+     "'more affordable' sai vì là so sánh hơn, không hợp cấu trúc the và of all.",
+     "'affordably' sai vì là trạng từ, không đứng sau the như tính từ.",
+     "'affordability' sai vì là danh từ, không bổ nghĩa được trong cấu trúc này."
+    ]
+   }
+  },
+  {
+   "id": "T5-199",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The laptop ------- battery lasts all day is popular with traveling sales staff.",
+   "options": [
+    "whose",
+    "who",
+    "which",
+    "whom"
+   ],
+   "answer": 0,
+   "cue": "battery lasts all day",
+   "explain": {
+    "correct": "Đáp án 'whose' đúng vì chỉ sở hữu của laptop đối với battery nên dùng whose.",
+    "distractors": [
+     "'who' sai vì chỉ người làm chủ ngữ, không chỉ sở hữu trước battery.",
+     "'which' sai vì chỉ vật nhưng không diễn tả quan hệ sở hữu với battery.",
+     "'whom' sai vì là tân ngữ chỉ người, không đứng trước danh từ battery."
+    ]
+   }
+  },
+  {
+   "id": "T5-200",
+   "level": "B2",
+   "skill": "quantifier",
+   "q": "Only ------- customers reported the same error after the latest software update.",
+   "options": [
+    "a little",
+    "much",
+    "a few",
+    "least"
+   ],
+   "answer": 2,
+   "cue": "customers",
+   "explain": {
+    "correct": "Đáp án 'a few' đúng vì customers đếm được số nhiều và nghĩa một vài nên dùng a few.",
+    "distractors": [
+     "'a little' sai vì dùng với danh từ không đếm được, không hợp customers.",
+     "'much' sai vì dùng với danh từ không đếm được, sai loại danh từ.",
+     "\"least\" là dạng so sánh nhất, không đứng trước danh từ đếm được số nhiều ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-201",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The technician wrote a detailed ------- of the repairs completed during the visit.",
+   "options": [
+    "describe",
+    "description",
+    "descriptive",
+    "descriptively"
+   ],
+   "answer": 1,
+   "cue": "a detailed",
+   "explain": {
+    "correct": "Đáp án 'description' đúng vì sau mạo từ và tính từ detailed cần danh từ description.",
+    "distractors": [
+     "'describe' sai vì là động từ, không đứng sau a detailed.",
+     "'descriptive' sai vì là tính từ nữa, câu thiếu danh từ chính sau detailed.",
+     "'descriptively' sai vì là trạng từ, không làm danh từ chính trong cụm này."
+    ]
+   }
+  },
+  {
+   "id": "T5-202",
+   "level": "B2",
+   "skill": "verb-form",
+   "q": "The customer service office now ------- at eight every weekday morning for phone support.",
+   "options": [
+    "open",
+    "opening",
+    "to open",
+    "opens"
+   ],
+   "answer": 3,
+   "cue": "every weekday morning",
+   "explain": {
+    "correct": "Đáp án 'opens' đúng vì thói quen hiện tại với chủ ngữ số ít office nên opens.",
+    "distractors": [
+     "'open' sai vì là dạng nguyên mẫu, không hợp chủ ngữ số ít hiện tại đơn.",
+     "'opening' sai vì là dạng V-ing đứng một mình, không tạo vị ngữ hoàn chỉnh.",
+     "'to open' sai vì là động từ nguyên mẫu có to, không làm vị ngữ chính."
+    ]
+   }
+  },
+  {
+   "id": "T5-203",
+   "level": "B2",
+   "skill": "preposition",
+   "q": "All replacement parts are stored ------- the locked cabinet beside the repair bench.",
+   "options": [
+    "within",
+    "among",
+    "between",
+    "across"
+   ],
+   "answer": 0,
+   "cue": "the locked cabinet",
+   "explain": {
+    "correct": "Đáp án 'within' đúng vì linh kiện nằm bên trong tủ khóa nên dùng within.",
+    "distractors": [
+     "'among' sai vì nghĩa là ở giữa nhiều vật, tủ là một vật duy nhất.",
+     "'between' sai vì cần hai vật hoặc hai phía, câu chỉ có một tủ.",
+     "'across' sai vì nghĩa là băng qua tủ, không diễn tả vị trí lưu trữ."
+    ]
+   }
+  },
+  {
+   "id": "T5-204",
+   "level": "B2",
+   "skill": "conjunction",
+   "q": "Call the help desk ------- you notice unusual noises coming from the machine.",
+   "options": [
+    "despite",
+    "because of",
+    "if",
+    "whereas"
+   ],
+   "answer": 2,
+   "cue": "you notice unusual noises",
+   "explain": {
+    "correct": "Đáp án 'if' đúng vì gọi hỗ trợ trong điều kiện nghe tiếng lạ nên dùng if.",
+    "distractors": [
+     "'despite' sai vì sau despite cần cụm danh từ, không phải mệnh đề đầy đủ.",
+     "'because of' sai vì sau because of cần cụm danh từ, không phải mệnh đề đầy đủ.",
+     "'whereas' sai vì chỉ tương phản hai sự việc, không hợp điều kiện cần gọi."
+    ]
+   }
+  },
+  {
+   "id": "T5-205",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The new monitors arrived yesterday, but two of ------- had cracked screens.",
+   "options": [
+    "they",
+    "them",
+    "their",
+    "theirs"
+   ],
+   "answer": 1,
+   "cue": "two of",
+   "explain": {
+    "correct": "Đáp án 'them' đúng vì sau giới từ of cần đại từ tân ngữ them chỉ monitors.",
+    "distractors": [
+     "'they' sai vì là đại từ chủ ngữ, không đứng sau giới từ of.",
+     "'their' sai vì là tính từ sở hữu, cần danh từ theo sau ngay.",
+     "'theirs' sai vì là sở hữu độc lập, không dùng sau two of."
+    ]
+   }
+  },
+  {
+   "id": "T5-206",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "We will ------- your subscription automatically unless you cancel before the renewal date.",
+   "options": [
+    "remove",
+    "repair",
+    "replace",
+    "renew"
+   ],
+   "answer": 3,
+   "cue": "unless you cancel",
+   "explain": {
+    "correct": "Đáp án 'renew' đúng vì không hủy trước ngày gia hạn thì gói đăng ký được gia hạn.",
+    "distractors": [
+     "'remove' sai vì nghĩa là loại bỏ, trái ngược điều kiện không hủy gói.",
+     "'repair' sai vì nghĩa là sửa chữa, không dùng với subscription.",
+     "'replace' sai vì nghĩa là thay thế, không hợp việc tự động gia hạn gói."
+    ]
+   }
+  },
+  {
+   "id": "T5-207",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "The manager promised to ------- into the cause of the repeated system failures.",
+   "options": [
+    "look",
+    "see",
+    "watch",
+    "view"
+   ],
+   "answer": 0,
+   "cue": "into the cause",
+   "explain": {
+    "correct": "Đáp án 'look' đúng vì cụm look into nghĩa là điều tra nguyên nhân sự cố.",
+    "distractors": [
+     "'see' sai vì không có cụm see into với nghĩa điều tra nguyên nhân.",
+     "'watch' sai vì không có cụm watch into với nghĩa điều tra nguyên nhân.",
+     "'view' sai vì không có cụm view into với nghĩa điều tra nguyên nhân."
+    ]
+   }
+  },
+  {
+   "id": "T5-208",
+   "level": "B2",
+   "skill": "comparison",
+   "q": "Our response time is now ------- it was before we hired more support staff.",
+   "options": [
+    "fastest than",
+    "fast than",
+    "faster than",
+    "more fast than"
+   ],
+   "answer": 2,
+   "cue": "it was before",
+   "explain": {
+    "correct": "Đáp án 'faster than' đúng vì so sánh với trước đây cần dạng faster than.",
+    "distractors": [
+     "'fastest than' sai vì là so sánh nhất, không đi trực tiếp với than như vậy.",
+     "'fast than' sai vì là tính từ nguyên dạng, thiếu dạng so sánh trước than.",
+     "'more fast than' sai vì fast là tính từ ngắn, so sánh hơn phải là faster."
+    ]
+   }
+  },
+  {
+   "id": "T5-209",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "This is the software ------- our technicians use to track repair requests.",
+   "options": [
+    "who",
+    "that",
+    "whose",
+    "whom"
+   ],
+   "answer": 1,
+   "cue": "the software",
+   "explain": {
+    "correct": "Đáp án 'that' đúng vì đại từ quan hệ chỉ vật software làm tân ngữ của use.",
+    "distractors": [
+     "'who' sai vì chỉ người, không dùng cho software là vật.",
+     "'whose' sai vì chỉ sở hữu, nhưng sau chỗ trống là chủ ngữ our technicians.",
+     "'whom' sai vì là tân ngữ chỉ người, không dùng cho software."
+    ]
+   }
+  },
+  {
+   "id": "T5-210",
+   "level": "B2",
+   "skill": "quantifier",
+   "q": "The office has ------- time to test the update before customers arrive this morning.",
+   "options": [
+    "few",
+    "many",
+    "several",
+    "little"
+   ],
+   "answer": 3,
+   "cue": "time to test",
+   "explain": {
+    "correct": "Đáp án 'little' đúng vì time không đếm được và nghĩa ít thời gian nên dùng little.",
+    "distractors": [
+     "'few' sai vì dùng với danh từ đếm được số nhiều, không hợp time.",
+     "'many' sai vì dùng với danh từ đếm được số nhiều, không hợp time.",
+     "'several' sai vì dùng với danh từ đếm được số nhiều, không hợp time."
+    ]
+   }
+  }
+ ]
+}

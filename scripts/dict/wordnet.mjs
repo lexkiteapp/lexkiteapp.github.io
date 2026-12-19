@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 // 🌐 Trích Open English WordNet 2025 (CC BY 4.0, © Open English WordNet contributors, github.com/globalwordnet/english-wordnet) cho trang từ điển.
 // Chỉ giữ từ đơn trong kho Lexkite: IPA Mỹ (variety US), đồng nghĩa (thành viên synset), trái nghĩa, họ từ (derivation), ≤ 3 nghĩa (gloss + 1 ví dụ) mỗi từ loại.
-// Ra: content/dict/wordnet.json (commit – build.mjs đọc, không cần mạng). Chạy lại khi kho từ lớn thêm:
+// Ra: content/dict/wordnet.json.gz (commit – build.mjs đọc, không cần mạng). Chạy lại khi kho từ lớn thêm:
 //   curl -sL -o oewn.zip https://github.com/globalwordnet/english-wordnet/releases/download/2025-edition/english-wordnet-2025-json.zip && unzip -q oewn.zip -d oewn
 //   node scripts/dict/wordnet.mjs oewn
 // Giấy phép: chữ WordNet hiện trong khối riêng có ghi công + link; KHÔNG tính vào số chữ "nội dung riêng" của ngưỡng index (docs/SEO-DICT-PAGES.md §5, §7).
 import fs from 'node:fs'; import path from 'node:path';
 import { loadBrowserIndex } from '../lexicon/shards.mjs';
+import { pack } from '../lib/gz.mjs';
 
 const dir = process.argv[2]; if (!dir || !fs.existsSync(dir)) { console.error('dùng: node scripts/dict/wordnet.mjs <thư mục giải nén OEWN json>'); process.exit(1); }
 const files = fs.readdirSync(dir).filter(f => f.endsWith('.json'));
@@ -39,5 +40,5 @@ for (const w of words) {
   if (r[POS.get(w)]) out[w] = r;
 }
 const doc = { _source: 'Open English WordNet 2025 – CC BY 4.0 – https://github.com/globalwordnet/english-wordnet – trích bởi scripts/dict/wordnet.mjs', words: out };
-fs.writeFileSync('content/dict/wordnet.json', JSON.stringify(doc) + '\n');
-console.log(`wordnet: ${Object.keys(out).length}/${words.length} từ · ${(fs.statSync('content/dict/wordnet.json').size / 1024).toFixed(0)} KB`);
+fs.writeFileSync('content/dict/wordnet.json', JSON.stringify(doc) + '\n'); pack(['content/dict/wordnet.json'], 0); // nén gzip (docs/STORAGE.md §2e)
+console.log(`wordnet: ${Object.keys(out).length}/${words.length} từ · ${(fs.statSync('content/dict/wordnet.json.gz').size / 1024).toFixed(0)} KB (.gz)`);

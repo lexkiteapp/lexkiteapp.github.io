@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-151",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The accountant prepared a ------- report on quarterly expenses for the board.",
+   "options": [
+    "detailed",
+    "detail",
+    "details",
+    "detailing"
+   ],
+   "answer": 0,
+   "cue": "report on quarterly expenses",
+   "explain": {
+    "correct": "Trước danh từ “report” cần tính từ “detailed” nghĩa là chi tiết, đầy đủ.",
+    "distractors": [
+     "“detail” là danh từ hoặc động từ, không bổ nghĩa đúng cho “report”.",
+     "“details” là danh từ số nhiều, không đứng trước danh từ như tính từ.",
+     "“detailing” là dạng V-ing, không phù hợp vị trí tính từ mô tả báo cáo."
+    ]
+   }
+  },
+  {
+   "id": "T5-152",
+   "level": "B2",
+   "skill": "verb-form",
+   "q": "Customers are advised ------- their account passwords regularly for security reasons.",
+   "options": [
+    "changing",
+    "to change",
+    "change",
+    "changes"
+   ],
+   "answer": 1,
+   "cue": "are advised",
+   "explain": {
+    "correct": "Cấu trúc “be advised to do” nghĩa là được khuyên nên thay đổi mật khẩu.",
+    "distractors": [
+     "“changing” là V-ing, không đi với cấu trúc “are advised” ở đây.",
+     "“change” nguyên mẫu thiếu “to” sau cấu trúc bị động “are advised”.",
+     "“changes” là động từ chia ngôi thứ ba, sai cấu trúc lời khuyên."
+    ]
+   }
+  },
+  {
+   "id": "T5-153",
+   "level": "B2",
+   "skill": "preposition",
+   "q": "The bank charges a fee ------- late credit card payments each month.",
+   "options": [
+    "to",
+    "with",
+    "for",
+    "about"
+   ],
+   "answer": 2,
+   "cue": "charges a fee",
+   "explain": {
+    "correct": "Cụm “charge a fee for” nghĩa là thu phí đối với khoản thanh toán chậm.",
+    "distractors": [
+     "“fee to late payments” không diễn tả đúng quan hệ thu phí.",
+     "“fee with late payments” sai giới từ kết hợp với danh từ “fee”.",
+     "“fee about late payments” không phải cách nói chuẩn trong ngân hàng."
+    ]
+   }
+  },
+  {
+   "id": "T5-154",
+   "level": "B2",
+   "skill": "conjunction",
+   "q": "The loan application was approved ------- the applicant provided complete financial documents.",
+   "options": [
+    "although",
+    "unless",
+    "despite",
+    "because"
+   ],
+   "answer": 3,
+   "cue": "was approved",
+   "explain": {
+    "correct": "“because” chỉ nguyên nhân hồ sơ vay được duyệt là tài liệu tài chính đầy đủ.",
+    "distractors": [
+     "“although” tạo tương phản, trái logic tài liệu đầy đủ giúp được duyệt.",
+     "“unless” nghĩa trừ khi, đảo ngược điều kiện phê duyệt khoản vay.",
+     "“despite” đi với danh từ hoặc V-ing, không đi với mệnh đề đầy đủ."
+    ]
+   }
+  },
+  {
+   "id": "T5-155",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "Each account holder should review ------- monthly statement for any errors.",
+   "options": [
+    "their",
+    "they",
+    "them",
+    "themselves"
+   ],
+   "answer": 0,
+   "cue": "Each account holder",
+   "explain": {
+    "correct": "Trước cụm danh từ “monthly statement” cần tính từ sở hữu “their” của chủ tài khoản.",
+    "distractors": [
+     "“they” là đại từ chủ ngữ, không đứng trước danh từ để sở hữu.",
+     "“them” là đại từ tân ngữ, không bổ nghĩa sở hữu cho “statement”.",
+     "“themselves” là đại từ phản thân, không dùng trước danh từ như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-156",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "External auditors will ------- the company accounts at the end of the quarter.",
+   "options": [
+    "attend",
+    "audit",
+    "arrive",
+    "belong"
+   ],
+   "answer": 1,
+   "cue": "the company accounts",
+   "explain": {
+    "correct": "“audit” nghĩa là kiểm toán sổ sách công ty vào cuối quý tài chính.",
+    "distractors": [
+     "“attend” nghĩa là tham dự, không dùng với tân ngữ “accounts” như vậy.",
+     "“arrive” là nội động từ đến nơi, không nhận tân ngữ sổ sách.",
+     "“belong” nghĩa là thuộc về, không diễn tả hành động kiểm toán."
+    ]
+   }
+  },
+  {
+   "id": "T5-157",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "Customers can ------- a payment online through the banking application anytime.",
+   "options": [
+    "do",
+    "take",
+    "make",
+    "book"
+   ],
+   "answer": 2,
+   "cue": "a payment online",
+   "explain": {
+    "correct": "Cụm cố định “make a payment” nghĩa là thực hiện một khoản thanh toán.",
+    "distractors": [
+     "“do a payment” sai động từ kết hợp với danh từ “payment”.",
+     "“take a payment” nghĩa là nhận thanh toán, trái vai trò khách hàng trả tiền.",
+     "\"book\" dùng cho đặt chỗ, không đi với \"a payment\" trong ngữ cảnh thanh toán này."
+    ]
+   }
+  },
+  {
+   "id": "T5-158",
+   "level": "B2",
+   "skill": "comparison",
+   "q": "Online banking is ------- convenient than visiting a branch for routine transactions.",
+   "options": [
+    "most",
+    "very",
+    "as",
+    "more"
+   ],
+   "answer": 3,
+   "cue": "than visiting a branch",
+   "explain": {
+    "correct": "So sánh hơn với tính từ dài dùng “more convenient than” để đối chiếu hai cách.",
+    "distractors": [
+     "“most convenient” là so sánh nhất, không đi với “than” phía sau.",
+     "“very convenient than” sai vì “very” không tạo so sánh hơn.",
+     "“as convenient” cần “as” thứ hai, không đi với “than” ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-159",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The accountant ------- prepared the tax return works in our finance department.",
+   "options": [
+    "who",
+    "whom",
+    "which",
+    "whose"
+   ],
+   "answer": 0,
+   "cue": "The accountant",
+   "explain": {
+    "correct": "Đại từ quan hệ “who” làm chủ ngữ cho “prepared” và chỉ người kế toán.",
+    "distractors": [
+     "“whom” làm tân ngữ, không thể làm chủ ngữ của động từ “prepared”.",
+     "“which” chỉ vật, không dùng cho người kế toán trong câu này.",
+     "“whose” chỉ sở hữu, cần danh từ theo sau chứ không đứng một mình."
+    ]
+   }
+  },
+  {
+   "id": "T5-160",
+   "level": "B2",
+   "skill": "quantifier",
+   "q": "Only ------- customers requested paper statements after the service change last month.",
+   "options": [
+    "a little",
+    "a few",
+    "much",
+    "little"
+   ],
+   "answer": 1,
+   "cue": "customers requested paper",
+   "explain": {
+    "correct": "“a few” dùng với danh từ đếm được số nhiều “customers”, nghĩa một vài khách hàng.",
+    "distractors": [
+     "“a little” dùng với danh từ không đếm được, không hợp với “customers”.",
+     "“much” dùng với danh từ không đếm được, sai với khách hàng đếm được.",
+     "“little” dùng cho lượng không đếm được, không đứng trước “customers”."
+    ]
+   }
+  },
+  {
+   "id": "T5-161",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The bank manager explained the loan terms very ------- to the customer.",
+   "options": [
+    "clear",
+    "clarity",
+    "clearly",
+    "clarification"
+   ],
+   "answer": 2,
+   "cue": "very",
+   "explain": {
+    "correct": "Sau “very” và bổ nghĩa cho động từ “explained” cần trạng từ “clearly”.",
+    "distractors": [
+     "“clear” là tính từ, không bổ nghĩa cho động từ “explained”.",
+     "“clarity” là danh từ chỉ sự rõ ràng, sai từ loại ở đây.",
+     "“clarification” là danh từ chỉ sự giải thích, không làm trạng từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-162",
+   "level": "B2",
+   "skill": "verb-form",
+   "q": "The finance team avoided ------- unnecessary expenses during the budget review period.",
+   "options": [
+    "to incur",
+    "incur",
+    "incurred",
+    "incurring"
+   ],
+   "answer": 3,
+   "cue": "avoided",
+   "explain": {
+    "correct": "Sau “avoid” dùng V-ing “incurring” nghĩa là tránh phát sinh chi phí không cần thiết.",
+    "distractors": [
+     "“avoid to incur” không phải cấu trúc chuẩn của động từ “avoid”.",
+     "“incur” nguyên mẫu không đứng trực tiếp sau “avoided” trong cấu trúc này.",
+     "“incurred” là quá khứ, không làm tân ngữ dạng V-ing sau “avoided”."
+    ]
+   }
+  },
+  {
+   "id": "T5-163",
+   "level": "B2",
+   "skill": "preposition",
+   "q": "The interest rate depends ------- the customer's credit history and income.",
+   "options": [
+    "on",
+    "of",
+    "with",
+    "at"
+   ],
+   "answer": 0,
+   "cue": "depends",
+   "explain": {
+    "correct": "Cụm cố định “depend on” nghĩa là phụ thuộc vào lịch sử tín dụng và thu nhập.",
+    "distractors": [
+     "“depends of” không phải giới từ đi kèm đúng của động từ “depend”.",
+     "“depends with” sai kết hợp giới từ trong tiếng Anh chuẩn.",
+     "“depends at” không diễn tả sự phụ thuộc vào một yếu tố."
+    ]
+   }
+  },
+  {
+   "id": "T5-164",
+   "level": "B2",
+   "skill": "conjunction",
+   "q": "Emma saved money every month ------- she could buy a house.",
+   "options": [
+    "although",
+    "so that",
+    "unless",
+    "despite"
+   ],
+   "answer": 1,
+   "cue": "saved money every month",
+   "explain": {
+    "correct": "“so that” chỉ mục đích tiết kiệm hằng tháng để có thể mua nhà.",
+    "distractors": [
+     "“although” tạo tương phản, không hợp quan hệ mục đích tiết kiệm tiền.",
+     "“unless” nghĩa trừ khi, làm câu trái logic mục đích mua nhà.",
+     "“despite” đi với danh từ hoặc V-ing, không đi với mệnh đề đầy đủ."
+    ]
+   }
+  },
+  {
+   "id": "T5-165",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The bank sent James a letter about ------- new savings account yesterday.",
+   "options": [
+    "he",
+    "him",
+    "his",
+    "himself"
+   ],
+   "answer": 2,
+   "cue": "sent James a letter",
+   "explain": {
+    "correct": "Trước cụm danh từ “new savings account” cần tính từ sở hữu “his” của James.",
+    "distractors": [
+     "“he” là đại từ chủ ngữ, không đứng trước danh từ để sở hữu.",
+     "“him” là đại từ tân ngữ, không bổ nghĩa sở hữu cho “account”.",
+     "“himself” là đại từ phản thân, không dùng trước danh từ như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-166",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "The company must ------- its taxes before the end of March.",
+   "options": [
+    "attend",
+    "arrive",
+    "belong",
+    "pay"
+   ],
+   "answer": 3,
+   "cue": "its taxes before",
+   "explain": {
+    "correct": "“pay taxes” nghĩa là nộp thuế, hợp với thời hạn trước cuối tháng Ba.",
+    "distractors": [
+     "“attend” nghĩa là tham dự, không dùng với tân ngữ “taxes” như vậy.",
+     "“arrive” là nội động từ đến nơi, không nhận tân ngữ tiền thuế.",
+     "“belong” nghĩa là thuộc về, không diễn tả hành động nộp thuế."
+    ]
+   }
+  },
+  {
+   "id": "T5-167",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "The accounting firm will ------- an audit of the financial records.",
+   "options": [
+    "conduct",
+    "make",
+    "take",
+    "pay"
+   ],
+   "answer": 0,
+   "cue": "an audit of",
+   "explain": {
+    "correct": "Cụm “conduct an audit” nghĩa là tiến hành kiểm toán hồ sơ tài chính.",
+    "distractors": [
+     "“make an audit” không phải cụm động từ chuẩn trong kế toán.",
+     "“take an audit” không diễn tả việc thực hiện một cuộc kiểm toán.",
+     "“pay an audit” sai kết hợp, “pay” dùng cho khoản tiền phải trả."
+    ]
+   }
+  },
+  {
+   "id": "T5-168",
+   "level": "B2",
+   "skill": "comparison",
+   "q": "Of the four loan options, this plan has the ------- interest rate.",
+   "options": [
+    "lower",
+    "lowest",
+    "low",
+    "more low"
+   ],
+   "answer": 1,
+   "cue": "Of the four",
+   "explain": {
+    "correct": "So sánh nhất trong bốn lựa chọn vay dùng “the lowest” chỉ lãi suất thấp nhất.",
+    "distractors": [
+     "“lower” là so sánh hơn giữa hai đối tượng, không hợp bốn lựa chọn.",
+     "“low” là tính từ thường, thiếu dạng so sánh nhất sau “the”.",
+     "“more low” sai vì tính từ ngắn “low” thêm đuôi “-est”."
+    ]
+   }
+  },
+  {
+   "id": "T5-169",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The account ------- Carlos opened last year earns regular monthly interest.",
+   "options": [
+    "who",
+    "whom",
+    "that",
+    "whose"
+   ],
+   "answer": 2,
+   "cue": "opened last year",
+   "explain": {
+    "correct": "Đại từ quan hệ “that” thay cho vật “account” và làm tân ngữ của “opened”.",
+    "distractors": [
+     "“who” chỉ người, không thay cho tài khoản ngân hàng là vật.",
+     "“whom” chỉ người làm tân ngữ, không dùng cho “account”.",
+     "“whose” chỉ sở hữu, không phù hợp cấu trúc “opened last year”."
+    ]
+   }
+  },
+  {
+   "id": "T5-170",
+   "level": "B2",
+   "skill": "quantifier",
+   "q": "There is ------- money remaining in the department budget this month.",
+   "options": [
+    "few",
+    "many",
+    "several",
+    "little"
+   ],
+   "answer": 3,
+   "cue": "money remaining",
+   "explain": {
+    "correct": "“little” dùng với danh từ không đếm được “money”, nghĩa còn rất ít tiền.",
+    "distractors": [
+     "“few” dùng với danh từ đếm được số nhiều, không hợp với “money”.",
+     "“many” cần danh từ đếm được số nhiều, sai với “money” không đếm được.",
+     "“several” chỉ một vài đơn vị đếm được, không đứng trước “money”."
+    ]
+   }
+  },
+  {
+   "id": "T5-171",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "A ------- improvement in cash flow helped the company reduce its debt.",
+   "options": [
+    "significant",
+    "significance",
+    "significantly",
+    "signify"
+   ],
+   "answer": 0,
+   "cue": "improvement in cash flow",
+   "explain": {
+    "correct": "Trước danh từ “improvement” cần tính từ “significant” nghĩa là đáng kể, rõ rệt.",
+    "distractors": [
+     "“significance” là danh từ, không bổ nghĩa trực tiếp cho “improvement”.",
+     "“significantly” là trạng từ, không đứng trước danh từ như tính từ.",
+     "“signify” là động từ nghĩa là biểu thị, sai từ loại ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-172",
+   "level": "B2",
+   "skill": "verb-form",
+   "q": "All invoices must be ------- by the accounting department before payment.",
+   "options": [
+    "approve",
+    "approved",
+    "approving",
+    "approves"
+   ],
+   "answer": 1,
+   "cue": "must be",
+   "explain": {
+    "correct": "Cấu trúc bị động “must be approved” nghĩa là hóa đơn phải được phê duyệt.",
+    "distractors": [
+     "“approve” nguyên mẫu không đi sau “be” trong câu bị động này.",
+     "“approving” là dạng chủ động tiếp diễn, không hợp chủ ngữ là hóa đơn.",
+     "“approves” là động từ chia ngôi thứ ba, sai sau “must be”."
+    ]
+   }
+  },
+  {
+   "id": "T5-173",
+   "level": "B2",
+   "skill": "preposition",
+   "q": "James is in charge ------- the payroll accounts for all departments.",
+   "options": [
+    "for",
+    "with",
+    "of",
+    "about"
+   ],
+   "answer": 2,
+   "cue": "in charge",
+   "explain": {
+    "correct": "Cụm cố định “be in charge of” nghĩa là phụ trách tài khoản lương bổng.",
+    "distractors": [
+     "“in charge for” không phải giới từ đi kèm đúng của cụm này.",
+     "“in charge with” sai kết hợp giới từ trong tiếng Anh chuẩn.",
+     "“in charge about” không diễn tả trách nhiệm phụ trách một mảng việc."
+    ]
+   }
+  },
+  {
+   "id": "T5-174",
+   "level": "B2",
+   "skill": "conjunction",
+   "q": "The payment will be processed ------- the funds are available in your account.",
+   "options": [
+    "although",
+    "despite",
+    "unless",
+    "only if"
+   ],
+   "answer": 3,
+   "cue": "funds are available",
+   "explain": {
+    "correct": "“only if” chỉ điều kiện duy nhất: chỉ xử lý khi tài khoản có đủ tiền.",
+    "distractors": [
+     "“although” tạo tương phản, không hợp điều kiện xử lý khoản thanh toán.",
+     "“despite” đi với danh từ hoặc V-ing, không đi với mệnh đề đầy đủ.",
+     "“unless” nghĩa trừ khi, đảo ngược điều kiện có tiền trong tài khoản."
+    ]
+   }
+  },
+  {
+   "id": "T5-175",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "Both accountants submitted ------- expense reports on time last Friday.",
+   "options": [
+    "their",
+    "they",
+    "them",
+    "themselves"
+   ],
+   "answer": 0,
+   "cue": "Both accountants",
+   "explain": {
+    "correct": "Trước cụm danh từ “expense reports” cần tính từ sở hữu “their” của hai kế toán.",
+    "distractors": [
+     "“they” là đại từ chủ ngữ, không đứng trước danh từ để sở hữu.",
+     "“them” là đại từ tân ngữ, không bổ nghĩa sở hữu cho “reports”.",
+     "“themselves” là đại từ phản thân, không dùng trước danh từ như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-176",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "The manager asked the team to ------- costs while maintaining service quality for customers.",
+   "options": [
+    "attend",
+    "reduce",
+    "arrive",
+    "belong"
+   ],
+   "answer": 1,
+   "cue": "costs while maintaining",
+   "explain": {
+    "correct": "“reduce costs” nghĩa là cắt giảm chi phí trong khi vẫn giữ chất lượng dịch vụ.",
+    "distractors": [
+     "“attend” nghĩa là tham dự, không dùng với tân ngữ “costs” như vậy.",
+     "“arrive” là nội động từ đến nơi, không nhận tân ngữ chi phí.",
+     "“belong” nghĩa là thuộc về, không diễn tả hành động giảm chi phí."
+    ]
+   }
+  },
+  {
+   "id": "T5-177",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "Customers should ------- advantage of the bank's free financial advice service.",
+   "options": [
+    "make",
+    "do",
+    "take",
+    "pay"
+   ],
+   "answer": 2,
+   "cue": "advantage of",
+   "explain": {
+    "correct": "Cụm cố định “take advantage of” nghĩa là tận dụng dịch vụ tư vấn miễn phí.",
+    "distractors": [
+     "“make advantage” không phải cụm động từ cố định trong tiếng Anh.",
+     "“do advantage” sai kết hợp động từ với danh từ “advantage”.",
+     "“pay advantage” không dùng, dù “pay attention” là một cụm đúng khác."
+    ]
+   }
+  },
+  {
+   "id": "T5-178",
+   "level": "B2",
+   "skill": "comparison",
+   "q": "This savings account offers ------- interest than the standard account does.",
+   "options": [
+    "highest",
+    "high",
+    "much",
+    "higher"
+   ],
+   "answer": 3,
+   "cue": "than the standard account",
+   "explain": {
+    "correct": "So sánh hơn dùng “higher interest than” để đối chiếu hai tài khoản tiết kiệm.",
+    "distractors": [
+     "“highest interest” là so sánh nhất, không đi với “than” phía sau.",
+     "“high interest than” thiếu dạng so sánh hơn của tính từ “high”.",
+     "“much interest than” sai vì “much” không tạo cấu trúc so sánh hơn."
+    ]
+   }
+  },
+  {
+   "id": "T5-179",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The bank ------- branch opened downtown offers extended weekend hours.",
+   "options": [
+    "whose",
+    "who",
+    "whom",
+    "which"
+   ],
+   "answer": 0,
+   "cue": "branch opened downtown",
+   "explain": {
+    "correct": "“whose” chỉ sở hữu: chi nhánh của ngân hàng vừa mở ở trung tâm.",
+    "distractors": [
+     "“who” làm chủ ngữ chỉ người, nhưng phía sau là danh từ “branch”.",
+     "“whom” làm tân ngữ chỉ người, không đứng trước danh từ sở hữu.",
+     "“which” chỉ vật, không diễn tả quan hệ sở hữu với ngân hàng."
+    ]
+   }
+  },
+  {
+   "id": "T5-180",
+   "level": "B2",
+   "skill": "quantifier",
+   "q": "------- transaction is recorded in the customer's monthly bank statement.",
+   "options": [
+    "All",
+    "Every",
+    "Many",
+    "Several"
+   ],
+   "answer": 1,
+   "cue": "transaction is recorded",
+   "explain": {
+    "correct": "“Every” đi với danh từ số ít “transaction”, nghĩa mọi giao dịch đều được ghi lại.",
+    "distractors": [
+     "“All transaction” sai vì “all” cần danh từ số nhiều hoặc không đếm được.",
+     "“Many transaction” sai số, “many” phải đi với danh từ số nhiều.",
+     "“Several transaction” sai số, “several” cần danh từ đếm được số nhiều."
+    ]
+   }
+  }
+ ]
+}

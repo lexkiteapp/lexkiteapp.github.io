@@ -1,0 +1,694 @@
+{
+ "texts": [
+  {
+   "id": "T7-011",
+   "level": "B2",
+   "kind": "email",
+   "title": "Delayed Office Chair Delivery",
+   "text": "Dear Ms. Ama Carter,\n\nThank you for ordering forty office chairs from Northfield Furniture for your new training rooms. We are writing because delivery planned for Thursday morning must move to the following Monday. A problem at our warehouse has delayed the final safety checks on this particular model.\n\nWe understand that your first training session begins on Wednesday, so we will lend you twenty chairs free of charge. Our driver will bring the borrowed chairs on Tuesday and collect them after the new chairs arrive. Please confirm that someone can receive them at the side entrance before noon.\n\nTo thank you for your patience, we will also reduce the delivery charge by half. If Monday is not suitable, please reply today so that we can arrange another time.\n\nKind regards,\nDaniel Brooks\nSales Manager",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "Why did Daniel Brooks write this email?",
+     "options": [
+      "To explain a delivery delay and offer help",
+      "To confirm payment for forty chairs",
+      "To invite Ama to a furniture exhibition",
+      "To ask about a damaged chair"
+     ],
+     "answer": 0,
+     "cue": "delivery planned for Thursday morning must move to the following Monday",
+     "explain": {
+      "correct": "Email giải thích việc giao ghế bị hoãn và đề nghị hỗ trợ tạm thời.",
+      "distractors": [
+       "Email không xác nhận việc thanh toán cho số ghế đã đặt.",
+       "Không có lời mời dự triển lãm nội thất nào trong email.",
+       "Không nhắc ghế bị hỏng hay yêu cầu kiểm tra hư hại."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What will Northfield Furniture lend to Ama?",
+     "options": [
+      "A delivery truck for one week",
+      "Twenty chairs at no extra cost",
+      "A training room near the warehouse",
+      "Extra staff for Wednesday"
+     ],
+     "answer": 1,
+     "cue": "we will lend you twenty chairs free of charge",
+     "explain": {
+      "correct": "Công ty cho mượn hai mươi ghế miễn phí trong thời gian chờ.",
+      "distractors": [
+       "Xe tải chỉ dùng để chở ghế, không được cho mượn.",
+       "Không có phòng đào tạo nào được đề nghị cho mượn.",
+       "Nhân viên hỗ trợ không được nhắc trong email này."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about Ama's training session?",
+     "options": [
+      "It has been cancelled because of the delay.",
+      "It will be held at the furniture warehouse.",
+      "It will still take place as originally planned.",
+      "It will have only twenty participants."
+     ],
+     "answer": 2,
+     "cue": "your first training session begins on Wednesday",
+     "explain": {
+      "correct": "Ghế mượn đến trước thứ Tư nên buổi đào tạo vẫn diễn ra như kế hoạch.",
+      "distractors": [
+       "Buổi đào tạo không bị hủy vì ghế mượn sẽ đến kịp.",
+       "Địa điểm đào tạo không phải nhà kho của công ty ghế.",
+       "Số ghế mượn không cho biết số người tham dự."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-012",
+   "level": "B2",
+   "kind": "notice",
+   "title": "Pool Maintenance Next Week",
+   "text": "Harborview Sports Center\nImportant Notice\n\nThe indoor swimming pool will be closed from Monday to Friday next week for essential maintenance work. repair several cracked tiles and replace the system that filters. The changing rooms beside the pool will also be unavailable during this period.\n\nAll other facilities, including the gym, dance studio, and outdoor courts, will remain open at their usual times. Members with a pool-only pass will receive five extra days added to their membership automatically. Swimming lessons scheduled during the closure will move to the following week at the same times.\n\nThe cafe beside the entrance will stay open and will serve drinks and light meals throughout the week. We apologize for any inconvenience and appreciate your understanding while we make the pool safer and cleaner. For questions, please speak to the staff at the main reception desk.",
+   "questions": [
+    {
+     "type": "detail",
+     "q": "Why will the indoor pool be closed?",
+     "options": [
+      "To train new swimming instructors",
+      "To host a regional competition",
+      "To repaint the main reception area",
+      "To repair tiles and replace equipment"
+     ],
+     "answer": 3,
+     "cue": "repair several cracked tiles and replace the system that filters",
+     "explain": {
+      "correct": "Hồ bơi đóng để sửa gạch nứt và thay hệ thống lọc nước.",
+      "distractors": [
+       "Không nhắc việc đào tạo huấn luyện viên bơi mới.",
+       "Không có cuộc thi khu vực nào được tổ chức.",
+       "Khu lễ tân không phải nơi được sơn sửa."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which of the following is NOT true about the closure?",
+     "options": [
+      "Members must apply to receive extra days.",
+      "The gym will remain open as usual.",
+      "Lessons will move to the following week.",
+      "Changing rooms will be unavailable."
+     ],
+     "answer": 0,
+     "cue": "will receive five extra days added to their membership automatically",
+     "explain": {
+      "correct": "Ngày cộng thêm được tự động thêm, hội viên không cần nộp đơn.",
+      "distractors": [
+       "Phòng gym vẫn mở đúng như thông báo đã nêu rõ.",
+       "Bài học bơi được chuyển sang tuần sau cùng giờ.",
+       "Phòng thay đồ cạnh hồ bơi cũng không dùng được."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about pool-only members?",
+     "options": [
+      "They can use the gym free during repairs.",
+      "They will not lose paid time because of closure.",
+      "They must cancel lessons themselves by phone.",
+      "They will receive a full refund in cash."
+     ],
+     "answer": 1,
+     "cue": "Members with a pool-only pass will receive five extra days",
+     "explain": {
+      "correct": "Được cộng năm ngày nên hội viên không mất thời gian đã trả tiền.",
+      "distractors": [
+       "Thông báo không nói họ được dùng gym miễn phí.",
+       "Bài học tự động chuyển, không cần tự hủy qua điện thoại.",
+       "Không có khoản hoàn tiền mặt nào được đề cập."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-013",
+   "level": "B2",
+   "kind": "advertisement",
+   "title": "Flexible Workspace Downtown",
+   "text": "Work comfortably in the heart of the city at Brightdesk Studios, a modern shared workspace for freelancers and small teams. Choose a quiet desk for a single day, or reserve a private office for your team by the month. Every plan includes fast internet, printing, meeting rooms, and unlimited tea and coffee.\n\nOur reception team can greet your clients, receive parcels, and help you book rooms for interviews or workshops. Members also receive discounts on evening business talks held in our large event space. Unlike long office leases, our monthly plans can be cancelled with only thirty days of notice.\n\nSecure bicycle parking and showers are available downstairs for members who cycle or run to work each morning. Visit us this Friday for a free tour and try a desk for the whole afternoon. New members who join during the tour week will pay no joining fee.",
+   "questions": [
+    {
+     "type": "main-idea",
+     "q": "What is the main idea of the advertisement?",
+     "options": [
+      "A cafe offering free drinks downtown",
+      "A company selling office furniture",
+      "A flexible workspace for individuals and teams",
+      "A training course for new freelancers"
+     ],
+     "answer": 2,
+     "cue": "a modern shared workspace for freelancers and small teams",
+     "explain": {
+      "correct": "Quảng cáo giới thiệu không gian làm việc linh hoạt cho cá nhân và nhóm nhỏ.",
+      "distractors": [
+       "Trà cà phê chỉ là tiện ích kèm theo, không phải quán cà phê.",
+       "Không có đồ nội thất văn phòng nào được rao bán.",
+       "Khóa đào tạo cho người tự do không được quảng cáo."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What is included in every plan?",
+     "options": [
+      "Free parking for all visitors",
+      "A private office for every member",
+      "Daily cleaning of members' homes",
+      "Internet, printing, and meeting rooms"
+     ],
+     "answer": 3,
+     "cue": "Every plan includes fast internet, printing, meeting rooms",
+     "explain": {
+      "correct": "Mọi gói đều gồm internet nhanh, in ấn và phòng họp.",
+      "distractors": [
+       "Chỗ đậu xe miễn phí không được nhắc trong quảng cáo.",
+       "Văn phòng riêng chỉ dành cho ai đặt theo tháng.",
+       "Dịch vụ dọn nhà riêng không hề được đề cập."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about monthly plans?",
+     "options": [
+      "They require less commitment than long leases.",
+      "They are only available to large companies.",
+      "They cannot be cancelled during the first year.",
+      "They include free attendance at all talks."
+     ],
+     "answer": 0,
+     "cue": "our monthly plans can be cancelled with only thirty days of notice",
+     "explain": {
+      "correct": "Chỉ cần báo trước ba mươi ngày nên cam kết ngắn hơn thuê dài hạn.",
+      "distractors": [
+       "Gói tháng dành cho nhóm nhỏ, không chỉ công ty lớn.",
+       "Quảng cáo nói có thể hủy với thông báo ba mươi ngày.",
+       "Thành viên chỉ được giảm giá buổi nói chuyện, không miễn phí."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-014",
+   "level": "B2",
+   "kind": "article",
+   "title": "Rooftop Gardens Cool Cities",
+   "text": "As summer temperatures rise, many city buildings are turning empty rooftops into gardens filled with vegetables, herbs, and wild flowers. These green spaces absorb rainwater, provide homes for bees, and help cool the buildings below them. In one neighborhood, residents transformed a bare roof above a parking garage into a shared garden.\n\nVolunteers meet twice a week to water plants, repair wooden beds, and share the harvest with nearby families. Local restaurants buy some of the herbs, and the money pays for seeds and tools. Organizers say the project has also helped neighbors get to know one another better.\n\nSchools in the area also use the garden for science lessons about plants, weather, insects, and healthy food. Experts warn that rooftops must be checked carefully before heavy soil and water are added. With proper planning, however, unused roofs can become productive places that benefit both people.",
+   "questions": [
+    {
+     "type": "main-idea",
+     "q": "What is the article mainly about?",
+     "options": [
+      "How restaurants choose fresh herbs",
+      "Benefits and challenges of rooftop gardens",
+      "Why bees are disappearing from cities",
+      "The history of parking garages"
+     ],
+     "answer": 1,
+     "cue": "unused roofs can become productive places that benefit both people",
+     "explain": {
+      "correct": "Bài viết nói lợi ích và lưu ý khi làm vườn trên mái nhà.",
+      "distractors": [
+       "Nhà hàng mua rau thơm chỉ là chi tiết phụ nhỏ.",
+       "Bài không giải thích vì sao ong biến mất khỏi thành phố.",
+       "Lịch sử nhà để xe không phải nội dung chính."
+      ]
+     }
+    },
+    {
+     "type": "vocab",
+     "q": "What does the word harvest mean in the article?",
+     "options": [
+      "The tools used for gardening",
+      "The money earned from restaurants",
+      "The crops collected from plants",
+      "The meeting held twice a week"
+     ],
+     "answer": 2,
+     "cue": "share the harvest with nearby families",
+     "explain": {
+      "correct": "Harvest nghĩa là nông sản thu hoạch được từ cây trồng.",
+      "distractors": [
+       "Dụng cụ làm vườn được nhắc riêng ở câu khác.",
+       "Tiền bán rau thơm không phải nghĩa của harvest.",
+       "Buổi gặp tình nguyện không liên quan đến từ này."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which statement about rooftop gardens is NOT true?",
+     "options": [
+      "They can help cool buildings below.",
+      "They may provide homes for bees.",
+      "They need structural checks before planting.",
+      "They always reduce water bills for residents."
+     ],
+     "answer": 3,
+     "cue": "rooftops must be checked carefully before heavy soil and water are added",
+     "explain": {
+      "correct": "Bài không khẳng định vườn mái luôn giảm hóa đơn nước cho cư dân.",
+      "distractors": [
+       "Vườn xanh giúp làm mát tòa nhà phía dưới theo bài.",
+       "Ong có thể tìm nơi trú ngụ trong vườn mái.",
+       "Mái cần kiểm tra kỹ trước khi thêm đất nặng."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-015",
+   "level": "B2",
+   "kind": "memo",
+   "title": "New Travel Expense Rules",
+   "text": "To: All Department Managers\nFrom: Finance Office\nSubject: Travel Expenses\n\nFrom next month, employees must book train and hotel reservations through the company travel desk for all business trips. This change will help us secure lower prices and keep complete records for each journey. only be repaid when the travel desk has approved them.\n\nReceipts for meals and local transport should be uploaded within five working days after returning. Please remind your teams that alcohol and entertainment costs will not be covered by the company. Managers must check each claim carefully before approving it for payment.\n\nIf an emergency requires immediate travel, please contact the finance office by phone as soon as possible afterward. A short online session explaining the new system will be held on Tuesday morning. managers are expected to attend and share the information with.",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the purpose of the memo?",
+     "options": [
+      "To explain new rules for business travel expenses",
+      "To invite managers to a company dinner",
+      "To announce lower train prices for holidays",
+      "To request receipts from last month"
+     ],
+     "answer": 0,
+     "cue": "employees must book train and hotel reservations through the company travel desk",
+     "explain": {
+      "correct": "Bản ghi nhớ giải thích quy định mới về chi phí công tác.",
+      "distractors": [
+       "Không có lời mời dự bữa tối công ty nào.",
+       "Giá tàu thấp chỉ là lý do, không phải kỳ nghỉ.",
+       "Biên lai tháng trước không bị yêu cầu nộp lại."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "When will personal bookings be repaid?",
+     "options": [
+      "When receipts are uploaded within five days",
+      "When the trip lasts more than one week",
+      "When a manager travels with the employee",
+      "When the travel desk approved them beforehand"
+     ],
+     "answer": 3,
+     "cue": "only be repaid when the travel desk has approved them",
+     "explain": {
+      "correct": "Đặt cá nhân chỉ được hoàn khi bộ phận du lịch duyệt trước.",
+      "distractors": [
+       "Hạn năm ngày áp dụng cho biên lai ăn uống, đi lại.",
+       "Độ dài chuyến đi không quyết định việc hoàn tiền.",
+       "Quản lý đi cùng không phải điều kiện hoàn tiền."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What are department managers expected to do?",
+     "options": [
+      "Book every trip for their employees personally",
+      "Attend training and inform their teams",
+      "Pay travel claims from department budgets",
+      "Choose hotels for the finance office"
+     ],
+     "answer": 1,
+     "cue": "managers are expected to attend and share the information with",
+     "explain": {
+      "correct": "Quản lý phải dự buổi hướng dẫn rồi truyền đạt lại cho nhóm.",
+      "distractors": [
+       "Nhân viên đặt qua bộ phận du lịch, không qua quản lý.",
+       "Ngân sách phòng ban không dùng để trả trực tiếp.",
+       "Việc chọn khách sạn không thuộc trách nhiệm quản lý."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-016",
+   "level": "B2",
+   "kind": "text-chain",
+   "title": "Meeting Room Mix-Up",
+   "text": "Emma: [7:42 A.M.] Hi James, I just arrived and Room B is locked. Our client meeting starts at nine, right?\nJames: [7:45 A.M.] Yes, but they moved us to Room D because the projector in B is broken.\nEmma: [7:47 A.M.] Room D is much smaller. Will twelve people fit around that table comfortably?\nJames: [7:50 A.M.] I asked for extra chairs, and they will remove the spare desk before eight thirty.\nEmma: [7:53 A.M.] Great. I will print the updated agenda and bring water for everyone before the client arrives at the main reception desk.\nJames: [7:56 A.M.] Thanks. Please also tell the client at reception to come straight to Room D as soon as they check in downstairs.\nEmma: [8:01 A.M.] Done. The receptionist will guide them upstairs when they arrive at the office with a warm welcome and clear directions.",
+   "questions": [
+    {
+     "type": "chat-intent",
+     "q": "Why does James mention the broken projector?",
+     "options": [
+      "To ask Emma to repair the equipment",
+      "To complain about the facilities team",
+      "To explain why the meeting room changed",
+      "To suggest cancelling the client meeting"
+     ],
+     "answer": 2,
+     "cue": "moved us to Room D because the projector in B",
+     "explain": {
+      "correct": "James nhắc máy chiếu hỏng để giải thích lý do đổi phòng họp.",
+      "distractors": [
+       "James không nhờ Emma sửa thiết bị trong phòng.",
+       "Anh ấy không phàn nàn về đội cơ sở vật chất.",
+       "Cuộc họp khách hàng vẫn diễn ra như đã hẹn."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What will Emma bring to the meeting?",
+     "options": [
+      "A printed agenda and water",
+      "Extra chairs for twelve people",
+      "A replacement projector",
+      "Client files from reception"
+     ],
+     "answer": 0,
+     "cue": "I will print the updated agenda and bring water for everyone",
+     "explain": {
+      "correct": "Emma sẽ in chương trình cập nhật và mang nước cho mọi người.",
+      "distractors": [
+       "Ghế bổ sung do bộ phận khác chuẩn bị trước giờ họp.",
+       "Máy chiếu thay thế không được Emma mang theo.",
+       "Hồ sơ khách hàng không được nhắc trong tin nhắn."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about the client?",
+     "options": [
+      "The client has already arrived upstairs.",
+      "The client prefers smaller meeting rooms.",
+      "The client will bring twelve colleagues.",
+      "The client does not yet know about Room D."
+     ],
+     "answer": 3,
+     "cue": "tell the client at reception to come straight to Room D",
+     "explain": {
+      "correct": "Khách cần được hướng dẫn nên chưa biết phòng họp đã đổi.",
+      "distractors": [
+       "Khách chưa đến nơi, lễ tân sẽ đón khi họ tới.",
+       "Sở thích phòng nhỏ của khách không được nhắc.",
+       "Mười hai người là tổng số dự họp, không phải đoàn khách."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-017",
+   "level": "B2",
+   "kind": "letter",
+   "title": "Thank You for Hospitality",
+   "text": "Dear Mr. Carlos Reyes,\n\nthank you and your team for the warm welcome during our recent stay at the Seabreeze Hotel. From the moment we arrived, the reception staff made us feel relaxed and well looked after. Our room was quiet, spotless, and offered a beautiful view across the bay.\n\nWe were especially grateful to the kitchen team, who prepared a special breakfast for my daughter each morning. When our train was delayed on the final day, your staff kindly allowed us to keep our bags at reception and use the lounge. These thoughtful details made a real difference to our holiday.\n\nThe garden terrace was a peaceful place to enjoy coffee while watching boats move slowly across the water. We have already recommended your hotel to several friends and hope to return next spring. Please pass on our sincere thanks to everyone involved.\n\nWarm regards,\nHelen Ward",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "Why did Helen Ward write this letter?",
+     "options": [
+      "To complain about a delayed train",
+      "To thank the hotel team for excellent service",
+      "To book a room for next spring",
+      "To ask for a special breakfast menu"
+     ],
+     "answer": 1,
+     "cue": "thank you and your team for the warm welcome",
+     "explain": {
+      "correct": "Bà Ward viết thư cảm ơn đội ngũ khách sạn vì phục vụ chu đáo.",
+      "distractors": [
+       "Chuyến tàu trễ chỉ là bối cảnh, không phải lời phàn nàn.",
+       "Bà hy vọng quay lại nhưng chưa đặt phòng mới.",
+       "Thực đơn bữa sáng đặc biệt không bị yêu cầu gửi."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What did staff allow the family to do?",
+     "options": [
+      "Stay in their room free for another night",
+      "Eat breakfast in the lounge every day",
+      "Travel to the station by hotel bus",
+      "Leave bags at reception and use the lounge"
+     ],
+     "answer": 3,
+     "cue": "allowed us to keep our bags at reception and use the lounge",
+     "explain": {
+      "correct": "Nhân viên cho gửi túi ở lễ tân và dùng phòng chờ.",
+      "distractors": [
+       "Gia đình không được ở thêm đêm miễn phí nào.",
+       "Bữa sáng đặc biệt được chuẩn bị riêng cho con gái.",
+       "Xe buýt khách sạn đưa ra ga không được nhắc."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "How does Helen feel about the hotel?",
+     "options": [
+      "She was disappointed by the room view.",
+      "She thinks the staff need more training.",
+      "She would gladly recommend it to others.",
+      "She prefers staying with friends nearby."
+     ],
+     "answer": 2,
+     "cue": "We have already recommended your hotel to several friends",
+     "explain": {
+      "correct": "Bà đã giới thiệu khách sạn cho bạn bè nên rất hài lòng.",
+      "distractors": [
+       "Phòng yên tĩnh, sạch sẽ và có cảnh vịnh đẹp.",
+       "Nhân viên được khen chu đáo, không bị chê thiếu đào tạo.",
+       "Bà muốn quay lại khách sạn vào mùa xuân tới."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-018",
+   "level": "B2",
+   "kind": "announcement",
+   "title": "Airport Shuttle Schedule Change",
+   "text": "Attention passengers traveling to Northgate Airport this weekend. Due to road repairs near the central station, shuttle buses will leave from the east entrance instead. Buses will depart every twenty minutes from five in the morning until eleven at night.\n\nmay take up to fifty minutes, about fifteen minutes longer. Passengers are therefore advised to arrive at the station at least thirty minutes before their planned departure. Staff wearing blue jackets will be available at both entrances to direct travelers and answer questions.\n\nTickets bought in advance remain valid on any shuttle bus departing on the same day of travel. Passengers with heavy luggage should allow extra time for loading bags before the bus leaves the station. Normal service from the main terminal is expected to resume on Monday morning. We thank you for your patience and wish you a pleasant journey.",
+   "questions": [
+    {
+     "type": "detail",
+     "q": "Where will shuttle buses leave from this weekend?",
+     "options": [
+      "The main terminal as usual",
+      "The airport arrivals area",
+      "A hotel near the station",
+      "The east entrance of the station"
+     ],
+     "answer": 3,
+     "cue": "shuttle buses will leave from the east entrance instead",
+     "explain": {
+      "correct": "Xe đưa đón sẽ rời từ cổng phía đông của nhà ga.",
+      "distractors": [
+       "Cổng chính tạm ngừng dùng do sửa đường gần ga.",
+       "Khu đến của sân bay không phải điểm khởi hành.",
+       "Khách sạn gần ga không được nhắc trong thông báo."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "Why should passengers arrive earlier than usual?",
+     "options": [
+      "The journey may take longer because of repairs.",
+      "Tickets will stop being sold at the station.",
+      "Buses will carry fewer passengers this weekend.",
+      "The airport will close earlier than normal."
+     ],
+     "answer": 0,
+     "cue": "may take up to fifty minutes, about fifteen minutes longer",
+     "explain": {
+      "correct": "Hành trình lâu hơn do sửa đường nên hành khách cần đến sớm.",
+      "distractors": [
+       "Vé vẫn bán bình thường, không có thông tin ngừng bán.",
+       "Sức chứa xe buýt không được nhắc trong thông báo.",
+       "Giờ đóng cửa sân bay không hề thay đổi."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which of the following is NOT true?",
+     "options": [
+      "Buses run every twenty minutes.",
+      "Normal service resumes Monday morning.",
+      "Passengers must buy tickets on the bus.",
+      "Staff in blue jackets can help travelers."
+     ],
+     "answer": 2,
+     "cue": "Staff wearing blue jackets will be available at both entrances",
+     "explain": {
+      "correct": "Thông báo không nói hành khách phải mua vé trên xe.",
+      "distractors": [
+       "Xe chạy mỗi hai mươi phút theo đúng thông báo.",
+       "Dịch vụ bình thường dự kiến trở lại sáng thứ Hai.",
+       "Nhân viên áo khoác xanh sẵn sàng hướng dẫn hành khách."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-019",
+   "level": "B2",
+   "kind": "email",
+   "title": "Invitation to Speak at Forum",
+   "text": "Dear Dr. Priya Nair,\n\nOn behalf of the Green Cities Forum, I would like to invite you to speak at our annual conference in October. Your recent work on affordable housing near public transport would be highly relevant to our audience of planners and community leaders. We would welcome a presentation of about twenty minutes, followed by questions from delegates.\n\nThe conference will take place at the Riverside Convention Center over two days. We will cover your travel expenses and provide accommodation for two nights at a nearby hotel. A draft program is attached for your reference, although session times may change slightly.\n\nPlease also tell us if you need any particular equipment or support for your presentation on the day. Please let us know by the end of this month whether you can join us. We very much hope you will accept this invitation.\n\nBest wishes,\nTom Alvarez\nProgram Coordinator",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "Why was this email sent to Dr. Nair?",
+     "options": [
+      "To request a copy of her research paper",
+      "To confirm her hotel reservation",
+      "To invite her to speak at a conference",
+      "To offer her a job as program coordinator"
+     ],
+     "answer": 2,
+     "cue": "I would like to invite you to speak at our annual conference",
+     "explain": {
+      "correct": "Email mời tiến sĩ Nair phát biểu tại hội nghị thường niên.",
+      "distractors": [
+       "Bài nghiên cứu của bà không bị yêu cầu gửi bản sao.",
+       "Khách sạn chỉ được hứa chi trả nếu bà nhận lời.",
+       "Vị trí điều phối chương trình không được đề nghị."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What will the organizers provide for Dr. Nair?",
+     "options": [
+      "Travel expenses and two nights of accommodation",
+      "A permanent office at the convention center",
+      "Free tickets for her family members",
+      "A translator for her presentation"
+     ],
+     "answer": 0,
+     "cue": "We will cover your travel expenses and provide accommodation for two nights",
+     "explain": {
+      "correct": "Ban tổ chức chi trả đi lại và hai đêm lưu trú cho bà.",
+      "distractors": [
+       "Văn phòng cố định tại trung tâm không được đề nghị.",
+       "Vé miễn phí cho gia đình không được nhắc tới.",
+       "Phiên dịch viên cho bài thuyết trình không được hứa."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about the conference program?",
+     "options": [
+      "It has been cancelled for this year.",
+      "It is not yet completely final.",
+      "It includes only housing specialists.",
+      "It will last for two full weeks."
+     ],
+     "answer": 1,
+     "cue": "session times may change slightly",
+     "explain": {
+      "correct": "Giờ các phiên có thể thay đổi nên chương trình chưa chốt hẳn.",
+      "distractors": [
+       "Hội nghị vẫn được tổ chức vào tháng Mười như kế hoạch.",
+       "Khán giả gồm nhà quy hoạch và lãnh đạo cộng đồng.",
+       "Hội nghị kéo dài hai ngày, không phải hai tuần."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-020",
+   "level": "B2",
+   "kind": "advertisement",
+   "title": "Photography Course for Beginners",
+   "text": "Have you always wanted to take better photographs but felt confused by camera settings? Our six-week evening course at the Westside Arts Center will teach you the essential skills step by step at your own comfortable pace. You will practice composition, lighting, and portrait techniques through weekly assignments and friendly group feedback.\n\ndesigned for complete beginners, so no previous experience is required. Participants should bring their own camera or a smartphone with manual controls. Class size is limited to fourteen students to ensure that everyone receives personal guidance from the instructor.\n\nStudents will also learn simple editing skills so that their final photographs look polished without looking unnatural or overprocessed when shared online. Classes meet on Wednesday evenings from seven to nine. Early registration before Friday includes a free printed workbook and a discount on the final exhibition fee.",
+   "questions": [
+    {
+     "type": "main-idea",
+     "q": "What is the advertisement mainly promoting?",
+     "options": [
+      "A photography exhibition for professionals",
+      "Camera equipment at reduced prices",
+      "An arts center membership program",
+      "A beginner photography course in the evening"
+     ],
+     "answer": 3,
+     "cue": "Our six-week evening course at the Westside Arts Center",
+     "explain": {
+      "correct": "Quảng cáo giới thiệu khóa nhiếp ảnh buổi tối cho người mới bắt đầu.",
+      "distractors": [
+       "Triển lãm cuối khóa chỉ là phần phụ của khóa học.",
+       "Thiết bị máy ảnh giảm giá không được rao bán.",
+       "Chương trình thành viên trung tâm nghệ thuật không được nhắc."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What should participants bring to class?",
+     "options": [
+      "A printed workbook and portfolio",
+      "Their own camera or suitable smartphone",
+      "Fourteen photographs from previous courses",
+      "A friend to model for portraits"
+     ],
+     "answer": 2,
+     "cue": "Participants should bring their own camera or a smartphone with manual controls",
+     "explain": {
+      "correct": "Học viên cần mang máy ảnh riêng hoặc điện thoại có chỉnh tay.",
+      "distractors": [
+       "Sổ tay in được tặng khi đăng ký sớm, không cần mang.",
+       "Không yêu cầu mười bốn ảnh từ khóa học trước.",
+       "Bạn làm mẫu chụp chân dung không được yêu cầu."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which statement about the course is NOT true?",
+     "options": [
+      "It requires previous photography experience.",
+      "It lasts for six weeks.",
+      "It includes weekly assignments.",
+      "It limits class size to fourteen."
+     ],
+     "answer": 0,
+     "cue": "designed for complete beginners, so no previous experience is required",
+     "explain": {
+      "correct": "Khóa dành cho người mới hoàn toàn nên không yêu cầu kinh nghiệm.",
+      "distractors": [
+       "Khóa học kéo dài sáu tuần theo đúng quảng cáo.",
+       "Bài tập hằng tuần là một phần của khóa học.",
+       "Lớp giới hạn mười bốn học viên để hướng dẫn cá nhân."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
