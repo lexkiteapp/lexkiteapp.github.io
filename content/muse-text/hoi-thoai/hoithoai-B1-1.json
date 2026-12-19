@@ -1,0 +1,1264 @@
+{
+ "dialogues": [
+  {
+   "id": "RP-B1-001",
+   "level": "B1",
+   "theme": "daily",
+   "title": "Talking about noisy neighbours",
+   "setting": "Your neighbours play loud music late at night and you cannot sleep. You knock on their door to talk politely about the problem.",
+   "settingVi": "Hàng xóm mở nhạc to vào đêm khuya khiến bạn không ngủ được. Bạn gõ cửa để trao đổi lịch sự về vấn đề này.",
+   "ai": {
+    "name": "Emma",
+    "role": "your neighbour"
+   },
+   "turns": [
+    {
+     "ai": "Oh, hello! Is everything all right? You look a little tired today.",
+     "options": [
+      {
+       "text": "Hi, Emma. Your music was terrible and I am very angry.",
+       "why": "Cách nói này quá gay gắt, dễ làm hàng xóm phòng thủ."
+      },
+      {
+       "text": "Hi, Emma. Could I talk to you about the music last night?",
+       "why": "Mở đầu nhẹ nhàng, nêu đúng vấn đề mà không buộc tội."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course. Was it too loud? We had some friends round for dinner.",
+     "options": [
+      {
+       "text": "Yes, it was quite loud after eleven, and I could not sleep.",
+       "why": "Nêu thời gian cụ thể và ảnh hưởng tới giấc ngủ."
+      },
+      {
+       "text": "Yes. You must stop music forever in this building.",
+       "why": "Yêu cầu tuyệt đối, thiếu lịch sự và không thực tế."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I am really sorry. We did not realise the walls were so thin.",
+     "options": [
+      {
+       "text": "You should know everything about this building already.",
+       "why": "Câu này trách móc và nghe thiếu tôn trọng hàng xóm."
+      },
+      {
+       "text": "That is okay. I know you did not mean to disturb anyone.",
+       "why": "Thông cảm, giúp cuộc trò chuyện giữ không khí thân thiện."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you for telling me calmly. What time would be better for you?",
+     "options": [
+      {
+       "text": "Could you turn it down after ten on weekdays, please?",
+       "why": "Đề nghị cụ thể, hợp lý và có từ please lịch sự."
+      },
+      {
+       "text": "Music must finish at six every day, no discussion.",
+       "why": "Giọng ra lệnh cứng nhắc, không để đối phương thương lượng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That sounds fair. We can also move the speaker away from your wall.",
+     "options": [
+      {
+       "text": "That would help a lot. I really appreciate you understanding.",
+       "why": "Cảm ơn sự hợp tác, củng cố quan hệ hàng xóm tốt."
+      },
+      {
+       "text": "Good. Do it now and do not forget.",
+       "why": "Câu mệnh lệnh cộc, làm mất thiện cảm vừa tạo được."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "No problem at all. Do you have to get up early for work?",
+     "options": [
+      {
+       "text": "Yes. My job is important, yours is not.",
+       "why": "So sánh công việc khiến câu nói nghe coi thường người khác."
+      },
+      {
+       "text": "Yes, I start at seven, so I need enough sleep.",
+       "why": "Giải thích ngắn gọn lý do cần yên tĩnh buổi tối."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That must be hard. Please tell me if it happens again.",
+     "options": [
+      {
+       "text": "I will, thank you. I hope you still enjoyed your dinner.",
+       "why": "Kết thúc thân thiện, không chỉ tập trung vào phàn nàn."
+      },
+      {
+       "text": "I will call the police immediately next time, understand?",
+       "why": "Đe dọa ngay lập tức là quá mức và gây căng thẳng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "We did, thanks. Would you like to join us next Saturday evening?",
+     "options": [
+      {
+       "text": "Maybe. Only if your music is not loud.",
+       "why": "Điều kiện kèm theo nghe vẫn còn giận và thiếu thân thiện."
+      },
+      {
+       "text": "That sounds lovely. Thanks for inviting me, Emma.",
+       "why": "Nhận lời ấm áp, cho thấy mọi chuyện đã ổn thỏa."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-002",
+   "level": "B1",
+   "theme": "travel",
+   "title": "Changing your flight date",
+   "setting": "You booked a flight for Friday but a family event has moved. You call the airline to change your ticket to the following Monday.",
+   "settingVi": "Bạn đã đặt chuyến bay vào thứ Sáu nhưng việc gia đình bị đổi lịch. Bạn gọi hãng hàng không để đổi vé sang thứ Hai tuần sau.",
+   "ai": {
+    "name": "Carlos",
+    "role": "airline agent"
+   },
+   "turns": [
+    {
+     "ai": "Good morning. How can I help you with your booking today?",
+     "options": [
+      {
+       "text": "Hello. I would like to change my flight to another date, please.",
+       "why": "Nêu yêu cầu đổi chuyến rõ ràng và lịch sự."
+      },
+      {
+       "text": "Hello. Change my flight now, I do not like Friday.",
+       "why": "Câu mệnh lệnh thiếu lịch sự khi nói với nhân viên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Certainly. Can I have your booking reference and your full name?",
+     "options": [
+      {
+       "text": "Of course. The reference is KX four two, and I am Linh Tran.",
+       "why": "Cung cấp thông tin cần thiết để nhân viên kiểm tra vé."
+      },
+      {
+       "text": "Why do you need my name? Just change the ticket.",
+       "why": "Từ chối cung cấp thông tin khiến việc đổi vé không thể tiếp tục."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you. I can see your flight leaves this Friday morning.",
+     "options": [
+      {
+       "text": "Yes, Friday is bad. Monday is more better for me.",
+       "why": "More better sai ngữ pháp, nên dùng better hoặc instead."
+      },
+      {
+       "text": "That is right, but I need to travel on Monday instead.",
+       "why": "Nêu ngày muốn đổi một cách ngắn gọn, chính xác."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "There is a seat on the Monday morning flight at nine thirty.",
+     "options": [
+      {
+       "text": "Nine thirty is okay. Give me that seat quickly.",
+       "why": "Giục giã nhân viên nghe thiếu kiên nhẫn và cộc."
+      },
+      {
+       "text": "That time works well for me. Is there any extra charge?",
+       "why": "Hỏi phí đổi vé trước khi xác nhận là rất hợp lý."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "The ticket price is the same, but there is a small change fee.",
+     "options": [
+      {
+       "text": "I understand. How much is the fee altogether, please?",
+       "why": "Hỏi tổng phí để cân nhắc trước khi quyết định."
+      },
+      {
+       "text": "Fee? No, I do not want pay anything extra.",
+       "why": "Thiếu to trước pay và giọng từ chối nghe khá cứng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "It is twenty dollars. Shall I go ahead and change it?",
+     "options": [
+      {
+       "text": "Yes, do it. Money is not my problem.",
+       "why": "Câu nói nghe khoe khoang, không phù hợp ngữ cảnh."
+      },
+      {
+       "text": "Yes, please go ahead. I will pay by card.",
+       "why": "Xác nhận rõ ràng và nói cách thanh toán tiện lợi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "All done. Your new flight is confirmed for Monday morning.",
+     "options": [
+      {
+       "text": "Good. Send ticket to me now, please hurry.",
+       "why": "Giục nhân viên không cần thiết, nghe thiếu lịch sự."
+      },
+      {
+       "text": "Great, thank you. Will you send the new ticket by email?",
+       "why": "Hỏi vé điện tử giúp kiểm tra lại thông tin chuyến bay."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, it will arrive within an hour. Anything else I can do?",
+     "options": [
+      {
+       "text": "No, that is everything. Thank you for your help, Carlos.",
+       "why": "Cảm ơn và kết thúc cuộc gọi lịch sự, tự nhiên."
+      },
+      {
+       "text": "No. That is all. Bye bye now.",
+       "why": "Kết thúc quá cụt, thiếu lời cảm ơn với nhân viên."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-003",
+   "level": "B1",
+   "theme": "work",
+   "title": "Discussing a team deadline",
+   "setting": "Your team must finish a report by Thursday, but some data is still missing. You meet your team leader to discuss a realistic plan.",
+   "settingVi": "Nhóm của bạn phải hoàn thành báo cáo vào thứ Năm nhưng còn thiếu dữ liệu. Bạn gặp trưởng nhóm để bàn kế hoạch khả thi.",
+   "ai": {
+    "name": "James",
+    "role": "team leader"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for coming. How is the report going so far?",
+     "options": [
+      {
+       "text": "The report is bad. We cannot finish anything at all.",
+       "why": "Nói quá tiêu cực, không cho trưởng nhóm thông tin cụ thể."
+      },
+      {
+       "text": "Most sections are finished, but we are still waiting for some data.",
+       "why": "Báo cáo tiến độ thật, đồng thời nêu rõ điểm còn thiếu."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Which data are you waiting for, and who is responsible?",
+     "options": [
+      {
+       "text": "Some numbers. I do not know who has them.",
+       "why": "Mơ hồ như vậy khiến trưởng nhóm khó hỗ trợ nhóm."
+      },
+      {
+       "text": "The sales figures from last month. Anna promised them yesterday.",
+       "why": "Chỉ rõ loại dữ liệu và người phụ trách liên quan."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Have you reminded Anna about the deadline this Thursday?",
+     "options": [
+      {
+       "text": "Yes, I emailed her this morning, but she has not replied yet.",
+       "why": "Cho thấy bạn đã chủ động nhắc và chờ phản hồi."
+      },
+      {
+       "text": "No. It is her job, not my problem.",
+       "why": "Đổ trách nhiệm hoàn toàn nghe thiếu tinh thần đồng đội."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I see. What parts can the team finish without those figures?",
+     "options": [
+      {
+       "text": "We can finish the introduction, the charts and the recommendations.",
+       "why": "Đề xuất phần việc làm được ngay để không lãng phí thời gian."
+      },
+      {
+       "text": "Nothing. We must wait and do no work.",
+       "why": "Chờ đợi thụ động làm chậm tiến độ không cần thiết."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Good idea. Do you think Thursday is still realistic for us?",
+     "options": [
+      {
+       "text": "Thursday is impossible. We need one more month.",
+       "why": "Xin thêm một tháng là quá mức, thiếu cơ sở cụ thể."
+      },
+      {
+       "text": "It will be tight, but possible if the data arrives tomorrow.",
+       "why": "Đánh giá thực tế, kèm điều kiện rõ ràng về dữ liệu."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Agreed. I will call Anna today and ask her directly.",
+     "options": [
+      {
+       "text": "Thank you. That would really help us stay on schedule.",
+       "why": "Cảm ơn sự hỗ trợ, giữ không khí hợp tác trong nhóm."
+      },
+      {
+       "text": "Finally. You should have done that last week.",
+       "why": "Trách trưởng nhóm như vậy nghe thiếu tôn trọng cấp trên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Let us meet again tomorrow afternoon to check progress together.",
+     "options": [
+      {
+       "text": "That suits me. I will bring an updated draft for everyone.",
+       "why": "Cam kết mang bản nháp mới, thể hiện sự chuẩn bị chu đáo."
+      },
+      {
+       "text": "Tomorrow again? Meetings are always a waste of time.",
+       "why": "Chê cuộc họp thẳng thừng dễ gây ấn tượng xấu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Perfect. Is there anything else worrying you about this project?",
+     "options": [
+      {
+       "text": "Everything worries me. This project is a disaster.",
+       "why": "Phóng đại vấn đề khiến bạn trông thiếu tự tin."
+      },
+      {
+       "text": "Not really. I feel better now that we have a clear plan.",
+       "why": "Thể hiện sự yên tâm sau khi đã thống nhất kế hoạch."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-004",
+   "level": "B1",
+   "theme": "daily",
+   "title": "Viewing a flat to rent",
+   "setting": "You are looking for a small flat near your office. An estate agent shows you a one-bedroom flat and answers your questions.",
+   "settingVi": "Bạn đang tìm một căn hộ nhỏ gần văn phòng. Nhân viên môi giới dẫn bạn xem căn hộ một phòng ngủ và trả lời câu hỏi.",
+   "ai": {
+    "name": "Ama",
+    "role": "estate agent"
+   },
+   "turns": [
+    {
+     "ai": "Welcome! This is the living room. What do you think of it?",
+     "options": [
+      {
+       "text": "It is bright and spacious. Does it get much sunlight in winter?",
+       "why": "Khen điểm tốt rồi hỏi thêm thông tin hữu ích."
+      },
+      {
+       "text": "It is okay. The room is big enough, I suppose.",
+       "why": "Nhận xét hờ hững, không giúp tìm hiểu căn hộ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Yes, the large windows face south, so it stays warm.",
+     "options": [
+      {
+       "text": "Warm is good. I hate cold rooms very much.",
+       "why": "Chỉ nói cảm xúc cá nhân, bỏ qua thông tin cần biết."
+      },
+      {
+       "text": "That is great. Is the furniture included in the rent?",
+       "why": "Hỏi đồ đạc đi kèm là điểm quan trọng khi thuê nhà."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "The sofa and table stay, but the owner will take the television.",
+     "options": [
+      {
+       "text": "I see. Could I bring my own desk for working from home?",
+       "why": "Hỏi về bàn làm việc phù hợp với nhu cầu thực tế."
+      },
+      {
+       "text": "No television? Then this flat is not good.",
+       "why": "Kết luận vội vàng chỉ vì một món đồ thiếu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course, there is plenty of space near the window.",
+     "options": [
+      {
+       "text": "Good. Tell me the price now, please.",
+       "why": "Giọng hỏi giá hơi cộc dù có thêm please."
+      },
+      {
+       "text": "Perfect. How much is the monthly rent, including bills?",
+       "why": "Hỏi rõ tiền thuê gồm hóa đơn tránh hiểu nhầm sau này."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "It is eight hundred a month, and bills are about one hundred extra.",
+     "options": [
+      {
+       "text": "Eight hundred is expensive. Make it cheaper for me.",
+       "why": "Đòi giảm giá thẳng thừng với môi giới nghe thiếu khéo léo."
+      },
+      {
+       "text": "That is within my budget. When could I move in?",
+       "why": "Xác nhận ngân sách và hỏi thời gian dọn vào ở."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "The flat is free from the first of next month.",
+     "options": [
+      {
+       "text": "That works for me. Is there a deposit to pay first?",
+       "why": "Hỏi tiền đặt cọc là bước cần thiết trước khi thuê."
+      },
+      {
+       "text": "Next month is fine. I will bring my bags tomorrow.",
+       "why": "Nói dọn vào ngày mai mâu thuẫn với thời gian trống."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Yes, one month of rent, returned when you leave the flat.",
+     "options": [
+      {
+       "text": "Deposit again? Landlords always want too much money.",
+       "why": "Phàn nàn chung chung không giúp làm rõ điều khoản."
+      },
+      {
+       "text": "Understood. Are pets allowed in the building at all?",
+       "why": "Hỏi quy định thú cưng trước khi quyết định thuê."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Small cats are fine, but dogs need the landlord's permission.",
+     "options": [
+      {
+       "text": "I only have a cat, so that should be fine. Thank you.",
+       "why": "Xác nhận tình huống của mình khớp với quy định tòa nhà."
+      },
+      {
+       "text": "My cat is small. No problem then, goodbye.",
+       "why": "Kết thúc cụt, thiếu lời cảm ơn với nhân viên môi giới."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-005",
+   "level": "B1",
+   "theme": "service",
+   "title": "Returning a damaged online order",
+   "setting": "A lamp you ordered online arrived with a cracked shade. You contact customer service to arrange a replacement or a refund.",
+   "settingVi": "Chiếc đèn bạn đặt trực tuyến bị nứt chụp khi giao tới. Bạn liên hệ bộ phận chăm sóc khách hàng để đổi hàng hoặc hoàn tiền.",
+   "ai": {
+    "name": "James",
+    "role": "customer service agent"
+   },
+   "turns": [
+    {
+     "ai": "Hello, thank you for contacting us. How can I help you?",
+     "options": [
+      {
+       "text": "Hi. Your lamp is broken. I want money back now.",
+       "why": "Đòi tiền ngay, chưa giải thích rõ vấn đề gặp phải."
+      },
+      {
+       "text": "Hi. My lamp arrived yesterday, but the shade is cracked.",
+       "why": "Mô tả đúng tình trạng hàng hỏng, giọng bình tĩnh."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I am sorry about that. Could you describe the damage, please?",
+     "options": [
+      {
+       "text": "There is a long crack across the shade, near the top.",
+       "why": "Miêu tả vị trí vết nứt giúp nhân viên xử lý nhanh."
+      },
+      {
+       "text": "It is damaged. That is all you need know.",
+       "why": "Thiếu to trước know và câu trả lời quá cụt."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you. Did the box look damaged when it arrived?",
+     "options": [
+      {
+       "text": "The box was ugly. Delivery people are always careless.",
+       "why": "Nhận xét chung chung, đổ lỗi mà không có bằng chứng."
+      },
+      {
+       "text": "Yes, one corner was crushed, so it probably happened in transit.",
+       "why": "Cung cấp dấu hiệu hộp móp, hỗ trợ việc khiếu nại vận chuyển."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That helps. Would you prefer a replacement or a full refund?",
+     "options": [
+      {
+       "text": "A replacement, please, if the same lamp is still available.",
+       "why": "Nêu lựa chọn rõ ràng kèm điều kiện còn hàng."
+      },
+      {
+       "text": "Replacement or refund, both is fine, you decide.",
+       "why": "Both is sai ngữ pháp và để nhân viên tự quyết."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "It is in stock. We will send a new one tomorrow morning.",
+     "options": [
+      {
+       "text": "Thank you. Do I need to return the damaged lamp first?",
+       "why": "Hỏi thủ tục trả hàng hỏng để làm đúng quy trình."
+      },
+      {
+       "text": "Good. Send it fast, I need light tonight.",
+       "why": "Giục giao nhanh nghe thiếu kiên nhẫn với nhân viên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "No, you can keep it or recycle it. We do not need it back.",
+     "options": [
+      {
+       "text": "Okay. I will throw it in the street then.",
+       "why": "Vứt đồ ra đường là hành động không phù hợp."
+      },
+      {
+       "text": "That is convenient. Will I get a tracking number by email?",
+       "why": "Hỏi mã theo dõi giúp bạn chủ động nhận hàng mới."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, the email will arrive tonight with all the details.",
+     "options": [
+      {
+       "text": "Perfect. Thank you for sorting this out so quickly.",
+       "why": "Cảm ơn cách xử lý nhanh, kết thúc tích cực."
+      },
+      {
+       "text": "Fine. I hope the next lamp is not broken too.",
+       "why": "Câu nói vẫn còn giọng nghi ngờ, thiếu thiện cảm."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "You are welcome. Is there anything else I can help with?",
+     "options": [
+      {
+       "text": "No. Nothing else. Goodbye.",
+       "why": "Kết thúc quá ngắn, thiếu lời cảm ơn cần thiết."
+      },
+      {
+       "text": "No, that is everything. Have a good day, James.",
+       "why": "Kết thúc lịch sự và chúc nhân viên một ngày tốt lành."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-006",
+   "level": "B1",
+   "theme": "study",
+   "title": "Organising a study group",
+   "setting": "Your final exams are in three weeks and you want to revise with classmates. You suggest a study group and agree on a schedule together.",
+   "settingVi": "Kỳ thi cuối kỳ còn ba tuần nữa và bạn muốn ôn tập cùng bạn học. Bạn đề xuất lập nhóm học và cùng thống nhất lịch học.",
+   "ai": {
+    "name": "Emma",
+    "role": "your classmate"
+   },
+   "turns": [
+    {
+     "ai": "Hi! Are you ready for the exams next month at all?",
+     "options": [
+      {
+       "text": "Not really. Would you like to start a study group together?",
+       "why": "Đề xuất nhóm học là giải pháp tích cực, cụ thể."
+      },
+      {
+       "text": "No. Exams are terrible and I know nothing.",
+       "why": "Chỉ than phiền, không đưa ra kế hoạch ôn tập."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That is a great idea. Who else should we invite to join?",
+     "options": [
+      {
+       "text": "Maybe Minh and Sara. They are good at different subjects.",
+       "why": "Chọn bạn có thế mạnh khác nhau giúp nhóm bổ trợ tốt."
+      },
+      {
+       "text": "Everyone. The whole class can come to my house.",
+       "why": "Mời cả lớp khiến nhóm quá đông, khó tập trung."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Good thinking. When could we meet each week for revision?",
+     "options": [
+      {
+       "text": "Any time. I never have plans in the evening.",
+       "why": "Nói không bao giờ có kế hoạch nghe hơi buồn và mơ hồ."
+      },
+      {
+       "text": "How about Tuesday and Thursday evenings, after our last class?",
+       "why": "Đề xuất ngày giờ cụ thể để mọi người dễ sắp xếp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That works for me. Where should we study, the library?",
+     "options": [
+      {
+       "text": "Library is boring. Let us study in a noisy cafe.",
+       "why": "Quán ồn ào không thích hợp cho việc tập trung học."
+      },
+      {
+       "text": "Yes, the library has quiet rooms we can book online.",
+       "why": "Phòng yên tĩnh trong thư viện phù hợp để ôn thi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Agreed. Which subject should we start with this Tuesday?",
+     "options": [
+      {
+       "text": "Biology, because the exam is first and I find it hardest.",
+       "why": "Ưu tiên môn thi trước và khó nhất là hợp lý."
+      },
+      {
+       "text": "Biology is hard. I hate it more than everything.",
+       "why": "Chỉ nói ghét môn học, không giúp lập kế hoạch."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Same here. Shall we each prepare questions for the others?",
+     "options": [
+      {
+       "text": "No, questions are extra work. Just read the book.",
+       "why": "Chỉ đọc sách thụ động kém hiệu quả khi ôn thi."
+      },
+      {
+       "text": "Yes, that way we can test each other and find weak areas.",
+       "why": "Chuẩn bị câu hỏi giúp kiểm tra hiểu biết lẫn nhau."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Perfect. I will message Minh and Sara tonight about the plan.",
+     "options": [
+      {
+       "text": "Okay, you do everything. I will just arrive.",
+       "why": "Để bạn làm hết nghe thiếu công bằng và ỷ lại."
+      },
+      {
+       "text": "Thanks. I will book the library room for Tuesday evening.",
+       "why": "Chia việc rõ ràng, thể hiện trách nhiệm với nhóm."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Great, see you Tuesday. I feel more confident already now.",
+     "options": [
+      {
+       "text": "Me too. Studying together will make revision much easier.",
+       "why": "Kết thúc lạc quan, củng cố động lực học nhóm."
+      },
+      {
+       "text": "See you. I still think we will fail.",
+       "why": "Bi quan như vậy làm giảm tinh thần của cả nhóm."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-007",
+   "level": "B1",
+   "theme": "work",
+   "title": "Asking a mentor for advice",
+   "setting": "You have worked in marketing for two years and want to grow. You meet your mentor to ask how to prepare for a senior role.",
+   "settingVi": "Bạn đã làm marketing hai năm và muốn phát triển hơn. Bạn gặp người cố vấn để hỏi cách chuẩn bị cho vị trí cấp cao hơn.",
+   "ai": {
+    "name": "Ama",
+    "role": "your mentor"
+   },
+   "turns": [
+    {
+     "ai": "It is good to see you. What would you like to discuss today?",
+     "options": [
+      {
+       "text": "I need a better job. Tell me what to do.",
+       "why": "Ra lệnh cho cố vấn nghe thiếu tôn trọng người đi trước."
+      },
+      {
+       "text": "Thank you for meeting me. I would like advice about my career.",
+       "why": "Nêu mục đích buổi gặp rõ ràng và lịch sự."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course. Where do you hope to be in two years?",
+     "options": [
+      {
+       "text": "I want to be rich and famous, obviously.",
+       "why": "Mục tiêu mơ hồ, nghe thiếu nghiêm túc về nghề nghiệp."
+      },
+      {
+       "text": "I would like to lead a small team and manage bigger projects.",
+       "why": "Mục tiêu cụ thể, thực tế trong hai năm tới."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is a sensible goal. What skills do you need most?",
+     "options": [
+      {
+       "text": "Probably presenting to clients and planning budgets more confidently.",
+       "why": "Chỉ ra hai kỹ năng cụ thể cần cải thiện nhất."
+      },
+      {
+       "text": "I need all skills. I am not good at anything.",
+       "why": "Tự hạ thấp bản thân, không giúp cố vấn định hướng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Both matter. Have you asked your manager for bigger tasks?",
+     "options": [
+      {
+       "text": "Not yet. I was worried she might think I am not ready.",
+       "why": "Thừa nhận lo lắng thật, mở đường cho lời khuyên phù hợp."
+      },
+      {
+       "text": "No. My manager never helps me with anything.",
+       "why": "Đổ lỗi cho quản lý nghe tiêu cực, thiếu bằng chứng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Most managers like ambition. Could you volunteer for the next campaign?",
+     "options": [
+      {
+       "text": "Maybe. Campaigns are a lot of work though.",
+       "why": "Ngại việc như vậy mâu thuẫn với mục tiêu thăng tiến."
+      },
+      {
+       "text": "Yes, I could offer to lead the social media part.",
+       "why": "Đề xuất nhận phần việc cụ thể để chứng minh năng lực."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is a good start. How will you improve your presenting?",
+     "options": [
+      {
+       "text": "I plan to join a speaking club and practise every week.",
+       "why": "Kế hoạch luyện tập đều đặn rất thuyết phục với cố vấn."
+      },
+      {
+       "text": "Presenting is easy. I do not need practice.",
+       "why": "Chủ quan như vậy dễ khiến cố vấn nghi ngờ thái độ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Excellent. Shall we meet again in a month to review progress?",
+     "options": [
+      {
+       "text": "That would be helpful. I will bring notes on what I tried.",
+       "why": "Cam kết ghi chép kết quả để buổi sau hiệu quả hơn."
+      },
+      {
+       "text": "A month is long. Can we meet every day instead?",
+       "why": "Đòi gặp hằng ngày là quá nhiều với người cố vấn."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Perfect. Remember, small steps every week really add up over time.",
+     "options": [
+      {
+       "text": "Okay. I hope I become a manager very soon.",
+       "why": "Chỉ hy vọng thăng chức nhanh, bỏ qua quá trình cố gắng."
+      },
+      {
+       "text": "Thank you, Ama. I feel much clearer about my next steps.",
+       "why": "Cảm ơn và tóm lại cảm nhận sau buổi cố vấn."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-008",
+   "level": "B1",
+   "theme": "travel",
+   "title": "Booking a guided city tour",
+   "setting": "You are visiting a new city for the weekend with your sister. You book a guided walking tour to learn about its history.",
+   "settingVi": "Bạn đến thăm một thành phố mới vào cuối tuần cùng chị gái. Bạn đặt tour đi bộ có hướng dẫn để tìm hiểu lịch sử nơi đây.",
+   "ai": {
+    "name": "Carlos",
+    "role": "tour guide"
+   },
+   "turns": [
+    {
+     "ai": "Hello! Are you interested in one of our city tours today?",
+     "options": [
+      {
+       "text": "Yes, please. We would like a walking tour tomorrow morning.",
+       "why": "Nêu loại tour và thời gian mong muốn rõ ràng."
+      },
+      {
+       "text": "Yes. Show us the city, we know nothing here.",
+       "why": "Câu nói nghe ra lệnh, thiếu lịch sự với hướng dẫn viên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "We have a history tour at ten and a food tour at two.",
+     "options": [
+      {
+       "text": "History is boring. Food is always better, right?",
+       "why": "Chê lịch sử chán trong khi bạn muốn tìm hiểu thành phố."
+      },
+      {
+       "text": "The history tour sounds perfect. How long does it last?",
+       "why": "Chọn tour lịch sử và hỏi thời lượng rất hợp lý."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "About two hours, with a short coffee break in the middle.",
+     "options": [
+      {
+       "text": "That is fine. How much are tickets for two adults?",
+       "why": "Hỏi giá vé cho hai người để chuẩn bị ngân sách."
+      },
+      {
+       "text": "Two hours walking? My feet will die.",
+       "why": "Phóng đại mệt mỏi nghe thiếu nghiêm túc khi đặt tour."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Twenty dollars each, and children under twelve go free.",
+     "options": [
+      {
+       "text": "Twenty is a lot. Can we pay ten instead?",
+       "why": "Mặc cả nửa giá nghe không phù hợp với tour cố định."
+      },
+      {
+       "text": "Great. Where do we meet the group in the morning?",
+       "why": "Hỏi điểm tập trung giúp tránh đến muộn ngày mai."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Outside the old town hall, next to the big clock tower.",
+     "options": [
+      {
+       "text": "Town hall, clock tower, fine. We will find it somehow.",
+       "why": "Trả lời hờ hững, dễ lạc đường vào sáng mai."
+      },
+      {
+       "text": "Easy to find. Should we bring anything special with us?",
+       "why": "Hỏi đồ cần mang theo là chuẩn bị chu đáo."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Comfortable shoes and a bottle of water are enough.",
+     "options": [
+      {
+       "text": "Perfect. Can I pay by card now to book our places?",
+       "why": "Thanh toán trước giữ chỗ, tránh hết vé vào cuối tuần."
+      },
+      {
+       "text": "Shoes and water, okay. I wear sandals usually.",
+       "why": "Nói về dép không liên quan, bỏ qua việc đặt chỗ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Certainly. You are booked for tomorrow at ten in the morning.",
+     "options": [
+      {
+       "text": "Good. See you tomorrow, do not be late.",
+       "why": "Nhắc hướng dẫn viên đừng muộn nghe hơi thiếu lịch sự."
+      },
+      {
+       "text": "Thank you. Will the tour still run if it rains?",
+       "why": "Hỏi kế hoạch khi mưa là câu hỏi thực tế cần thiết."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, we go in all weather. I look forward to meeting you both!",
+     "options": [
+      {
+       "text": "We are looking forward to it too. See you tomorrow, Carlos.",
+       "why": "Đáp lại thân thiện, xác nhận sẽ tham gia tour."
+      },
+      {
+       "text": "Rain or not, we will come. Goodbye.",
+       "why": "Kết thúc khá cụt, thiếu lời cảm ơn hướng dẫn viên."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-009",
+   "level": "B1",
+   "theme": "social",
+   "title": "Discussing a novel together",
+   "setting": "Your book club has just finished reading a mystery novel set in a small village. You discuss the ending and the main characters together.",
+   "settingVi": "Câu lạc bộ sách của bạn vừa đọc xong một tiểu thuyết trinh thám ở ngôi làng nhỏ. Bạn cùng thảo luận về kết thúc và nhân vật chính.",
+   "ai": {
+    "name": "Emma",
+    "role": "book club friend"
+   },
+   "turns": [
+    {
+     "ai": "So, what did you think of the ending of the novel?",
+     "options": [
+      {
+       "text": "Ending was okay. Books are usually boring for me.",
+       "why": "Nhận xét chung chung, không đóng góp cho buổi thảo luận."
+      },
+      {
+       "text": "I was surprised. I never guessed the doctor was guilty.",
+       "why": "Chia sẻ bất ngờ cụ thể về nhân vật gây án."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Me neither! Which character did you like the most in it?",
+     "options": [
+      {
+       "text": "I liked the young police officer. She was brave and kind.",
+       "why": "Nêu nhân vật yêu thích kèm lý do rõ ràng."
+      },
+      {
+       "text": "All characters were fine. I forget their names.",
+       "why": "Quên tên nhân vật cho thấy bạn chưa đọc kỹ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "She was great. Did you find the middle chapters a bit slow?",
+     "options": [
+      {
+       "text": "Yes, very slow. I stopped reading for a week.",
+       "why": "Bỏ đọc một tuần nghe thiếu nhiệt tình với câu lạc bộ."
+      },
+      {
+       "text": "A little, but the village descriptions were beautiful to read.",
+       "why": "Cân bằng phê bình và khen ngợi, rất tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "True. Would you read another book by the same writer?",
+     "options": [
+      {
+       "text": "Definitely. I have already borrowed her first novel from the library.",
+       "why": "Thể hiện hứng thú tiếp tục đọc tác giả này."
+      },
+      {
+       "text": "Maybe not. One book from her is enough.",
+       "why": "Từ chối thẳng, làm cuộc trò chuyện khó tiếp nối."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Oh, that one is even better. Shall we choose it next?",
+     "options": [
+      {
+       "text": "Good idea. But let us ask the others what they prefer.",
+       "why": "Đề xuất nhưng vẫn tôn trọng ý kiến các thành viên khác."
+      },
+      {
+       "text": "Yes, choose it. Others must agree with us.",
+       "why": "Ép người khác đồng ý nghe thiếu dân chủ trong nhóm."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Fair enough. What did you think of the village setting itself?",
+     "options": [
+      {
+       "text": "Villages are small and quiet. Nothing special there.",
+       "why": "Nhận xét hời hợt, bỏ qua điểm hay của tiểu thuyết."
+      },
+      {
+       "text": "It felt real, like a place I could actually visit someday.",
+       "why": "Nhận xét bối cảnh sống động, giàu cảm xúc cá nhân."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I agree. The writer grew up in a village like that.",
+     "options": [
+      {
+       "text": "That explains the details. I enjoyed learning that, thanks.",
+       "why": "Kết nối thông tin tác giả với chi tiết trong truyện."
+      },
+      {
+       "text": "Writers always write about their own life, obviously.",
+       "why": "Khẳng định hiển nhiên nghe hơi coi thường người nói."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Shall we suggest a historical novel for next month instead?",
+     "options": [
+      {
+       "text": "Historical novels are old. I prefer modern stories only.",
+       "why": "Từ chối thể loại sách một cách cứng nhắc, thiếu cởi mở."
+      },
+      {
+       "text": "That sounds interesting. I have not read one for ages.",
+       "why": "Cởi mở với thể loại mới cho tháng tới."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-010",
+   "level": "B1",
+   "theme": "service",
+   "title": "Getting your car repaired",
+   "setting": "Your car has been making a strange noise when you brake. You take it to a garage and ask the mechanic to check it.",
+   "settingVi": "Xe của bạn phát ra tiếng lạ khi phanh. Bạn đưa xe tới gara và nhờ thợ máy kiểm tra giúp.",
+   "ai": {
+    "name": "Carlos",
+    "role": "car mechanic"
+   },
+   "turns": [
+    {
+     "ai": "Good morning. What seems to be the problem with your car?",
+     "options": [
+      {
+       "text": "Morning. It makes a strange noise whenever I use the brakes.",
+       "why": "Mô tả triệu chứng cụ thể giúp thợ chẩn đoán nhanh."
+      },
+      {
+       "text": "Morning. My car is broken. Fix it please.",
+       "why": "Nói chung chung là hỏng, thợ không biết kiểm tra đâu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I see. When did you first notice the noise happening?",
+     "options": [
+      {
+       "text": "About a week ago, and it is getting louder every day.",
+       "why": "Nêu thời gian và mức độ tăng dần của tiếng kêu."
+      },
+      {
+       "text": "Long time ago. I do not remember exactly.",
+       "why": "Trả lời mơ hồ khiến việc chẩn đoán khó hơn."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Does the car shake as well, or is it only the noise?",
+     "options": [
+      {
+       "text": "Car shakes, noise, everything is wrong with it.",
+       "why": "Phóng đại mọi thứ hỏng làm thợ khó xác định lỗi."
+      },
+      {
+       "text": "Only the noise. The brakes still feel normal to me.",
+       "why": "Phân biệt rõ chỉ có tiếng kêu, phanh vẫn bình thường."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "It sounds like worn brake pads. I will check them now.",
+     "options": [
+      {
+       "text": "Brake pads? Are you sure? Maybe it is the engine.",
+       "why": "Chất vấn thợ ngay lập tức nghe thiếu tin tưởng."
+      },
+      {
+       "text": "Thank you. How long will the check take, roughly?",
+       "why": "Hỏi thời gian kiểm tra để sắp xếp công việc."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "About twenty minutes. You can wait in the office if you like.",
+     "options": [
+      {
+       "text": "That is fine. Could you tell me the cost before repairing anything?",
+       "why": "Yêu cầu báo giá trước khi sửa là rất khôn ngoan."
+      },
+      {
+       "text": "Twenty minutes is long. I am a busy person.",
+       "why": "Khoe bận rộn nghe thiếu lịch sự với nhân viên gara."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. I will call you with a price before I start.",
+     "options": [
+      {
+       "text": "Okay. Call me, but do not waste my time.",
+       "why": "Nhắc đừng lãng phí thời gian nghe khá cộc."
+      },
+      {
+       "text": "Perfect, thank you. Here are my keys and phone number.",
+       "why": "Cung cấp chìa khóa và số điện thoại đầy đủ, hợp tác."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thanks. If the pads are worn, replacing them takes about an hour.",
+     "options": [
+      {
+       "text": "One hour? Mechanics always work very slowly.",
+       "why": "Chê thợ chậm nghe thiếu tôn trọng người đang giúp mình."
+      },
+      {
+       "text": "That is quicker than I expected. Is it safe to drive meanwhile?",
+       "why": "Hỏi độ an toàn khi lái xe trong lúc chờ sửa."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I would not drive far until we check. I will call you soon.",
+     "options": [
+      {
+       "text": "Understood. Thank you for your advice, Carlos. Speak soon.",
+       "why": "Tiếp nhận lời khuyên an toàn và cảm ơn thợ máy."
+      },
+      {
+       "text": "Fine, I will wait. Call me quickly please.",
+       "why": "Giục gọi nhanh nghe thiếu kiên nhẫn không cần thiết."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  }
+ ]
+}

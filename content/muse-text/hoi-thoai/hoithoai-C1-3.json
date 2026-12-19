@@ -1,0 +1,1264 @@
+{
+ "dialogues": [
+  {
+   "id": "RP-C1-021",
+   "level": "C1",
+   "theme": "work",
+   "title": "Easing cross-cultural team tension",
+   "setting": "You are facilitating a cross-cultural team where communication styles clash. Ease tension, clarify expectations and agree working norms everyone can respect.",
+   "settingVi": "Bạn điều phối một đội đa văn hóa nơi phong cách giao tiếp xung đột. Hãy giảm căng thẳng, làm rõ kỳ vọng và thống nhất quy tắc làm việc mọi người tôn trọng.",
+   "ai": {
+    "name": "Emma",
+    "role": "team member"
+   },
+   "turns": [
+    {
+     "ai": "Meetings feel tense lately; some colleagues speak bluntly while others withdraw completely from discussion.",
+     "options": [
+      {
+       "text": "Different norms about directness may collide, not anyone intending disrespect towards colleagues in meetings here.",
+       "why": "Dịch từng chữ khiến ý về đội đa văn hóa nghe gượng và thiếu tinh tế."
+      },
+      {
+       "text": "Different norms around directness may be colliding, rather than anyone intending disrespect towards colleagues.",
+       "why": "Lập luận về đội đa văn hóa chặt chẽ, collocation tự nhiên, giọng trang trọng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Silence is interpreted as agreement, yet sometimes it clearly signals discomfort. How do we check?",
+     "options": [
+      {
+       "text": "Explicitly inviting written input afterwards gives quieter colleagues a safer channel to raise concerns.",
+       "why": "Hedging khéo léo giúp quan điểm về đội đa văn hóa mềm mại mà rõ ràng."
+      },
+      {
+       "text": "Inviting written input afterwards gives quieter colleagues safer channel to raise concerns with the team.",
+       "why": "Register chưa hợp bối cảnh trang trọng khi nhắc tới đội đa văn hóa."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Deadlines also mean different things to different people. How do we align expectations without stereotyping?",
+     "options": [
+      {
+       "text": "Agreeing concrete milestones and escalation routes relies on shared process, not cultural assumptions about people.",
+       "why": "Thiếu hedging nên nhận định về đội đa văn hóa nghe cứng và tuyệt đối."
+      },
+      {
+       "text": "By agreeing concrete milestones and escalation routes, we rely on shared process rather than cultural assumptions.",
+       "why": "Cách diễn đạt đội đa văn hóa tinh tế, đúng register và rất thuyết phục."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Humour occasionally misfires across languages. Should we discourage it altogether to stay safe?",
+     "options": [
+      {
+       "text": "Not altogether; gentle humour builds rapport, provided we notice when jokes exclude rather than include.",
+       "why": "Dùng discourse marker hợp lý, ý về đội đa văn hóa mạch lạc tự nhiên."
+      },
+      {
+       "text": "Not altogether; gentle humour builds rapport, if we notice jokes exclude rather than include people.",
+       "why": "Cách nói về đội đa văn hóa hơi cộc, collocation chưa thật tự nhiên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Feedback is the hardest area. How can criticism be honest without causing loss of face?",
+     "options": [
+      {
+       "text": "Focusing work not person, offering privately first, preserves dignity while remaining candid with colleagues always.",
+       "why": "Collocation sai nhẹ làm câu về đội đa văn hóa kém chuyên nghiệp rõ rệt."
+      },
+      {
+       "text": "Focusing on work rather than person, and offering it privately first, preserves dignity while remaining candid.",
+       "why": "Collocation chuẩn khiến đề xuất về đội đa văn hóa nghe chuyên nghiệp hơn hẳn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Hierarchy expectations differ too; junior staff hesitate to challenge senior colleagues in meetings.",
+     "options": [
+      {
+       "text": "Leaders inviting challenge explicitly, and rewarding it visibly, gradually makes dissent feel safer for everyone.",
+       "why": "Giọng điệu cân bằng, nhượng bộ hợp lý khi bàn về đội đa văn hóa."
+      },
+      {
+       "text": "Leaders inviting challenge explicitly and rewarding visibly gradually makes dissent feel safer for everyone involved.",
+       "why": "Câu nói về đội đa văn hóa nghe dịch máy, không tự nhiên như bản ngữ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What ground rules would help us navigate disagreement before it hardens into personal conflict?",
+     "options": [
+      {
+       "text": "Assuming good intent, paraphrasing before rebutting, pausing heated discussions are simple but powerful norms together.",
+       "why": "Lời lẽ về đội đa văn hóa hơi suồng sã so với tình huống này."
+      },
+      {
+       "text": "Assuming good intent, paraphrasing before rebutting, and pausing heated discussions are simple but powerful norms.",
+       "why": "Câu văn về đội đa văn hóa súc tích, lịch sự và giàu sắc thái."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I feel more hopeful already. Shall we draft these norms together and review them monthly?",
+     "options": [
+      {
+       "text": "Yes, co-creating them will give everyone ownership, rather than imposing rules from above.",
+       "why": "Cách đặt vấn đề đội đa văn hóa khéo, tránh đối đầu không cần thiết."
+      },
+      {
+       "text": "Yes, co-creating gives everyone ownership, rather than imposing rules from above on the whole team.",
+       "why": "Giọng điệu về đội đa văn hóa quá thẳng, dễ gây cảm giác đối đầu."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-022",
+   "level": "C1",
+   "theme": "social",
+   "title": "Pitching a museum exhibition",
+   "setting": "You are pitching an exhibition idea to a museum curator. Present theme, objects, audience and educational value while addressing conservation and cost concerns.",
+   "settingVi": "Bạn thuyết trình ý tưởng triển lãm với giám tuyển bảo tàng. Hãy trình bày chủ đề, hiện vật, khán giả và giá trị giáo dục, đồng thời xử lý lo ngại bảo tồn và chi phí.",
+   "ai": {
+    "name": "James",
+    "role": "museum curator"
+   },
+   "turns": [
+    {
+     "ai": "What is the central idea of your exhibition, and why does it matter now?",
+     "options": [
+      {
+       "text": "It explores how ordinary objects carry migration stories, making large historical movements intimately tangible.",
+       "why": "Từ vựng học thuật về triển lãm bảo tàng chính xác, không hề khoa trương."
+      },
+      {
+       "text": "It explores ordinary objects carrying migration stories, making large historical movements intimately tangible for visitors.",
+       "why": "Cách diễn đạt triển lãm bảo tàng đơn giản quá mức, thiếu sắc thái cần thiết."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Many objects are fragile or privately owned. How realistic is securing loans for display?",
+     "options": [
+      {
+       "text": "Several lenders expressed interest, and replicas fill gaps without compromising narrative integrity of exhibition overall.",
+       "why": "Từ chọn về triển lãm bảo tàng chưa chuẩn, làm ý bị lệch nhẹ."
+      },
+      {
+       "text": "Several lenders have expressed interest, and replicas could fill gaps without compromising the narrative integrity.",
+       "why": "Lời đáp về triển lãm bảo tàng điềm tĩnh, có căn cứ và tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who is the intended audience, beyond specialists already fascinated by this period of history?",
+     "options": [
+      {
+       "text": "Families and school groups, I hope, since personal stories provide an accessible entry point.",
+       "why": "Lập luận về triển lãm bảo tàng chặt chẽ, collocation tự nhiên, giọng trang trọng."
+      },
+      {
+       "text": "Families and school groups, since personal stories provide accessible entry point for general visitors too.",
+       "why": "Dịch từng chữ khiến ý về triển lãm bảo tàng nghe gượng và thiếu tinh tế."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Conservation requirements could be costly. Which pieces genuinely need controlled conditions throughout the run?",
+     "options": [
+      {
+       "text": "Textiles and photographs are most vulnerable, so concentrating resources there is prudent and proportionate overall.",
+       "why": "Register chưa hợp bối cảnh trang trọng khi nhắc tới triển lãm bảo tàng."
+      },
+      {
+       "text": "Textiles and photographs are most vulnerable, so concentrating resources there would be prudent and proportionate.",
+       "why": "Hedging khéo léo giúp quan điểm về triển lãm bảo tàng mềm mại mà rõ ràng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Interactive elements are fashionable, yet they can trivialise serious subjects. How would you handle that?",
+     "options": [
+      {
+       "text": "Interactions should deepen reflection, perhaps through recorded testimony, rather than turning suffering into entertainment.",
+       "why": "Cách diễn đạt triển lãm bảo tàng tinh tế, đúng register và rất thuyết phục."
+      },
+      {
+       "text": "Interactions should deepen reflection through recorded testimony, not turn suffering into entertainment for museum visitors.",
+       "why": "Thiếu hedging nên nhận định về triển lãm bảo tàng nghe cứng và tuyệt đối."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "How would the exhibition serve local communities whose histories it represents, beyond attracting visitors?",
+     "options": [
+      {
+       "text": "Co-curating sections with community members ensures representation is collaborative, not extractive or tokenistic at all.",
+       "why": "Cách nói về triển lãm bảo tàng hơi cộc, collocation chưa thật tự nhiên."
+      },
+      {
+       "text": "Co-curating sections with community members would ensure representation is collaborative, not merely extractive or tokenistic.",
+       "why": "Dùng discourse marker hợp lý, ý về triển lãm bảo tàng mạch lạc tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Funding is competitive this year. What makes this proposal distinctive enough to prioritise?",
+     "options": [
+      {
+       "text": "Its combination of intimate objects and community voices offers something our permanent galleries currently lack.",
+       "why": "Collocation chuẩn khiến đề xuất về triển lãm bảo tàng nghe chuyên nghiệp hơn hẳn."
+      },
+      {
+       "text": "Combination of intimate objects and community voices offers something permanent galleries currently lack for visitors.",
+       "why": "Collocation sai nhẹ làm câu về triển lãm bảo tàng kém chuyên nghiệp rõ rệt."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "It is an intriguing proposal. Please send a detailed object list and indicative budget soon.",
+     "options": [
+      {
+       "text": "I will, and thanks for probing questions; they strengthen final submission considerably for the museum.",
+       "why": "Câu nói về triển lãm bảo tàng nghe dịch máy, không tự nhiên như bản ngữ."
+      },
+      {
+       "text": "I will, and I appreciate your probing questions; they will strengthen the final submission considerably.",
+       "why": "Giọng điệu cân bằng, nhượng bộ hợp lý khi bàn về triển lãm bảo tàng."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-023",
+   "level": "C1",
+   "theme": "work",
+   "title": "Discussing data governance responsibilities",
+   "setting": "You are meeting a data governance officer about a new project. Clarify ownership, retention, access controls and accountability for sensitive organisational data.",
+   "settingVi": "Bạn gặp cán bộ quản trị dữ liệu về một dự án mới. Hãy làm rõ quyền sở hữu, lưu giữ, kiểm soát truy cập và trách nhiệm giải trình đối với dữ liệu nhạy cảm của tổ chức.",
+   "ai": {
+    "name": "Ama",
+    "role": "data governance officer"
+   },
+   "turns": [
+    {
+     "ai": "Before the project launches, who owns the data and who is accountable for decisions?",
+     "options": [
+      {
+       "text": "Ownership rests with department, while named steward is accountable for day-to-day decisions about data.",
+       "why": "Lời lẽ về quản trị dữ liệu hơi suồng sã so với tình huống này."
+      },
+      {
+       "text": "Ownership should rest with the department, while a named steward remains accountable for day-to-day decisions.",
+       "why": "Câu văn về quản trị dữ liệu súc tích, lịch sự và giàu sắc thái."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Retention periods are often vague. How long should sensitive records actually be kept?",
+     "options": [
+      {
+       "text": "Only as long as a defined purpose requires, with scheduled reviews rather than indefinite accumulation.",
+       "why": "Cách đặt vấn đề quản trị dữ liệu khéo, tránh đối đầu không cần thiết."
+      },
+      {
+       "text": "Only as long as defined purpose requires, with scheduled reviews not indefinite accumulation of records.",
+       "why": "Giọng điệu về quản trị dữ liệu quá thẳng, dễ gây cảm giác đối đầu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Access controls frustrate staff who want to work quickly. How do we balance security and usability?",
+     "options": [
+      {
+       "text": "Role-based access reviewed regularly protects data without forcing everyone through cumbersome approval processes unnecessarily often.",
+       "why": "Cách diễn đạt quản trị dữ liệu đơn giản quá mức, thiếu sắc thái cần thiết."
+      },
+      {
+       "text": "Role-based access, reviewed regularly, protects data without forcing everyone through cumbersome approval processes unnecessarily.",
+       "why": "Từ vựng học thuật về quản trị dữ liệu chính xác, không hề khoa trương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Third-party processors will handle some data. What assurances should we demand from them contractually?",
+     "options": [
+      {
+       "text": "Clear clauses on security standards, breach notification and subcontracting are essential before any data is shared.",
+       "why": "Lời đáp về quản trị dữ liệu điềm tĩnh, có căn cứ và tự nhiên."
+      },
+      {
+       "text": "Clear clauses on security, breach notification and subcontracting are essential before sharing any data externally.",
+       "why": "Từ chọn về quản trị dữ liệu chưa chuẩn, làm ý bị lệch nhẹ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Staff training is patchy. What minimum understanding should everyone handling this data demonstrate?",
+     "options": [
+      {
+       "text": "Recognising sensitive data, handling securely, knowing how report incidents promptly are fundamental for everyone involved.",
+       "why": "Dịch từng chữ khiến ý về quản trị dữ liệu nghe gượng và thiếu tinh tế."
+      },
+      {
+       "text": "Recognising sensitive data, handling it securely, and knowing how to report incidents promptly are fundamental.",
+       "why": "Lập luận về quản trị dữ liệu chặt chẽ, collocation tự nhiên, giọng trang trọng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "If a breach occurs despite precautions, what does a credible response look like in practice?",
+     "options": [
+      {
+       "text": "Containing it swiftly, informing affected people honestly, and learning systematically rather than assigning blame reflexively.",
+       "why": "Hedging khéo léo giúp quan điểm về quản trị dữ liệu mềm mại mà rõ ràng."
+      },
+      {
+       "text": "Containing swiftly, informing affected people honestly, learning systematically not assigning blame reflexively after breach occurs.",
+       "why": "Register chưa hợp bối cảnh trang trọng khi nhắc tới quản trị dữ liệu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Data quality is another concern; inaccurate records undermine decisions and erode trust over time.",
+     "options": [
+      {
+       "text": "Assigning responsibility for accuracy at source is more effective than cleaning data retrospectively later on.",
+       "why": "Thiếu hedging nên nhận định về quản trị dữ liệu nghe cứng và tuyệt đối."
+      },
+      {
+       "text": "Assigning responsibility for accuracy at source is far more effective than cleaning data retrospectively.",
+       "why": "Cách diễn đạt quản trị dữ liệu tinh tế, đúng register và rất thuyết phục."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you. I will circulate a governance summary so responsibilities are unambiguous before launch day.",
+     "options": [
+      {
+       "text": "That would be valuable; clarity now will prevent confusion when pressure inevitably mounts later.",
+       "why": "Dùng discourse marker hợp lý, ý về quản trị dữ liệu mạch lạc tự nhiên."
+      },
+      {
+       "text": "That is valuable; clarity now prevents confusion when pressure inevitably mounts later in project.",
+       "why": "Cách nói về quản trị dữ liệu hơi cộc, collocation chưa thật tự nhiên."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-024",
+   "level": "C1",
+   "theme": "travel",
+   "title": "Negotiating film location permit",
+   "setting": "You are negotiating permission to film in a historic town. Discuss disruption, conservation, fees and community benefits with the local permits officer.",
+   "settingVi": "Bạn đàm phán giấy phép quay phim tại một thị trấn lịch sử. Hãy thảo luận sự gián đoạn, bảo tồn, phí và lợi ích cộng đồng với cán bộ cấp phép địa phương.",
+   "ai": {
+    "name": "Carlos",
+    "role": "permits officer"
+   },
+   "turns": [
+    {
+     "ai": "Filming in the old town is popular, but residents bear considerable disruption. What are your plans?",
+     "options": [
+      {
+       "text": "We propose limited hours and advance notice, so residents can plan around filming rather than endure surprises.",
+       "why": "Collocation chuẩn khiến đề xuất về giấy phép quay phim nghe chuyên nghiệp hơn hẳn."
+      },
+      {
+       "text": "We propose limited hours and advance notice, so residents plan around filming, not endure surprises.",
+       "why": "Collocation sai nhẹ làm câu về giấy phép quay phim kém chuyên nghiệp rõ rệt."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Historic surfaces are fragile. How will your crew protect them during setup and filming?",
+     "options": [
+      {
+       "text": "Protective coverings, supervised rigging and conservation adviser on set minimise risk of damage to surfaces.",
+       "why": "Câu nói về giấy phép quay phim nghe dịch máy, không tự nhiên như bản ngữ."
+      },
+      {
+       "text": "Protective coverings, supervised rigging and a conservation adviser on set should minimise any risk of damage.",
+       "why": "Giọng điệu cân bằng, nhượng bộ hợp lý khi bàn về giấy phép quay phim."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Road closures affect local businesses. How would you mitigate lost trade during the shoot?",
+     "options": [
+      {
+       "text": "Maintaining pedestrian access and scheduling closures outside peak hours would reduce the impact substantially.",
+       "why": "Câu văn về giấy phép quay phim súc tích, lịch sự và giàu sắc thái."
+      },
+      {
+       "text": "Maintaining pedestrian access and scheduling closures outside peak hours reduces impact substantially for local businesses.",
+       "why": "Lời lẽ về giấy phép quay phim hơi suồng sã so với tình huống này."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "The permit fee reflects administrative costs, yet community benefit is also expected. What do you offer?",
+     "options": [
+      {
+       "text": "Training placements for local young people and community screening leave lasting legacy beyond filming itself.",
+       "why": "Giọng điệu về giấy phép quay phim quá thẳng, dễ gây cảm giác đối đầu."
+      },
+      {
+       "text": "Training placements for local young people and a community screening could leave a lasting legacy.",
+       "why": "Cách đặt vấn đề giấy phép quay phim khéo, tránh đối đầu không cần thiết."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Night filming raises noise concerns. Can those scenes be achieved without disturbing residents repeatedly?",
+     "options": [
+      {
+       "text": "We can consolidate night work into fewer evenings and use quieter equipment wherever feasible.",
+       "why": "Từ vựng học thuật về giấy phép quay phim chính xác, không hề khoa trương."
+      },
+      {
+       "text": "We consolidate night work into fewer evenings and use quieter equipment wherever feasible for residents.",
+       "why": "Cách diễn đạt giấy phép quay phim đơn giản quá mức, thiếu sắc thái cần thiết."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Weather may force schedule changes. How much flexibility can you build into the permit?",
+     "options": [
+      {
+       "text": "Contingency day agreed in advance avoids frantic renegotiation if weather conditions turn against us suddenly.",
+       "why": "Từ chọn về giấy phép quay phim chưa chuẩn, làm ý bị lệch nhẹ."
+      },
+      {
+       "text": "A contingency day, agreed in advance, would avoid frantic renegotiation if conditions turn against us.",
+       "why": "Lời đáp về giấy phép quay phim điềm tĩnh, có căn cứ và tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Insurance and safety documentation must be complete. When can you submit the final paperwork?",
+     "options": [
+      {
+       "text": "Within the week, once our safety officer has reviewed the revised schedule and locations thoroughly.",
+       "why": "Lập luận về giấy phép quay phim chặt chẽ, collocation tự nhiên, giọng trang trọng."
+      },
+      {
+       "text": "Within week, once safety officer reviewed revised schedule and locations thoroughly for final paperwork submission.",
+       "why": "Dịch từng chữ khiến ý về giấy phép quay phim nghe gượng và thiếu tinh tế."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Subject to those conditions, approval looks likely. I will confirm the terms in writing shortly.",
+     "options": [
+      {
+       "text": "Thank you; clear conditions help whole production respect town and its residents during filming there.",
+       "why": "Register chưa hợp bối cảnh trang trọng khi nhắc tới giấy phép quay phim."
+      },
+      {
+       "text": "Thank you; clear conditions will help the whole production respect the town and its residents.",
+       "why": "Hedging khéo léo giúp quan điểm về giấy phép quay phim mềm mại mà rõ ràng."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-025",
+   "level": "C1",
+   "theme": "daily",
+   "title": "Evaluating public transport funding",
+   "setting": "You are discussing public transport funding with a transport official. Evaluate fares, subsidies and investment priorities for reliable, affordable services.",
+   "settingVi": "Bạn thảo luận tài trợ giao thông công cộng với cán bộ giao thông. Hãy đánh giá giá vé, trợ cấp và ưu tiên đầu tư cho dịch vụ đáng tin cậy, giá cả phải chăng.",
+   "ai": {
+    "name": "Emma",
+    "role": "transport official"
+   },
+   "turns": [
+    {
+     "ai": "Fares cover only part of operating costs. How should the remaining funding gap be met?",
+     "options": [
+      {
+       "text": "Blend of public subsidy and employer contributions seems fairer than loading everything onto passengers alone.",
+       "why": "Thiếu hedging nên nhận định về tài trợ giao thông nghe cứng và tuyệt đối."
+      },
+      {
+       "text": "A blend of public subsidy and employer contributions seems fairer than loading everything onto passengers.",
+       "why": "Cách diễn đạt tài trợ giao thông tinh tế, đúng register và rất thuyết phục."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Passengers prioritise reliability over speed, surveys suggest. Where should investment go first, in your view?",
+     "options": [
+      {
+       "text": "Maintenance and staffing, arguably, since cancellations erode trust faster than modest journey times ever do.",
+       "why": "Dùng discourse marker hợp lý, ý về tài trợ giao thông mạch lạc tự nhiên."
+      },
+      {
+       "text": "Maintenance and staffing, because cancellations erode trust faster than modest journey times ever do really.",
+       "why": "Cách nói về tài trợ giao thông hơi cộc, collocation chưa thật tự nhiên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Rural routes lose money but connect isolated communities. How should their value be judged?",
+     "options": [
+      {
+       "text": "By social inclusion and revenue; otherwise commercial logic abandons vulnerable residents in rural communities completely.",
+       "why": "Collocation sai nhẹ làm câu về tài trợ giao thông kém chuyên nghiệp rõ rệt."
+      },
+      {
+       "text": "By social inclusion as well as revenue; otherwise purely commercial logic would abandon vulnerable residents.",
+       "why": "Collocation chuẩn khiến đề xuất về tài trợ giao thông nghe chuyên nghiệp hơn hẳn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Fare rises hit low-income travellers hardest. What protections could soften that impact meaningfully?",
+     "options": [
+      {
+       "text": "Targeted discounts and fare caps would help those least able to absorb increases each year.",
+       "why": "Giọng điệu cân bằng, nhượng bộ hợp lý khi bàn về tài trợ giao thông."
+      },
+      {
+       "text": "Targeted discounts and fare caps help those least able absorb increases each year for travel.",
+       "why": "Câu nói về tài trợ giao thông nghe dịch máy, không tự nhiên như bản ngữ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "New vehicles are visible and popular, yet infrastructure is ageing. Which deserves priority now?",
+     "options": [
+      {
+       "text": "Infrastructure, unglamorous as it is, determines whether shiny vehicles can run reliably at all daily.",
+       "why": "Lời lẽ về tài trợ giao thông hơi suồng sã so với tình huống này."
+      },
+      {
+       "text": "Infrastructure, unglamorous as it is, determines whether shiny vehicles can actually run reliably at all.",
+       "why": "Câu văn về tài trợ giao thông súc tích, lịch sự và giàu sắc thái."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Should drivers be charged more to subsidise public transport, or is that politically untenable?",
+     "options": [
+      {
+       "text": "Road pricing can work if revenues visibly improve alternatives, rather than disappearing into general budgets.",
+       "why": "Cách đặt vấn đề tài trợ giao thông khéo, tránh đối đầu không cần thiết."
+      },
+      {
+       "text": "Road pricing works if revenues visibly improve alternatives, not disappear into general budgets for spending.",
+       "why": "Giọng điệu về tài trợ giao thông quá thẳng, dễ gây cảm giác đối đầu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "How do we ensure funding decisions survive changes of administration and short-term political pressure?",
+     "options": [
+      {
+       "text": "Multi-year settlements with transparent criteria give operators confidence planning beyond election cycles and political pressure.",
+       "why": "Cách diễn đạt tài trợ giao thông đơn giản quá mức, thiếu sắc thái cần thiết."
+      },
+      {
+       "text": "Multi-year settlements with transparent criteria would give operators confidence to plan beyond election cycles.",
+       "why": "Từ vựng học thuật về tài trợ giao thông chính xác, không hề khoa trương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you; these trade-offs are clearer now. Would you contribute to our public consultation document?",
+     "options": [
+      {
+       "text": "Gladly, provided the document presents genuine options rather than steering respondents towards a predetermined outcome.",
+       "why": "Lời đáp về tài trợ giao thông điềm tĩnh, có căn cứ và tự nhiên."
+      },
+      {
+       "text": "Gladly, if document presents genuine options, not steering respondents towards predetermined outcome already decided beforehand.",
+       "why": "Từ chọn về tài trợ giao thông chưa chuẩn, làm ý bị lệch nhẹ."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-026",
+   "level": "C1",
+   "theme": "study",
+   "title": "Discussing literary translation choices",
+   "setting": "You are a translator discussing choices with an editor. Debate fidelity, tone, cultural references and rhythm while preserving the author's distinctive voice.",
+   "settingVi": "Bạn là dịch giả thảo luận lựa chọn với biên tập viên. Hãy tranh luận về độ trung thành, giọng điệu, tham chiếu văn hóa và nhịp điệu mà vẫn giữ giọng riêng của tác giả.",
+   "ai": {
+    "name": "James",
+    "role": "literary editor"
+   },
+   "turns": [
+    {
+     "ai": "This passage relies on wordplay that resists direct translation. How have you approached it?",
+     "options": [
+      {
+       "text": "I recreated a comparable effect in English, since literal fidelity would have sacrificed the humour entirely.",
+       "why": "Lập luận về dịch văn học chặt chẽ, collocation tự nhiên, giọng trang trọng."
+      },
+      {
+       "text": "I recreated comparable effect in English, because literal fidelity sacrifices humour entirely in that passage.",
+       "why": "Dịch từng chữ khiến ý về dịch văn học nghe gượng và thiếu tinh tế."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "The author's sentences are famously long. Should we preserve that rhythm for new readers?",
+     "options": [
+      {
+       "text": "Mostly yes; rhythm is integral to voice, though occasional restructuring aids clarity without flattening style.",
+       "why": "Register chưa hợp bối cảnh trang trọng khi nhắc tới dịch văn học."
+      },
+      {
+       "text": "Broadly yes; the rhythm is integral to her voice, though occasional restructuring aids clarity without flattening style.",
+       "why": "Hedging khéo léo giúp quan điểm về dịch văn học mềm mại mà rõ ràng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Cultural references may baffle readers unfamiliar with the setting. Footnotes, or weave in explanation?",
+     "options": [
+      {
+       "text": "Subtle contextual clues within the text feel less intrusive than footnotes interrupting the narrative flow repeatedly.",
+       "why": "Cách diễn đạt dịch văn học tinh tế, đúng register và rất thuyết phục."
+      },
+      {
+       "text": "Subtle contextual clues in text feel less intrusive than footnotes interrupting narrative flow repeatedly for readers.",
+       "why": "Thiếu hedging nên nhận định về dịch văn học nghe cứng và tuyệt đối."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Dialogue registers shift between generations. How are you signalling those differences in translation?",
+     "options": [
+      {
+       "text": "Through vocabulary and formality not dialect, which could transplant characters to unintended place in story.",
+       "why": "Cách nói về dịch văn học hơi cộc, collocation chưa thật tự nhiên."
+      },
+      {
+       "text": "Through vocabulary and formality rather than dialect, which could transplant characters to an unintended place.",
+       "why": "Dùng discourse marker hợp lý, ý về dịch văn học mạch lạc tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Some metaphors sound startling in English. Is that strangeness faithful, or should we smooth it?",
+     "options": [
+      {
+       "text": "A degree of strangeness honours the original; smoothing everything risks making the author sound blandly familiar.",
+       "why": "Collocation chuẩn khiến đề xuất về dịch văn học nghe chuyên nghiệp hơn hẳn."
+      },
+      {
+       "text": "Degree of strangeness honours original; smoothing everything risks making author sound blandly familiar to readers.",
+       "why": "Collocation sai nhẹ làm câu về dịch văn học kém chuyên nghiệp rõ rệt."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "The title carries a double meaning we cannot reproduce. What alternatives are you considering?",
+     "options": [
+      {
+       "text": "I drafted several options preserving emotional resonance, even where pun itself is lost in translation.",
+       "why": "Câu nói về dịch văn học nghe dịch máy, không tự nhiên như bản ngữ."
+      },
+      {
+       "text": "I have drafted several options preserving the emotional resonance, even where the pun itself is lost.",
+       "why": "Giọng điệu cân bằng, nhượng bộ hợp lý khi bàn về dịch văn học."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "How much licence should a translator take before adaptation becomes betrayal of the source text?",
+     "options": [
+      {
+       "text": "Licence serves the work when it recreates effect; it betrays it when personal taste overrides authorial intent.",
+       "why": "Câu văn về dịch văn học súc tích, lịch sự và giàu sắc thái."
+      },
+      {
+       "text": "Licence serves work recreating effect; betrays it when personal taste overrides authorial intent in translation.",
+       "why": "Lời lẽ về dịch văn học hơi suồng sã so với tình huống này."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Your reasoning convinces me. Let us annotate key decisions for the author's review next week.",
+     "options": [
+      {
+       "text": "Transparency reassures her departures were deliberate choices, not careless oversights on my part as translator.",
+       "why": "Giọng điệu về dịch văn học quá thẳng, dễ gây cảm giác đối đầu."
+      },
+      {
+       "text": "That transparency should reassure her that departures were deliberate choices, not careless oversights on my part.",
+       "why": "Cách đặt vấn đề dịch văn học khéo, tránh đối đầu không cần thiết."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-027",
+   "level": "C1",
+   "theme": "work",
+   "title": "Planning sustainability audit process",
+   "setting": "You are planning a corporate sustainability audit with a consultant. Define scope, evidence, stakeholder involvement and follow-up so findings lead to action.",
+   "settingVi": "Bạn lên kế hoạch kiểm toán bền vững doanh nghiệp cùng chuyên gia tư vấn. Hãy xác định phạm vi, bằng chứng, sự tham gia của các bên và theo dõi để kết quả dẫn tới hành động.",
+   "ai": {
+    "name": "Ama",
+    "role": "sustainability consultant"
+   },
+   "turns": [
+    {
+     "ai": "Audits can become box-ticking exercises. How do we ensure this one drives genuine change?",
+     "options": [
+      {
+       "text": "Linking findings to accountable owners and deadlines, not producing report nobody revisits after audit finishes.",
+       "why": "Cách diễn đạt kiểm toán bền vững đơn giản quá mức, thiếu sắc thái cần thiết."
+      },
+      {
+       "text": "By linking findings to accountable owners and deadlines, rather than producing a report nobody revisits.",
+       "why": "Từ vựng học thuật về kiểm toán bền vững chính xác, không hề khoa trương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Scope is contentious; supply chains are vast. Where should we draw the boundary initially?",
+     "options": [
+      {
+       "text": "Starting with material impacts we can influence, then expanding, is more credible than superficial breadth.",
+       "why": "Lời đáp về kiểm toán bền vững điềm tĩnh, có căn cứ và tự nhiên."
+      },
+      {
+       "text": "Starting material impacts we can influence, then expanding, is more credible than superficial breadth overall.",
+       "why": "Từ chọn về kiểm toán bền vững chưa chuẩn, làm ý bị lệch nhẹ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Data quality varies across departments. How will you handle gaps and inconsistent measurements?",
+     "options": [
+      {
+       "text": "Transparently, flagging estimates as estimates and recommending systems improving measurement over time for departments involved.",
+       "why": "Dịch từng chữ khiến ý về kiểm toán bền vững nghe gượng và thiếu tinh tế."
+      },
+      {
+       "text": "Transparently, by flagging estimates as estimates and recommending systems that improve measurement over time.",
+       "why": "Lập luận về kiểm toán bền vững chặt chẽ, collocation tự nhiên, giọng trang trọng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Employees may fear the audit is a pretext for cuts. How do we build trust?",
+     "options": [
+      {
+       "text": "Involving staff early and publishing the purpose clearly should counter suspicion that conclusions are predetermined.",
+       "why": "Hedging khéo léo giúp quan điểm về kiểm toán bền vững mềm mại mà rõ ràng."
+      },
+      {
+       "text": "Involving staff early and publishing purpose clearly counters suspicion conclusions are predetermined by management already.",
+       "why": "Register chưa hợp bối cảnh trang trọng khi nhắc tới kiểm toán bền vững."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Suppliers will be asked for evidence too. How do we avoid burdening smaller partners excessively?",
+     "options": [
+      {
+       "text": "Ask small suppliers slowly, step by step, because they have no special compliance people working there.",
+       "why": "Thiếu hedging nên nhận định về kiểm toán bền vững nghe cứng và tuyệt đối."
+      },
+      {
+       "text": "Proportionate requests, phased over time, recognise smaller suppliers lack dedicated compliance teams of their own.",
+       "why": "Cách diễn đạt kiểm toán bền vững tinh tế, đúng register và rất thuyết phục."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Benchmarks help interpretation, yet comparisons can mislead. How will you present our performance fairly?",
+     "options": [
+      {
+       "text": "Contextualising figures against sector norms and our own trajectory gives a balanced, honest picture overall.",
+       "why": "Dùng discourse marker hợp lý, ý về kiểm toán bền vững mạch lạc tự nhiên."
+      },
+      {
+       "text": "Contextualising figures against sector norms and own trajectory gives balanced, honest picture overall for readers.",
+       "why": "Cách nói về kiểm toán bền vững hơi cộc, collocation chưa thật tự nhiên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What happens after the report, when enthusiasm typically fades and other priorities take over?",
+     "options": [
+      {
+       "text": "Quarterly progress reviews reported to senior leadership keep recommendations alive beyond launch moment of audit.",
+       "why": "Collocation sai nhẹ làm câu về kiểm toán bền vững kém chuyên nghiệp rõ rệt."
+      },
+      {
+       "text": "Quarterly progress reviews, reported to senior leadership, would keep recommendations alive beyond the launch moment.",
+       "why": "Collocation chuẩn khiến đề xuất về kiểm toán bền vững nghe chuyên nghiệp hơn hẳn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I am persuaded this can be rigorous and constructive. Shall we agree terms of reference?",
+     "options": [
+      {
+       "text": "Yes, precise terms now will protect the audit's independence and clarify expectations on both sides.",
+       "why": "Giọng điệu cân bằng, nhượng bộ hợp lý khi bàn về kiểm toán bền vững."
+      },
+      {
+       "text": "Yes, precise terms now protect audit independence and clarify expectations on both sides clearly today.",
+       "why": "Câu nói về kiểm toán bền vững nghe dịch máy, không tự nhiên như bản ngữ."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-028",
+   "level": "C1",
+   "theme": "work",
+   "title": "Addressing grant funding shortfall",
+   "setting": "You are a project lead facing a grant funding shortfall. Discuss options with a funder, protecting core outcomes while revising scope and timelines honestly.",
+   "settingVi": "Bạn là trưởng dự án đối mặt thiếu hụt tài trợ. Hãy thảo luận lựa chọn với nhà tài trợ, bảo vệ kết quả cốt lõi mà vẫn điều chỉnh phạm vi và thời gian một cách trung thực.",
+   "ai": {
+    "name": "Carlos",
+    "role": "grant officer"
+   },
+   "turns": [
+    {
+     "ai": "Costs have risen beyond the original budget. Which elements of the project are truly core?",
+     "options": [
+      {
+       "text": "The community workshops are core; ancillary events could be scaled back without undermining the central outcomes.",
+       "why": "Câu văn về thiếu hụt tài trợ súc tích, lịch sự và giàu sắc thái."
+      },
+      {
+       "text": "Community workshops are core; ancillary events can scale back without undermining central outcomes of project.",
+       "why": "Lời lẽ về thiếu hụt tài trợ hơi suồng sã so với tình huống này."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Could the timeline extend, spreading costs, or would delay dilute the project's impact significantly?",
+     "options": [
+      {
+       "text": "Modest extension is workable, if momentum with partners maintained through regular interim activity between phases.",
+       "why": "Giọng điệu về thiếu hụt tài trợ quá thẳng, dễ gây cảm giác đối đầu."
+      },
+      {
+       "text": "A modest extension is workable, provided momentum with partners is maintained through regular interim activity.",
+       "why": "Cách đặt vấn đề thiếu hụt tài trợ khéo, tránh đối đầu không cần thiết."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Match funding from partners was promised but has not materialised. How are you addressing that?",
+     "options": [
+      {
+       "text": "We are renegotiating contributions in kind, while being candid that cash match may fall short.",
+       "why": "Từ vựng học thuật về thiếu hụt tài trợ chính xác, không hề khoa trương."
+      },
+      {
+       "text": "We renegotiate contributions in kind, while candid cash match may fall short of original promise.",
+       "why": "Cách diễn đạt thiếu hụt tài trợ đơn giản quá mức, thiếu sắc thái cần thiết."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Cutting staff hours risks quality. Are there efficiencies that do not compromise delivery standards?",
+     "options": [
+      {
+       "text": "Sharing venues and administrative support with partner project saves money without reducing frontline contact time.",
+       "why": "Từ chọn về thiếu hụt tài trợ chưa chuẩn, làm ý bị lệch nhẹ."
+      },
+      {
+       "text": "Sharing venues and administrative support with a partner project could save money without reducing frontline contact.",
+       "why": "Lời đáp về thiếu hụt tài trợ điềm tĩnh, có căn cứ và tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What evidence can you offer that remaining funds will still achieve meaningful, measurable outcomes?",
+     "options": [
+      {
+       "text": "Our interim evaluation shows strong engagement, and revised targets remain ambitious yet demonstrably attainable.",
+       "why": "Lập luận về thiếu hụt tài trợ chặt chẽ, collocation tự nhiên, giọng trang trọng."
+      },
+      {
+       "text": "Interim evaluation shows strong engagement, and revised targets remain ambitious yet demonstrably attainable for project.",
+       "why": "Dịch từng chữ khiến ý về thiếu hụt tài trợ nghe gượng và thiếu tinh tế."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Other applicants were turned away. How do we justify additional support for your project?",
+     "options": [
+      {
+       "text": "Additional support protects investment already made; abandoning now wastes resources and damages community trust greatly.",
+       "why": "Register chưa hợp bối cảnh trang trọng khi nhắc tới thiếu hụt tài trợ."
+      },
+      {
+       "text": "Additional support protects investment already made; abandoning now would waste resources and damage community trust.",
+       "why": "Hedging khéo léo giúp quan điểm về thiếu hụt tài trợ mềm mại mà rõ ràng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "If we cannot increase the grant, what would a credible reduced-scope plan look like?",
+     "options": [
+      {
+       "text": "Fewer locations, delivered to full quality, would be preferable to spreading ourselves thinly everywhere.",
+       "why": "Cách diễn đạt thiếu hụt tài trợ tinh tế, đúng register và rất thuyết phục."
+      },
+      {
+       "text": "Fewer locations delivered full quality preferable to spreading ourselves thinly everywhere across the whole region.",
+       "why": "Thiếu hedging nên nhận định về thiếu hụt tài trợ nghe cứng và tuyệt đối."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Submit a revised budget with both scenarios, and we will consider them at next month's panel.",
+     "options": [
+      {
+       "text": "Thank you; presenting both options transparently helps panel judge trade-offs on merits of each scenario.",
+       "why": "Cách nói về thiếu hụt tài trợ hơi cộc, collocation chưa thật tự nhiên."
+      },
+      {
+       "text": "Thank you; presenting both options transparently should help the panel judge trade-offs on their merits.",
+       "why": "Dùng discourse marker hợp lý, ý về thiếu hụt tài trợ mạch lạc tự nhiên."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-029",
+   "level": "C1",
+   "theme": "social",
+   "title": "Discussing future public libraries",
+   "setting": "You are discussing the future of public libraries with a librarian. Explore digital services, community space and funding while defending free access for all.",
+   "settingVi": "Bạn thảo luận tương lai thư viện công cộng với thủ thư. Hãy khám phá dịch vụ số, không gian cộng đồng và tài trợ mà vẫn bảo vệ quyền tiếp cận miễn phí cho mọi người.",
+   "ai": {
+    "name": "Emma",
+    "role": "librarian"
+   },
+   "turns": [
+    {
+     "ai": "Some argue libraries are obsolete in a digital age. How do you respond to that?",
+     "options": [
+      {
+       "text": "Internet access is not equal for everybody, so libraries are still necessary for people outside online world.",
+       "why": "Collocation sai nhẹ làm câu về thư viện công cộng kém chuyên nghiệp rõ rệt."
+      },
+      {
+       "text": "Digital access itself is unequal, so libraries remain essential for people excluded from online services.",
+       "why": "Collocation chuẩn khiến đề xuất về thư viện công cộng nghe chuyên nghiệp hơn hẳn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Footfall patterns are changing; people study, meet and seek advice here. Is that mission drift?",
+     "options": [
+      {
+       "text": "It is mission evolution, arguably, since libraries have always been about access to knowledge and community.",
+       "why": "Giọng điệu cân bằng, nhượng bộ hợp lý khi bàn về thư viện công cộng."
+      },
+      {
+       "text": "It is mission evolution, because libraries always about access to knowledge and community for everyone.",
+       "why": "Câu nói về thư viện công cộng nghe dịch máy, không tự nhiên như bản ngữ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Budgets force difficult choices between books, staff and buildings. What should be protected first?",
+     "options": [
+      {
+       "text": "Skilled staff, because they animate collections and spaces in ways resources alone cannot do themselves.",
+       "why": "Lời lẽ về thư viện công cộng hơi suồng sã so với tình huống này."
+      },
+      {
+       "text": "Skilled staff, I would argue, since they animate collections and spaces in ways resources alone cannot.",
+       "why": "Câu văn về thư viện công cộng súc tích, lịch sự và giàu sắc thái."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "E-books are convenient, yet licensing costs are high. How should libraries balance formats?",
+     "options": [
+      {
+       "text": "Following reader demand while negotiating fairer licences would prevent digital provision hollowing out print collections entirely.",
+       "why": "Cách đặt vấn đề thư viện công cộng khéo, tránh đối đầu không cần thiết."
+      },
+      {
+       "text": "Following reader demand while negotiating fairer licences prevents digital provision hollowing out print collections entirely.",
+       "why": "Giọng điệu về thư viện công cộng quá thẳng, dễ gây cảm giác đối đầu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Children's reading habits worry many parents. What role can libraries play beyond lending books?",
+     "options": [
+      {
+       "text": "Story time and reading games make habits together, so books become normal part of family life.",
+       "why": "Cách diễn đạt thư viện công cộng đơn giản quá mức, thiếu sắc thái cần thiết."
+      },
+      {
+       "text": "Story sessions and reading challenges build habits socially, making books part of everyday family life.",
+       "why": "Từ vựng học thuật về thư viện công cộng chính xác, không hề khoa trương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Volunteers extend capacity, although some fear they replace professional roles. Where is the balance?",
+     "options": [
+      {
+       "text": "Volunteers should enrich services, not substitute for the expertise and accountability professional librarians provide daily.",
+       "why": "Lời đáp về thư viện công cộng điềm tĩnh, có căn cứ và tự nhiên."
+      },
+      {
+       "text": "Volunteers enrich services, not substitute expertise and accountability professional librarians provide daily in public libraries.",
+       "why": "Từ chọn về thư viện công cộng chưa chuẩn, làm ý bị lệch nhẹ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "How can libraries demonstrate value to funders who focus narrowly on visitor numbers alone?",
+     "options": [
+      {
+       "text": "Stories of changed lives with statistics capture impact raw footfall figures simply cannot convey adequately.",
+       "why": "Dịch từng chữ khiến ý về thư viện công cộng nghe gượng và thiếu tinh tế."
+      },
+      {
+       "text": "Stories of changed lives, alongside statistics, capture impact that raw footfall figures simply cannot convey.",
+       "why": "Lập luận về thư viện công cộng chặt chẽ, collocation tự nhiên, giọng trang trọng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you. If you could secure one change for libraries' future, what would it be?",
+     "options": [
+      {
+       "text": "Stable long-term funding, so planning can be ambitious rather than perpetually defensive against the next cut.",
+       "why": "Hedging khéo léo giúp quan điểm về thư viện công cộng mềm mại mà rõ ràng."
+      },
+      {
+       "text": "Stable long-term funding, so planning ambitious rather than perpetually defensive against next cut coming soon.",
+       "why": "Register chưa hợp bối cảnh trang trọng khi nhắc tới thư viện công cộng."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-030",
+   "level": "C1",
+   "theme": "travel",
+   "title": "Negotiating book tour schedule",
+   "setting": "You are an author negotiating a book tour schedule with a publicist. Balance travel, rest, media commitments and reader events across several cities.",
+   "settingVi": "Bạn là tác giả đàm phán lịch quảng bá sách với người phụ trách truyền thông. Hãy cân bằng di chuyển, nghỉ ngơi, cam kết truyền thông và sự kiện độc giả qua nhiều thành phố.",
+   "ai": {
+    "name": "James",
+    "role": "publicist"
+   },
+   "turns": [
+    {
+     "ai": "The proposed tour covers many cities in quick succession. How does that pace feel to you?",
+     "options": [
+      {
+       "text": "Exhilarating in principle, although back-to-back travel without rest days would quickly erode the quality of events.",
+       "why": "Cách diễn đạt lịch quảng bá sách tinh tế, đúng register và rất thuyết phục."
+      },
+      {
+       "text": "Exciting in principle, but back-to-back travel without rest days quickly erodes quality of events there.",
+       "why": "Thiếu hedging nên nhận định về lịch quảng bá sách nghe cứng và tuyệt đối."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Bookshops want evening events, while media prefer mornings. Can both be accommodated sustainably?",
+     "options": [
+      {
+       "text": "Possibly, if cluster commitments geographically rather than criss-crossing country between every single appearance on tour.",
+       "why": "Cách nói về lịch quảng bá sách hơi cộc, collocation chưa thật tự nhiên."
+      },
+      {
+       "text": "Possibly, if we cluster commitments geographically rather than criss-crossing the country between every single appearance.",
+       "why": "Dùng discourse marker hợp lý, ý về lịch quảng bá sách mạch lạc tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Some venues are small but beloved locally. Are they worth including alongside larger stores?",
+     "options": [
+      {
+       "text": "Absolutely; intimate events often generate word of mouth that large, impersonal venues rarely achieve.",
+       "why": "Collocation chuẩn khiến đề xuất về lịch quảng bá sách nghe chuyên nghiệp hơn hẳn."
+      },
+      {
+       "text": "Absolutely; intimate events often generate word of mouth large impersonal venues rarely achieve for books.",
+       "why": "Collocation sai nhẹ làm câu về lịch quảng bá sách kém chuyên nghiệp rõ rệt."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Travel by train is slower but calmer. How do you weigh that against flying?",
+     "options": [
+      {
+       "text": "Trains allow write and recover, which serves tour better than saved hours from flying there.",
+       "why": "Câu nói về lịch quảng bá sách nghe dịch máy, không tự nhiên như bản ngữ."
+      },
+      {
+       "text": "Trains allow me to write and recover, which arguably serves the tour better than saved hours.",
+       "why": "Giọng điệu cân bằng, nhượng bộ hợp lý khi bàn về lịch quảng bá sách."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Interviews may probe personal themes in the book. Are there boundaries we should set beforehand?",
+     "options": [
+      {
+       "text": "Yes, agreeing sensitive topics in advance protects both interviewers and me from awkward surprises live.",
+       "why": "Câu văn về lịch quảng bá sách súc tích, lịch sự và giàu sắc thái."
+      },
+      {
+       "text": "Yes, agreeing sensitive topics in advance protects interviewers and me from awkward surprises live on air.",
+       "why": "Lời lẽ về lịch quảng bá sách hơi suồng sã so với tình huống này."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Signing queues can be long. How do we keep them welcoming without exhausting you completely?",
+     "options": [
+      {
+       "text": "Ticketed slots and clear finish time fairer to readers and sustainable for me during tour.",
+       "why": "Giọng điệu về lịch quảng bá sách quá thẳng, dễ gây cảm giác đối đầu."
+      },
+      {
+       "text": "Ticketed slots and a clear finish time would be fairer to readers and sustainable for me.",
+       "why": "Cách đặt vấn đề lịch quảng bá sách khéo, tránh đối đầu không cần thiết."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Rest days look like gaps to organisers. How should we justify them in the schedule?",
+     "options": [
+      {
+       "text": "As essential maintenance, frankly; a rested author gives readers the engaged presence they deserve.",
+       "why": "Từ vựng học thuật về lịch quảng bá sách chính xác, không hề khoa trương."
+      },
+      {
+       "text": "As essential maintenance; rested author gives readers engaged presence they deserve at every event scheduled.",
+       "why": "Cách diễn đạt lịch quảng bá sách đơn giản quá mức, thiếu sắc thái cần thiết."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I will revise the itinerary with breathing space built in and send it for approval tomorrow.",
+     "options": [
+      {
+       "text": "Thank you; humane schedule makes tour something to savour rather than merely survive for me.",
+       "why": "Từ chọn về lịch quảng bá sách chưa chuẩn, làm ý bị lệch nhẹ."
+      },
+      {
+       "text": "Thank you; a humane schedule will make the tour something to savour rather than merely survive.",
+       "why": "Lời đáp về lịch quảng bá sách điềm tĩnh, có căn cứ và tự nhiên."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  }
+ ]
+}
