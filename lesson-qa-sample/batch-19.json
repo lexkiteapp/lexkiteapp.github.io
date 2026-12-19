@@ -1,0 +1,486 @@
+[
+ {
+  "id": "I541",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "fr",
+  "content": {
+   "vi_source": "hiểu biết nghèo nàn hơn về cội nguồn",
+   "lang": "fr",
+   "translation": "une mauvaise compréhension des origines"
+  }
+ },
+ {
+  "id": "I542",
+  "kind": "grammar-drill",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Nominalization",
+   "t": "rewrite",
+   "q": "Tuition fees were introduced, and as a result applications fell.",
+   "start": "The introduction",
+   "a": [
+    "The introduction of tuition fees led to a fall in applications.",
+    "The introduction of tuition fees led to a drop in applications.",
+    "The introduction of tuition fees led to a decline in applications.",
+    "The introduction of tuition fees led to a decrease in applications.",
+    "The introduction of tuition fees reduced applications.",
+    "The introduction of tuition fees caused applications to fall.",
+    "The introduction of tuition fees resulted in a fall in applications."
+   ],
+   "ex": "Danh từ hóa: were introduced → the introduction of; fell → a fall/drop/decline in; nối nguyên nhân – kết quả bằng led to/resulted in + danh từ."
+  }
+ },
+ {
+  "id": "I543",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "ko",
+  "content": {
+   "wrong": "Everyone have their own opinion.",
+   "right": "Everyone has their own opinion.",
+   "explanation_in_lang": "everyone은 뜻은 '모든 사람'이지만 문법상 단수이므로 동사는 has입니다.",
+   "lang": "ko"
+  }
+ },
+ {
+  "id": "I544",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ru",
+  "content": {
+   "vi_source": "giải quyết các vấn đề gốc rễ",
+   "lang": "ru",
+   "translation": "Решение корневых проблем"
+  }
+ },
+ {
+  "id": "I545",
+  "kind": "grammar-quiz",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "q": "Trong \"a naked flame\" và \"a wicked plan\", đuôi -ed đọc là:",
+   "options": [
+    "/t/",
+    "/ɪd/",
+    "/d/",
+    "không đọc"
+   ],
+   "answer": 1,
+   "explain": "Một số tính từ -ed đặc biệt đọc /ɪd/: naked, wicked, crooked… /t/ và /d/ là cách đọc thông thường của -ed ở động từ, không áp dụng cho các tính từ đặc biệt này."
+  }
+ },
+ {
+  "id": "I546",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "th",
+  "content": {
+   "vi_source": "đảm bảo nguồn cung điện ổn định",
+   "lang": "th",
+   "translation": "ตรวจสอบให้แน่ใจว่าแหล่งจ่ายไฟมีเสถียรภาพ"
+  }
+ },
+ {
+  "id": "I547",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "chance",
+   "why": "Opportunity is a good moment. Chance can mean maybe.",
+   "w": "There's an opportunity of rain.",
+   "r": "There's a chance of rain.",
+   "ex": [
+    "This job is a great opportunity.",
+    "There's a possibility that he's right."
+   ],
+   "mem": "rain = CHANCE, good moment = OPPORTUNITY"
+  }
+ },
+ {
+  "id": "I548",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "pt",
+  "content": {
+   "vi_source": "Phủ định với I: am not (rút gọn I'm not; không có dạng amn't).",
+   "lang": "pt",
+   "translation": "Negativo com I: não sou (forma abreviada não sou - não existe \"não sou\")."
+  }
+ },
+ {
+  "id": "I549",
+  "kind": "vocab",
+  "level": "C2",
+  "lang": "th+tr",
+  "content": {
+   "word": "purportedly",
+   "pos": "adv",
+   "ipaUK": "/pəˈpɔːtɪdli/",
+   "ipaUS": "/pərˈpɔːrtɪdli/",
+   "vi": "được cho là, mạo xưng là",
+   "def": "claimed to be true, although this may be false",
+   "example": "The letter was purportedly written by the queen herself.",
+   "translations": {
+    "th": "โดยอ้างว่า",
+    "tr": "iddiaya göre"
+   }
+  }
+ },
+ {
+  "id": "I550",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Should tech companies be allowed to collect so much personal data?",
+   "a": "I think there need to be much stricter limits. Some data collection is reasonable, for example, a map app obviously needs your location. But many companies gather far more than they need and then sell it to advertisers, often without users really understanding what they've agreed to. Ideally, privacy settings should be clear and switched on by default, and firms that misuse data should face heavy fines, as they already do in some parts of Europe.",
+   "vocab": [
+    [
+     "data collection",
+     "việc thu thập dữ liệu"
+    ],
+    [
+     "by default",
+     "theo mặc định"
+    ],
+    [
+     "face heavy fines",
+     "đối mặt với các khoản phạt nặng"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I551",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "ar+de",
+  "content": {
+   "word": "whilst",
+   "pos": "conj",
+   "ipaUK": "/waɪlst/",
+   "ipaUS": "(same)",
+   "vi": "trong khi; mặc dù",
+   "def": "during the time that; at the same time",
+   "example": "Please wait whilst I check your booking.",
+   "translations": {
+    "ar": "بينما, في حين",
+    "de": "indem"
+   }
+  }
+ },
+ {
+  "id": "I552",
+  "kind": "vocab",
+  "level": "C2",
+  "lang": "zh+ar",
+  "content": {
+   "word": "hitherto",
+   "pos": "adv",
+   "ipaUK": "/ˌhɪðəˈtuː/",
+   "ipaUS": "/ˌhɪðɜːrˈtuː/",
+   "vi": "cho đến nay, trước đây",
+   "def": "until now or until a particular time (formal)",
+   "example": "The tomb contained a hitherto unknown style of pottery.",
+   "translations": {
+    "zh": "迄今为止",
+    "ar": "حتى اليوم"
+   }
+  }
+ },
+ {
+  "id": "I553",
+  "kind": "grammar-drill",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "t": "combine",
+   "q": "He admitted his mistake. He apologized to the team.",
+   "hint": "and",
+   "start": "He admitted",
+   "a": [
+    "He admitted his mistake and apologized to the team.",
+    "He admitted his mistake and apologised to the team."
+   ],
+   "ex": "Admit có trọng âm cuối → admitted."
+  }
+ },
+ {
+  "id": "I554",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "by",
+   "why": "By means not later than.",
+   "w": "Please send it until Friday.",
+   "r": "Please send it by Friday.",
+   "ex": [
+    "Be there by five.",
+    "Finish it by noon."
+   ],
+   "mem": "By = not later than"
+  }
+ },
+ {
+  "id": "I555",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Checking in at the airport",
+   "you": "Give your passport, say you have one bag to check in, ask for an aisle seat and ask for the gate and boarding time.",
+   "turn": {
+    "a": [
+     "Hello. Passport, please.",
+     "Good morning. May I see your passport, please?",
+     "Good morning. Could I see your passport and booking reference, please?"
+    ],
+    "h": [
+     "Here is my passport.",
+     "Here you are. My passport and my booking number.",
+     "Here you are. I've also got the booking reference on my phone, in case you need it."
+    ],
+    "tip": "Đưa hộ chiếu và mã đặt chỗ",
+    "br": [
+     [
+      "passport|here|booking|reference",
+      "Thank you."
+     ],
+     [
+      "phone|email|number",
+      "That's fine, thanks."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I556",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "id",
+  "content": {
+   "wrong": "I want go to the market.",
+   "right": "I want to go to the market.",
+   "explanation_in_lang": "Dalam «Saya mau pergi ke pasar» kata «mau» langsung diikuti kata kerja dasar. Bahasa Inggris memerlukan to setelah want: want to go.",
+   "lang": "id"
+  }
+ },
+ {
+  "id": "I557",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "es",
+  "content": {
+   "wrong": "I need some informations.",
+   "right": "I need some information.",
+   "explanation_in_lang": "Information, advice, furniture y news son incontables en inglés: sin -s y sin «a/an».",
+   "lang": "es"
+  }
+ },
+ {
+  "id": "I558",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "id",
+  "content": {
+   "vi_source": "Ô nhiễm gây bệnh tật và thiệt hại kinh tế lâu dài, xóa đi lợi ích tăng trưởng.",
+   "lang": "id",
+   "translation": "Polusi menyebabkan penyakit dan kerusakan ekonomi jangka panjang, sehingga menghapus kemajuan pertumbuhan."
+  }
+ },
+ {
+  "id": "I559",
+  "kind": "exam-listen",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "A lecturer in agricultural science explains why seed banks exist and how they store and use the seeds of food crops.",
+   "n": 33,
+   "text": "The long-term vault is kept at a temperature of –___ °C.",
+   "a": [
+    "18",
+    "eighteen",
+    "minus 18",
+    "minus eighteen"
+   ],
+   "cue": "at minus eighteen degrees Celsius",
+   "explain": "Kho lưu trữ dài hạn giữ ở âm 18 độ C, gần bằng tủ đông gia đình. Câu nghe được: “at minus eighteen degrees Celsius.”"
+  }
+ },
+ {
+  "id": "I560",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "pt",
+  "content": {
+   "vi_source": "Ngày cụ thể (có số ngày) dùng on → on 14 February. in chỉ dùng cho tháng không có ngày (in February); at dùng cho giờ; to không chỉ ngày tháng.",
+   "lang": "pt",
+   "translation": "Datas específicas (com número de dias) usam → em 14 de fevereiro. in é usado apenas para meses sem dias (em fevereiro); at é usado por horas; grande, não apenas um encontro."
+  }
+ },
+ {
+  "id": "I561",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "fr",
+  "content": {
+   "vi_source": "Luôn thêm ‘please’ ở cuối khi gọi món để nghe lịch sự.",
+   "lang": "fr",
+   "translation": "Ajoutez toujours « please » à la fin d'une commande pour paraître poli."
+  }
+ },
+ {
+  "id": "I562",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "hi",
+  "content": {
+   "vi_source": "Câu ghép: Tuition fees have risen, so fewer students are applying.",
+   "lang": "hi",
+   "translation": "संयुक्त वाक्य: ट्यूशन फीस बढ़ गई है, इसलिए कम छात्र आवेदन कर रहे हैं।"
+  }
+ },
+ {
+  "id": "I563",
+  "kind": "grammar-drill",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "t": "error",
+   "parts": [
+    "They are",
+    "planing",
+    "a trip",
+    "to Hue."
+   ],
+   "w": 1,
+   "fix": "planning",
+   "ex": "Plan → planning (gấp đôi n)."
+  }
+ },
+ {
+  "id": "I564",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "percentage",
+   "why": "Use percent with a number. Percentage without.",
+   "w": "A big percent of people agree.",
+   "r": "A big percentage of people agree.",
+   "ex": [
+    "Fifty percent of us voted.",
+    "What percentage of students passed?"
+   ],
+   "mem": "number + PERCENT, no number = PERCENTAGE"
+  }
+ },
+ {
+  "id": "I565",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "id+ja",
+  "content": {
+   "word": "EOD",
+   "pos": "abbr",
+   "ipaUK": "/ˌiː əʊ ˈdiː/",
+   "ipaUS": "/ˌiː oʊ ˈdiː/",
+   "vi": "cuối ngày làm việc",
+   "def": "end of day – the end of the working day",
+   "example": "I will send the figures by EOD.",
+   "translations": {}
+  }
+ },
+ {
+  "id": "I566",
+  "kind": "grammar-quiz",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Modals and Aspect: Deduction, Habit and Attitude",
+   "q": "\"He was to have signed the contract on Friday\" hàm ý anh ta:",
+   "options": [
+    "sẽ ký vào thứ Bảy",
+    "đã ký vào thứ Bảy",
+    "không ký đúng kế hoạch",
+    "từ chối ký hợp đồng"
+   ],
+   "answer": 2,
+   "explain": "Was to have + V-ed = kế hoạch không thành. → câu đúng: không ký đúng kế hoạch."
+  }
+ },
+ {
+  "id": "I567",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "th",
+  "content": {
+   "vi_source": "Không có tổng quan (số giai đoạn, điểm đầu – điểm cuối, hai địa điểm) – mất điểm Task Achievement nặng.",
+   "lang": "th",
+   "translation": "ไม่มีภาพรวม (จำนวนด่าน จุดเริ่มต้น - จุดสิ้นสุด สองตำแหน่ง) - สูญเสียคะแนนภารกิจความสำเร็จอย่างหนัก"
+  }
+ },
+ {
+  "id": "I568",
+  "kind": "grammar-drill",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Possessive Case",
+   "t": "rewrite",
+   "q": "The opinions of the students were ignored.",
+   "start": "The students'",
+   "a": [
+    "The students' opinions were ignored."
+   ],
+   "ex": "Students (số nhiều -s) → students'."
+  }
+ },
+ {
+  "id": "I569",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "hi+id",
+  "content": {
+   "word": "alongside",
+   "pos": "prep",
+   "ipaUK": "/əˌlɒŋˈsaɪd/",
+   "ipaUS": "/əlɔːŋˈsaɪd/",
+   "vi": "bên cạnh",
+   "def": "side by side with something",
+   "example": "She works alongside her father in the family business.",
+   "translations": {
+    "hi": "साथ में",
+    "id": "di samping"
+   }
+  }
+ },
+ {
+  "id": "I570",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "tr+zh",
+  "content": {
+   "word": "meet the needs of",
+   "pos": "collocation",
+   "ipaUK": "/miːt ðə niːdz əv/",
+   "ipaUS": "(same)",
+   "vi": "đáp ứng nhu cầu của",
+   "def": "to provide what a group of people requires",
+   "example": "Public housing must meet the needs of low-income families.",
+   "translations": {
+    "tr": "ihtiyaçlarını karşılamak",
+    "zh": "满足需要"
+   }
+  }
+ }
+]

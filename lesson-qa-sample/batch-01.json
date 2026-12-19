@@ -1,0 +1,541 @@
+[
+ {
+  "id": "I001",
+  "kind": "grammar-quiz",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Nominalization",
+   "q": "The ___ of plastic bags has reduced waste.",
+   "options": [
+    "prohibited",
+    "prohibition",
+    "prohibit",
+    "prohibiting of"
+   ],
+   "answer": 1,
+   "explain": "Sau The và trước of cần danh từ: prohibit → prohibition (lệnh cấm). prohibited là V3; prohibit là động từ; \"prohibiting of\" sai."
+  }
+ },
+ {
+  "id": "I002",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "possibility",
+   "why": "Opportunity is a good moment. Chance can mean maybe.",
+   "w": "There's an opportunity of rain.",
+   "r": "There's a chance of rain.",
+   "ex": [
+    "This job is a great opportunity.",
+    "There's a possibility that he's right."
+   ],
+   "mem": "rain = CHANCE, good moment = OPPORTUNITY"
+  }
+ },
+ {
+  "id": "I003",
+  "kind": "grammar-drill",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Modals and Aspect: Deduction, Habit and Attitude",
+   "t": "error",
+   "parts": [
+    "She",
+    "mustn't",
+    "have been",
+    "home."
+   ],
+   "w": 1,
+   "fix": "can't",
+   "ex": "Suy luận phủ định dùng can't."
+  }
+ },
+ {
+  "id": "I004",
+  "kind": "grammar-quiz",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "q": "Câu nào viết đúng chính tả?",
+   "options": [
+    "She studied economics at university.",
+    "She studyed economics at university.",
+    "She studieed economics at university.",
+    "She studed economics at university."
+   ],
+   "answer": 0,
+   "explain": "Phụ âm + y → đổi y thành i rồi thêm -ed: studied. \"studyed\", \"studieed\", \"studed\" sai chính tả."
+  }
+ },
+ {
+  "id": "I005",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "tr+zh",
+  "content": {
+   "word": "adhere to",
+   "pos": "phr v",
+   "ipaUK": "/ədˈhɪə tə/",
+   "ipaUS": "/ədˈhɪr tə/",
+   "vi": "tuân thủ chặt chẽ",
+   "def": "to act exactly according to a rule or plan",
+   "example": "Contractors are required to adhere to the agreed schedule.",
+   "translations": {
+    "tr": "bağlı olmak",
+    "zh": "坚持"
+   }
+  }
+ },
+ {
+  "id": "I006",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Should children start formal education at an early age?",
+   "a": "I think it's better to start gently. Very young children learn best through play, so kindergarten should focus on games, songs and social skills rather than writing and exams. Formal lessons can begin around six or seven, when children are ready to concentrate for longer periods. Some countries start earlier and their results are no better in the long run. Forcing small children to sit still and memorise can make them lose interest in learning altogether, which is the opposite of what education should achieve.",
+   "vocab": [
+    [
+     "learn best through play",
+     "học tốt nhất qua chơi"
+    ],
+    [
+     "social skills",
+     "kỹ năng xã hội"
+    ],
+    [
+     "in the long run",
+     "về lâu dài"
+    ],
+    [
+     "lose interest in",
+     "mất hứng thú với"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I007",
+  "kind": "grammar-drill",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Clauses & Phrases of Reason and Contrast",
+   "t": "rewrite",
+   "q": "Because he was ill, he missed the exam.",
+   "start": "Because of",
+   "a": [
+    "Because of his illness, he missed the exam.",
+    "Because of being ill, he missed the exam."
+   ],
+   "ex": "Because + mệnh đề → because of + cụm danh từ / V-ing."
+  }
+ },
+ {
+  "id": "I008",
+  "kind": "grammar-drill",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Hedging & Cautious Language",
+   "t": "error",
+   "parts": [
+    "The results",
+    "seem",
+    "proving",
+    "that the drug is effective."
+   ],
+   "w": 2,
+   "fix": "to suggest",
+   "ex": "seem + to V; và \"prove\" quá chắc chắn, mâu thuẫn với \"seem\". Dùng: seem to suggest."
+  }
+ },
+ {
+  "id": "I009",
+  "kind": "grammar-quiz",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Alternatives to If",
+   "q": "___ it not been for the new manager, the project would have failed.",
+   "options": [
+    "Should",
+    "Had",
+    "Did",
+    "Were"
+   ],
+   "answer": 1,
+   "explain": "Đảo ngữ loại 3: Had it not been for + N = If it had not been for. \"Were it not for\" dùng cho loại 2 (hiện tại); \"Should\", \"Did\" không đúng cấu trúc."
+  }
+ },
+ {
+  "id": "I010",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "tr",
+  "content": {
+   "vi_source": "Đuôi luôn dùng ĐẠI TỪ: this/that → it, these/those → they, nobody → they",
+   "lang": "tr",
+   "translation": "Etiketler her zaman bir ZAMİR kullanır: bu/bu → o, bunlar/şunlar → onlar, hiç kimse → onlar"
+  }
+ },
+ {
+  "id": "I011",
+  "kind": "grammar-quiz",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Conditional Nuance and Implied Conditions",
+   "q": "She rarely, if ___, complains.",
+   "options": [
+    "never",
+    "ever",
+    "once",
+    "sometimes"
+   ],
+   "answer": 1,
+   "explain": "rarely, if ever = hiếm khi, nếu có. never lặp phủ định; once và sometimes sai nghĩa."
+  }
+ },
+ {
+  "id": "I012",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "fr",
+  "content": {
+   "wrong": "The children need the love.",
+   "right": "Children need love.",
+   "explanation_in_lang": "Pas d'article devant un nom pris au sens général (pluriel ou indénombrable), contrairement à « les enfants ont besoin d'amour ».",
+   "lang": "fr"
+  }
+ },
+ {
+  "id": "I013",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "id+ja",
+  "content": {
+   "word": "pay a compliment",
+   "pos": "phr",
+   "ipaUK": "/peɪ ə ˈkɒmplɪmənt/",
+   "ipaUS": "/peɪ ə ˈkɑːmpləment/",
+   "vi": "khen ngợi",
+   "def": "to say something nice about someone",
+   "example": "He paid her a compliment on her presentation.",
+   "translations": {
+    "id": "memberi pujian",
+    "ja": "お世辞を言う"
+   }
+  }
+ },
+ {
+  "id": "I014",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and six words, including the word given.",
+   "n": 30,
+   "text": "It doesn't matter to me which restaurant we choose.\nKEY WORD: DIFFERENCE\nIt ___ to me which restaurant we choose.",
+   "a": [
+    "makes no difference",
+    "does not make any difference",
+    "doesn't make any difference"
+   ],
+   "cue": "It doesn't matter to me which restaurant we choose",
+   "explain": "\"Make no difference\" means it is not important. \"Make a difference\" would mean the opposite."
+  }
+ },
+ {
+  "id": "I015",
+  "kind": "exam-listen",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "A woman phones a cycle shop to book a place on a bicycle maintenance workshop.",
+   "n": 6,
+   "text": "Bike to bring: ___ bike",
+   "a": [
+    "road"
+   ],
+   "cue": "That's the road bike, then.",
+   "explain": "Xe địa hình (mountain bike) đã cũ; xe đạp đường trường được dùng đi làm hằng ngày."
+  }
+ },
+ {
+  "id": "I016",
+  "kind": "grammar-drill",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Possessive Case",
+   "t": "rewrite",
+   "q": "The holiday lasted for two weeks.",
+   "start": "It was",
+   "a": [
+    "It was two weeks' holiday.",
+    "It was a two-week holiday.",
+    "It was a two week holiday."
+   ],
+   "ex": "Thời gian: two weeks' holiday; hoặc tính từ ghép a two-week holiday (week không có s)."
+  }
+ },
+ {
+  "id": "I017",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "pt",
+  "content": {
+   "vi_source": "Thành phố lớn tập trung nhiều công ty, cơ hội việc làm và thu nhập cao hơn.",
+   "lang": "pt",
+   "translation": "As grandes cidades têm muitas empresas, oportunidades de emprego e rendimentos mais elevados."
+  }
+ },
+ {
+  "id": "I018",
+  "kind": "grammar-quiz",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Plural Nouns",
+   "q": "The report compares the ___ of three different countries.",
+   "options": [
+    "economys",
+    "economies",
+    "economyes",
+    "economis"
+   ],
+   "answer": 1,
+   "explain": "Phụ âm (m) + y → đổi y thành -ies: economies. \"economys\", \"economyes\", \"economis\" sai quy tắc."
+  }
+ },
+ {
+  "id": "I019",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "ar+de",
+  "content": {
+   "word": "hand out",
+   "pos": "phr v",
+   "ipaUK": "/ˌhænd ˈaʊt/",
+   "ipaUS": "(same)",
+   "vi": "phát (tài liệu)",
+   "def": "to give something to each person in a group",
+   "example": "A presenter is handing out brochures to the audience.",
+   "translations": {
+    "ar": "وزع",
+    "de": "austeilen, verteilen"
+   }
+  }
+ },
+ {
+  "id": "I020",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Are professional athletes good role models for children?",
+   "a": "Many of them are, I think. Top athletes show children the value of discipline, hard work and resilience, because nobody reaches that level without years of training and setbacks. Footballers who do charity work or speak out about important issues can have a very positive influence. That said, not every athlete behaves well. Some are involved in scandals, cheating or aggressive behaviour, and children might copy that. So I'd say athletes can be excellent role models, but parents and teachers should help children understand that admiring someone's talent doesn't mean copying everything they do.",
+   "vocab": [
+    [
+     "role models",
+     "hình mẫu, tấm gương"
+    ],
+    [
+     "resilience",
+     "khả năng phục hồi, kiên cường"
+    ],
+    [
+     "setbacks",
+     "thất bại, trở ngại"
+    ],
+    [
+     "speak out about",
+     "lên tiếng về"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I021",
+  "kind": "exam-readtest",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "Why Cities Run Hot",
+   "n": 13,
+   "q": "What did the temperature surveys described in paragraph G show?",
+   "options": [
+    "Poorer districts were often hotter than wealthier ones.",
+    "Temperatures were similar across most districts of a city.",
+    "Buses were more reliable than cars for carrying sensors.",
+    "Official weather stations had recorded inaccurate data."
+   ],
+   "a": 0,
+   "cue": "the hottest neighbourhoods turned out to be poorer ones"
+  }
+ },
+ {
+  "id": "I022",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ar",
+  "content": {
+   "vi_source": "A/an: một cái bất kỳ, nhắc lần đầu",
+   "lang": "ar",
+   "translation": "ج/ أن: أي واحد، أول ذكر"
+  }
+ },
+ {
+  "id": "I023",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "write",
+   "why": "The past participle of write is written.",
+   "w": "I have wrote three emails today.",
+   "r": "I have written three emails today.",
+   "ex": [
+    "She wrote a book.",
+    "Write your name."
+   ],
+   "mem": "Write, wrote, written"
+  }
+ },
+ {
+  "id": "I024",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "zh+ar",
+  "content": {
+   "word": "invitation",
+   "pos": "n",
+   "ipaUK": "/ˌɪnvɪˈteɪʃən/",
+   "ipaUS": "/ˌɪnvɪˈteɪʃn/",
+   "vi": "lời mời",
+   "def": "when someone asks you to do something or go somewhere",
+   "example": "Thank you for the invitation to your wedding.",
+   "translations": {
+    "zh": "请帖",
+    "ar": "دعوة"
+   }
+  }
+ },
+ {
+  "id": "I025",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "ar+de",
+  "content": {
+   "word": "Could you do me a favour?",
+   "pos": "phrase",
+   "ipaUK": "/ˌkʊd jʊ ˌduː mi ə ˈfeɪvə/",
+   "ipaUS": "(same)",
+   "vi": "Bạn giúp mình một việc được không?",
+   "def": "(informal) used to ask a friend or neighbour for help",
+   "example": "Could you do me a favour and water my plants next week?",
+   "translations": {}
+  }
+ },
+ {
+  "id": "I026",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "es+fr",
+  "content": {
+   "word": "underneath",
+   "pos": "prep",
+   "ipaUK": "/ˌʌndəˈniːθ/",
+   "ipaUS": "/ˌʌndərˈniːθ/",
+   "vi": "bên dưới",
+   "def": "directly under something",
+   "example": "The keys were underneath a pile of papers.",
+   "translations": {
+    "es": "debajo de; bajo",
+    "fr": "sous"
+   }
+  }
+ },
+ {
+  "id": "I027",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "zh+ar",
+  "content": {
+   "word": "exert pressure on",
+   "pos": "collocation",
+   "ipaUK": "/ɪɡˈzɜːt ˈpreʃə ɒn/",
+   "ipaUS": "/ɪɡˈzɜːrt ˈpreʃər ɑːn/",
+   "vi": "gây áp lực lên",
+   "def": "to use influence to make someone do something; formal",
+   "example": "Consumers can exert pressure on companies to use less packaging.",
+   "translations": {
+    "zh": "施加压力",
+    "ar": "ممارسة الضغط على"
+   }
+  }
+ },
+ {
+  "id": "I028",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Pointing out a mistake on the bill",
+   "you": "Politely tell the waitress there is a mistake on the bill, say which item is wrong, and ask for a corrected bill.",
+   "turn": {
+    "a": [
+     "OK. The total is now twenty pounds.",
+     "Done. The new total is twenty-two pounds, with the service charge.",
+     "There we are. With the soup removed, the total comes to twenty-two pounds including the service charge."
+    ],
+    "h": [
+     "What is the service charge?",
+     "Is the service charge included in that?",
+     "Just to check, is the service charge optional, and has it been recalculated on the lower amount?"
+    ],
+    "tip": "Hỏi về phí phục vụ",
+    "br": [
+     [
+      "service|charge|tip|included|optional",
+      "Yes, it is ten percent, and it is on the new total."
+     ],
+     [
+      "total|price|how much",
+      "Yes, that is the new total."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I029",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, choose from the people A–D. The people may be chosen more than once. Four people write about taking up a creative pursuit later in life.",
+   "n": 47,
+   "text": "found that the activity changed the way ordinary surroundings are seen",
+   "a": "C",
+   "cue": "I seem to have been issued with a different pair of eyes",
+   "explain": "Ingrid notices colours on a grey wall and says she has \"a different pair of eyes\". Kofi finds material in his workplace but does not say he sees it differently."
+  }
+ },
+ {
+  "id": "I030",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "fr",
+  "content": {
+   "vi_source": "Trả lời đủ hai phần, quan điểm rõ và nhất quán; câu \"maybe there will be fewer divorces\" là suy đoán không có căn cứ; nhược điểm chưa được đối chiếu với quan điểm → TR 6.",
+   "lang": "fr",
+   "translation": "Répondez en deux parties avec des avis clairs et cohérents ; L'affirmation selon laquelle « maybe there will be fewer divorces » n'est qu'une spéculation infondée ; Les faiblesses n'ont pas été comparées aux avis → TR 6."
+  }
+ }
+]

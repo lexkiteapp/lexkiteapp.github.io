@@ -3,6 +3,7 @@
  "sources": [
   {"id": "muse-hoi-thoai", "paths": ["content/muse-text/hoi-thoai"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/muse-hoi-thoai-data.mjs"], "doc": "docs/CONTENT-QA.md"},
   {"id": "irregular-verbs", "paths": ["content/verbs", "web/js/irv"], "owner": "claude", "gen": false, "checks": ["schema", "cefr"], "delegate": ["test/verbs.mjs"], "doc": "docs/LEXICON.md"},
+  {"id": "muse-toeic-reading", "paths": ["content/muse-text/toeic-reading"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/muse-toeic-reading-data.mjs"], "doc": "docs/CONTENT-QA.md"},
   {"id": "teach-lines", "paths": ["web/cpack/teach"], "owner": "claude", "gen": false, "checks": ["schema", "translation"], "delegate": ["test/teach-lines.mjs"], "doc": "docs/plans/dispatch-queue.md"},
   {"id": "long-audio", "paths": ["web/cpack/longaudio"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/long-audio.mjs"], "doc": "docs/specs/long-audio-ingest.md"},
   {"id": "day-loop", "paths": ["content/outcomes"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/day-loop-data.mjs"], "doc": "docs/CONTENT-QA.md"},

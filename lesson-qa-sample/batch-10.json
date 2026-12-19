@@ -1,0 +1,477 @@
+[
+ {
+  "id": "I271",
+  "kind": "grammar-drill",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "t": "verb",
+   "q": "Look! The children ___ in the lake. (swim)",
+   "a": [
+    "are swimming"
+   ],
+   "ex": "Hiện tại tiếp diễn; swim → swimming (gấp đôi m)."
+  }
+ },
+ {
+  "id": "I272",
+  "kind": "exam-listen",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "A woman phones a cycle shop to book a place on a bicycle maintenance workshop.",
+   "n": 8,
+   "text": "Bring: a pair of ___",
+   "a": [
+    "gloves"
+   ],
+   "cue": "you'll need to bring a pair of gloves",
+   "explain": "Dụng cụ và tạp dề (apron) do cửa hàng cung cấp; chỉ cần mang găng tay."
+  }
+ },
+ {
+  "id": "I273",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ja",
+  "content": {
+   "vi_source": "tiếp thu thông tin nhanh đến kinh ngạc",
+   "lang": "ja",
+   "translation": "驚くほど早く情報を吸収する"
+  }
+ },
+ {
+  "id": "I274",
+  "kind": "exam-listen",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "Two students discuss the design of a questionnaire survey on drinking water with their tutor.",
+   "n": 21,
+   "q": "Why did the students choose a questionnaire rather than interviews?",
+   "options": [
+    "Earlier studies on the subject had used questionnaires.",
+    "They could collect answers from far more people.",
+    "The tutor had told them to."
+   ],
+   "a": 1,
+   "cue": "With a questionnaire we can reach several hundred students instead of twenty",
+   "explain": "Phỏng vấn cho câu trả lời phong phú hơn nhưng mỗi buổi mất 30 phút; bảng hỏi tiếp cận được hàng trăm sinh viên thay vì 20 người. → B"
+  }
+ },
+ {
+  "id": "I275",
+  "kind": "exam-listen",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "A lecturer in marine biology explains why and how large whales migrate, and the threats they now face.",
+   "n": 31,
+   "text": "The polar summer is a rich feeding time because of huge numbers of ___",
+   "a": [
+    "krill"
+   ],
+   "cue": "enormous swarms of krill",
+   "explain": "Mùa hè vùng cực rất giàu thức ăn nhờ những đàn nhuyễn thể (krill) khổng lồ. Câu nghe được: “enormous swarms of krill.”"
+  }
+ },
+ {
+  "id": "I276",
+  "kind": "story-q",
+  "level": "A1",
+  "lang": "en",
+  "content": {
+   "story": "carlos: Hi! What can I get for you? / ama: Hi! Can I have a large coffee, please? / carlos: Sure. Hot or iced? / ama: Iced, please. It's so hot today. / carlos: Anything else? / ama: Yes, a chocolate muffin, please. / carlos: That's seven dollars. / ama: Here you go. Thank you! / carlos: Have a nice day!",
+   "at": 3,
+   "type": "q",
+   "q": "What coffee does Ama want?",
+   "options": [
+    "Iced coffee",
+    "Hot coffee",
+    "Tea"
+   ],
+   "answer": 0,
+   "why": "Ama: “Iced, please. It's so hot today.” → Iced coffee"
+  }
+ },
+ {
+  "id": "I277",
+  "kind": "grammar-quiz",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The, Some and Any",
+   "q": "Phần nào sai? \"Is there (A) some (B) milk (C) in the fridge (D)?\"",
+   "options": [
+    "Is there",
+    "some",
+    "milk",
+    "in the fridge"
+   ],
+   "answer": 1,
+   "explain": "Câu hỏi dùng any: any milk. Phần sai là (B)."
+  }
+ },
+ {
+  "id": "I278",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ru",
+  "content": {
+   "vi_source": "Mở bài: định nghĩa phí ùn tắc + quan điểm (lợi lớn hơn nếu tái đầu tư)",
+   "lang": "ru",
+   "translation": "Введение: определение платы за пробки + перспектива (большая выгода при реинвестировании)"
+  }
+ },
+ {
+  "id": "I279",
+  "kind": "grammar-drill",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Emphasis: Emphatic do, Fronting, Cleft Sentences",
+   "t": "rewrite",
+   "q": "Young people move to cities because wages are higher there.",
+   "start": "The reason why young people move to cities",
+   "a": [
+    "The reason why young people move to cities is that wages are higher there."
+   ],
+   "ex": "Câu nhấn mạnh lý do: The reason why + S + V + is that + S + V."
+  }
+ },
+ {
+  "id": "I280",
+  "kind": "vocab",
+  "level": "C2",
+  "lang": "ja+ko",
+  "content": {
+   "word": "customs bond",
+   "pos": "n",
+   "ipaUK": "/ˈkʌstəmz bɒnd/",
+   "ipaUS": "/ˈkʌstəmz bɑːnd/",
+   "vi": "bảo lãnh hải quan",
+   "def": "a guarantee ensuring an importer will pay duties and follow rules",
+   "example": "Importers must post a customs bond before clearing goods.",
+   "translations": {
+    "ja": "保税",
+    "ko": "관세 보증"
+   }
+  }
+ },
+ {
+  "id": "I281",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "hi",
+  "content": {
+   "vi_source": "Chọn a / an theo ÂM đầu khi đọc, không theo chữ cái: a university, a uniform (đọc /juː/ như phụ âm), nhưng an hour (h câm), an umbrella.",
+   "lang": "hi",
+   "translation": "आपके द्वारा बोली जाने वाली पहली ध्वनि से a/an चुनें, पहले अक्षर से नहीं: एक विश्वविद्यालय, एक वर्दी (उच्चारण /juː/, एक व्यंजन की तरह), लेकिन एक घंटा (मूक h), एक छाता।"
+  }
+ },
+ {
+  "id": "I282",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "tr",
+  "content": {
+   "wrong": "My sister is a nurse. He works at night.",
+   "right": "My sister is a nurse. She works at night.",
+   "explanation_in_lang": "Türkçedeki «o» cinsiyet belirtmez; İngilizcede kadın için she, erkek için he, nesne için it kullanılır.",
+   "lang": "tr"
+  }
+ },
+ {
+  "id": "I283",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "es",
+  "content": {
+   "wrong": "The life is beautiful.",
+   "right": "Life is beautiful.",
+   "explanation_in_lang": "En español los sustantivos con sentido general llevan artículo («la vida», «los niños»); en inglés no: Life…, Children…",
+   "lang": "es"
+  }
+ },
+ {
+  "id": "I284",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "How might artificial intelligence change the kinds of jobs people do in the future?",
+   "a": "I think AI will gradually shift human work towards tasks that machines find difficult, such as creative thinking, complex decision-making and anything involving empathy. Routine jobs, like processing documents or answering basic customer questions, are likely to be largely automated. But at the same time, completely new roles will emerge, for example people who design, supervise or check AI systems. I also suspect that many existing professions will simply evolve. A teacher, for instance, might use AI to personalise lessons and spend more time mentoring students. So adaptability will probably be the most valuable skill of all.",
+   "vocab": [
+    [
+     "shift towards",
+     "chuyển dịch sang"
+    ],
+    [
+     "be largely automated",
+     "phần lớn được tự động hóa"
+    ],
+    [
+     "adaptability",
+     "khả năng thích nghi"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I285",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "ru",
+  "content": {
+   "wrong": "I saw interesting film yesterday.",
+   "right": "I saw an interesting film yesterday.",
+   "explanation_in_lang": "В русском нет артиклей. Перед исчисляемым существительным в единственном числе нужен a/an/the (или my, this…).",
+   "lang": "ru"
+  }
+ },
+ {
+  "id": "I286",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "th+tr",
+  "content": {
+   "word": "optimal",
+   "pos": "adj",
+   "ipaUK": "/ˈɒptɪməl/",
+   "ipaUS": "/ˈɑːptəml/",
+   "vi": "tối ưu",
+   "def": "best or most effective",
+   "example": "The optimal temperature for this plant is twenty degrees.",
+   "translations": {
+    "th": "ดีที่สุด, เหมาะที่สุด",
+    "tr": "optimum, en uygun"
+   }
+  }
+ },
+ {
+  "id": "I287",
+  "kind": "grammar-quiz",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Plural Nouns",
+   "q": "Scientists are still trying to explain these strange ___.",
+   "options": [
+    "phenomenon",
+    "phenomenons",
+    "phenomenas",
+    "phenomena"
+   ],
+   "answer": 3,
+   "explain": "Số nhiều của phenomenon là phenomena (gốc Hy Lạp, these đi với số nhiều). phenomenon là số ít; \"phenomenons\", \"phenomenas\" sai dạng."
+  }
+ },
+ {
+  "id": "I288",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "conclude",
+   "why": "Conclude is followed by that.",
+   "w": "We can conclude to say that the test failed.",
+   "r": "We can conclude that the test failed.",
+   "ex": [
+    "I concluded that she was right.",
+    "The talk concluded at noon."
+   ],
+   "mem": "Conclude THAT"
+  }
+ },
+ {
+  "id": "I289",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "fr+hi",
+  "content": {
+   "word": "whoever",
+   "pos": "pron",
+   "ipaUK": "/huˈevə/",
+   "ipaUS": "/huˈevər/",
+   "vi": "bất cứ ai",
+   "def": "any person who",
+   "example": "Whoever finishes the report first can leave the office early today.",
+   "translations": {
+    "fr": "quiconque",
+    "hi": "जो कोई"
+   }
+  }
+ },
+ {
+  "id": "I290",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ar",
+  "content": {
+   "vi_source": "Trường học là nơi trẻ học cách giao tiếp, kết bạn và làm việc nhóm, điều mà màn hình không thay thế được.",
+   "lang": "ar",
+   "translation": "المدرسة هي المكان الذي يتعلم فيه الأطفال كيفية التواصل وتكوين صداقات والعمل في مجموعات، وهو أمر لا يمكن للشاشات أن تحل محله."
+  }
+ },
+ {
+  "id": "I291",
+  "kind": "exam-readtest",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "First Aid at Work: Guidance for Staff",
+   "n": 14,
+   "text": "a piece of equipment that people without training can use",
+   "a": "D",
+   "cue": "can be operated safely by anyone"
+  }
+ },
+ {
+  "id": "I292",
+  "kind": "grammar-drill",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Verb \"be\": am / is / are",
+   "t": "verb",
+   "q": "My mother ___ (be/not) at work today.",
+   "a": [
+    "isn't",
+    "is not"
+   ],
+   "ex": "Phủ định với chủ ngữ số ít: is not, rút gọn isn't."
+  }
+ },
+ {
+  "id": "I293",
+  "kind": "grammar-quiz",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Phrasal Verbs: Separable, Inseparable & Three-part",
+   "q": "Câu nào cùng nghĩa? “The company was established in 2005.”",
+   "options": [
+    "The company set up in 2005.",
+    "The company was set up in 2005.",
+    "The company was set it up in 2005.",
+    "The company was up set in 2005."
+   ],
+   "answer": 1,
+   "explain": "establish = set up; câu bị động → was set up. \"set up\" chủ động thiếu tân ngữ, sai nghĩa; \"was set it up\" thừa it; \"was up set\" sai trật tự."
+  }
+ },
+ {
+  "id": "I294",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "lead",
+   "why": "Lead to means cause.",
+   "w": "Stress can lead for health problems.",
+   "r": "Stress can lead to health problems.",
+   "ex": [
+    "Too much sugar can lead to problems.",
+    "Hard work led to success."
+   ],
+   "mem": "lead TO = cause"
+  }
+ },
+ {
+  "id": "I295",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "ar",
+  "content": {
+   "wrong": "This is the book that I bought it.",
+   "right": "This is the book that I bought.",
+   "explanation_in_lang": "في العربية نعيد الضمير (الكتاب الذي اشتريته)، أما في الإنجليزية فلا نكرره بعد who/which/that.",
+   "lang": "ar"
+  }
+ },
+ {
+  "id": "I296",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Asking for a deadline extension",
+   "you": "Explain that you need more time, give a reason, suggest a new date and promise to keep her informed.",
+   "turn": {
+    "a": [
+     "OK, fine. Please tell me if there is a new problem.",
+     "Okay, fine. Please let me know if anything else goes wrong.",
+     "Okay, then I'm happy to move it to Friday. Just let me know straight away if anything else comes up."
+    ],
+    "h": [
+     "Of course. I will keep you posted. Thank you.",
+     "Of course. I'll keep you posted every day. Thank you for being flexible.",
+     "Of course, I'll keep you posted with a short update each day. Thank you for being so understanding, I really appreciate it."
+    ],
+    "tip": "Hứa báo cáo thường xuyên và cảm ơn",
+    "br": [
+     [
+      "posted|update|tell|inform|every day|daily",
+      "That's all I need."
+     ],
+     [
+      "thank|appreciate|understand",
+      "You're welcome."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I297",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, choose the correct answer.",
+   "n": 20,
+   "options": [
+    "keep",
+    "hold",
+    "take"
+   ],
+   "a": 0,
+   "cue": "a good way to … fit",
+   "explain": "'Keep fit' is a fixed phrase. We do not say 'hold fit' or 'take fit'."
+  }
+ },
+ {
+  "id": "I298",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "tr",
+  "content": {
+   "vi_source": "Biến đổi khí hậu là vấn đề toàn cầu, cần chính sách quy mô lớn mà cá nhân không làm được.",
+   "lang": "tr",
+   "translation": "İklim değişikliği bireylerin yapamayacağı geniş çaplı politikalar gerektiren küresel bir sorundur."
+  }
+ },
+ {
+  "id": "I299",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "id",
+  "content": {
+   "vi_source": "Tường thuật câu hỏi: bỏ trợ động từ đảo, đưa về trật tự S + V",
+   "lang": "id",
+   "translation": "Laporkan pertanyaannya: hapus kata kerja bantu terbalik dan kembali ke urutan S + V"
+  }
+ },
+ {
+  "id": "I300",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ko",
+  "content": {
+   "vi_source": "Cuối tuần trước tôi thấy hơi mệt.",
+   "lang": "ko",
+   "translation": "지난 주말에 좀 피곤한 것 같았어요."
+  }
+ }
+]

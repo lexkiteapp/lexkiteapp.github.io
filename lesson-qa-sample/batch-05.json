@@ -1,0 +1,555 @@
+[
+ {
+  "id": "I121",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "de+es",
+  "content": {
+   "word": "in terms of",
+   "pos": "phrase",
+   "ipaUK": "/ɪn ˈtɜːmz əv/",
+   "ipaUS": "/ɪn ˈtɜːrmz əv/",
+   "vi": "về mặt",
+   "def": "used to show which aspect of something you mean",
+   "example": "In terms of sales, March was our best month this year.",
+   "translations": {
+    "de": "in Hinsicht auf",
+    "es": "en cuanto a; en términos de"
+   }
+  }
+ },
+ {
+  "id": "I122",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "How might homes of the future be different from the ones we live in today?",
+   "a": "I imagine they'll be far more automated and energy-efficient. Homes might generate their own electricity from solar panels and use smart systems to adjust lighting and temperature automatically, which would cut energy bills. Robots could take over more household chores, like cooking and laundry. As cities become more crowded, homes may also get smaller but more flexible, with furniture that folds away or rooms that change function. That said, I suspect many people will still want some traditional elements, like natural materials and green spaces, because technology alone doesn't make a house feel like a home.",
+   "vocab": [
+    [
+     "energy-efficient",
+     "tiết kiệm năng lượng"
+    ],
+    [
+     "take over",
+     "đảm nhận, thay thế"
+    ],
+    [
+     "household chores",
+     "việc nhà"
+    ],
+    [
+     "fold away",
+     "gấp gọn lại"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I123",
+  "kind": "grammar-quiz",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Plural Nouns",
+   "q": "Both of my ___ live in Da Nang.",
+   "options": [
+    "brother-in-laws",
+    "brother-ins-law",
+    "brothers-in-law",
+    "brothers-in-laws"
+   ],
+   "answer": 2,
+   "explain": "Danh từ ghép: số nhiều ở danh từ chính → brothers-in-law. Ba phương án còn lại thêm -s sai vị trí hoặc thừa -s."
+  }
+ },
+ {
+  "id": "I124",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Negotiating price and delivery with a supplier",
+   "you": "Ask for a better price on a large order, ask for a faster delivery date, and agree the payment terms.",
+   "turn": {
+    "a": [
+     "For ten thousand boxes, I can offer one euro eighty.",
+     "For that volume, I could go down to one euro eighty per box.",
+     "For an order of that size, I could probably go down to one euro eighty, but I couldn't go much lower than that."
+    ],
+    "h": [
+     "One eighty is better. Can you do one seventy-five?",
+     "One eighty is better. Could you do one seventy-five if we promise a regular order every month?",
+     "That's a step in the right direction. If we committed to a regular monthly order, could you meet us halfway at one seventy-five?"
+    ],
+    "tip": "Đề nghị mức giá thấp hơn kèm cam kết",
+    "br": [
+     [
+      "regular|monthly|every month|long|commit",
+      "A long-term customer is valuable to us."
+     ],
+     [
+      "175|seventy|halfway|lower",
+      "Let me think about it."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I125",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "ja+ko",
+  "content": {
+   "word": "a",
+   "pos": "det",
+   "ipaUK": "/eɪ/",
+   "ipaUS": "/eɪ/",
+   "vi": "một (mạo từ)",
+   "def": "one (of something)",
+   "example": "I bought a new notebook for my English class.",
+   "translations": {
+    "ja": "一つの（不定冠詞）",
+    "ko": "어떤; 하나의; 한"
+   }
+  }
+ },
+ {
+  "id": "I126",
+  "kind": "exam-listen",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "A museum guide welcomes a group of visitors and explains practical arrangements and what each gallery offers.",
+   "n": 20,
+   "text": "Inventors' Workshop",
+   "a": "G",
+   "cue": "you're allowed to take whatever you make home with you",
+   "explain": "Khách tự lắp 1 cỗ máy nhỏ và được mang về nhà. Bẫy: phòng yên tĩnh (E) và audio guide (F) không thuộc phòng trưng bày nào."
+  }
+ },
+ {
+  "id": "I127",
+  "kind": "grammar-drill",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Hedging & Cautious Language",
+   "t": "form",
+   "q": "The new tax is ___ to affect low-income families the most. (LIKE)",
+   "a": [
+    "likely"
+   ],
+   "ex": "be likely to + V (có khả năng) – tính từ likely. \"like\" sai vì không có cấu trúc be like to V."
+  }
+ },
+ {
+  "id": "I128",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "tr+zh",
+  "content": {
+   "word": "carry on",
+   "pos": "phr v",
+   "ipaUK": "/ˈkæri ɒn/",
+   "ipaUS": "/ˈkæri ɑːn/",
+   "vi": "tiếp tục",
+   "def": "to continue doing something",
+   "example": "Even after a long day at work, she carries on studying English every evening.",
+   "translations": {
+    "tr": "devam ettirmek, sürdürmek",
+    "zh": "继续, 进行"
+   }
+  }
+ },
+ {
+  "id": "I129",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "es",
+  "content": {
+   "vi_source": "Khái quát hóa quá mức (everyone, destroys) dễ bị giám khảo đánh giá là thiếu thuyết phục.",
+   "lang": "es",
+   "translation": "Generalizar demasiado (todos, destruir) fácilmente le parece poco convincente al examinador."
+  }
+ },
+ {
+  "id": "I130",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "tr",
+  "content": {
+   "vi_source": "lấn át những bất lợi của nó",
+   "lang": "tr",
+   "translation": "dezavantajlarından daha ağır basar"
+  }
+ },
+ {
+  "id": "I131",
+  "kind": "grammar-quiz",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Plural Nouns",
+   "q": "Câu nào đúng?",
+   "options": [
+    "My new scissors is very sharp.",
+    "The goods was shipped from Japan.",
+    "The outskirts of the city are growing quickly.",
+    "His earning has doubled since 2020."
+   ],
+   "answer": 2,
+   "explain": "Outskirts luôn số nhiều → are. Sửa: scissors are, goods were, his earnings have."
+  }
+ },
+ {
+  "id": "I132",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "pt",
+  "content": {
+   "vi_source": "quan tâm riêng đến từng em",
+   "lang": "pt",
+   "translation": "Preste atenção individual a cada criança"
+  }
+ },
+ {
+  "id": "I133",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, choose the correct answer.",
+   "n": 24,
+   "options": [
+    "jobs",
+    "work",
+    "works",
+    "working"
+   ],
+   "a": 1,
+   "cue": "and a lot of hard",
+   "explain": "\"Work\" is uncountable here: \"hard work\". We do not say \"a lot of hard jobs\" in this meaning."
+  }
+ },
+ {
+  "id": "I134",
+  "kind": "grammar-drill",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Plural Nouns",
+   "t": "error",
+   "parts": [
+    "Both",
+    "passer-bys",
+    "stopped to help",
+    "the injured cyclist."
+   ],
+   "w": 1,
+   "fix": "passers-by",
+   "ex": "Số nhiều đặt ở danh từ chính: passers-by."
+  }
+ },
+ {
+  "id": "I135",
+  "kind": "grammar-drill",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Present Simple: Routines and the -s Rule",
+   "t": "error",
+   "parts": [
+    "My parents",
+    "is work",
+    "in Da Nang."
+   ],
+   "w": 1,
+   "fix": "work",
+   "ex": "Hiện tại đơn không dùng be trước động từ thường: My parents work in Da Nang."
+  }
+ },
+ {
+  "id": "I136",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "ar+de",
+  "content": {
+   "word": "satisfactory",
+   "pos": "adj",
+   "ipaUK": "/sætɪsˈfæktəri/",
+   "ipaUS": "/ˌsætəˈsfæktri/",
+   "vi": "thỏa đáng, đạt yêu cầu",
+   "def": "good enough",
+   "example": "Her work has been satisfactory this year, but she can improve.",
+   "translations": {
+    "ar": "مرض",
+    "de": "befriedigend, zufrieden stellend"
+   }
+  }
+ },
+ {
+  "id": "I137",
+  "kind": "story-q",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "story": "carlos: Welcome back to Lexkite Radio. Today: our mornings! / ama: I wake up at six thirty. First, I drink a glass of water. / carlos: Six thirty? That's early! I get up at seven fifteen. / ama: Then I go for a short walk before work. / carlos: I usually have eggs and toast for breakfast. / ama: I never skip breakfast. It gives me energy. / carlos: Good advice! That's all for today. Bye!",
+   "at": 6,
+   "type": "q",
+   "q": "What does Carlos usually eat for breakfast?",
+   "options": [
+    "Eggs and toast",
+    "Fruit and yogurt",
+    "Nothing"
+   ],
+   "answer": 0,
+   "why": "Carlos: “I usually have eggs and toast for breakfast.” → Eggs and toast"
+  }
+ },
+ {
+  "id": "I138",
+  "kind": "grammar-quiz",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "q": "Câu nào viết đúng chính tả?",
+   "options": [
+    "The concert happenned last night.",
+    "The concert happend last night.",
+    "The concert hapenned last night.",
+    "The concert happened last night."
+   ],
+   "answer": 3,
+   "explain": "Happen có trọng âm ở âm tiết đầu → không gấp đôi n. happenned, happend, hapenned đều sai chính tả."
+  }
+ },
+ {
+  "id": "I139",
+  "kind": "match-tr",
+  "level": "A1",
+  "lang": "pt",
+  "content": {
+   "en": "I just moved in.",
+   "gloss": "I started living here recently.",
+   "lang": "pt",
+   "translation": "Acabei de me mudar."
+  }
+ },
+ {
+  "id": "I140",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Are you good at fixing things when they break?",
+   "a": "Not really, to be honest. I can handle simple things, like changing a light bulb or tightening a loose screw, but anything more complicated is beyond me. Usually, I'll watch a YouTube tutorial first and try to fix it myself. If that fails, I call my dad, who's surprisingly handy, or take it to a repair shop.",
+   "vocab": [
+    [
+     "be beyond me",
+     "vượt quá khả năng của tôi"
+    ],
+    [
+     "a loose screw",
+     "con ốc bị lỏng"
+    ],
+    [
+     "handy",
+     "khéo tay"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I141",
+  "kind": "exam-listen",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "A lecturer in marine biology explains why and how large whales migrate, and the threats they now face.",
+   "n": 32,
+   "text": "Calves are born in the tropics because at birth they lack a warming layer of ___",
+   "a": [
+    "blubber",
+    "fat"
+   ],
+   "cue": "A newborn calf has very little blubber",
+   "explain": "Cá voi con mới sinh có rất ít lớp mỡ giữ ấm nên cá mẹ đến vùng nước ấm để sinh. Câu nghe được: “A newborn calf has very little blubber.”"
+  }
+ },
+ {
+  "id": "I142",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Will more people work from rural areas in the future?",
+   "a": "I believe so, at least a certain number of them. Since the pandemic, many employers have accepted remote work, and workers have realised they can do their jobs from anywhere with a laptop and a good connection. Living in the countryside is cheaper, quieter and healthier, which appeals to families. However, some people will miss the social life and professional networking of a city, and not all jobs can be done remotely. So I expect a mixed pattern, with people moving out but visiting cities regularly.",
+   "vocab": [
+    [
+     "remote work",
+     "làm việc từ xa"
+    ],
+    [
+     "appeals to",
+     "hấp dẫn"
+    ],
+    [
+     "professional networking",
+     "kết nối nghề nghiệp"
+    ],
+    [
+     "a mixed pattern",
+     "xu hướng đa dạng"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I143",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "id",
+  "content": {
+   "vi_source": "được sử dụng công bằng và bền vững",
+   "lang": "id",
+   "translation": "digunakan secara adil dan berkelanjutan"
+  }
+ },
+ {
+  "id": "I144",
+  "kind": "grammar-drill",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Hedging & Cautious Language",
+   "t": "form",
+   "q": "This is ___ the most important discovery of the decade. (ARGUE)",
+   "a": [
+    "arguably"
+   ],
+   "ex": "Trạng từ arguably (có thể cho rằng) đứng trước so sánh nhất để rào đón. \"arguable\" là tính từ, không bổ nghĩa cho cả cụm."
+  }
+ },
+ {
+  "id": "I145",
+  "kind": "grammar-quiz",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "q": "Chọn từ có đuôi -ed đọc là /t/:",
+   "options": [
+    "cleaned",
+    "laughed",
+    "ended",
+    "opened"
+   ],
+   "answer": 1,
+   "explain": "laugh tận cùng âm /f/ (vô thanh) → -ed đọc /t/. cleaned và opened đọc /d/ (âm hữu thanh); ended đọc /ɪd/ (tận cùng /d/)."
+  }
+ },
+ {
+  "id": "I146",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "zh+ar",
+  "content": {
+   "word": "a piece of cake",
+   "pos": "idiom",
+   "ipaUK": "/ə piːs əv keɪk/",
+   "ipaUS": "(same)",
+   "vi": "dễ như ăn bánh",
+   "def": "informal; something very easy to do; use in Speaking, not Writing",
+   "example": "Honestly, the first part of the test was a piece of cake.",
+   "translations": {
+    "zh": "小菜一碟",
+    "ar": "سهل, هين"
+   }
+  }
+ },
+ {
+  "id": "I147",
+  "kind": "exam-readtest",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "Staff Handbook: Safety and Working from Home",
+   "n": 17,
+   "text": "a reason why some new employees cannot work from home",
+   "a": "D",
+   "cue": "so that they can get to know their team"
+  }
+ },
+ {
+  "id": "I148",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Do you find it easy to fall asleep in a new place?",
+   "a": "Not at all, unfortunately. The first night in a hotel or a friend's house, I usually toss and turn for hours because of unfamiliar noises or a pillow that's too hard. I've started bringing an eye mask and earplugs when I travel, and they've made a noticeable difference.",
+   "vocab": [
+    [
+     "toss and turn",
+     "trằn trọc"
+    ],
+    [
+     "unfamiliar",
+     "lạ lẫm, không quen"
+    ],
+    [
+     "make a noticeable difference",
+     "tạo ra sự khác biệt rõ rệt"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I149",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "hi",
+  "content": {
+   "vi_source": "Câu nào mở được danh từ hóa dày đặc để dễ đọc hơn?",
+   "lang": "hi",
+   "translation": "कौन सा वाक्य पढ़ने में आसान बनाने के लिए सघन नामकरण को खोलता है?"
+  }
+ },
+ {
+  "id": "I150",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Talking to your flatmate about chores",
+   "you": "Politely say there is a problem with the dishes or cleaning, suggest a simple plan, and agree on it.",
+   "turn": {
+    "a": [
+     "Sure. What is it?",
+     "Sure, what's up?",
+     "Of course. What's on your mind?"
+    ],
+    "h": [
+     "There are many dishes in the kitchen. I am a bit unhappy.",
+     "There's a lot of washing-up in the sink, and it's been there for days. It's starting to bother me.",
+     "I've noticed the dishes have been piling up in the sink for a few days now, and honestly it's starting to get to me."
+    ],
+    "tip": "Nêu vấn đề nhẹ nhàng, không trách móc",
+    "br": [
+     [
+      "dish|sink|kitchen|washing|mess",
+      "Oh... yes, sorry. I've been really busy."
+     ],
+     [
+      "unhappy|bother|annoy|upset",
+      "I'm sorry you feel that way."
+     ]
+    ]
+   }
+  }
+ }
+]

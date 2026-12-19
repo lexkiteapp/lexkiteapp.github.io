@@ -1,0 +1,525 @@
+[
+ {
+  "id": "I031",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Taking your dog to the vet",
+   "you": "Say what is wrong with your dog, answer questions about eating and behaviour, and ask what to do next.",
+   "turn": {
+    "a": [
+     "Is he eating normally?",
+     "And how's his appetite? Is he eating and drinking as usual?",
+     "How has his appetite been? Is he eating and drinking as he usually does?"
+    ],
+    "h": [
+     "Yes, but he is sad and sleeps a lot.",
+     "He's eating a little less, and he sleeps more than usual.",
+     "He's eating about half as much as usual, and he's been much quieter and sleepier than normal."
+    ],
+    "tip": "Nói về việc ăn uống và hành vi của chó",
+    "br": [
+     [
+      "less|little|not|no|half",
+      "Okay, that matters."
+     ],
+     [
+      "normal|yes|good|fine",
+      "Good, that's a good sign."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I032",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "es",
+  "content": {
+   "vi_source": "\"until\" chỉ thời điểm kết thúc: ngừng hoạt động cho đến khi cập nhật xong. \"whereas\" chỉ sự đối lập, \"unless\" chỉ điều kiện phủ định, \"so\" chỉ kết quả.",
+   "lang": "es",
+   "translation": "\"until\" marca el punto final: el sistema permanece fuera de línea hasta el momento en que se realiza la actualización. \"whereas\" muestra contraste, \"unless\" sea una condición negativa y \"so\" un resultado."
+  }
+ },
+ {
+  "id": "I033",
+  "kind": "match-tr",
+  "level": "A1",
+  "lang": "ru",
+  "content": {
+   "en": "No problem.",
+   "gloss": "It's OK, I'm happy to help.",
+   "lang": "ru",
+   "translation": "Без проблем."
+  }
+ },
+ {
+  "id": "I034",
+  "kind": "grammar-drill",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Alternatives to If",
+   "t": "rewrite",
+   "q": "Imagine that robots did all manual jobs. What would workers do?",
+   "start": "Supposing",
+   "a": [
+    "Supposing robots did all manual jobs, what would workers do?",
+    "Supposing that robots did all manual jobs, what would workers do?"
+   ],
+   "ex": "Supposing (that) + quá khứ đơn = giả sử… (giả định không có thật ở hiện tại), dùng như If."
+  }
+ },
+ {
+  "id": "I035",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ja",
+  "content": {
+   "vi_source": "\"by far the\" đi với so sánh nhất: \"most reliable\". \"more\" là so sánh hơn (không có \"than\"), \"much\" và \"very\" không tạo so sánh nhất.",
+   "lang": "ja",
+   "translation": "「by far the」には「most reliable」という最上級が伴います。 「more」は比較級であり (「than」はありません)、「much」と「very」は最上級を形成しません。"
+  }
+ },
+ {
+  "id": "I036",
+  "kind": "exam-readtest",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "The Box That Changed the World",
+   "n": 10,
+   "text": "Floor: thick hardwood ___ that resists damage from forklift trucks",
+   "a": [
+    "plywood"
+   ],
+   "cue": "The floor is usually made of thick hardwood plywood"
+  }
+ },
+ {
+  "id": "I037",
+  "kind": "grammar-drill",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Alternatives to If",
+   "t": "rewrite",
+   "q": "If you need more information, please contact us.",
+   "start": "Should",
+   "a": [
+    "Should you need more information, please contact us."
+   ],
+   "ex": "Đảo ngữ loại 1: Should + S + V = If + S + V."
+  }
+ },
+ {
+  "id": "I038",
+  "kind": "vocab",
+  "level": "C2",
+  "lang": "ru+th",
+  "content": {
+   "word": "elicit",
+   "pos": "v",
+   "ipaUK": "/ɪˈlɪsɪt/",
+   "ipaUS": "(same)",
+   "vi": "gợi ra, khơi gợi",
+   "def": "to get information or a reaction from someone",
+   "example": "The survey was designed to elicit honest answers.",
+   "translations": {
+    "ru": "выявлять, добиваться",
+    "th": "ล้วงเอา"
+   }
+  }
+ },
+ {
+  "id": "I039",
+  "kind": "grammar-quiz",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "A / An & Plural Nouns",
+   "q": "Can I have two ___, please?",
+   "options": [
+    "sandwich",
+    "sandwichs",
+    "sandwiches",
+    "sandwichies"
+   ],
+   "answer": 2,
+   "explain": "Sandwich tận cùng -ch → thêm es: sandwiches. Số ít sai sau two; chỉ thêm s là thiếu; -ies chỉ dùng cho phụ âm + y."
+  }
+ },
+ {
+  "id": "I040",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "zh",
+  "content": {
+   "wrong": "There are three book on the desk.",
+   "right": "There are three books on the desk.",
+   "explanation_in_lang": "汉语靠数词和量词表示数量（三本书），英语名词本身还要加 -s。",
+   "lang": "zh"
+  }
+ },
+ {
+  "id": "I041",
+  "kind": "exam-listen",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "A man phones an employment agency to register for temporary warehouse work.",
+   "n": 10,
+   "text": "Buy your own safety ___",
+   "a": [
+    "boots"
+   ],
+   "cue": "you need to buy your own safety boots",
+   "explain": "Áo phản quang và mũ bảo hộ do nhà kho cấp; giày bảo hộ phải tự mua. Câu nghe được: “you need to buy your own safety boots.”"
+  }
+ },
+ {
+  "id": "I042",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Describe a person you know who studied or lives abroad.",
+   "a": "The person I'd like to describe is my older cousin, Linh, who has been living in Canada for about four years.\n\nShe went there to do a master's degree in computer science, and after graduating she found a job at a software company, so she decided to stay. She lives in a medium-sized city with two flatmates, and her flat is close to a river.\n\nShe told me that life there was hard at first. The winters were freezing, she was homesick, and she found it difficult to follow lectures at full speed. But she joined a student club, made friends from different countries, and gradually felt settled. Now she says she enjoys the calm lifestyle and the clean environment.\n\nI think her decision was brave and sensible. She's become far more independent and confident, and her career prospects are excellent. Although I miss her at family gatherings, I'm proud of her, and I'd love to follow a similar path myself one day.",
+   "vocab": [
+    [
+     "a master's degree",
+     "bằng thạc sĩ"
+    ],
+    [
+     "homesick",
+     "nhớ nhà"
+    ],
+    [
+     "felt settled",
+     "cảm thấy ổn định"
+    ],
+    [
+     "career prospects",
+     "triển vọng nghề nghiệp"
+    ],
+    [
+     "family gatherings",
+     "những buổi họp mặt gia đình"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I043",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Asking for a deadline extension",
+   "you": "Explain that you need more time, give a reason, suggest a new date and promise to keep her informed.",
+   "turn": {
+    "a": [
+     "Why? What is the problem?",
+     "Why? What's happened? Are you behind schedule?",
+     "Oh dear. What's happened? Are you behind schedule, or is it something else?"
+    ],
+    "h": [
+     "Yes, I am behind. The data was late.",
+     "Yes, I'm a bit behind schedule. The sales data arrived three days late.",
+     "Yes, I'm a bit behind schedule, I'm afraid. The sales data arrived three days late, which was completely unexpected."
+    ],
+    "tip": "Giải thích lý do bị trễ",
+    "br": [
+     [
+      "behind|late|data|delay|unexpected",
+      "I see, that's not your fault."
+     ],
+     [
+      "sick|ill|busy|problem",
+      "I understand."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I044",
+  "kind": "vocab",
+  "level": "C2",
+  "lang": "ru+th",
+  "content": {
+   "word": "the onus is on",
+   "pos": "phrase",
+   "ipaUK": "/ði ˈəʊnəs ɪz ɒn/",
+   "ipaUS": "/ðə ˈoʊnəs ɪz ɑːn/",
+   "vi": "trách nhiệm thuộc về",
+   "def": "used to say who has the responsibility for something",
+   "example": "The onus is on parents to limit their children's screen time.",
+   "translations": {
+    "ru": "ответственность лежит на",
+    "th": "ความรับผิดชอบเปิดอยู่"
+   }
+  }
+ },
+ {
+  "id": "I045",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "id",
+  "content": {
+   "wrong": "I from Indonesia.",
+   "right": "I am from Indonesia.",
+   "explanation_in_lang": "Bahasa Indonesia «Saya dari Indonesia» tanpa kata kerja. Bahasa Inggris wajib memakai am/is/are.",
+   "lang": "id"
+  }
+ },
+ {
+  "id": "I046",
+  "kind": "vocab",
+  "level": "C2",
+  "lang": "hi+id",
+  "content": {
+   "word": "redundant",
+   "pos": "adj",
+   "ipaUK": "/rɪˈdʌndənt/",
+   "ipaUS": "(same)",
+   "vi": "thừa; bị cho thôi việc",
+   "def": "no longer needed or useful",
+   "example": "Many factory jobs became redundant after automation.",
+   "translations": {
+    "hi": "व्यर्थ, फ़ालतू",
+    "id": "mubazir"
+   }
+  }
+ },
+ {
+  "id": "I047",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ja",
+  "content": {
+   "vi_source": "Công việc phù hợp giảm căng thẳng và các vấn đề sức khỏe.",
+   "lang": "ja",
+   "translation": "適切な仕事はストレスや健康上の問題を軽減します。"
+  }
+ },
+ {
+  "id": "I048",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "tr",
+  "content": {
+   "wrong": "Sun rises in east.",
+   "right": "The sun rises in the east.",
+   "explanation_in_lang": "Türkçede belirli tanımlık yoktur; tek olan ve bilinen şeyler için İngilizcede the gerekir.",
+   "lang": "tr"
+  }
+ },
+ {
+  "id": "I049",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "id+ja",
+  "content": {
+   "word": "markedly",
+   "pos": "adv",
+   "ipaUK": "/ˈmɑːkɪdli/",
+   "ipaUS": "/ˈmɑːrkədli/",
+   "vi": "rõ rệt",
+   "def": "in a way that is very noticeable",
+   "example": "Customer complaints have decreased markedly since the update.",
+   "translations": {
+    "id": "dgn nyata sekali, dgn menyolok sekali",
+    "ja": "著しく"
+   }
+  }
+ },
+ {
+  "id": "I050",
+  "kind": "grammar-quiz",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Plural Nouns",
+   "q": "Câu nào đúng?",
+   "options": [
+    "The teeths of the child were checked.",
+    "The farmer keeps gooses and ducks.",
+    "Several men and women were interviewed.",
+    "Most childs enjoy outdoor games."
+   ],
+   "answer": 2,
+   "explain": "Men, women là số nhiều bất quy tắc. Sửa: teeth, geese, children."
+  }
+ },
+ {
+  "id": "I051",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "through thick and thin",
+   "why": "The order is fixed: thick and thin.",
+   "w": "Friends in thin and thick.",
+   "r": "Friends through thick and thin.",
+   "ex": [
+    "Friends stay through thick and thin.",
+    "They stayed together through thick and thin."
+   ],
+   "mem": "THICK and THIN = good and bad times"
+  }
+ },
+ {
+  "id": "I052",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "fr",
+  "content": {
+   "wrong": "It depends of the price.",
+   "right": "It depends on the price.",
+   "explanation_in_lang": "« Dépendre de » → depend on (et non of).",
+   "lang": "fr"
+  }
+ },
+ {
+  "id": "I053",
+  "kind": "exam-readtest",
+  "level": "C1",
+  "lang": "en",
+  "content": {
+   "context": "Waking Sleeping Languages",
+   "n": 30,
+   "q": "What is the writer's opinion of Fishman's test of success?",
+   "options": [
+    "It was invalidated by the recent Manx language resurgence.",
+    "It overlooks the role of community programs.",
+    "It is sound in principle but too narrow if it is the only measure.",
+    "It is applicable solely to languages of the Southern Hemisphere."
+   ],
+   "a": 2,
+   "cue": "applied rigidly it seems to me too narrow"
+  }
+ },
+ {
+  "id": "I054",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ar",
+  "content": {
+   "vi_source": "Mở rộng đường chỉ thu hút thêm xe, trong khi giao thông công cộng giảm ùn tắc thật sự.",
+   "lang": "ar",
+   "translation": "فتوسيع الطرق لا يؤدي إلا إلى جذب المزيد من السيارات، في حين أن وسائل النقل العام تعمل في الواقع على تقليل الازدحام."
+  }
+ },
+ {
+  "id": "I055",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "save up",
+   "why": "Save up means keep money over time for something.",
+   "w": "I'm keeping money for a new laptop.",
+   "r": "I'm saving up for a new laptop.",
+   "ex": [
+    "She's saving up for a car.",
+    "We saved up for our trip."
+   ],
+   "mem": "SAVE UP FOR + dream thing"
+  }
+ },
+ {
+  "id": "I056",
+  "kind": "grammar-drill",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Special Comparative Structures",
+   "t": "error",
+   "parts": [
+    "This test",
+    "was",
+    "very easier",
+    "than the last one."
+   ],
+   "w": 2,
+   "fix": "much easier",
+   "ex": "Không dùng very trước so sánh hơn."
+  }
+ },
+ {
+  "id": "I057",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, choose the correct answer.",
+   "n": 25,
+   "options": [
+    "pleased",
+    "tired",
+    "proud",
+    "sorry"
+   ],
+   "a": 2,
+   "cue": "he is very … of his students",
+   "explain": "We say \"proud of\" someone. \"Pleased\" takes \"with\", and \"tired of\" or \"sorry of\" do not match the meaning."
+  }
+ },
+ {
+  "id": "I058",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "de+es",
+  "content": {
+   "word": "outnumber",
+   "pos": "v",
+   "ipaUK": "/ˌaʊtˈnʌmbə/",
+   "ipaUS": "/aʊtˈnʌmbər/",
+   "vi": "đông hơn, nhiều hơn về số lượng",
+   "def": "to be more in number than another group",
+   "example": "In 2020, female students outnumbered male students in medicine.",
+   "translations": {
+    "de": "zahlenmäßig überlegen sein",
+    "es": "superar numéricamente"
+   }
+  }
+ },
+ {
+  "id": "I059",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, use the word given in capitals to form a word that fits in the gap.",
+   "n": 22,
+   "text": "(22) ___ (REACH)",
+   "a": [
+    "unreachable"
+   ],
+   "cue": "some regard being",
+   "explain": "\"Being\" must be followed by an adjective, and the sense is negative: someone who cannot be contacted. The prefix \"un-\" and the suffix \"-able\" are both needed."
+  }
+ },
+ {
+  "id": "I060",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "hi+id",
+  "content": {
+   "word": "everywhere",
+   "pos": "adv",
+   "ipaUK": "/ˈevriweə/",
+   "ipaUS": "/ˈevriwer/",
+   "vi": "khắp mọi nơi",
+   "def": "every place",
+   "example": "There were flowers everywhere in the park.",
+   "translations": {
+    "hi": "हर जगह",
+    "id": "di mana-mana, mana-mana"
+   }
+  }
+ }
+]
