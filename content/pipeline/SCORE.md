@@ -2,18 +2,18 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 94.2 / 100**
+**Tổng: 84.5 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
-| Kho từ | **87.5** | 86.2 | 87.5% | 100% | 0 |
+| Kho từ | **0** | 86.2 | 87.6% | 0% | 0 |
 | Ngữ pháp | **100** | 100 | 100% | 100% | 0 |
 | Giao tiếp | **100** | 100 | 100% | 100% | 0 |
 | 4 kỹ năng | **100** | 100 | 100% | 100% | 0 |
 | Đề thi | **100** | 100 | 100% | 100% | 0 |
 | Chất lượng đề | **97** | 97 | 97% | 100% | 0 |
 | Khung Can-do | **85.2** | 84.5 | 85.2% | 100% | 0 |
-| Dễ học – dễ nhớ | **94.9** | 94.9 | 94.9% | 100% | 0 |
+| Dễ học – dễ nhớ | **95** | 94.9 | 95% | 100% | 0 |
 | i18n | **83.5** | 83.2 | 83.5% | 100% | 0 |
 | Đích es | **100** | 100 | 100% | 100% | 0 |
 | Đích fr | **100** | 100 | 100% | 100% | 0 |
@@ -38,7 +38,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | từ#loại duy nhất | 10960 / 13000 | 84% | 25 |
 | IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10960 / 10960 | 100% | 20 |
 | collocation | 10903 / 13000 | 84% | 12 |
-| đồng nghĩa | 8464 / 13000 | 65% | 8 |
+| đồng nghĩa | 8623 / 13000 | 66% | 8 |
 | IPA Mỹ | 10947 / 13000 | 84% | 5 |
 | ảnh theo nghĩa | 10832 / 13000 | 83% | 15 |
 | C2 | 1360 / 1000 | 100% | 10 |
@@ -135,7 +135,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | Ngữ pháp | 97.8 / 100 | 98% | 25 |
 | Bài lộ trình | 100 / 100 | 100% | 25 |
-| Bộ từ | 85.1 / 100 | 85% | 25 |
+| Bộ từ | 85.5 / 100 | 86% | 25 |
 | Kỹ năng | 96.5 / 100 | 97% | 25 |
 
 ## i18n
