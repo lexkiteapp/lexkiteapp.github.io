@@ -4,6 +4,7 @@
 //      notes (regex đọc của chú thích; null = không cho notes), vocab() → Map từ → cấp, over(cấp từ, cấp lô), seg 'chars'|'eojeol', level?(text, notes, lv, bad), leak?() + leakMsg,
 //      cred { title, intro, line(src), shown(src) }, write(api) }
 import fs from 'node:fs';
+import { existsAny, readText } from '../lib/gz.mjs';
 
 export const L15 = ['en', 'vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
 const str = s => typeof s === 'string' && s.trim().length > 0;
@@ -25,7 +26,7 @@ export function reading(T) {
   const { D, OUT } = T, CRED = D + 'CREDITS.md', fileRe = T.file;
   const names = () => (fs.existsSync(D) ? fs.readdirSync(D).filter(f => f.endsWith('.json') && fileRe.test(f.slice(0, -5))).map(f => f.slice(0, -5)).sort() : []);
   const load = () => Object.fromEntries(names().map(n => [n, JSON.parse(fs.readFileSync(`${D}${n}.json`, 'utf8'))]));
-  const srcOf = pid => { const f = `${D}src/${pid}.txt`; return fs.existsSync(f) ? nfc(fs.readFileSync(f, 'utf8')) : null; };
+  const srcOf = pid => { const f = `${D}src/${pid}.txt`; return existsAny(f) ? nfc(readText(f)) : null; };
   // câu của đoạn trích: tách theo dòng rồi theo dấu hết câu – mỗi câu phải là chuỗi con của nguồn đã lưu (chỉ cắt, không viết lại)
   const units = text => nfc(text).split('\n').flatMap(l => l.split(T.sent)).map(s => s.trim()).filter(Boolean);
 

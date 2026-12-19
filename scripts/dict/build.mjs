@@ -16,11 +16,12 @@ import { CSS, SEO_CSS, UI_JS, siteHeader, siteFooter, appHref, landingHref } fro
 import { toolPath, toolStrings } from '../lib/tools-links.mjs';
 import { adsOn } from '../lib/ads-static.mjs'; // 💰 ô quảng cáo trang từ, chỉ khi config bật + có mã ô 'dict' (docs/ADS.md §1)
 import { DICT_PATH as T_ALL, ENABLED, T, SITE, hubPath, wordPath, letterPath, slugOf, renderWord, renderHub, renderSitemap, parseOpen, isIndexable } from '../../workers/dict/render.mjs';
+import { listAny, readJson, existsAny } from '../lib/gz.mjs';
 
 const VI_RE = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i; // nhãn soạn tiếng Việt trong "Cách dùng từ" → không lọt sang trang en
 export const QUALITY_MIN = 70, WORDS_MIN = 150; // ngưỡng ứng viên index (§5) – chỉ được TĂNG
 export const POOL = 5000; // tập trang dựng sẵn (noindex ngoài N của bậc hiện tại) – từ phổ biến theo tần suất NGSL + CEFR A1–B2, có đủ dữ liệu tự soạn + audio
-const J = f => JSON.parse(fs.readFileSync(f, 'utf8'));
+const J = readJson;
 const hash = s => crypto.createHash('sha1').update(s).digest('hex');
 const gpos = p => { p = String(p || '').toLowerCase(); return /^(n|noun)\b/.test(p) ? 'n' : /^(phr ?v|phrasal)/.test(p) ? 'phrv' : /^(v|verb)\b/.test(p) ? 'v' : /^adj/.test(p) ? 'adj' : /^adv/.test(p) ? 'adv' : /^idiom/.test(p) ? 'idiom' : /^(phr|phrase|expr)/.test(p) ? 'phr' : /^prep/.test(p) ? 'prep' : /^conj/.test(p) ? 'conj' : /^pron/.test(p) ? 'pron' : /^det/.test(p) ? 'det' : p; };
 const gitDate = (...f) => { try { return execFileSync('git', ['log', '-1', '--format=%cs', '--', ...f], { encoding: 'utf8' }).trim() || new Date().toISOString().slice(0, 10); } catch { return new Date().toISOString().slice(0, 10); } };
@@ -50,8 +51,8 @@ export function loadSources(blogLangs = ENABLED) {
   for (const e of Object.values(INDEX)) if (e) addS(e.ex);
   for (const k of U.KINDS) for (const e of U.load(k)) for (const x of e.items || []) for (const q of x.ex || []) addS(U.example(q).text);
   for (const a of corpus.values()) a.sort((x, y) => x.length - y.length || x.localeCompare(y));
-  const wn = fs.existsSync('content/dict/wordnet.json') ? J('content/dict/wordnet.json').words : {}; // Open English WordNet (CC BY 4.0) – scripts/dict/wordnet.mjs
-  const addF = n => Object.assign({}, ...fs.readdirSync('content/dict/add').filter(f => f === `${n}.json` || (f.startsWith(`${n}-b`) && f.endsWith('.json'))).sort().map(f => J(`content/dict/add/${f}`))), add = { w: addF('words'), en: addF('en'), vi: addF('vi') }; // bổ sung tự viết cho từ chưa đạt ngưỡng (docs §12)
+  const wn = existsAny('content/dict/wordnet.json') ? J('content/dict/wordnet.json').words : {}; // Open English WordNet (CC BY 4.0) – scripts/dict/wordnet.mjs
+  const addF = n => Object.assign({}, ...listAny('content/dict/add').filter(f => f === `${n}.json` || (f.startsWith(`${n}-b`) && f.endsWith('.json'))).sort().map(f => J(`content/dict/add/${f}`))), add = { w: addF('words'), en: addF('en'), vi: addF('vi') }; // bổ sung tự viết cho từ chưa đạt ngưỡng (docs §12)
   return { INDEX, audioKey, notes, U, usage, blog, corpus, wn, add };
 }
 
