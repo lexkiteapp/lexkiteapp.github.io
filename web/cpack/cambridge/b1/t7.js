@@ -29,12 +29,12 @@
      {
       "n": 2,
       "kind": "message",
-      "text": "Carlos – can you work my Saturday morning shift at the café? I have a piano exam at eleven. I can do your Sunday afternoon shift instead. Emma",
+      "text": "Marco – can you work my Saturday morning shift at the café? I have a piano exam at eleven. I can do your Sunday afternoon shift instead. Emma",
       "q": "Why has Emma written this message?",
       "options": [
-       "to ask Carlos to swap shifts with her",
-       "to tell Carlos her exam result",
-       "to invite Carlos to the café"
+       "to ask Marco to swap shifts with her",
+       "to tell Marco her exam result",
+       "to invite Marco to the café"
       ],
       "a": 0,
       "cue": "I can do your Sunday afternoon shift instead",
@@ -43,7 +43,7 @@
      {
       "n": 3,
       "kind": "email",
-      "text": "Hi James, Thanks for offering to help at the community garden on Saturday. Please bring gloves if you have them. We will provide tools and drinks. Work starts at nine, but please arrive at half past eight for a short talk. Ama",
+      "text": "Hi James, Thanks for offering to help at the community garden on Saturday. Please bring gloves if you have them. We will provide tools and drinks. Work starts at nine, but please arrive at half past eight for a short talk. Nina",
       "q": "What should James do on Saturday?",
       "options": [
        "bring his own tools and drinks",
@@ -133,7 +133,7 @@
     "items": [
      {
       "n": 6,
-      "text": "Ama wants to help younger children with their schoolwork, and she is free on Tuesday afternoons.",
+      "text": "Nina wants to help younger children with their schoolwork, and she is free on Tuesday afternoons.",
       "a": "F",
       "cue": "Help younger pupils with maths and English on Tuesday afternoons",
       "explain": "The homework club is on Tuesday afternoons and involves helping younger pupils. Reading friends is about stories, not schoolwork."
@@ -154,7 +154,7 @@
      },
      {
       "n": 9,
-      "text": "Carlos speaks two languages, enjoys meeting new people and is free on Friday mornings.",
+      "text": "Marco speaks two languages, enjoys meeting new people and is free on Friday mornings.",
       "a": "G",
       "cue": "Greet visitors and answer the phone at the community centre on Friday mornings",
       "explain": "The welcome team meets visitors on Friday mornings and another language is useful there. The food bank works on Thursday evenings."
@@ -386,7 +386,7 @@
     "n": 6,
     "type": "open-gap",
     "instr": "For each question, write the correct answer. Write ONE word for each gap.",
-    "title": "A message from Ama",
+    "title": "A message from Nina",
     "text": "Hi Emma,\nThanks (27) your message. I started my Saturday job at the bookshop last week. I was nervous at first, (28) the other workers were very friendly. My manager showed me (29) to use the till, and by lunchtime I felt more confident. The best part is talking (30) customers about books they enjoy. I earn a little money, (31) I am saving for a new bike. The shop is near the station, so I can walk there from home. Would you like to meet after work (32) Saturday?\nWrite soon,\nAma",
     "items": [
      {
@@ -403,7 +403,7 @@
        "but"
       ],
       "cue": "I was nervous at first, … the other workers were very friendly",
-      "explain": "But joins two different ideas: Ama was nervous, yet the workers were friendly."
+      "explain": "But joins two different ideas: Nina was nervous, yet the workers were friendly."
      },
      {
       "n": 29,
@@ -428,7 +428,7 @@
        "which"
       ],
       "cue": "I earn a little money, … I am saving",
-      "explain": "Which refers back to the money Ama earns and is saving for a bike."
+      "explain": "Which refers back to the money Nina earns and is saving for a bike."
      },
      {
       "n": 32,
@@ -774,12 +774,12 @@
      {
       "speakers": {
        "A": {
-        "name": "Ama",
+        "name": "Nina",
         "accent": "en-GB",
         "gender": "f"
        },
        "C": {
-        "name": "Carlos",
+        "name": "Marco",
         "accent": "en-GB",
         "gender": "m"
        }
@@ -888,7 +888,7 @@
        },
        {
         "s": "E",
-        "t": "Hi Carlos, it is Emma. I am sorry, but I cannot work at the café this Saturday because I have a piano exam in the morning. Could you work my shift? I can do yours on Sunday."
+        "t": "Hi Marco, it is Emma. I am sorry, but I cannot work at the café this Saturday because I have a piano exam in the morning. Could you work my shift? I can do yours on Sunday."
        }
       ],
       "items": [
@@ -941,7 +941,7 @@
      {
       "speakers": {
        "A": {
-        "name": "Ama",
+        "name": "Nina",
         "accent": "en-GB",
         "gender": "f"
        }
@@ -958,7 +958,7 @@
       "items": [
        {
         "n": 10,
-        "q": "What does Ama enjoy most about the art class?",
+        "q": "What does Nina enjoy most about the art class?",
         "options": [
          "using colours",
          "drawing animals",
@@ -1086,18 +1086,18 @@
       "title": "Volunteering at the community centre",
       "speakers": {
        "A": {
-        "name": "Ama",
+        "name": "Nina",
         "accent": "en-GB",
         "gender": "f"
        }
       },
       "script": [
        {
-        "say": "Part Three. You will hear a woman called Ama talking about volunteering at a community centre."
+        "say": "Part Three. You will hear a woman called Nina talking about volunteering at a community centre."
        },
        {
         "s": "A",
-        "t": "Hello, everyone. I am Ama, and I help to organise volunteers at our community centre. We are looking for new helpers this year, and you must be at least sixteen years old to join us."
+        "t": "Hello, everyone. I am Nina, and I help to organise volunteers at our community centre. We are looking for new helpers this year, and you must be at least sixteen years old to join us."
        },
        {
         "s": "A",
@@ -1121,7 +1121,7 @@
          "sixteen"
         ],
         "cue": "at least sixteen years old",
-        "explain": "Ama says volunteers must be at least sixteen years old."
+        "explain": "Nina says volunteers must be at least sixteen years old."
        },
        {
         "n": 15,
@@ -1176,10 +1176,10 @@
    {
     "n": 4,
     "type": "mcq",
-    "instr": "For each question, choose the correct answer. You will hear an interview with a man called Carlos who helps older people use technology. You will hear the recording twice.",
+    "instr": "For each question, choose the correct answer. You will hear an interview with a man called Marco who helps older people use technology. You will hear the recording twice.",
     "units": [
      {
-      "title": "Interview with Carlos",
+      "title": "Interview with Marco",
       "speakers": {
        "P": {
         "name": "Presenter",
@@ -1187,18 +1187,18 @@
         "gender": "f"
        },
        "C": {
-        "name": "Carlos",
+        "name": "Marco",
         "accent": "en-GB",
         "gender": "m"
        }
       },
       "script": [
        {
-        "say": "Part Four. You will hear an interview with a man called Carlos, who helps older people use technology."
+        "say": "Part Four. You will hear an interview with a man called Marco, who helps older people use technology."
        },
        {
         "s": "P",
-        "t": "Today I am talking to Carlos, who volunteers at his local library every week. Carlos, how did you start?"
+        "t": "Today I am talking to Marco, who volunteers at his local library every week. Marco, how did you start?"
        },
        {
         "s": "C",
@@ -1240,7 +1240,7 @@
       "items": [
        {
         "n": 20,
-        "q": "How did Carlos start helping older people with technology?",
+        "q": "How did Marco start helping older people with technology?",
         "options": [
          "His grandmother asked for his help.",
          "The library advertised for volunteers.",
@@ -1248,11 +1248,11 @@
         ],
         "a": 0,
         "cue": "My grandmother asked me to show her",
-        "explain": "Helping his grandmother with photographs gave Carlos the idea. No advertisement or teacher is mentioned."
+        "explain": "Helping his grandmother with photographs gave Marco the idea. No advertisement or teacher is mentioned."
        },
        {
         "n": 21,
-        "q": "When does Carlos volunteer at the library?",
+        "q": "When does Marco volunteer at the library?",
         "options": [
          "on Tuesday afternoons",
          "on Tuesday mornings",
@@ -1276,7 +1276,7 @@
        },
        {
         "n": 23,
-        "q": "What does Carlos find most difficult?",
+        "q": "What does Marco find most difficult?",
         "options": [
          "repairing broken phones",
          "answering difficult questions",
@@ -1288,7 +1288,7 @@
        },
        {
         "n": 24,
-        "q": "What does Carlos enjoy most?",
+        "q": "What does Marco enjoy most?",
         "options": [
          "using a bigger room",
          "seeing people send their first message",
@@ -1300,7 +1300,7 @@
        },
        {
         "n": 25,
-        "q": "What is Carlos planning to do?",
+        "q": "What is Marco planning to do?",
         "options": [
          "train other young volunteers",
          "work in a phone shop",

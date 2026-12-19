@@ -284,7 +284,7 @@
      },
      {
       "n": 26,
-      "text": "Carlos began his training three years ago and he is still training.\nKEY WORD: BEEN\nCarlos ___ for three years.",
+      "text": "Marco began his training three years ago and he is still training.\nKEY WORD: BEEN\nCarlos ___ for three years.",
       "a": [
        "has been training",
        "'s been training"
@@ -500,7 +500,7 @@
     "texts": [
      {
       "code": "A",
-      "title": "Ama – watching from a city roof",
+      "title": "Nina – watching from a city roof",
       "text": "I live in a flat in the middle of the city, hardly the ideal place for astronomy. The street lights never really go off, and on a cloudy night the sky glows orange. Even so, from our roof I can see the Moon in wonderful detail, and on clear evenings the brightest planets shine through the glare. I joined a local astronomy club mainly to borrow a telescope, because buying one felt like a big step, but I stayed because the other members were so generous with their advice. My own telescope is small and second-hand, and I prefer to sketch what I see rather than take photographs. Drawing forces me to look properly: the shadows along the edge of the Moon change every night, and I have filled three notebooks with those changing patterns. Twice a year the club travels to a dark hillside where the Milky Way stops us in our tracks."
      },
      {
@@ -510,7 +510,7 @@
      },
      {
       "code": "C",
-      "title": "Carlos – a telescope from his uncle",
+      "title": "Marco – a telescope from his uncle",
       "text": "My interest began with a gift I did not want. When I was fifteen, my uncle gave me his old telescope, and I thanked him politely while thinking it would gather dust in my bedroom. A month later, bored on a clear night, I carried it into the garden and pointed it at a bright object I could not name. It was Saturn, and the rings were so sharp and so unreal that I called my mother outside to look. I still use that telescope, although I am saving slowly for a larger one that will show me fainter galaxies. I keep a written log of every session: the date, the weather, what I observed and what I failed to find. Reading old entries is a pleasure in itself, because they show me how much my eye has improved. Objects that were invisible to me at fifteen, even when they were in the eyepiece, are obvious now. Astronomy, I have learned, is mostly patience."
      },
      {
@@ -525,21 +525,21 @@
       "text": "began the hobby because of an unwanted gift",
       "a": "C",
       "cue": "My interest began with a gift I did not want",
-      "explain": "Carlos says his interest began with 'a gift I did not want', his uncle's telescope. Ama borrowed a telescope from a club, which is different."
+      "explain": "Marco says his interest began with 'a gift I did not want', his uncle's telescope. Nina borrowed a telescope from a club, which is different."
      },
      {
       "n": 44,
       "text": "prefers drawing observations to photographing them",
       "a": "A",
       "cue": "I prefer to sketch what I see rather than take photographs",
-      "explain": "Ama prefers to 'sketch what I see rather than take photographs'. Carlos keeps a written log, but he does not mention drawing."
+      "explain": "Nina prefers to 'sketch what I see rather than take photographs'. Marco keeps a written log, but he does not mention drawing."
      },
      {
       "n": 45,
       "text": "has spent less money than people might expect",
       "a": "D",
       "cue": "I have spent less on my equipment than most of my friends spend on a single holiday",
-      "explain": "James bought everything second-hand and spent less than friends spend on a holiday. Carlos is saving for a larger telescope, so his spending is not finished."
+      "explain": "James bought everything second-hand and spent less than friends spend on a holiday. Marco is saving for a larger telescope, so his spending is not finished."
      },
      {
       "n": 46,
@@ -553,21 +553,21 @@
       "text": "is limited at home by artificial light",
       "a": "A",
       "cue": "The street lights never really go off, and on a cloudy night the sky glows orange",
-      "explain": "Ama's city sky glows orange because the street lights never go off. James travels to dark hills, but his problem at home is not described in the same detail."
+      "explain": "Nina's city sky glows orange because the street lights never go off. James travels to dark hills, but his problem at home is not described in the same detail."
      },
      {
       "n": 48,
       "text": "keeps a written record of every observing session",
       "a": "C",
       "cue": "I keep a written log of every session",
-      "explain": "Carlos keeps 'a written log of every session' with dates and weather. Ama fills notebooks with sketches, not session records."
+      "explain": "Marco keeps 'a written log of every session' with dates and weather. Nina fills notebooks with sketches, not session records."
      },
      {
       "n": 49,
       "text": "regularly travels a long way to observe",
       "a": "D",
       "cue": "I drive an hour into the hills several times a year",
-      "explain": "James drives an hour into the hills and sleeps in a tent to observe. Ama's club travels only twice a year, and she does not describe it as her own habit."
+      "explain": "James drives an hour into the hills and sleeps in a tent to observe. Nina's club travels only twice a year, and she does not describe it as her own habit."
      },
      {
       "n": 50,
@@ -581,7 +581,7 @@
       "text": "is saving for better equipment",
       "a": "C",
       "cue": "I am saving slowly for a larger one",
-      "explain": "Carlos is 'saving slowly for a larger' telescope to see fainter galaxies. James repaired second-hand equipment and does not mention saving."
+      "explain": "Marco is 'saving slowly for a larger' telescope to see fainter galaxies. James repaired second-hand equipment and does not mention saving."
      },
      {
       "n": 52,
@@ -696,7 +696,7 @@
         "gender": "f"
        },
        "M": {
-        "name": "Carlos",
+        "name": "Marco",
         "accent": "en-GB",
         "gender": "m"
        }
@@ -772,7 +772,7 @@
      {
       "speakers": {
        "W": {
-        "name": "Ama",
+        "name": "Nina",
         "accent": "en-GB",
         "gender": "f"
        }
@@ -853,7 +853,7 @@
      {
       "speakers": {
        "M": {
-        "name": "Carlos",
+        "name": "Marco",
         "accent": "en-GB",
         "gender": "m"
        }
@@ -870,7 +870,7 @@
       "items": [
        {
         "n": 5,
-        "q": "How does Carlos feel about his apprenticeship now?",
+        "q": "How does Marco feel about his apprenticeship now?",
         "options": [
          "He values the college lessons more than he did.",
          "He wishes he had spent longer on building sites.",
@@ -885,7 +885,7 @@
      {
       "speakers": {
        "W": {
-        "name": "Ama",
+        "name": "Nina",
         "accent": "en-GB",
         "gender": "f"
        }
@@ -902,7 +902,7 @@
       "items": [
        {
         "n": 6,
-        "q": "What surprised Ama most about the coastal path?",
+        "q": "What surprised Nina most about the coastal path?",
         "options": [
          "how busy it was with other walkers",
          "how far it was from the lighthouse",
