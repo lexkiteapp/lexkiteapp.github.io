@@ -3,6 +3,11 @@
 > TL;DR: PR xanh → bấm "Merge when ready" → GitHub xếp hàng, chạy `npm test` trên bản đã gộp với main (+ PR xếp trước), xanh thì gộp tuần tự. Hết cảnh update-branch hàng loạt và "xanh riêng, đỏ khi gộp". Chủ bấm 1 lần trong ruleset.
 > Đọc khi: sửa `.github/workflows/merge-queue.yml`, `required-gate`, cách tự gộp của merge-captain, hoặc PR kẹt trong hàng.
 
+## Kiểm lại 19/12 (ROADMAP-17-12 #5c) – vẫn CHẶN bởi nền tảng
+- API thật: chủ repo `lexkiteapp` là `User` (không phải Organization); GraphQL `repository.mergeQueue(branch:"main")` = `null`; ruleset `main – required-gate` (26316463) chỉ có `deletion, non_fast_forward, required_status_checks` (không có `merge_queue`); `merge-queue.yml` 0 lượt chạy. GitHub chỉ cho merge queue ở repo thuộc tổ chức → không có "thử trên một nhóm tệp" (merge queue theo nhánh, không theo tệp).
+- Không dựng giả lập bằng cách nới `merge-recheck`/`required-gate` cho nhóm tệp "an toàn" (đó là nới cổng – cấm). Phần đã làm thay thế: `merge-recheck` bỏ qua commit chỉ-bot (#5a), bot bớt ghi main (#5b) → PR ít phải gộp lại.
+- **Cờ lật khi repo chuyển sang tổ chức** (Apple/LLC đã có kế hoạch, `apple-org-migration`): (1) chuyển repo; (2) Rulesets → thêm "Require merge queue" đúng thông số bên dưới; (3) `ci-policy` luật 20 đã gác `merge-queue.yml`; (4) thử 1 tuần với PR nhãn `queue-trial` (autopilot dùng `gh pr merge --auto --squash` cho PR có nhãn, PR khác merge như cũ); (5) đo `node scripts/ci/flow-report.mjs` trước/sau (% gộp main lại, p90). Rollback: tắt rule merge queue trong ruleset (một cú bấm), autopilot về `PUT /pulls/N/merge`.
+
 ## Vấn đề
 - Ruleset main chỉ yêu cầu status `required-gate` trên **head PR**. PR A và B cùng xanh, gộp A xong thì B chưa từng được kiểm trên main mới → main đỏ, hoặc phải update-branch rồi chạy lại cả CI cho mọi PR (#934, #971, #983 ngày 10/11).
 - Merge queue không gỡ được xung đột nội dung (PR dirty vẫn không vào hàng) – phần đó do định dạng ổn định + bot `pr-unconflict` (`docs/METHODS.md` › Chống xung đột).
