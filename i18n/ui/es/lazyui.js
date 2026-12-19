@@ -524,6 +524,7 @@
 "Lượt nói (điểm)":"Respuestas orales (puntuadas)",
 "Lượt {i}/{n}":"Turno {i}/{n}",
 "Lượt ôn 14 ngày qua":"Reseñas, últimos 14 días",
+"Lượt ôn {n} ngày qua":"Repasos, últimos {n} días",
 "Lượt đóng băng còn lại:":"Protectores de racha restantes:",
 "Lần {n}: {date}":"Simulacro {n}: {date}",
 "Lặp lại ngắt quãng (FSRS)":"Repetición espaciada (FSRS)",

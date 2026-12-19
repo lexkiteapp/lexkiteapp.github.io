@@ -1,0 +1,20 @@
+// #14 ROADMAP-17-12: biểu đồ lượt ôn 7/14/30 ngày ở #/stats (stats-page.js pastBars): đủ số cột, mốc ngày thưa ở 30, cờ tắt khẩn pastrange=0, nhớ lựa chọn, đủ 14 bản dịch.
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const src = fs.readFileSync('web/js/stats-page.js', 'utf8'), DAY = 864e5;
+const grab = re => { const m = re.exec(src); assert.ok(m, 'thiếu ' + re); return m[0]; };
+const code = [grab(/const pastOf = [^\n]+/), grab(/const pastBars = [^\n]+/), grab(/function rangeEnabled\(\)[^\n]+/), grab(/function pickRange\(R\)[^\n]+/)].join('\n');
+const mem = {}, localStorage = { getItem: k => (k in mem ? mem[k] : null), setItem: (k, v) => { mem[k] = String(v); } };
+const state = { stats: { days: {} } }, todayKey = d => d.toISOString().slice(0, 10);
+state.stats.days[todayKey(new Date())] = 12;
+const f = new Function('state', 'todayKey', 'DAY', 'localStorage', code + '; return { pastBars, rangeEnabled, pickRange };')(state, todayKey, DAY, localStorage);
+const cols = h => (h.match(/<i class="/g) || []).length;
+for (const n of [7, 14, 30]) assert.equal(cols(f.pastBars(n)), n, n + ' cột');
+assert.ok(f.pastBars(7).includes('<em>12</em>') && !f.pastBars(30).includes('<em>12</em>'), 'số trên cột chỉ ở 7/14 ngày (30 ngày: gọn)');
+assert.ok(f.pastBars(30).includes('dense') && !f.pastBars(14).includes('dense'), 'lớp dense cho 30 ngày');
+assert.equal(f.rangeEnabled(), true, 'mặc định bật'); mem['lk.cfg'] = JSON.stringify({ v: { pastrange: '0' } }); assert.equal(f.rangeEnabled(), false, 'cfg pastrange=0 tắt'); mem['lk.pastrange'] = '1'; assert.equal(f.rangeEnabled(), true, 'ép bật');
+assert.equal(f.pickRange([7, 14, 30]), 14, 'mặc định 14'); mem['lk.statsRange'] = '30'; assert.equal(f.pickRange([7, 14, 30]), 30, 'nhớ lựa chọn'); mem['lk.statsRange'] = '99'; assert.equal(f.pickRange([7, 14, 30]), 14, 'giá trị lạ → 14');
+assert.match(src, /view\.querySelectorAll\('\[data-range\]'\)/, 'nối nút chọn khoảng');
+for (const l of ['es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr']) assert.ok(/"Lượt ôn \{n\} ngày qua":"[^"]*\{n\}/.test(fs.readFileSync(`i18n/ui/${l}/lazyui.js`, 'utf8')), l + ' thiếu/mất biến');
+assert.ok(fs.readFileSync('web/js/i18n/en/lazyui.js', 'utf8').includes('Lượt ôn {n} ngày qua'));
+console.log('✓ stats-range');

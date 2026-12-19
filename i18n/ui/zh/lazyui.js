@@ -524,6 +524,7 @@
 "Lượt nói (điểm)":"口语次数（计分）",
 "Lượt {i}/{n}":"第 {i}/{n} 轮",
 "Lượt ôn 14 ngày qua":"复习次数（最近 14 天）",
+"Lượt ôn {n} ngày qua":"最近 {n} 天复习",
 "Lượt đóng băng còn lại:":"剩余连胜保护次数：",
 "Lần {n}: {date}":"模拟 {n}: {date}",
 "Lặp lại ngắt quãng (FSRS)":"间隔重复（FSRS）",

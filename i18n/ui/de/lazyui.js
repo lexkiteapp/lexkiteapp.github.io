@@ -524,6 +524,7 @@
 "Lượt nói (điểm)":"Sprechversuche (bewertet)",
 "Lượt {i}/{n}":"Runde {i}/{n}",
 "Lượt ôn 14 ngày qua":"Wiederholungen, letzte 14 Tage",
+"Lượt ôn {n} ngày qua":"Wiederholungen, letzte {n} Tage",
 "Lượt đóng băng còn lại:":"Verbleibender Serienschutz:",
 "Lần {n}: {date}":"Probetest {n}: {date}",
 "Lặp lại ngắt quãng (FSRS)":"Intervallwiederholung (FSRS)",

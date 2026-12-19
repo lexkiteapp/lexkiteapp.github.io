@@ -524,6 +524,7 @@
 "Lượt nói (điểm)":"Prises de parole (notées)",
 "Lượt {i}/{n}":"Tour {i}/{n}",
 "Lượt ôn 14 ngày qua":"Avis, 14 derniers jours",
+"Lượt ôn {n} ngày qua":"Révisions, {n} derniers jours",
 "Lượt đóng băng còn lại:":"Gels restants :",
 "Lần {n}: {date}":"Maquette {n} : {date}",
 "Lặp lại ngắt quãng (FSRS)":"Répétition espacée (FSRS)",

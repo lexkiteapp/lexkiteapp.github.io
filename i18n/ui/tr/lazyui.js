@@ -524,6 +524,7 @@
 "Lượt nói (điểm)":"Konuşma denemesi (puanlı)",
 "Lượt {i}/{n}":"Tur {i}/{n}",
 "Lượt ôn 14 ngày qua":"İncelemeler, son 14 gün",
+"Lượt ôn {n} ngày qua":"Son {n} günün tekrarları",
 "Lượt đóng băng còn lại:":"Kalan seri dondurma:",
 "Lần {n}: {date}":"Sahte {n}: {date}",
 "Lặp lại ngắt quãng (FSRS)":"Aralıklı tekrar (FSRS)",
