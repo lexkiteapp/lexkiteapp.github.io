@@ -30,7 +30,7 @@ export function remindVectors() {
     const calls = [], tt = (k, v) => { calls.push({ k, v: v ? { ...v } : {} }); return k; };
     const out = R.plan({ ...x, t: tt }), vecs = [];
     for (let i = 0; i < out.length; i++) vecs.push({ at: out[i].at, day: out[i].day, d: out[i].d, type: out[i].type, tpl: out[i].tpl, url: out[i].url, title: calls[2 * i].k, body: calls[2 * i + 1].k, vars: calls[2 * i].v });
-    const { t, ...inp } = x; return { name, in: inp, out: vecs };
+    return { name, in: x, out: vecs };
   });
   const times = [], quietS = [{}, quiet, { quietStart: '08:00', quietEnd: '08:00' }, { quietStart: '00:00', quietEnd: '06:00' }];
   for (const q of quietS) for (const n of [0, 359, 360, 420, 1199, 1200, 1259, 1260, 1320, 1380, 1439]) times.push({ n, s: q, in: R.inQuiet(n, q), clamp: R.clampQuiet(n, q) });
