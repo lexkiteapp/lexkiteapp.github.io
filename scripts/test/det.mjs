@@ -4,7 +4,7 @@ let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('✗', m); 
 const R = p => fs.readFileSync(new URL('../../' + p, import.meta.url), 'utf8');
 const store = {}, ctx = { console, Math, JSON, Date, Set, setTimeout, localStorage: { getItem: k => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); } }, location: { hash: '#/det', search: '' }, document: { getElementById: () => ({}), head: { appendChild() {} }, createElement: () => ({}) }, t: s => s, I18N: { tk: s => s }, Game: {}, I18N_DICT: {} };
 ctx.window = ctx; ctx.self = ctx; ctx.UI = { $: () => ({ value: '', textContent: '', innerHTML: '', setAttribute() {}, getAttribute() {} }), $$: () => [], esc: s => s, toast() {}, tts() {}, speechSession: async () => null, recErrorText: () => '' }; ctx.App = { state: { game: {} }, routes: {}, view: { innerHTML: '' } }; vm.createContext(ctx);
-for (const f of ['web/cpack/det/rs.js', 'web/cpack/det/lt.js', 'web/cpack/det/wp.js', 'web/js/det.js']) vm.runInContext(R(f), ctx);
+for (const f of ['web/cpack/det/rs.js', 'web/cpack/det/lt.js', 'web/cpack/det/wp.js', 'web/cpack/det/ir.js', 'web/cpack/det/il.js', 'web/js/det.js']) vm.runInContext(R(f), ctx);
 const RS = ctx.DET_RS, LT = ctx.DET_LT, A = ctx.App.det;
 // dữ liệu
 ok(RS.length >= 60, 'Read and Select: ≥60 từ'); ok(new Set(RS.map(x => x.w)).size === RS.length, 'Read and Select: từ trùng');
@@ -18,6 +18,11 @@ ok(LT.every(x => x.s.split(' ').length >= 4 && x.s.split(' ').length <= 25), 'LT
 const WP = ctx.DET_WP; ok(WP.length >= 8 && new Set(WP.map(x => x.id)).size === WP.length, 'WP: ≥8 ảnh, id duy nhất');
 for (let lv = 1; lv <= 5; lv++) ok(WP.some(x => x.lv === lv), `WP thiếu mức ${lv}`);
 ok(WP.every(x => x.alt && x.kw.length >= 3 && x.kw.every(g => g.length && g.every(w => w === w.toLowerCase()))), 'WP: mỗi ảnh có alt + ≥3 nhóm từ khóa chữ thường');
+for (const [nm, B] of [['IR', ctx.DET_IR], ['IL', ctx.DET_IL]]) {
+  ok(B.length >= 5 && new Set(B.map(x => x.id)).size === B.length, nm + ': ≥5 bài, id duy nhất');
+  for (let lv = 1; lv <= 5; lv++) ok(B.some(x => x.lv === lv), `${nm} thiếu mức ${lv}`);
+  for (const x of B) { ok(x.qs.length === 3 && x.qs.every(q => q.o.length === 4 && q.a >= 0 && q.a < 4 && new Set(q.o).size === 4), `${nm} ${x.id}: 3 câu × 4 phương án khác nhau, đáp án hợp lệ`); ok(nm === 'IR' ? x.text.split(' ').length >= 30 : x.say.length >= 3 && x.say.every(s => s.length > 10), `${nm} ${x.id}: nội dung đủ dài`); }
+}
 // lõi thích ứng
 ok(A.next(2.5, 1) > 2.5 && A.next(2.5, 0.2) < 2.5 && A.next(5, 1) === 5 && A.next(1, 0) === 1, 'next: lên khi ≥70%, xuống khi thấp, kẹp 1–5');
 ok(A.estimate(1) === 10 && A.estimate(5) === 160 && A.estimate(3) === 85, 'estimate: 10–160');
@@ -28,11 +33,11 @@ ok(A.lcs('The weather is nice today.', 'the weather is nice today') === 1 && A.l
 const items = [{ w: 'house', real: 1 }, { w: 'plorend', real: 0 }]; ok(A.scoreRS(items, new Set(['house'])).acc === 1 && A.scoreRS(items, new Set(['house', 'plorend'])).acc === 0.5, 'scoreRS: chọn nhầm từ giả bị trừ');
 // route + cờ
 ok(typeof ctx.App.routes.det === 'function', 'routes.det đăng ký'); ctx.App.routes.det(''); ok(/thử nghiệm/.test(ctx.App.view.innerHTML), 'cờ tắt → trang đang thử nghiệm (không lộ bài)');
-ctx.location.hash = '#/det?det=1'; ctx.App.routes.det(''); ok(/Read and Select/.test(ctx.App.view.innerHTML) && /Read Aloud/.test(ctx.App.view.innerHTML) && /Write About the Photo/.test(ctx.App.view.innerHTML) && store['lk.det'] === '1', '#/det?det=1 bật cờ → hiện các loại câu');
-for (const k of ['rs', 'lt', 'ra', 'wp']) { ctx.App.view.innerHTML = ''; try { ctx.App.routes.det(k); } catch (e) { ok(false, 'routes.det(' + k + ') văng lỗi: ' + e.message); } ok(ctx.App.view.innerHTML.length > 50, 'routes.det(' + k + ') vẽ được màn'); }
+ctx.location.hash = '#/det?det=1'; ctx.App.routes.det(''); ok(/Read and Select/.test(ctx.App.view.innerHTML) && /Read Aloud/.test(ctx.App.view.innerHTML) && /Write About the Photo/.test(ctx.App.view.innerHTML) && /Speak About the Photo/.test(ctx.App.view.innerHTML) && /Interactive Reading/.test(ctx.App.view.innerHTML) && /Interactive Listening/.test(ctx.App.view.innerHTML) && store['lk.det'] === '1', '#/det?det=1 bật cờ → hiện các loại câu');
+for (const k of ['rs', 'lt', 'ra', 'wp', 'sp', 'ir', 'il']) { ctx.App.view.innerHTML = ''; try { ctx.App.routes.det(k); } catch (e) { ok(false, 'routes.det(' + k + ') văng lỗi: ' + e.message); } ok(ctx.App.view.innerHTML.length > 50, 'routes.det(' + k + ') vẽ được màn'); }
 // gói lười + route
 const bd = R('web/js/bundles.js'), m = bd.match(/\n\s*det: \[([^\]]*)\]/), bundle = m ? m[1] : '';
-for (const f of ['js/i18n/en/det.js', 'cpack/det/rs.js', 'cpack/det/lt.js', 'cpack/det/wp.js', 'js/speech-session.js', 'js/det.js']) ok(bundle.includes(`'${f}'`), 'gói det thiếu ' + f);
+for (const f of ['js/i18n/en/det.js', 'cpack/det/rs.js', 'cpack/det/lt.js', 'cpack/det/wp.js', 'cpack/det/ir.js', 'cpack/det/il.js', 'js/speech-session.js', 'js/det.js']) ok(bundle.includes(`'${f}'`), 'gói det thiếu ' + f);
 for (const f of fs.readdirSync(new URL('../../web/cpack/det/', import.meta.url))) ok(bundle.includes(`'cpack/det/${f}'`), 'tệp web/cpack/det/' + f + ' chưa có trong gói det');
 ok(/\n\s*det: 'det',/.test(appSrc()), "ROUTE_BUNDLE.det → gói 'det'");
 // i18n
