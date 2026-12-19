@@ -1,0 +1,518 @@
+[
+ {
+  "id": "I331",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Your first day at a new job",
+   "you": "Introduce yourself, ask about your desk and login, ask about working hours and meet your manager.",
+   "turn": {
+    "a": [
+     "We work from nine to five. Lunch is at one. Now, there is an induction at ten.",
+     "We work nine to five, with lunch around one. There's a short induction for new starters at ten.",
+     "Core hours are nine to five, though people start anywhere between eight and ten. There's a short induction for new starters at ten, and then lunch with the team."
+    ],
+    "h": [
+     "That is good. Where is the induction?",
+     "That works for me. Where will the induction take place?",
+     "That sounds perfect. Where will the induction take place, and should I bring anything with me?"
+    ],
+    "tip": "Hỏi buổi định hướng ở đâu",
+    "br": [
+     [
+      "where|room|floor|bring|induction",
+      "It's easy to find."
+     ],
+     [
+      "perfect|good|fine|works",
+      "Great."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I332",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, choose the correct answer.",
+   "n": 11,
+   "q": "Why did Maria nearly stay at home?",
+   "options": [
+    "She thought she would be too slow.",
+    "She thought her brother would be rude.",
+    "She thought she had forgotten her boots."
+   ],
+   "a": 0,
+   "cue": "worried that I would be too slow",
+   "explain": "Maria is \"not very fit\" and was worried she would be too slow. Her brother is the person who persuaded her to go."
+  }
+ },
+ {
+  "id": "I333",
+  "kind": "exam-readtest",
+  "level": "C1",
+  "lang": "en",
+  "content": {
+   "context": "The Crowd Knows Best?",
+   "n": 29,
+   "text": "Seeing other people’s estimates made volunteers less confident in their own answers.",
+   "a": "NO",
+   "cue": "rated themselves as considerably more certain of their answers"
+  }
+ },
+ {
+  "id": "I334",
+  "kind": "grammar-quiz",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "q": "Chọn từ có đuôi -ed đọc là /ɪd/:",
+   "options": [
+    "decided",
+    "played",
+    "watched",
+    "stopped"
+   ],
+   "answer": 0,
+   "explain": "decide tận cùng bằng âm /d/ → đuôi -ed đọc /ɪd/. stopped và watched đọc /t/ (âm vô thanh); played đọc /d/."
+  }
+ },
+ {
+  "id": "I335",
+  "kind": "grammar-quiz",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Hedging & Cautious Language",
+   "q": "Prices are ___ to rise if demand continues to grow.",
+   "options": [
+    "probably",
+    "likely",
+    "perhaps",
+    "possibly"
+   ],
+   "answer": 1,
+   "explain": "Cấu trúc be likely to + V. \"probably/possibly/perhaps\" là trạng từ, không đi với \"are … to rise\" theo cấu trúc này (phải nói \"will probably rise\")."
+  }
+ },
+ {
+  "id": "I336",
+  "kind": "match-tr",
+  "level": "A2",
+  "lang": "ja",
+  "content": {
+   "en": "window seat",
+   "gloss": "the seat next to the window",
+   "lang": "ja",
+   "translation": "窓側の席"
+  }
+ },
+ {
+  "id": "I337",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "es",
+  "content": {
+   "wrong": "Is important to sleep well.",
+   "right": "It is important to sleep well.",
+   "explanation_in_lang": "El inglés no omite el sujeto: hace falta «it» o «there» aunque en español no haya sujeto explícito.",
+   "lang": "es"
+  }
+ },
+ {
+  "id": "I338",
+  "kind": "exam-listen",
+  "level": "C1",
+  "lang": "en",
+  "content": {
+   "context": "A linguistics lecturer explains how dictionary editors decide which new words and meanings to include.",
+   "n": 38,
+   "text": "A meaning no longer used at all is given the label ___ in the entry.",
+   "a": [
+    "obsolete"
+   ],
+   "cue": "the label editors use is obsolete",
+   "explain": "Nghĩa đã hoàn toàn không còn dùng được gắn nhãn “obsolete”; nghĩa cũ nhưng còn hiểu được có nhãn khác. Câu nghe được: “the label editors use is obsolete”."
+  }
+ },
+ {
+  "id": "I339",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "fr",
+  "content": {
+   "vi_source": "Bổ nghĩa cho tính từ so sánh higher → trạng từ slightly. slight là tính từ; \"very\" không bổ nghĩa cho tính từ so sánh (phải là much / far higher); more trùng với dạng so sánh.",
+   "lang": "fr",
+   "translation": "Modifier légèrement l'adjectif comparatif plus haut → l'adverbe. léger est un adjectif ; \"very\" ne modifie pas les comparatifs (il doit être beaucoup/beaucoup plus élevé) ; more duplique le formulaire comparatif."
+  }
+ },
+ {
+  "id": "I340",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "pt+ru",
+  "content": {
+   "word": "regression",
+   "pos": "n",
+   "ipaUK": "/rɪˈɡreʃən/",
+   "ipaUS": "/rəˈɡreʃn/",
+   "vi": "lỗi hồi quy",
+   "def": "a bug that appears in a feature that used to work",
+   "example": "The update caused a regression in the reporting module.",
+   "translations": {
+    "pt": "regressão",
+    "ru": "регресс, регрессия"
+   }
+  }
+ },
+ {
+  "id": "I341",
+  "kind": "exam-listen",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "A lecturer in maritime history describes how lighthouses developed, from early fires to automated modern lights.",
+   "n": 40,
+   "text": "Many modern lights use ___ power",
+   "a": [
+    "solar"
+   ],
+   "cue": "using solar panels",
+   "explain": "Ngày nay nhiều đèn chạy bằng năng lượng mặt trời. Câu nghe được: “using solar panels.”"
+  }
+ },
+ {
+  "id": "I342",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "id+ja",
+  "content": {
+   "word": "yes",
+   "pos": "excl",
+   "ipaUK": "/jes/",
+   "ipaUS": "(same)",
+   "vi": "vâng, có",
+   "def": "way to say you agree or will do something",
+   "example": "Yes, I'd love to come to your party.",
+   "translations": {
+    "id": "ya",
+    "ja": "はい"
+   }
+  }
+ },
+ {
+  "id": "I343",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "th",
+  "content": {
+   "vi_source": "↓ Tương tự với mệnh đề that",
+   "lang": "th",
+   "translation": "↓ คล้ายกับประโยคนั้น"
+  }
+ },
+ {
+  "id": "I344",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "pt+ru",
+  "content": {
+   "word": "o'clock",
+   "pos": "adv",
+   "ipaUK": "/əˈklɒk/",
+   "ipaUS": "/əˈklɑːk/",
+   "vi": "giờ (đúng)",
+   "def": "used to say an exact hour",
+   "example": "The job interview starts at nine o'clock sharp tomorrow morning.",
+   "translations": {
+    "pt": "horas",
+    "ru": "по часам, на часах"
+   }
+  }
+ },
+ {
+  "id": "I345",
+  "kind": "grammar-quiz",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Plural Nouns",
+   "q": "Từ \"customs\" trong câu \"We went through customs quickly.\" nghĩa là gì?",
+   "options": [
+    "hải quan",
+    "khách hàng",
+    "phong tục",
+    "thói quen"
+   ],
+   "answer": 0,
+   "explain": "Customs (số nhiều) = hải quan; custom (số ít) = phong tục. phong tục là custom (số ít); khách hàng là customers; thói quen là habits."
+  }
+ },
+ {
+  "id": "I346",
+  "kind": "grammar-quiz",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Hedging & Cautious Language",
+   "q": "Câu nào cùng nghĩa? “Probably, the bridge will be finished by 2030.”",
+   "options": [
+    "The bridge tends to be finished by 2030.",
+    "The bridge appears to be finished by 2030.",
+    "The bridge is likely to be finished by 2030.",
+    "The bridge is likely to finish by 2030."
+   ],
+   "answer": 2,
+   "explain": "Probably will → be likely to + V (bị động: to be finished). \"tends to finish\" mang nghĩa thói quen; \"appears finishing\" sai dạng; \"likely finishing\" sai dạng."
+  }
+ },
+ {
+  "id": "I347",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "ar+de",
+  "content": {
+   "word": "migrate",
+   "pos": "v",
+   "ipaUK": "/maɪˈɡreɪt/",
+   "ipaUS": "/ˈmaɪɡreɪt/",
+   "vi": "di cư",
+   "def": "to move from one place to another to live or work",
+   "example": "Millions of people migrate from rural areas to cities each year.",
+   "translations": {
+    "ar": "هاجر, ارتحل",
+    "de": "wandern"
+   }
+  }
+ },
+ {
+  "id": "I348",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "ko",
+  "content": {
+   "wrong": "I coffee drink every morning.",
+   "right": "I drink coffee every morning.",
+   "explanation_in_lang": "영어 어순은 '주어+동사+목적어'입니다. 한국어처럼 동사를 문장 끝에 두지 않습니다.",
+   "lang": "ko"
+  }
+ },
+ {
+  "id": "I349",
+  "kind": "story-q",
+  "level": "A1",
+  "lang": "en",
+  "content": {
+   "story": "carlos: Hi! Are you new here? / ama: Yes, I just moved in. I'm Ama. / carlos: Nice to meet you, Ama. I'm Carlos. I live next door. / ama: Nice to meet you too! / carlos: Do you need any help with those boxes? / ama: That's so kind. Yes, please! / carlos: No problem. Where do you want them? / ama: In the kitchen, thanks.",
+   "at": 2,
+   "type": "q",
+   "q": "Where does Carlos live?",
+   "options": [
+    "Next door",
+    "In the kitchen",
+    "Far away"
+   ],
+   "answer": 0,
+   "why": "Carlos: “Nice to meet you, Ama. I'm Carlos. I live next door.” → Next door"
+  }
+ },
+ {
+  "id": "I350",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "es",
+  "content": {
+   "vi_source": "\"useful\" bắt đầu bằng âm /j/ (phụ âm) nên dùng \"a\". \"an\" sai âm đầu, \"the\" ngụ ý đã xác định, không bỏ mạo từ trước danh từ đếm được số ít.",
+   "lang": "es",
+   "translation": "\"useful\" comienza con el sonido /j/ (una consonante), por lo que se utiliza \"a\". \"an\" es incorrecto para el sonido inicial, \"the\" implica algo ya especificado y el artículo no se puede omitir antes de un sustantivo contable singular."
+  }
+ },
+ {
+  "id": "I351",
+  "kind": "grammar-quiz",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Dependent Prepositions",
+   "q": "Plastic waste is harmful ___ marine life.",
+   "options": [
+    "at",
+    "with",
+    "to",
+    "on"
+   ],
+   "answer": 2,
+   "explain": "Tính từ harmful đi với giới từ to: harmful to sb/sth (có hại cho ai/cái gì) → to. at, with, on không đi với harmful."
+  }
+ },
+ {
+  "id": "I352",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "realize",
+   "why": "Realize has no of.",
+   "w": "I realized of my mistake.",
+   "r": "I realized my mistake.",
+   "ex": [
+    "She realized the truth.",
+    "Do you realize the risk?"
+   ],
+   "mem": "Realize + object"
+  }
+ },
+ {
+  "id": "I353",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "A student visa interview",
+   "you": "Answer questions about where you will study, why, how you will pay and what you will do afterwards.",
+   "turn": {
+    "a": [
+     "Where will you live in the UK?",
+     "Where do you plan to live while you are studying?",
+     "Have you arranged accommodation, and how did you find it?"
+    ],
+    "h": [
+     "I will live in the university housing. I already paid.",
+     "I'll live in university accommodation. I've already paid the deposit.",
+     "I've secured a room in university halls and already paid the deposit. I found it through the university's accommodation office."
+    ],
+    "tip": "Nói bạn sẽ ở đâu",
+    "br": [
+     [
+      "live|house|housing|hall|room|flat|accommodation",
+      "Good."
+     ],
+     [
+      "paid|deposit|booked|booking",
+      "Please show me the receipt."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I354",
+  "kind": "grammar-drill",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Clauses & Phrases of Reason and Contrast",
+   "t": "combine",
+   "q": "Traffic was heavy. We arrived on time.",
+   "hint": "in spite of",
+   "start": "In spite of",
+   "a": [
+    "In spite of the heavy traffic, we arrived on time.",
+    "In spite of the fact that traffic was heavy, we arrived on time.",
+    "In spite of the fact that the traffic was heavy, we arrived on time."
+   ],
+   "ex": "In spite of + cụm danh từ (the heavy traffic)."
+  }
+ },
+ {
+  "id": "I355",
+  "kind": "grammar-quiz",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "q": "Câu nào viết đúng chính tả?",
+   "options": [
+    "He was lieing on the beach.",
+    "He was lyeing on the beach.",
+    "He was lying on the beach.",
+    "He was liing on the beach."
+   ],
+   "answer": 2,
+   "explain": "Động từ tận cùng -ie đổi ie → y rồi thêm -ing: lie → lying (tương tự die → dying, tie → tying)."
+  }
+ },
+ {
+  "id": "I356",
+  "kind": "grammar-drill",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Special Uses of Adjectives",
+   "t": "combine",
+   "q": "Some managers were involved in the project. They were invited to the meeting.",
+   "hint": "the … involved",
+   "start": "The managers",
+   "a": [
+    "The managers involved in the project were invited to the meeting.",
+    "The managers who were involved in the project were invited to the meeting."
+   ],
+   "ex": "Phân từ involved (+ cụm bổ nghĩa) đứng sau danh từ."
+  }
+ },
+ {
+  "id": "I357",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "company",
+   "why": "A compass is a tool with a needle that points north. A company is a business.",
+   "w": "A company shows you which way is north.",
+   "r": "A compass shows you which way is north.",
+   "ex": [
+    "The compass points north.",
+    "She works for a big company."
+   ],
+   "mem": "comPASS = find the way"
+  }
+ },
+ {
+  "id": "I358",
+  "kind": "grammar-drill",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "t": "verb",
+   "q": "The train ___ suddenly in the middle of the tunnel yesterday. (stop)",
+   "a": [
+    "stopped"
+   ],
+   "ex": "Stop: 1 âm tiết, 1 nguyên âm + 1 phụ âm → gấp đôi p."
+  }
+ },
+ {
+  "id": "I359",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "police",
+   "why": "Police takes a plural verb.",
+   "w": "The police is looking for the thief.",
+   "r": "The police are looking for the thief.",
+   "ex": [
+    "The police have arrived.",
+    "Call the police."
+   ],
+   "mem": "Police are"
+  }
+ },
+ {
+  "id": "I360",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ar",
+  "content": {
+   "vi_source": "hạn \"sử dụng tốt nhất trước\"",
+   "lang": "ar",
+   "translation": "تاريخ \"الأفضل قبل\"."
+  }
+ }
+]

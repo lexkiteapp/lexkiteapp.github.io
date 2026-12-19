@@ -1,0 +1,523 @@
+[
+ {
+  "id": "I481",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between two and five words, including the word given.",
+   "n": 25,
+   "text": "Maria said she would definitely phone me when she arrived.\nKEY WORD: PROMISED\nMaria ___ me when she arrived.",
+   "a": [
+    "promised to phone",
+    "promised to call",
+    "promised to ring",
+    "promised that she would phone",
+    "promised she would phone",
+    "promised she would call",
+    "promised that she would call"
+   ],
+   "cue": "Maria said she would definitely phone me",
+   "explain": "\"Promise to do something\" is the pattern for a definite offer. A mistake is \"promised phone me\"."
+  }
+ },
+ {
+  "id": "I482",
+  "kind": "grammar-quiz",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "A / An & Plural Nouns",
+   "q": "The ___ in this city are very friendly.",
+   "options": [
+    "peoples",
+    "person",
+    "persons",
+    "people"
+   ],
+   "answer": 3,
+   "explain": "People là số nhiều thông dụng của person, đi với are. person là số ít; peoples nghĩa là \"các dân tộc\"; persons chỉ gặp trong văn bản pháp lý, trang trọng."
+  }
+ },
+ {
+  "id": "I483",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "What kinds of problems commonly arise between neighbours?",
+   "a": "Noise is probably the most common source of conflict, whether it's late-night karaoke, barking dogs or renovation work. Parking is another big one, particularly in narrow city streets where people block each other's entrances. Disputes can also arise over shared spaces, like who should pay to fix a leaking wall between two houses. Most of these issues could be resolved with a polite conversation, but when people avoid talking directly, small annoyances can build up into serious resentment.",
+   "vocab": [
+    [
+     "a source of conflict",
+     "nguồn gốc của xung đột"
+    ],
+    [
+     "dispute",
+     "tranh chấp"
+    ],
+    [
+     "build up into",
+     "tích tụ dần thành"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I484",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "pt+ru",
+  "content": {
+   "word": "virtually",
+   "pos": "adv",
+   "ipaUK": "/ˈvɜːtʃʊəli/",
+   "ipaUS": "/ˈvɜːrtʃuəli/",
+   "vi": "hầu như",
+   "def": "almost completely",
+   "example": "The town was virtually empty on the holiday.",
+   "translations": {
+    "pt": "praticamente, virtualmente",
+    "ru": "фактически"
+   }
+  }
+ },
+ {
+  "id": "I485",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Politely saying no to a request",
+   "you": "Say no politely, give a short honest reason, offer an alternative and stay positive.",
+   "turn": {
+    "a": [
+     "That's helpful. Thanks, I'll ask Sam.",
+     "That's really helpful. Thanks, I'll ask Sam now.",
+     "That's really kind of you, thanks. I'll ask Sam now – and sorry for putting you on the spot."
+    ],
+    "h": [
+     "No problem. Maybe next time I can help.",
+     "No problem at all. Ask me again next time when I have more time.",
+     "No problem at all. Please do ask me again when things are quieter – I'd be glad to help then. Good luck with the report!"
+    ],
+    "tip": "Kết thúc thân thiện",
+    "br": [
+     [
+      "next time|again|quieter|later|more time",
+      "I will, thanks."
+     ],
+     [
+      "luck|good|report|thanks",
+      "Thanks, I'll need it!"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I486",
+  "kind": "grammar-quiz",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Formal Cohesion, Signposting and the Register Ladder",
+   "q": "The issue is examined in Section 4; ___, it is enough to note that costs have risen.",
+   "options": [
+    "moreover",
+    "for the moment",
+    "conversely",
+    "thereby"
+   ],
+   "answer": 1,
+   "explain": "For the moment = hiện tại; Các từ khác không đúng chức năng dẫn dắt này."
+  }
+ },
+ {
+  "id": "I487",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ko",
+  "content": {
+   "vi_source": "thông tin cá nhân nhạy cảm",
+   "lang": "ko",
+   "translation": "민감한 개인정보"
+  }
+ },
+ {
+  "id": "I488",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "fr+hi",
+  "content": {
+   "word": "by no means",
+   "pos": "phr",
+   "ipaUK": "/baɪ nəʊ miːnz/",
+   "ipaUS": "/baɪ noʊ miːnz/",
+   "vi": "hoàn toàn không",
+   "def": "not at all; certainly not",
+   "example": "The task is by no means easy.",
+   "translations": {
+    "fr": "loin de",
+    "hi": "किसी भी तरह से नहीं, कभी नहीं"
+   }
+  }
+ },
+ {
+  "id": "I489",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "tr",
+  "content": {
+   "vi_source": "nhà sản xuất lúa mì lớn nhất, bỏ xa các vùng khác",
+   "lang": "tr",
+   "translation": "diğer bölgelerin çok ilerisinde, en büyük buğday üreticisi"
+  }
+ },
+ {
+  "id": "I490",
+  "kind": "grammar-quiz",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Emphasis: Emphatic do, Fronting, Cleft Sentences",
+   "q": "The reason why sales fell is ___ prices went up.",
+   "options": [
+    "because",
+    "why",
+    "that",
+    "which"
+   ],
+   "answer": 2,
+   "explain": "The reason why … is that + mệnh đề. Không dùng because sau \"The reason … is\" vì bị lặp nghĩa nguyên nhân → that."
+  }
+ },
+ {
+  "id": "I491",
+  "kind": "grammar-quiz",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Full Range of Inversion",
+   "q": "Prices rose faster than ___ wages.",
+   "options": [
+    "did",
+    "do",
+    "have",
+    "are"
+   ],
+   "answer": 0,
+   "explain": "Quá khứ → than did wages (đảo sau than, trang trọng). do và are là hiện tại; have cần phân từ phía sau."
+  }
+ },
+ {
+  "id": "I492",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, choose the correct answer.",
+   "n": 6,
+   "options": [
+    "guarded",
+    "covered",
+    "sheltered",
+    "defended"
+   ],
+   "a": 2,
+   "cue": "from the wind",
+   "explain": "\"Sheltered from the wind\" means kept safe from bad weather. \"Guarded\" and \"defended\" are for protection against people or enemies."
+  }
+ },
+ {
+  "id": "I493",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "fr",
+  "content": {
+   "vi_source": "Dùng ‘congratulations’ ở số nhiều và giới từ ‘on’.",
+   "lang": "fr",
+   "translation": "Nous utilisons le pluriel « congratulations » et la préposition « on »."
+  }
+ },
+ {
+  "id": "I494",
+  "kind": "grammar-drill",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Can / Can't: Ability, Permission and Requests",
+   "t": "fill",
+   "q": "I ___ speak Spanish, but I can speak English.",
+   "a": [
+    "can't",
+    "cannot"
+   ],
+   "ex": "Phủ định: can't / cannot. Câu hoàn chỉnh: I can't speak Spanish, but I can speak English."
+  }
+ },
+ {
+  "id": "I495",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "What do you do to stay healthy?",
+   "a": "I try to keep things simple. I go for a run three times a week and cycle to class whenever the weather allows. I also make an effort to eat plenty of vegetables and cut back on sugary drinks, which used to be my weakness. And I've realised that getting enough sleep makes a huge difference to my energy levels.",
+   "vocab": [
+    [
+     "make an effort to",
+     "cố gắng"
+    ],
+    [
+     "cut back on",
+     "giảm bớt"
+    ],
+    [
+     "energy levels",
+     "mức năng lượng"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I496",
+  "kind": "grammar-drill",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "t": "error",
+   "parts": [
+    "The company",
+    "offerred",
+    "me a job",
+    "last week."
+   ],
+   "w": 1,
+   "fix": "offered",
+   "ex": "Offer có trọng âm ở âm tiết đầu → không gấp đôi r."
+  }
+ },
+ {
+  "id": "I497",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "es",
+  "content": {
+   "vi_source": "Hành động kéo dài từ quá khứ đến hiện tại, nhấn mạnh quá trình, dùng have/has been + V-ing.",
+   "lang": "es",
+   "translation": "Una acción que continúa desde el pasado hasta ahora, enfatizando el proceso, utiliza have/has sido + V-ing."
+  }
+ },
+ {
+  "id": "I498",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "ru",
+  "content": {
+   "wrong": "I don't know nothing.",
+   "right": "I don't know anything.",
+   "explanation_in_lang": "В английском одно отрицание на предложение: not … anything или nothing, а не «не знаю ничего».",
+   "lang": "ru"
+  }
+ },
+ {
+  "id": "I499",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "hi",
+  "content": {
+   "wrong": "My all friends came to the party.",
+   "right": "All my friends came to the party.",
+   "explanation_in_lang": "हिंदी में «मेरे सभी दोस्त» कहते हैं, यानी «मेरे» पहले और «सभी» बाद में। अंग्रेज़ी में all पहले आता है, फिर my: all my friends.",
+   "lang": "hi"
+  }
+ },
+ {
+  "id": "I500",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ko",
+  "content": {
+   "vi_source": "trọng tâm của hòn đảo dường như đã chuyển dịch",
+   "lang": "ko",
+   "translation": "섬의 무게중심이 이동한 것 같다"
+  }
+ },
+ {
+  "id": "I501",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "id",
+  "content": {
+   "vi_source": "Chủ ngữ the destruction số ít → was. Phần sai là (D).",
+   "lang": "id",
+   "translation": "Subyek pemusnahannya tunggal → tadinya. Bagian yang salah adalah (D)."
+  }
+ },
+ {
+  "id": "I502",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "id+ja",
+  "content": {
+   "word": "send",
+   "pos": "v",
+   "ipaUK": "/send/",
+   "ipaUS": "(same)",
+   "vi": "gửi",
+   "def": "to cause mail or package to go to another place",
+   "example": "I'll send you the photos by email.",
+   "translations": {
+    "id": "mengirim, mengirimkan",
+    "ja": "送る"
+   }
+  }
+ },
+ {
+  "id": "I503",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "hi",
+  "content": {
+   "wrong": "Please let me to go with you.",
+   "right": "Please let me go with you.",
+   "explanation_in_lang": "हिंदी में «जाने दीजिए» में «जाने» क्रिया का -ने (infinitive) रूप है। अंग्रेज़ी में let के बाद to नहीं, केवल मूल क्रिया आती है: let me go.",
+   "lang": "hi"
+  }
+ },
+ {
+  "id": "I504",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Checking in at the airport",
+   "you": "Give your passport, say you have one bag to check in, ask for an aisle seat and ask for the gate and boarding time.",
+   "turn": {
+    "a": [
+     "It is 21 kilos. The limit is 23. It is OK.",
+     "It's 21 kilos, so you're fine. The limit is 23 and it's not overweight.",
+     "It comes to 21 kilos, so it isn't overweight – you're comfortably under the 23-kilo limit. Is there anything sharp or dangerous inside?"
+    ],
+    "h": [
+     "Good. No, only clothes.",
+     "That's good. No, there's nothing dangerous, just clothes and gifts.",
+     "That's a relief. No, nothing dangerous – just clothes and a few gifts, nothing sharp or flammable."
+    ],
+    "tip": "Trả lời về hành lý và nội dung",
+    "br": [
+     [
+      "clothes|gift|nothing|no|book",
+      "Perfect, thank you."
+     ],
+     [
+      "kilo|weight|limit|heavy",
+      "Yes, you are fine."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I505",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "fr+hi",
+  "content": {
+   "word": "Write back soon",
+   "pos": "phrase",
+   "ipaUK": "/ˌraɪt bæk ˈsuːn/",
+   "ipaUS": "(same)",
+   "vi": "Nhớ viết thư lại sớm nhé",
+   "def": "(informal) used at the end of a letter to ask a friend to reply",
+   "example": "That's all my news for now. Write back soon!",
+   "translations": {}
+  }
+ },
+ {
+  "id": "I506",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "ja",
+  "content": {
+   "wrong": "I bought new bag yesterday.",
+   "right": "I bought a new bag yesterday.",
+   "explanation_in_lang": "日本語には冠詞がありません。数えられる名詞の単数形には a/an/the（または my, this など）が必要です。",
+   "lang": "ja"
+  }
+ },
+ {
+  "id": "I507",
+  "kind": "grammar-quiz",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Clauses & Phrases of Purpose and Result",
+   "q": "Câu nào đúng?",
+   "options": [
+    "I went to the bank for withdraw some cash.",
+    "I went to the bank for to withdraw some cash.",
+    "I went to the bank so that withdraw some cash.",
+    "I went to the bank to withdraw some cash."
+   ],
+   "answer": 3,
+   "explain": "Chỉ mục đích: to + V → went to the bank to withdraw. \"for withdraw\", \"for to withdraw\" sai cấu trúc; \"so that withdraw\" thiếu chủ ngữ và động từ khuyết thiếu."
+  }
+ },
+ {
+  "id": "I508",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "de",
+  "content": {
+   "vi_source": "Danh từ tóm tắt: this + trend / such + developments",
+   "lang": "de",
+   "translation": "Zusammenfassende Substantive: this + trend / such + developments"
+  }
+ },
+ {
+  "id": "I509",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "How has technology changed the way students learn?",
+   "a": "Quite dramatically, I'd say. The most obvious change is access to information: students no longer have to rely solely on textbooks, because they can watch lectures from top universities or look up almost anything in seconds. Online platforms also let people learn at their own pace, which is great for those who need extra time. On the other hand, there's a downside. Many students get easily distracted by notifications, and some rely on AI tools to do their thinking for them. So technology is a powerful tool, but it really depends on whether students use it wisely.",
+   "vocab": [
+    [
+     "rely solely on",
+     "chỉ dựa vào"
+    ],
+    [
+     "learn at their own pace",
+     "học theo tốc độ của riêng mình"
+    ],
+    [
+     "get easily distracted",
+     "dễ bị phân tâm"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I510",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "fr+hi",
+  "content": {
+   "word": "overwhelm",
+   "pos": "v",
+   "ipaUK": "/ˌəʊvəˈwelm/",
+   "ipaUS": "/ˌoʊvərˈwelm/",
+   "vi": "áp đảo",
+   "def": "to be too much for someone to deal with",
+   "example": "The number of orders overwhelmed the small team.",
+   "translations": {
+    "fr": "submerger, accabler",
+    "hi": "डूब"
+   }
+  }
+ }
+]

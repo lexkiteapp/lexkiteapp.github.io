@@ -1,0 +1,515 @@
+[
+ {
+  "id": "I181",
+  "kind": "grammar-drill",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Special Comparative Structures",
+   "t": "rewrite",
+   "q": "The red car is not as expensive as the blue car.",
+   "start": "The blue car is",
+   "a": [
+    "The blue car is more expensive than the red car.",
+    "The blue car is more expensive than the red one."
+   ],
+   "ex": "Not as…as ↔ so sánh hơn theo chiều ngược lại."
+  }
+ },
+ {
+  "id": "I182",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, write the correct answer. Write ONE word for each gap.",
+   "n": 30,
+   "a": [
+    "if",
+    "whether"
+   ],
+   "cue": "Please tell me … you can come by Friday",
+   "explain": "We use \"if\" after \"tell me\" for a yes/no question."
+  }
+ },
+ {
+  "id": "I183",
+  "kind": "grammar-quiz",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "q": "She ___ a different approach to the problem.",
+   "options": [
+    "prefered",
+    "preferd",
+    "preferrd",
+    "preferred"
+   ],
+   "answer": 3,
+   "explain": "prefer có trọng âm ở âm tiết cuối và tận cùng phụ âm + nguyên âm + phụ âm → gấp đôi r: preferred. \"prefered\", \"preferd\", \"preferrd\" đều sai chính tả."
+  }
+ },
+ {
+  "id": "I184",
+  "kind": "grammar-quiz",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Phrasal Verbs: Separable, Inseparable & Three-part",
+   "q": "Câu nào đúng?",
+   "options": [
+    "We must cut on down waste.",
+    "We must cut down waste on.",
+    "We must cut down on waste.",
+    "We must cut waste down on."
+   ],
+   "answer": 2,
+   "explain": "cut down on + tân ngữ: ba thành phần đứng liền nhau → cut down on waste. Các câu khác tách hoặc đảo vị trí tiểu từ."
+  }
+ },
+ {
+  "id": "I185",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "ru+th",
+  "content": {
+   "word": "clock out",
+   "pos": "phrasal v",
+   "ipaUK": "/ˌklɒk ˈaʊt/",
+   "ipaUS": "/ˌklɑːk ˈaʊt/",
+   "vi": "chấm công ra về",
+   "def": "to record the time when you finish work",
+   "example": "Remember to clock out before you leave, or your hours will not be recorded.",
+   "translations": {
+    "ru": "выходной",
+    "th": "นาฬิกาออก"
+   }
+  }
+ },
+ {
+  "id": "I186",
+  "kind": "grammar-quiz",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Plural Nouns",
+   "q": "Câu nào đúng?",
+   "options": [
+    "The two analyses produced different results.",
+    "The two analysis produced different results.",
+    "The two analysises produced different results.",
+    "The two analysis's produced different results."
+   ],
+   "answer": 0,
+   "explain": "Danh từ gốc Hy Lạp tận cùng -is đổi thành -es khi ở số nhiều: analysis → analyses. \"two\" yêu cầu danh từ số nhiều."
+  }
+ },
+ {
+  "id": "I187",
+  "kind": "grammar-quiz",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Ellipsis, Substitution and Spoken Grammar",
+   "q": "She can play the violin, and ___ her sister.",
+   "options": [
+    "so does",
+    "as can",
+    "so can",
+    "can so"
+   ],
+   "answer": 2,
+   "explain": "Đồng điệu: so + can + S. as can và so does sai; can so sai trật tự."
+  }
+ },
+ {
+  "id": "I188",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "es+fr",
+  "content": {
+   "word": "whereas",
+   "pos": "conj",
+   "ipaUK": "/ˌweərˈæz/",
+   "ipaUS": "/werˈæz/",
+   "vi": "trong khi, còn",
+   "def": "used to compare or contrast two facts",
+   "example": "Men tend to overestimate their abilities, whereas women underestimate them.",
+   "translations": {
+    "es": "mientras",
+    "fr": "alors que, considérant que"
+   }
+  }
+ },
+ {
+  "id": "I189",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "tr+zh",
+  "content": {
+   "word": "news",
+   "pos": "n",
+   "ipaUK": "/njuːz/",
+   "ipaUS": "/nuːz/",
+   "vi": "tin tức",
+   "def": "information about recent events",
+   "example": "Have you heard the good news?",
+   "translations": {
+    "tr": "haber",
+    "zh": "消息, 新闻"
+   }
+  }
+ },
+ {
+  "id": "I190",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "flame",
+   "why": "A frame goes around a picture. A flame is the bright part of a fire.",
+   "w": "She put the photo in a wooden flame.",
+   "r": "She put the photo in a wooden frame.",
+   "ex": [
+    "I bought a new frame for the picture.",
+    "Blow out the flame on the candle."
+   ],
+   "mem": "FRAME = picture, FLAME = fire"
+  }
+ },
+ {
+  "id": "I191",
+  "kind": "exam-listen",
+  "level": "C1",
+  "lang": "en",
+  "content": {
+   "context": "A lecturer in economic history explains how costs, risk and institutions shaped trade in the ancient world.",
+   "n": 37,
+   "text": "Towns where several routes met grew wealthy because they served as ___ where cargo was stored and swapped.",
+   "a": [
+    "hubs",
+    "hub"
+   ],
+   "cue": "Such cities became trading hubs.",
+   "explain": "Những thành phố nằm ở nơi nhiều tuyến gặp nhau trở thành trung tâm thương mại nên thương nhân không phải đi trọn quãng đường. Câu nghe được: “Such cities became trading hubs.”"
+  }
+ },
+ {
+  "id": "I192",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "cook",
+   "why": "A cooker is a stove, a cook is a person.",
+   "w": "My dad is a very good cooker.",
+   "r": "My dad is a very good cook.",
+   "ex": [
+    "She is a great cook.",
+    "We bought a new cooker."
+   ],
+   "mem": "Cook person, cooker stove"
+  }
+ },
+ {
+  "id": "I193",
+  "kind": "grammar-drill",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Possessive Case",
+   "t": "form",
+   "q": "We spent the summer at our ___ house in the countryside. (GRANDPARENTS)",
+   "a": [
+    "grandparents'"
+   ],
+   "ex": "Số nhiều tận cùng -s → chỉ thêm dấu nháy: grandparents'."
+  }
+ },
+ {
+  "id": "I194",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Is there any food you disliked as a child but enjoy now?",
+   "a": "Yes, bitter melon. When I was a kid, my mum used to make a soup with it, and I absolutely hated the bitter taste. I'd try to hide the pieces under my rice. But somewhere along the way, I developed a taste for it, and now I actually find it refreshing, especially in summer. My mum finds that hilarious.",
+   "vocab": [
+    [
+     "somewhere along the way",
+     "dần dần lúc nào không hay"
+    ],
+    [
+     "develop a taste for",
+     "bắt đầu thích (món gì)"
+    ],
+    [
+     "refreshing",
+     "thanh mát, sảng khoái"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I195",
+  "kind": "grammar-drill",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Possessive Case",
+   "t": "error",
+   "parts": [
+    "The company",
+    "has updated",
+    "it's",
+    "privacy policy."
+   ],
+   "w": 2,
+   "fix": "its",
+   "ex": "Tính từ sở hữu its không có dấu nháy; it's = it is."
+  }
+ },
+ {
+  "id": "I196",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "es",
+  "content": {
+   "vi_source": "Danh từ ghép gọn và học thuật: urban air pollution. Ba phương án còn lại sai sở hữu cách hoặc sai số.",
+   "lang": "es",
+   "translation": "Un sustantivo compuesto compacto y académico: contaminación del aire urbano. Las otras tres opciones usan el posesivo incorrectamente o tienen el número equivocado."
+  }
+ },
+ {
+  "id": "I197",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "zh",
+  "content": {
+   "vi_source": "nuốt chửng đất nông nghiệp và rừng",
+   "lang": "zh",
+   "translation": "吞噬农田和森林"
+  }
+ },
+ {
+  "id": "I198",
+  "kind": "grammar-quiz",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Possessive Case",
+   "q": "Câu nào cùng nghĩa? \"This laptop belongs to my brother-in-law.\"",
+   "options": [
+    "This is my brother's-in-law laptop.",
+    "This is my brothers-in-law laptop.",
+    "This is my brother-in-law's laptop.",
+    "This is my brother-in-laws' laptop."
+   ],
+   "answer": 2,
+   "explain": "Danh từ ghép: 's đặt ở cuối cả cụm → my brother-in-law's laptop. Các phương án khác đặt 's giữa cụm hoặc dùng sai số nhiều."
+  }
+ },
+ {
+  "id": "I199",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Is it possible to live without the internet nowadays?",
+   "a": "Technically it's possible, but it would be very inconvenient. So many daily activities depend on the internet now, such as paying bills, booking tickets, looking for jobs and even getting health information. Students need it for research, and companies need it for communication. A person who refuses to use it would be cut off from many services and opportunities. On the other hand, I think people could survive, and some even benefit from a digital detox for a weekend. But as a permanent lifestyle, it would be quite difficult in a city. In remote areas it might be easier, because life is simpler there.",
+   "vocab": [
+    [
+     "inconvenient",
+     "bất tiện"
+    ],
+    [
+     "cut off from",
+     "bị tách biệt khỏi"
+    ],
+    [
+     "digital detox",
+     "cai nghiện kỹ thuật số"
+    ],
+    [
+     "remote areas",
+     "vùng xa xôi"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I200",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Losing your phone and asking staff for help",
+   "you": "Tell the staff member you lost your phone, say what it looks like and where you were, and leave your contact details.",
+   "turn": {
+    "a": [
+     "When did you last see it? And where?",
+     "Where and when did you last see it?",
+     "Can you remember where and when you last saw it? Even a rough idea would help."
+    ],
+    "h": [
+     "In the café, one hour ago.",
+     "I last saw it in the café on the first floor, about an hour ago.",
+     "I last saw it about an hour ago in the café on the first floor. I think I may have left it on the table when I paid."
+    ],
+    "tip": "Nói nơi và lúc bạn thấy điện thoại lần cuối",
+    "br": [
+     [
+      "cafe|café|floor|table|shop|toilet",
+      "I'll ask them to look."
+     ],
+     [
+      "hour|ago|morning|minutes",
+      "That's not too long ago, good."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I201",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "de",
+  "content": {
+   "wrong": "You must not come tomorrow – the meeting is canceled.",
+   "right": "You don't have to come tomorrow – the meeting is canceled.",
+   "explanation_in_lang": "„Du musst nicht“ = you don't have to; mustn't bedeutet „du darfst nicht“.",
+   "lang": "de"
+  }
+ },
+ {
+  "id": "I202",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "effect",
+   "why": "Affect is the verb. Effect is the noun, the result.",
+   "w": "It effected my sleep.",
+   "r": "It affected my sleep.",
+   "ex": [
+    "Stress can affect sleep.",
+    "The effect was huge."
+   ],
+   "mem": "Affect = Action, Effect = End result"
+  }
+ },
+ {
+  "id": "I203",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "de",
+  "content": {
+   "vi_source": "Hệ thống nhận diện có thể sai, dẫn đến bắt nhầm người.",
+   "lang": "de",
+   "translation": "Möglicherweise ist das Identifizierungssystem falsch, was zur Festnahme der falschen Person führt."
+  }
+ },
+ {
+  "id": "I204",
+  "kind": "exam-readtest",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "Surviving the Furnace: How Desert Plants Endure",
+   "n": 7,
+   "text": "Storage – saguaro cactus: ribbed stem stretches like an ___ to hold extra water.",
+   "a": [
+    "accordion"
+   ],
+   "cue": "its ribbed stem expands like an accordion"
+  }
+ },
+ {
+  "id": "I205",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "respect",
+   "why": "Respect takes for.",
+   "w": "I have great respect to my teachers.",
+   "r": "I have great respect for my teachers.",
+   "ex": [
+    "Show respect for others.",
+    "He earned the respect of the team."
+   ],
+   "mem": "Respect for"
+  }
+ },
+ {
+  "id": "I206",
+  "kind": "grammar-quiz",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Emphasis: Emphatic do, Fronting, Cleft Sentences",
+   "q": "Câu nào cùng nghĩa? “Tourism creates jobs – that is certainly true.”",
+   "options": [
+    "Tourism is creating jobs.",
+    "Tourism creates do jobs.",
+    "Tourism does creates jobs.",
+    "Tourism does create jobs."
+   ],
+   "answer": 3,
+   "explain": "Nhấn mạnh sự thật bằng does + V nguyên mẫu → Tourism does create jobs. \"is creating\" không nhấn mạnh; \"creates do\" sai trật tự; \"does creates\" thừa -s."
+  }
+ },
+ {
+  "id": "I207",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "fr",
+  "content": {
+   "vi_source": "Không nhắc rằng heating vẫn lớn nhất ở cả hai năm – đây là điểm chung quan trọng cho tổng quan.",
+   "lang": "fr",
+   "translation": "Sans oublier que le chauffage était toujours le plus important au cours des deux années – c'est un point général important pour l'aperçu."
+  }
+ },
+ {
+  "id": "I208",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "duty",
+   "why": "The phrase is on duty.",
+   "w": "The police officer was in duty last night.",
+   "r": "The police officer was on duty last night.",
+   "ex": [
+    "Nurses on duty wear blue.",
+    "It is my duty to help."
+   ],
+   "mem": "On duty"
+  }
+ },
+ {
+  "id": "I209",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ko",
+  "content": {
+   "vi_source": "Số ít, \"cái còn lại duy nhất\" → THE OTHER + N: the other hand",
+   "lang": "ko",
+   "translation": "단수형, \"남은 유일한 것\" → THE OTHER + N: 반대편"
+  }
+ },
+ {
+  "id": "I210",
+  "kind": "match-tr",
+  "level": "A2",
+  "lang": "fr",
+  "content": {
+   "en": "boarding pass",
+   "gloss": "the ticket you show to get on the plane",
+   "lang": "fr",
+   "translation": "carte d'embarquement"
+  }
+ }
+]

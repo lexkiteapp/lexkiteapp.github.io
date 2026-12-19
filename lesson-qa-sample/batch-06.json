@@ -1,0 +1,581 @@
+[
+ {
+  "id": "I151",
+  "kind": "grammar-quiz",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Present Simple: Routines and the -s Rule",
+   "q": "We ___ breakfast at seven.",
+   "options": [
+    "has",
+    "haves",
+    "having",
+    "have"
+   ],
+   "answer": 3,
+   "explain": "We đi với động từ nguyên mẫu → have. has chỉ dùng cho he / she / it; haves không tồn tại."
+  }
+ },
+ {
+  "id": "I152",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "A haircut at the hairdresser",
+   "you": "Say how you want your hair cut, answer a question about the length, and say if you like the result.",
+   "turn": {
+    "a": [
+     "And what about the front? Do you want a fringe?",
+     "And what about the front? Would you like a fringe, or shall I keep it long?",
+     "And the front? Would you like a fringe, or shall I leave it long and just sweep it to the side with a parting?"
+    ],
+    "h": [
+     "No fringe, please.",
+     "No fringe, please. Keep it long, with the parting on the left.",
+     "I'd rather not have a fringe, thanks. Could you keep it long and use a side parting, like it is now?"
+    ],
+    "tip": "Chọn có mái hay không và rẽ ngôi",
+    "br": [
+     [
+      "no|not|long|keep",
+      "Lovely, I'll leave it."
+     ],
+     [
+      "side|part|left|right|fringe|yes",
+      "Okay, I'll do that."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I153",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "hi",
+  "content": {
+   "vi_source": "di cư từ nông thôn ra thành thị",
+   "lang": "hi",
+   "translation": "ग्रामीण से शहरी क्षेत्रों की ओर पलायन"
+  }
+ },
+ {
+  "id": "I154",
+  "kind": "exam-listen",
+  "level": "C1",
+  "lang": "en",
+  "content": {
+   "context": "A lecturer in economic history explains how costs, risk and institutions shaped trade in the ancient world.",
+   "n": 35,
+   "text": "Rulers raised money from passing caravans by charging ___",
+   "a": [
+    "tolls",
+    "toll"
+   ],
+   "cue": "they placed tolls at every border, at bridges and at wells",
+   "explain": "Vì không thu thuế được người chỉ đi ngang qua, các nhà cai trị đặt phí qua đường tại biên giới, cầu và giếng. Câu nghe được: “they placed tolls at every border, at bridges and at wells.”"
+  }
+ },
+ {
+  "id": "I155",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Talking to your flatmate about chores",
+   "you": "Politely say there is a problem with the dishes or cleaning, suggest a simple plan, and agree on it.",
+   "turn": {
+    "a": [
+     "Hey! You wanted to talk?",
+     "Hey! You said you wanted to talk about something?",
+     "Hey! You said you wanted a quick word. Is everything okay?"
+    ],
+    "h": [
+     "Yes. Do you have a minute?",
+     "Yes, do you have a minute? It's about the flat.",
+     "Yes, if you've got a minute. It's nothing serious, but I'd like to sort something out about the flat."
+    ],
+    "tip": "Mở lời nhẹ nhàng để nói chuyện",
+    "br": [
+     [
+      "minute|time|free|talk",
+      "Sure, go ahead."
+     ],
+     [
+      "flat|home|kitchen|clean|dishes",
+      "Okay, I'm listening."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I156",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "es+fr",
+  "content": {
+   "word": "prolong",
+   "pos": "v",
+   "ipaUK": "/prəʊˈlɒŋ/",
+   "ipaUS": "/prəˈlɔːŋ/",
+   "vi": "kéo dài",
+   "def": "to make something last longer",
+   "example": "Regular maintenance prolongs the life of the equipment.",
+   "translations": {
+    "es": "prolongar; alargar",
+    "fr": "prolonger"
+   }
+  }
+ },
+ {
+  "id": "I157",
+  "kind": "vocab",
+  "level": "C2",
+  "lang": "hi+id",
+  "content": {
+   "word": "jeopardise the future",
+   "pos": "collocation",
+   "ipaUK": "/ˌdʒepədaɪz ðə ˈfjuːtʃə/",
+   "ipaUS": "/ˌdʒepərdaɪz ðə ˈfjuːtʃər/",
+   "vi": "đe dọa tương lai",
+   "def": "to put the future at risk of being harmed",
+   "example": "Overfishing could jeopardise the future of the fishing industry.",
+   "translations": {
+    "hi": "भविष्य को खतरे में डालना",
+    "id": "membahayakan masa depan"
+   }
+  }
+ },
+ {
+  "id": "I158",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Describe a useful function or feature on your mobile phone.",
+   "a": "I'd like to talk about the offline map feature on my phone, which I use all the time.\n\nI first discovered it about three years ago, when I was travelling to a mountain village and had no signal. A friend told me I could download the map in advance, and since then I always do that before a trip. It's quite easy: you simply search for the area, tap download and wait a few minutes.\n\nIn my daily life, I use it to find the quickest route to work, to avoid heavy traffic and to locate cafes or pharmacies when I'm in an unfamiliar neighbourhood. It also records how far I walk or cycle, which is a nice bonus.\n\nIt's useful to me because it saves time and gives me peace of mind. I used to get lost easily, and I'd have to ask strangers for directions, which was a bit embarrassing. Now I feel confident exploring new places, and I don't depend on a mobile data connection.",
+   "vocab": [
+    [
+     "no signal",
+     "không có sóng"
+    ],
+    [
+     "in advance",
+     "trước"
+    ],
+    [
+     "heavy traffic",
+     "giao thông đông đúc"
+    ],
+    [
+     "unfamiliar neighbourhood",
+     "khu phố lạ"
+    ],
+    [
+     "peace of mind",
+     "sự yên tâm"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I159",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "excited",
+   "why": "-ed is how you feel. -ing is the thing.",
+   "w": "I'm so exciting about the trip!",
+   "r": "I'm so excited about the trip!",
+   "ex": [
+    "The game was exciting.",
+    "The kids are excited."
+   ],
+   "mem": "I feel -ED, it is -ING"
+  }
+ },
+ {
+  "id": "I160",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Reporting a problem with your internet",
+   "you": "Say your internet is not working, explain what you have already tried, follow the steps, and agree what happens next.",
+   "turn": {
+    "a": [
+     "I see. There is a problem in your area. An engineer can come.",
+     "Thanks. I can see there's a fault in your area. I can send an engineer if you'd like.",
+     "Thanks, that confirms it. There's a fault on the line in your area, and the fix may take a day. If you'd like, I can book an engineer, but it may not be necessary if it clears."
+    ],
+    "h": [
+     "Yes, please. When can he come?",
+     "Yes, please. When is the earliest he can come?",
+     "Yes, please book one. What's the earliest slot, and will I have to be at home all day?"
+    ],
+    "tip": "Đồng ý hẹn thợ và hỏi khi nào",
+    "br": [
+     [
+      "when|time|today|tomorrow|slot",
+      "Let me check the diary."
+     ],
+     [
+      "wait|clear|no|not",
+      "Okay, we can wait and see."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I161",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "share",
+   "why": "Share has no about.",
+   "w": "We share about our ideas every week.",
+   "r": "We share our ideas every week.",
+   "ex": [
+    "Please share the cake.",
+    "He shared his notes."
+   ],
+   "mem": "Share + object"
+  }
+ },
+ {
+  "id": "I162",
+  "kind": "grammar-quiz",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Information Packaging: Clefts, End-Focus and Extraposition",
+   "q": "It is hardly surprising ___ so few people turned up.",
+   "options": [
+    "which",
+    "what",
+    "that",
+    "when"
+   ],
+   "answer": 2,
+   "explain": "It is + adj + that-clause. what / which / when không dùng sau tính từ trong cấu trúc extraposition."
+  }
+ },
+ {
+  "id": "I163",
+  "kind": "grammar-drill",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Basic Prepositions of Time & Place",
+   "t": "fill",
+   "q": "We play football ___ Saturdays.",
+   "a": [
+    "on"
+   ],
+   "ex": "Thứ trong tuần dùng on, kể cả số nhiều → on Saturdays."
+  }
+ },
+ {
+  "id": "I164",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "zh",
+  "content": {
+   "vi_source": "Dùng dạng phủ định ‘is not working’ để nói một thứ bị hỏng.",
+   "lang": "zh",
+   "translation": "使用否定动词“is not working”来描述损坏的物品。"
+  }
+ },
+ {
+  "id": "I165",
+  "kind": "story-q",
+  "level": "A1",
+  "lang": "en",
+  "content": {
+   "story": "ama: Hello and welcome to Lexkite Radio! I'm Ama. / carlos: And I'm Carlos. Today we're talking about weekend plans. / ama: Carlos, what are you doing this weekend? / carlos: On Saturday, I'm going to the beach with my family. / ama: That sounds fun! I'm staying home. I want to read a good book. / carlos: Nice. And on Sunday? / ama: On Sunday, I'm making dinner for my friends. / carlos: Great! Thanks for listening, everyone. See you next time!",
+   "at": 7,
+   "type": "q",
+   "q": "Where is Carlos going on Saturday?",
+   "options": [
+    "To the beach",
+    "To the park",
+    "To work"
+   ],
+   "answer": 0,
+   "why": "Carlos: “On Saturday, I'm going to the beach with my family.” → To the beach"
+  }
+ },
+ {
+  "id": "I166",
+  "kind": "exam-listen",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "Two business students discuss their case study on an expanding chain of bakeries with their tutor.",
+   "n": 28,
+   "text": "Financial forecast",
+   "a": "C",
+   "cue": "Add a worst-case scenario",
+   "explain": "Họ mới có 1 bộ số liệu nên tutor bảo thêm kịch bản xấu nhất với doanh thu thấp hơn 20%. Câu nghe được: “Add a worst-case scenario.”"
+  }
+ },
+ {
+  "id": "I167",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "describe",
+   "why": "Describe is followed directly by the thing. No about.",
+   "w": "Can you describe about your village?",
+   "r": "Can you describe your village?",
+   "ex": [
+    "Please describe the man you saw.",
+    "She described her new flat to us."
+   ],
+   "mem": "Describe: straight to object"
+  }
+ },
+ {
+  "id": "I168",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Describe a website or app that you use almost every day.",
+   "a": "The app I'd like to describe is a ride-hailing and delivery app that's extremely popular in Vietnam. I first heard about it around five years ago from a colleague who used it to get home after late shifts, and I downloaded it the same evening.\n\nThese days I use it for all sorts of things. In the morning I often book a motorbike taxi if it's raining, at lunchtime I order food to the office, and sometimes I even use it to send documents across the city. It also has a wallet function, so I can pay without carrying cash, and it regularly offers discount codes, which is a nice bonus.\n\nThe reason it's become part of my routine is simply that it saves me an enormous amount of time and hassle. Before, if I needed a taxi, I had to stand at the roadside and negotiate the price, which was stressful. Now I know the fare in advance and can track the driver on a map. That said, I'm aware that I might rely on it a little too much. There are weeks when I barely cook at all, so I've started setting myself a rule of ordering food no more than twice a week. Still, I genuinely can't imagine city life without it now.",
+   "vocab": [
+    [
+     "ride-hailing app",
+     "ứng dụng gọi xe"
+    ],
+    [
+     "save someone time and hassle",
+     "giúp ai tiết kiệm thời gian và phiền phức"
+    ],
+    [
+     "track something on a map",
+     "theo dõi điều gì trên bản đồ"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I169",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "chair",
+   "why": "A choir is a group of singers, and it sounds like \"quire\". A chair is something you sit on.",
+   "w": "She sings in the school chair.",
+   "r": "She sings in the school choir.",
+   "ex": [
+    "The choir sang at the party.",
+    "Please sit on the chair."
+   ],
+   "mem": "CHOIR = voices, CHAIR = seat"
+  }
+ },
+ {
+  "id": "I170",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "id+ja",
+  "content": {
+   "word": "attendant",
+   "pos": "n",
+   "ipaUK": "/əˈtendənt/",
+   "ipaUS": "(same)",
+   "vi": "nhân viên phục vụ, tiếp viên",
+   "def": "a person whose job is to help or serve people",
+   "example": "The flight attendant checked our seat belts before takeoff.",
+   "translations": {
+    "id": "pembantu, pelayan",
+    "ja": "従者, 付き添い"
+   }
+  }
+ },
+ {
+  "id": "I171",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "zh",
+  "content": {
+   "vi_source": "Chốt một thỏa thuận cấp cao",
+   "lang": "zh",
+   "translation": "结束高层谈判"
+  }
+ },
+ {
+  "id": "I172",
+  "kind": "exam-readtest",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "Reading the Ice",
+   "n": 26,
+   "text": "Because this work is demanding and costly, long records exist mainly for glaciers in the Alps and ___.",
+   "a": [
+    "Scandinavia"
+   ],
+   "cue": "most of them in the Alps and Scandinavia"
+  }
+ },
+ {
+  "id": "I173",
+  "kind": "exam-listen",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "A lecturer in media history describes the invention of the printing press in Europe and its effects on society.",
+   "n": 39,
+   "text": "Authorities introduced ___ to control printed ideas",
+   "a": [
+    "censorship"
+   ],
+   "cue": "many introduced censorship",
+   "explain": "Chính quyền và tôn giáo áp dụng kiểm duyệt, buộc thợ in xin phép trước khi xuất bản. Câu nghe được: “many introduced censorship.”"
+  }
+ },
+ {
+  "id": "I174",
+  "kind": "story-q",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "story": "ama: Good morning. Can I see your passport, please? / carlos: Sure, here it is. / ama: Are you checking any bags today? / carlos: Just one suitcase. / ama: Would you like a window seat or an aisle seat? / carlos: A window seat, please. I love the view. / ama: Here's your boarding pass. Your gate is twelve. / carlos: What time does boarding start? / ama: At ten thirty. Have a good flight!",
+   "at": 5,
+   "type": "q",
+   "q": "Which seat does Carlos want?",
+   "options": [
+    "A window seat",
+    "An aisle seat",
+    "A seat near the door"
+   ],
+   "answer": 0,
+   "why": "Carlos: “A window seat, please. I love the view.” → A window seat"
+  }
+ },
+ {
+  "id": "I175",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "invest",
+   "why": "Use invest in something, not invest on.",
+   "w": "He invested all his money on a small farm.",
+   "r": "He invested all his money in a small farm.",
+   "ex": [
+    "She wants to invest in a new business.",
+    "They invested in solar power."
+   ],
+   "mem": "Invest IN, not on"
+  }
+ },
+ {
+  "id": "I176",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Sending a parcel at the post office",
+   "you": "Say you want to send a parcel abroad, choose a delivery speed, answer questions about the contents and pay.",
+   "turn": {
+    "a": [
+     "Please fill in this form. Then pay here.",
+     "Please fill in this customs form, write what's inside and its value. Then you can pay here.",
+     "Yes, please fill in this customs form with the contents and their value, and then you can pay at the counter. Card or cash?"
+    ],
+    "h": [
+     "I pay by card.",
+     "Done. I'll pay by card, please.",
+     "There you go, it's all filled in. I'll pay by card, please, and could I have the receipt with the tracking number?"
+    ],
+    "tip": "Điền tờ khai và chọn cách trả tiền",
+    "br": [
+     [
+      "card|pay|cash|contactless",
+      "Thank you, enter your PIN."
+     ],
+     [
+      "receipt|tracking|number",
+      "Yes, it is on the receipt."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I177",
+  "kind": "grammar-drill",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Do / Does: Negatives, Questions and Short Answers",
+   "t": "verb",
+   "q": "She doesn't ___ (like) horror films.",
+   "a": [
+    "like"
+   ],
+   "ex": "Sau doesn't là nguyên mẫu like."
+  }
+ },
+ {
+  "id": "I178",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "ar",
+  "content": {
+   "wrong": "Why you didn't come?",
+   "right": "Why didn't you come?",
+   "explanation_in_lang": "في السؤال الإنجليزي يتقدم الفعل المساعد (do/did/are) على الفاعل.",
+   "lang": "ar"
+  }
+ },
+ {
+  "id": "I179",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "tr+zh",
+  "content": {
+   "word": "quick",
+   "pos": "adj",
+   "ipaUK": "/kwɪk/",
+   "ipaUS": "(same)",
+   "vi": "nhanh",
+   "def": "using very little time; moving far in little time",
+   "example": "Can I ask you a quick question?",
+   "translations": {
+    "tr": "hızlı",
+    "zh": "快的"
+   }
+  }
+ },
+ {
+  "id": "I180",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "th+tr",
+  "content": {
+   "word": "long-term consequences",
+   "pos": "collocation",
+   "ipaUK": "/lɒŋ tɜːm ˈkɒnsɪkwənsɪz/",
+   "ipaUS": "/lɔːŋˈtɜːrm ˈkɑːnsəkwensəz/",
+   "vi": "hậu quả lâu dài",
+   "def": "results that continue for a long time into the future",
+   "example": "Deforestation has serious long-term consequences for the climate.",
+   "translations": {
+    "th": "ผลที่ตามมาในระยะยาว",
+    "tr": "uzun vadeli sonuçlar"
+   }
+  }
+ }
+]

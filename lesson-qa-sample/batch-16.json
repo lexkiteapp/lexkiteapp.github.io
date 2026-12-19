@@ -1,0 +1,515 @@
+[
+ {
+  "id": "I451",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "id+ja",
+  "content": {
+   "word": "everybody",
+   "pos": "pron",
+   "ipaUK": "/ˈevribɒdi/",
+   "ipaUS": "/ˈevribɑːdi/",
+   "vi": "mọi người",
+   "def": "every person; everyone",
+   "example": "Everybody was happy with the result.",
+   "translations": {
+    "id": "semua orang",
+    "ja": "皆"
+   }
+  }
+ },
+ {
+  "id": "I452",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Parents' evening with your child's teacher",
+   "you": "Ask how your child is doing, ask about one weakness, and agree on what you can do at home.",
+   "turn": {
+    "a": [
+     "Hello, please sit down. Thank you for coming.",
+     "Hello, please have a seat. Thank you for coming in this evening.",
+     "Good evening, please take a seat. Thank you for making the time to come in."
+    ],
+    "h": [
+     "Thank you. How is my daughter doing at school?",
+     "Thank you for seeing me. I'd like to know how my daughter is getting on this term.",
+     "Thank you for seeing us. Overall, how would you say my daughter is getting on this term, both academically and socially?"
+    ],
+    "tip": "Cảm ơn và hỏi tình hình chung của con",
+    "br": [
+     [
+      "how|doing|getting on|progress",
+      "Let me start with the good news."
+     ],
+     [
+      "thank|nice|pleased",
+      "It's my pleasure."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I453",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "th+tr",
+  "content": {
+   "word": "quite",
+   "pos": "adv",
+   "ipaUK": "/kwaɪt/",
+   "ipaUS": "(same)",
+   "vi": "khá",
+   "def": "fairly, but not very; completely",
+   "example": "The test was quite easy.",
+   "translations": {
+    "th": "ทีเดียว",
+    "tr": "oldukça"
+   }
+  }
+ },
+ {
+  "id": "I454",
+  "kind": "grammar-drill",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Plural Nouns",
+   "t": "rewrite",
+   "q": "That woman doctor works at the city hospital.",
+   "start": "Those",
+   "a": [
+    "Those women doctors work at the city hospital."
+   ],
+   "ex": "Danh từ ghép với man/woman: cả hai phần đều đổi sang số nhiều → women doctors."
+  }
+ },
+ {
+  "id": "I455",
+  "kind": "grammar-drill",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Nominalization",
+   "t": "rewrite",
+   "q": "Researchers measured the noise carefully, and this showed it was harmful.",
+   "start": "Careful measurement of",
+   "a": [
+    "Careful measurement of the noise showed that it was harmful.",
+    "Careful measurement of the noise showed it was harmful."
+   ],
+   "ex": "Động từ measured → danh từ measurement; trạng từ carefully → tính từ careful đứng trước danh từ."
+  }
+ },
+ {
+  "id": "I456",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Do you think people in the future will have more or less time to rest?",
+   "a": "In theory, automation should free up more time, since machines and AI will take over many repetitive tasks. Some countries are already experimenting with a four-day working week. However, I'm a little sceptical, because in the past, every time technology made us more efficient, we simply filled the extra time with more work or more entertainment. So I suspect people will have more free hours on paper, but whether they actually use them to rest is another matter.",
+   "vocab": [
+    [
+     "free up time",
+     "giải phóng thời gian"
+    ],
+    [
+     "sceptical",
+     "hoài nghi"
+    ],
+    [
+     "on paper",
+     "trên lý thuyết, trên giấy tờ"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I457",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "es+fr",
+  "content": {
+   "word": "near",
+   "pos": "prep",
+   "ipaUK": "/nɪə/",
+   "ipaUS": "/nɪr/",
+   "vi": "gần",
+   "def": "with a small distance between things",
+   "example": "Is there a pharmacy near here?",
+   "translations": {
+    "es": "cerca de",
+    "fr": "près de"
+   }
+  }
+ },
+ {
+  "id": "I458",
+  "kind": "grammar-quiz",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Future in the Past: was going to, was about to, would",
+   "q": "We ___ to meet at the station, but the train was canceled.",
+   "options": [
+    "are going",
+    "would",
+    "will",
+    "were going"
+   ],
+   "answer": 3,
+   "explain": "was/were going to + V = đã định làm gì trong quá khứ (nhưng không thành) → were going to meet."
+  }
+ },
+ {
+  "id": "I459",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "th",
+  "content": {
+   "vi_source": "định hình những gì người dùng nhìn thấy",
+   "lang": "th",
+   "translation": "กำหนดสิ่งที่ผู้ใช้เห็น"
+  }
+ },
+ {
+  "id": "I460",
+  "kind": "story-q",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "story": "ama: Good morning. Can I see your passport, please? / carlos: Sure, here it is. / ama: Are you checking any bags today? / carlos: Just one suitcase. / ama: Would you like a window seat or an aisle seat? / carlos: A window seat, please. I love the view. / ama: Here's your boarding pass. Your gate is twelve. / carlos: What time does boarding start? / ama: At ten thirty. Have a good flight!",
+   "at": 8,
+   "type": "q",
+   "q": "When does boarding start?",
+   "options": [
+    "At ten thirty",
+    "At twelve",
+    "At ten fifteen"
+   ],
+   "answer": 0,
+   "why": "Ama: “At ten thirty. Have a good flight!” → At ten thirty"
+  }
+ },
+ {
+  "id": "I461",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ja",
+  "content": {
+   "vi_source": "Thời gian học có hạn; kỹ năng sống, ngoại ngữ, tài chính cũng quan trọng không kém.",
+   "lang": "ja",
+   "translation": "勉強時間は限られています。ライフスキル、外国語、経済力も同様に重要です。"
+  }
+ },
+ {
+  "id": "I462",
+  "kind": "grammar-quiz",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "q": "Chọn từ có đuôi -s/-es đọc là /ɪz/:",
+   "options": [
+    "changes",
+    "books",
+    "dogs",
+    "plays"
+   ],
+   "answer": 0,
+   "explain": "change tận cùng âm /dʒ/ (âm xuýt) → -es đọc /ɪz/. books đọc /s/; dogs và plays đọc /z/."
+  }
+ },
+ {
+  "id": "I463",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "id",
+  "content": {
+   "wrong": "Yesterday I buy a new phone.",
+   "right": "Yesterday I bought a new phone.",
+   "explanation_in_lang": "Dalam «Kemarin saya beli HP baru» kata kerja «beli» tetap sama untuk masa lalu, waktunya hanya ditandai «kemarin». Bahasa Inggris juga mengubah kata kerjanya: bought.",
+   "lang": "id"
+  }
+ },
+ {
+  "id": "I464",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "funny",
+   "why": "Fun means you enjoy it. Funny makes you laugh.",
+   "w": "Learning English is funny.",
+   "r": "Learning English is fun.",
+   "ex": [
+    "We had fun at the beach.",
+    "His jokes are really funny."
+   ],
+   "mem": "FUNNY = laugh"
+  }
+ },
+ {
+  "id": "I465",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Parents' evening with your child's teacher",
+   "you": "Ask how your child is doing, ask about one weakness, and agree on what you can do at home.",
+   "turn": {
+    "a": [
+     "She is doing well. She is kind and she reads very well.",
+     "She's doing very well. She's kind to her classmates and her reading is above average.",
+     "She's doing really well. She's kind and well-liked, and her reading is comfortably above the expected level for her age."
+    ],
+    "h": [
+     "That is nice to hear. Does she have any problems?",
+     "I'm glad to hear that. Is there anything she's struggling with?",
+     "That's lovely to hear. Is there any area where she's struggling, or something we should keep an eye on?"
+    ],
+    "tip": "Hỏi con có điểm yếu nào không",
+    "br": [
+     [
+      "problem|struggl|difficult|worry|weak",
+      "Good question. There is one thing."
+     ],
+     [
+      "proud|happy|nice|glad",
+      "You should be proud of her."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I466",
+  "kind": "match-tr",
+  "level": "A1",
+  "lang": "ko",
+  "content": {
+   "en": "Have a nice day!",
+   "gloss": "I hope your day is good!",
+   "lang": "ko",
+   "translation": "좋은 하루 보내세요!"
+  }
+ },
+ {
+  "id": "I467",
+  "kind": "exam-readtest",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "Surviving the Furnace: How Desert Plants Endure",
+   "n": 4,
+   "text": "Cactus spines help to protect the plant from animals.",
+   "a": "TRUE",
+   "cue": "discourage thirsty animals from feeding on it"
+  }
+ },
+ {
+  "id": "I468",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "es+fr",
+  "content": {
+   "word": "multiple",
+   "pos": "adj",
+   "ipaUK": "/ˈmʌltɪpəl/",
+   "ipaUS": "/ˈmʌltəpl/",
+   "vi": "nhiều",
+   "def": "many things or people",
+   "example": "The question has multiple possible answers.",
+   "translations": {
+    "es": "múltiple",
+    "fr": "multiple"
+   }
+  }
+ },
+ {
+  "id": "I469",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "tr",
+  "content": {
+   "vi_source": "Câu đúng gần như luôn có một \"móc\" nối với câu trước và một \"móc\" nối với câu sau: cùng danh từ, đại từ, thời gian hoặc từ nối.",
+   "lang": "tr",
+   "translation": "Doğru cümlede neredeyse her zaman önceki cümleye bağlanan bir \"hook\" ve sonraki cümleye bağlanan bir \"hook\" bulunur: aynı isim, zamir, zaman veya bağlantı sözcüğü."
+  }
+ },
+ {
+  "id": "I470",
+  "kind": "grammar-drill",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Conditional Nuance and Implied Conditions",
+   "t": "rewrite",
+   "q": "If it hadn't been for her help, we would have failed.",
+   "start": "But for",
+   "a": [
+    "But for her help, we would have failed."
+   ],
+   "ex": "But for + danh từ. Câu hoàn chỉnh: But for her help, we would have failed."
+  }
+ },
+ {
+  "id": "I471",
+  "kind": "grammar-drill",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Subjunctive & Mandative Structures",
+   "t": "rewrite",
+   "q": "\"Don't drive after taking this medicine,\" the doctor told the patient.",
+   "start": "The doctor insisted that the patient",
+   "a": [
+    "The doctor insisted that the patient not drive after taking this medicine.",
+    "The doctor insisted that the patient should not drive after taking this medicine.",
+    "The doctor insisted that the patient not drive after taking that medicine.",
+    "The doctor insisted that the patient should not drive after taking that medicine."
+   ],
+   "ex": "Phủ định của thức giả định: that + S + not + V."
+  }
+ },
+ {
+  "id": "I472",
+  "kind": "grammar-drill",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "This / That / These / Those and Possessive 's",
+   "t": "error",
+   "parts": [
+    "That",
+    "is",
+    "Tom",
+    "phone."
+   ],
+   "w": 2,
+   "fix": "Tom's",
+   "ex": "Cần 's để chỉ sở hữu. Câu đúng: That is Tom's phone."
+  }
+ },
+ {
+  "id": "I473",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "rate",
+   "why": "Rates take at.",
+   "w": "Prices are rising in a fast rate.",
+   "r": "Prices are rising at a fast rate.",
+   "ex": [
+    "He drove at a steady rate.",
+    "The birth rate fell."
+   ],
+   "mem": "At a rate"
+  }
+ },
+ {
+  "id": "I474",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, choose from the people A–D. The people may be chosen more than once. Four people write about running a small shop.",
+   "n": 45,
+   "text": "has benefited from a change in what customers want",
+   "a": "B",
+   "cue": "wanting them mended rather than replaced",
+   "explain": "Walter says that young people now want shoes mended, because of ideas about waste, and he is grateful. Nobody else describes such a change."
+  }
+ },
+ {
+  "id": "I475",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "hi",
+  "content": {
+   "vi_source": "Chỉ giữ \"by + tác nhân\" khi nó mang thông tin mới hoặc quan trọng: The novel was written by a 17-year-old student.",
+   "lang": "hi",
+   "translation": "\"by + agent\" तभी रखें जब इसमें नई या महत्वपूर्ण जानकारी हो: उपन्यास 17 वर्षीय छात्र द्वारा लिखा गया था।"
+  }
+ },
+ {
+  "id": "I476",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "hi+id",
+  "content": {
+   "word": "regularly",
+   "pos": "adv",
+   "ipaUK": "/ˈreɡjələli/",
+   "ipaUS": "/ˈreɡjələrli/",
+   "vi": "thường xuyên",
+   "def": "at the usual time each day, week, or month",
+   "example": "I check my emails regularly.",
+   "translations": {
+    "hi": "नियमित",
+    "id": "secara teratur"
+   }
+  }
+ },
+ {
+  "id": "I477",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "de",
+  "content": {
+   "vi_source": "Có thứ gì ở đâu → There is a tree in the garden. Câu 2 và 3 dùng have sai, câu 4 thiếu There.",
+   "lang": "de",
+   "translation": "Etwas existiert irgendwo → There is a tree in the garden. Satz 2 und 3 verwenden fälschlich have; in Satz 4 fehlt There."
+  }
+ },
+ {
+  "id": "I478",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "asleep",
+   "why": "Asleep is not used before a noun.",
+   "w": "Please do not wake the asleep baby.",
+   "r": "Please do not wake the sleeping baby.",
+   "ex": [
+    "The baby is asleep now.",
+    "I fell asleep on the sofa."
+   ],
+   "mem": "Is asleep, but a sleeping baby"
+  }
+ },
+ {
+  "id": "I479",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "hi",
+  "content": {
+   "vi_source": "Cấu trúc tuyệt đối (chủ ngữ riêng)",
+   "lang": "hi",
+   "translation": "निरपेक्ष निर्माण (स्वयं का विषय)"
+  }
+ },
+ {
+  "id": "I480",
+  "kind": "grammar-quiz",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Possessive Case",
+   "q": "The ___ changing room is on the left.",
+   "options": [
+    "womens'",
+    "women's",
+    "women'",
+    "womans'"
+   ],
+   "answer": 1,
+   "explain": "women là số nhiều bất quy tắc (không tận cùng -s) → thêm 's: women's. \"womens'\", \"women'\", \"womans'\" đều sai cách thêm dấu sở hữu."
+  }
+ }
+]

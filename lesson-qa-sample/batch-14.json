@@ -1,0 +1,527 @@
+[
+ {
+  "id": "I391",
+  "kind": "grammar-quiz",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Stance Adverbials, Evaluation and Understatement",
+   "q": "Phần nào sai? \"Frankly spoken (A), I didn't (B) enjoy (C) the film (D).\"",
+   "options": [
+    "Frankly spoken",
+    "I didn't",
+    "enjoy",
+    "the film"
+   ],
+   "answer": 0,
+   "explain": "Cần Frankly speaking / Frankly. Phần sai là (A)."
+  }
+ },
+ {
+  "id": "I392",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "tr+zh",
+  "content": {
+   "word": "move out",
+   "pos": "phrasal v",
+   "ipaUK": "/ˌmuːv ˈaʊt/",
+   "ipaUS": "(same)",
+   "vi": "dọn ra (khỏi nhà)",
+   "def": "to leave the home where you have been living",
+   "example": "We have to clean the carpets before we move out next week.",
+   "translations": {
+    "tr": "taşınmak, çıkmak",
+    "zh": "腾"
+   }
+  }
+ },
+ {
+  "id": "I393",
+  "kind": "match-tr",
+  "level": "A2",
+  "lang": "es",
+  "content": {
+   "en": "suitcase",
+   "gloss": "a big bag for travel",
+   "lang": "es",
+   "translation": "maleta"
+  }
+ },
+ {
+  "id": "I394",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "zh",
+  "content": {
+   "vi_source": "Dù lý do là gì thì kết quả cũng không chấp nhận được.",
+   "lang": "zh",
+   "translation": "无论出于何种原因，结果都是令人无法接受的。"
+  }
+ },
+ {
+  "id": "I395",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "tr+zh",
+  "content": {
+   "word": "since",
+   "pos": "prep",
+   "ipaUK": "/sɪns/",
+   "ipaUS": "(same)",
+   "vi": "kể từ",
+   "def": "from the time in the past that",
+   "example": "I have lived here since 2019.",
+   "translations": {
+    "tr": "-den beri",
+    "zh": "自从"
+   }
+  }
+ },
+ {
+  "id": "I396",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Booking a taxi by phone",
+   "you": "Call the taxi company, say where and when you need a taxi, where you are going, how many people and your name.",
+   "turn": {
+    "a": [
+     "OK. Where are you going?",
+     "And what's your destination?",
+     "Understood. And where will you be heading to?"
+    ],
+    "h": [
+     "To the airport, please.",
+     "The airport, please. Terminal 2.",
+     "I'm going to the airport, Terminal 2, please. It's for a flight at nine, so I'd like to be there in good time."
+    ],
+    "tip": "Nói điểm đến",
+    "br": [
+     [
+      "airport|terminal|station|hotel",
+      "OK, the airport."
+     ],
+     [
+      "flight|nine|time",
+      "That should be fine."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I397",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Do you ever print your photos, or do you keep them all digitally?",
+   "a": "Almost all of mine are digital, which is a bit of a shame. I do print a few each year, usually from a trip or a family gathering, and put them in an album. There's something special about holding a real photo, and it's definitely safer than trusting a phone that could break at any moment.",
+   "vocab": [
+    [
+     "a bit of a shame",
+     "hơi đáng tiếc"
+    ],
+    [
+     "family gathering",
+     "buổi họp mặt gia đình"
+    ],
+    [
+     "at any moment",
+     "bất cứ lúc nào"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I398",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "th",
+  "content": {
+   "vi_source": "Giá cao hơn khiến người dân mua ít đồ ăn không lành mạnh hơn.",
+   "lang": "th",
+   "translation": "ราคาที่สูงขึ้นทำให้ผู้คนซื้ออาหารที่ไม่ดีต่อสุขภาพน้อยลง"
+  }
+ },
+ {
+  "id": "I399",
+  "kind": "exam-listen",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "A lecturer in maritime history describes how lighthouses developed, from early fires to automated modern lights.",
+   "n": 39,
+   "text": "Most important daily task: ___",
+   "a": [
+    "cleaning"
+   ],
+   "cue": "Their most important daily task was cleaning",
+   "explain": "Muội đèn bám lên thấu kính và cửa kính làm giảm độ sáng đáng kể. Câu nghe được: “Their most important daily task was cleaning.”"
+  }
+ },
+ {
+  "id": "I400",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ru",
+  "content": {
+   "vi_source": "A/an: một cái bất kỳ, nhắc lần đầu",
+   "lang": "ru",
+   "translation": "А/ан: любой, первое упоминание"
+  }
+ },
+ {
+  "id": "I401",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ko",
+  "content": {
+   "vi_source": "Câu nào cùng nghĩa (câu phức)? \"The factory closed. Hundreds of workers lost their jobs.\"",
+   "lang": "ko",
+   "translation": "의미가 같은 문장(복문)은 무엇인가요? \"The factory closed. Hundreds of workers lost their jobs.\""
+  }
+ },
+ {
+  "id": "I402",
+  "kind": "grammar-quiz",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Had better, Would rather, Would prefer, It's (high) time",
+   "q": "I'd rather you ___ smoke in the car.",
+   "options": [
+    "don't",
+    "not",
+    "won't",
+    "didn't"
+   ],
+   "answer": 3,
+   "explain": "would rather + S + V quá khứ (didn't) để nói về hiện tại. don't và won't không lùi thì; \"not\" thiếu trợ động từ."
+  }
+ },
+ {
+  "id": "I403",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Giving a short product demo to a client",
+   "you": "Introduce the product, show one key feature, answer a question about setup, and agree a next step such as a free trial.",
+   "turn": {
+    "a": [
+     "Hi. I have about ten minutes. What does your product do?",
+     "Hi, thanks for coming. I only have about ten minutes, so what does your product do, in a nutshell?",
+     "Thanks for coming in. I'll be upfront: I've got ten minutes, so could you give me the elevator pitch on what your product actually does?"
+    ],
+    "h": [
+     "It helps teams track their orders in one place.",
+     "It's a tool that helps your team track all orders in one place, so it can save time every day.",
+     "In short, it brings every order, shipment and invoice into one view, which should save your team a good few hours each week."
+    ],
+    "tip": "Giới thiệu sản phẩm trong một hai câu",
+    "br": [
+     [
+      "order|track|team|place|tool",
+      "That sounds useful."
+     ],
+     [
+      "time|save|hours|week",
+      "Saving time is exactly what we need."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I404",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "id+ja",
+  "content": {
+   "word": "have a lot on my plate",
+   "pos": "idiom",
+   "ipaUK": "/ˈhæv ə lɒt ɒn mɪ ˈpleɪt/",
+   "ipaUS": "/ˈhæv ə lɑːt ɑːn maɪ ˈpleɪt/",
+   "vi": "có quá nhiều việc phải lo",
+   "def": "to be very busy with many things to deal with",
+   "example": "I have a lot on my plate at the moment, with work and evening classes.",
+   "translations": {
+    "id": "punya banyak di piringku",
+    "ja": "私の皿にはたくさんあります"
+   }
+  }
+ },
+ {
+  "id": "I405",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "de",
+  "content": {
+   "vi_source": "Chọn từ mạnh hay yếu theo bằng chứng: chắc chắn, có khả năng, có thể, đáng ngờ. Nói chắc quá mức có thể làm mất lòng tin sau này.",
+   "lang": "de",
+   "translation": "Passen Sie die Stärke Ihrer Formulierungen an die Beleglage an: certain, likely, possible, doubtful. Übertriebene Gewissheit kann Sie später Vertrauen kosten."
+  }
+ },
+ {
+  "id": "I406",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "es",
+  "content": {
+   "vi_source": "\"By the time\" + hiện tại đơn đi với tương lai hoàn thành: \"will have finished\" (xong trước lúc khách đến). Các dạng khác không nhấn mạnh hoàn tất trước.",
+   "lang": "es",
+   "translation": "\"By the time\" + presente simple va con el futuro perfecto: \"will have finished\" (terminado antes de que lleguen los invitados). Los otros formularios no enfatizan la finalización previa."
+  }
+ },
+ {
+  "id": "I407",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "pt",
+  "content": {
+   "wrong": "The bus is more cheap than the train.",
+   "right": "The bus is cheaper than the train.",
+   "explanation_in_lang": "Adjetivos curtos fazem o comparativo com -er (cheaper, faster), não com «more».",
+   "lang": "pt"
+  }
+ },
+ {
+  "id": "I408",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "tr",
+  "content": {
+   "vi_source": "Câu nào cùng nghĩa? “The police are investigating the accident.”",
+   "lang": "tr",
+   "translation": "Hangi cümle aynı anlama sahiptir? \"The police are investigating the accident.\""
+  }
+ },
+ {
+  "id": "I409",
+  "kind": "exam-listen",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "A man phones the organiser of a craft fair to book a stall for his candle-making business.",
+   "n": 8,
+   "text": "Hire of a table: £___ each",
+   "a": [
+    "15",
+    "£15",
+    "fifteen"
+   ],
+   "cue": "hire tables from us at fifteen pounds each",
+   "explain": "Giá thuê bàn là 15 bảng mỗi chiếc, ghế thì miễn phí; Callum sẽ tự mang bàn. Câu nghe được: “hire tables from us at fifteen pounds each.”"
+  }
+ },
+ {
+  "id": "I410",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "ko+pt",
+  "content": {
+   "word": "technically",
+   "pos": "adv",
+   "ipaUK": "/ˈteknɪˌkəli/",
+   "ipaUS": "/ˈteknɪkəli/",
+   "vi": "về mặt kỹ thuật",
+   "def": "according to the exact facts or rules; relating to technical skills",
+   "example": "Technically, the shop is closed, but the owner let us in.",
+   "translations": {
+    "ko": "엄밀히 말하면; 기술적으로",
+    "pt": "tecnicamente"
+   }
+  }
+ },
+ {
+  "id": "I411",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "bargain",
+   "why": "A bargain already means a good price, so do not add price.",
+   "w": "This coat was a good bargain price.",
+   "r": "This coat was a real bargain.",
+   "ex": [
+    "At that price it's a bargain.",
+    "I found some bargains in the sale."
+   ],
+   "mem": "It's a bargain"
+  }
+ },
+ {
+  "id": "I412",
+  "kind": "vocab",
+  "level": "B1",
+  "lang": "ko+pt",
+  "content": {
+   "word": "natural disaster",
+   "pos": "n",
+   "ipaUK": "/ˈnætʃərəl dɪˈzɑːstə/",
+   "ipaUS": "/ˈnætʃərl dɪˈzæstər/",
+   "vi": "thiên tai",
+   "def": "a sudden event in nature causing great damage",
+   "example": "The province prepared evacuation plans for natural disasters.",
+   "translations": {
+    "ko": "자연재해",
+    "pt": "desastre natural"
+   }
+  }
+ },
+ {
+  "id": "I413",
+  "kind": "story-q",
+  "level": "A1",
+  "lang": "en",
+  "content": {
+   "story": "carlos: Hi! What can I get for you? / ama: Hi! Can I have a large coffee, please? / carlos: Sure. Hot or iced? / ama: Iced, please. It's so hot today. / carlos: Anything else? / ama: Yes, a chocolate muffin, please. / carlos: That's seven dollars. / ama: Here you go. Thank you! / carlos: Have a nice day!",
+   "at": 8,
+   "type": "q",
+   "q": "How much does Ama pay?",
+   "options": [
+    "Seven dollars",
+    "Eleven dollars",
+    "Two dollars"
+   ],
+   "answer": 0,
+   "why": "Carlos: “That's seven dollars.” → Seven dollars"
+  }
+ },
+ {
+  "id": "I414",
+  "kind": "grammar-quiz",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Punctuation: Commas, Semicolons, Colons, Apostrophes, Hyphens",
+   "q": "She signed a ___ contract.",
+   "options": [
+    "three-year",
+    "three year's",
+    "three-years",
+    "three years"
+   ],
+   "answer": 0,
+   "explain": "Tính từ ghép trước danh từ: số + danh từ số ít + gạch nối. \"three-years\" sai số; \"three year's\" thừa sở hữu; \"three years\" thiếu gạch nối khi đứng trước danh từ."
+  }
+ },
+ {
+  "id": "I415",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ru",
+  "content": {
+   "vi_source": "My parents là số nhiều → are.",
+   "lang": "ru",
+   "translation": "«Мои родители» — множественное число → есть."
+  }
+ },
+ {
+  "id": "I416",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Losing your phone and asking staff for help",
+   "you": "Tell the staff member you lost your phone, say what it looks like and where you were, and leave your contact details.",
+   "turn": {
+    "a": [
+     "I called the café. They have your phone! Please wait here.",
+     "Good news. The café has your phone. Can I have a contact number in case there's a problem?",
+     "Good news: the café has found a phone matching your description. Before I send someone over, could I take a contact number in case we need to reach you?"
+    ],
+    "h": [
+     "Thank you so much! My number is the same.",
+     "Thank you so much. My contact number is the same one I gave you.",
+     "That's wonderful news, thank you so much. You can reach me on the same contact number, and I'll wait right here."
+    ],
+    "tip": "Cảm ơn và để lại số liên lạc",
+    "br": [
+     [
+      "thank|wonderful|great|relief",
+      "You're welcome."
+     ],
+     [
+      "number|same|wait|here",
+      "Perfect."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I417",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "th+tr",
+  "content": {
+   "word": "come into force",
+   "pos": "phrase",
+   "ipaUK": "/kʌm ˈɪntuː fɔːs/",
+   "ipaUS": "/kʌm ˈɪntuː fɔːrs/",
+   "vi": "có hiệu lực",
+   "def": "to start to apply officially",
+   "example": "The new traffic rules come into force next month.",
+   "translations": {
+    "th": "มีผลบังคับใช้",
+    "tr": "yürürlüğe girmek"
+   }
+  }
+ },
+ {
+  "id": "I418",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, choose from the people A–D. The people may be chosen more than once. Four people describe working from home.",
+   "n": 46,
+   "text": "has parents who disapprove of the way they earn a living.",
+   "a": "D",
+   "cue": "They keep asking when I'm going to get a",
+   "explain": "Rafael's parents keep asking when he will get a \"real job\". Nobody else mentions family disapproval."
+  }
+ },
+ {
+  "id": "I419",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "ko+pt",
+  "content": {
+   "word": "if",
+   "pos": "conj",
+   "ipaUK": "/ɪf/",
+   "ipaUS": "(same)",
+   "vi": "nếu",
+   "def": "introducing a condition for something to happen",
+   "example": "If you need any help, just call me.",
+   "translations": {
+    "ko": "만약 ~라면; ~면",
+    "pt": "se"
+   }
+  }
+ },
+ {
+  "id": "I420",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "ko+pt",
+  "content": {
+   "word": "create",
+   "pos": "v",
+   "ipaUK": "/kriˈeɪt/",
+   "ipaUS": "(same)",
+   "vi": "tạo ra",
+   "def": "to make, cause, or bring into existence",
+   "example": "The new factory will create two hundred jobs.",
+   "translations": {
+    "ko": "창조하다; 만들다",
+    "pt": "criar"
+   }
+  }
+ }
+]
