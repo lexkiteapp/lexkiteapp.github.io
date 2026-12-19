@@ -680,4 +680,5 @@ node scripts/test/empty-kit.mjs
 node scripts/vocab-img/empty-kit-css.mjs --check
 node scripts/test/match-v2.mjs
 node scripts/test/long-audio.mjs
+node scripts/test/pron-l1-data.mjs
 node scripts/test/why-l1-data.mjs
