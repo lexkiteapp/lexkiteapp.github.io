@@ -1,14 +1,17 @@
 /* UI pt – share (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["pt"] = Object.assign(D["pt"] || {}, {
 "Bài đăng 1:1":"Post 1:1",
+"Bạn kiên trì thật! Khoe cho bạn bè cùng học nhé?":"Que persistência! Quer compartilhar para seus amigos aprenderem junto?",
 "Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Você e seu amigo ganham +{xp} XP e 1 proteção de sequência quando ele terminar a primeira lição",
 "Chia sẻ":"Compartilhar",
 "Hôm nay mình đã học bài!":"Hoje eu estudei!",
 "Học từ vựng & luyện thi miễn phí":"Vocabulário e preparação para provas grátis",
+"Khoe thành tích":"Compartilhe seu progresso",
 "Link mời đã được chép – dán gửi bạn nhé":"Link de convite copiado – cole e envie a um amigo",
 "Làm ly cà phê rồi ôn vài thẻ nhé ☕ – xong là có thành tích để khoe ngay.":"Tome um café e revise alguns cartões ☕ – aí você terá algo para mostrar.",
 "Mình đang học tiếng Anh miễn phí với Lexkite. Vào học thử 1 phút, hai đứa cùng nhận quà nhé! {url}":"Estou aprendendo inglês de graça com a Lexkite. Experimente uma lição de 1 minuto – nós dois ganhamos um presente! {url}",
 "Mình đang học tiếng Anh mỗi ngày cùng Lexkite 🔥 Học miễn phí tại {url}":"Estou aprendendo inglês todo dia com o Lexkite 🔥 Aprenda grátis em {url}",
+"Mốc {n} ngày liên tục!":"Marco de {n} dias seguidos!",
 "Mời bạn học cùng":"Convidar um amigo",
 "Não bạn đang ở chế độ nghỉ dưỡng":"Seu cérebro está no modo férias",
 "Story 9:16":"Story 9:16",

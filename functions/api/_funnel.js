@@ -122,11 +122,12 @@ export function installData(rows) {
 /** Thẻ chia sẻ: mở · gửi · tải ảnh · mời (cta:share_*) → lượt về trang /go từ link chia sẻ/QR/mời (utm_source share|qr|ref) → mở app → xong bài đầu. Tỷ lệ: gửi/mở, về/gửi. */
 export function shareData(rows, list = []) {
   const o = { open: 0, send: 0, dl: 0, inv: 0 }, by = {}; let m;
-  for (const r of rows) if ((m = /^cta:share_(open|send|dl|inv)_(streak|result|goal|day)$/.exec(r.kind))) { o[m[1]] += r.n; (by[m[2]] ||= { open: 0, send: 0, dl: 0, inv: 0 })[m[1]] += r.n; }
+  for (const r of rows) if ((m = /^cta:share_(open|send|dl|inv)_(streak|result|goal|day|m7|m30|m100)$/.exec(r.kind))) { o[m[1]] += r.n; (by[m[2]] ||= { open: 0, send: 0, dl: 0, inv: 0 })[m[1]] += r.n; }
+  const ms = {}; for (const r of rows) if ((m = /^cta:shms_([vcx])_(7|30|100)$/.exec(r.kind))) (ms[m[2]] ||= { v: 0, c: 0, x: 0 })[m[1]] += r.n; // hộp khoe mốc chuỗi: xem · khoe · để sau theo mốc
   const back = { views: 0, app: 0, fl: 0 };
   for (const r of list) if (r.src === 'share' || r.src === 'qr' || r.src === 'ref') { back.views += r.go_view; back.app += r.app; back.fl += r.fl; }
   const out = o.send + o.dl + o.inv;
-  return { ...o, byKind: by, ...back, sendPct: pct(out, o.open), backPct: pct(back.views, out) };
+  return { ...o, byKind: by, ms, ...back, sendPct: pct(out, o.open), backPct: pct(back.views, out) };
 }
 
 /* ---------- D0 · Đo theo nhóm cờ (docs/specs/funnel.md §D0) ----------

@@ -11,7 +11,7 @@
   const ev = (a, k) => { try { if (a !== 'open') localStorage.setItem('lk.shr', '1'); navigator.sendBeacon('/api/hit', JSON.stringify({ t: 'q', ev: 'share_' + a + '_' + k })); } catch (e) { /* bỏ qua */ } }; // đếm ẩn danh: mở · gửi · tải · mời theo loại thẻ; gửi/tải/mời → lk.shr (app.js ax gửi cờ sh 1 lần → phễu theo nguồn)
   const XP_IN = 50, XP_OUT = 100; // thưởng: người được mời / người mời (mỗi bạn)
   // Liên kết đo được (docs/specs/funnel.md): trang đích /go/<ngôn ngữ>/ + UTM (nguồn share · phương tiện qr|link · chiến dịch = loại thẻ); không dữ liệu cá nhân
-  const kindOf = S => (S.streak >= 3 ? 'streak' : S.acc ? 'result' : S.today >= S.goal ? 'goal' : 'day');
+  const MS = [7, 30, 100], kindOf = S => (MS.includes(S.streak) ? 'm' + S.streak : S.streak >= 3 ? 'streak' : S.acc ? 'result' : S.today >= S.goal ? 'goal' : 'day');
   // QR: bộ sinh qr.js chỉ chứa ≤ 62 byte → nguồn 'qr' + chiến dịch (không phương tiện/mã); liên kết chia sẻ: nguồn 'share' + phương tiện + mã giới thiệu tùy chọn
   const link = (kind, medium, code) => `${URL_}/go/${(g.I18N && I18N.lang && I18N.lang()) || 'en'}/?utm_source=${medium === 'qr' ? 'qr' : 'share&utm_medium=' + medium}&utm_campaign=${kind}${medium !== 'qr' && code && /^[\w.~-]{1,40}$/.test(code) ? '&c=' + code : ''}`;
   let dictP = null;
@@ -74,7 +74,7 @@
     ctx.fillStyle = C.cream; ctx.beginPath(); ctx.arc(cx, ky + ks / 2, ks / 2 + (story ? 40 : 26), 0, Math.PI * 2); ctx.fill();
     if (g.Kit) try { const sv = Kit.svg(S.acc || S.streak >= 3 ? 'win' : 'cheer', ks, false).replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '); ctx.drawImage(await img('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(sv)), cx - ks / 2, ky, ks, ks); } catch (e) { /* bỏ qua */ }
     // Tiêu đề & lời chúc
-    const title = S.streak >= 3 ? '🔥 ' + T('Chuỗi {n} ngày', { n: S.streak }) : S.acc ? T('Trí nhớ siêu đỉnh!') : S.today >= S.goal ? T('Xong mục tiêu hôm nay!') : T('Hôm nay mình đã học bài!');
+    const title = MS.includes(S.streak) ? '🏆 ' + T('Mốc {n} ngày liên tục!', { n: S.streak }) : S.streak >= 3 ? '🔥 ' + T('Chuỗi {n} ngày', { n: S.streak }) : S.acc ? T('Trí nhớ siêu đỉnh!') : S.today >= S.goal ? T('Xong mục tiêu hôm nay!') : T('Hôm nay mình đã học bài!');
     const ty = story ? 760 : 480; ctx.textAlign = 'center'; ctx.fillStyle = '#fff';
     fit(ctx, title, cx, ty, W - 2 * P, story ? 76 : 60, 800, F);
     ctx.fillStyle = 'rgba(255,255,255,.78)'; fit(ctx, T('Từng bước nhỏ mỗi ngày, tiến bộ lớn mỗi tháng.'), cx, ty + (story ? 84 : 64), W - 2 * P, story ? 36 : 30, 500, F);
