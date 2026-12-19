@@ -835,6 +835,7 @@
 "Trợ lý viết":"ライティングアシスタント",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"素晴らしい！それが Lexkite が言葉を定着させる方法です。",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"素晴らしい！このレッスンの構成を正しく使用しました。",
+"Tuần này bạn nhớ chắc {n} từ":"今週は {n} 語をしっかり覚えています",
 "Tuần này của bạn":"あなたの今週",
 "Tuần này {pct}%":"今週 {pct}%",
 "TÔ SÁNG:":"ハイライト：",

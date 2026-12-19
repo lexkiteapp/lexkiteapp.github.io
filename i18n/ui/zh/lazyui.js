@@ -835,6 +835,7 @@
 "Trợ lý viết":"写作助手",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"太棒了！这就是 Lexkite 让文字牢牢记住的方式。",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"伟大的！您正确使用了本课程的结构。",
+"Tuần này bạn nhớ chắc {n} từ":"本周你牢牢记住了 {n} 个单词",
 "Tuần này của bạn":"你的本周",
 "Tuần này {pct}%":"本周 {pct}%",
 "TÔ SÁNG:":"高亮：",

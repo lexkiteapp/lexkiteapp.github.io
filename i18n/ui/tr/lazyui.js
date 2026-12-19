@@ -835,6 +835,7 @@
 "Trợ lý viết":"Yazma asistanı",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"Harika! Lexkite bu şekilde sözcüklerin kalıcı olmasını sağlar.",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"Harika! Bu dersin yapısını doğru kullandınız.",
+"Tuần này bạn nhớ chắc {n} từ":"Bu hafta {n} kelimeyi sağlam hatırlıyorsun",
 "Tuần này của bạn":"Bu haftan",
 "Tuần này {pct}%":"Bu hafta %{pct}",
 "TÔ SÁNG:":"VURGULA:",

@@ -835,6 +835,7 @@
 "Trợ lý viết":"글쓰기 도우미",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"좋아요! 이것이 Lexkite가 단어를 굳게 만드는 방법입니다.",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"엄청난! 이번 강의의 구조를 올바르게 사용하셨습니다.",
+"Tuần này bạn nhớ chắc {n} từ":"이번 주 {n}개 단어를 확실히 기억하고 있어요",
 "Tuần này của bạn":"나의 이번 주",
 "Tuần này {pct}%":"이번 주 {pct}%",
 "TÔ SÁNG:":"강조:",

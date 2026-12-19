@@ -835,6 +835,7 @@
 "Trợ lý viết":"Schreibassistent",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"Großartig! So hilft Lexkite Ihnen, sich Wörter einzuprägen.",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"Großartig! Sie haben die Struktur dieser Lektion richtig verwendet.",
+"Tuần này bạn nhớ chắc {n} từ":"Diese Woche sitzen {n} Wörter sicher",
 "Tuần này của bạn":"Ihre Woche",
 "Tuần này {pct}%":"Diese Woche {pct}%",
 "TÔ SÁNG:":"MARKIEREN:",
