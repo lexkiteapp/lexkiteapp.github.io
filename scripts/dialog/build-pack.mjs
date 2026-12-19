@@ -1,9 +1,9 @@
 // Dựng gói web/cpack/dialog/<cấp>.js từ content/muse-text/hoi-thoai/*.json (nguồn duy nhất, Muse 120 hội thoại) – cho "Hội thoại nghe-hiểu + nói" trong luồng ngày (#/dialog/<id>).
-// Mỗi hội thoại cắt còn 6 lượt đầu (4–6 lượt, ROADMAP-17-12 #13). Gói A2 + B1 (cấp lộ trình ngày); B2/C1 thêm vào LEVELS khi cần.
+// Mỗi hội thoại cắt còn 6 lượt đầu (4–6 lượt, ROADMAP-17-12 #13). Đủ 4 cấp A2–C1 (120 hội thoại).
 // Mục: [id, tiêu đề, bối cảnh EN, bối cảnh VI, tên AI, vai AI, [[lời AI, [đáp A, đáp B], best 0|1, [giải thích A, B]] × 6]]
 // Chạy: node scripts/dialog/build-pack.mjs [--check]  (--check: lỗi nếu gói lệch nguồn)
 import fs from 'node:fs';
-export const LEVELS = ['A2', 'B1'], TURNS = 6, DIR = 'content/muse-text/hoi-thoai/';
+export const LEVELS = ['A2', 'B1', 'B2', 'C1'], TURNS = 6, DIR = 'content/muse-text/hoi-thoai/';
 export const load = lv => fs.readdirSync(DIR).filter(f => new RegExp(`^hoithoai-${lv}-\\d+\\.json$`).test(f)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true }))
   .flatMap(f => JSON.parse(fs.readFileSync(DIR + f, 'utf8')).dialogues).sort((a, b) => a.id.localeCompare(b.id));
 export const pack = lv => {

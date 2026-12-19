@@ -2,9 +2,9 @@
  * Dữ liệu: gói web/cpack/dialog/<cấp>.js dựng từ content/muse-text/hoi-thoai (scripts/dialog/build-pack.mjs). Không gọi AI (0 hạn mức /api/ai). Chấm nói: Speak.score (speak/score.js).
  * Phần thuần (scripts/test/dlg-core.mjs): idFor · parse · grade · band. Cờ bật trong luồng ngày: vb.flag.dlg (tracks.js) – màn này luôn mở được bằng đường dẫn. */
 (function (g) {
-  const LV = ['A2', 'B1'], PER = 30, N = 6;
+  const LV = ['A2', 'B1', 'B2', 'C1'], PER = 30, N = 6;
   // đường dẫn viết ĐỦ chữ để build-cpack băm tên + sửa tham chiếu (gói không nêu ở đây = mồ côi → đỏ)
-  const PACK = { A2: 'cpack/dialog/A2.js', B1: 'cpack/dialog/B1.js' };
+  const PACK = { A2: 'cpack/dialog/A2.js', B1: 'cpack/dialog/B1.js', B2: 'cpack/dialog/B2.js', C1: 'cpack/dialog/C1.js' };
 
   /** idFor(cấp, ngày n ≥ 1) → 'RP-A2-004' – xoay vòng 30 hội thoại/cấp; cấp lạ → A2 */
   function idFor(lv, n) { const l = LV.includes(lv) ? lv : 'A2', k = ((((Math.floor(+n) || 1) - 1) % PER) + PER) % PER + 1; return 'RP-' + l + '-' + (k < 10 ? '00' : '0') + k; }
@@ -90,7 +90,7 @@
 
   if (g.App && g.App.routes) g.App.routes.dlg = function (arg) {
     const App = g.App, view = App.view; css();
-    const want = /^RP-(A2|B1)-\d{3}$/.test(arg || '') ? arg : idFor('A2', Math.floor(Date.now() / 864e5)), lv = want.slice(3, 5);
+    const want = /^RP-(A2|B1|B2|C1)-\d{3}$/.test(arg || '') ? arg : idFor('A2', Math.floor(Date.now() / 864e5)), lv = want.slice(3, 5);
     view.innerHTML = `<div class="card"><p>${t('Đang tải…')}</p></div>`;
     loadPack(lv).then(pack => {
       const r = pack && pack.find(x => x[0] === want);

@@ -195,7 +195,7 @@
     i18nl: ['js/i18n/en/verbs.js', 'js/i18n/en/exams.js', 'js/i18n/en/skills.js', ...['lazyui', 'writecheck'].map(n => `js/i18n/en/${n}.js`)], // chuỗi Chia động từ/Sửa ngữ pháp, đề thi, Ngữ pháp/Speaking/Phát âm (ra khỏi en.js 27/10; add-on không cần nên tách khỏi i18nx)
     readingv2: ['js/i18n/en/lazyui.js', 'js/st/v2/reading-list.js', 'js/reading-hub.js'], // 📖 Bài đọc IELTS (Stitch v2), nạp khi vào #/reading
     dlg: ['js/i18n/en/dlg.js', 'js/speak/score.js', 'js/dlg.js'], // 🎧 Hội thoại nghe-hiểu + nói trong luồng ngày (#/dlg/<id>; gói cpack/dialog tải lười trong dialog.js)
-    dlgA2: ['cpack/dialog/A2.js'], dlgB1: ['cpack/dialog/B1.js'], // dữ liệu hội thoại theo cấp: dlg.js tự nạp đúng 1 gói khi mở màn (KHÔNG prefetch – xem App.prefetchAll)
+    dlgA2: ['cpack/dialog/A2.js'], dlgB1: ['cpack/dialog/B1.js'], dlgB2: ['cpack/dialog/B2.js'], dlgC1: ['cpack/dialog/C1.js'], // dữ liệu hội thoại theo cấp: dlg.js tự nạp đúng 1 gói khi mở màn (KHÔNG prefetch – xem App.prefetchAll)
     roleplayv2: ['js/i18n/en/lazyui.js', 'js/st/v2/roleplay-list.js', 'js/st/v2/roleplay-brief.js', 'js/roleplay-hub.js'], // 🎭 Hội thoại đóng vai (Stitch v2: danh sách + brief), nạp khi vào #/roleplay
     listenv2: ['js/i18n/en/lazyui.js', 'js/st/v2/listen-hub.js', 'js/listen-hub.js'], // 🎧 Luyện nghe IELTS (Stitch v2), nạp khi vào #/listening
     rtypev2: ['js/i18n/en/lazyui.js', 'js/st/v2/rtype-hub.js', 'js/rtype-hub.js'], // 🎯 Reading theo dạng câu hỏi (Stitch v2), nạp khi vào #/rtype
