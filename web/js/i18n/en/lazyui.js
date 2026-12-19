@@ -1257,4 +1257,5 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
   'Đọc và nghe theo cấp A1–C1, chạm từ để học': 'Read and listen by level A1–C1, tap words to learn',
   // ← en/roleplay.js
   'Đóng vai họp, phỏng vấn, đàm phán với AI': 'Role-play meetings, interviews and negotiations with AI',
+  'Lượt ôn {n} ngày qua': 'Reviews, last {n} days',
 }); })(typeof self !== 'undefined' ? self : this);

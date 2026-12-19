@@ -7,6 +7,10 @@
   const { state, routes, view, streak } = App;
   const avatarInner = () => App.avatarInner();
 
+  const pastOf = n => Array.from({ length: n }, (_, i) => { const d = new Date(Date.now() - (n - 1 - i) * DAY); return { d, n: state.stats.days[todayKey(d)] || 0 }; });
+  const pastBars = n => { const past = pastOf(n), pmax = Math.max(1, ...past.map(x => x.n)); return `<div class="bars${n > 14 ? ' dense' : ''}" tabindex="0">${past.map(x => `<div title="${todayKey(x.d)}: ${x.n}"><em>${n > 14 ? '' : x.n || ''}</em><i class="${x.n ? '' : 'zero'}" style="height:${x.n ? Math.max(6, x.n / pmax * 100) : 3}px"></i><small>${n > 14 && x.d.getDate() % 5 ? '' : x.d.getDate()}</small></div>`).join('')}</div>`; };
+  function rangeEnabled() { try { const f = localStorage.getItem('lk.pastrange'); if (f === '0' || f === '1') return f === '1'; return ((JSON.parse(localStorage.getItem('lk.cfg') || '{}') || {}).v || {}).pastrange !== '0'; } catch (e) { return true; } }
+  function pickRange(R) { try { const v = +localStorage.getItem('lk.statsRange'); return R.includes(v) ? v : 14; } catch (e) { return 14; } }
   // Khối thống kê cũ của trang chủ → trang Tiến độ
   function drawGolden(el) {
       if (!el) return;
@@ -74,8 +78,8 @@
       }
     }
     // Ôn tập 14 ngày
-    const past = Array.from({ length: 14 }, (_, i) => { const d = new Date(Date.now() - (13 - i) * DAY); return { d, n: state.stats.days[todayKey(d)] || 0 }; });
-    const pmax = Math.max(1, ...past.map(x => x.n));
+    // Lượt ôn 7/14/30 ngày (ROADMAP-17-12 #14): nút chọn khoảng, nhớ lựa chọn; tắt khẩn cfg pastrange=0 / lk.pastrange=0 → cố định 14 ngày như cũ
+    const rangeOn = rangeEnabled(), RANGES = [7, 14, 30], range = rangeOn ? pickRange(RANGES) : 14;
     // Dự báo 14 ngày tới
     const fc = Array.from({ length: 14 }, (_, i) => {
       const s = new Date(); s.setHours(0, 0, 0, 0); s.setDate(s.getDate() + i);
@@ -116,8 +120,9 @@
       </div>
 
       <div class="grid g2" style="margin-top:1rem">
-        <div class="card"><h3>${t('Lượt ôn 14 ngày qua')}</h3>
-          <div class="bars" tabindex="0">${past.map(x => `<div title="${todayKey(x.d)}: ${x.n}"><em>${x.n || ''}</em><i class="${x.n ? '' : 'zero'}" style="height:${x.n ? Math.max(6, x.n / pmax * 100) : 3}px"></i><small>${x.d.getDate()}</small></div>`).join('')}</div></div>
+        <div class="card" id="pastCard"><div class="row between"><h3 id="pastTitle" style="margin:0">${rangeOn ? t('Lượt ôn {n} ngày qua', { n: range }) : t('Lượt ôn 14 ngày qua')}</h3>${rangeOn ? `<span class="row" style="gap:.3rem" role="group">${RANGES.map(n => `<button type="button" class="btn sm${n === range ? ' primary' : ''}" data-range="${n}" aria-pressed="${n === range}">${n}</button>`).join('')}</span>` : ''}</div>
+          <div id="pastBars">${pastBars(range)}</div>
+        </div>
         <div class="card"><h3>${t('Dự báo thẻ đến hạn')}</h3>
           <div class="bars dense" tabindex="0">${fc.map((x, i) => `<div title="${todayKey(x.d)}: ${x.n}"><em>${x.n || ''}</em><i class="${x.n ? '' : 'zero'}" style="height:${x.n ? Math.max(6, x.n / fmax * 100) : 3}px"></i><small>${i === 0 ? t('Nay') : dn[x.d.getDay()]}</small></div>`).join('')}</div></div>
       </div>
@@ -137,6 +142,11 @@
   const statsBase = routes.stats;
   routes.stats = function (...a) {
     statsBase.apply(this, a);
+    view.querySelectorAll('[data-range]').forEach(b => b.onclick = () => { // đổi khoảng 7/14/30 ngày: vẽ lại biểu đồ tại chỗ, nhớ lựa chọn
+      const n = +b.dataset.range; try { localStorage.setItem('lk.statsRange', String(n)); } catch (e) { /* bỏ qua */ }
+      $('#pastBars').innerHTML = pastBars(n); $('#pastTitle').textContent = t('Lượt ôn {n} ngày qua', { n });
+      view.querySelectorAll('[data-range]').forEach(x => { x.classList.toggle('primary', x === b); x.setAttribute('aria-pressed', String(x === b)); });
+    });
     const k = todayKey(), gd = state.game.days[k] || {}, quests = Game.questsFor(k), doneQ = state.game.questsDone[k] || [];
     const ph = view.querySelector('.page-head');
     const html = `<div class="grid g2 stats-top">
