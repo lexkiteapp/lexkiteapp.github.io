@@ -129,6 +129,9 @@
     progressDone(key, pct);
     $('#camRes').innerHTML = `<div class="card"><h3 style="margin-top:0">${t('Kết quả: {a}/{b} câu đúng ({p}%)', { a: right, b: total, p: pct })}</h3><p class="small muted" style="margin:0">${t('Xem lời giải dưới từng câu. Phần viết có nhận xét riêng ngay dưới bài.')}</p></div>`;
     if (window.QT) QT.record('cb', all, p === 'listening' ? null : $('.lq-wrap', body));
+    { const by = {}; Object.entries(all).forEach(([id, r]) => { const k = id.split('-')[0]; (by[k] = by[k] || [0, 0])[1]++; if (r.ok) by[k][0]++; }); // 🗓️ "3 việc tuần này": Part yếu nhất của bài vừa nộp
+      const host = $('#camXP') || $('#camRes').appendChild(Object.assign(document.createElement('div'), { id: 'camXP' }));
+      App.lazy('xplan').then(() => XPlan.show(host, 'cambridge', Object.entries(by).map(([k, [a, n]]) => ({ key: k, label: 'Part ' + (+k + 1), s: a / n, href: '#/cambridge/' + T.id + '?p=' + p })))).catch(() => { /* bỏ qua */ }); }
     App.reward({ quizzes: 1, [p === 'listening' ? 'listens' : 'readings']: 1, xp: Game.xpFor('set', { right, total }) }); // bài Listening/Reading & Writing → đếm vào thống kê nghe/đọc
   }
   // ---------- Tiến độ làm đề: lưu cục bộ trước (game.camProg), đồng bộ đa máy qua sync.js (mergeCamProg: từng ô, bản mới thắng) ----------
