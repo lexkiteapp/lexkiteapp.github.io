@@ -111,4 +111,7 @@
 'Giữ vững vị trí': 'Hold your spot',
 'Top {n} lên': 'Top {n} advance to',
 'Top {n} giữ hạng': 'Top {n} stay in',
+ "Thử thách tuần: {n}/{goal} game khác nhau": "Weekly challenge: {n}/{goal} different games",
+ "Nhóm giải đấu còn vắng – hoàn thành thử thách tuần để có mục tiêu ngay": "Your league group is quiet – finish the weekly challenge for a goal right now",
+ "Chọn game": "Pick a game",
 }); })(typeof self !== 'undefined' ? self : this);
