@@ -2,7 +2,7 @@
 
 > TL;DR: Route mới `#/det`, cờ tắt (`lk.det` / `cfg.v.det`), 6 loại câu thích ứng tự soạn; bước 1 = khung + Read and Select + Listen and Type. ROADMAP-17-12 #8.
 
-Trạng thái: ĐỀ XUẤT (coordinator giao 19/12, theo ROADMAP-17-12 #8). Chủ: exam-bank. Liên quan: `web/js/det.js`, `web/cpack/det/`, `docs/CONTENT-WORLD-PLAN.md` (dòng "Thích ứng").
+Trạng thái: ĐỀ XUẤT; cả 6 loại đã có (PR1–3), cờ vẫn tắt tới khi duyệt ảnh Muse + QC (coordinator giao 19/12, theo ROADMAP-17-12 #8). Chủ: exam-bank. Liên quan: `web/js/det.js`, `web/cpack/det/`, `docs/CONTENT-WORLD-PLAN.md` (dòng "Thích ứng").
 
 ## Vấn đề
 DET đang phổ biến; Duolingo chỉ thi, không có luyện miễn phí kiểu này. Lexkite chưa có route/nội dung DET.
