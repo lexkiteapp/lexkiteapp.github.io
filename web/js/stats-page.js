@@ -120,7 +120,7 @@
       </div>
 
       <div class="grid g2" style="margin-top:1rem">
-        <div class="card" id="pastCard"><div class="row between"><h3 id="pastTitle" style="margin:0">${rangeOn ? t('Lượt ôn {n} ngày qua', { n: range }) : t('Lượt ôn 14 ngày qua')}</h3>${rangeOn ? `<span class="row" style="gap:.3rem" role="group">${RANGES.map(n => `<button type="button" class="btn sm${n === range ? ' primary' : ''}" data-range="${n}" aria-pressed="${n === range}">${n}</button>`).join('')}</span>` : ''}</div>
+        <div class="card" id="pastCard"><div class="row between"><h3 id="pastTitle" style="margin:0">${rangeOn ? t('Lượt ôn {n} ngày qua', { n: range }) : t('Lượt ôn 14 ngày qua')}</h3>${rangeOn ? `<div class="tabs" role="group">${RANGES.map(n => `<button type="button" class="${n === range ? 'on' : ''}" data-range="${n}" aria-pressed="${n === range}">${n}</button>`).join('')}</div>` : ''}</div>
           <div id="pastBars">${pastBars(range)}</div>
         </div>
         <div class="card"><h3>${t('Dự báo thẻ đến hạn')}</h3>
@@ -145,7 +145,7 @@
     view.querySelectorAll('[data-range]').forEach(b => b.onclick = () => { // đổi khoảng 7/14/30 ngày: vẽ lại biểu đồ tại chỗ, nhớ lựa chọn
       const n = +b.dataset.range; try { localStorage.setItem('lk.statsRange', String(n)); } catch (e) { /* bỏ qua */ }
       $('#pastBars').innerHTML = pastBars(n); $('#pastTitle').textContent = t('Lượt ôn {n} ngày qua', { n });
-      view.querySelectorAll('[data-range]').forEach(x => { x.classList.toggle('primary', x === b); x.setAttribute('aria-pressed', String(x === b)); });
+      view.querySelectorAll('[data-range]').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', String(x === b)); });
     });
     const k = todayKey(), gd = state.game.days[k] || {}, quests = Game.questsFor(k), doneQ = state.game.questsDone[k] || [];
     const ph = view.querySelector('.page-head');
