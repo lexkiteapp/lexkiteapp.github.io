@@ -327,8 +327,11 @@
           <div><b>Task 2 · ${t('{n} từ', { n: W.s2.words })} · ~${W.s2.band}</b>${crit(W.s2.crit)}<ul class="small">${W.s2.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul><a class="btn sm ghost" href="#/write/${esc(W.p)}">✍️ ${t('Mở đề trong Phòng viết')}</a></div></div></div>` : ''}
         ${S ? `<div class="card"><h3 style="margin-top:0">🗣️ Speaking → ${M.bands.speaking ? 'Band ' + M.bands.speaking : t('chưa chấm được')}</h3>${crit(S.sc.crit)}<ul class="small">${S.sc.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>
           <details><summary class="small">${t('Nghe lại & bản chữ từng câu')}</summary>${S.answers.map(a => `<div class="q-item"><div class="tiny muted">Part ${a.part} · ${Math.round(a.secs)}s</div><b class="small">${esc(a.q)}</b>${a.audio ? `<audio controls src="${a.audio}" style="display:block;height:34px;margin:.3rem 0;max-width:100%"></audio>` : ''}<div class="small">${esc(a.text || t('(không nhận được lời nói)'))}</div></div>`).join('')}</details></div>` : ''}
+        <div id="mkXP"></div>
         <div id="mkAI"></div>
         <div class="row center" style="margin-top:1rem"><a class="btn primary" href="#/mock">${t('Về trang Thi thử')}</a><a class="btn" href="#/mistakes">📕 ${t('Sổ lỗi sai')}</a><a class="btn" href="#/method">🧪 ${t('Gợi ý lộ trình')}</a></div></div>`;
+      const HREF = { listening: '#/listening', reading: '#/reading', writing: '#/write', speaking: '#/speaking' };
+      App.lazy('xplan').then(() => XPlan.show($('#mkXP'), 'ielts', got.map(k => ({ key: k, label: SKILLS().find(x => x[0] === k)[2], s: M.bands[k] / 9, href: HREF[k] })))).catch(() => { /* bỏ qua */ });
       if (window.AI) {
         const box = $('#mkAI');
         if (W && W.t2) AI.attach(box, () => ({ kind: 'task2', task: ((window.WRITE_PROMPTS || []).find(x => x.id === W.p) || {}).text || '', text: W.t2 }));

@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/id/longaudio.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.id=Object.assign(D.id||{},{_rzeb:"Listening ujian dengan suara asli",_o81d:"Belum ada pelajaran – segera hadir.",_obvd:"Berhenti",_yqes:"Suara asli sedang dimatikan sementara – aplikasi memakai suara komputer.",_6j0m:"Dialog sehari-hari dengan suara asli",_2lkl:"Dengarkan pelajaran ini",_d64c:"Lihat naskah",_fqca:"Sembunyikan naskah"});})(typeof self!=='undefined'?self:this);

@@ -14,6 +14,7 @@ import asr_lib
 from asr_lib import hear
 from av3lib import gate, _wer, encode, pcm16, WER_MAX
 from noise import noise_snr, SNR_MIN
+LONG_MAX = 90   # trần độ dài (giây) của lớp 'long'; các lớp khác giữ 15 s trong av3lib.gate
 COMP = 'acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=1'   # nén nhẹ: đỉnh người thu cao hơn TTS → đạt −16 LUFS mà không kẹp mạnh
 TRIM = 'silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.12,areverse,' + COMP
 def load(f):
@@ -81,6 +82,27 @@ for it in json.load(open(a.plan)):
         except Exception as e: why = f'lỗi {type(e).__name__}: {str(e)[:80]}'
         trial.setdefault(L, []).append(dict(file=it['file'], ok=not why, wer=None if wer is None else round(wer, 3), why=why, text=it['text'], heard=heard)); print('✓' if not why else '✗', it['file'], why or f'{wer:.2f}'); ok += not why
         if not why and it.get('pub'): shutil.copyfile(dst, f"{a.out}/{it['keys'][0]}-s3.mp3"); res[it['keys'][0]] = f'ok|5.00|{wer:.3f}|L'   # xuất bản (tầng L = bản ngữ đa ngôn ngữ; không tính vào cổng TB-lô TTS)
+        continue
+    if it.get('long'):   # lớp 'long' (nghe thi/hội thoại nhiều giọng, 10–90 s; docs/specs/long-audio-ingest.md): CÙNG cổng người (WER ≤ 10 % small→medium, SNR ≥ 25 dB, −16 LUFS ±0,6, clip), chỉ đổi trần độ dài 15 s → 90 s. Ra <id>-s3.mp3, tầng G (nội dung bài cho app: node scripts/muse/long-data.mjs → web/cpack/longaudio/data.js).
+        k = it['keys'][0]; dst = f'{a.out}/{k}-s3.mp3'; n += 1; why = ''; wer = 0.0; heard = ''
+        try:
+            if not os.path.exists(src): raise ValueError('thiếu tệp')
+            raw16 = np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', src, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-']), np.float32); snr = noise_snr(raw16)
+            if snr is not None and snr < SNR_MIN: raise ValueError(f'nhiễu nền SNR {snr:.0f} dB')
+            pcm = load(src)
+            if len(pcm) < 4800: raise ValueError('im lặng sau khi cắt')
+            if len(pcm) > LONG_MAX * 24000: raise ValueError(f'dài {len(pcm) / 24000:.0f}s (trần {LONG_MAX} s)')
+            if not encode(pcm, dst): raise ValueError('độ to không đạt −16 LUFS ±0,6 / đỉnh')
+            if np.abs(pcm16(dst)).max() >= 0.999: raise ValueError('clip')
+            heard = hear(dst); wer = _wer(it['text'], heard)[0]
+            if wer > WER_MAX and _m1 != 'small.en': heard = pad_hear(small(), dst); wer = _wer(it['text'], heard)[0]
+            if wer > WER_MAX: h2 = hear2(dst); w2 = _wer(it['text'], h2)[0]; heard, wer = (h2, w2) if w2 < wer else (heard, wer)
+            if wer > WER_MAX: raise ValueError(f'WER {wer:.2f}: "{heard[:60]}"')
+        except Exception as e: why = f'lỗi {type(e).__name__}: {str(e)[:100]}' if not isinstance(e, ValueError) else str(e)
+        if why:
+            if os.path.exists(dst): os.remove(dst)
+            res[k] = 'fail:' + why; rep['rerecord'].append(dict(file=it['file'], text=it['text'], heard=heard, why=why)); print('✗', it['file'], why)
+        else: res[k] = f'ok|5.00|{wer:.3f}|G'; ok += 1; rep['ok'].append(it['file']); print('✓', it['file'], f'{wer:.3f}')
         continue
     if not os.path.exists(src): print('thiếu', it['file']); continue
     ks = it['keys']; dst = f"{a.out}/{ks[0]}-s3.mp3"; n += 1; why = ''; wer = 0.0; txt = spoken(it['text']); t = normalize(txt)
