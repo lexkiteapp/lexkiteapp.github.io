@@ -187,7 +187,7 @@
     pgames: ['js/i18n/en/rhythm.js', 'cpack/play-app/match-v2.js', 'js/study-games.js', 'js/pron/coach.js', 'cpack/play-app/play-blitz.js', 'cpack/play-app/play-rhythm.js'], // ⚡ Thử thách 60 giây (docs/specs/play-learn.md)
     rmodes: ['js/i18n/en/rmodes.js', 'js/study-modes.js'], // 🔁 Ôn tập đa chế độ (Gõ phản xạ · Nghe chọn nghĩa) + ✍️ thẻ "Câu của bạn" [P2-1.2/P2-1.1-UI]
     swipe: ['js/study-swipe.js'], // ⚡ Ghép thẻ + 🎙️ Phát âm · 👆 vuốt thẻ + 🐦 Kit mini (G2)
-    det: ['js/i18n/en/det.js', 'cpack/det/rs.js', 'cpack/det/lt.js', 'js/det.js'], // 🎧 Luyện Duolingo English Test (#/det, cờ lk.det; docs/specs/det-practice.md)
+    det: ['js/i18n/en/det.js', 'cpack/det/rs.js', 'cpack/det/lt.js', 'cpack/det/wp.js', 'js/speech-session.js', 'js/det.js'], // 🎧 Luyện Duolingo English Test (#/det, cờ lk.det; docs/specs/det-practice.md)
     wfeed: ['js/i18n/en/wfeed.js', 'js/widget-feed.js'], // 📱 widget "Từ mỗi giờ" (chỉ app gốc – native.js nạp)
     firstlesson: ['js/i18n/en/firstlesson.js', 'js/firstlesson.js'], // 🌱 bài đầu 60 giây trước thiết lập (người mới); kill switch vb.noFirstLesson
     lfx: ['js/i18n/en/lfx.js', 'js/choice-kit.js', 'js/lesson-fx.js'],

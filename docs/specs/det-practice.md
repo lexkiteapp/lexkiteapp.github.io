@@ -22,6 +22,9 @@ Không điểm "chính thức", không thương hiệu/đề của Duolingo, kh�
 ## Ràng buộc
 Gói lười `det` (ngoài khung); i18n 15 ngôn ngữ (nhóm `det`); thiết kế dùng token màu/font hiện có; UI mới cần ảnh QC (CI Visual QA); `content/qa/sources.json` có mục `det`.
 
+## Ảnh cần Muse (Write/Speak About the Photo)
+Repo chưa có ảnh CC0 phù hợp → `web/cpack/det/wp.js` có trường `img` để trống (màn hình mô tả cảnh bằng chữ). Cần 8 ảnh thật/ảnh minh họa 4:3, không chữ, WebP ≤40 KB, đặt tên `det-<id>.webp`, mô tả = trường `alt` của từng mục: wp1 cô gái đọc sách trên ghế đá công viên · wp2 người đàn ông nấu ăn mỉm cười trong bếp · wp3 hai em nhỏ xây lâu đài cát bên biển · wp4 chợ phố nhộn nhịp rau quả · wp5 người đạp xe ven sông lúc bình minh, thành phố phía xa · wp6 giáo viên chỉ bảng, học sinh ghi chép · wp7 nhóm tình nguyện trồng cây trên sườn đồi sau mưa · wp8 thợ già sửa đồng hồ gỗ trong xưởng bừa bộn dưới một ngọn đèn.
+
 ## PR
 1. Khung `#/det` + Read and Select + Listen and Type + test + đăng ký QA (PR này).
 2. Read Aloud + Write About the Photo (chấm tự diễn đạt).

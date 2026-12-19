@@ -15,6 +15,10 @@
   const lcs = (a, b) => { const A = words(a), B = words(b); if (!A.length) return 0; const m = Array.from({ length: A.length + 1 }, () => new Array(B.length + 1).fill(0)); for (let i = 1; i <= A.length; i++) for (let j = 1; j <= B.length; j++) m[i][j] = A[i - 1] === B[j - 1] ? m[i - 1][j - 1] + 1 : Math.max(m[i - 1][j], m[i][j - 1]); return m[A.length][B.length] / A.length; };
   /** vòng Read and Select: sel = tập từ được chọn; đúng = chọn từ thật, bỏ từ giả */
   const scoreRS = (items, sel) => { const ok = items.map(x => !!sel.has(x.w) === !!x.real); return { acc: ok.filter(Boolean).length / items.length, ok }; };
+  /** Write About the Photo: chấm theo số từ, số câu, chi tiết (nhóm từ khóa) nhắc tới, độ đa dạng từ → { sc 0..1, hit: [nhóm đã nhắc], miss: [nhóm chưa], n, sents } */
+  const scoreWP = (text, item) => { const w = words(text), n = w.length, sents = (String(text).match(/[.!?]+(\s|$)/g) || []).length || (n ? 1 : 0), set = new Set(w),
+    hit = item.kw.filter(g => g.some(k => set.has(k))), miss = item.kw.filter(g => !g.some(k => set.has(k))), div = n ? set.size / n : 0;
+    return { sc: n ? Math.min(n / 30, 1) * 0.35 + Math.min(sents / 2, 1) * 0.15 + hit.length / item.kw.length * 0.35 + Math.min(div / 0.7, 1) * 0.15 : 0, hit, miss, n, sents }; };
   const on = () => { try { const m = /[?&]det=([01])/.exec(location.hash + location.search); if (m) localStorage.setItem('lk.det', m[1]); const f = localStorage.getItem('lk.det'); if (f === '1' || f === '0') return f === '1'; const c = JSON.parse(localStorage.getItem('lk.cfg') || 'null'), v = c && c.v && c.v.det; return v === true || v === '1' || v === 'true'; } catch (e) { return false; } };
 
   const css = () => { if (document.getElementById('detCss')) return; const s = document.createElement('style'); s.id = 'detCss';
@@ -45,6 +49,45 @@
     };
     show();
   }
+  // ---------- Read Aloud: 4 câu, ghi âm → nhận dạng → so khớp ----------
+  function runRA() {
+    const bank = window.DET_LT || [], used = new Set(); let th = 2.5, i = 0, right = 0;
+    const show = () => {
+      const q = pick(bank, th, 1, used)[0]; used.add(q); let rec = null;
+      view.innerHTML = `<div class="study-wrap">${head('Read Aloud', t('Đọc to câu sau bằng giọng tự nhiên, rõ từng từ.'))}
+        <div class="card"><div class="row between"><span class="chip">${t('Câu {i}/{n}', { i: i + 1, n: 4 })}</span><button class="btn" id="dHear">🔊 ${t('Nghe mẫu')}</button></div>
+        <p style="font-size:1.25rem;margin:1rem 0" lang="en" translate="no">${esc(q.s)}</p><div class="small muted" id="dLive" style="min-height:2.6em" aria-live="polite"></div><div id="dFb" aria-live="polite"></div>
+        <div class="row"><button class="btn primary" id="dRec">🎙️ ${t('Bắt đầu ghi âm')}</button></div></div></div>`;
+      $('#dHear').onclick = () => UI.tts(q.s, 'en-US', 0.95);
+      $('#dRec').onclick = async function () {
+        if (!rec) { this.disabled = true; const s = await UI.speechSession({ lang: 'en-US', slot: 'det', onText: x => { const l = $('#dLive'); if (l) l.textContent = x.slice(-200); }, onError: c => toast(UI.recErrorText(c)) });
+          this.disabled = false; if (!s) { $('#dFb').innerHTML = `<div class="tip small">${t('Không dùng được micro hoặc nhận dạng giọng nói trên máy này.')}</div>`; return; } rec = s; this.textContent = '⏹ ' + t('Dừng và chấm'); return; }
+        const out = await rec.stop(), sc = lcs(q.s, out.text || ''), ok = sc >= 0.7; rec = null; if (ok) right++; th = next(th, sc); i++;
+        $('#dFb').innerHTML = `<div class="feedback ${ok ? 'ok' : 'no'}" style="position:static;margin-top:.6rem">${ok ? '✓ ' : '✗ '}${t('Khớp {p}%', { p: Math.round(sc * 100) })} · <span lang="en" translate="no">${esc(out.text || '…')}</span></div>`;
+        this.textContent = i >= 4 ? t('Xem kết quả') : t('Tiếp tục'); this.onclick = () => { if (i >= 4) return result('ra', th, right, 4, `<p class="small">${t('{r}/{n} câu đúng', { r: right, n: 4 })}</p>`); show(); window.scrollTo({ top: 0 }); };
+      };
+    };
+    show();
+  }
+  // ---------- Write About the Photo: 3 ảnh ----------
+  function runWP() {
+    const bank = window.DET_WP || [], used = new Set(); let th = 2.5, i = 0, sum = 0;
+    const show = () => {
+      const q = pick(bank, th, 1, used)[0]; used.add(q);
+      view.innerHTML = `<div class="study-wrap">${head('Write About the Photo', t('Viết 1–3 câu mô tả bức ảnh: có gì, ai đang làm gì, ở đâu.'))}
+        <div class="card"><div class="row between"><span class="chip">${t('Ảnh {i}/{n}', { i: i + 1, n: 3 })}</span></div>
+        ${q.img ? `<img src="${esc(q.img)}" alt="${esc(q.alt)}" style="max-width:100%;border-radius:12px;margin:.8rem 0">` : `<div class="tip" style="margin:.8rem 0">📷 ${t('Ảnh minh họa sẽ được thêm sau – hãy hình dung cảnh này:')} <b lang="en" translate="no">${esc(q.alt)}</b></div>`}
+        <textarea class="det-in" id="dIn" lang="en" spellcheck="true" placeholder="${esc(t('Viết mô tả của bạn…'))}"></textarea><div id="dFb" aria-live="polite"></div>
+        <div class="row" style="margin-top:.8rem"><button class="btn primary" id="dGo">${t('Kiểm tra')}</button></div></div></div>`;
+      $('#dGo').onclick = () => {
+        const text = $('#dIn').value, r = scoreWP(text, q); if (r.n < 8) { $('#dFb').innerHTML = `<div class="tip small">${t('Bài viết ngắn quá – hãy viết ít nhất {n} từ.', { n: 8 })}</div>`; return; }
+        sum += r.sc; th = next(th, r.sc); i++;
+        $('#dFb').innerHTML = `<div class="feedback ${r.sc >= 0.7 ? 'ok' : 'no'}" style="position:static;margin-top:.6rem">${t('{n} từ · {k}/{m} chi tiết', { n: r.n, k: r.hit.length, m: q.kw.length })}${r.miss.length ? `<br><span class="small">${t('Chi tiết có thể thêm: {w}', { w: esc(r.miss.map(g => g[0]).join(', ')) })}</span>` : ''}</div>`;
+        $('#dIn').readOnly = true; $('#dGo').textContent = i >= 3 ? t('Xem kết quả') : t('Tiếp tục'); $('#dGo').onclick = () => { if (i >= 3) return result('wp', th, Math.round(sum / 3 * 100), 100, `<p class="small">${t('Chấm theo số từ, số câu, chi tiết nhắc tới và độ đa dạng từ – chỉ là gợi ý.')}</p>`); show(); window.scrollTo({ top: 0 }); };
+      };
+    };
+    show();
+  }
   // ---------- Listen and Type: 5 câu, nghe tối đa 3 lần ----------
   function runLT() {
     const bank = window.DET_LT || [], used = new Set(); let th = 2.5, i = 0, right = 0;
@@ -69,10 +112,12 @@
     if (!on()) { view.innerHTML = `<div class="study-wrap"><div class="card empty"><div class="em">🎧</div><h2>${t('Luyện Duolingo English Test')}</h2><p class="muted">${t('Tính năng đang thử nghiệm, chưa mở cho mọi người.')}</p><a class="btn primary" href="#/tests">${t('Về trang Luyện thi')}</a></div></div>`; return; }
     if (arg === 'rs') return runRS();
     if (arg === 'lt') return runLT();
+    if (arg === 'ra') return runRA();
+    if (arg === 'wp') return runWP();
     const d = (state.game || {}).det || {}, card = (k, name, desc) => `<a class="card hover" href="#/det/${k}" style="color:var(--text)"><h3 style="margin:0" lang="en" translate="no">${name}</h3><p class="small muted">${desc}</p>${d[k] ? `<span class="chip ok">${t('Cao nhất: {s}/160', { s: d[k].best })}</span>` : `<span class="chip">${t('Chưa làm')}</span>`}</a>`;
     view.innerHTML = `<div class="page-head"><div><h1>🎧 ${t('Luyện Duolingo English Test')}</h1><p class="muted">${t('Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.')}</p></div></div>
-      <div class="grid auto">${card('rs', 'Read and Select', t('Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.'))}${card('lt', 'Listen and Type', t('Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.'))}</div>
+      <div class="grid auto">${card('rs', 'Read and Select', t('Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.'))}${card('lt', 'Listen and Type', t('Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.'))}${card('ra', 'Read Aloud', t('Đọc to câu và được chấm theo độ khớp – 4 câu, độ khó tự điều chỉnh.'))}${card('wp', 'Write About the Photo', t('Mô tả bức ảnh bằng văn bản – 3 ảnh, chấm theo độ dài, chi tiết và từ vựng.'))}</div>
       <p class="small muted" style="margin-top:1rem">${t('Các loại câu còn lại sẽ được thêm dần.')}</p>`;
   };
-  App.det = { pick, next, estimate, lcs, scoreRS, words };
+  App.det = { pick, next, estimate, lcs, scoreRS, scoreWP, words };
 })();
