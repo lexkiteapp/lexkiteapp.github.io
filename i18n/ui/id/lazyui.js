@@ -1204,5 +1204,6 @@
 "Ủng hộ":"Mendukung",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“Lagi” = Anda tidak dapat mengingatnya → kartu kembali ke langkah pembelajaran (1 menit) dan stabilitasnya menurun. “Sulit” = Anda mengingatnya dengan susah payah → intervalnya hanya bertambah sedikit. Jawab dengan jujur ​​– FSRS menggunakan ini untuk membuat jadwal terbaik untuk Anda.",
 "Tuần này bạn nhớ chắc {n} từ":"Minggu ini kamu mengingat kuat {n} kata",
+"Tuần này bạn đã nói {n} lượt":"Minggu ini kamu berbicara {n} kali",
 });
 })(typeof self !== 'undefined' ? self : this);

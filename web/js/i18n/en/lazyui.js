@@ -1258,4 +1258,5 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
   // ← en/roleplay.js
   'Đóng vai họp, phỏng vấn, đàm phán với AI': 'Role-play meetings, interviews and negotiations with AI',
   'Tuần này bạn nhớ chắc {n} từ': 'You firmly remember {n} words this week',
+  'Tuần này bạn đã nói {n} lượt': 'You spoke {n} times this week',
 }); })(typeof self !== 'undefined' ? self : this);

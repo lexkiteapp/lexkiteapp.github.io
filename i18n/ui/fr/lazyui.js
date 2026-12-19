@@ -1204,5 +1204,6 @@
 "Ủng hộ":"Pour",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"« Encore » = impossible de le rappeler → la carte repasse à l'étape d'apprentissage (1 min) et sa stabilité chute. « Difficile » = vous l'avez rappelé avec effort → l'intervalle ne s'allonge qu'un peu. Répondez honnêtement : le FSRS utilise cela pour établir le meilleur horaire pour vous.",
 "Tuần này bạn nhớ chắc {n} từ":"Cette semaine, vous retenez solidement {n} mots",
+"Tuần này bạn đã nói {n} lượt":"Cette semaine, vous avez pris la parole {n} fois",
 });
 })(typeof self !== 'undefined' ? self : this);

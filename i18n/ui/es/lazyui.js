@@ -1204,5 +1204,6 @@
 "Ủng hộ":"A favor",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“Otra vez” = no pudiste recordarla → la tarjeta vuelve al paso de aprendizaje (1 min) y su estabilidad cae. “Difícil” = lo recordaste con esfuerzo → el intervalo crece sólo un poco. Responde honestamente: FSRS utiliza esto para crear el mejor cronograma para ti.",
 "Tuần này bạn nhớ chắc {n} từ":"Esta semana recuerdas con firmeza {n} palabras",
+"Tuần này bạn đã nói {n} lượt":"Esta semana has hablado {n} veces",
 });
 })(typeof self !== 'undefined' ? self : this);
