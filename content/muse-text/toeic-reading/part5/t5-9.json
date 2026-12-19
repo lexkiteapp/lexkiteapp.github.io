@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-241",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "The hospital board praised the ------- of the new triage protocol during the winter surge.",
+   "options": [
+    "effectiveness",
+    "effective",
+    "effectively",
+    "effectuate"
+   ],
+   "answer": 0,
+   "cue": "praised the",
+   "explain": {
+    "correct": "Sau mạo từ “the” cần danh từ, nên “effectiveness” (hiệu quả) là đáp án đúng.",
+    "distractors": [
+     "“effective” là tính từ, không đứng sau “the” trong cấu trúc này.",
+     "“effectively” là trạng từ, không thể làm tân ngữ sau “the”.",
+     "“effectuate” là động từ, sai từ loại sau mạo từ “the”."
+    ]
+   }
+  },
+  {
+   "id": "T5-242",
+   "level": "C1",
+   "skill": "verb-form",
+   "q": "The dean insisted that every syllabus ------- a clear statement of learning outcomes.",
+   "options": [
+    "includes",
+    "include",
+    "included",
+    "including"
+   ],
+   "answer": 1,
+   "cue": "insisted that",
+   "explain": {
+    "correct": "Sau “insisted that” dùng giả định, động từ nguyên mẫu “include” không chia theo chủ ngữ.",
+    "distractors": [
+     "“includes” chia ngôi thứ ba, trái cấu trúc giả định sau “insisted that”.",
+     "“included” là quá khứ, không hợp yêu cầu giả định trong câu.",
+     "“including” là dạng V-ing, không làm động từ chính ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-243",
+   "level": "C1",
+   "skill": "preposition",
+   "q": "The specialist attributed the patient's rapid recovery ------- early intervention and consistent rehabilitation.",
+   "options": [
+    "for",
+    "with",
+    "to",
+    "on"
+   ],
+   "answer": 2,
+   "cue": "attributed the patient's rapid recovery",
+   "explain": {
+    "correct": "Cụm cố định “attribute something to something” nghĩa là quy nguyên nhân cho điều gì.",
+    "distractors": [
+     "“attribute for” không phải cụm giới từ chuẩn trong tiếng Anh.",
+     "“attribute with” sai giới từ đi kèm động từ “attribute”.",
+     "“attribute on” không diễn đạt quan hệ nguyên nhân cần thiết."
+    ]
+   }
+  },
+  {
+   "id": "T5-244",
+   "level": "C1",
+   "skill": "conjunction",
+   "q": "The training program is designed not only to improve diagnostic accuracy ------- to strengthen communication with anxious families.",
+   "options": [
+    "or else",
+    "rather than",
+    "as well",
+    "but also"
+   ],
+   "answer": 3,
+   "cue": "not only to improve",
+   "explain": {
+    "correct": "Cấu trúc tương liên “not only … but also …” nối hai mục đích song song.",
+    "distractors": [
+     "“or else” diễn đạt hậu quả, không nối cặp “not only”.",
+     "“rather than” tạo đối lập loại trừ, trái ý bổ sung của câu.",
+     "“as well” không đứng trước “to strengthen” trong cấu trúc này."
+    ]
+   }
+  },
+  {
+   "id": "T5-245",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "Emma was the only applicant ------- portfolio included both clinical research and community teaching.",
+   "options": [
+    "whose",
+    "who",
+    "whom",
+    "which"
+   ],
+   "answer": 0,
+   "cue": "the only applicant",
+   "explain": {
+    "correct": "Trước danh từ “portfolio” cần tính từ sở hữu quan hệ “whose” để chỉ của ứng viên.",
+    "distractors": [
+     "“who” là chủ ngữ quan hệ, không đứng trước danh từ sở hữu.",
+     "“whom” là tân ngữ quan hệ, không bổ nghĩa cho “portfolio”.",
+     "“which” không chỉ sở hữu của người trong ngữ cảnh này."
+    ]
+   }
+  },
+  {
+   "id": "T5-246",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "The university adopted a ------- admissions policy that weighs grades, essays, interviews, and recommendations together.",
+   "options": [
+    "fragmentary",
+    "holistic",
+    "compulsory",
+    "provisional"
+   ],
+   "answer": 1,
+   "cue": "weighs grades, essays, interviews, and recommendations together",
+   "explain": {
+    "correct": "“holistic” nghĩa là toàn diện, khớp việc xét nhiều yếu tố cùng lúc.",
+    "distractors": [
+     "“fragmentary” nghĩa là rời rạc, trái với việc xét tổng thể.",
+     "“compulsory” nghĩa là bắt buộc, không mô tả cách xét hồ sơ.",
+     "“provisional” nghĩa là tạm thời, không liên quan các yếu tố được cân nhắc."
+    ]
+   }
+  },
+  {
+   "id": "T5-247",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "Before signing, tenants should ------- attention to clauses governing repairs and early termination.",
+   "options": [
+    "make",
+    "do",
+    "pay",
+    "take"
+   ],
+   "answer": 2,
+   "cue": "attention to clauses",
+   "explain": {
+    "correct": "Cụm cố định “pay attention to” nghĩa là chú ý tới điều gì.",
+    "distractors": [
+     "“make attention” không phải cụm động từ chuẩn với “attention”.",
+     "“do attention” sai kết hợp từ cố định trong tiếng Anh.",
+     "“take attention to” không phải cụm đúng; phải dùng “pay”."
+    ]
+   }
+  },
+  {
+   "id": "T5-248",
+   "level": "C1",
+   "skill": "comparison",
+   "q": "The renovated ward is ------- than the original unit because it admits far more daylight.",
+   "options": [
+    "bright",
+    "brightest",
+    "brightly",
+    "brighter"
+   ],
+   "answer": 3,
+   "cue": "than the original unit",
+   "explain": {
+    "correct": "Trước “than” cần dạng so sánh hơn “brighter” để so hai khu điều trị.",
+    "distractors": [
+     "“bright” là dạng gốc, không đi với “than” khi so sánh.",
+     "“brightest” là so sánh nhất, không dùng với “than” ở đây.",
+     "“brightly” là trạng từ, không bổ nghĩa cho chủ ngữ “ward”."
+    ]
+   }
+  },
+  {
+   "id": "T5-249",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The clinic opened a satellite office in the district ------- demand for pediatric care was highest.",
+   "options": [
+    "where",
+    "which",
+    "when",
+    "whose"
+   ],
+   "answer": 0,
+   "cue": "in the district",
+   "explain": {
+    "correct": "“where” là trạng từ quan hệ chỉ nơi chốn, thay cho “in the district”.",
+    "distractors": [
+     "“which” cần làm chủ ngữ hoặc tân ngữ, không chỉ nơi chốn như vậy.",
+     "“when” chỉ thời gian, không hợp với “district” chỉ địa điểm.",
+     "“whose” chỉ sở hữu và cần danh từ theo sau, không hợp cấu trúc."
+    ]
+   }
+  },
+  {
+   "id": "T5-250",
+   "level": "C1",
+   "skill": "quantifier",
+   "q": "------- of the scholarship funding remains unallocated, so the committee will reopen applications.",
+   "options": [
+    "Many",
+    "Much",
+    "Few",
+    "Several"
+   ],
+   "answer": 1,
+   "cue": "of the scholarship funding",
+   "explain": {
+    "correct": "“funding” là danh từ không đếm được nên dùng “Much of” để chỉ phần lớn.",
+    "distractors": [
+     "“Many” dùng với danh từ đếm được số nhiều, không hợp “funding”.",
+     "“Few” dùng với danh từ đếm được, không đi với “funding”.",
+     "“Several” cần danh từ đếm được số nhiều, sai với “funding”."
+    ]
+   }
+  },
+  {
+   "id": "T5-251",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "Regular feedback contributes to the ------- of students' academic writing over time.",
+   "options": [
+    "improve",
+    "improves",
+    "improvement",
+    "improved"
+   ],
+   "answer": 2,
+   "cue": "contributes to the",
+   "explain": {
+    "correct": "Sau “the” và trước “of” cần danh từ “improvement” (sự cải thiện).",
+    "distractors": [
+     "“improve” là động từ nguyên mẫu, sai vị trí sau “the”.",
+     "“improves” là động từ chia ngôi thứ ba, không phải danh từ.",
+     "“improved” là phân từ hoặc tính từ, không đứng trước “of” như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-252",
+   "level": "C1",
+   "skill": "verb-form",
+   "q": "Had the landlord disclosed the plumbing defects earlier, the tenants ------- a lower rent.",
+   "options": [
+    "will negotiate",
+    "negotiate",
+    "negotiated",
+    "would have negotiated"
+   ],
+   "answer": 3,
+   "cue": "Had the landlord disclosed",
+   "explain": {
+    "correct": "Câu điều kiện loại ba đảo ngữ “Had …” đi với “would have negotiated”.",
+    "distractors": [
+     "“will negotiate” là tương lai đơn, không hợp điều kiện quá khứ trái thực tế.",
+     "“negotiate” là hiện tại đơn, sai thì trong điều kiện loại ba.",
+     "“negotiated” là quá khứ đơn, thiếu “would have” cho kết quả giả định."
+    ]
+   }
+  },
+  {
+   "id": "T5-253",
+   "level": "C1",
+   "skill": "preposition",
+   "q": "The new curriculum places greater emphasis ------- critical thinking than on memorization.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "for"
+   ],
+   "answer": 0,
+   "cue": "places greater emphasis",
+   "explain": {
+    "correct": "Cụm “place emphasis on” nghĩa là nhấn mạnh điều gì, giới từ đúng là “on”.",
+    "distractors": [
+     "“emphasis in” không phải cụm giới từ chuẩn ở đây.",
+     "“emphasis at” sai giới từ đi kèm danh từ “emphasis”.",
+     "“emphasis for” không diễn đạt đối tượng được nhấn mạnh."
+    ]
+   }
+  },
+  {
+   "id": "T5-254",
+   "level": "C1",
+   "skill": "conjunction",
+   "q": "The clinic expanded its evening hours ------- patients who work during the day could still receive care.",
+   "options": [
+    "despite",
+    "so that",
+    "unless",
+    "whereas"
+   ],
+   "answer": 1,
+   "cue": "could still receive care",
+   "explain": {
+    "correct": "“so that” giới thiệu mệnh đề mục đích: mở thêm giờ để bệnh nhân được chăm sóc.",
+    "distractors": [
+     "“despite” là giới từ nhượng bộ, không nối mệnh đề mục đích này.",
+     "“unless” nghĩa là trừ khi, làm sai quan hệ mục đích của câu.",
+     "“whereas” tạo tương phản, không diễn đạt mục đích mở thêm giờ."
+    ]
+   }
+  },
+  {
+   "id": "T5-255",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "Neither the surgeon nor the anesthesiologist could recall ------- of them had signed the consent form.",
+   "options": [
+    "who",
+    "what",
+    "which",
+    "whom"
+   ],
+   "answer": 2,
+   "cue": "of them",
+   "explain": {
+    "correct": "Cấu trúc “which of them” hỏi người nào trong hai người đã ký.",
+    "distractors": [
+     "“who of them” không phải cấu trúc chuẩn khi chọn trong nhóm.",
+     "“what of them” sai vì đang hỏi về người, không phải vật.",
+     "“whom of them” sai cách vì vị trí này cần chủ ngữ của “had signed”."
+    ]
+   }
+  },
+  {
+   "id": "T5-256",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "The professor's comments were ------- rather than critical, offering specific ways to strengthen the argument.",
+   "options": [
+    "destructive",
+    "irrelevant",
+    "tentative",
+    "constructive"
+   ],
+   "answer": 3,
+   "cue": "rather than critical",
+   "explain": {
+    "correct": "“constructive” nghĩa là mang tính xây dựng, đối lập với “critical” và khớp gợi ý cải thiện.",
+    "distractors": [
+     "“destructive” nghĩa là phá hoại, gần với phê phán chứ không đối lập.",
+     "“irrelevant” nghĩa là không liên quan, trái việc gợi ý cách củng cố lập luận.",
+     "“tentative” nghĩa là thăm dò, không mô tả nhận xét mang tính xây dựng."
+    ]
+   }
+  },
+  {
+   "id": "T5-257",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "The developer must ------- with local zoning regulations before construction can begin.",
+   "options": [
+    "comply",
+    "follow",
+    "obey",
+    "respect"
+   ],
+   "answer": 0,
+   "cue": "with local zoning regulations",
+   "explain": {
+    "correct": "Cụm “comply with regulations” nghĩa là tuân thủ quy định, đúng giới từ “with”.",
+    "distractors": [
+     "“follow with” sai vì “follow” đi trực tiếp với tân ngữ, không cần “with”.",
+     "“obey with” sai vì “obey” là ngoại động từ không dùng “with”.",
+     "“respect with” không phải cụm chuẩn; “respect” đi trực tiếp với tân ngữ."
+    ]
+   }
+  },
+  {
+   "id": "T5-258",
+   "level": "C1",
+   "skill": "comparison",
+   "q": "Of the two rehabilitation programs, the home-based option proved ------- for patients with limited mobility.",
+   "options": [
+    "far most effective",
+    "far more effective",
+    "far effective",
+    "far effectively"
+   ],
+   "answer": 1,
+   "cue": "Of the two rehabilitation programs",
+   "explain": {
+    "correct": "So sánh hai chương trình cần “far more effective” để nhấn mạnh mức hiệu quả hơn.",
+    "distractors": [
+     "“far most effective” sai vì so sánh nhất không dùng khi đối chiếu hai chương trình.",
+     "“far effective” thiếu “more” nên không tạo cấu trúc so sánh hơn.",
+     "“far effectively” là trạng từ, không bổ nghĩa đúng sau “proved”."
+    ]
+   }
+  },
+  {
+   "id": "T5-259",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "This is the lecture hall in ------- the orientation for new nursing students will be held.",
+   "options": [
+    "where",
+    "that",
+    "which",
+    "whom"
+   ],
+   "answer": 2,
+   "cue": "the lecture hall in",
+   "explain": {
+    "correct": "Sau giới từ “in” chỉ vật hoặc nơi chốn, đại từ quan hệ đúng là “which”.",
+    "distractors": [
+     "“in where” sai vì “where” đã bao hàm giới từ chỉ nơi chốn.",
+     "“in that” không dùng làm đại từ quan hệ chỉ địa điểm ở đây.",
+     "“whom” chỉ người, không hợp với “lecture hall” chỉ nơi chốn."
+    ]
+   }
+  },
+  {
+   "id": "T5-260",
+   "level": "C1",
+   "skill": "quantifier",
+   "q": "The school has ------- places left in the advanced seminar, so applicants are placed on a waiting list.",
+   "options": [
+    "little",
+    "much",
+    "every",
+    "few"
+   ],
+   "answer": 3,
+   "cue": "places left",
+   "explain": {
+    "correct": "“places” đếm được và ngữ cảnh danh sách chờ cho thấy còn ít chỗ: “few”.",
+    "distractors": [
+     "“little” dùng với danh từ không đếm được, không hợp “places”.",
+     "“much” dùng với danh từ không đếm được, sai với “places”.",
+     "“every” cần danh từ số ít, không đi với “places” số nhiều."
+    ]
+   }
+  },
+  {
+   "id": "T5-261",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "The committee questioned the ------- of closing the rural clinic despite rising patient demand.",
+   "options": [
+    "wisdom",
+    "wise",
+    "wisely",
+    "wisest"
+   ],
+   "answer": 0,
+   "cue": "questioned the",
+   "explain": {
+    "correct": "Sau “the” và trước “of” cần danh từ “wisdom” (sự khôn ngoan, tính hợp lý).",
+    "distractors": [
+     "“wise” là tính từ, không làm tân ngữ sau “the” ở đây.",
+     "“wisely” là trạng từ, sai từ loại trong cụm danh từ này.",
+     "“wisest” là tính từ so sánh nhất, không đứng trước “of” như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-262",
+   "level": "C1",
+   "skill": "verb-form",
+   "q": "Rarely ------- a university revise its admissions criteria so drastically in a single year.",
+   "options": [
+    "do",
+    "does",
+    "has",
+    "is"
+   ],
+   "answer": 1,
+   "cue": "Rarely",
+   "explain": {
+    "correct": "Sau “Rarely” đảo ngữ với chủ ngữ số ít “a university” và động từ gốc “revise”: “does”.",
+    "distractors": [
+     "“do” dùng cho chủ ngữ số nhiều, không hợp “a university”.",
+     "“has” cần phân từ quá khứ “revised”, không đi với “revise”.",
+     "“is” cần dạng V-ing hoặc phân từ, không hợp động từ gốc “revise”."
+    ]
+   }
+  },
+  {
+   "id": "T5-263",
+   "level": "C1",
+   "skill": "preposition",
+   "q": "Emma graduated ------- honors after completing an intensive research program in public health.",
+   "options": [
+    "by",
+    "in",
+    "with",
+    "at"
+   ],
+   "answer": 2,
+   "cue": "graduated",
+   "explain": {
+    "correct": "Cụm cố định “graduate with honors” nghĩa là tốt nghiệp loại giỏi, có danh dự.",
+    "distractors": [
+     "“graduated by honors” không phải cụm chuẩn chỉ danh hiệu tốt nghiệp.",
+     "“graduated in honors” sai giới từ trong cụm cố định này.",
+     "“graduated at honors” không diễn đạt việc nhận danh dự khi tốt nghiệp."
+    ]
+   }
+  },
+  {
+   "id": "T5-264",
+   "level": "C1",
+   "skill": "conjunction",
+   "q": "------- the apartment is centrally located, its monthly rent remains surprisingly affordable.",
+   "options": [
+    "Because",
+    "Unless",
+    "So that",
+    "Although"
+   ],
+   "answer": 3,
+   "cue": "remains surprisingly affordable",
+   "explain": {
+    "correct": "“Although” tạo nhượng bộ: vị trí trung tâm nhưng giá thuê vẫn phải chăng.",
+    "distractors": [
+     "“Because” chỉ nguyên nhân, làm quan hệ logic thành ngược ý.",
+     "“Unless” nghĩa là trừ khi, không nối hai ý tương phản này.",
+     "“So that” chỉ mục đích, không hợp vị trí đầu câu nhượng bộ."
+    ]
+   }
+  },
+  {
+   "id": "T5-265",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "The dean asked Carlos and ------- to present the findings at the faculty meeting.",
+   "options": [
+    "me",
+    "I",
+    "myself",
+    "mine"
+   ],
+   "answer": 0,
+   "cue": "asked Carlos and",
+   "explain": {
+    "correct": "Sau động từ “asked”, tân ngữ phối hợp “Carlos and me” cần đại từ tân ngữ “me”.",
+    "distractors": [
+     "“I” là đại từ chủ ngữ, không làm tân ngữ sau “asked”.",
+     "“myself” là đại từ phản thân, không dùng khi chủ ngữ là “the dean”.",
+     "“mine” là đại từ sở hữu, không chỉ người được yêu cầu trình bày."
+    ]
+   }
+  },
+  {
+   "id": "T5-266",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "The therapy proved ------- for patients, easing pain that conventional treatment had failed to relieve.",
+   "options": [
+    "detrimental",
+    "beneficial",
+    "obsolete",
+    "compulsory"
+   ],
+   "answer": 1,
+   "cue": "easing pain",
+   "explain": {
+    "correct": "“beneficial” nghĩa là có lợi, khớp việc liệu pháp làm giảm đau cho bệnh nhân.",
+    "distractors": [
+     "“detrimental” nghĩa là có hại, trái với việc giảm đau được nêu.",
+     "“obsolete” nghĩa là lỗi thời, không mô tả hiệu quả giảm đau.",
+     "“compulsory” nghĩa là bắt buộc, không liên quan lợi ích điều trị."
+    ]
+   }
+  },
+  {
+   "id": "T5-267",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "The housing committee will take ------- account rising rents when setting student allowances.",
+   "options": [
+    "in",
+    "under",
+    "into",
+    "for"
+   ],
+   "answer": 2,
+   "cue": "take",
+   "explain": {
+    "correct": "Cụm cố định “take into account” nghĩa là tính đến, cân nhắc điều gì.",
+    "distractors": [
+     "“take in account” không phải cụm cố định chuẩn trong tiếng Anh.",
+     "“take under account” sai giới từ trong cụm “take into account”.",
+     "“take for account” không diễn đạt nghĩa cân nhắc khi quyết định."
+    ]
+   }
+  },
+  {
+   "id": "T5-268",
+   "level": "C1",
+   "skill": "comparison",
+   "q": "The more transparent the grading criteria are, ------- students trust the assessment process.",
+   "options": [
+    "more",
+    "the most",
+    "most",
+    "the more"
+   ],
+   "answer": 3,
+   "cue": "The more transparent",
+   "explain": {
+    "correct": "Cấu trúc “the more …, the more …” diễn đạt hai mức độ tăng song song.",
+    "distractors": [
+     "Thiếu “the” trước “more” nên phá vỡ cấu trúc so sánh tương liên.",
+     "“the most” là so sánh nhất, không dùng trong cặp “the more”.",
+     "“most” thiếu mạo từ và sai dạng so sánh tương liên cần thiết."
+    ]
+   }
+  },
+  {
+   "id": "T5-269",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The clinic employs interpreters, many of ------- speak three or more languages fluently.",
+   "options": [
+    "whom",
+    "who",
+    "which",
+    "whose"
+   ],
+   "answer": 0,
+   "cue": "many of",
+   "explain": {
+    "correct": "Sau giới từ “of” chỉ người dùng “whom” trong cấu trúc “many of whom”.",
+    "distractors": [
+     "“many of who” sai vì sau giới từ cần dạng tân ngữ “whom”.",
+     "“which” chỉ vật, không hợp với “interpreters” chỉ người.",
+     "“whose” chỉ sở hữu và cần danh từ theo sau, không hợp cấu trúc."
+    ]
+   }
+  },
+  {
+   "id": "T5-270",
+   "level": "C1",
+   "skill": "quantifier",
+   "q": "------- student in the program must complete a supervised clinical placement before graduating.",
+   "options": [
+    "All",
+    "Every",
+    "Much",
+    "Several"
+   ],
+   "answer": 1,
+   "cue": "student in the program",
+   "explain": {
+    "correct": "“Every” đi với danh từ số ít “student” để chỉ mọi sinh viên trong chương trình.",
+    "distractors": [
+     "“All” cần danh từ số nhiều hoặc không đếm được, không hợp “student”.",
+     "“Much” dùng với danh từ không đếm được, sai với “student”.",
+     "“Several” cần danh từ số nhiều, không đi với “student” số ít."
+    ]
+   }
+  }
+ ]
+}

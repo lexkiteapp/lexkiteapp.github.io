@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-061",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "The hotel manager gave us a ------- welcome when we arrived late.",
+   "options": [
+    "warm",
+    "warmly",
+    "warmth",
+    "warmed"
+   ],
+   "answer": 0,
+   "cue": "welcome when we arrived",
+   "explain": {
+    "correct": "Trước danh từ “welcome” cần tính từ “warm” nghĩa là nồng nhiệt, thân thiện.",
+    "distractors": [
+     "“warmly” là trạng từ, không đứng trước danh từ “welcome” để bổ nghĩa.",
+     "“warmth” là danh từ, không bổ nghĩa trực tiếp cho danh từ “welcome” ở đây.",
+     "“warmed” là động từ quá khứ, không phù hợp vị trí trước danh từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-062",
+   "level": "B1",
+   "skill": "verb-form",
+   "q": "Guests must ------- their room keys at the front desk before leaving.",
+   "options": [
+    "returns",
+    "return",
+    "returned",
+    "returning"
+   ],
+   "answer": 1,
+   "cue": "Guests must",
+   "explain": {
+    "correct": "Sau động từ khuyết thiếu “must” phải dùng động từ nguyên mẫu “return” nghĩa là trả lại.",
+    "distractors": [
+     "“returns” chia ngôi thứ ba số ít, không dùng sau “must”.",
+     "“returned” là dạng quá khứ, không dùng sau động từ khuyết thiếu “must”.",
+     "“returning” là dạng V-ing, không đứng ngay sau “must” trong câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-063",
+   "level": "B1",
+   "skill": "preposition",
+   "q": "Our flight to Chicago leaves ------- Gate 12 at noon today.",
+   "options": [
+    "between",
+    "under",
+    "from",
+    "beside"
+   ],
+   "answer": 2,
+   "cue": "Gate 12 at noon",
+   "explain": {
+    "correct": "Máy bay khởi hành từ cổng lên máy bay nên dùng “leaves from Gate 12”.",
+    "distractors": [
+     "“between” cần hai mốc ở hai phía, không hợp với một cổng duy nhất.",
+     "“under Gate 12” nghĩa là ở dưới cổng, vô lý với chuyến bay khởi hành.",
+     "“beside Gate 12” chỉ vị trí bên cạnh, không diễn tả điểm khởi hành."
+    ]
+   }
+  },
+  {
+   "id": "T5-064",
+   "level": "B1",
+   "skill": "conjunction",
+   "q": "We took a taxi ------- the last bus had already left.",
+   "options": [
+    "unless",
+    "while",
+    "so that",
+    "because"
+   ],
+   "answer": 3,
+   "cue": "the last bus had already left",
+   "explain": {
+    "correct": "Chuyến xe buýt cuối đã đi là lý do đi taxi nên dùng liên từ “because”.",
+    "distractors": [
+     "“unless” nghĩa là trừ khi, làm quan hệ điều kiện trái với ý câu.",
+     "“while” chỉ thời gian đồng thời, không giải thích lý do đi taxi.",
+     "“so that” chỉ mục đích, nhưng việc xe buýt đã đi không phải mục đích."
+    ]
+   }
+  },
+  {
+   "id": "T5-065",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "Emma lost her boarding pass, so the agent printed another one for -------.",
+   "options": [
+    "her",
+    "she",
+    "hers",
+    "herself"
+   ],
+   "answer": 0,
+   "cue": "printed another one for",
+   "explain": {
+    "correct": "Sau giới từ “for” cần tân ngữ “her” chỉ Emma, người nhận thẻ lên máy bay mới.",
+    "distractors": [
+     "“she” là đại từ chủ ngữ, không đứng sau giới từ “for”.",
+     "“hers” là đại từ sở hữu đứng độc lập, không dùng làm tân ngữ sau “for”.",
+     "“herself” là đại từ phản thân, chỉ dùng khi chủ thể và đối tượng là một."
+    ]
+   }
+  },
+  {
+   "id": "T5-066",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "The travel agent booked our flights and hotels for the ------- to Denver.",
+   "options": [
+    "delay",
+    "trip",
+    "luggage",
+    "ticket"
+   ],
+   "answer": 1,
+   "cue": "flights and hotels for the",
+   "explain": {
+    "correct": "Đặt chuyến bay và khách sạn cho một chuyến đi nên danh từ đúng là “trip”.",
+    "distractors": [
+     "“delay” là sự chậm trễ, không phải thứ được đặt vé và khách sạn cho.",
+     "“luggage” là hành lý, không đi với “to Denver” theo nghĩa chuyến đi.",
+     "“ticket” là vé, nhưng đã đặt cả chuyến bay và khách sạn cho chuyến đi."
+    ]
+   }
+  },
+  {
+   "id": "T5-067",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "Please ------- a reservation before you arrive at the hotel on Friday.",
+   "options": [
+    "do",
+    "build",
+    "make",
+    "write"
+   ],
+   "answer": 2,
+   "cue": "a reservation before you arrive",
+   "explain": {
+    "correct": "Cụm cố định “make a reservation” nghĩa là đặt chỗ trước tại khách sạn.",
+    "distractors": [
+     "“do a reservation” không phải cụm cố định đúng trong tiếng Anh.",
+     "“build a reservation” sai kết hợp từ, “build” dùng cho việc xây dựng.",
+     "“write a reservation” sai kết hợp từ, không diễn tả hành động đặt chỗ."
+    ]
+   }
+  },
+  {
+   "id": "T5-068",
+   "level": "B1",
+   "skill": "comparison",
+   "q": "This hotel room is ------- than the one we stayed in last year.",
+   "options": [
+    "large",
+    "largest",
+    "more large",
+    "larger"
+   ],
+   "answer": 3,
+   "cue": "than the one we stayed in",
+   "explain": {
+    "correct": "Có “than” để so sánh hai phòng nên dùng tính từ so sánh hơn “larger”.",
+    "distractors": [
+     "“large” là dạng nguyên cấp, không dùng với “than” trong so sánh hơn.",
+     "“largest” là so sánh nhất, cần ngữ cảnh nhất trong một nhóm, không có “than”.",
+     "“more large” sai cấu trúc vì tính từ ngắn dùng đuôi “-er” thành “larger”."
+    ]
+   }
+  },
+  {
+   "id": "T5-069",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The driver ------- picked us up at the airport was very friendly.",
+   "options": [
+    "who",
+    "which",
+    "where",
+    "whose"
+   ],
+   "answer": 0,
+   "cue": "The driver",
+   "explain": {
+    "correct": "“driver” chỉ người và làm chủ ngữ của “picked” nên dùng đại từ quan hệ “who”.",
+    "distractors": [
+     "“which” dùng cho vật, không dùng cho người lái xe trong câu này.",
+     "“where” chỉ nơi chốn, không làm chủ ngữ của động từ “picked”.",
+     "“whose” chỉ sở hữu và cần danh từ theo sau, không hợp cấu trúc này."
+    ]
+   }
+  },
+  {
+   "id": "T5-070",
+   "level": "B1",
+   "skill": "quantifier",
+   "q": "There are only a ------- seats left on the evening train to Boston.",
+   "options": [
+    "little",
+    "few",
+    "much",
+    "any"
+   ],
+   "answer": 1,
+   "cue": "seats left on the evening train",
+   "explain": {
+    "correct": "“seats” là danh từ đếm được số nhiều nên dùng “a few” nghĩa là một vài.",
+    "distractors": [
+     "“a little” dùng với danh từ không đếm được, không dùng với “seats”.",
+     "“a much” sai cấu trúc và “much” không đi với danh từ đếm được số nhiều.",
+     "“a any” sai cấu trúc, “any” không đứng sau mạo từ “a” như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-071",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "The tour guide spoke ------- so everyone at the back could hear.",
+   "options": [
+    "clear",
+    "clarity",
+    "clearly",
+    "clearness"
+   ],
+   "answer": 2,
+   "cue": "The tour guide spoke",
+   "explain": {
+    "correct": "Bổ nghĩa cho động từ “spoke” cần trạng từ “clearly” nghĩa là rõ ràng.",
+    "distractors": [
+     "“clear” là tính từ, không bổ nghĩa trực tiếp cho động từ “spoke”.",
+     "“clarity” là danh từ chỉ sự rõ ràng, không bổ nghĩa cho động từ.",
+     "“clearness” là danh từ, không thể đứng sau “spoke” để chỉ cách nói."
+    ]
+   }
+  },
+  {
+   "id": "T5-072",
+   "level": "B1",
+   "skill": "verb-form",
+   "q": "The train ------- at the station ten minutes ago.",
+   "options": [
+    "arrives",
+    "arrive",
+    "will arrive",
+    "arrived"
+   ],
+   "answer": 3,
+   "cue": "ten minutes ago",
+   "explain": {
+    "correct": "“ten minutes ago” chỉ quá khứ nên động từ phải là “arrived”.",
+    "distractors": [
+     "“arrives” là hiện tại đơn, mâu thuẫn với mốc “ten minutes ago”.",
+     "“arrive” là dạng nguyên mẫu, không chia đúng cho chủ ngữ và thì quá khứ.",
+     "“will arrive” chỉ tương lai, trái ngược với “ago” chỉ thời gian đã qua."
+    ]
+   }
+  },
+  {
+   "id": "T5-073",
+   "level": "B1",
+   "skill": "preposition",
+   "q": "Emma put her suitcase ------- the bed so she could pack her clothes.",
+   "options": [
+    "on",
+    "among",
+    "during",
+    "without"
+   ],
+   "answer": 0,
+   "cue": "so she could pack her clothes",
+   "explain": {
+    "correct": "Đặt vali lên giường để xếp quần áo nên giới từ đúng là “on”.",
+    "distractors": [
+     "“among the bed” sai vì “among” cần một nhóm nhiều vật xung quanh.",
+     "“during” chỉ thời gian, không chỉ vị trí của vali so với giường.",
+     "“without the bed” nghĩa là không có giường, không diễn tả vị trí đặt vali."
+    ]
+   }
+  },
+  {
+   "id": "T5-074",
+   "level": "B1",
+   "skill": "conjunction",
+   "q": "------- it was raining, we still walked to the station.",
+   "options": [
+    "Because",
+    "Although",
+    "Unless",
+    "So that"
+   ],
+   "answer": 1,
+   "cue": "we still walked to the station",
+   "explain": {
+    "correct": "Từ “still” cho thấy sự tương phản với mưa nên dùng “Although” nghĩa là mặc dù.",
+    "distractors": [
+     "“Because” chỉ nguyên nhân, nhưng mưa không phải lý do vẫn đi bộ.",
+     "“Unless” nghĩa là trừ khi, tạo điều kiện không hợp với ý tương phản.",
+     "“So that” chỉ mục đích, không thể mở đầu mệnh đề chỉ trời mưa ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-075",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "Carlos and James checked ------- luggage before boarding the train.",
+   "options": [
+    "they",
+    "them",
+    "their",
+    "theirs"
+   ],
+   "answer": 2,
+   "cue": "luggage before boarding the train",
+   "explain": {
+    "correct": "Trước danh từ “luggage” cần tính từ sở hữu “their” chỉ của Carlos và James.",
+    "distractors": [
+     "“they” là đại từ chủ ngữ, không đứng trước danh từ để chỉ sở hữu.",
+     "“them” là đại từ tân ngữ, không bổ nghĩa sở hữu cho “luggage”.",
+     "“theirs” đứng độc lập thay danh từ, không đứng ngay trước “luggage”."
+    ]
+   }
+  },
+  {
+   "id": "T5-076",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "Our room has a large ------- with a view of the river.",
+   "options": [
+    "pillow",
+    "towel",
+    "carpet",
+    "window"
+   ],
+   "answer": 3,
+   "cue": "with a view of the river",
+   "explain": {
+    "correct": "Nhìn ra sông qua cửa sổ nên danh từ đúng là “window”.",
+    "distractors": [
+     "“pillow” là gối, không thể có tầm nhìn ra sông như cửa sổ.",
+     "“towel” là khăn tắm, không liên quan đến tầm nhìn ra sông.",
+     "“carpet” là thảm trải sàn, không phải thứ để ngắm cảnh sông."
+    ]
+   }
+  },
+  {
+   "id": "T5-077",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "We need to check ------- and return our room keys before eleven.",
+   "options": [
+    "out",
+    "in",
+    "up",
+    "over"
+   ],
+   "answer": 0,
+   "cue": "return our room keys",
+   "explain": {
+    "correct": "Trả chìa khóa phòng là làm thủ tục rời khách sạn, cụm đúng là “check out”.",
+    "distractors": [
+     "“check in” là nhận phòng, trái ngược với việc trả lại chìa khóa.",
+     "“check up” không diễn tả thủ tục rời khách sạn và trả chìa khóa.",
+     "“check over” nghĩa là kiểm tra kỹ, không phải thủ tục trả phòng."
+    ]
+   }
+  },
+  {
+   "id": "T5-078",
+   "level": "B1",
+   "skill": "comparison",
+   "q": "Traveling by train is often ------- comfortable than driving long distances.",
+   "options": [
+    "most",
+    "more",
+    "very",
+    "too"
+   ],
+   "answer": 1,
+   "cue": "comfortable than driving",
+   "explain": {
+    "correct": "Tính từ dài “comfortable” so sánh hơn với “than” dùng “more comfortable”.",
+    "distractors": [
+     "“most comfortable” là so sánh nhất, không đi với “than” để so hai cách đi.",
+     "“very comfortable than” sai cấu trúc so sánh hơn trong tiếng Anh.",
+     "“too comfortable than” sai vì “too” không tạo dạng so sánh với “than”."
+    ]
+   }
+  },
+  {
+   "id": "T5-079",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "This is the hotel ------- we stayed during our trip last spring.",
+   "options": [
+    "which",
+    "who",
+    "where",
+    "whose"
+   ],
+   "answer": 2,
+   "cue": "we stayed during our trip",
+   "explain": {
+    "correct": "Khách sạn là nơi chúng tôi ở nên dùng trạng từ quan hệ “where”.",
+    "distractors": [
+     "“which” cần giới từ “at” đi kèm vì “stayed” không có tân ngữ trực tiếp.",
+     "“who” dùng cho người, không dùng cho khách sạn chỉ nơi chốn.",
+     "“whose” chỉ sở hữu và cần danh từ theo sau, không hợp mệnh đề này."
+    ]
+   }
+  },
+  {
+   "id": "T5-080",
+   "level": "B1",
+   "skill": "quantifier",
+   "q": "How ------- luggage can each passenger bring on this bus?",
+   "options": [
+    "many",
+    "few",
+    "several",
+    "much"
+   ],
+   "answer": 3,
+   "cue": "luggage can each passenger bring",
+   "explain": {
+    "correct": "“luggage” không đếm được nên hỏi số lượng bằng “How much”.",
+    "distractors": [
+     "“many” dùng với danh từ đếm được số nhiều, không dùng với “luggage”.",
+     "“few” dùng với danh từ đếm được và không hợp cấu trúc câu hỏi này.",
+     "“several” dùng với danh từ đếm được số nhiều, trái với “luggage” không đếm được."
+    ]
+   }
+  },
+  {
+   "id": "T5-081",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "The airline sent a ------- message about our delayed flight this evening.",
+   "options": [
+    "helpful",
+    "helpfully",
+    "helpfulness",
+    "helped"
+   ],
+   "answer": 0,
+   "cue": "message about our delayed flight",
+   "explain": {
+    "correct": "Trước danh từ “message” cần tính từ “helpful” nghĩa là hữu ích.",
+    "distractors": [
+     "“helpfully” là trạng từ, không bổ nghĩa trực tiếp cho danh từ “message”.",
+     "“helpfulness” là danh từ, không đứng trước “message” làm tính từ bổ nghĩa.",
+     "“helped” là động từ quá khứ, không phù hợp vị trí trước danh từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-082",
+   "level": "B1",
+   "skill": "verb-form",
+   "q": "If the weather improves tomorrow, we ------- the city tour outdoors.",
+   "options": [
+    "started",
+    "will start",
+    "starts",
+    "starting"
+   ],
+   "answer": 1,
+   "cue": "If the weather improves tomorrow",
+   "explain": {
+    "correct": "Câu điều kiện loại một với “tomorrow” dùng “will start” ở mệnh đề chính.",
+    "distractors": [
+     "“started” là quá khứ, mâu thuẫn với điều kiện tương lai ngày mai.",
+     "“starts” không hợp chủ ngữ “we” và không diễn tả dự định tương lai.",
+     "“starting” là dạng V-ing, thiếu trợ động từ để làm vị ngữ hoàn chỉnh."
+    ]
+   }
+  },
+  {
+   "id": "T5-083",
+   "level": "B1",
+   "skill": "preposition",
+   "q": "The museum is located ------- the train station and the central market.",
+   "options": [
+    "among",
+    "during",
+    "between",
+    "without"
+   ],
+   "answer": 2,
+   "cue": "the train station and the central market",
+   "explain": {
+    "correct": "Nằm giữa hai địa điểm nối bằng “and” nên dùng giới từ “between”.",
+    "distractors": [
+     "“among” dùng khi ở giữa một nhóm từ ba đối tượng trở lên.",
+     "“during” chỉ thời gian, không chỉ vị trí giữa hai địa điểm.",
+     "“without” nghĩa là không có, không diễn tả vị trí của bảo tàng."
+    ]
+   }
+  },
+  {
+   "id": "T5-084",
+   "level": "B1",
+   "skill": "conjunction",
+   "q": "Emma packed a warm coat ------- the mountain town would be cold.",
+   "options": [
+    "although",
+    "unless",
+    "so",
+    "because"
+   ],
+   "answer": 3,
+   "cue": "the mountain town would be cold",
+   "explain": {
+    "correct": "Thị trấn lạnh là lý do mang áo ấm nên dùng liên từ “because”.",
+    "distractors": [
+     "“although” chỉ tương phản, nhưng trời lạnh không tương phản với mang áo ấm.",
+     "“unless” nghĩa là trừ khi, biến lý do thành điều kiện trái ý câu.",
+     "“so” chỉ kết quả, nhưng mệnh đề sau là nguyên nhân chứ không phải kết quả."
+    ]
+   }
+  },
+  {
+   "id": "T5-085",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "The hotel room was quiet, and ------- window faced the garden.",
+   "options": [
+    "its",
+    "it",
+    "itself",
+    "it's"
+   ],
+   "answer": 0,
+   "cue": "window faced the garden",
+   "explain": {
+    "correct": "Trước danh từ “window” cần tính từ sở hữu “its” chỉ cửa sổ của căn phòng.",
+    "distractors": [
+     "“it” là đại từ chủ ngữ hoặc tân ngữ, không chỉ sở hữu trước danh từ.",
+     "“itself” là đại từ phản thân, không đứng trước “window” để chỉ sở hữu.",
+     "“it's” là viết tắt của “it is”, không phải tính từ sở hữu."
+    ]
+   }
+  },
+  {
+   "id": "T5-086",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "Please fasten your seat ------- before the plane takes off.",
+   "options": [
+    "ticket",
+    "belt",
+    "bag",
+    "map"
+   ],
+   "answer": 1,
+   "cue": "fasten your seat",
+   "explain": {
+    "correct": "Cụm “seat belt” là dây an toàn phải thắt trước khi máy bay cất cánh.",
+    "distractors": [
+     "“seat ticket” không phải vật được thắt trước khi máy bay cất cánh.",
+     "“seat bag” không phải cụm chỉ dây an toàn trên máy bay.",
+     "“seat map” là sơ đồ ghế, không phải thứ hành khách thắt lại."
+    ]
+   }
+  },
+  {
+   "id": "T5-087",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "The shuttle driver will pick ------- all passengers waiting outside the terminal.",
+   "options": [
+    "off",
+    "over",
+    "up",
+    "out"
+   ],
+   "answer": 2,
+   "cue": "all passengers waiting outside",
+   "explain": {
+    "correct": "Cụm “pick up passengers” nghĩa là đón hành khách đang chờ ngoài nhà ga.",
+    "distractors": [
+     "“pick off” nghĩa là loại bỏ từng người, không phải đón hành khách.",
+     "“pick over” nghĩa là lựa chọn kỹ càng, không diễn tả việc đón khách.",
+     "“pick out” nghĩa là chọn ra, không phải đón tất cả hành khách đang chờ."
+    ]
+   }
+  },
+  {
+   "id": "T5-088",
+   "level": "B1",
+   "skill": "comparison",
+   "q": "Of the three hotels, this one has the ------- rooms for families.",
+   "options": [
+    "larger",
+    "large",
+    "more large",
+    "largest"
+   ],
+   "answer": 3,
+   "cue": "Of the three hotels",
+   "explain": {
+    "correct": "So sánh nhất trong ba khách sạn với “the” dùng “largest”.",
+    "distractors": [
+     "“larger” là so sánh hơn giữa hai đối tượng, không hợp “of the three”.",
+     "“large” là dạng nguyên cấp, không diễn tả nhất trong ba khách sạn.",
+     "“more large” sai cấu trúc vì tính từ ngắn dùng đuôi “-est” cho so sánh nhất."
+    ]
+   }
+  },
+  {
+   "id": "T5-089",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "Emma thanked the guide ------- help made the tour enjoyable.",
+   "options": [
+    "whose",
+    "who",
+    "whom",
+    "which"
+   ],
+   "answer": 0,
+   "cue": "help made the tour enjoyable",
+   "explain": {
+    "correct": "“help” là của hướng dẫn viên nên dùng “whose” chỉ sở hữu trước danh từ.",
+    "distractors": [
+     "“who” làm chủ ngữ chỉ người, không đứng trước danh từ “help” chỉ sở hữu.",
+     "“whom” làm tân ngữ chỉ người, không bổ nghĩa sở hữu cho “help”.",
+     "“which” dùng cho vật và không chỉ sở hữu của hướng dẫn viên ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-090",
+   "level": "B1",
+   "skill": "quantifier",
+   "q": "There is not ------- time to visit the museum before our flight.",
+   "options": [
+    "many",
+    "enough",
+    "few",
+    "several"
+   ],
+   "answer": 1,
+   "cue": "time to visit the museum",
+   "explain": {
+    "correct": "“time” không đếm được và ý là không đủ thời gian nên dùng “enough”.",
+    "distractors": [
+     "“many” dùng với danh từ đếm được số nhiều, không dùng với “time” ở đây.",
+     "“few” dùng với danh từ đếm được, không đi với “time” không đếm được.",
+     "“several” cần danh từ đếm được số nhiều, trái với “time” trong câu."
+    ]
+   }
+  }
+ ]
+}

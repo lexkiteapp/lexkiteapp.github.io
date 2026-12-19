@@ -1,0 +1,522 @@
+[
+ {
+  "id": "I511",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Discussing your own performance review",
+   "you": "Describe your main achievements with an example, admit one area to improve, and suggest goals for next year.",
+   "turn": {
+    "a": [
+     "What is your biggest achievement?",
+     "What would you say was your biggest achievement this year?",
+     "Which achievement are you proudest of this year, and what made it successful?"
+    ],
+    "h": [
+     "I finished the new website on time.",
+     "I finished the new website before the deadline, and customers gave good feedback.",
+     "I led the website relaunch and delivered it a week ahead of the deadline. Customer feedback has been very positive, and sales from the site are up noticeably."
+    ],
+    "tip": "Kể một thành tích cụ thể",
+    "br": [
+     [
+      "website|project|launch|deadline|sales",
+      "Yes, that was impressive."
+     ],
+     [
+      "feedback|customer|team|lead",
+      "That is great to hear."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I512",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "ru+th",
+  "content": {
+   "word": "past",
+   "pos": "n",
+   "ipaUK": "/pɑːst/",
+   "ipaUS": "/pæst/",
+   "vi": "quá khứ",
+   "def": "the time that existed before now (e.g., long ago)",
+   "example": "In the past, most people in this area were farmers.",
+   "translations": {
+    "ru": "прошлое",
+    "th": "อดีตกาล"
+   }
+  }
+ },
+ {
+  "id": "I513",
+  "kind": "grammar-drill",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Dense Nominal Style and the Stylistic Passive",
+   "t": "rewrite",
+   "q": "They decided to raise taxes, and this angered voters.",
+   "start": "The decision",
+   "a": [
+    "The decision to raise taxes angered voters."
+   ],
+   "ex": "Danh từ hóa giữ to + V. Câu hoàn chỉnh: The decision to raise taxes angered voters."
+  }
+ },
+ {
+  "id": "I514",
+  "kind": "exam-readtest",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "Surviving the Furnace: How Desert Plants Endure",
+   "n": 13,
+   "text": "an example of plant parts that are produced quickly and then allowed to die",
+   "a": "F",
+   "cue": "some cacti can grow new fine roots within hours of rain, then let them wither when the soil dries"
+  }
+ },
+ {
+  "id": "I515",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "pt+ru",
+  "content": {
+   "word": "congressional",
+   "pos": "adj",
+   "ipaUK": "/kənˈɡreʃənəl/",
+   "ipaUS": "/kənˈɡreʃənl/",
+   "vi": "quốc hội",
+   "def": "relating to a congress, especially the US Congress",
+   "example": "A congressional committee is investigating the bank's lending practices.",
+   "translations": {
+    "pt": "congressional",
+    "ru": "относящийся к конгрессу"
+   }
+  }
+ },
+ {
+  "id": "I516",
+  "kind": "vocab",
+  "level": "C2",
+  "lang": "ko+pt",
+  "content": {
+   "word": "have a vested interest in",
+   "pos": "phrase",
+   "ipaUK": "/ˌhæv ə ˌvestɪd ˈɪntrəst ɪn/",
+   "ipaUS": "/ˌhæv ə ˈvestɪd ˈɪntrəst ɪn/",
+   "vi": "có lợi ích riêng trong",
+   "def": "to have a personal reason for wanting something to happen",
+   "example": "Oil companies have a vested interest in slowing down climate laws.",
+   "translations": {
+    "ko": "~에 이해관계가 있다",
+    "pt": "tenha interesse em"
+   }
+  }
+ },
+ {
+  "id": "I517",
+  "kind": "grammar-drill",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Now and Next: am doing / going to",
+   "t": "combine",
+   "q": "I am tired. I am going to sleep.",
+   "hint": "so",
+   "a": [
+    "I am tired, so I am going to sleep.",
+    "I'm tired, so I'm going to sleep.",
+    "I am tired so I am going to sleep."
+   ],
+   "ex": "Nối nguyên nhân – kết quả bằng so. → I am tired, so I am going to sleep."
+  }
+ },
+ {
+  "id": "I518",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "description",
+   "why": "Description is the noun.",
+   "w": "Can you give me a describe of the man?",
+   "r": "Can you give me a description of the man?",
+   "ex": [
+    "Her description was very detailed.",
+    "The job description is online."
+   ],
+   "mem": "Description noun"
+  }
+ },
+ {
+  "id": "I519",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "pt",
+  "content": {
+   "vi_source": "Tìm động từ chính → decided",
+   "lang": "pt",
+   "translation": "Encontre o verbo principal → decidiu"
+  }
+ },
+ {
+  "id": "I520",
+  "kind": "grammar-drill",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Parallel Structure & Faulty Comparisons",
+   "t": "rewrite",
+   "q": "The policy is unfair, and it is also ineffective.",
+   "start": "The policy is not only",
+   "a": [
+    "The policy is not only unfair but also ineffective.",
+    "The policy is not only unfair but ineffective as well."
+   ],
+   "ex": "not only … but also nối hai thành phần cùng dạng."
+  }
+ },
+ {
+  "id": "I521",
+  "kind": "grammar-drill",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "A / An & Plural Nouns",
+   "t": "form",
+   "q": "Two ___ are waiting at the door. (MAN)",
+   "a": [
+    "men"
+   ],
+   "ex": "Số nhiều bất quy tắc: man → men."
+  }
+ },
+ {
+  "id": "I522",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "de",
+  "content": {
+   "wrong": "I think, that he is right.",
+   "right": "I think that he is right.",
+   "explanation_in_lang": "Vor that-Sätzen steht im Englischen kein Komma – anders als im Deutschen.",
+   "lang": "de"
+  }
+ },
+ {
+  "id": "I523",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "hi",
+  "content": {
+   "vi_source": "These findings ___ indicate that sleep quality affects exam performance. (có thể – mức dè dặt)",
+   "lang": "hi",
+   "translation": "ये निष्कर्ष ___इंगित करते हैं कि नींद की गुणवत्ता परीक्षा प्रदर्शन को प्रभावित करती है। (संभवतः - एक अस्थायी दावा)"
+  }
+ },
+ {
+  "id": "I524",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "zh+ar",
+  "content": {
+   "word": "as",
+   "pos": "conj",
+   "ipaUK": "/æz/",
+   "ipaUS": "(same)",
+   "vi": "khi, vì, như",
+   "def": "while; because; used to say that something happens in the same way",
+   "example": "As I was leaving the house, the phone rang.",
+   "translations": {
+    "zh": "作为；当…时",
+    "ar": "كـ، بصفته؛ عندما"
+   }
+  }
+ },
+ {
+  "id": "I525",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "A haircut at the hairdresser",
+   "you": "Say how you want your hair cut, answer a question about the length, and say if you like the result.",
+   "turn": {
+    "a": [
+     "How much shorter do you want it?",
+     "So, how much shorter do you want it? About two centimetres?",
+     "So, how much would you like taken off? About two centimetres, or do you fancy something a bit more dramatic?"
+    ],
+    "h": [
+     "Two centimetres, please.",
+     "About two centimetres, please. And maybe some layers.",
+     "About two centimetres, please. I wouldn't mind some soft layers around the face, though, if you think it would suit me."
+    ],
+    "tip": "Nói muốn cắt ngắn bao nhiêu",
+    "br": [
+     [
+      "layer|face|soft|style",
+      "I think layers would suit you."
+     ],
+     [
+      "centimetre|inch|cm|little|bit|short",
+      "Okay, just a little."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I526",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Apologising for being late",
+   "you": "Apologise for being late, explain why in a simple way, and suggest a way to make up for it.",
+   "turn": {
+    "a": [
+     "There you are! I was getting worried.",
+     "There you are! I was starting to worry – you're forty minutes late.",
+     "There you are! I was starting to think something had happened. You're almost forty minutes late."
+    ],
+    "h": [
+     "I'm so sorry I'm late!",
+     "I'm so sorry I'm late. I should have messaged you.",
+     "I'm so sorry I kept you waiting. I should have messaged you earlier, and I feel terrible about it."
+    ],
+    "tip": "Xin lỗi ngay khi gặp",
+    "br": [
+     [
+      "sorry|apolog|late|wait",
+      "It's okay. I'm just glad you're here."
+     ],
+     [
+      "message|text|phone|call",
+      "Yes, I did try to call you."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I527",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ko",
+  "content": {
+   "vi_source": "nơi giao thoa nhiều nền văn hóa",
+   "lang": "ko",
+   "translation": "다양한 문화가 충돌하는 곳"
+  }
+ },
+ {
+  "id": "I528",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ja",
+  "content": {
+   "vi_source": "+ es (sau s, ss, sh, ch, x, một số -o)",
+   "lang": "ja",
+   "translation": "+ es (s、ss、sh、ch、x、一部の -o 単語の後)"
+  }
+ },
+ {
+  "id": "I529",
+  "kind": "grammar-quiz",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Do / Does: Negatives, Questions and Short Answers",
+   "q": "___ you speak French?",
+   "options": [
+    "Does",
+    "Are",
+    "Do",
+    "Is"
+   ],
+   "answer": 2,
+   "explain": "You đi với Do. Does dành cho he / she / it; Are và Is là be, không đi với động từ thường speak."
+  }
+ },
+ {
+  "id": "I530",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "fr",
+  "content": {
+   "vi_source": "không liên quan đến bạo lực thể chất",
+   "lang": "fr",
+   "translation": "n'implique pas de violence physique"
+  }
+ },
+ {
+  "id": "I531",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "pt+ru",
+  "content": {
+   "word": "handsome",
+   "pos": "adj",
+   "ipaUK": "/ˈhænsəm/",
+   "ipaUS": "(same)",
+   "vi": "đẹp trai",
+   "def": "good-looking, used especially for a man",
+   "example": "Her brother is tall, handsome and very kind.",
+   "translations": {
+    "pt": "bonito",
+    "ru": "красивый"
+   }
+  }
+ },
+ {
+  "id": "I532",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Giving a short update in a team meeting",
+   "you": "Say what you finished, what you are working on, mention one problem and ask the team for help.",
+   "turn": {
+    "a": [
+     "Good. Are you on track for the deadline?",
+     "Great. Are you still on track for the deadline on the thirtieth?",
+     "That's great to hear. Would you say you're still on track for the deadline on the thirtieth, or is it getting tight?"
+    ],
+    "h": [
+     "Yes, I think we are on track.",
+     "Yes, I think we're on track, but there is one problem.",
+     "For the most part, yes, we're on track. There is one issue that could put the deadline at risk, though."
+    ],
+    "tip": "Trả lời có kịp hạn không",
+    "br": [
+     [
+      "track|yes|think|deadline",
+      "Okay, good."
+     ],
+     [
+      "problem|issue|risk|but|blocker",
+      "Let's hear it."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I533",
+  "kind": "grammar-quiz",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Imperatives and Let's",
+   "q": "Câu nào đúng?",
+   "options": [
+    "Don't to run here.",
+    "Don't run here.",
+    "Not run here.",
+    "Don't you run here."
+   ],
+   "answer": 1,
+   "explain": "Don't + nguyên mẫu. Các câu khác thừa to, thiếu don't hoặc không phải mệnh lệnh chuẩn. → câu đúng: Don't run here."
+  }
+ },
+ {
+  "id": "I534",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "pt",
+  "content": {
+   "vi_source": "Bạn cùng phòng tôi cứ suốt ngày để bát đĩa bẩn trong bồn rửa.",
+   "lang": "pt",
+   "translation": "Meu colega de quarto sempre deixa louça suja na pia."
+  }
+ },
+ {
+  "id": "I535",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ko",
+  "content": {
+   "vi_source": "ON: ngày, thứ, ngày lễ cụ thể / bề mặt, con phố",
+   "lang": "ko",
+   "translation": "ON: 날짜, 요일, 특정 공휴일/표면, 거리"
+  }
+ },
+ {
+  "id": "I536",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "de+es",
+  "content": {
+   "word": "while",
+   "pos": "conj",
+   "ipaUK": "/waɪl/",
+   "ipaUS": "(same)",
+   "vi": "trong khi",
+   "def": "during the time that; at the same time",
+   "example": "Someone called while you were out.",
+   "translations": {
+    "de": "während",
+    "es": "mientras, mientras que"
+   }
+  }
+ },
+ {
+  "id": "I537",
+  "kind": "exam-listen",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "The station manager of a community radio station gives a briefing to new volunteers.",
+   "n": 19,
+   "text": "Newsroom",
+   "a": "D",
+   "cue": "The newsroom is on the other side of reception, to the right, next to the stairs.",
+   "explain": "Phía bên phải lễ tân, cạnh cầu thang. Câu nghe được: “The newsroom is on the other side of reception, to the right, next to the stairs.”"
+  }
+ },
+ {
+  "id": "I538",
+  "kind": "grammar-drill",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Clauses & Phrases of Purpose and Result",
+   "t": "rewrite",
+   "q": "The coffee was so hot that I couldn't drink it.",
+   "start": "It was such",
+   "a": [
+    "It was such hot coffee that I couldn't drink it.",
+    "It was such hot coffee that I could not drink it."
+   ],
+   "ex": "Coffee không đếm được → such + adj + N (không có a)."
+  }
+ },
+ {
+  "id": "I539",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ar",
+  "content": {
+   "vi_source": "Câu nào cùng nghĩa? “Tourism creates jobs – that is certainly true.”",
+   "lang": "ar",
+   "translation": "ما الجملة التي لها نفس المعنى؟ \"السياحة تخلق فرص العمل - وهذا صحيح بالتأكيد.\""
+  }
+ },
+ {
+  "id": "I540",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "hi",
+  "content": {
+   "vi_source": "It is ___ that the new policy will reduce traffic. (có khả năng)",
+   "lang": "hi",
+   "translation": "यह ___ है कि नई नीति से ट्रैफिक कम हो जाएगा। (एक संभावना)"
+  }
+ }
+]

@@ -1,0 +1,563 @@
+[
+ {
+  "id": "I241",
+  "kind": "grammar-drill",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Possessive Case",
+   "t": "combine",
+   "q": "Anna has a laptop. Ben has a different laptop. Both laptops are new.",
+   "hint": "'s … 's",
+   "start": "Anna's",
+   "a": [
+    "Anna's and Ben's laptops are new.",
+    "Anna's and Ben's laptops are both new."
+   ],
+   "ex": "Hai vật riêng → 's cho từng người, danh từ số nhiều laptops."
+  }
+ },
+ {
+  "id": "I242",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Negotiating a job offer",
+   "you": "Thank her for the offer, ask whether the salary is negotiable, give your figure and agree a start date.",
+   "turn": {
+    "a": [
+     "Hi, Alex. We would like to make you an offer.",
+     "Hi, Alex. Good news: we'd like to offer you the position. Have you had a chance to read the letter?",
+     "Hi, Alex. I'm delighted to say we'd like to offer you the position. Have you had a chance to go through the letter we sent over?"
+    ],
+    "h": [
+     "Thank you. I read the offer. I am very happy.",
+     "Thank you so much. Yes, I've read the offer and I'm really excited about the role.",
+     "Thank you, that's great news. I've been through the offer carefully and I'm genuinely excited about the role and the team."
+    ],
+    "tip": "Cảm ơn và nói bạn đã đọc thư mời",
+    "br": [
+     [
+      "thank|excited|happy|pleased|glad",
+      "We're thrilled to have you."
+     ],
+     [
+      "read|letter|offer",
+      "Good. Then let's talk details."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I243",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ru",
+  "content": {
+   "vi_source": "mong nhận được hồi âm của quý vị",
+   "lang": "ru",
+   "translation": "С нетерпением ждем вашего ответа"
+  }
+ },
+ {
+  "id": "I244",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "pt+ru",
+  "content": {
+   "word": "I would argue that",
+   "pos": "phrase",
+   "ipaUK": "/ə wʊd ˈɑːɡjuː ðət/",
+   "ipaUS": "/aɪ wʊd ˈɑːrɡjuː ðæt/",
+   "vi": "tôi cho rằng",
+   "def": "a polite but confident way to state your position",
+   "example": "I would argue that the advantages of city life outweigh its drawbacks.",
+   "translations": {}
+  }
+ },
+ {
+  "id": "I245",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "id",
+  "content": {
+   "vi_source": "cải thiện đáng kể sự hạnh phúc",
+   "lang": "id",
+   "translation": "Meningkatkan kebahagiaan secara signifikan"
+  }
+ },
+ {
+  "id": "I246",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "effect",
+   "why": "Effect, impact and influence all take on.",
+   "w": "It has a big effect to the economy.",
+   "r": "It has a big effect on the economy.",
+   "ex": [
+    "Music has a calming effect on me.",
+    "Phones have an impact on sleep."
+   ],
+   "mem": "effect / impact / influence + ON"
+  }
+ },
+ {
+  "id": "I247",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "es+fr",
+  "content": {
+   "word": "whilst",
+   "pos": "conj",
+   "ipaUK": "/waɪlst/",
+   "ipaUS": "(same)",
+   "vi": "trong khi; mặc dù",
+   "def": "formal British form of \"while\"; used for contrast or time",
+   "example": "Whilst some argue that zoos protect animals, others believe they are cruel.",
+   "translations": {
+    "es": "mientras que",
+    "fr": "tandis que"
+   }
+  }
+ },
+ {
+  "id": "I248",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Asking your manager for a raise",
+   "you": "Ask for a short meeting, say why you deserve a raise with two facts, name the amount you hope for, listen to his answer and agree on a next step and a date.",
+   "turn": {
+    "a": [
+     "What number do you have in mind?",
+     "What kind of raise were you thinking of?",
+     "What kind of figure did you have in mind, and how did you arrive at it?"
+    ],
+    "h": [
+     "I think ten percent is fair.",
+     "I was hoping for around ten percent, which matches what I see for similar jobs.",
+     "I was hoping for something in the range of ten percent, which is in line with what I've seen for similar roles in this city."
+    ],
+    "tip": "Nói con số mong muốn và một lý do hợp lý",
+    "br": [
+     [
+      "percent|ten|\\d|range|number|figure",
+      "Thank you for being clear."
+     ],
+     [
+      "market|similar|fair|reason|city",
+      "I understand your reasoning."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I249",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "ja+ko",
+  "content": {
+   "word": "quietly",
+   "pos": "adv",
+   "ipaUK": "/ˈkwaɪɪtli/",
+   "ipaUS": "/ˈkwaɪətli/",
+   "vi": "lặng lẽ",
+   "def": "making little sound",
+   "example": "She closed the door quietly.",
+   "translations": {
+    "ja": "静かに, じっと",
+    "ko": "조용히#adv"
+   }
+  }
+ },
+ {
+  "id": "I250",
+  "kind": "grammar-drill",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Modals and Aspect: Deduction, Habit and Attitude",
+   "t": "rewrite",
+   "q": "I am sure she was joking.",
+   "start": "She",
+   "a": [
+    "She must have been joking."
+   ],
+   "ex": "Suy luận chắc chắn đang: must have been + V-ing. → She must have been joking."
+  }
+ },
+ {
+  "id": "I251",
+  "kind": "vocab",
+  "level": "C2",
+  "lang": "de+es",
+  "content": {
+   "word": "notwithstanding",
+   "pos": "prep",
+   "ipaUK": "/ˌnɒtwɪθˈstændɪŋ/",
+   "ipaUS": "/ˌnɑːtwɪθˈstændɪŋ/",
+   "vi": "bất chấp",
+   "def": "without being prevented by something",
+   "example": "Notwithstanding these limitations, the study offers useful insights.",
+   "translations": {
+    "de": "trotz, ungeachtet",
+    "es": "a pesar de; no obstante"
+   }
+  }
+ },
+ {
+  "id": "I252",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "th",
+  "content": {
+   "vi_source": "Cô ấy bị lấy cắp ví trên xe buýt.",
+   "lang": "th",
+   "translation": "เธอถูกขโมยกระเป๋าเงินบนรถบัส"
+  }
+ },
+ {
+  "id": "I253",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "th+tr",
+  "content": {
+   "word": "ourselves",
+   "pos": "pron",
+   "ipaUK": "/aʊəˈselvz/",
+   "ipaUS": "/aʊərˈselvz/",
+   "vi": "chính chúng ta",
+   "def": "used by a speaker to show that they and one or more people are affected by their action",
+   "example": "We painted the house ourselves.",
+   "translations": {
+    "th": "พวกเราเอง, เราเอง",
+    "tr": "kendimizi"
+   }
+  }
+ },
+ {
+  "id": "I254",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ru",
+  "content": {
+   "vi_source": "Cấu trúc tuyệt đối có chủ ngữ riêng ngay trước phân từ, nên dùng đúng mẫu này để câu tự đặt được chấm.",
+   "lang": "ru",
+   "translation": "Абсолютная конструкция имеет собственное подлежащее прямо перед причастием, поэтому используйте именно этот образец, чтобы ваше предложение было отмечено как правильное."
+  }
+ },
+ {
+  "id": "I255",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Do people today spend too little time in nature?",
+   "a": "I think many people do, especially in big cities. Long working hours, heavy traffic and entertainment on screens keep us indoors for most of the day. Children are affected too, as they often prefer tablets to playing outside. This is a pity, because time in nature reduces stress and improves concentration. I notice that when I haven't been outside for several days, I feel tired and irritable. Maybe schools and employers could encourage outdoor activities, for example by organising picnics or walking meetings, so that people reconnect with the natural world.",
+   "vocab": [
+    [
+     "working hours",
+     "giờ làm việc"
+    ],
+    [
+     "indoors",
+     "trong nhà"
+    ],
+    [
+     "irritable",
+     "dễ cáu"
+    ],
+    [
+     "reconnect with",
+     "kết nối lại với"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I256",
+  "kind": "exam-listen",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "A lecturer in marine biology explains why and how large whales migrate, and the threats they now face.",
+   "n": 39,
+   "text": "As the oceans warm, their prey is moving towards the ___, away from the old feeding areas.",
+   "a": [
+    "poles",
+    "pole"
+   ],
+   "cue": "they are shifting towards the poles",
+   "explain": "Khi đại dương ấm lên, krill dịch chuyển về phía 2 cực, xa các vùng kiếm ăn cũ. Câu nghe được: “they are shifting towards the poles.”"
+  }
+ },
+ {
+  "id": "I257",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Did you have a favourite teacher when you were younger?",
+   "a": "Yes, my primary school maths teacher. She had this gift for turning dull calculations into little puzzles and games, so even the kids who hated numbers ended up joining in. She was also incredibly patient, and I think that's partly why I never felt afraid of making mistakes in class.",
+   "vocab": [
+    [
+     "have a gift for",
+     "có năng khiếu, biệt tài về"
+    ],
+    [
+     "join in",
+     "tham gia cùng"
+    ],
+    [
+     "incredibly patient",
+     "cực kỳ kiên nhẫn"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I258",
+  "kind": "grammar-drill",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Formal Subjunctive and Fixed Expressions",
+   "t": "rewrite",
+   "q": "If it were not for her help, we would be lost. (Were)",
+   "start": "Were",
+   "a": [
+    "Were it not for her help, we would be lost."
+   ],
+   "ex": "Đảo ngữ giả định hiện tại: Were it not for…"
+  }
+ },
+ {
+  "id": "I259",
+  "kind": "grammar-quiz",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "q": "Chọn từ có đuôi -s đọc là /s/:",
+   "options": [
+    "cities",
+    "lives",
+    "months",
+    "rooms"
+   ],
+   "answer": 2,
+   "explain": "month tận cùng âm /θ/ (vô thanh) → -s đọc /s/. cities, lives, rooms đều tận cùng âm hữu thanh nên đọc /z/."
+  }
+ },
+ {
+  "id": "I260",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "How has the internet changed the way people learn?",
+   "a": "It has made learning far more accessible and flexible. Anyone can now watch a lecture from a top university, practise a language with an app or ask questions on a forum, often for free. Students no longer depend only on textbooks and teachers. For example, I improved my listening by following English podcasts and videos. The downside is that there's a lot of unreliable information, so learners have to check their sources carefully. Also, it takes self-discipline to study alone, because distractions are only one click away. Still, I believe the benefits clearly outweigh the drawbacks.",
+   "vocab": [
+    [
+     "more accessible",
+     "dễ tiếp cận hơn"
+    ],
+    [
+     "unreliable information",
+     "thông tin thiếu tin cậy"
+    ],
+    [
+     "self-discipline",
+     "tính tự giác"
+    ],
+    [
+     "outweigh the drawbacks",
+     "vượt trội hơn mặt hạn chế"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I261",
+  "kind": "story-q",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "story": "carlos: Welcome back to Lexkite Radio. Today: our mornings! / ama: I wake up at six thirty. First, I drink a glass of water. / carlos: Six thirty? That's early! I get up at seven fifteen. / ama: Then I go for a short walk before work. / carlos: I usually have eggs and toast for breakfast. / ama: I never skip breakfast. It gives me energy. / carlos: Good advice! That's all for today. Bye!",
+   "at": 6,
+   "type": "q",
+   "q": "Why does Ama never skip breakfast?",
+   "options": [
+    "It gives her energy",
+    "She is always hungry",
+    "Her doctor says so"
+   ],
+   "answer": 0,
+   "why": "Ama: “I never skip breakfast. It gives me energy.” → It gives her energy"
+  }
+ },
+ {
+  "id": "I262",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "ja+ko",
+  "content": {
+   "word": "damn",
+   "pos": "excl",
+   "ipaUK": "/dæm/",
+   "ipaUS": "(same)",
+   "vi": "chết tiệt",
+   "def": "a word used to show you are angry or annoyed (impolite)",
+   "example": "Damn, I left my umbrella on the bus!",
+   "translations": {
+    "ja": "いまいましい",
+    "ko": "젠장; 제기랄"
+   }
+  }
+ },
+ {
+  "id": "I263",
+  "kind": "grammar-drill",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Ellipsis, Substitution and Spoken Grammar",
+   "t": "combine",
+   "q": "Tom can't swim. Mai can't swim.",
+   "hint": "nor",
+   "a": [
+    "Tom can't swim, nor can Mai.",
+    "Tom can't swim, and nor can Mai.",
+    "Tom can't swim, and neither can Mai.",
+    "Tom can't swim, neither can Mai."
+   ],
+   "ex": "nor / neither + can + S. Câu hoàn chỉnh: Tom can't swim, nor can Mai."
+  }
+ },
+ {
+  "id": "I264",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "ru+th",
+  "content": {
+   "word": "catering",
+   "pos": "n",
+   "ipaUK": "/ˈkeɪtərɪŋ/",
+   "ipaUS": "(same)",
+   "vi": "dịch vụ ăn uống (tiệc); dịch vụ cung cấp suất ăn (catering)",
+   "def": "the work of providing food and drinks for meetings or social events",
+   "example": "The catering for the conference includes vegetarian options.",
+   "translations": {
+    "ru": "кейтеринг, общественное питание",
+    "th": "การหาอาหารให้, การให้ความบันเทิง"
+   }
+  }
+ },
+ {
+  "id": "I265",
+  "kind": "grammar-drill",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "t": "combine",
+   "q": "She was writing an email. The phone rang.",
+   "hint": "while",
+   "start": "While she was",
+   "a": [
+    "While she was writing an email, the phone rang.",
+    "While she was writing an email the phone rang."
+   ],
+   "ex": "Write → writing (bỏ e câm)."
+  }
+ },
+ {
+  "id": "I266",
+  "kind": "vocab",
+  "level": "C2",
+  "lang": "ko+pt",
+  "content": {
+   "word": "extrapolate",
+   "pos": "v",
+   "ipaUK": "/ɪkˈstræpəleɪt/",
+   "ipaUS": "(same)",
+   "vi": "ngoại suy",
+   "def": "to estimate future trends from known facts",
+   "example": "Researchers extrapolated the data to predict future population growth.",
+   "translations": {
+    "ko": "외삽하다; 추정하다",
+    "pt": "extrapolar"
+   }
+  }
+ },
+ {
+  "id": "I267",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "fr+hi",
+  "content": {
+   "word": "through thick and thin",
+   "pos": "idiom",
+   "ipaUK": "/θruː θɪk ənd ˈfɪn/",
+   "ipaUS": "/θruː θɪk ənd ˈθɪn/",
+   "vi": "dù sướng hay khổ, lúc thăng lúc trầm",
+   "def": "in good times and difficult times",
+   "example": "My best friend has supported me through thick and thin.",
+   "translations": {
+    "fr": "à travers toutes les épreuves, contre vents et marées",
+    "hi": "अच्छे और बुरे समय में"
+   }
+  }
+ },
+ {
+  "id": "I268",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "ja+ko",
+  "content": {
+   "word": "broken",
+   "pos": "adj",
+   "ipaUK": "/ˈbrəʊkən/",
+   "ipaUS": "/ˈbroʊkən/",
+   "vi": "hỏng",
+   "def": "damaged and no longer working or in one piece",
+   "example": "My phone is broken, so I cannot send you a message.",
+   "translations": {
+    "ja": "壊れた, ブロークン",
+    "ko": "부서진"
+   }
+  }
+ },
+ {
+  "id": "I269",
+  "kind": "grammar-drill",
+  "level": "B2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Special Comparative Structures",
+   "t": "fill",
+   "q": "The more you read, ___ more words you learn.",
+   "a": [
+    "the"
+   ],
+   "ex": "Cấu trúc càng…càng cần the ở cả hai vế."
+  }
+ },
+ {
+  "id": "I270",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "id",
+  "content": {
+   "vi_source": "sự gia tăng nhanh chóng của số lượng xe cá nhân",
+   "lang": "id",
+   "translation": "pesatnya peningkatan jumlah kendaraan pribadi"
+  }
+ }
+]

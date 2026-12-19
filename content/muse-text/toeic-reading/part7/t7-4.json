@@ -1,0 +1,694 @@
+{
+ "texts": [
+  {
+   "id": "T7-031",
+   "level": "C1",
+   "kind": "email",
+   "title": "Revised Client Onboarding Schedule",
+   "text": "From: Emma Carter\nTo: Operations Team\nSubject: Onboarding Schedule\n\nDear colleagues, after reviewing the feedback from our pilot group, we have decided to extend the client onboarding programme from three weeks to four weeks. The additional week will allow account managers to conduct more thorough needs assessments before any technical configuration begins. Previously, several clients reported feeling rushed during the initial training sessions, which occasionally led to avoidable errors later. Under the revised schedule, the first two weeks will focus exclusively on documentation, compliance checks, and stakeholder interviews. Technical setup will move to the third week, while the final week will be reserved for supervised practice and evaluation. Managers should notify existing clients about this adjustment by Friday, although contracts already signed will remain unchanged. Anyone who anticipates a conflict with previously arranged deadlines should raise the matter with me before Wednesday afternoon. A short briefing session will be held on Monday morning to address questions and distribute the updated materials. Thank you for your flexibility while we refine a process that should ultimately reduce support requests and improve client satisfaction.",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of this email?",
+     "options": [
+      "To announce a longer client onboarding programme",
+      "To recruit new account managers",
+      "To cancel existing client contracts",
+      "To introduce a new software platform"
+     ],
+     "answer": 0,
+     "cue": "extend the client onboarding programme from three weeks to four weeks",
+     "explain": {
+      "correct": "Email thông báo chương trình tiếp nhận khách hàng được kéo dài thêm một tuần.",
+      "distractors": [
+       "Không có thông tin tuyển dụng quản lý tài khoản mới trong email này.",
+       "Hợp đồng đã ký được nêu rõ là vẫn giữ nguyên không thay đổi.",
+       "Email không giới thiệu nền tảng phần mềm mới nào cho đội ngũ."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about the previous onboarding process?",
+     "options": [
+      "It lasted four weeks for every client.",
+      "It sometimes caused clients to make preventable mistakes.",
+      "It included no technical training at all.",
+      "It was praised for being very relaxed."
+     ],
+     "answer": 1,
+     "cue": "occasionally led to avoidable errors later",
+     "explain": {
+      "correct": "Khách cảm thấy vội vàng nên đôi khi mắc lỗi có thể tránh được.",
+      "distractors": [
+       "Quy trình cũ chỉ kéo dài ba tuần chứ không phải bốn tuần.",
+       "Đào tạo kỹ thuật vẫn có, chỉ bị dời sang tuần thứ ba.",
+       "Khách hàng phàn nàn bị vội, không khen quy trình thoải mái."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "When will technical setup take place under the new schedule?",
+     "options": [
+      "During the first week",
+      "During the second week",
+      "During the third week",
+      "During the fourth week"
+     ],
+     "answer": 2,
+     "cue": "Technical setup will move to the third week",
+     "explain": {
+      "correct": "Bài nêu thiết lập kỹ thuật chuyển sang tuần thứ ba của chương trình.",
+      "distractors": [
+       "Hai tuần đầu dành cho tài liệu và kiểm tra tuân thủ.",
+       "Tuần thứ hai vẫn thuộc giai đoạn phỏng vấn các bên liên quan.",
+       "Tuần cuối dành cho thực hành có giám sát và đánh giá."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-032",
+   "level": "C1",
+   "kind": "article",
+   "title": "Remote Teams Rethink Meeting Culture",
+   "text": "Many organisations that adopted remote work several years ago are now questioning whether their meeting habits genuinely support productivity. Although video calls initially helped dispersed employees maintain a sense of connection, managers increasingly complain that calendars are saturated with discussions that produce few concrete decisions. Some companies have therefore introduced meeting-free mornings, during which staff are expected to concentrate on analytical work without interruption. Others require organisers to circulate a written agenda and relevant data at least one day in advance. Early evidence suggests that these measures shorten meetings considerably, because participants arrive better prepared and tangential topics are postponed. Nevertheless, critics warn that eliminating informal conversations may weaken trust, particularly among employees who have never met in person. To address this concern, several firms now schedule optional social sessions that are clearly separated from decision-making meetings. The emerging consensus is not that meetings are inherently wasteful, but that they should be deliberate, well prepared, and reserved for matters requiring genuine interaction.",
+   "questions": [
+    {
+     "type": "main-idea",
+     "q": "What is the main idea of the article?",
+     "options": [
+      "Remote work should be abandoned entirely by large companies.",
+      "Video calls have completely replaced written communication at work.",
+      "Employees generally prefer longer meetings with more participants.",
+      "Companies are reconsidering how remote meetings should be organised."
+     ],
+     "answer": 3,
+     "cue": "questioning whether their meeting habits genuinely support productivity",
+     "explain": {
+      "correct": "Bài bàn việc các công ty xem xét lại cách tổ chức họp từ xa.",
+      "distractors": [
+       "Bài không kêu gọi từ bỏ hoàn toàn hình thức làm việc từ xa.",
+       "Giao tiếp viết vẫn được yêu cầu qua chương trình họp gửi trước.",
+       "Bài nói lịch họp quá dày gây phàn nàn, không phải được ưa thích."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What must organisers do at some companies before meetings?",
+     "options": [
+      "Book a large conference room",
+      "Circulate an agenda and relevant data",
+      "Invite every employee in the department",
+      "Record the previous meeting in full"
+     ],
+     "answer": 1,
+     "cue": "circulate a written agenda and relevant data",
+     "explain": {
+      "correct": "Người tổ chức phải gửi chương trình họp và dữ liệu liên quan trước.",
+      "distractors": [
+       "Bài không nhắc việc đặt phòng hội nghị lớn cho cuộc họp.",
+       "Không có yêu cầu mời toàn bộ nhân viên trong phòng ban.",
+       "Việc ghi hình cuộc họp trước không được đề cập trong bài."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "Why do critics worry about removing informal conversations?",
+     "options": [
+      "It may damage trust among remote colleagues.",
+      "It will make meetings considerably longer.",
+      "It prevents managers from preparing agendas.",
+      "It forces employees to travel more often."
+     ],
+     "answer": 0,
+     "cue": "eliminating informal conversations may weaken trust",
+     "explain": {
+      "correct": "Người phê bình lo mất trò chuyện thân mật sẽ làm yếu lòng tin.",
+      "distractors": [
+       "Cuộc họp ngắn lại nhờ chuẩn bị tốt, không dài hơn vì lý do này.",
+       "Chuẩn bị chương trình họp không liên quan đến trò chuyện thân mật.",
+       "Bài không nói nhân viên phải đi lại nhiều hơn vì điều này."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-033",
+   "level": "C1",
+   "kind": "memo",
+   "title": "Changes to Expense Claim Procedures",
+   "text": "To: All Department Heads\nFrom: Finance Office\nSubject: Expense Claims\n\nEffective from the beginning of next month, employees will be required to submit expense claims through the new internal portal rather than by paper form. Receipts must be uploaded as clear digital copies, and any claim exceeding two hundred pounds will need prior written approval from a department head. The finance team emphasises that claims submitted more than sixty days after a purchase will ordinarily be rejected unless exceptional circumstances apply. To minimise disruption during the transition, paper forms will still be accepted for travel that was booked before this announcement. Training sessions lasting thirty minutes will be offered twice weekly, and a concise user guide will be available on the staff intranet. Department heads are asked to remind their teams that personal purchases, even if made during business trips, remain ineligible for reimbursement. Queries concerning unusual cases should be directed to the finance office before the expense is incurred, rather than afterwards.",
+   "questions": [
+    {
+     "type": "detail",
+     "q": "What will employees need for claims over two hundred pounds?",
+     "options": [
+      "A paper form signed twice",
+      "A receipt from a business trip",
+      "Prior written approval from a department head",
+      "Permission from the finance training team"
+     ],
+     "answer": 2,
+     "cue": "any claim exceeding two hundred pounds will need prior written approval",
+     "explain": {
+      "correct": "Khoản chi trên hai trăm bảng cần phê duyệt văn bản trước của trưởng bộ phận.",
+      "distractors": [
+       "Biểu mẫu giấy đang bị thay thế bằng cổng thông tin nội bộ mới.",
+       "Biên lai là yêu cầu chung, không phải điều kiện riêng cho khoản lớn.",
+       "Đội đào tạo tài chính không được nêu là bên cấp phép."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which of the following is NOT true about expense claims?",
+     "options": [
+      "Late claims may be rejected after sixty days.",
+      "Personal purchases are not eligible for reimbursement.",
+      "Unusual cases should be discussed before spending.",
+      "Paper forms will never be accepted again."
+     ],
+     "answer": 3,
+     "cue": "paper forms will still be accepted for travel that was booked before",
+     "explain": {
+      "correct": "Biểu mẫu giấy vẫn được nhận cho chuyến đi đã đặt trước thông báo.",
+      "distractors": [
+       "Bài nói yêu cầu quá sáu mươi ngày thường bị từ chối.",
+       "Mua sắm cá nhân được nêu rõ không đủ điều kiện hoàn tiền.",
+       "Trường hợp bất thường nên hỏi phòng tài chính trước khi chi."
+      ]
+     }
+    },
+    {
+     "type": "vocab",
+     "q": "The word concise in the memo is closest in meaning to what?",
+     "options": [
+      "Detailed and lengthy",
+      "Brief and clear",
+      "Confusing and technical",
+      "Optional and informal"
+     ],
+     "answer": 1,
+     "cue": "a concise user guide will be available",
+     "explain": {
+      "correct": "Concise nghĩa là ngắn gọn và rõ ràng, phù hợp với hướng dẫn sử dụng.",
+      "distractors": [
+       "Concise trái nghĩa với chi tiết và dài dòng trong ngữ cảnh này.",
+       "Hướng dẫn được kỳ vọng dễ hiểu, không gây rối hay quá kỹ thuật.",
+       "Từ này không mang nghĩa tùy chọn hay thân mật."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-034",
+   "level": "C1",
+   "kind": "advertisement",
+   "title": "Harbourview Conference Centre Opens",
+   "text": "Harbourview Conference Centre, situated moments from the central station, now offers flexible event spaces for organisations seeking a professional yet relaxed setting. Our largest hall accommodates up to three hundred delegates, while smaller rooms are ideally suited to workshops, interviews, and board meetings. Every booking includes high-speed wireless internet, adjustable lighting, and technical support from an experienced on-site team. Clients who reserve a full-day package before the end of the month will receive complimentary refreshments during the morning break. Unlike many city venues, Harbourview provides secure bicycle storage and discounted parking at a nearby facility for all registered guests. Catering menus emphasise locally sourced ingredients, and dietary requirements can be accommodated provided they are specified at least five days in advance. Whether you are launching a product or training new staff, our coordinators will tailor the layout to your precise requirements. Contact our events team today to arrange a guided tour and receive a quotation without any obligation.",
+   "questions": [
+    {
+     "type": "detail",
+     "q": "What is offered free to clients who book a full-day package early?",
+     "options": [
+      "Refreshments during the morning break",
+      "Secure bicycle storage for guests",
+      "A guided tour of the centre",
+      "Parking for every registered guest"
+     ],
+     "answer": 0,
+     "cue": "will receive complimentary refreshments during the morning break",
+     "explain": {
+      "correct": "Khách đặt gói cả ngày sớm được miễn phí đồ giải khát giờ nghỉ sáng.",
+      "distractors": [
+       "Chỗ để xe đạp an toàn là tiện ích chung, không phải ưu đãi đặt sớm.",
+       "Chuyến tham quan có hướng dẫn được mời mọi khách quan tâm.",
+       "Bãi đỗ xe chỉ được giảm giá chứ không miễn phí hoàn toàn."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about catering arrangements at Harbourview?",
+     "options": [
+      "Only vegetarian menus are available.",
+      "Food must be brought by clients.",
+      "Special diets require advance notification.",
+      "Menus use imported ingredients exclusively."
+     ],
+     "answer": 2,
+     "cue": "dietary requirements can be accommodated provided they are specified",
+     "explain": {
+      "correct": "Yêu cầu ăn kiêng đặc biệt cần báo trước ít nhất năm ngày.",
+      "distractors": [
+       "Bài không nói thực đơn chỉ có món chay cho khách.",
+       "Trung tâm cung cấp dịch vụ ăn uống nên khách không tự mang đồ ăn.",
+       "Nguyên liệu được nhấn mạnh là có nguồn gốc địa phương."
+      ]
+     }
+    },
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the advertisement?",
+     "options": [
+      "To recruit technical support staff",
+      "To announce discounted train tickets",
+      "To promote a local restaurant menu",
+      "To attract bookings for a conference venue"
+     ],
+     "answer": 3,
+     "cue": "now offers flexible event spaces for organisations",
+     "explain": {
+      "correct": "Quảng cáo giới thiệu không gian sự kiện để thu hút khách đặt chỗ.",
+      "distractors": [
+       "Đội hỗ trợ kỹ thuật được nhắc như dịch vụ, không phải tuyển dụng.",
+       "Ga trung tâm chỉ là vị trí, không bán vé tàu giảm giá.",
+       "Ẩm thực là dịch vụ phụ, không phải nhà hàng được quảng bá chính."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-035",
+   "level": "C1",
+   "kind": "text-chain",
+   "title": "Delivery Delay Discussion Thread",
+   "text": "[7:42 A.M.] James: Morning, Ama. The courier has just told me that the printed brochures will not arrive until Thursday afternoon because their main printing facility has reported a mechanical fault.\n[7:45 A.M.] Ama: That is later than promised. Our client presentation is scheduled for Friday morning, so we may still be all right.\n[7:47 A.M.] James: Possibly, but we also need time to check the brochures for printing errors before handing them to the client.\n[7:50 A.M.] Ama: Could we ask the courier to deliver a small sample box earlier, perhaps on Wednesday so that we can inspect the quality before the full shipment arrives?\n[7:53 A.M.] James: I already suggested that, and they said a partial delivery would involve an additional charge.\n[7:56 A.M.] Ama: The extra cost is probably justified if it allows us to detect any serious problems in advance.\n[8:01 A.M.] James: Agreed. I will confirm the sample delivery now and update the project schedule accordingly.\n[8:04 A.M.] Ama: Thanks. Please also warn the design team, in case any corrections need to be prepared quickly.",
+   "questions": [
+    {
+     "type": "chat-intent",
+     "q": "Why does Ama suggest requesting a sample box?",
+     "options": [
+      "To reduce the total delivery charge",
+      "To check for serious printing problems early",
+      "To postpone the client presentation",
+      "To give brochures to the design team"
+     ],
+     "answer": 1,
+     "cue": "allows us to detect any serious problems in advance",
+     "explain": {
+      "correct": "Ama muốn hộp mẫu sớm để phát hiện lỗi in nghiêm trọng trước.",
+      "distractors": [
+       "Giao một phần tốn thêm phí chứ không giảm tổng chi phí.",
+       "Buổi trình bày vẫn sáng thứ Sáu, không bị hoãn lại.",
+       "Đội thiết kế chỉ được cảnh báo để chuẩn bị sửa nếu cần."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "When is the client presentation scheduled?",
+     "options": [
+      "Thursday afternoon",
+      "Wednesday evening",
+      "Monday morning",
+      "Friday morning"
+     ],
+     "answer": 3,
+     "cue": "Our client presentation is scheduled for Friday morning",
+     "explain": {
+      "correct": "Buổi trình bày với khách hàng được lên lịch vào sáng thứ Sáu.",
+      "distractors": [
+       "Chiều thứ Năm là thời điểm tờ gấp dự kiến được giao.",
+       "Thứ Tư là thời điểm đề xuất giao hộp mẫu sớm hơn.",
+       "Sáng thứ Hai không được nhắc đến trong chuỗi tin nhắn."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What does James most likely do after the conversation?",
+     "options": [
+      "Confirm the partial delivery and update the schedule",
+      "Cancel the brochure order completely",
+      "Ask the client to print the brochures",
+      "Move the presentation to Thursday"
+     ],
+     "answer": 0,
+     "cue": "I will confirm the sample delivery now",
+     "explain": {
+      "correct": "James nói sẽ xác nhận giao mẫu và cập nhật lịch dự án.",
+      "distractors": [
+       "Đơn hàng không bị hủy, chỉ thay đổi cách giao hàng.",
+       "Khách hàng không được yêu cầu tự in tờ gấp.",
+       "Buổi trình bày không bị chuyển sang thứ Năm trong tin nhắn."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-036",
+   "level": "C1",
+   "kind": "notice",
+   "title": "Temporary Closure of North Entrance",
+   "text": "Visitors are advised that the north entrance to the central museum will be closed for essential maintenance from Monday until the following Sunday. During this period, all visitors should use the south entrance, which is fully accessible and located beside the museum cafe. School groups that have already booked guided tours will be met by staff at the south entrance at their scheduled times. The temporary closure is necessary because contractors will be replacing damaged stonework above the doorway, which currently presents a safety risk. Although the museum galleries will remain open as usual, the cloakroom near the north entrance will be unavailable throughout the week. Large bags may instead be stored free of charge at the information desk, subject to available space. We apologise for any inconvenience and appreciate your patience while this important conservation work is completed. Staff will be stationed near the closed doorway during opening hours to redirect anyone who arrives there by mistake.",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the notice?",
+     "options": [
+      "To advertise guided tours for school groups",
+      "To announce the opening of a museum cafe",
+      "To inform visitors about a temporary entrance closure",
+      "To recruit contractors for stonework repairs"
+     ],
+     "answer": 2,
+     "cue": "the north entrance to the central museum will be closed",
+     "explain": {
+      "correct": "Thông báo cho khách biết lối vào phía bắc tạm thời đóng cửa.",
+      "distractors": [
+       "Nhóm trường học chỉ được hướng dẫn điểm gặp thay thế.",
+       "Quán cà phê chỉ là mốc vị trí của lối vào phía nam.",
+       "Nhà thầu đã được thuê, thông báo không nhằm tuyển dụng."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which of the following is NOT true according to the notice?",
+     "options": [
+      "School tours are cancelled during maintenance.",
+      "The museum galleries will remain open.",
+      "The north cloakroom will be unavailable.",
+      "Large bags can be stored at the information desk."
+     ],
+     "answer": 0,
+     "cue": "met by staff at the south entrance",
+     "explain": {
+      "correct": "Chuyến tham quan trường học vẫn diễn ra, chỉ đổi điểm gặp gỡ.",
+      "distractors": [
+       "Các phòng trưng bày được nêu rõ vẫn mở như thường lệ.",
+       "Phòng gửi đồ phía bắc không sử dụng được suốt tuần đó.",
+       "Túi lớn có thể gửi miễn phí tại bàn thông tin."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "Why is the north entrance being closed?",
+     "options": [
+      "To expand the museum cafe",
+      "To install a new information desk",
+      "To create space for large bags",
+      "To replace damaged stonework safely"
+     ],
+     "answer": 3,
+     "cue": "contractors will be replacing damaged stonework above the doorway",
+     "explain": {
+      "correct": "Lối vào đóng để thay đá hư hỏng phía trên cửa an toàn.",
+      "distractors": [
+       "Quán cà phê không được mở rộng trong thông báo này.",
+       "Bàn thông tin đã tồn tại và chỉ nhận gửi túi thay thế.",
+       "Không gian túi lớn không phải lý do đóng lối vào."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-037",
+   "level": "C1",
+   "kind": "letter",
+   "title": "Response to Your Refund Request",
+   "text": "Dear Mr Alvarez, thank you for writing to us regarding the hiking boots you purchased from our online store last month. We sincerely apologise that the stitching separated after only a few walks, which clearly falls below the standard we expect. Having examined the photographs you provided, our quality team has approved a full refund, including the original delivery charge. The amount will be returned to your payment card within five working days, although your bank may require additional time to process it. There is no need to return the faulty boots, but we would be grateful if you could dispose of them responsibly. As a gesture of goodwill, we have also enclosed a voucher that can be used towards any future purchase in our stores. We value your custom and hope that this resolution restores your confidence in our products and customer service. Please do not hesitate to contact us if the refund has not appeared after ten working days.",
+   "questions": [
+    {
+     "type": "detail",
+     "q": "What has the company approved for Mr Alvarez?",
+     "options": [
+      "A replacement pair of boots",
+      "A full refund including delivery",
+      "A discount on his original purchase",
+      "Free repairs to the stitching"
+     ],
+     "answer": 1,
+     "cue": "approved a full refund, including the original delivery charge",
+     "explain": {
+      "correct": "Công ty phê duyệt hoàn tiền toàn bộ gồm cả phí giao hàng gốc.",
+      "distractors": [
+       "Công ty hoàn tiền chứ không gửi đôi giày thay thế.",
+       "Phiếu giảm giá cho lần mua sau, không giảm đơn hàng gốc.",
+       "Giày lỗi không cần trả lại để sửa chữa."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about the hiking boots?",
+     "options": [
+      "They were damaged by extreme weather.",
+      "They were the wrong size for the customer.",
+      "They were defective despite limited use.",
+      "They were purchased in a physical store."
+     ],
+     "answer": 2,
+     "cue": "the stitching separated after only a few walks",
+     "explain": {
+      "correct": "Đường chỉ bung sau vài lần đi bộ cho thấy giày bị lỗi.",
+      "distractors": [
+       "Thời tiết khắc nghiệt không được nhắc là nguyên nhân hư hỏng.",
+       "Kích cỡ giày không phải vấn đề được nêu trong thư.",
+       "Giày được mua từ cửa hàng trực tuyến, không phải trực tiếp."
+      ]
+     }
+    },
+    {
+     "type": "purpose",
+     "q": "Why did the company enclose a voucher?",
+     "options": [
+      "As a gesture of goodwill",
+      "To pay for returning the boots",
+      "To cover bank processing fees",
+      "To replace the promised refund"
+     ],
+     "answer": 0,
+     "cue": "As a gesture of goodwill, we have also enclosed a voucher",
+     "explain": {
+      "correct": "Phiếu giảm giá là cử chỉ thiện chí kèm theo khoản hoàn tiền.",
+      "distractors": [
+       "Khách không cần trả giày nên không cần phí gửi lại.",
+       "Phí ngân hàng không được nhắc trong thư này.",
+       "Phiếu bổ sung cho hoàn tiền chứ không thay thế khoản đó."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-038",
+   "level": "C1",
+   "kind": "announcement",
+   "title": "New Direct Train Service",
+   "text": "Passengers travelling between the capital and the coastal city of Brenton will benefit from a new direct train service beginning next month. Trains will depart every two hours during the day, reducing the current journey time by approximately forty minutes. The improvement has been made possible by the completion of a new bridge, which eliminates the need to change trains at Millford. Standard tickets purchased in advance will be considerably cheaper than those bought on the day of travel. Reserved seating will be available at no extra cost, and each train will include a quiet carriage for passengers who wish to work. Cyclists should note that bicycle spaces are limited and must be booked at least one day before departure. Further details, including the full timetable, will be displayed at stations and published in the updated passenger guide next week. Passengers are encouraged to check the revised timetable carefully, because some connecting local services have also been retimed to improve reliability.",
+   "questions": [
+    {
+     "type": "detail",
+     "q": "How much time will the new service save passengers?",
+     "options": [
+      "About twenty minutes",
+      "About two hours",
+      "About one day",
+      "About forty minutes"
+     ],
+     "answer": 3,
+     "cue": "reducing the current journey time by approximately forty minutes",
+     "explain": {
+      "correct": "Dịch vụ mới rút ngắn thời gian hành trình khoảng bốn mươi phút.",
+      "distractors": [
+       "Hai mươi phút không phải con số được nêu trong thông báo.",
+       "Hai giờ là tần suất tàu khởi hành ban ngày.",
+       "Một ngày là thời hạn đặt chỗ xe đạp trước."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "Why will passengers no longer need to change at Millford?",
+     "options": [
+      "Tickets must be bought in advance.",
+      "A new bridge has been completed.",
+      "A quiet carriage has been added.",
+      "Bicycle spaces are now limited."
+     ],
+     "answer": 1,
+     "cue": "completion of a new bridge, which eliminates the need to change trains",
+     "explain": {
+      "correct": "Cầu mới hoàn thành nên không cần đổi tàu tại Millford nữa.",
+      "distractors": [
+       "Vé mua trước rẻ hơn nhưng không liên quan đến đổi tàu.",
+       "Toa yên tĩnh phục vụ hành khách muốn làm việc trên tàu.",
+       "Chỗ xe đạp hạn chế không ảnh hưởng việc đổi tàu."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which of the following is NOT true about the new trains?",
+     "options": [
+      "Trains depart every two hours during the day.",
+      "Advance tickets are cheaper than same-day tickets.",
+      "Reserved seating costs extra money.",
+      "Bicycle spaces must be booked in advance."
+     ],
+     "answer": 2,
+     "cue": "Reserved seating will be available at no extra cost",
+     "explain": {
+      "correct": "Chỗ ngồi đặt trước miễn phí, không tốn thêm tiền như phương án sai.",
+      "distractors": [
+       "Tàu khởi hành hai giờ một chuyến vào ban ngày.",
+       "Vé mua trước rẻ hơn đáng kể so với mua trong ngày.",
+       "Chỗ xe đạp phải đặt ít nhất một ngày trước."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-039",
+   "level": "C1",
+   "kind": "article",
+   "title": "Cities Invest in Urban Trees",
+   "text": "As summer temperatures continue to rise, many city councils are treating urban trees not merely as decoration but as essential infrastructure. Mature trees provide shade that can lower street temperatures noticeably, while their leaves absorb pollutants and intercept heavy rainfall. Consequently, several municipalities now require developers to preserve existing trees or plant replacements whenever new buildings are constructed. However, planting alone is insufficient, because young trees frequently die when watering and maintenance are neglected during their first years. Arborists therefore argue that budgets should prioritise long-term care rather than simply maximising the number of saplings planted each spring. Residents also play a crucial role, since local volunteers often monitor newly planted trees and report damage to the authorities. Although the benefits accumulate gradually, cities that invest consistently are likely to become healthier, quieter, and more resilient places to live. Such investment also creates skilled local employment, ranging from nursery production and planting to inspection, pruning, and long-term ecological monitoring work.",
+   "questions": [
+    {
+     "type": "main-idea",
+     "q": "What is the main idea of the article?",
+     "options": [
+      "Urban trees should be treated as vital city infrastructure.",
+      "Developers should stop constructing new buildings in cities.",
+      "Volunteers should replace professional arborists entirely.",
+      "Rainfall is the greatest threat to modern cities."
+     ],
+     "answer": 0,
+     "cue": "treating urban trees not merely as decoration but as essential infrastructure",
+     "explain": {
+      "correct": "Bài nhấn mạnh cây đô thị là hạ tầng thiết yếu của thành phố.",
+      "distractors": [
+       "Nhà phát triển vẫn xây dựng nhưng phải giữ hoặc trồng cây thay thế.",
+       "Tình nguyện viên hỗ trợ theo dõi, không thay thế chuyên gia cây xanh.",
+       "Mưa lớn chỉ là một yếu tố cây giúp giảm thiểu."
+      ]
+     }
+    },
+    {
+     "type": "vocab",
+     "q": "The word resilient in the article is closest in meaning to what?",
+     "options": [
+      "Expensive to maintain",
+      "Crowded with residents",
+      "Sensitive to pollution",
+      "Able to recover from difficulties"
+     ],
+     "answer": 3,
+     "cue": "more resilient places to live",
+     "explain": {
+      "correct": "Resilient nghĩa là có khả năng chống chịu và phục hồi trước khó khăn.",
+      "distractors": [
+       "Từ này không chỉ chi phí bảo trì cao của thành phố.",
+       "Đông dân cư không phải nghĩa của resilient trong bài.",
+       "Nhạy cảm với ô nhiễm trái ngược ý khả năng chống chịu."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "Why do arborists criticise focusing only on planting numbers?",
+     "options": [
+      "Saplings grow too quickly in spring.",
+      "Young trees need sustained care to survive.",
+      "Residents dislike newly planted trees.",
+      "Developers refuse to preserve mature trees."
+     ],
+     "answer": 1,
+     "cue": "young trees frequently die when watering and maintenance are neglected",
+     "explain": {
+      "correct": "Cây non thường chết nếu tưới nước và chăm sóc bị bỏ bê.",
+      "distractors": [
+       "Cây non không được nói là lớn quá nhanh vào mùa xuân.",
+       "Cư dân hỗ trợ theo dõi cây, không phản đối việc trồng.",
+       "Quy định yêu cầu giữ cây hoặc trồng cây thay thế."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-040",
+   "level": "C1",
+   "kind": "email",
+   "title": "Keynote Invitation for Logistics Forum",
+   "text": "Dear Dr Patel, on behalf of the organising committee, I am delighted to invite you to deliver the keynote address at our annual sustainability forum. The event will bring together researchers, policymakers, and business leaders who are interested in practical approaches to reducing industrial waste. Your recent work on circular manufacturing would provide an ideal opening perspective, particularly because it connects academic research with commercial application. The forum will take place over two days in October at the Riverside Convention Hall, and your session is provisionally scheduled for the first morning. We will cover your travel and accommodation expenses, and a modest honorarium will also be provided in recognition of your contribution. If you are able to accept, we would appreciate receiving a brief biography and presentation title by the end of next month. Please let us know if you require any particular technical equipment or if a different time would suit you better. We sincerely hope you will join us for what promises to be a stimulating and influential gathering.",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of this email?",
+     "options": [
+      "To ask Dr Patel to organise a forum",
+      "To sell tickets for a sustainability event",
+      "To invite Dr Patel to give a keynote address",
+      "To request funding for industrial research"
+     ],
+     "answer": 2,
+     "cue": "invite you to deliver the keynote address",
+     "explain": {
+      "correct": "Email mời Tiến sĩ Patel phát biểu chính tại diễn đàn thường niên.",
+      "distractors": [
+       "Ủy ban tổ chức gửi lời mời, không nhờ bà tổ chức diễn đàn.",
+       "Email không bán vé cho người tham dự sự kiện.",
+       "Không có yêu cầu tài trợ nghiên cứu trong email này."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What will the organisers pay for if Dr Patel accepts?",
+     "options": [
+      "Travel and accommodation expenses",
+      "Her research team salaries",
+      "Printing of her recent book",
+      "Tickets for business leaders"
+     ],
+     "answer": 0,
+     "cue": "We will cover your travel and accommodation expenses",
+     "explain": {
+      "correct": "Ban tổ chức chi trả chi phí đi lại và ăn ở cho diễn giả.",
+      "distractors": [
+       "Lương nhóm nghiên cứu không được nhắc trong lời mời.",
+       "Việc in sách không thuộc khoản chi ban tổ chức hứa trả.",
+       "Vé cho lãnh đạo doanh nghiệp không được đề cập."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "Why was Dr Patel chosen for the opening session?",
+     "options": [
+      "She lives near the convention hall.",
+      "She previously organised the annual forum.",
+      "She specialises in travel and accommodation.",
+      "Her work links research with practical business use."
+     ],
+     "answer": 3,
+     "cue": "connects academic research with commercial application",
+     "explain": {
+      "correct": "Nghiên cứu của bà kết nối học thuật với ứng dụng thương mại thực tiễn.",
+      "distractors": [
+       "Nơi ở của bà không được nhắc trong email mời.",
+       "Bà không được nêu là người từng tổ chức diễn đàn.",
+       "Chuyên môn của bà là sản xuất tuần hoàn, không phải du lịch."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+[
+ {
+  "id": "I091",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "ru",
+  "content": {
+   "wrong": "Who is on the photo?",
+   "right": "Who is in the photo?",
+   "explanation_in_lang": "«На фото», «на картинке» → in the photo, in the picture.",
+   "lang": "ru"
+  }
+ },
+ {
+  "id": "I092",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "allergic",
+   "why": "Allergic goes with to.",
+   "w": "I am allergic with peanuts.",
+   "r": "I am allergic to peanuts.",
+   "ex": [
+    "She is allergic to cats.",
+    "Are you allergic to milk?"
+   ],
+   "mem": "Allergic to"
+  }
+ },
+ {
+  "id": "I093",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Your first day at a new job",
+   "you": "Introduce yourself, ask about your desk and login, ask about working hours and meet your manager.",
+   "turn": {
+    "a": [
+     "It is in Room 2. Your line manager, Paul, will come after it.",
+     "It's in Room 2 on this floor. After that, your line manager, Paul, will come and meet you.",
+     "It's in Room 2, just down the corridor. Afterwards your line manager, Paul, will take you through your first-week plan and introduce you to the team."
+    ],
+    "h": [
+     "Thank you, Natalie. I am happy to meet Paul.",
+     "Thank you, Natalie. You've been really helpful. I'm looking forward to meeting Paul.",
+     "Thank you, Natalie, you've made me feel very welcome. I'm looking forward to meeting Paul and getting stuck in."
+    ],
+    "tip": "Cảm ơn và mong gặp quản lý",
+    "br": [
+     [
+      "thank|helpful|welcome|appreciate",
+      "My pleasure."
+     ],
+     [
+      "paul|manager|meet|team",
+      "He's lovely, you'll like him."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I094",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "ru+th",
+  "content": {
+   "word": "possible",
+   "pos": "adj",
+   "ipaUK": "/ˈpɒsəbəl/",
+   "ipaUS": "/ˈpɑːsəbl/",
+   "vi": "có thể",
+   "def": "having a chance of happening, or being true",
+   "example": "Is it possible to change my booking?",
+   "translations": {
+    "ru": "возможный",
+    "th": "เป็นไปได้, บางที"
+   }
+  }
+ },
+ {
+  "id": "I095",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "de+es",
+  "content": {
+   "word": "such",
+   "pos": "det",
+   "ipaUK": "/sʌtʃ/",
+   "ipaUS": "(same)",
+   "vi": "như vậy",
+   "def": "so like, or similar",
+   "example": "I have never seen such a beautiful sunset.",
+   "translations": {
+    "de": "solche, so",
+    "es": "semejante, tal"
+   }
+  }
+ },
+ {
+  "id": "I096",
+  "kind": "exam-readtest",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "Surviving the Furnace: How Desert Plants Endure",
+   "n": 9,
+   "text": "Deep roots – mesquite tree: a ___ that may reach more than 50 metres below ground.",
+   "a": [
+    "taproot"
+   ],
+   "cue": "send a taproot deep underground in search of permanent water"
+  }
+ },
+ {
+  "id": "I097",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "desire",
+   "why": "Desire is followed by for or to.",
+   "w": "He has a strong desire of success.",
+   "r": "He has a strong desire for success.",
+   "ex": [
+    "I have no desire to move.",
+    "Her desire for change grew."
+   ],
+   "mem": "Desire FOR"
+  }
+ },
+ {
+  "id": "I098",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "ko+pt",
+  "content": {
+   "word": "protect",
+   "pos": "v",
+   "ipaUK": "/prəˈtekt/",
+   "ipaUS": "(same)",
+   "vi": "bảo vệ",
+   "def": "to defend someone or something from harm or danger",
+   "example": "Sunscreen helps to protect your skin.",
+   "translations": {
+    "ko": "보호하다; 지키다",
+    "pt": "proteger"
+   }
+  }
+ },
+ {
+  "id": "I099",
+  "kind": "match-tr",
+  "level": "A1",
+  "lang": "hi",
+  "content": {
+   "en": "Anything else?",
+   "gloss": "Do you want more?",
+   "lang": "hi",
+   "translation": "और कुछ?"
+  }
+ },
+ {
+  "id": "I100",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "de",
+  "content": {
+   "vi_source": "những lần gắn bó rồi chia xa lặp đi lặp lại",
+   "lang": "de",
+   "translation": "wiederholte Bindungen und Trennungen"
+  }
+ },
+ {
+  "id": "I101",
+  "kind": "exam-readtest",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "context": "The Box That Changed the World",
+   "n": 5,
+   "text": "In the 1960s, one company's containers could usually be handled by another company's equipment.",
+   "a": "FALSE",
+   "cue": "a box designed for one firm's ships often could not be lifted by another firm's cranes"
+  }
+ },
+ {
+  "id": "I102",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "graduate",
+   "why": "Use from after graduate before a school or university.",
+   "w": "She graduated university in 2019.",
+   "r": "She graduated from university in 2019.",
+   "ex": [
+    "He graduated from high school last year.",
+    "When did you graduate from college?"
+   ],
+   "mem": "Graduate FROM somewhere"
+  }
+ },
+ {
+  "id": "I103",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "es",
+  "content": {
+   "vi_source": "Hành động bắt đầu trong quá khứ và còn tiếp diễn → hiện tại hoàn thành + since.",
+   "lang": "es",
+   "translation": "Una acción que comenzó en el pasado y continúa → presente perfecto + desde."
+  }
+ },
+ {
+  "id": "I104",
+  "kind": "grammar-quiz",
+  "level": "C1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Subjunctive & Mandative Structures",
+   "q": "Câu nào cùng nghĩa? “Drivers must be tested every ten years. This is necessary.”",
+   "options": [
+    "It is necessary that drivers are test every ten years.",
+    "It is necessary drivers to be tested every ten years.",
+    "It is necessary that drivers be tested every ten years.",
+    "It is necessary that drivers testing every ten years."
+   ],
+   "answer": 2,
+   "explain": "Sau It is necessary/essential/vital that… dùng thể giả định: S + be + V3 (bị động) hoặc S + V nguyên mẫu, không chia theo chủ ngữ → drivers be tested. \"are test\" sai dạng bị động, \"to be tested\" thiếu that + S, \"testing\" không có động từ chính."
+  }
+ },
+ {
+  "id": "I105",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "ru+th",
+  "content": {
+   "word": "brush up on",
+   "pos": "phr v",
+   "ipaUK": "/ˌbrʌʃ ˈʌp ɒn/",
+   "ipaUS": "/ˌbrʌʃ ˈʌp ɑːn/",
+   "vi": "ôn lại, trau dồi lại",
+   "def": "to practise and improve a skill you have not used for some time",
+   "example": "You might want to brush up on your algebra before the statistics course.",
+   "translations": {
+    "ru": "освежить в памяти",
+    "th": "แปรงขึ้น"
+   }
+  }
+ },
+ {
+  "id": "I106",
+  "kind": "grammar-drill",
+  "level": "C2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Conditional Nuance and Implied Conditions",
+   "t": "rewrite",
+   "q": "If you should change your mind, let me know. (đảo ngữ)",
+   "start": "Should",
+   "a": [
+    "Should you change your mind, let me know."
+   ],
+   "ex": "Bỏ If, đảo should lên đầu. Câu hoàn chỉnh: Should you change your mind, let me know."
+  }
+ },
+ {
+  "id": "I107",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "ko",
+  "content": {
+   "wrong": "Many student came to the lecture.",
+   "right": "Many students came to the lecture.",
+   "explanation_in_lang": "한국어는 '들'을 자주 생략하지만, 영어는 복수일 때 명사에 반드시 -s를 붙입니다.",
+   "lang": "ko"
+  }
+ },
+ {
+  "id": "I108",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "pt",
+  "content": {
+   "wrong": "Is raining again.",
+   "right": "It is raining again.",
+   "explanation_in_lang": "O inglês sempre exige sujeito: use it para tempo, clima, horas e distâncias.",
+   "lang": "pt"
+  }
+ },
+ {
+  "id": "I109",
+  "kind": "vocab",
+  "level": "A1",
+  "lang": "zh+ar",
+  "content": {
+   "word": "one",
+   "pos": "num",
+   "ipaUK": "/wʌn/",
+   "ipaUS": "(same)",
+   "vi": "một",
+   "def": "number 1",
+   "example": "I have one brother and two sisters.",
+   "translations": {
+    "zh": "一, 之一",
+    "ar": "فرد"
+   }
+  }
+ },
+ {
+  "id": "I110",
+  "kind": "exam-readtest",
+  "level": "C1",
+  "lang": "en",
+  "content": {
+   "context": "Money in Separate Jars",
+   "n": 37,
+   "text": "Families on tight budgets may put money for rent, food and transport into separate ___.",
+   "a": [
+    "envelopes"
+   ],
+   "cue": "divide its cash into envelopes marked for rent, food and transport"
+  }
+ },
+ {
+  "id": "I111",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, choose from the sections A–D. The sections may be chosen more than once. Four scientists write about a time when a project did not go to plan.",
+   "n": 49,
+   "text": "discovered that an apparent failure suited a purpose nobody had planned",
+   "a": "B",
+   "cue": "exactly what surgeons needed",
+   "explain": "Tomas's useless glue turned out to be ideal for surgical dressings. This was an unplanned use."
+  }
+ },
+ {
+  "id": "I112",
+  "kind": "vocab",
+  "level": "C2",
+  "lang": "hi+id",
+  "content": {
+   "word": "causation",
+   "pos": "n",
+   "ipaUK": "/kɔːˈzeɪʃən/",
+   "ipaUS": "/kɔːˈzeɪʃn/",
+   "vi": "quan hệ nhân quả",
+   "def": "the relationship where one thing directly causes another",
+   "example": "Correlation alone does not prove causation, so the authors interpret results cautiously.",
+   "translations": {
+    "hi": "करणीय संबंध",
+    "id": "hal menyebabkan, hubungan sebab dan akibat"
+   }
+  }
+ },
+ {
+  "id": "I113",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "Six sentences have been removed from the text. Choose from the sentences A–G the one which fits each gap (37–42). There is one extra sentence which you do not need to use.",
+   "n": 38,
+   "text": "Gap 38",
+   "a": "D",
+   "cue": "Passengers are given a small cabin",
+   "explain": "After \"no pools, no entertainers, no shops\", sentence D says what you do get. The next sentence then gives details of the simple life."
+  }
+ },
+ {
+  "id": "I114",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "ar+de",
+  "content": {
+   "word": "upon",
+   "pos": "prep",
+   "ipaUK": "/əˈpɒn/",
+   "ipaUS": "/əˈpɑːn/",
+   "vi": "trên, ngay khi",
+   "def": "more formal term for on",
+   "example": "Upon arrival, please go to the reception desk.",
+   "translations": {
+    "ar": "على",
+    "de": "auf"
+   }
+  }
+ },
+ {
+  "id": "I115",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "fr",
+  "content": {
+   "wrong": "He made me to wait for an hour.",
+   "right": "He made me wait for an hour.",
+   "explanation_in_lang": "Après make ou let + complément, on emploie l'infinitif sans to (« il m'a fait attendre »).",
+   "lang": "fr"
+  }
+ },
+ {
+  "id": "I116",
+  "kind": "grammar-quiz",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "The Verb \"be\": am / is / are",
+   "q": "Câu nào đúng?",
+   "options": [
+    "Where your keys are?",
+    "Where are your keys?",
+    "Where is your keys?",
+    "Where your keys?"
+   ],
+   "answer": 1,
+   "explain": "Câu hỏi với be: từ để hỏi + be + chủ ngữ → Where are your keys? Keys là số nhiều nên dùng are, không dùng is; hai câu còn lại sai trật tự hoặc thiếu be."
+  }
+ },
+ {
+  "id": "I117",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "de+es",
+  "content": {
+   "word": "stereo",
+   "pos": "n",
+   "ipaUK": "/ˈsteriəʊ/",
+   "ipaUS": "/ˈsterioʊ/",
+   "vi": "dàn âm thanh",
+   "def": "equipment for playing music",
+   "example": "The new company car comes with a high-quality stereo system.",
+   "translations": {
+    "de": "Stereo",
+    "es": "estéreo"
+   }
+  }
+ },
+ {
+  "id": "I118",
+  "kind": "match-tr",
+  "level": "A1",
+  "lang": "zh",
+  "content": {
+   "en": "That's so kind.",
+   "gloss": "You are very nice.",
+   "lang": "zh",
+   "translation": "你真好。"
+  }
+ },
+ {
+  "id": "I119",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "zh+ar",
+  "content": {
+   "word": "be eligible for",
+   "pos": "phrase",
+   "ipaUK": "/biː ˈelɪdʒəbl fə/",
+   "ipaUS": "/bi ˈelədʒəbl fər/",
+   "vi": "đủ điều kiện để",
+   "def": "to have the right to receive or do something",
+   "example": "Employees are eligible for a bonus after one year of service.",
+   "translations": {
+    "zh": "有资格获得",
+    "ar": "تكون مؤهلة ل"
+   }
+  }
+ },
+ {
+  "id": "I120",
+  "kind": "l1-note",
+  "level": "?",
+  "lang": "zh",
+  "content": {
+   "wrong": "I have dog.",
+   "right": "I have a dog.",
+   "explanation_in_lang": "汉语没有冠词；单数可数名词前要加 a/an/the（或 my、this 等）。",
+   "lang": "zh"
+  }
+ }
+]

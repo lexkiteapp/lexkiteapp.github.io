@@ -1,0 +1,527 @@
+[
+ {
+  "id": "I361",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, choose the correct answer.",
+   "n": 18,
+   "q": "What is going to happen next month?",
+   "options": [
+    "Omar will go to another school.",
+    "A friend will come to see Omar.",
+    "Omar's team will play a match."
+   ],
+   "a": 1,
+   "cue": "my best friend from my old school is going to visit me",
+   "explain": "His old friend will visit him. The team's first match was last week, not next month."
+  }
+ },
+ {
+  "id": "I362",
+  "kind": "speaking",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "question": "Can a hobby ever turn into a successful career?",
+   "a": "Yes, definitely, and it's becoming more common thanks to the internet. Social media has made it possible for people to share their passion with a huge audience, so a cooking hobby might become a popular YouTube channel or a small online business. I know someone who started making handmade jewellery for fun and now sells it full-time. However, I think there's a risk too. Once a hobby becomes your livelihood, you have to deal with deadlines, customers and financial pressure, and the joy can sometimes fade. So it can work, but it requires business skills, not just passion.",
+   "vocab": [
+    [
+     "share their passion with",
+     "chia sẻ đam mê với"
+    ],
+    [
+     "livelihood",
+     "kế sinh nhai"
+    ],
+    [
+     "the joy can fade",
+     "niềm vui có thể phai nhạt"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "I363",
+  "kind": "match-tr",
+  "level": "A1",
+  "lang": "ar",
+  "content": {
+   "en": "next door",
+   "gloss": "in the house beside yours",
+   "lang": "ar",
+   "translation": "في البيت المجاور"
+  }
+ },
+ {
+  "id": "I364",
+  "kind": "grammar-drill",
+  "level": "B1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Plural Nouns",
+   "t": "rewrite",
+   "q": "This analysis is based on a new hypothesis.",
+   "start": "These",
+   "a": [
+    "These analyses are based on new hypotheses.",
+    "These analyses are based on a new hypothesis."
+   ],
+   "ex": "Đổi sang số nhiều: this → these, is → are; analysis → analyses, hypothesis → hypotheses (-is → -es)."
+  }
+ },
+ {
+  "id": "I365",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "tr",
+  "content": {
+   "vi_source": "Tăng nguồn cung giúp giảm giá nhà, giúp người trẻ sở hữu nhà.",
+   "lang": "tr",
+   "translation": "Artan arz, ev fiyatlarının düşmesine yardımcı olarak gençlerin ev sahibi olmasına yardımcı oluyor."
+  }
+ },
+ {
+  "id": "I366",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "tracking number",
+   "why": "You track a package with a tracking number.",
+   "w": "What is my follow number?",
+   "r": "What is my tracking number?",
+   "ex": [
+    "I got a tracking number by email.",
+    "Enter your tracking number on the website."
+   ],
+   "mem": "track the package = TRACKING number"
+  }
+ },
+ {
+  "id": "I367",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "favour",
+   "why": "The usual phrase is do someone a favour.",
+   "w": "Can you make me a favour?",
+   "r": "Can you do me a favour?",
+   "ex": [
+    "Could you do me a favour?",
+    "He did us a big favour."
+   ],
+   "mem": "Do me a favour"
+  }
+ },
+ {
+  "id": "I368",
+  "kind": "vocab",
+  "level": "B2",
+  "lang": "hi+id",
+  "content": {
+   "word": "on the go",
+   "pos": "idiom",
+   "ipaUK": "/ɒn ðə ɡəʊ/",
+   "ipaUS": "/ɑːn ðə ɡoʊ/",
+   "vi": "bận rộn, luôn chân luôn tay",
+   "def": "very busy and active all the time",
+   "example": "As a nurse, my mum is always on the go.",
+   "translations": {
+    "hi": "गतिमय, गिरावट की हालत में",
+    "id": "dalam perjalanan"
+   }
+  }
+ },
+ {
+  "id": "I369",
+  "kind": "match-tr",
+  "level": "A1",
+  "lang": "tr",
+  "content": {
+   "en": "What can I get for you?",
+   "gloss": "What would you like?",
+   "lang": "tr",
+   "translation": "Ne alırsınız?"
+  }
+ },
+ {
+  "id": "I370",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "Viewing a flat to rent",
+   "you": "Look round the flat, ask about the rent, the deposit and which bills are included, and say if you want to take it.",
+   "turn": {
+    "a": [
+     "One year. You can move in next month. Do you like it?",
+     "It's a twelve-month tenancy, and it's available from the first of next month. What do you think?",
+     "It's a twelve-month tenancy, available from the first of next month. I should say there's another couple viewing this afternoon, so what did you think of it?"
+    ],
+    "h": [
+     "I like it. I want to take it.",
+     "I like it very much. I'd like to take it, please.",
+     "I'm very interested, to be honest. I'd like to take it, so what do I need to do to secure it before the other couple comes?"
+    ],
+    "tip": "Nói bạn muốn thuê và hỏi bước tiếp theo",
+    "br": [
+     [
+      "take|want|like|interested|rent",
+      "Wonderful. I'll prepare the form."
+     ],
+     [
+      "secure|do|next|form|deposit|reserve",
+      "You sign the form and pay a holding deposit."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I371",
+  "kind": "vocab",
+  "level": "C1",
+  "lang": "ja+ko",
+  "content": {
+   "word": "intensive farming",
+   "pos": "n",
+   "ipaUK": "/ɪnˌtensɪv ˈfɑːmɪŋ/",
+   "ipaUS": "/ɪnˈtensɪv ˈfɑːrmɪŋ/",
+   "vi": "thâm canh",
+   "def": "a method of farming that uses chemicals and machines to produce as much as possible",
+   "example": "Intensive farming produces cheap food but damages soil quality over time.",
+   "translations": {
+    "ja": "集約農業",
+    "ko": "고농축 농법"
+   }
+  }
+ },
+ {
+  "id": "I372",
+  "kind": "grammar-drill",
+  "level": "A1",
+  "lang": "vi",
+  "content": {
+   "lesson": "Can / Can't: Ability, Permission and Requests",
+   "t": "error",
+   "parts": [
+    "Can",
+    "you",
+    "swimming",
+    "very fast?"
+   ],
+   "w": 2,
+   "fix": "swim",
+   "ex": "Sau can là nguyên mẫu swim. Câu đúng: Can you swim very fast?"
+  }
+ },
+ {
+  "id": "I373",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "fr",
+  "content": {
+   "vi_source": "làm xói mòn các nền văn hóa địa phương",
+   "lang": "fr",
+   "translation": "éroder les cultures locales"
+  }
+ },
+ {
+  "id": "I374",
+  "kind": "exam-cambridge",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "context": "For each question, choose the correct answer.",
+   "n": 13,
+   "q": "What happened with the dog Bruno?",
+   "options": [
+    "He ran away from the shelter.",
+    "He slowly learned to trust Nina.",
+    "He found a new family."
+   ],
+   "a": 1,
+   "cue": "until he trusted me",
+   "explain": "Nina sat next to Bruno for weeks \"until he trusted me\". Nothing is said about him running away or leaving."
+  }
+ },
+ {
+  "id": "I375",
+  "kind": "roleplay",
+  "level": "B1",
+  "lang": "en",
+  "content": {
+   "scene": "Giving feedback to a colleague",
+   "you": "Start kindly, describe the specific problem without blaming, suggest a fix, and agree on a deadline.",
+   "turn": {
+    "a": [
+     "Okay. What is the problem?",
+     "Okay. What's the issue?",
+     "Sure, go ahead. What have you spotted?"
+    ],
+    "h": [
+     "I noticed that the sales numbers on page two and page five are different.",
+     "I noticed that the sales figures on page two don't match the ones on page five.",
+     "I noticed that the sales figures on page two don't match the ones in the summary on page five, and I'm worried someone might question that."
+    ],
+    "tip": "Nêu vấn đề cụ thể, không trách móc",
+    "br": [
+     [
+      "number|figure|page|differ|match|inconsistent",
+      "Oh... let me look."
+     ],
+     [
+      "worry|question|client|board",
+      "Yes, I see why that matters."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I376",
+  "kind": "story-q",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "story": "carlos: Welcome back to Lexkite Radio. Today: our mornings! / ama: I wake up at six thirty. First, I drink a glass of water. / carlos: Six thirty? That's early! I get up at seven fifteen. / ama: Then I go for a short walk before work. / carlos: I usually have eggs and toast for breakfast. / ama: I never skip breakfast. It gives me energy. / carlos: Good advice! That's all for today. Bye!",
+   "at": 6,
+   "type": "q",
+   "q": "What time does Ama wake up?",
+   "options": [
+    "At six thirty",
+    "At seven fifteen",
+    "At seven thirty"
+   ],
+   "answer": 0,
+   "why": "Ama: “I wake up at six thirty. First, I drink a glass of water.” → At six thirty"
+  }
+ },
+ {
+  "id": "I377",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "member",
+   "why": "Member takes of.",
+   "w": "He is a member in our club.",
+   "r": "He is a member of our club.",
+   "ex": [
+    "All members of staff came.",
+    "Become a member of the gym."
+   ],
+   "mem": "Member of"
+  }
+ },
+ {
+  "id": "I378",
+  "kind": "roleplay",
+  "level": "A2",
+  "lang": "en",
+  "content": {
+   "scene": "A haircut at the hairdresser",
+   "you": "Say how you want your hair cut, answer a question about the length, and say if you like the result.",
+   "turn": {
+    "a": [
+     "Hi! Take a seat. What would you like today?",
+     "Hi there! Take a seat. What are we doing today?",
+     "Hello! Do take a seat. So, what are we doing with your hair today?"
+    ],
+    "h": [
+     "A haircut, please. Not too short.",
+     "Just a trim, please. I want to keep most of the length.",
+     "Just a trim, please. I'd like to keep most of the length, but it's got a bit straggly at the ends."
+    ],
+    "tip": "Nói bạn muốn cắt kiểu gì",
+    "br": [
+     [
+      "trim|cut|haircut|short|length",
+      "Okay, no problem."
+     ],
+     [
+      "change|style|layer|new",
+      "Great, let's talk about it."
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "I379",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "deserve",
+   "why": "Deserve is followed by to plus base form.",
+   "w": "She deserves getting a raise.",
+   "r": "She deserves to get a raise.",
+   "ex": [
+    "You deserve a break.",
+    "They deserve to win."
+   ],
+   "mem": "Deserve TO"
+  }
+ },
+ {
+  "id": "I380",
+  "kind": "grammar-drill",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "lesson": "Spelling & Pronunciation of -ed, -ing and -s",
+   "t": "rewrite",
+   "q": "The dog lies on the sofa every afternoon.",
+   "start": "At the moment, the dog",
+   "a": [
+    "At the moment, the dog is lying on the sofa."
+   ],
+   "ex": "At the moment → hiện tại tiếp diễn; lie → lying (đổi ie → y trước -ing)."
+  }
+ },
+ {
+  "id": "I381",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "es",
+  "content": {
+   "vi_source": "Nói một lý do ngắn và thêm lời ấm áp ở cuối. Đừng bỏ đi giữa chừng câu.",
+   "lang": "es",
+   "translation": "Da una breve razón y di algo cálido al final. Nunca te alejes en medio de una oración."
+  }
+ },
+ {
+  "id": "I382",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "pt",
+  "content": {
+   "vi_source": "Chúc ai điều có thể xảy ra → hope. Lỗi do dịch \"chúc/mong\" thành wish.",
+   "lang": "pt",
+   "translation": "Desejar a alguém algo que possa acontecer → esperança. Os alunos costumam usar o desejo quando a esperança é necessária."
+  }
+ },
+ {
+  "id": "I383",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "tr",
+  "content": {
+   "vi_source": "Câu nào là dạng danh từ hóa của: \"The government failed to act, which made the crisis worse.\"",
+   "lang": "tr",
+   "translation": "Hangi cümle şu cümlenin nominalleştirilmiş şeklidir: \"The government failed to act, which made the crisis worse.\""
+  }
+ },
+ {
+  "id": "I384",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "ja",
+  "content": {
+   "vi_source": "Lưỡi cao ở phía sau nhưng thả lỏng hơn /uː/. Môi tròn nhẹ, không chu mạnh. Âm ngắn.",
+   "lang": "ja",
+   "translation": "舌は後ろの高い位置にありますが、よりリラックスした /uː/ です。唇は少し丸く、あまり尖っていません。短い。"
+  }
+ },
+ {
+  "id": "I385",
+  "kind": "story-q",
+  "level": "A1",
+  "lang": "en",
+  "content": {
+   "story": "ama: Hello and welcome to Lexkite Radio! I'm Ama. / carlos: And I'm Carlos. Today we're talking about weekend plans. / ama: Carlos, what are you doing this weekend? / carlos: On Saturday, I'm going to the beach with my family. / ama: That sounds fun! I'm staying home. I want to read a good book. / carlos: Nice. And on Sunday? / ama: On Sunday, I'm making dinner for my friends. / carlos: Great! Thanks for listening, everyone. See you next time!",
+   "at": 7,
+   "type": "q",
+   "q": "What is Ama doing on Sunday?",
+   "options": [
+    "Making dinner for friends",
+    "Visiting her family",
+    "Going to the beach"
+   ],
+   "answer": 0,
+   "why": "Ama: “On Sunday, I'm making dinner for my friends.” → Making dinner for friends"
+  }
+ },
+ {
+  "id": "I386",
+  "kind": "gold",
+  "level": "?",
+  "lang": "en",
+  "content": {
+   "word": "milk",
+   "why": "Milk is uncountable, so we say much milk.",
+   "w": "There are too many milks in my coffee.",
+   "r": "There is too much milk in my coffee.",
+   "ex": [
+    "Add some milk.",
+    "The milk is sour."
+   ],
+   "mem": "Milk is uncountable"
+  }
+ },
+ {
+  "id": "I387",
+  "kind": "vocab",
+  "level": "A2",
+  "lang": "de+es",
+  "content": {
+   "word": "eat out",
+   "pos": "phr v",
+   "ipaUK": "/iːt ˈaʊt/",
+   "ipaUS": "(same)",
+   "vi": "ăn ở ngoài (nhà hàng)",
+   "def": "to have a meal in a restaurant rather than at home",
+   "example": "We tend to eat out on Friday nights because nobody wants to cook.",
+   "translations": {
+    "de": "zum Essen ausgehen",
+    "es": "comer fuera"
+   }
+  }
+ },
+ {
+  "id": "I388",
+  "kind": "exam-listen",
+  "level": "B2",
+  "lang": "en",
+  "content": {
+   "context": "Two students discuss the design of a questionnaire survey on drinking water with their tutor.",
+   "n": 22,
+   "q": "What does the tutor think about the first question on the form?",
+   "options": [
+    "It is too long to answer quickly.",
+    "It is too personal for students.",
+    "It is too vague to give useful data."
+   ],
+   "a": 2,
+   "cue": "I'm afraid that is much too vague to be useful.",
+   "explain": "Các lựa chọn “nhiều, vừa, ít” mang nghĩa khác nhau với mỗi người; tutor khuyên hỏi số ly hoặc chai để tính trung bình. → C"
+  }
+ },
+ {
+  "id": "I389",
+  "kind": "i18n-ui",
+  "level": "?",
+  "lang": "id",
+  "content": {
+   "vi_source": "Children là số nhiều bất quy tắc, không có -s nên thêm 's.",
+   "lang": "id",
+   "translation": "Children adalah bentuk jamak tak beraturan tanpa -s, jadi tambahkan 's."
+  }
+ },
+ {
+  "id": "I390",
+  "kind": "match-tr",
+  "level": "A2",
+  "lang": "vi",
+  "content": {
+   "en": "aisle seat",
+   "gloss": "the seat next to the walkway",
+   "lang": "vi",
+   "translation": "ghế cạnh lối đi"
+  }
+ }
+]
