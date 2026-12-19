@@ -1,0 +1,284 @@
+{
+ "items": [
+  {
+   "l1": "ar",
+   "id": "p",
+   "ipa": "/p/",
+   "pairs": [
+    {
+     "a": "pat",
+     "b": "bat",
+     "ipa_a": "/pæt/",
+     "ipa_b": "/bæt/"
+    },
+    {
+     "a": "park",
+     "b": "bark",
+     "ipa_a": "/pɑːk/",
+     "ipa_b": "/bɑːk/"
+    },
+    {
+     "a": "cup",
+     "b": "cub",
+     "ipa_a": "/kʌp/",
+     "ipa_b": "/kʌb/"
+    }
+   ],
+   "tip_l1": "أغلق شفتيك ثم افتحهما بدفعة هواء قوية، من دون اهتزاز الحبال الصوتية، حتى يخرج الصوت حادًّا وواضحا.",
+   "loi_en": "Speakers often use b instead, because Arabic has no separate p, so pat sounds like bat.",
+   "luyen_en": "Please pat the dog gently."
+  },
+  {
+   "l1": "ar",
+   "id": "v",
+   "ipa": "/v/",
+   "pairs": [
+    {
+     "a": "van",
+     "b": "fan",
+     "ipa_a": "/væn/",
+     "ipa_b": "/fæn/"
+    },
+    {
+     "a": "vine",
+     "b": "fine",
+     "ipa_a": "/vaɪn/",
+     "ipa_b": "/faɪn/"
+    },
+    {
+     "a": "leave",
+     "b": "leaf",
+     "ipa_a": "/liːv/",
+     "ipa_b": "/liːf/"
+    }
+   ],
+   "tip_l1": "ضع أسنانك العلوية بخفة على شفتك السفلية، ودع الهواء يمر مع اهتزاز الحبال الصوتية، من دون إغلاق الشفتين.",
+   "loi_en": "Speakers often use f instead, because Arabic has no separate v, so van sounds like fan.",
+   "luyen_en": "The van stopped outside school."
+  },
+  {
+   "l1": "ar",
+   "id": "ŋ",
+   "ipa": "/ŋ/",
+   "pairs": [
+    {
+     "a": "sing",
+     "b": "sin",
+     "ipa_a": "/sɪŋ/",
+     "ipa_b": "/sɪn/"
+    },
+    {
+     "a": "thing",
+     "b": "thin",
+     "ipa_a": "/θɪŋ/",
+     "ipa_b": "/θɪn/"
+    },
+    {
+     "a": "singer",
+     "b": "sinner",
+     "ipa_a": "/sɪŋə/",
+     "ipa_b": "/sɪnə/"
+    }
+   ],
+   "tip_l1": "ارفع مؤخرة لسانك نحو سقف فمك، ودع الهواء يخرج من الأنف، وتوقف من دون إضافة صوت آخر بعده.",
+   "loi_en": "Speakers may add a hard g after it, so sing gains an extra hard ending.",
+   "luyen_en": "They sing together every week."
+  },
+  {
+   "l1": "ar",
+   "id": "tʃ",
+   "ipa": "/tʃ/",
+   "pairs": [
+    {
+     "a": "chair",
+     "b": "share",
+     "ipa_a": "/tʃeə/",
+     "ipa_b": "/ʃeə/"
+    },
+    {
+     "a": "cheap",
+     "b": "sheep",
+     "ipa_a": "/tʃiːp/",
+     "ipa_b": "/ʃiːp/"
+    },
+    {
+     "a": "watch",
+     "b": "wash",
+     "ipa_a": "/wɒtʃ/",
+     "ipa_b": "/wɒʃ/"
+    }
+   ],
+   "tip_l1": "المس بسقف فمك بطرف لسانك ثم حرره فجأة، ودع الهواء يندفع بقوة من دون اهتزاز الحبال الصوتية.",
+   "loi_en": "Speakers often use sh instead, so chair may sound too much like share.",
+   "luyen_en": "This chair is very comfortable."
+  },
+  {
+   "l1": "ar",
+   "id": "ɪ",
+   "ipa": "/ɪ/",
+   "pairs": [
+    {
+     "a": "ship",
+     "b": "sheep",
+     "ipa_a": "/ʃɪp/",
+     "ipa_b": "/ʃiːp/"
+    },
+    {
+     "a": "live",
+     "b": "leave",
+     "ipa_a": "/lɪv/",
+     "ipa_b": "/liːv/"
+    },
+    {
+     "a": "bit",
+     "b": "beat",
+     "ipa_a": "/bɪt/",
+     "ipa_b": "/biːt/"
+    }
+   ],
+   "tip_l1": "أرخ لسانك واخفضه قليلا عن موضع الياء الطويلة، واجعل الصوت قصيرا جدا من دون شد شفتيك.",
+   "loi_en": "Speakers often use a long ee sound, so ship sounds too much like sheep.",
+   "luyen_en": "We live near the school."
+  },
+  {
+   "l1": "ar",
+   "id": "e",
+   "ipa": "/e/",
+   "pairs": [
+    {
+     "a": "bed",
+     "b": "bad",
+     "ipa_a": "/bed/",
+     "ipa_b": "/bæd/"
+    },
+    {
+     "a": "pen",
+     "b": "pan",
+     "ipa_a": "/pen/",
+     "ipa_b": "/pæn/"
+    },
+    {
+     "a": "said",
+     "b": "sad",
+     "ipa_a": "/sed/",
+     "ipa_b": "/sæd/"
+    }
+   ],
+   "tip_l1": "افتح فمك فتحة متوسطة، واجعل لسانك في الأمام منخفضا قليلا، واصنع صوتا قصيرا بين الكسرة والفتحة.",
+   "loi_en": "Speakers often use a sound closer to a, so bed may be heard as bad.",
+   "luyen_en": "The bed is very soft."
+  },
+  {
+   "l1": "ar",
+   "id": "æ",
+   "ipa": "/æ/",
+   "pairs": [
+    {
+     "a": "cat",
+     "b": "cut",
+     "ipa_a": "/kæt/",
+     "ipa_b": "/kʌt/"
+    },
+    {
+     "a": "man",
+     "b": "men",
+     "ipa_a": "/mæn/",
+     "ipa_b": "/men/"
+    },
+    {
+     "a": "bag",
+     "b": "beg",
+     "ipa_a": "/bæɡ/",
+     "ipa_b": "/beɡ/"
+    }
+   ],
+   "tip_l1": "افتح فمك واسعا، واخفض لسانك مع تقديمه، ومد شفتيك قليلا، واجعل الصوت قصيرا بين الفتحة والكسرة.",
+   "loi_en": "Speakers often use a long a sound, so cat loses its short open quality.",
+   "luyen_en": "The cat slept all afternoon."
+  },
+  {
+   "l1": "ar",
+   "id": "ɒ",
+   "ipa": "/ɒ/",
+   "pairs": [
+    {
+     "a": "hot",
+     "b": "hat",
+     "ipa_a": "/hɒt/",
+     "ipa_b": "/hæt/"
+    },
+    {
+     "a": "lock",
+     "b": "luck",
+     "ipa_a": "/lɒk/",
+     "ipa_b": "/lʌk/"
+    },
+    {
+     "a": "pot",
+     "b": "put",
+     "ipa_a": "/pɒt/",
+     "ipa_b": "/pʊt/"
+    }
+   ],
+   "tip_l1": "افتح فمك ودوّر شفتيك قليلا، واجعل لسانك منخفضا في الخلف، واصنع صوتا قصيرا من دون إطالته أبدا.",
+   "loi_en": "Speakers often use a longer o or a, so hot loses its short rounded quality.",
+   "luyen_en": "The soup is very hot."
+  },
+  {
+   "l1": "ar",
+   "id": "ʌ",
+   "ipa": "/ʌ/",
+   "pairs": [
+    {
+     "a": "cut",
+     "b": "cat",
+     "ipa_a": "/kʌt/",
+     "ipa_b": "/kæt/"
+    },
+    {
+     "a": "love",
+     "b": "live",
+     "ipa_a": "/lʌv/",
+     "ipa_b": "/lɪv/"
+    },
+    {
+     "a": "bus",
+     "b": "boss",
+     "ipa_a": "/bʌs/",
+     "ipa_b": "/bɒs/"
+    }
+   ],
+   "tip_l1": "أرخ فمك ولسانك في الوسط، وافتح شفتيك قليلا من دون تدوير، واصنع صوتا قصيرا محايدا وواضحا.",
+   "loi_en": "Speakers often use a fuller a or o sound, so cut sounds less short and central.",
+   "luyen_en": "Please cut the bread now."
+  },
+  {
+   "l1": "ar",
+   "id": "əʊ",
+   "ipa": "/əʊ/",
+   "pairs": [
+    {
+     "a": "note",
+     "b": "not",
+     "ipa_a": "/nəʊt/",
+     "ipa_b": "/nɒt/"
+    },
+    {
+     "a": "boat",
+     "b": "bought",
+     "ipa_a": "/bəʊt/",
+     "ipa_b": "/bɔːt/"
+    },
+    {
+     "a": "low",
+     "b": "law",
+     "ipa_a": "/ləʊ/",
+     "ipa_b": "/lɔː/"
+    }
+   ],
+   "tip_l1": "ابدأ بصوت خفيف في وسط فمك، ثم دوّر شفتيك تدريجيا نحو صوت قصير، من دون تثبيت الشفتين طويلا.",
+   "loi_en": "Speakers often hold one steady o or u, so boat loses its opening glide.",
+   "luyen_en": "Please take a note today."
+  }
+ ]
+}

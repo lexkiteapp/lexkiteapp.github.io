@@ -1,0 +1,284 @@
+{
+ "items": [
+  {
+   "l1": "id",
+   "id": "θ",
+   "ipa": "/θ/",
+   "pairs": [
+    {
+     "a": "think",
+     "b": "sink",
+     "ipa_a": "/θɪŋk/",
+     "ipa_b": "/sɪŋk/"
+    },
+    {
+     "a": "thin",
+     "b": "tin",
+     "ipa_a": "/θɪn/",
+     "ipa_b": "/tɪn/"
+    },
+    {
+     "a": "mouth",
+     "b": "mouse",
+     "ipa_a": "/maʊθ/",
+     "ipa_b": "/maʊs/"
+    }
+   ],
+   "tip_l1": "Letakkan ujung lidah di tepi gigi atas, lalu tiup udara perlahan tanpa menggetarkan tenggorokan.",
+   "loi_en": "Indonesian speakers often use t or s, so think may sound like sink.",
+   "luyen_en": "I think the mouth is dry."
+  },
+  {
+   "l1": "id",
+   "id": "ð",
+   "ipa": "/ð/",
+   "pairs": [
+    {
+     "a": "they",
+     "b": "day",
+     "ipa_a": "/ðeɪ/",
+     "ipa_b": "/deɪ/"
+    },
+    {
+     "a": "breathe",
+     "b": "breed",
+     "ipa_a": "/briːð/",
+     "ipa_b": "/briːd/"
+    },
+    {
+     "a": "clothing",
+     "b": "closing",
+     "ipa_a": "/kləʊðɪŋ/",
+     "ipa_b": "/kləʊzɪŋ/"
+    }
+   ],
+   "tip_l1": "Letakkan ujung lidah di antara gigi, tiup perlahan, dan getarkan tenggorokan terus-menerus.",
+   "loi_en": "Indonesian speakers often use d or z, so they may sound like day.",
+   "luyen_en": "They breathe slowly in the morning."
+  },
+  {
+   "l1": "id",
+   "id": "z",
+   "ipa": "/z/",
+   "pairs": [
+    {
+     "a": "zoo",
+     "b": "sue",
+     "ipa_a": "/zuː/",
+     "ipa_b": "/suː/"
+    },
+    {
+     "a": "prize",
+     "b": "price",
+     "ipa_a": "/praɪz/",
+     "ipa_b": "/praɪs/"
+    },
+    {
+     "a": "buzz",
+     "b": "bus",
+     "ipa_a": "/bʌz/",
+     "ipa_b": "/bʌs/"
+    }
+   ],
+   "tip_l1": "Rapatkan gigi, dekatkan lidah ke gusi atas, dan jaga getaran tenggorokan sampai akhir kata.",
+   "loi_en": "Indonesian speakers often devoice final z, so prize may sound like price and buzz like bus.",
+   "luyen_en": "The zoo prize is a surprise."
+  },
+  {
+   "l1": "id",
+   "id": "ʃ",
+   "ipa": "/ʃ/",
+   "pairs": [
+    {
+     "a": "ship",
+     "b": "sip",
+     "ipa_a": "/ʃɪp/",
+     "ipa_b": "/sɪp/"
+    },
+    {
+     "a": "shoe",
+     "b": "sue",
+     "ipa_a": "/ʃuː/",
+     "ipa_b": "/suː/"
+    },
+    {
+     "a": "mesh",
+     "b": "mess",
+     "ipa_a": "/meʃ/",
+     "ipa_b": "/mes/"
+    }
+   ],
+   "tip_l1": "Bulatkan bibir sedikit, angkat lidah mendekati langit-langit, lalu tiup udara panjang tanpa menyentuhnya.",
+   "loi_en": "Indonesian speakers often use s, so ship may sound like sip and shoe like sue.",
+   "luyen_en": "Put the shoe on the ship."
+  },
+  {
+   "l1": "id",
+   "id": "ʒ",
+   "ipa": "/ʒ/",
+   "pairs": [
+    {
+     "a": "vision",
+     "b": "fission",
+     "ipa_a": "/vɪʒən/",
+     "ipa_b": "/fɪʃən/"
+    },
+    {
+     "a": "leisure",
+     "b": "ledger",
+     "ipa_a": "/leʒə/",
+     "ipa_b": "/ledʒə/"
+    },
+    {
+     "a": "closure",
+     "b": "closer",
+     "ipa_a": "/kləʊʒə/",
+     "ipa_b": "/kləʊzə/"
+    }
+   ],
+   "tip_l1": "Bulatkan bibir sedikit, angkat lidah ke langit-langit, dan getarkan tenggorokan selama bunyi berlangsung.",
+   "loi_en": "Indonesian speakers often replace this sound with j, so leisure may sound like ledger.",
+   "luyen_en": "Leisure gives us a pleasant vision."
+  },
+  {
+   "l1": "id",
+   "id": "æ",
+   "ipa": "/æ/",
+   "pairs": [
+    {
+     "a": "bad",
+     "b": "bed",
+     "ipa_a": "/bæd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "man",
+     "b": "men",
+     "ipa_a": "/mæn/",
+     "ipa_b": "/men/"
+    },
+    {
+     "a": "bag",
+     "b": "beg",
+     "ipa_a": "/bæɡ/",
+     "ipa_b": "/beɡ/"
+    }
+   ],
+   "tip_l1": "Buka mulut lebar, letakkan lidah rendah di depan, lalu ucapkan bunyi pendek yang terbuka.",
+   "loi_en": "Indonesian speakers often raise this vowel toward e, so bad may sound like bed.",
+   "luyen_en": "The man put the bag down."
+  },
+  {
+   "l1": "id",
+   "id": "ʌ",
+   "ipa": "/ʌ/",
+   "pairs": [
+    {
+     "a": "cup",
+     "b": "cap",
+     "ipa_a": "/kʌp/",
+     "ipa_b": "/kæp/"
+    },
+    {
+     "a": "luck",
+     "b": "lack",
+     "ipa_a": "/lʌk/",
+     "ipa_b": "/læk/"
+    },
+    {
+     "a": "hut",
+     "b": "hat",
+     "ipa_a": "/hʌt/",
+     "ipa_b": "/hæt/"
+    }
+   ],
+   "tip_l1": "Rilekskan mulut dan lidah di tengah, lalu ucapkan bunyi pendek tanpa membulatkan bibir.",
+   "loi_en": "Indonesian speakers often use a clearer a-like vowel, so cup may sound like cap.",
+   "luyen_en": "Put the cup near the hut."
+  },
+  {
+   "l1": "id",
+   "id": "ɜː",
+   "ipa": "/ɜː/",
+   "pairs": [
+    {
+     "a": "bird",
+     "b": "bed",
+     "ipa_a": "/bɜːd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "learn",
+     "b": "lane",
+     "ipa_a": "/lɜːn/",
+     "ipa_b": "/leɪn/"
+    },
+    {
+     "a": "word",
+     "b": "ward",
+     "ipa_a": "/wɜːd/",
+     "ipa_b": "/wɔːd/"
+    }
+   ],
+   "tip_l1": "Rilekskan bibir, letakkan lidah di tengah mulut, dan tahan bunyi panjang dengan tenang.",
+   "loi_en": "Indonesian speakers often add a strong r, so bird and word can sound rolled.",
+   "luyen_en": "The bird will learn the word."
+  },
+  {
+   "l1": "id",
+   "id": "ɪ",
+   "ipa": "/ɪ/",
+   "pairs": [
+    {
+     "a": "ship",
+     "b": "sheep",
+     "ipa_a": "/ʃɪp/",
+     "ipa_b": "/ʃiːp/"
+    },
+    {
+     "a": "sit",
+     "b": "seat",
+     "ipa_a": "/sɪt/",
+     "ipa_b": "/siːt/"
+    },
+    {
+     "a": "live",
+     "b": "leave",
+     "ipa_a": "/lɪv/",
+     "ipa_b": "/liːv/"
+    }
+   ],
+   "tip_l1": "Buka mulut sedikit, rilekskan lidah di depan, dan ucapkan bunyi sangat pendek tanpa tersenyum lebar.",
+   "loi_en": "Indonesian speakers often lengthen this vowel, so ship may sound like sheep and sit like seat.",
+   "luyen_en": "Sit still on the ship today."
+  },
+  {
+   "l1": "id",
+   "id": "eɪ",
+   "ipa": "/eɪ/",
+   "pairs": [
+    {
+     "a": "late",
+     "b": "let",
+     "ipa_a": "/leɪt/",
+     "ipa_b": "/let/"
+    },
+    {
+     "a": "sail",
+     "b": "sell",
+     "ipa_a": "/seɪl/",
+     "ipa_b": "/sel/"
+    },
+    {
+     "a": "main",
+     "b": "men",
+     "ipa_a": "/meɪn/",
+     "ipa_b": "/men/"
+    }
+   ],
+   "tip_l1": "Mulai terbuka di tengah mulut, lalu geser lidah naik sedikit pada akhir bunyi.",
+   "loi_en": "Indonesian speakers may keep this vowel flat, so late can sound like let and sail like sell.",
+   "luyen_en": "We sail late in the day."
+  }
+ ]
+}
