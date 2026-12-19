@@ -1,0 +1,1264 @@
+{
+ "dialogues": [
+  {
+   "id": "RP-B1-011",
+   "level": "B1",
+   "theme": "work",
+   "title": "Swapping shifts with a colleague",
+   "setting": "You need Saturday free for a family wedding, but you are working that day. You ask a colleague if she can swap shifts with you.",
+   "settingVi": "Bạn cần nghỉ thứ Bảy để dự đám cưới gia đình nhưng hôm đó bạn có ca làm. Bạn hỏi đồng nghiệp xem cô ấy có đổi ca được không.",
+   "ai": {
+    "name": "Emma",
+    "role": "your colleague"
+   },
+   "turns": [
+    {
+     "ai": "Hi! You look worried. Is everything okay with you today?",
+     "options": [
+      {
+       "text": "Hi. I need Saturday free. You must work for me.",
+       "why": "Ra lệnh đồng nghiệp làm thay nghe rất thiếu tôn trọng."
+      },
+      {
+       "text": "Hi, Emma. Could I ask you a favour about Saturday's shift?",
+       "why": "Hỏi nhờ lịch sự, mở đầu bằng câu hỏi xin phép."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course. What do you need on Saturday exactly?",
+     "options": [
+      {
+       "text": "Family thing. I cannot work, that is it.",
+       "why": "Lý do mơ hồ khiến đồng nghiệp khó quyết định giúp."
+      },
+      {
+       "text": "My cousin is getting married, and I am working all day.",
+       "why": "Giải thích lý do đám cưới rõ ràng, dễ thông cảm."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Oh, congratulations to her! Would you like to swap shifts?",
+     "options": [
+      {
+       "text": "Yes, please. I could take your Sunday shift instead.",
+       "why": "Đề xuất đổi ca cụ thể vào Chủ nhật rất công bằng."
+      },
+      {
+       "text": "Yes. Swap with me, any day is fine.",
+       "why": "Nói ngày nào cũng được nghe thiếu chuẩn bị, mơ hồ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Sunday is my day off, but I do not mind working it.",
+     "options": [
+      {
+       "text": "Are you sure? I do not want to ruin your weekend.",
+       "why": "Kiểm tra lại sự sẵn lòng, thể hiện sự quan tâm đồng nghiệp."
+      },
+      {
+       "text": "Great. Sunday is yours now, no problem.",
+       "why": "Quyết định thay đồng nghiệp nghe hơi ích kỷ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Honestly, it is fine. I have no plans on Sunday anyway.",
+     "options": [
+      {
+       "text": "Okay. I owe you nothing then, right?",
+       "why": "Nói không nợ gì nghe thiếu biết ơn sự giúp đỡ."
+      },
+      {
+       "text": "Thank you so much. I will also cover your Friday evening.",
+       "why": "Cảm ơn và đề nghị hỗ trợ thêm để đáp lại ân tình."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is kind, but Friday is not necessary, really.",
+     "options": [
+      {
+       "text": "All right. Shall we tell our manager about the swap together?",
+       "why": "Đề nghị cùng báo quản lý, đúng quy trình đổi ca."
+      },
+      {
+       "text": "Fine. You tell the manager, I am busy.",
+       "why": "Đẩy việc báo cáo cho đồng nghiệp nghe thiếu trách nhiệm."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Yes, she needs to update the schedule before the weekend.",
+     "options": [
+      {
+       "text": "I will write her an email now and copy you in.",
+       "why": "Chủ động gửi email và sao gửi đồng nghiệp rất chu đáo."
+      },
+      {
+       "text": "Schedule, schedule. Managers love paperwork too much.",
+       "why": "Than phiền giấy tờ không giúp hoàn thành thủ tục."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Perfect. Enjoy the wedding, and take lots of photos for us!",
+     "options": [
+      {
+       "text": "Thanks. Weddings are long, but free food is good.",
+       "why": "Chỉ nhắc đồ ăn miễn phí nghe hơi thiếu tinh tế."
+      },
+      {
+       "text": "I will. Thanks again, Emma, you are a lifesaver.",
+       "why": "Cảm ơn chân thành, kết thúc cuộc trò chuyện ấm áp."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-012",
+   "level": "B1",
+   "theme": "social",
+   "title": "Joining a beach clean-up",
+   "setting": "A local group is organising a volunteer beach clean-up this Sunday morning. You ask the organiser how to join and what to bring.",
+   "settingVi": "Một nhóm địa phương tổ chức buổi dọn bãi biển tình nguyện vào sáng Chủ nhật này. Bạn hỏi người tổ chức cách tham gia và cần mang gì.",
+   "ai": {
+    "name": "Carlos",
+    "role": "volunteer organiser"
+   },
+   "turns": [
+    {
+     "ai": "Hello! Are you interested in our beach clean-up this Sunday?",
+     "options": [
+      {
+       "text": "Yes, I would love to join. What time does it start?",
+       "why": "Thể hiện hứng thú và hỏi giờ bắt đầu cụ thể."
+      },
+      {
+       "text": "Yes. Beaches are dirty. People are terrible.",
+       "why": "Chỉ than phiền về rác, chưa hỏi thông tin tham gia."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "We meet at nine near the lifeguard tower on the beach.",
+     "options": [
+      {
+       "text": "Nine is early. Volunteers should start later, I think.",
+       "why": "Phàn nàn giờ sớm nghe thiếu nhiệt tình tình nguyện."
+      },
+      {
+       "text": "That is easy to find. Do I need to bring any equipment?",
+       "why": "Hỏi dụng cụ cần mang giúp chuẩn bị đầy đủ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "We provide gloves and bags. Just bring water and a hat.",
+     "options": [
+      {
+       "text": "Perfect. How long does the clean-up usually last each time?",
+       "why": "Hỏi thời lượng để sắp xếp kế hoạch ngày Chủ nhật."
+      },
+      {
+       "text": "Gloves and bags, okay. I bring nothing then.",
+       "why": "Bỏ qua nước và mũ mà người tổ chức vừa nhắc."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "About two hours, then we have coffee together afterwards.",
+     "options": [
+      {
+       "text": "Two hours cleaning? That is a lot of work.",
+       "why": "Than việc nhiều nghe thiếu tinh thần tình nguyện."
+      },
+      {
+       "text": "That sounds lovely. Can my younger brother come too?",
+       "why": "Hỏi về em trai tham gia cùng rất tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course, children are welcome with an adult. How old is he?",
+     "options": [
+      {
+       "text": "Fourteen. He can carry heavy bags for us.",
+       "why": "Xem em như người khuân vác nghe thiếu thiện cảm."
+      },
+      {
+       "text": "He is fourteen, and he really cares about the ocean.",
+       "why": "Giới thiệu em trai và động lực bảo vệ biển của cậu."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Wonderful. Have you done any volunteering like this before?",
+     "options": [
+      {
+       "text": "Once last year, at a park near my home.",
+       "why": "Chia sẻ kinh nghiệm dọn công viên năm ngoái."
+      },
+      {
+       "text": "No. Volunteering is new and strange for me.",
+       "why": "Gọi tình nguyện là kỳ lạ nghe khá tiêu cực."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Great experience. Shall I add both your names to the list?",
+     "options": [
+      {
+       "text": "Yes, add us. Do not forget our names.",
+       "why": "Nhắc đừng quên tên nghe thiếu tin tưởng người tổ chức."
+      },
+      {
+       "text": "Yes, please. We will arrive a few minutes early.",
+       "why": "Xác nhận đăng ký và hứa đến sớm vài phút."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Done. See you Sunday at nine by the lifeguard tower!",
+     "options": [
+      {
+       "text": "See you there, Carlos. Thanks for organising this for everyone.",
+       "why": "Cảm ơn người tổ chức, kết thúc thân thiện và tích cực."
+      },
+      {
+       "text": "See you Sunday. I hope it does not rain.",
+       "why": "Chỉ lo trời mưa, thiếu lời cảm ơn cần thiết."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-013",
+   "level": "B1",
+   "theme": "daily",
+   "title": "Discussing exercise habits",
+   "setting": "You want to become fitter but struggle to exercise regularly. A coach at your gym helps you build a realistic weekly routine.",
+   "settingVi": "Bạn muốn khỏe hơn nhưng khó tập thể dục đều đặn. Huấn luyện viên ở phòng gym giúp bạn xây dựng lịch tập hằng tuần thực tế.",
+   "ai": {
+    "name": "James",
+    "role": "fitness coach"
+   },
+   "turns": [
+    {
+     "ai": "Welcome! What are your main fitness goals at the moment?",
+     "options": [
+      {
+       "text": "I want big muscles fast, like in the movies.",
+       "why": "Muốn cơ bắp nhanh như phim là kỳ vọng thiếu thực tế."
+      },
+      {
+       "text": "I would like more energy and to feel stronger overall.",
+       "why": "Mục tiêu năng lượng và sức khỏe rất thực tế, bền vững."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Good goals. How much exercise do you do each week now?",
+     "options": [
+      {
+       "text": "Honestly, only one walk at the weekend, if the weather is nice.",
+       "why": "Thừa nhận thật mức vận động hiện tại giúp huấn luyện viên tư vấn đúng."
+      },
+      {
+       "text": "Exercise? Almost never. I am too busy for gym.",
+       "why": "Đổ lỗi bận rộn nghe thiếu cam kết thay đổi."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That is a start. What kind of exercise do you enjoy most?",
+     "options": [
+      {
+       "text": "Running is horrible. All exercise is boring, honestly.",
+       "why": "Chê mọi môn tập khiến huấn luyện viên khó đề xuất."
+      },
+      {
+       "text": "I like cycling and swimming, but I dislike running.",
+       "why": "Nêu môn thích và không thích giúp xây lịch phù hợp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Perfect, we can build around those. How many days suit you?",
+     "options": [
+      {
+       "text": "Three days a week feels realistic with my work schedule.",
+       "why": "Ba ngày mỗi tuần phù hợp lịch làm việc, dễ duy trì."
+      },
+      {
+       "text": "Every day. I will train hard and never rest.",
+       "why": "Tập mỗi ngày không nghỉ dễ chấn thương, khó bền."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Three is ideal. Shall we plan Monday, Wednesday and Friday mornings?",
+     "options": [
+      {
+       "text": "Mornings are hard for me. Could we do evenings instead?",
+       "why": "Đề nghị buổi tối phù hợp thói quen thật của bạn."
+      },
+      {
+       "text": "Monday morning is fine. I love waking up early.",
+       "why": "Nói thích dậy sớm mâu thuẫn với khó khăn buổi sáng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Evenings work well too. How is your sleep at the moment?",
+     "options": [
+      {
+       "text": "Sleep is fine. Phones never affect my sleep.",
+       "why": "Phủ nhận ảnh hưởng điện thoại nghe thiếu trung thực."
+      },
+      {
+       "text": "Not great. I often stay up late looking at my phone.",
+       "why": "Thừa nhận thói quen dùng điện thoại ảnh hưởng giấc ngủ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Try leaving the phone outside the bedroom. Small changes help recovery.",
+     "options": [
+      {
+       "text": "That is a good idea. I will start tonight, honestly.",
+       "why": "Sẵn sàng thử thay đổi nhỏ ngay tối nay rất tích cực."
+      },
+      {
+       "text": "No phone? Impossible. I need it all night.",
+       "why": "Từ chối tuyệt đối khiến việc cải thiện giấc ngủ khó khăn."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Excellent attitude. Let us book your first session for Monday evening.",
+     "options": [
+      {
+       "text": "Okay, Monday. I hope it is not too hard.",
+       "why": "Lo bài tập khó nghe thiếu tự tin ngay từ đầu."
+      },
+      {
+       "text": "Perfect, thank you, James. I feel motivated to start properly.",
+       "why": "Cảm ơn và thể hiện động lực bắt đầu tập luyện."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-014",
+   "level": "B1",
+   "theme": "service",
+   "title": "Opening a bank account",
+   "setting": "You have just started a new job and need a bank account for your salary. You visit a bank and ask about the different accounts.",
+   "settingVi": "Bạn vừa bắt đầu công việc mới và cần tài khoản ngân hàng để nhận lương. Bạn tới ngân hàng hỏi về các loại tài khoản khác nhau.",
+   "ai": {
+    "name": "Ama",
+    "role": "bank clerk"
+   },
+   "turns": [
+    {
+     "ai": "Good afternoon. How can I help you today at the bank?",
+     "options": [
+      {
+       "text": "Hello. I would like to open an account for my salary.",
+       "why": "Nêu mục đích nhận lương rõ ràng và lịch sự."
+      },
+      {
+       "text": "Hello. I need account. Give me the best one.",
+       "why": "Thiếu mạo từ và giọng ra lệnh nghe cộc với nhân viên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Certainly. Is this your first account with us here?",
+     "options": [
+      {
+       "text": "Yes, it is. I have just started a new job nearby.",
+       "why": "Giải thích vừa có việc mới, lý do mở tài khoản."
+      },
+      {
+       "text": "Yes. New job, new bank, everything is new.",
+       "why": "Lặp lại mọi thứ mới nghe hơi trẻ con, thiếu thông tin."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Congratulations! Do you have identification and proof of address with you?",
+     "options": [
+      {
+       "text": "Passport only. Why do you need my address?",
+       "why": "Chất vấn yêu cầu địa chỉ làm chậm quy trình ngân hàng."
+      },
+      {
+       "text": "Yes, I brought my passport and a recent electricity bill.",
+       "why": "Chuẩn bị đủ giấy tờ giúp thủ tục mở tài khoản nhanh."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Perfect. Our basic account is free, with a debit card included.",
+     "options": [
+      {
+       "text": "Free is good. Cards are useful, I suppose.",
+       "why": "Nhận xét hờ hững, chưa tìm hiểu kỹ tài khoản."
+      },
+      {
+       "text": "That sounds good. Can I use it for online shopping too?",
+       "why": "Hỏi tính năng mua sắm trực tuyến rất thực tế."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, and our mobile app lets you check your balance anytime.",
+     "options": [
+      {
+       "text": "Great. Is there a fee if I use another bank's cash machine?",
+       "why": "Hỏi phí rút tiền khác ngân hàng tránh chi phí bất ngờ."
+      },
+      {
+       "text": "App is fine. I check money every day.",
+       "why": "Nói kiểm tra tiền mỗi ngày không trả lời câu hỏi phí."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "The first three withdrawals each month are free of charge.",
+     "options": [
+      {
+       "text": "Three free is okay. Banks always charge something.",
+       "why": "Than phiền ngân hàng thu phí nghe tiêu cực không cần thiết."
+      },
+      {
+       "text": "That is fair. How long does it take to open the account?",
+       "why": "Hỏi thời gian mở tài khoản để báo cho công ty."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "About fifteen minutes, and your card arrives within five days.",
+     "options": [
+      {
+       "text": "Five days is slow. Send the card tomorrow.",
+       "why": "Đòi giao thẻ ngày mai là yêu cầu thiếu thực tế."
+      },
+      {
+       "text": "Excellent. My salary is paid at the end of the month.",
+       "why": "Đối chiếu thời gian nhận thẻ với ngày trả lương hợp lý."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Then you have plenty of time. Shall we start the form?",
+     "options": [
+      {
+       "text": "Yes, please. Thank you for explaining everything so clearly.",
+       "why": "Cảm ơn nhân viên giải thích rõ, bắt đầu thủ tục tích cực."
+      },
+      {
+       "text": "Yes, start. Forms are boring but necessary.",
+       "why": "Chê biểu mẫu nhàm chán nghe thiếu thiện cảm."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-015",
+   "level": "B1",
+   "theme": "social",
+   "title": "Planning a surprise party",
+   "setting": "Your best friend turns thirty next month and you want to organise a surprise party. You plan the details with another friend in secret.",
+   "settingVi": "Bạn thân của bạn tròn ba mươi tuổi vào tháng tới và bạn muốn tổ chức tiệc bất ngờ. Bạn bí mật bàn chi tiết với một người bạn khác.",
+   "ai": {
+    "name": "Emma",
+    "role": "your friend"
+   },
+   "turns": [
+    {
+     "ai": "So, have you thought about Linh's birthday next month at all?",
+     "options": [
+      {
+       "text": "Birthday again? Parties are expensive and tiring.",
+       "why": "Than tiệc tốn kém nghe thiếu nhiệt tình với bạn bè."
+      },
+      {
+       "text": "Yes! I would love to organise a surprise party for her.",
+       "why": "Đề xuất tiệc bất ngờ đầy hứng thú cho bạn thân."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "A surprise party is perfect. Where could we hold it?",
+     "options": [
+      {
+       "text": "Your house. My garden is too small and messy.",
+       "why": "Đẩy địa điểm cho bạn mà không cân nhắc thêm."
+      },
+      {
+       "text": "How about my garden? It is big enough for twenty people.",
+       "why": "Đề xuất vườn nhà mình kèm sức chứa cụ thể."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Your garden is lovely. What date were you thinking of?",
+     "options": [
+      {
+       "text": "The Saturday before her birthday, so she will not suspect anything.",
+       "why": "Chọn ngày trước sinh nhật giúp giữ bí mật tốt hơn."
+      },
+      {
+       "text": "Her birthday day. Surprise is impossible then, obviously.",
+       "why": "Tổ chức đúng ngày dễ bị đoán trước, mất bất ngờ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Clever! Who should we invite to the party this time?",
+     "options": [
+      {
+       "text": "Her work friends and our old school group, about fifteen people.",
+       "why": "Danh sách khách vừa phải, gồm hai nhóm bạn thân thiết."
+      },
+      {
+       "text": "Everyone she knows. One hundred people, why not?",
+       "why": "Mời một trăm người quá đông cho vườn nhà."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Good list. Shall we cook, or order food from somewhere?",
+     "options": [
+      {
+       "text": "Cooking is hard. Order everything, even the cake.",
+       "why": "Đặt mọi thứ nghe thiếu dấu ấn cá nhân cho bạn thân."
+      },
+      {
+       "text": "Let us order snacks and make one big birthday cake ourselves.",
+       "why": "Kết hợp đặt đồ ăn nhẹ và tự làm bánh rất ấm cúng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I can bake the cake. What flavour does she like best?",
+     "options": [
+      {
+       "text": "Chocolate, definitely. She orders it every time we go out.",
+       "why": "Nhớ sở thích bánh sô-cô-la của bạn rất chu đáo."
+      },
+      {
+       "text": "Chocolate, I think. Or maybe vanilla, not sure.",
+       "why": "Không chắc vị bánh cho thấy bạn chưa để ý bạn thân."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Chocolate it is. How shall we get her to your house?",
+     "options": [
+      {
+       "text": "I will invite her for a quiet dinner, then everyone shouts surprise.",
+       "why": "Kế hoạch mời ăn tối giữ bí mật tới phút cuối."
+      },
+      {
+       "text": "Tell her about the party. Secrets are too difficult.",
+       "why": "Tiết lộ tiệc làm mất hoàn toàn yếu tố bất ngờ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Brilliant plan. I will message the guests tonight, very secretly.",
+     "options": [
+      {
+       "text": "Okay, message them. I hope nobody tells her.",
+       "why": "Chỉ lo lộ bí mật, thiếu lời cảm ơn bạn đồng tổ chức."
+      },
+      {
+       "text": "Perfect. Thanks, Emma, this will make her so happy.",
+       "why": "Cảm ơn bạn và hình dung niềm vui của nhân vật chính."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-016",
+   "level": "B1",
+   "theme": "service",
+   "title": "Reporting a stolen bicycle",
+   "setting": "Your bicycle was stolen from outside the library yesterday afternoon. You go to the police station to report it and describe the bicycle.",
+   "settingVi": "Xe đạp của bạn bị trộm bên ngoài thư viện vào chiều hôm qua. Bạn tới đồn cảnh sát trình báo và mô tả chiếc xe.",
+   "ai": {
+    "name": "James",
+    "role": "police officer"
+   },
+   "turns": [
+    {
+     "ai": "Good morning. How can I help you at the station today?",
+     "options": [
+      {
+       "text": "Morning. I would like to report my stolen bicycle, please.",
+       "why": "Nêu yêu cầu trình báo rõ ràng và lịch sự."
+      },
+      {
+       "text": "Morning. Someone stole my bike. Find it now.",
+       "why": "Ra lệnh cảnh sát tìm xe ngay nghe thiếu tôn trọng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I am sorry to hear that. When did it happen exactly?",
+     "options": [
+      {
+       "text": "Yesterday. I do not remember the time at all.",
+       "why": "Không nhớ thời gian khiến việc điều tra khó hơn."
+      },
+      {
+       "text": "Yesterday afternoon, between two and four, outside the library.",
+       "why": "Cung cấp khung giờ và địa điểm cụ thể cho cảnh sát."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Was the bicycle locked when you left it there?",
+     "options": [
+      {
+       "text": "Yes, with a strong lock through the front wheel.",
+       "why": "Mô tả khóa chắc chắn qua bánh trước rất chi tiết."
+      },
+      {
+       "text": "Locked, yes. Locks are useless these days, obviously.",
+       "why": "Than khóa vô dụng không giúp ích cho bản trình báo."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Can you describe the bicycle for our report, please?",
+     "options": [
+      {
+       "text": "Blue bike, normal seat. Nothing special about it.",
+       "why": "Mô tả quá chung chung, khó phân biệt với xe khác."
+      },
+      {
+       "text": "It is dark blue, with a brown seat and a silver bell.",
+       "why": "Mô tả màu, yên và chuông giúp nhận diện xe."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Do you have a photo of it, or its serial number?",
+     "options": [
+      {
+       "text": "No photo. I never take pictures of bicycles.",
+       "why": "Không có ảnh làm giảm cơ hội tìm lại xe."
+      },
+      {
+       "text": "I have a photo on my phone. Shall I show you?",
+       "why": "Ảnh trong điện thoại hỗ trợ cảnh sát nhận dạng xe."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That would help a lot. Did you see anyone suspicious nearby?",
+     "options": [
+      {
+       "text": "Not really. The street was busy, but nobody stood out.",
+       "why": "Trả lời trung thực, không suy đoán về người qua đường."
+      },
+      {
+       "text": "Everyone looked suspicious. The library is a dangerous place.",
+       "why": "Khẳng định thư viện nguy hiểm là phóng đại, thiếu căn cứ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Understood. We will check the library cameras this afternoon.",
+     "options": [
+      {
+       "text": "Cameras, good. Call me every hour with news.",
+       "why": "Đòi gọi mỗi giờ là yêu cầu quá mức với cảnh sát."
+      },
+      {
+       "text": "Thank you. Will you contact me if you find anything?",
+       "why": "Hỏi cách liên lạc khi có tin tức là hợp lý."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course. Here is your report number for insurance purposes.",
+     "options": [
+      {
+       "text": "Thank you, James. I really appreciate your help today.",
+       "why": "Cảm ơn cảnh sát và ghi nhận số báo cáo quan trọng."
+      },
+      {
+       "text": "Thanks. Insurance companies are slow, I know that.",
+       "why": "Than bảo hiểm chậm không liên quan tới lời cảm ơn."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-017",
+   "level": "B1",
+   "theme": "study",
+   "title": "Asking for essay feedback",
+   "setting": "You received a lower grade than expected on your history essay. You visit your teacher to understand the feedback and improve next time.",
+   "settingVi": "Bạn nhận điểm thấp hơn mong đợi cho bài luận lịch sử. Bạn gặp giáo viên để hiểu nhận xét và cải thiện lần sau.",
+   "ai": {
+    "name": "Ama",
+    "role": "your teacher"
+   },
+   "turns": [
+    {
+     "ai": "Hello, come in. What would you like to talk about today?",
+     "options": [
+      {
+       "text": "Hello. My grade is unfair. I want a higher one.",
+       "why": "Đòi điểm cao ngay nghe thiếu tôn trọng giáo viên."
+      },
+      {
+       "text": "Hello. Could we discuss the feedback on my history essay?",
+       "why": "Hỏi thảo luận nhận xét lịch sự, tập trung vào cải thiện."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course. Which part of the feedback surprised you most?",
+     "options": [
+      {
+       "text": "I thought my argument was strong, but you said it was unclear.",
+       "why": "Nêu điểm cụ thể chưa hiểu về lập luận chưa rõ."
+      },
+      {
+       "text": "Everything surprised me. I worked very hard on it.",
+       "why": "Chỉ nói đã cố gắng, không chỉ ra thắc mắc cụ thể."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Your ideas were good, but each paragraph covered too many points.",
+     "options": [
+      {
+       "text": "Too many points? More points should be better, surely.",
+       "why": "Tranh luận nhiều ý hơn tốt hơn bỏ qua lời khuyên."
+      },
+      {
+       "text": "I see. Should I focus on one main point per paragraph?",
+       "why": "Hỏi cách tập trung một ý chính mỗi đoạn rất đúng hướng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Exactly. And your introduction needs a clearer thesis statement.",
+     "options": [
+      {
+       "text": "Could you show me an example of a strong thesis statement?",
+       "why": "Xin ví dụ cụ thể giúp hiểu cách viết luận đề."
+      },
+      {
+       "text": "Thesis statement is difficult. I never understand it.",
+       "why": "Than khó mà không xin hướng dẫn cụ thể."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Certainly, look at this one from a previous class essay.",
+     "options": [
+      {
+       "text": "That is much clearer. I see how it guides the reader.",
+       "why": "Nhận ra luận đề rõ giúp định hướng người đọc."
+      },
+      {
+       "text": "That student writes better than me, obviously.",
+       "why": "So sánh tự ti không giúp rút kinh nghiệm viết."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Your research was excellent, by the way. That part scored highly.",
+     "options": [
+      {
+       "text": "Research is easy. Conclusions are the real problem.",
+       "why": "Xem nhẹ phần nghiên cứu được khen nghe thiếu khiêm tốn."
+      },
+      {
+       "text": "Thank you. How can I improve my conclusions in future essays?",
+       "why": "Hỏi cách cải thiện kết luận cho bài sau rất chủ động."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Summarise your argument, but do not introduce new ideas there.",
+     "options": [
+      {
+       "text": "That makes sense. I added new information at the end.",
+       "why": "Thừa nhận lỗi thêm ý mới ở kết luận rất trung thực."
+      },
+      {
+       "text": "New ideas at the end are interesting though.",
+       "why": "Bênh ý mới ở cuối đi ngược lời khuyên của giáo viên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "You are learning fast. Bring your next plan before writing.",
+     "options": [
+      {
+       "text": "Okay, plan first. Writing is still very hard.",
+       "why": "Than viết khó làm giảm ấn tượng tích cực vừa tạo."
+      },
+      {
+       "text": "I will, thank you. This discussion has really helped me.",
+       "why": "Cam kết mang dàn ý lần sau và cảm ơn giáo viên."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-018",
+   "level": "B1",
+   "theme": "daily",
+   "title": "Discussing rent with landlord",
+   "setting": "Your landlord wants to increase the rent from next month. You meet him to discuss the increase and the repairs the flat still needs.",
+   "settingVi": "Chủ nhà muốn tăng tiền thuê từ tháng tới. Bạn gặp ông ấy để bàn về mức tăng và những sửa chữa căn hộ còn cần.",
+   "ai": {
+    "name": "Carlos",
+    "role": "your landlord"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for meeting me. Did you receive my letter about the rent?",
+     "options": [
+      {
+       "text": "Yes, I did. Could we discuss the increase together, please?",
+       "why": "Đề nghị thảo luận lịch sự thay vì từ chối thẳng thừng."
+      },
+      {
+       "text": "Yes. The increase is too much. I refuse it.",
+       "why": "Từ chối ngay lập tức dễ làm cuộc nói chuyện căng thẳng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. Costs have risen, so I need to raise it slightly.",
+     "options": [
+      {
+       "text": "I understand costs rise, but fifty a month is a lot for me.",
+       "why": "Thông cảm nhưng nêu mức tăng cụ thể gây khó khăn."
+      },
+      {
+       "text": "Costs rise for everyone. Landlords are always greedy.",
+       "why": "Gọi chủ nhà tham lam nghe thiếu tôn trọng, gây đối đầu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What increase could you manage without too much difficulty?",
+     "options": [
+      {
+       "text": "Zero increase. I pay enough already, honestly.",
+       "why": "Không chấp nhận tăng chút nào khó đạt thỏa thuận."
+      },
+      {
+       "text": "Twenty a month would be possible if repairs are finished first.",
+       "why": "Đề xuất mức tăng vừa phải kèm điều kiện sửa chữa."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Which repairs are you thinking of, exactly? Remind me, please.",
+     "options": [
+      {
+       "text": "Many repairs. This flat has problems everywhere.",
+       "why": "Nói lỗi khắp nơi mơ hồ, chủ nhà khó xử lý."
+      },
+      {
+       "text": "The bathroom tap leaks, and the bedroom window does not close.",
+       "why": "Liệt kê hai lỗi cụ thể cần sửa trong căn hộ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I did not realise the window was still broken. I will fix both.",
+     "options": [
+      {
+       "text": "Thank you. When could the plumber come to look at the tap?",
+       "why": "Hỏi lịch thợ sửa ống nước để chốt thời gian cụ thể."
+      },
+      {
+       "text": "Finally. You should fix things without me asking.",
+       "why": "Trách chủ nhà như vậy nghe thiếu thiện chí hợp tác."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "This week, I hope. Would twenty extra from next month suit you?",
+     "options": [
+      {
+       "text": "Twenty is okay. But I still do not like it.",
+       "why": "Miễn cưỡng chấp nhận nghe vẫn còn ấm ức, thiếu rõ ràng."
+      },
+      {
+       "text": "Yes, if both repairs are done before then. Is that fair?",
+       "why": "Chấp nhận có điều kiện sửa xong, rất công bằng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is fair. I will put the agreement in writing for you.",
+     "options": [
+      {
+       "text": "Writing is fine. I trust nobody these days.",
+       "why": "Nói không tin ai nghe tiêu cực, làm giảm thiện cảm."
+      },
+      {
+       "text": "Perfect. Written agreements protect both of us, I think.",
+       "why": "Đánh giá cao thỏa thuận văn bản bảo vệ cả hai bên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Agreed. Thank you for being reasonable about this discussion.",
+     "options": [
+      {
+       "text": "Thank you too, Carlos. I am glad we found a solution.",
+       "why": "Cảm ơn và ghi nhận giải pháp chung của hai bên."
+      },
+      {
+       "text": "Okay. Solution found. Goodbye then.",
+       "why": "Kết thúc cụt, thiếu lời cảm ơn chủ nhà đã nhượng bộ."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-019",
+   "level": "B1",
+   "theme": "study",
+   "title": "Choosing a university course",
+   "setting": "You are finishing school and cannot decide between studying business or psychology. A course adviser helps you compare both options carefully.",
+   "settingVi": "Bạn sắp tốt nghiệp phổ thông và chưa quyết định học kinh doanh hay tâm lý học. Cố vấn khóa học giúp bạn so sánh kỹ hai lựa chọn.",
+   "ai": {
+    "name": "Emma",
+    "role": "course adviser"
+   },
+   "turns": [
+    {
+     "ai": "Welcome! Which subjects are you considering for university next year?",
+     "options": [
+      {
+       "text": "Business or psychology. I cannot decide anything myself.",
+       "why": "Nói không tự quyết được nghe thiếu tự tin quá mức."
+      },
+      {
+       "text": "I am choosing between business and psychology, and I feel stuck.",
+       "why": "Nêu hai ngành đang phân vân rõ ràng để được tư vấn."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Both are popular. What attracts you to psychology most?",
+     "options": [
+      {
+       "text": "People are interesting. Psychology sounds easy, I think.",
+       "why": "Cho rằng tâm lý học dễ là hiểu lầm về ngành học."
+      },
+      {
+       "text": "I enjoy understanding people and helping them solve problems.",
+       "why": "Lý do hiểu và giúp đỡ mọi người rất chân thành."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "And business? What part of that course interests you?",
+     "options": [
+      {
+       "text": "Marketing, because I like creative work and working in teams.",
+       "why": "Thích marketing sáng tạo và làm việc nhóm rất cụ thể."
+      },
+      {
+       "text": "Business means money. Everyone wants a rich future.",
+       "why": "Chỉ nhắc tiền bạc nghe hời hợt khi chọn ngành."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Have you looked at the actual modules in each course?",
+     "options": [
+      {
+       "text": "I read the business list, but not the psychology one yet.",
+       "why": "Thừa nhận mới xem một ngành, cần xem thêm ngành kia."
+      },
+      {
+       "text": "Modules are boring lists. I never read them.",
+       "why": "Chê danh sách môn học nhàm chán nghe thiếu nghiêm túc."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Let us compare them now. Psychology includes statistics and research methods.",
+     "options": [
+      {
+       "text": "Statistics? Then psychology is definitely not for me.",
+       "why": "Loại bỏ ngành chỉ vì một môn nghe vội vàng."
+      },
+      {
+       "text": "Statistics sounds hard, but I am willing to work at it.",
+       "why": "Sẵn sàng cố gắng với thống kê thể hiện quyết tâm."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Good attitude. What kind of job do you imagine after graduating?",
+     "options": [
+      {
+       "text": "Something with people, maybe training staff in a large company.",
+       "why": "Công việc đào tạo nhân viên kết hợp cả hai ngành rất hay."
+      },
+      {
+       "text": "A good job with high salary and long holidays.",
+       "why": "Chỉ nhắc lương và kỳ nghỉ nghe thiếu định hướng nghề."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That could suit either degree. Have you considered work experience?",
+     "options": [
+      {
+       "text": "Not yet. Could I volunteer somewhere during the summer holidays?",
+       "why": "Đề xuất tình nguyện mùa hè để trải nghiệm thực tế."
+      },
+      {
+       "text": "Work experience is unpaid. I prefer paid jobs only.",
+       "why": "Chỉ muốn việc có lương bỏ qua cơ hội học hỏi."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Volunteering would help your application a lot. Shall we make a plan?",
+     "options": [
+      {
+       "text": "Plan is fine. Decide for me, please, Emma.",
+       "why": "Nhờ cố vấn quyết thay nghe thiếu trách nhiệm với tương lai."
+      },
+      {
+       "text": "Yes, please. Comparing modules first would really help me decide.",
+       "why": "Đề nghị so sánh môn học trước để tự quyết định."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-020",
+   "level": "B1",
+   "theme": "service",
+   "title": "Complaining about cold food",
+   "setting": "Your soup arrived cold at a restaurant during a busy lunch service. You politely tell the waiter and ask for a hot replacement.",
+   "settingVi": "Món súp của bạn được mang ra nguội tại nhà hàng vào giờ trưa đông khách. Bạn lịch sự báo nhân viên và xin đổi món nóng.",
+   "ai": {
+    "name": "James",
+    "role": "restaurant waiter"
+   },
+   "turns": [
+    {
+     "ai": "How is everything with your meal so far today?",
+     "options": [
+      {
+       "text": "Excuse me, I am afraid my soup has arrived cold.",
+       "why": "Mở đầu lịch sự, nêu đúng vấn đề món súp nguội."
+      },
+      {
+       "text": "The soup is cold. This restaurant is terrible.",
+       "why": "Chê cả nhà hàng tệ là phản ứng quá mức."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I am very sorry about that. Shall I heat it up for you?",
+     "options": [
+      {
+       "text": "Heat it, replace it, whatever. Just hurry up.",
+       "why": "Nói sao cũng được nghe cộc và thiếu kiên nhẫn."
+      },
+      {
+       "text": "Yes, please. Could I have a fresh hot bowl instead?",
+       "why": "Xin bát súp nóng mới rõ ràng và lịch sự."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course. Would you like some bread while you wait?",
+     "options": [
+      {
+       "text": "That would be lovely, thank you. Is the kitchen very busy?",
+       "why": "Nhận bánh và thông cảm giờ bếp bận rộn rất khéo léo."
+      },
+      {
+       "text": "Bread is fine. Kitchens are always slow here.",
+       "why": "Chê bếp chậm làm không khí thêm căng thẳng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "It is busy, but your soup will only take five minutes.",
+     "options": [
+      {
+       "text": "Five minutes? I am hungry now, not later.",
+       "why": "Giục giã vì đói nghe thiếu kiên nhẫn với nhân viên."
+      },
+      {
+       "text": "No problem at all. These things happen sometimes.",
+       "why": "Thông cảm sự cố nhỏ, giữ thái độ dễ chịu."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you for understanding. Here is your bread and butter.",
+     "options": [
+      {
+       "text": "Bread is okay. I wanted soup, not bread.",
+       "why": "Nhắc chỉ muốn súp nghe vẫn còn giận dữ."
+      },
+      {
+       "text": "Thanks. The bread is delicious, by the way.",
+       "why": "Khen bánh ngon giúp không khí bữa ăn tích cực trở lại."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I will tell the chef. Your hot soup is coming now.",
+     "options": [
+      {
+       "text": "Perfect, it smells wonderful. Thank you for sorting it out.",
+       "why": "Cảm ơn nhân viên đã xử lý, khen mùi súp thơm."
+      },
+      {
+       "text": "Finally. Hot soup at last, what a surprise.",
+       "why": "Mỉa mai cuối cùng cũng có súp nghe thiếu thiện cảm."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Please enjoy it. Is there anything else you need today?",
+     "options": [
+      {
+       "text": "Water. And do not make me wait again.",
+       "why": "Cảnh cáo đừng để chờ nghe khá gay gắt."
+      },
+      {
+       "text": "Could I have a glass of water as well, please?",
+       "why": "Xin thêm nước lịch sự, không nhắc lại sự cố."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Certainly, coming right up. I hope you enjoy the rest of lunch.",
+     "options": [
+      {
+       "text": "Thank you, James. I am sure I will now.",
+       "why": "Cảm ơn và thể hiện sẽ tận hưởng phần còn lại bữa trưa."
+      },
+      {
+       "text": "Thanks. Lunch had better improve from now.",
+       "why": "Đe dọa bữa ăn phải tốt hơn nghe vẫn còn bực."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  }
+ ]
+}

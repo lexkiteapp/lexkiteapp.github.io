@@ -1,0 +1,1264 @@
+{
+ "dialogues": [
+  {
+   "id": "RP-A2-011",
+   "level": "A2",
+   "theme": "daily",
+   "title": "Finding Rice in Supermarket",
+   "setting": "You are in a large supermarket and cannot find the rice section.",
+   "settingVi": "Bạn đang ở siêu thị lớn và không tìm thấy khu vực bán gạo.",
+   "ai": {
+    "name": "James",
+    "role": "supermarket worker"
+   },
+   "turns": [
+    {
+     "ai": "Hello, can I help you find something?",
+     "options": [
+      {
+       "text": "Yes, rice is where place please?",
+       "why": "Trật tự từ sai và thừa place."
+      },
+      {
+       "text": "Yes, where can I find the rice, please?",
+       "why": "Hỏi vị trí gạo đúng mẫu where can I find."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "The rice is in aisle five, near the pasta.",
+     "options": [
+      {
+       "text": "Is that near the front of the shop?",
+       "why": "Hỏi vị trí tương đối đầy đủ, lịch sự."
+      },
+      {
+       "text": "That near front shop or back?",
+       "why": "Thiếu is, the và or back nghe cộc."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "It is at the back, next to the bread.",
+     "options": [
+      {
+       "text": "Thank you. Sell brown rice also you?",
+       "why": "Trật tự chủ ngữ và also bị ngược."
+      },
+      {
+       "text": "Thank you. Do you sell brown rice too?",
+       "why": "Hỏi thêm gạo lứt đúng trật tự câu hỏi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, the brown rice is on the top shelf.",
+     "options": [
+      {
+       "text": "Is it more expensive than white rice?",
+       "why": "So sánh giá đúng more expensive than."
+      },
+      {
+       "text": "Brown rice expensive more white rice?",
+       "why": "Thiếu is, than và trật tự so sánh sai."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "It costs a little more, but not much.",
+     "options": [
+      {
+       "text": "Fine. I need bag small one.",
+       "why": "Bag small ngược trật tự, thiếu mạo từ."
+      },
+      {
+       "text": "That is fine. I need a small bag.",
+       "why": "Nói nhu cầu túi nhỏ đúng trật tự tính từ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Small bags are on the left side of the shelf.",
+     "options": [
+      {
+       "text": "Perfect. Can I pay at the front tills?",
+       "why": "Hỏi quầy thanh toán đầy đủ, tự nhiên."
+      },
+      {
+       "text": "Perfect. Pay money front till can?",
+       "why": "Thiếu chủ ngữ, trợ động từ và mạo từ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Yes, all the tills are open today.",
+     "options": [
+      {
+       "text": "Great, thank you help me find.",
+       "why": "Thiếu for your trước help."
+      },
+      {
+       "text": "Great, thank you for your help.",
+       "why": "Cảm ơn đúng cấu trúc thank you for."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "You are welcome. Have a good day!",
+     "options": [
+      {
+       "text": "You too. Goodbye!",
+       "why": "Chúc lại bằng you too rất tự nhiên."
+      },
+      {
+       "text": "You also good day. Bye!",
+       "why": "You also nghe cứng, chưa xuôi."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-012",
+   "level": "A2",
+   "theme": "social",
+   "title": "Planning a Picnic Together",
+   "setting": "You and your friend are planning a picnic in the park this weekend.",
+   "settingVi": "Bạn và bạn mình đang lên kế hoạch dã ngoại ở công viên cuối tuần này.",
+   "ai": {
+    "name": "Emma",
+    "role": "close friend"
+   },
+   "turns": [
+    {
+     "ai": "Shall we have a picnic this Saturday?",
+     "options": [
+      {
+       "text": "That sounds lovely. Where shall we go?",
+       "why": "Đồng ý và hỏi địa điểm đúng shall we."
+      },
+      {
+       "text": "Sound lovely. Where we go picnic?",
+       "why": "Thiếu that, trợ động từ shall."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "How about the park near the river?",
+     "options": [
+      {
+       "text": "Good idea, but weather maybe rain.",
+       "why": "Maybe rain sai cấu trúc, thiếu the."
+      },
+      {
+       "text": "Good idea, but the weather may be rainy.",
+       "why": "Nêu lo ngại mưa đúng may be rainy."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "We can check the forecast on Friday evening.",
+     "options": [
+      {
+       "text": "If it rains, we can eat at my flat.",
+       "why": "Đưa phương án dự phòng rõ ràng, tự nhiên."
+      },
+      {
+       "text": "If rain, we eat in my flat home.",
+       "why": "Thiếu it, can và thừa home."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That is a good plan. What food shall I bring?",
+     "options": [
+      {
+       "text": "You bring sandwich fruit can?",
+       "why": "Thiếu could, số nhiều và trật tự sai."
+      },
+      {
+       "text": "Could you bring sandwiches and fruit?",
+       "why": "Nhờ mang đồ ăn lịch sự bằng could you."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Sure. Can you bring drinks and a blanket?",
+     "options": [
+      {
+       "text": "Yes, I will bring juice and water.",
+       "why": "Xác nhận mang đồ uống đúng will bring."
+      },
+      {
+       "text": "Yes, I bring juice water tomorrow.",
+       "why": "Thiếu will và and giữa hai món."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Great. What time shall we meet at the park?",
+     "options": [
+      {
+       "text": "Meet twelve near gate park okay?",
+       "why": "Thiếu let us, at và the."
+      },
+      {
+       "text": "Let us meet at twelve near the gate.",
+       "why": "Hẹn giờ và chỗ gặp đầy đủ, rõ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Perfect. I hope the sun shines for us.",
+     "options": [
+      {
+       "text": "Me too. I will text you on Friday.",
+       "why": "Hẹn nhắn tin xác nhận đúng will text."
+      },
+      {
+       "text": "Me also. I text you Friday day.",
+       "why": "Me also cứng, thiếu will và on."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Great, talk to you then!",
+     "options": [
+      {
+       "text": "See you Saturday sun hopefully time!",
+       "why": "Thiếu on và trật tự từ lộn xộn."
+      },
+      {
+       "text": "See you on Saturday, hopefully in the sun!",
+       "why": "Kết thúc thân thiện, đúng giới từ on."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-013",
+   "level": "A2",
+   "theme": "social",
+   "title": "Joining a Football Team",
+   "setting": "You want to join a local football team that plays every Sunday.",
+   "settingVi": "Bạn muốn tham gia đội bóng địa phương chơi vào mỗi chủ nhật.",
+   "ai": {
+    "name": "Carlos",
+    "role": "team captain"
+   },
+   "turns": [
+    {
+     "ai": "Hi! I heard you want to join our team.",
+     "options": [
+      {
+       "text": "Yes, I love football, play every week want.",
+       "why": "Trật tự want bị đặt cuối câu sai."
+      },
+      {
+       "text": "Yes, I love football and want to play weekly.",
+       "why": "Nói mong muốn chơi hằng tuần rõ ràng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Great. Have you played in a team before?",
+     "options": [
+      {
+       "text": "I played at school for three years.",
+       "why": "Kể kinh nghiệm bằng quá khứ đơn đúng."
+      },
+      {
+       "text": "I play school team three years before.",
+       "why": "Dùng hiện tại cho việc trong quá khứ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That is good experience. What position do you play?",
+     "options": [
+      {
+       "text": "I play defence left side usually me.",
+       "why": "Trật tự từ lộn và thừa me."
+      },
+      {
+       "text": "I usually play in defence, on the left.",
+       "why": "Nói vị trí đá rõ, đúng in defence."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "We need a left defender, so that is perfect.",
+     "options": [
+      {
+       "text": "When do you train during the week?",
+       "why": "Hỏi lịch tập đúng trợ động từ do."
+      },
+      {
+       "text": "When train team in week day?",
+       "why": "Thiếu do, chủ ngữ và thừa day."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "We train on Wednesday evenings at seven.",
+     "options": [
+      {
+       "text": "Can I come watch Wednesday this?",
+       "why": "Thiếu and và this Wednesday bị ngược."
+      },
+      {
+       "text": "Can I come and watch this Wednesday?",
+       "why": "Xin đến xem buổi tập lịch sự, tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course, bring your boots and join in.",
+     "options": [
+      {
+       "text": "Do I need to pay anything to join?",
+       "why": "Hỏi phí tham gia lịch sự, đầy đủ."
+      },
+      {
+       "text": "Need pay money join team or not?",
+       "why": "Thiếu chủ ngữ, to và or not cộc."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "It is five pounds a month for the pitch.",
+     "options": [
+      {
+       "text": "That reasonable price. I bring cash money.",
+       "why": "Thiếu is, will và thừa money."
+      },
+      {
+       "text": "That is reasonable. I will bring cash.",
+       "why": "Đồng ý mức phí và hẹn mang tiền mặt."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Welcome to the team! See you Wednesday.",
+     "options": [
+      {
+       "text": "Thank you. I am looking forward to it.",
+       "why": "Đáp háo hức đúng looking forward to."
+      },
+      {
+       "text": "Thank you. I look forward play it.",
+       "why": "Thiếu am, to và cấu trúc chưa đúng."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-014",
+   "level": "A2",
+   "theme": "service",
+   "title": "Fixing a Cracked Phone Screen",
+   "setting": "Your phone screen cracked yesterday and you take it to a repair shop.",
+   "settingVi": "Màn hình điện thoại của bạn bị nứt hôm qua và bạn mang đi sửa.",
+   "ai": {
+    "name": "Ama",
+    "role": "repair shop worker"
+   },
+   "turns": [
+    {
+     "ai": "Hello. What happened to your phone?",
+     "options": [
+      {
+       "text": "I dropped it and the screen cracked.",
+       "why": "Kể sự cố bằng quá khứ đơn đúng thì."
+      },
+      {
+       "text": "I drop phone, screen break yesterday.",
+       "why": "Drop và break chưa chia quá khứ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Oh dear. Let me have a look at it.",
+     "options": [
+      {
+       "text": "You fix it today can please?",
+       "why": "Can đặt cuối câu là sai trật tự."
+      },
+      {
+       "text": "Can you fix it today, please?",
+       "why": "Hỏi sửa trong ngày lịch sự, đúng trật tự."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, we can replace the screen this afternoon.",
+     "options": [
+      {
+       "text": "How much will the repair cost?",
+       "why": "Hỏi chi phí sửa đúng cấu trúc câu hỏi."
+      },
+      {
+       "text": "Repair cost how much money total?",
+       "why": "Trật tự từ sai và thừa money."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "It will be sixty pounds, including the new screen.",
+     "options": [
+      {
+       "text": "Okay. My photos stay safe or delete?",
+       "why": "Or delete nghe cộc và thiếu trợ động từ."
+      },
+      {
+       "text": "That is okay. Will my photos stay safe?",
+       "why": "Hỏi dữ liệu an toàn một cách lịch sự."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, your photos and messages will stay safe.",
+     "options": [
+      {
+       "text": "Great. What time can I collect it?",
+       "why": "Hỏi giờ lấy máy đúng can I collect."
+      },
+      {
+       "text": "Great. What time I collect phone?",
+       "why": "Thiếu trợ động từ đảo trước chủ ngữ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Please come back after four o'clock today.",
+     "options": [
+      {
+       "text": "I leave phone number for you okay?",
+       "why": "Thiếu should và with dùng chưa đúng."
+      },
+      {
+       "text": "Should I leave my phone number with you?",
+       "why": "Hỏi để lại số liên lạc lịch sự."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, please. We will text you when it is ready.",
+     "options": [
+      {
+       "text": "Thank you. See you later this afternoon.",
+       "why": "Hẹn quay lại chiều nay gọn gàng."
+      },
+      {
+       "text": "Thank you. See you afternoon later time.",
+       "why": "Trật tự later và thừa time."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "See you later. We will take good care of it.",
+     "options": [
+      {
+       "text": "Thanks you very much. Goodbye!",
+       "why": "Thanks you sai ngữ pháp cảm ơn."
+      },
+      {
+       "text": "Thanks very much. Goodbye!",
+       "why": "Cảm ơn đúng mẫu thanks very much."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-015",
+   "level": "A2",
+   "theme": "service",
+   "title": "Reserving a Dinner Table",
+   "setting": "You call a restaurant to reserve a table for dinner on Friday.",
+   "settingVi": "Bạn gọi nhà hàng để đặt bàn ăn tối vào ngày thứ sáu.",
+   "ai": {
+    "name": "James",
+    "role": "restaurant host"
+   },
+   "turns": [
+    {
+     "ai": "Good evening. How can I help you?",
+     "options": [
+      {
+       "text": "I want book table Friday night please.",
+       "why": "Thiếu to, mạo từ và for Friday."
+      },
+      {
+       "text": "I would like to book a table for Friday.",
+       "why": "Đặt bàn lịch sự bằng would like to."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course. For how many people?",
+     "options": [
+      {
+       "text": "For four people, please, at seven o'clock.",
+       "why": "Nói số người và giờ rõ ràng, gọn."
+      },
+      {
+       "text": "Four people please, seven o'clock time.",
+       "why": "Thiếu for, at và thừa time."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Let me check. Yes, we have a table then.",
+     "options": [
+      {
+       "text": "We sit near window can please?",
+       "why": "Can đặt cuối và thiếu the."
+      },
+      {
+       "text": "Could we sit near the window, please?",
+       "why": "Xin bàn gần cửa sổ lịch sự bằng could we."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I will try my best to arrange that.",
+     "options": [
+      {
+       "text": "Thank you. Do you have vegetarian dishes?",
+       "why": "Hỏi món chay đúng do you have."
+      },
+      {
+       "text": "Thank you. Have vegetarian food here?",
+       "why": "Have đứng đầu câu hỏi là sai mẫu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Yes, we have several vegetarian choices on the menu.",
+     "options": [
+      {
+       "text": "Perfect. Sister me not eat meat.",
+       "why": "Sister me ngược và thiếu does."
+      },
+      {
+       "text": "Perfect. My sister does not eat meat.",
+       "why": "Giải thích lý do đúng sở hữu my sister."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "No problem at all. Can I take your name?",
+     "options": [
+      {
+       "text": "My name is Sam. Do you need my number?",
+       "why": "Cho tên và hỏi số điện thoại tự nhiên."
+      },
+      {
+       "text": "Name Sam. Need my number you?",
+       "why": "Thiếu my name is và trật tự câu hỏi sai."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Yes, please, in case we need to call you.",
+     "options": [
+      {
+       "text": "I give number you now quickly.",
+       "why": "Thiếu will, it, to và quickly thừa."
+      },
+      {
+       "text": "I will give it to you now.",
+       "why": "Đưa số ngay đúng will give it to you."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you. We look forward to Friday evening.",
+     "options": [
+      {
+       "text": "Thank you. See you on Friday!",
+       "why": "Xác nhận hẹn đúng on Friday."
+      },
+      {
+       "text": "Thank you. See you Friday evening time!",
+       "why": "Thiếu on và thừa time."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-016",
+   "level": "A2",
+   "theme": "study",
+   "title": "Joining an English Evening Class",
+   "setting": "You visit a language school to ask about an evening English class.",
+   "settingVi": "Bạn đến trường ngôn ngữ để hỏi về lớp tiếng Anh buổi tối.",
+   "ai": {
+    "name": "Emma",
+    "role": "school receptionist"
+   },
+   "turns": [
+    {
+     "ai": "Hello! Are you interested in a course here?",
+     "options": [
+      {
+       "text": "Yes, I am looking for an evening English class.",
+       "why": "Nói nhu cầu học tối đúng looking for."
+      },
+      {
+       "text": "Yes, I look evening class English.",
+       "why": "Thiếu am, for, mạo từ và trật tự tính từ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "We have A2 classes on Tuesday and Thursday evenings.",
+     "options": [
+      {
+       "text": "Class start finish what time evening?",
+       "why": "Trật tự từ sai, thiếu mạo từ the."
+      },
+      {
+       "text": "What time do the classes start and finish?",
+       "why": "Hỏi giờ học đúng trợ động từ do."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "They start at six and finish at eight.",
+     "options": [
+      {
+       "text": "How many students are in each class?",
+       "why": "Hỏi sĩ số đúng số nhiều students."
+      },
+      {
+       "text": "How many student in class each?",
+       "why": "Student thiếu s và trật tự each sai."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "There are usually ten to twelve students.",
+     "options": [
+      {
+       "text": "Can I try lesson one before join?",
+       "why": "One lesson bị ngược, thiếu mạo từ."
+      },
+      {
+       "text": "Can I try one lesson before I join?",
+       "why": "Xin học thử một buổi lịch sự, rõ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, the first trial lesson is free.",
+     "options": [
+      {
+       "text": "That is great. How much is the course?",
+       "why": "Hỏi học phí đúng how much is."
+      },
+      {
+       "text": "Great. Course how much money month?",
+       "why": "Trật tự sai và thừa money, month."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "It is ninety pounds for eight weeks.",
+     "options": [
+      {
+       "text": "Need buy book course or not?",
+       "why": "Thiếu chủ ngữ, to và or not cộc."
+      },
+      {
+       "text": "Do I need to buy a course book?",
+       "why": "Hỏi cần mua sách không lịch sự."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "The book is included in the price.",
+     "options": [
+      {
+       "text": "Perfect. Can I sign up for Tuesday?",
+       "why": "Đăng ký lớp thứ ba đúng can I sign up."
+      },
+      {
+       "text": "Perfect. I sign up Tuesday class can?",
+       "why": "Can đặt cuối và thiếu for."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. Please fill in this short form.",
+     "options": [
+      {
+       "text": "Thank you very much help me join.",
+       "why": "Thiếu for your trước help."
+      },
+      {
+       "text": "Thank you very much for your help.",
+       "why": "Cảm ơn đúng thank you for your help."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-017",
+   "level": "A2",
+   "theme": "service",
+   "title": "Exchanging Shoes for Size",
+   "setting": "You return to a shoe shop to exchange shoes for a bigger size.",
+   "settingVi": "Bạn quay lại cửa hàng giày để đổi sang cỡ lớn hơn.",
+   "ai": {
+    "name": "Carlos",
+    "role": "shoe shop assistant"
+   },
+   "turns": [
+    {
+     "ai": "Hello. Can I help you with anything?",
+     "options": [
+      {
+       "text": "I buy shoes yesterday, too small them.",
+       "why": "Buy chưa chia quá khứ, trật tự sai."
+      },
+      {
+       "text": "I bought these shoes yesterday, but they are too small.",
+       "why": "Giải thích lý do đổi giày đúng quá khứ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I am sorry about that. What size do you need?",
+     "options": [
+      {
+       "text": "Could I try one size bigger, please?",
+       "why": "Xin thử cỡ lớn hơn lịch sự bằng could I."
+      },
+      {
+       "text": "I try bigger size one can please?",
+       "why": "Can đặt cuối, trật tự one size sai."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. Let me check if we have them.",
+     "options": [
+      {
+       "text": "Thank you. Receipt is with me here.",
+       "why": "Câu còn lại hiểu được nhưng kém tự nhiên."
+      },
+      {
+       "text": "Thank you. I have the receipt with me.",
+       "why": "Báo có hóa đơn rõ ràng, tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Great, that makes the exchange very easy.",
+     "options": [
+      {
+       "text": "These bigger shoes feel much more comfortable.",
+       "why": "Nhận xét giày thoải mái đúng much more."
+      },
+      {
+       "text": "Bigger shoes feel comfortable more much.",
+       "why": "More much ngược trật tự so sánh."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Perfect. Would you like to keep this pair instead?",
+     "options": [
+      {
+       "text": "Yes please. Extra cost have or not?",
+       "why": "Have or not cộc và sai cấu trúc."
+      },
+      {
+       "text": "Yes, please. Is there any extra cost?",
+       "why": "Hỏi chênh lệch giá lịch sự, đầy đủ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "No, the price is exactly the same.",
+     "options": [
+      {
+       "text": "Great. Can I have a new receipt?",
+       "why": "Xin hóa đơn mới lịch sự bằng can I have."
+      },
+      {
+       "text": "Great. Give new receipt me please.",
+       "why": "Give me nghe ra lệnh, thiếu mạo từ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. Here is your new receipt.",
+     "options": [
+      {
+       "text": "Thank you help me exchange shoes.",
+       "why": "Thiếu for your trước help."
+      },
+      {
+       "text": "Thank you for your help today.",
+       "why": "Cảm ơn đúng thank you for your help."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "You are welcome. Enjoy your new shoes!",
+     "options": [
+      {
+       "text": "I will. Goodbye and thanks again!",
+       "why": "Chào và cảm ơn lại gọn gàng."
+      },
+      {
+       "text": "I will enjoy. Goodbye, thanks you again!",
+       "why": "Thanks you sai mẫu cảm ơn."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-018",
+   "level": "A2",
+   "theme": "social",
+   "title": "Inviting a Friend to Dinner",
+   "setting": "You invite your friend to a small birthday meal at your home.",
+   "settingVi": "Bạn mời bạn mình đến bữa ăn sinh nhật nhỏ tại nhà bạn.",
+   "ai": {
+    "name": "Ama",
+    "role": "close friend"
+   },
+   "turns": [
+    {
+     "ai": "Hi! What are you doing this weekend?",
+     "options": [
+      {
+       "text": "I am having a small birthday meal on Saturday.",
+       "why": "Mời dự tiệc sinh nhật đúng hiện tại tiếp diễn."
+      },
+      {
+       "text": "I have birthday meal small Saturday day.",
+       "why": "Trật tự tính từ sai, thiếu on, thừa day."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Oh, happy birthday! That sounds really nice.",
+     "options": [
+      {
+       "text": "You come my flat Saturday can?",
+       "why": "Can đặt cuối, thiếu giới từ to."
+      },
+      {
+       "text": "Would you like to come to my flat?",
+       "why": "Mời lịch sự bằng would you like to."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I would love to. What time does it start?",
+     "options": [
+      {
+       "text": "It starts at six, but come any time after five.",
+       "why": "Nói giờ bắt đầu và giờ đến linh hoạt."
+      },
+      {
+       "text": "Start six, come after five anytime you.",
+       "why": "Thiếu chủ ngữ, động từ và trật tự lộn."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Great. Shall I bring a dessert with me?",
+     "options": [
+      {
+       "text": "Lovely. I cook pasta for dinner meal.",
+       "why": "Cook sai thì kế hoạch, thừa meal."
+      },
+      {
+       "text": "That would be lovely. I am cooking pasta.",
+       "why": "Nhận lời mang tráng miệng, nói món chính tự nhiên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yum! How many people are coming?",
+     "options": [
+      {
+       "text": "Only six friends, so it will be relaxed.",
+       "why": "Nói số khách và không khí thoải mái tự nhiên."
+      },
+      {
+       "text": "Only six friend, relax very much.",
+       "why": "Friend thiếu s, relax dùng sai dạng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That sounds perfect. Do you need help cooking?",
+     "options": [
+      {
+       "text": "No, bring yourself dessert only please.",
+       "why": "Thiếu and your, trật tự only sai."
+      },
+      {
+       "text": "No, just bring yourself and your dessert.",
+       "why": "Đáp thân thiện, không cần giúp nấu."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I will make a chocolate cake then.",
+     "options": [
+      {
+       "text": "My favourite! Thank you so much.",
+       "why": "Thể hiện thích bánh và cảm ơn tự nhiên."
+      },
+      {
+       "text": "Favourite mine! Thank you very much me.",
+       "why": "Favourite mine ngược, thừa me."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "See you on Saturday evening then!",
+     "options": [
+      {
+       "text": "See you then time. I cannot wait it!",
+       "why": "Thừa time và it sau wait."
+      },
+      {
+       "text": "See you then. I cannot wait!",
+       "why": "Kết thúc háo hức đúng I cannot wait."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-019",
+   "level": "A2",
+   "theme": "daily",
+   "title": "Telling Landlord About Tap",
+   "setting": "You call your landlord because the kitchen tap is leaking badly.",
+   "settingVi": "Bạn gọi cho chủ nhà vì vòi nước bếp đang rò rỉ nhiều.",
+   "ai": {
+    "name": "James",
+    "role": "landlord"
+   },
+   "turns": [
+    {
+     "ai": "Hello, this is your landlord speaking.",
+     "options": [
+      {
+       "text": "Hello, I call about tap leak water.",
+       "why": "Call sai thì, trật tự tap leak sai."
+      },
+      {
+       "text": "Hello, I am calling about a leaking tap.",
+       "why": "Báo sự cố vòi rò đúng a leaking tap."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Oh no. Which tap is leaking?",
+     "options": [
+      {
+       "text": "The kitchen tap is leaking all day.",
+       "why": "Chỉ rõ vòi bếp rò suốt ngày tự nhiên."
+      },
+      {
+       "text": "Kitchen tap leak water all day long.",
+       "why": "Thiếu the, is leaking và thừa long."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That sounds serious. Is there water on the floor?",
+     "options": [
+      {
+       "text": "Yes, small water pool under sink floor.",
+       "why": "Thiếu there is, mạo từ và thừa floor."
+      },
+      {
+       "text": "Yes, there is a small pool under the sink.",
+       "why": "Mô tả nước đọng dưới bồn rửa rõ ràng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Please turn off the water under the sink.",
+     "options": [
+      {
+       "text": "I have done that. Can you send a plumber?",
+       "why": "Báo đã khóa nước và nhờ thợ lịch sự."
+      },
+      {
+       "text": "I do already. Send plumber can you?",
+       "why": "Do sai thì hoàn thành, trật tự câu hỏi sai."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Yes, I will call a plumber this morning.",
+     "options": [
+      {
+       "text": "Thank you. Plumber come when time?",
+       "why": "Trật tự when sai, thừa time."
+      },
+      {
+       "text": "Thank you. When might he come?",
+       "why": "Hỏi thời gian thợ đến đúng trật tự."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "He can probably come tomorrow afternoon.",
+     "options": [
+      {
+       "text": "I will be at home after two o'clock.",
+       "why": "Báo giờ có mặt ở nhà đầy đủ."
+      },
+      {
+       "text": "I home after two o'clock tomorrow.",
+       "why": "Thiếu will be và at home chưa trọn."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Perfect. I will text you the exact time.",
+     "options": [
+      {
+       "text": "Thank you very much act quick me.",
+       "why": "Thiếu for, quickly sai dạng, thừa me."
+      },
+      {
+       "text": "Thank you very much for acting quickly.",
+       "why": "Cảm ơn xử lý nhanh đúng for acting quickly."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "No problem. Sorry for the trouble with the tap.",
+     "options": [
+      {
+       "text": "These things happen. Goodbye for now.",
+       "why": "Đáp thông cảm tự nhiên, đúng số nhiều."
+      },
+      {
+       "text": "Thing happen sometimes. Goodbye now time.",
+       "why": "Thing thiếu s, thừa time."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-020",
+   "level": "A2",
+   "theme": "travel",
+   "title": "Taking a Taxi to Station",
+   "setting": "You get into a taxi outside your hotel and need the train station.",
+   "settingVi": "Bạn lên taxi trước khách sạn và cần đi tới ga tàu.",
+   "ai": {
+    "name": "Carlos",
+    "role": "taxi driver"
+   },
+   "turns": [
+    {
+     "ai": "Good morning. Where would you like to go?",
+     "options": [
+      {
+       "text": "To the train station, please.",
+       "why": "Nói điểm đến lịch sự, ngắn gọn rõ ràng."
+      },
+      {
+       "text": "Go train station please quickly driver.",
+       "why": "Thiếu to, the và quickly nghe thúc ép."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. Do you have a train to catch soon?",
+     "options": [
+      {
+       "text": "Yes, train leave forty minutes later.",
+       "why": "Leave sai chia, later dùng chưa đúng."
+      },
+      {
+       "text": "Yes, my train leaves in forty minutes.",
+       "why": "Báo giờ tàu chạy đúng leaves in."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "We should arrive in about fifteen minutes.",
+     "options": [
+      {
+       "text": "That is a relief. Is the traffic bad today?",
+       "why": "Hỏi giao thông đầy đủ, lịch sự."
+      },
+      {
+       "text": "Relief. Traffic bad today or not?",
+       "why": "Thiếu that is, is và or not cộc."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "It is a little busy near the bridge.",
+     "options": [
+      {
+       "text": "Take different road can please driver?",
+       "why": "Can đặt giữa câu sai trật tự."
+      },
+      {
+       "text": "Can we take a different road, please?",
+       "why": "Đề nghị đổi đường lịch sự bằng can we."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, I know a quieter road through the park.",
+     "options": [
+      {
+       "text": "Great. How much will the ride cost?",
+       "why": "Hỏi giá chuyến đi đúng trật tự câu hỏi."
+      },
+      {
+       "text": "Great. Ride cost how much money?",
+       "why": "Trật tự sai và thừa money."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "About twelve pounds, depending on the traffic.",
+     "options": [
+      {
+       "text": "Pay card end ride can I?",
+       "why": "Trật tự câu hỏi lộn xộn, thiếu by."
+      },
+      {
+       "text": "Can I pay by card at the end?",
+       "why": "Hỏi trả thẻ cuối chuyến tự nhiên, rõ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Yes, the card machine is working today.",
+     "options": [
+      {
+       "text": "Perfect. Please stop near the station entrance.",
+       "why": "Nhờ dừng gần lối vào ga rõ ràng."
+      },
+      {
+       "text": "Perfect. Stop near entrance station please.",
+       "why": "Entrance station ngược trật tự sở hữu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Here we are. Have a good journey!",
+     "options": [
+      {
+       "text": "Thank you very much driver. Bye you!",
+       "why": "Bye you nghe không tự nhiên."
+      },
+      {
+       "text": "Thank you very much. Goodbye!",
+       "why": "Cảm ơn và chào lịch sự, gọn."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  }
+ ]
+}
