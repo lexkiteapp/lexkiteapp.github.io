@@ -1,0 +1,4527 @@
+{
+ "_doc": "Vòng ngày nói + viết (Muse đợt 15, ROADMAP #2 outcomes-3-6m). theme: daily|work|exam. speak = câu nói mẫu; write = đề + 2 đáp án mẫu; errors = 3 lỗi người Việt hay mắc. Chưa có màn nạp trong app – gác bởi scripts/test/day-loop-data.mjs. Đã bỏ 6 bộ trùng ngữ nghĩa với roleplay (A1-026, A2-014, B1-021, B1-081, B1-090, C1-024).",
+ "sets": [
+  {
+   "id": "A1-001",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "saying hello to a new classmate",
+   "speak": {
+    "en": "Hi, I'm Emma. Nice to meet you.",
+    "vi": "Chào bạn, mình là Emma. Rất vui được gặp bạn."
+   },
+   "write": {
+    "prompt": "A new classmate sits near you. Write two sentences to say hello and give your name.",
+    "vi": "Một bạn học mới ngồi gần bạn. Viết hai câu để chào và nói tên của bạn.",
+    "models": [
+     "Hello, I am Emma. It is nice to meet you.",
+     "Hi there! My name is Emma, and I am happy to meet you."
+    ]
+   },
+   "errors": [
+    {
+     "type": "missing-subject",
+     "wrong": "Am Emma, nice to meet you.",
+     "right": "I am Emma. Nice to meet you.",
+     "vi": "Tiếng Việt hay lược bỏ chủ ngữ nên người học quên mất chữ I ở đầu câu."
+    },
+    {
+     "type": "article",
+     "wrong": "I am a Emma.",
+     "right": "I am Emma.",
+     "vi": "Trước tên riêng không dùng mạo từ a, nhưng người Việt hay thêm vào cho giống danh từ thường."
+    },
+    {
+     "type": "word-order",
+     "wrong": "Nice meet to you.",
+     "right": "Nice to meet you.",
+     "vi": "Người học dịch từng chữ theo thứ tự tiếng Việt nên đặt meet sai vị trí so với to."
+    }
+   ]
+  },
+  {
+   "id": "A1-002",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "asking someone's name politely",
+   "speak": {
+    "en": "Sorry, what is your name again?",
+    "vi": "Xin lỗi, tên bạn là gì ấy nhỉ?"
+   },
+   "write": {
+    "prompt": "You forget a new student's name. Write a polite question to ask it again.",
+    "vi": "Bạn quên tên của một học sinh mới. Viết một câu hỏi lịch sự để hỏi lại tên bạn ấy.",
+    "models": [
+     "Excuse me, could you tell me your name again, please?",
+     "Sorry, I forgot your name. What is it again?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "What your name is?",
+     "right": "What is your name?",
+     "vi": "Câu hỏi tiếng Anh phải đảo is lên trước chủ ngữ, còn tiếng Việt giữ nguyên thứ tự câu kể."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "How is your name?",
+     "right": "What is your name?",
+     "vi": "Người Việt hay nhầm how và what vì cả hai đều dịch gần như là gì hoặc thế nào."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "What is you name?",
+     "right": "What is your name?",
+     "vi": "Trước danh từ phải dùng tính từ sở hữu your, nhưng người học hay dùng luôn you như tiếng Việt."
+    }
+   ]
+  },
+  {
+   "id": "A1-003",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "telling your age to a friend",
+   "speak": {
+    "en": "I am twenty years old.",
+    "vi": "Mình hai mươi tuổi."
+   },
+   "write": {
+    "prompt": "Your friend asks about your age. Write one sentence to say how old you are.",
+    "vi": "Bạn của bạn hỏi về tuổi của bạn. Viết một câu để nói bạn bao nhiêu tuổi.",
+    "models": [
+     "I am twenty years old, and I am a student.",
+     "I am nineteen, so I am still a teenager."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "I have twenty years old.",
+     "right": "I am twenty years old.",
+     "vi": "Tiếng Việt nói có hai mươi tuổi nên người học dịch thành have thay vì dùng động từ be."
+    },
+    {
+     "type": "plural",
+     "wrong": "I am twenty year old.",
+     "right": "I am twenty years old.",
+     "vi": "Danh từ sau số lớn hơn một phải thêm s, còn tiếng Việt không đổi dạng danh từ theo số."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Am twenty years old.",
+     "right": "I am twenty years old.",
+     "vi": "Tiếng Việt thường bỏ chủ ngữ khi đã rõ người nói nên người học hay quên chữ I."
+    }
+   ]
+  },
+  {
+   "id": "A1-004",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "introducing your younger sister",
+   "speak": {
+    "en": "This is my younger sister, Anna.",
+    "vi": "Đây là em gái của mình, Anna."
+   },
+   "write": {
+    "prompt": "Your friend meets your family. Write two sentences to introduce your younger sister.",
+    "vi": "Bạn của bạn gặp gia đình bạn. Viết hai câu để giới thiệu em gái của bạn.",
+    "models": [
+     "This is Anna, my younger sister. She is ten years old.",
+     "My little sister is Anna. She goes to school near our house."
+    ]
+   },
+   "errors": [
+    {
+     "type": "pronoun",
+     "wrong": "This is my younger sister, and he is ten.",
+     "right": "This is my younger sister, and she is ten.",
+     "vi": "Tiếng Việt dùng em cho cả nam và nữ nên người học dễ chọn nhầm he thay vì she."
+    },
+    {
+     "type": "article",
+     "wrong": "Anna is a my younger sister.",
+     "right": "Anna is my younger sister.",
+     "vi": "Khi đã có my trước danh từ thì không thêm mạo từ a nữa, điều tiếng Việt không có."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My younger sister go to school.",
+     "right": "My younger sister goes to school.",
+     "vi": "Chủ ngữ ngôi thứ ba số ít phải thêm s hoặc es vào động từ, tiếng Việt không chia động từ."
+    }
+   ]
+  },
+  {
+   "id": "A1-005",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "talking about your mother",
+   "speak": {
+    "en": "My mother is very kind and funny.",
+    "vi": "Mẹ của mình rất tốt bụng và hài hước."
+   },
+   "write": {
+    "prompt": "Write two sentences about your mother and say one thing she does every day.",
+    "vi": "Viết hai câu về mẹ của bạn và nói một việc bà làm mỗi ngày.",
+    "models": [
+     "My mother is kind and warm. She cooks dinner for our family every evening.",
+     "My mom is a happy person. She works hard and helps me with my homework."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "My mother cook dinner every day.",
+     "right": "My mother cooks dinner every day.",
+     "vi": "Động từ sau chủ ngữ số ít ngôi thứ ba phải thêm s, nhưng tiếng Việt giữ nguyên dạng động từ."
+    },
+    {
+     "type": "article",
+     "wrong": "She is kind woman.",
+     "right": "She is a kind woman.",
+     "vi": "Danh từ đếm được số ít cần mạo từ a, còn tiếng Việt không dùng mạo từ nên hay bị bỏ sót."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "My mother is kind. He helps me every day.",
+     "right": "My mother is kind. She helps me every day.",
+     "vi": "Đại từ tiếng Việt không phân biệt giới tính rõ như he và she nên người học dễ dùng nhầm."
+    }
+   ]
+  },
+  {
+   "id": "A1-006",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "describing your father at home",
+   "speak": {
+    "en": "My dad likes reading in the evening.",
+    "vi": "Bố mình thích đọc sách vào buổi tối."
+   },
+   "write": {
+    "prompt": "Write two sentences about your father and one thing he likes at home.",
+    "vi": "Viết hai câu về bố của bạn và một việc ông thích làm ở nhà.",
+    "models": [
+     "My father is quiet and kind. He likes reading books in the evening.",
+     "Dad is a funny man. He watches the news after dinner at home."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "My dad like reading books.",
+     "right": "My dad likes reading books.",
+     "vi": "Sau chủ ngữ số ít ngôi thứ ba, động từ phải thêm s mà tiếng Việt không có quy tắc này."
+    },
+    {
+     "type": "preposition",
+     "wrong": "He reads books on the evening.",
+     "right": "He reads books in the evening.",
+     "vi": "Buổi trong ngày dùng giới từ in, người Việt hay dịch buổi tối thành on the evening."
+    },
+    {
+     "type": "plural",
+     "wrong": "My dad has two book at home.",
+     "right": "My dad has two books at home.",
+     "vi": "Sau số từ hai trở lên danh từ phải ở dạng số nhiều, còn tiếng Việt không thêm đuôi s."
+    }
+   ]
+  },
+  {
+   "id": "A1-007",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "counting people in your family",
+   "speak": {
+    "en": "There are four people in my family.",
+    "vi": "Gia đình mình có bốn người."
+   },
+   "write": {
+    "prompt": "A classmate asks about your family. Write two sentences to say how many people are in it.",
+    "vi": "Một bạn học hỏi về gia đình bạn. Viết hai câu để nói gia đình bạn có bao nhiêu người.",
+    "models": [
+     "There are four people in my family. I live with my parents and my brother.",
+     "My family has five people. We live together in a small house."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "There is four people in my family.",
+     "right": "There are four people in my family.",
+     "vi": "Người học hay dùng is cho mọi trường hợp vì tiếng Việt chỉ có một chữ là hoặc có."
+    },
+    {
+     "type": "plural",
+     "wrong": "My family has five person.",
+     "right": "My family has five people.",
+     "vi": "Person đổi thành people ở số nhiều là dạng bất quy tắc nên người Việt thường quên mất."
+    },
+    {
+     "type": "preposition",
+     "wrong": "There are four people on my family.",
+     "right": "There are four people in my family.",
+     "vi": "Nói người trong gia đình dùng in, người học hay dịch chữ trên hoặc ở thành on."
+    }
+   ]
+  },
+  {
+   "id": "A1-008",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "saying where you live",
+   "speak": {
+    "en": "I live in a small town.",
+    "vi": "Mình sống ở một thị trấn nhỏ."
+   },
+   "write": {
+    "prompt": "Write two sentences about the place where you live and say if you like it.",
+    "vi": "Viết hai câu về nơi bạn sống và nói xem bạn có thích nơi đó không.",
+    "models": [
+     "I live in a small town near the river. I like it because it is quiet.",
+     "My home is in a big city. It is busy, but I like living there."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I live at a small town.",
+     "right": "I live in a small town.",
+     "vi": "Thị trấn và thành phố dùng giới từ in, người Việt hay dùng at cho mọi địa điểm."
+    },
+    {
+     "type": "article",
+     "wrong": "I live in small town.",
+     "right": "I live in a small town.",
+     "vi": "Danh từ số ít đếm được cần mạo từ a, tiếng Việt không có mạo từ nên dễ bị bỏ."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My town are quiet and clean.",
+     "right": "My town is quiet and clean.",
+     "vi": "Chủ ngữ số ít đi với is, nhưng người học hay dùng are vì nghĩ đến nhiều người trong thị trấn."
+    }
+   ]
+  },
+  {
+   "id": "A1-009",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "describing your bedroom",
+   "speak": {
+    "en": "My bedroom is small but bright.",
+    "vi": "Phòng ngủ của mình nhỏ nhưng sáng sủa."
+   },
+   "write": {
+    "prompt": "Write two sentences to describe your bedroom and one thing in it.",
+    "vi": "Viết hai câu để miêu tả phòng ngủ của bạn và một đồ vật trong phòng.",
+    "models": [
+     "My bedroom is small and bright. There is a bed and a desk in it.",
+     "My room has a big window. I sleep and study there every day."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "There is bed in my room.",
+     "right": "There is a bed in my room.",
+     "vi": "Sau there is vẫn cần mạo từ a trước danh từ số ít, điều tiếng Việt không yêu cầu."
+    },
+    {
+     "type": "plural",
+     "wrong": "My room has two window.",
+     "right": "My room has two windows.",
+     "vi": "Danh từ sau số hai phải thêm s, còn tiếng Việt dùng cùng một dạng cho mọi số lượng."
+    },
+    {
+     "type": "preposition",
+     "wrong": "My desk is next the bed.",
+     "right": "My desk is next to the bed.",
+     "vi": "Cụm next to gồm hai chữ, người Việt hay bỏ mất to vì tiếng Việt chỉ nói cạnh."
+    }
+   ]
+  },
+  {
+   "id": "A1-010",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "talking about your kitchen",
+   "speak": {
+    "en": "Our kitchen is next to the living room.",
+    "vi": "Bếp nhà mình ở cạnh phòng khách."
+   },
+   "write": {
+    "prompt": "Write two sentences about your kitchen and say what your family does there.",
+    "vi": "Viết hai câu về nhà bếp của bạn và nói gia đình bạn làm gì ở đó.",
+    "models": [
+     "Our kitchen is clean and sunny. We cook and eat breakfast there together.",
+     "The kitchen is small, but we like it. Mom makes soup there every Sunday."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "The kitchen is next to living room.",
+     "right": "The kitchen is next to the living room.",
+     "vi": "Phòng cụ thể đã biết trong nhà cần mạo từ the, tiếng Việt không có mạo từ nên hay thiếu."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "We cooks in the kitchen.",
+     "right": "We cook in the kitchen.",
+     "vi": "Chủ ngữ we không thêm s vào động từ, người học hay thêm s cho mọi chủ ngữ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "We eat breakfast at the kitchen.",
+     "right": "We eat breakfast in the kitchen.",
+     "vi": "Ở bên trong một phòng dùng in, người Việt hay dịch chữ ở thành at cho mọi nơi."
+    }
+   ]
+  },
+  {
+   "id": "A1-011",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "sitting together in the living room",
+   "speak": {
+    "en": "We watch movies together on the sofa.",
+    "vi": "Chúng mình cùng xem phim trên ghế sofa."
+   },
+   "write": {
+    "prompt": "Write two sentences about your living room and what your family does there.",
+    "vi": "Viết hai câu về phòng khách của bạn và gia đình bạn làm gì ở đó.",
+    "models": [
+     "Our living room has a big sofa. We sit there and watch movies together.",
+     "The living room is warm and tidy. My family talks there after dinner."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "We watch two movie together.",
+     "right": "We watch two movies together.",
+     "vi": "Danh từ sau số hai phải ở số nhiều, tiếng Việt không đổi dạng nên người học quên thêm s."
+    },
+    {
+     "type": "article",
+     "wrong": "There is big sofa in the room.",
+     "right": "There is a big sofa in the room.",
+     "vi": "Danh từ số ít có tính từ đứng trước vẫn cần mạo từ a, tiếng Việt không có quy tắc này."
+    },
+    {
+     "type": "word-order",
+     "wrong": "We watch together movies every night.",
+     "right": "We watch movies together every night.",
+     "vi": "Trạng từ together đứng sau tân ngữ, người Việt hay đặt ngay sau động từ theo thói quen dịch."
+    }
+   ]
+  },
+  {
+   "id": "A1-012",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "naming things on your study desk",
+   "speak": {
+    "en": "There is a lamp on my desk.",
+    "vi": "Có một chiếc đèn trên bàn học của mình."
+   },
+   "write": {
+    "prompt": "Write two sentences to name three things on your desk at home.",
+    "vi": "Viết hai câu để kể tên ba đồ vật trên bàn học của bạn ở nhà.",
+    "models": [
+     "There is a lamp, a book, and a cup on my desk.",
+     "On my desk, I have a notebook, a pen, and a small clock."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "There is a lamp above of my desk.",
+     "right": "There is a lamp above my desk.",
+     "vi": "Giới từ above đứng một mình không kèm of, người Việt hay thêm of theo mẫu của tiếng Việt."
+    },
+    {
+     "type": "plural",
+     "wrong": "I have three pen on my desk.",
+     "right": "I have three pens on my desk.",
+     "vi": "Sau số ba danh từ phải thêm s, còn tiếng Việt giữ nguyên danh từ ở mọi số lượng."
+    },
+    {
+     "type": "article",
+     "wrong": "I have notebook on my desk.",
+     "right": "I have a notebook on my desk.",
+     "vi": "Một cuốn vở số ít cần mạo từ a, tiếng Việt chỉ nói có vở nên người học hay bỏ mạo từ."
+    }
+   ]
+  },
+  {
+   "id": "A1-013",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "talking about your school bag",
+   "speak": {
+    "en": "My bag is heavy today.",
+    "vi": "Hôm nay cặp của mình nặng."
+   },
+   "write": {
+    "prompt": "Write two sentences about your school bag and name two things inside it.",
+    "vi": "Viết hai câu về cặp sách của bạn và kể tên hai đồ vật bên trong cặp.",
+    "models": [
+     "My school bag is blue and heavy. I have books and a water bottle inside.",
+     "I carry a black bag to school. There are pens and notebooks in it."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I carry black bag to school.",
+     "right": "I carry a black bag to school.",
+     "vi": "Danh từ số ít có màu sắc đứng trước vẫn cần a, tiếng Việt không dùng mạo từ nên dễ thiếu."
+    },
+    {
+     "type": "plural",
+     "wrong": "There are two notebook in my bag.",
+     "right": "There are two notebooks in my bag.",
+     "vi": "Hai cuốn vở phải dùng notebooks số nhiều, tiếng Việt không thêm đuôi vào danh từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "My books are at my bag.",
+     "right": "My books are in my bag.",
+     "vi": "Đồ vật ở bên trong cặp dùng in, người Việt hay dịch chữ ở thành at."
+    }
+   ]
+  },
+  {
+   "id": "A1-014",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "looking for your house keys",
+   "speak": {
+    "en": "I can't find my house keys.",
+    "vi": "Mình không tìm thấy chìa khóa nhà."
+   },
+   "write": {
+    "prompt": "You cannot find your keys at home. Write two sentences to ask your sister for help.",
+    "vi": "Bạn không tìm thấy chìa khóa ở nhà. Viết hai câu để nhờ em gái giúp đỡ.",
+    "models": [
+     "Anna, I cannot find my keys. Can you help me look for them?",
+     "My house keys are not in my bag. Please help me find them, Anna."
+    ]
+   },
+   "errors": [
+    {
+     "type": "pronoun",
+     "wrong": "I cannot find my keys. Can you help me find it?",
+     "right": "I cannot find my keys. Can you help me find them?",
+     "vi": "Keys là số nhiều nên phải dùng them, tiếng Việt dùng nó cho cả số ít và số nhiều."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Cannot find my house keys.",
+     "right": "I cannot find my house keys.",
+     "vi": "Tiếng Việt hay bỏ chủ ngữ khi nói về mình nên người học quên chữ I ở đầu câu."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "I cannot look my house keys.",
+     "right": "I cannot find my house keys.",
+     "vi": "Tìm thấy là find còn look là nhìn, người Việt hay dịch chữ tìm thành look."
+    }
+   ]
+  },
+  {
+   "id": "A1-015",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "asking someone to repeat a number",
+   "speak": {
+    "en": "Can you say that again, please?",
+    "vi": "Bạn nói lại giúp mình được không?"
+   },
+   "write": {
+    "prompt": "You do not hear a phone number clearly. Write a polite sentence to ask for it again.",
+    "vi": "Bạn nghe không rõ một số điện thoại. Viết một câu lịch sự để nhờ nói lại số đó.",
+    "models": [
+     "Sorry, I did not hear that. Can you say the number again, please?",
+     "Please repeat the phone number slowly. I want to write it down."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "I do not heard that.",
+     "right": "I did not hear that.",
+     "vi": "Việc đã qua dùng did not và động từ nguyên mẫu, tiếng Việt không chia thì nên hay sai dạng."
+    },
+    {
+     "type": "word-order",
+     "wrong": "Please say again the number slowly.",
+     "right": "Please say the number again slowly.",
+     "vi": "Again thường đứng sau tân ngữ, người Việt hay đặt ngay sau động từ như chữ lại."
+    },
+    {
+     "type": "preposition",
+     "wrong": "Write the number to your notebook.",
+     "right": "Write the number in your notebook.",
+     "vi": "Viết vào vở dùng giới từ in, người học hay dịch chữ vào thành to."
+    }
+   ]
+  },
+  {
+   "id": "A1-016",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "greeting a teacher in the morning",
+   "speak": {
+    "en": "Good morning! How are you today?",
+    "vi": "Chào buổi sáng! Hôm nay cô có khỏe không?"
+   },
+   "write": {
+    "prompt": "You see your teacher at school in the morning. Write two polite sentences to greet your teacher.",
+    "vi": "Bạn gặp giáo viên ở trường vào buổi sáng. Viết hai câu lịch sự để chào giáo viên.",
+    "models": [
+     "Good morning, Emma. How are you today?",
+     "Hello, and good morning to you. It is nice to see you."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "How you are today?",
+     "right": "How are you today?",
+     "vi": "Câu hỏi với be phải đảo are lên trước you, tiếng Việt giữ nguyên thứ tự nên hay sai."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "How is you today?",
+     "right": "How are you today?",
+     "vi": "Chủ ngữ you luôn đi với are, người học hay dùng is vì dịch chữ là trong tiếng Việt."
+    },
+    {
+     "type": "article",
+     "wrong": "It is nice day today.",
+     "right": "It is a nice day today.",
+     "vi": "Danh từ day số ít cần mạo từ a, tiếng Việt không có mạo từ nên thường bị bỏ sót."
+    }
+   ]
+  },
+  {
+   "id": "A1-017",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "asking how a friend feels",
+   "speak": {
+    "en": "Are you okay? You look tired.",
+    "vi": "Bạn ổn không? Trông bạn có vẻ mệt."
+   },
+   "write": {
+    "prompt": "Your friend looks tired at school. Write two sentences to ask how your friend feels.",
+    "vi": "Bạn của bạn trông mệt ở trường. Viết hai câu để hỏi bạn ấy cảm thấy thế nào.",
+    "models": [
+     "You look tired today. Are you feeling okay?",
+     "Is everything all right? You look a little sad."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "You looks tired today.",
+     "right": "You look tired today.",
+     "vi": "Chủ ngữ you không thêm s vào động từ, người học hay thêm s như với he hoặc she."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "How do you feel yourself today?",
+     "right": "How do you feel today?",
+     "vi": "Sau feel không cần yourself, người Việt hay thêm vào vì nghĩ phải nói cảm thấy trong mình."
+    },
+    {
+     "type": "tense",
+     "wrong": "You look tired yesterday.",
+     "right": "You looked tired yesterday.",
+     "vi": "Yesterday chỉ quá khứ nên động từ phải thêm ed, tiếng Việt chỉ thêm chữ hôm qua."
+    }
+   ]
+  },
+  {
+   "id": "A1-018",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "introducing a friend to your family",
+   "speak": {
+    "en": "Mom, this is my friend Carlos.",
+    "vi": "Mẹ ơi, đây là bạn Carlos của con."
+   },
+   "write": {
+    "prompt": "Your friend Carlos visits your home. Write two sentences to introduce him to your mother.",
+    "vi": "Bạn Carlos của bạn đến chơi nhà. Viết hai câu để giới thiệu bạn ấy với mẹ của bạn.",
+    "models": [
+     "Mom, this is Carlos. He is my friend from school.",
+     "Please meet my friend Carlos, Mom. We study English together."
+    ]
+   },
+   "errors": [
+    {
+     "type": "pronoun",
+     "wrong": "This is Carlos. She is my friend.",
+     "right": "This is Carlos. He is my friend.",
+     "vi": "Carlos là nam nên dùng he, đại từ tiếng Việt không phân biệt giới nên dễ nhầm."
+    },
+    {
+     "type": "article",
+     "wrong": "Carlos is friend from school.",
+     "right": "Carlos is a friend from school.",
+     "vi": "Danh từ friend số ít cần mạo từ a, tiếng Việt không dùng mạo từ nên hay bị thiếu."
+    },
+    {
+     "type": "preposition",
+     "wrong": "We study English with together.",
+     "right": "We study English together.",
+     "vi": "Together đã có nghĩa cùng nhau nên không thêm with, người Việt hay dịch thừa chữ với."
+    }
+   ]
+  },
+  {
+   "id": "A1-019",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "talking about a pet at home",
+   "speak": {
+    "en": "Our dog is small and very friendly.",
+    "vi": "Chó nhà mình nhỏ và rất thân thiện."
+   },
+   "write": {
+    "prompt": "Write two sentences about a pet at home and say what it likes.",
+    "vi": "Viết hai câu về một con vật nuôi ở nhà và nói nó thích gì.",
+    "models": [
+     "We have a small dog at home. It likes running in the garden.",
+     "Our cat is quiet and soft. She sleeps on a chair all day."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "We have small dog at home.",
+     "right": "We have a small dog at home.",
+     "vi": "Một con chó số ít cần mạo từ a, tiếng Việt chỉ nói có chó nhỏ nên hay bỏ a."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Our dog like running in the garden.",
+     "right": "Our dog likes running in the garden.",
+     "vi": "Chủ ngữ số ít ngôi thứ ba phải thêm s vào động từ, tiếng Việt không chia động từ."
+    },
+    {
+     "type": "plural",
+     "wrong": "The dog has four leg.",
+     "right": "The dog has four legs.",
+     "vi": "Bốn chân phải dùng legs số nhiều, còn tiếng Việt giữ nguyên chữ chân ở mọi số."
+    }
+   ]
+  },
+  {
+   "id": "A1-020",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "describing a chair by the window",
+   "speak": {
+    "en": "That chair by the window is mine.",
+    "vi": "Chiếc ghế cạnh cửa sổ kia là của mình."
+   },
+   "write": {
+    "prompt": "Write two sentences to describe a chair in your home and say where it is.",
+    "vi": "Viết hai câu để miêu tả một chiếc ghế trong nhà bạn và nói nó ở đâu.",
+    "models": [
+     "There is a blue chair by the window. I sit there and read every evening.",
+     "My favorite chair is near the door. It is old, but very comfortable."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "The chair is next the window.",
+     "right": "The chair is next to the window.",
+     "vi": "Cụm next to cần có to, người Việt nói cạnh cửa sổ nên hay bỏ mất giới từ này."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "That chair is my.",
+     "right": "That chair is mine.",
+     "vi": "Đứng một mình ở cuối câu phải dùng mine, còn my luôn cần danh từ theo sau."
+    },
+    {
+     "type": "article",
+     "wrong": "It is old chair.",
+     "right": "It is an old chair.",
+     "vi": "Trước nguyên âm của old phải dùng an, tiếng Việt không có mạo từ nên người học hay bỏ."
+    }
+   ]
+  },
+  {
+   "id": "A1-021",
+   "level": "A1",
+   "theme": "work",
+   "topic": "saying what your job is",
+   "speak": {
+    "en": "I work as a school teacher.",
+    "vi": "Tôi làm giáo viên ở trường học."
+   },
+   "write": {
+    "prompt": "A new person asks about your work. Write two sentences to say your job and where you work.",
+    "vi": "Một người mới quen hỏi về công việc của bạn. Viết hai câu để nói nghề và nơi bạn làm việc.",
+    "models": [
+     "I am a teacher. I work at a small school near my home.",
+     "My job is teaching children. I work in a school in my town."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I am teacher.",
+     "right": "I am a teacher.",
+     "vi": "Nghề nghiệp số ít cần mạo từ a, tiếng Việt nói tôi là giáo viên nên hay bỏ a."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I do a job as a teacher.",
+     "right": "I work as a teacher.",
+     "vi": "Nói làm nghề gì dùng work as, người Việt hay dịch làm công việc thành do a job."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My job are teaching children.",
+     "right": "My job is teaching children.",
+     "vi": "Job là danh từ số ít nên đi với is, người học hay dùng are theo thói quen dịch."
+    }
+   ]
+  },
+  {
+   "id": "A1-022",
+   "level": "A1",
+   "theme": "work",
+   "topic": "introducing a new colleague to the team",
+   "speak": {
+    "en": "Everyone, please welcome our new colleague, James.",
+    "vi": "Mọi người ơi, hãy chào đón đồng nghiệp mới của chúng ta, James."
+   },
+   "write": {
+    "prompt": "James is new at your workplace. Write two sentences to introduce him to your team.",
+    "vi": "James là người mới ở nơi làm việc của bạn. Viết hai câu để giới thiệu anh ấy với nhóm của bạn.",
+    "models": [
+     "Please welcome James to our team. He starts work with us today.",
+     "This is James, our new colleague. Please say hello and help him today."
+    ]
+   },
+   "errors": [
+    {
+     "type": "pronoun",
+     "wrong": "This is James. She is new here.",
+     "right": "This is James. He is new here.",
+     "vi": "James là nam nên dùng he, đại từ tiếng Việt không chia giới nên người học dễ nhầm."
+    },
+    {
+     "type": "tense",
+     "wrong": "He starts work with us yesterday.",
+     "right": "He started work with us yesterday.",
+     "vi": "Yesterday là quá khứ nên động từ phải đổi sang started, tiếng Việt không đổi dạng động từ."
+    },
+    {
+     "type": "article",
+     "wrong": "James is new colleague.",
+     "right": "James is a new colleague.",
+     "vi": "Danh từ colleague số ít cần mạo từ a, tiếng Việt không có mạo từ nên thường thiếu."
+    }
+   ]
+  },
+  {
+   "id": "A1-023",
+   "level": "A1",
+   "theme": "work",
+   "topic": "describing your office desk",
+   "speak": {
+    "en": "My desk is near a big window.",
+    "vi": "Bàn làm việc của tôi ở gần một cửa sổ lớn."
+   },
+   "write": {
+    "prompt": "Write two sentences to describe your desk at work and name two things on it.",
+    "vi": "Viết hai câu để miêu tả bàn làm việc của bạn và kể tên hai đồ vật trên bàn.",
+    "models": [
+     "My office desk is near the window. There is a computer and a notebook on it.",
+     "I sit at a small desk at work. My cup and phone are on it."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I sit on a desk at work.",
+     "right": "I sit at a desk at work.",
+     "vi": "Ngồi làm việc ở bàn dùng at, người Việt hay dịch ngồi trên ghế thành on a desk."
+    },
+    {
+     "type": "plural",
+     "wrong": "There are two notebook on my desk.",
+     "right": "There are two notebooks on my desk.",
+     "vi": "Hai cuốn vở phải dùng notebooks số nhiều, tiếng Việt không thêm đuôi s vào danh từ."
+    },
+    {
+     "type": "article",
+     "wrong": "There is computer on my desk.",
+     "right": "There is a computer on my desk.",
+     "vi": "Một chiếc máy tính số ít cần mạo từ a, tiếng Việt chỉ nói có máy tính nên hay thiếu."
+    }
+   ]
+  },
+  {
+   "id": "A1-024",
+   "level": "A1",
+   "theme": "work",
+   "topic": "saying where your workplace is",
+   "speak": {
+    "en": "Our office is in the city center.",
+    "vi": "Văn phòng của chúng tôi ở trung tâm thành phố."
+   },
+   "write": {
+    "prompt": "Write two sentences to say where your workplace is and what is near it.",
+    "vi": "Viết hai câu để nói nơi làm việc của bạn ở đâu và gần đó có gì.",
+    "models": [
+     "Our office is in the city center. There is a park across the street.",
+     "I work in a tall building downtown. A bus stop is near the front door."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "The office is between of two shops.",
+     "right": "The office is between two shops.",
+     "vi": "Giới từ between không đi với of, người Việt hay thêm of theo mẫu ở giữa của."
+    },
+    {
+     "type": "article",
+     "wrong": "There is park near our office.",
+     "right": "There is a park near our office.",
+     "vi": "Danh từ park số ít cần mạo từ a, tiếng Việt không dùng mạo từ nên dễ bị bỏ."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "A bus stop are near the door.",
+     "right": "A bus stop is near the door.",
+     "vi": "Chủ ngữ số ít đi với is, người học hay dùng are vì nghĩ đến nhiều người chờ xe."
+    }
+   ]
+  },
+  {
+   "id": "A1-025",
+   "level": "A1",
+   "theme": "work",
+   "topic": "talking about a helpful colleague",
+   "speak": {
+    "en": "Emma always helps me at work.",
+    "vi": "Emma luôn giúp tôi trong công việc."
+   },
+   "write": {
+    "prompt": "Write two sentences about Emma at work and say how she helps you.",
+    "vi": "Viết hai câu về Emma ở nơi làm việc và nói cô ấy giúp bạn như thế nào.",
+    "models": [
+     "Emma is a kind colleague. She helps me when I have a question.",
+     "My colleague Emma is very patient. She shows me new things at work."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "Emma help me at work.",
+     "right": "Emma helps me at work.",
+     "vi": "Chủ ngữ số ít ngôi thứ ba phải thêm s vào động từ, tiếng Việt giữ nguyên dạng động từ."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "Emma is kind. He helps me every day.",
+     "right": "Emma is kind. She helps me every day.",
+     "vi": "Emma là nữ nên dùng she, đại từ tiếng Việt không phân biệt giới nên hay dùng nhầm."
+    },
+    {
+     "type": "word-order",
+     "wrong": "She helps always me at work.",
+     "right": "She always helps me at work.",
+     "vi": "Trạng từ always đứng trước động từ thường, người Việt hay đặt sau động từ như chữ luôn."
+    }
+   ]
+  },
+  {
+   "id": "A1-027",
+   "level": "A1",
+   "theme": "work",
+   "topic": "naming rooms in your workplace",
+   "speak": {
+    "en": "The meeting room is upstairs.",
+    "vi": "Phòng họp ở trên tầng."
+   },
+   "write": {
+    "prompt": "Write two sentences to name two rooms in your workplace and say where they are.",
+    "vi": "Viết hai câu để kể tên hai phòng ở nơi làm việc của bạn và nói chúng ở đâu.",
+    "models": [
+     "Our office has a meeting room upstairs. The kitchen is downstairs near the door.",
+     "There is a small kitchen on this floor. Our work room is next to it."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "Meeting room is upstairs.",
+     "right": "The meeting room is upstairs.",
+     "vi": "Phòng họp cụ thể trong văn phòng cần mạo từ the, tiếng Việt không có mạo từ này."
+    },
+    {
+     "type": "preposition",
+     "wrong": "The kitchen is in downstairs.",
+     "right": "The kitchen is downstairs.",
+     "vi": "Downstairs là trạng từ chỉ nơi chốn nên không thêm in, người Việt hay dịch chữ ở thành in."
+    },
+    {
+     "type": "plural",
+     "wrong": "Our office has two meeting room.",
+     "right": "Our office has two meeting rooms.",
+     "vi": "Hai phòng họp phải dùng rooms số nhiều, tiếng Việt không đổi dạng danh từ theo số."
+    }
+   ]
+  },
+  {
+   "id": "A1-028",
+   "level": "A1",
+   "theme": "work",
+   "topic": "saying who you work with",
+   "speak": {
+    "en": "I work with three friendly people.",
+    "vi": "Tôi làm việc với ba người thân thiện."
+   },
+   "write": {
+    "prompt": "Write two sentences to say who you work with and one thing you do together.",
+    "vi": "Viết hai câu để nói bạn làm việc với ai và một việc các bạn làm cùng nhau.",
+    "models": [
+     "I work with Emma and James. We answer emails and help customers together.",
+     "My team has four people. We make plans and check our work together."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I work with three friendly person.",
+     "right": "I work with three friendly people.",
+     "vi": "Ba người phải dùng people thay vì person, dạng số nhiều bất quy tắc này hay bị quên."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Emma and James works with me.",
+     "right": "Emma and James work with me.",
+     "vi": "Hai chủ ngữ nối bằng and là số nhiều nên động từ không thêm s, tiếng Việt không chia động từ."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "We do help to customers.",
+     "right": "We help customers.",
+     "vi": "Help là động từ nên không thêm do và to, người Việt hay dịch giúp đỡ thành do help."
+    }
+   ]
+  },
+  {
+   "id": "A1-029",
+   "level": "A1",
+   "theme": "work",
+   "topic": "saying what a colleague does",
+   "speak": {
+    "en": "James answers phones in our office.",
+    "vi": "James nghe điện thoại trong văn phòng của chúng tôi."
+   },
+   "write": {
+    "prompt": "Write two sentences about James at work and say what he does every day.",
+    "vi": "Viết hai câu về James ở nơi làm việc và nói anh ấy làm gì mỗi ngày.",
+    "models": [
+     "James works in our office. He answers phones and writes short notes.",
+     "My colleague James helps customers. He also checks names on a list."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "James answer phones every day.",
+     "right": "James answers phones every day.",
+     "vi": "Động từ sau chủ ngữ số ít ngôi thứ ba phải thêm s, tiếng Việt không có quy tắc này."
+    },
+    {
+     "type": "plural",
+     "wrong": "He writes two note every day.",
+     "right": "He writes two notes every day.",
+     "vi": "Hai tờ ghi chú phải dùng notes số nhiều, còn tiếng Việt giữ nguyên chữ ghi chú."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "James helps customers. She is very patient.",
+     "right": "James helps customers. He is very patient.",
+     "vi": "James là nam nên dùng he, đại từ tiếng Việt không chia giới nên người học dễ nhầm."
+    }
+   ]
+  },
+  {
+   "id": "A1-030",
+   "level": "A1",
+   "theme": "work",
+   "topic": "welcoming a visitor to your office",
+   "speak": {
+    "en": "Welcome! Please come in and sit down.",
+    "vi": "Chào mừng bạn! Mời vào và ngồi xuống."
+   },
+   "write": {
+    "prompt": "A visitor comes to your office. Write two polite sentences to welcome the visitor.",
+    "vi": "Một vị khách đến văn phòng của bạn. Viết hai câu lịch sự để chào đón vị khách.",
+    "models": [
+     "Welcome to our office. Please come in and take a seat.",
+     "Hello and welcome! Please sit here, and I will call Emma."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "Welcome in our office.",
+     "right": "Welcome to our office.",
+     "vi": "Chào mừng đến nơi nào dùng welcome to, người Việt hay dịch chữ ở thành in."
+    },
+    {
+     "type": "article",
+     "wrong": "Please take seat near the window.",
+     "right": "Please take a seat near the window.",
+     "vi": "Cụm take a seat cần mạo từ a, tiếng Việt nói mời ngồi nên người học hay bỏ a."
+    },
+    {
+     "type": "collocation",
+     "wrong": "Please make a seat here.",
+     "right": "Please take a seat here.",
+     "vi": "Ngồi xuống là take a seat, người Việt hay dịch làm thành make nên chọn sai động từ."
+    }
+   ]
+  },
+  {
+   "id": "A1-031",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "describing a picture of a park",
+   "speak": {
+    "en": "In the picture, children are playing outside.",
+    "vi": "Trong bức tranh, các em nhỏ đang chơi ngoài trời."
+   },
+   "write": {
+    "prompt": "Look at a picture of children in a park. Write two sentences to describe what you see.",
+    "vi": "Hãy nhìn bức tranh các em nhỏ trong công viên. Viết hai câu để miêu tả những gì bạn thấy.",
+    "models": [
+     "In the picture, two children are playing with a ball. A dog is running near them.",
+     "There are trees and benches in the park. Some children are laughing and running."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "The children is playing in the park.",
+     "right": "The children are playing in the park.",
+     "vi": "Children là số nhiều nên đi với are, người học hay dùng is vì không nhận ra dạng số nhiều."
+    },
+    {
+     "type": "plural",
+     "wrong": "There are two child in the picture.",
+     "right": "There are two children in the picture.",
+     "vi": "Child đổi thành children ở số nhiều là dạng bất quy tắc nên người Việt thường quên."
+    },
+    {
+     "type": "preposition",
+     "wrong": "A dog is running between of the trees.",
+     "right": "A dog is running between the trees.",
+     "vi": "Giới từ between không kèm of, người Việt hay thêm of theo mẫu ở giữa của."
+    }
+   ]
+  },
+  {
+   "id": "A1-032",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "answering questions about your hometown",
+   "speak": {
+    "en": "I come from a small town.",
+    "vi": "Tôi đến từ một thị trấn nhỏ."
+   },
+   "write": {
+    "prompt": "A teacher asks where you come from. Write two sentences to answer and describe your hometown.",
+    "vi": "Giáo viên hỏi bạn đến từ đâu. Viết hai câu để trả lời và miêu tả quê hương của bạn.",
+    "models": [
+     "I come from a small town near the sea. It is quiet and friendly.",
+     "My hometown is in the north. There are mountains and a river near it."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I come from in a small town.",
+     "right": "I come from a small town.",
+     "vi": "Sau come from không thêm in, người Việt hay dịch chữ từ ở thành from in."
+    },
+    {
+     "type": "article",
+     "wrong": "It is quiet town.",
+     "right": "It is a quiet town.",
+     "vi": "Danh từ town số ít cần mạo từ a, tiếng Việt không dùng mạo từ nên hay bị thiếu."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "There is mountains near my town.",
+     "right": "There are mountains near my town.",
+     "vi": "Mountains là số nhiều nên dùng there are, người học hay dùng there is cho mọi trường hợp."
+    }
+   ]
+  },
+  {
+   "id": "A1-033",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "describing a picture of a classroom",
+   "speak": {
+    "en": "The students are sitting at their desks.",
+    "vi": "Các học sinh đang ngồi ở bàn của mình."
+   },
+   "write": {
+    "prompt": "Look at a picture of a classroom. Write two sentences to describe the students and the room.",
+    "vi": "Hãy nhìn bức tranh một lớp học. Viết hai câu để miêu tả học sinh và căn phòng.",
+    "models": [
+     "In the classroom, students are sitting at desks. A teacher is standing near the board.",
+     "There are books and bags on the desks. The students are listening to their teacher."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "There are five desk in the room.",
+     "right": "There are five desks in the room.",
+     "vi": "Năm chiếc bàn phải dùng desks số nhiều, tiếng Việt không thêm đuôi s vào danh từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "The teacher is standing in front the board.",
+     "right": "The teacher is standing in front of the board.",
+     "vi": "Cụm in front of cần có of, người Việt nói trước bảng nên hay bỏ mất giới từ này."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "The students are listening to his teacher.",
+     "right": "The students are listening to their teacher.",
+     "vi": "Students là số nhiều nên dùng their, tiếng Việt dùng của họ nên người học hay chọn his."
+    }
+   ]
+  },
+  {
+   "id": "A1-034",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "answering questions about your hobbies",
+   "speak": {
+    "en": "I like reading books in my free time.",
+    "vi": "Tôi thích đọc sách vào thời gian rảnh."
+   },
+   "write": {
+    "prompt": "A teacher asks about your free time. Write two sentences to say what you like doing.",
+    "vi": "Giáo viên hỏi về thời gian rảnh của bạn. Viết hai câu để nói bạn thích làm gì.",
+    "models": [
+     "In my free time, I like reading books. I also enjoy walking with my friends.",
+     "I love music and drawing pictures. These hobbies make me happy after school."
+    ]
+   },
+   "errors": [
+    {
+     "type": "other",
+     "wrong": "I enjoy to read books.",
+     "right": "I enjoy reading books.",
+     "vi": "Sau enjoy phải dùng động từ thêm ing, người Việt hay dùng to vì dịch theo mẫu thích làm gì."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I read books on my free time.",
+     "right": "I read books in my free time.",
+     "vi": "Thời gian rảnh dùng giới từ in, người học hay dịch chữ vào thành on."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Reading books make me happy.",
+     "right": "Reading books makes me happy.",
+     "vi": "Cụm reading books là chủ ngữ số ít nên động từ thêm s, tiếng Việt không chia động từ."
+    }
+   ]
+  },
+  {
+   "id": "A1-035",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "describing a picture of a beach",
+   "speak": {
+    "en": "People are swimming in the sea.",
+    "vi": "Mọi người đang bơi dưới biển."
+   },
+   "write": {
+    "prompt": "Look at a picture of people at the beach. Write two sentences to describe the scene.",
+    "vi": "Hãy nhìn bức tranh mọi người ở bãi biển. Viết hai câu để miêu tả khung cảnh đó.",
+    "models": [
+     "At the beach, some people are swimming in the sea. Children are building a sandcastle.",
+     "The sun is shining over the water. A family is sitting under a big umbrella."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "Children are building sandcastle.",
+     "right": "Children are building a sandcastle.",
+     "vi": "Một lâu đài cát số ít cần mạo từ a, tiếng Việt không có mạo từ nên hay bị bỏ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "People are swimming on the sea.",
+     "right": "People are swimming in the sea.",
+     "vi": "Bơi trong nước biển dùng in, người Việt hay dịch trên mặt biển thành on the sea."
+    },
+    {
+     "type": "tense",
+     "wrong": "Yesterday, people swim in the sea.",
+     "right": "Yesterday, people swam in the sea.",
+     "vi": "Yesterday chỉ quá khứ nên swim đổi thành swam, tiếng Việt chỉ thêm chữ hôm qua."
+    }
+   ]
+  },
+  {
+   "id": "A1-036",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "answering questions about your school",
+   "speak": {
+    "en": "My school is near my house.",
+    "vi": "Trường của tôi ở gần nhà tôi."
+   },
+   "write": {
+    "prompt": "A teacher asks about your school. Write two sentences to say where it is and what you like there.",
+    "vi": "Giáo viên hỏi về trường của bạn. Viết hai câu để nói trường ở đâu và bạn thích gì ở đó.",
+    "models": [
+     "My school is near my house. I like my teachers and my friends there.",
+     "I go to a small school in my town. The library is my favorite place."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I go at school every day.",
+     "right": "I go to school every day.",
+     "vi": "Đi đến trường dùng go to, người Việt hay dịch chữ ở trường thành at school."
+    },
+    {
+     "type": "article",
+     "wrong": "I go to small school.",
+     "right": "I go to a small school.",
+     "vi": "Danh từ school số ít có tính từ vẫn cần mạo từ a, tiếng Việt không có mạo từ."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My teachers is very kind.",
+     "right": "My teachers are very kind.",
+     "vi": "Teachers là số nhiều nên đi với are, người học hay dùng is vì dịch chữ là."
+    }
+   ]
+  },
+  {
+   "id": "A1-037",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "describing a picture of a market",
+   "speak": {
+    "en": "A woman is buying some oranges.",
+    "vi": "Một người phụ nữ đang mua vài quả cam."
+   },
+   "write": {
+    "prompt": "Look at a picture of a busy market. Write two sentences to describe the people and food.",
+    "vi": "Hãy nhìn bức tranh một khu chợ đông đúc. Viết hai câu để miêu tả mọi người và đồ ăn.",
+    "models": [
+     "In the market, a woman is buying oranges. A man is carrying a basket of bread.",
+     "There are many stalls with fruit and vegetables. People are walking and talking together."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "There are many stall in the market.",
+     "right": "There are many stalls in the market.",
+     "vi": "Sau many danh từ phải ở số nhiều, tiếng Việt giữ nguyên danh từ nên hay quên thêm s."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "A woman are buying oranges.",
+     "right": "A woman is buying oranges.",
+     "vi": "Chủ ngữ số ít đi với is, người học hay dùng are vì nghĩ đến nhiều người trong chợ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "A man is carrying a basket on his hand.",
+     "right": "A man is carrying a basket in his hand.",
+     "vi": "Cầm đồ trong tay dùng in his hand, người Việt hay dịch trên tay thành on his hand."
+    }
+   ]
+  },
+  {
+   "id": "A1-038",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "answering questions about your best friend",
+   "speak": {
+    "en": "My best friend is very funny.",
+    "vi": "Bạn thân nhất của tôi rất hài hước."
+   },
+   "write": {
+    "prompt": "A teacher asks about your best friend. Write two sentences to describe your friend.",
+    "vi": "Giáo viên hỏi về bạn thân nhất của bạn. Viết hai câu để miêu tả người bạn đó.",
+    "models": [
+     "My best friend is Anna. She is funny, kind, and always helps me.",
+     "Tom is my best friend. We ride bikes and study together after school."
+    ]
+   },
+   "errors": [
+    {
+     "type": "pronoun",
+     "wrong": "Anna is my best friend. He always helps me.",
+     "right": "Anna is my best friend. She always helps me.",
+     "vi": "Anna là nữ nên dùng she, đại từ tiếng Việt không phân biệt giới nên dễ dùng nhầm."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My best friend help me a lot.",
+     "right": "My best friend helps me a lot.",
+     "vi": "Chủ ngữ số ít ngôi thứ ba phải thêm s vào động từ, tiếng Việt không chia động từ."
+    },
+    {
+     "type": "word-order",
+     "wrong": "Always she helps me.",
+     "right": "She always helps me.",
+     "vi": "Trạng từ always đứng sau chủ ngữ, người Việt hay đặt luôn lên đầu câu như chữ luôn."
+    }
+   ]
+  },
+  {
+   "id": "A1-039",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "describing a picture of a garden",
+   "speak": {
+    "en": "Flowers are growing near the house.",
+    "vi": "Hoa đang mọc gần ngôi nhà."
+   },
+   "write": {
+    "prompt": "Look at a picture of a garden. Write two sentences to describe the plants and animals.",
+    "vi": "Hãy nhìn bức tranh một khu vườn. Viết hai câu để miêu tả cây cối và con vật.",
+    "models": [
+     "In the garden, red and yellow flowers are growing. A cat is sleeping under a tree.",
+     "There are tall trees and green grass. Birds are singing in the branches."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "There are many flower in the garden.",
+     "right": "There are many flowers in the garden.",
+     "vi": "Sau many danh từ phải thêm s, còn tiếng Việt dùng cùng một dạng hoa cho mọi số lượng."
+    },
+    {
+     "type": "preposition",
+     "wrong": "A cat is sleeping under of a tree.",
+     "right": "A cat is sleeping under a tree.",
+     "vi": "Giới từ under không đi với of, người Việt hay thêm of theo mẫu ở dưới của."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Birds is singing in the tree.",
+     "right": "Birds are singing in the tree.",
+     "vi": "Birds là số nhiều nên đi với are, người học hay dùng is vì dịch chữ là."
+    }
+   ]
+  },
+  {
+   "id": "A1-040",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "talking about learning a new language",
+   "speak": {
+    "en": "I want to speak English well.",
+    "vi": "Tôi muốn nói tiếng Anh giỏi."
+   },
+   "write": {
+    "prompt": "A teacher asks why you learn English. Write two sentences to give your reason.",
+    "vi": "Giáo viên hỏi vì sao bạn học tiếng Anh. Viết hai câu để nêu lý do của bạn.",
+    "models": [
+     "I learn English because I like songs and stories. I want to speak with new friends.",
+     "English is useful for my future job. I practice speaking a little every day."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "I want to speak English good.",
+     "right": "I want to speak English well.",
+     "vi": "Sau động từ speak phải dùng trạng từ well, người Việt hay dùng good vì dịch chữ giỏi."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Want to speak English well.",
+     "right": "I want to speak English well.",
+     "vi": "Tiếng Việt hay bỏ chủ ngữ khi nói về mình nên người học quên chữ I ở đầu câu."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I practice speaking English in every day.",
+     "right": "I practice speaking English every day.",
+     "vi": "Cụm every day không cần giới từ in, người Việt hay thêm vào vì dịch chữ vào mỗi ngày."
+    }
+   ]
+  },
+  {
+   "id": "A1-041",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "ordering tomato soup for lunch",
+   "speak": {
+    "en": "Can I have tomato soup, please?",
+    "vi": "Cho tôi một phần súp cà chua được không?"
+   },
+   "write": {
+    "prompt": "You are at a small restaurant at lunchtime. Write two sentences ordering tomato soup and a drink.",
+    "vi": "Bạn đang ở một nhà hàng nhỏ vào giờ trưa. Viết hai câu gọi súp cà chua và một đồ uống.",
+    "models": [
+     "Can I have tomato soup and water, please? That is all, thank you.",
+     "I would like the tomato soup for lunch. Please bring me some tea too."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "Can I have bowl of tomato soup?",
+     "right": "Can I have a bowl of tomato soup?",
+     "vi": "Tiếng Việt không có mạo từ nên người học hay bỏ \"a\" trước danh từ đếm được số ít."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I have soup in lunchtime.",
+     "right": "I have soup at lunchtime.",
+     "vi": "Người Việt hay dịch \"vào giờ trưa\" thành \"in\" nhưng tiếng Anh dùng \"at lunchtime\"."
+    },
+    {
+     "type": "plural",
+     "wrong": "I would like two bowl of soup.",
+     "right": "I would like two bowls of soup.",
+     "vi": "Sau số đếm lớn hơn một, danh từ phải thêm \"s\" mà tiếng Việt không có dạng số nhiều này."
+    }
+   ]
+  },
+  {
+   "id": "A1-042",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "asking the price of bananas",
+   "speak": {
+    "en": "How much are the bananas?",
+    "vi": "Chuối này giá bao nhiêu?"
+   },
+   "write": {
+    "prompt": "You are at a fruit stall in the market. Write two sentences asking the price of bananas and buying one kilo.",
+    "vi": "Bạn đang ở một quầy trái cây trong chợ. Viết hai câu hỏi giá chuối và mua một ký.",
+    "models": [
+     "How much are the bananas today? I would like one kilo, please.",
+     "Please tell me the price of these bananas. I want one kilo for home."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "How much is the bananas?",
+     "right": "How much are the bananas?",
+     "vi": "Chủ ngữ \"bananas\" là số nhiều nên động từ phải là \"are\", người Việt hay dùng \"is\" cho mọi trường hợp."
+    },
+    {
+     "type": "plural",
+     "wrong": "I want two kilo of bananas.",
+     "right": "I want two kilos of bananas.",
+     "vi": "Sau \"two\" danh từ \"kilo\" phải thêm \"s\" vì tiếng Việt không chia số nhiều."
+    },
+    {
+     "type": "word-order",
+     "wrong": "How much bananas are?",
+     "right": "How much are the bananas?",
+     "vi": "Trong câu hỏi giá, trật tự đúng là \"How much are\" rồi mới đến danh từ, khác trật tự tiếng Việt."
+    }
+   ]
+  },
+  {
+   "id": "A1-043",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "choosing iced tea without sugar",
+   "speak": {
+    "en": "Can I have iced tea, no sugar?",
+    "vi": "Cho tôi trà đá, không đường được không?"
+   },
+   "write": {
+    "prompt": "You are thirsty at a food stall. Write two sentences ordering iced tea without sugar.",
+    "vi": "Bạn đang khát ở một quầy ăn. Viết hai câu gọi trà đá không đường.",
+    "models": [
+     "Can I have a glass of iced tea? Please do not put sugar in it.",
+     "I would like some iced tea, please. Please make it without sugar."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I want glass of iced tea.",
+     "right": "I want a glass of iced tea.",
+     "vi": "Danh từ đếm được số ít như \"glass\" cần mạo từ \"a\" mà tiếng Việt không có."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I drink tea in the lunch.",
+     "right": "I drink tea at lunch.",
+     "vi": "Tiếng Anh nói \"at lunch\" cho bữa trưa, người Việt hay dịch \"trong bữa trưa\" thành \"in\"."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "I want tea without sweet.",
+     "right": "I want tea without sugar.",
+     "vi": "\"Sweet\" là tính từ nghĩa là ngọt, còn đường là danh từ \"sugar\" nên phải dùng \"without sugar\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-044",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "describing breakfast at home",
+   "speak": {
+    "en": "I have eggs and toast for breakfast.",
+    "vi": "Tôi ăn trứng và bánh mì nướng cho bữa sáng."
+   },
+   "write": {
+    "prompt": "Write two sentences about your breakfast at home and the time you eat it.",
+    "vi": "Viết hai câu về bữa sáng của bạn ở nhà và giờ bạn ăn sáng.",
+    "models": [
+     "I eat eggs and toast at home. I have breakfast at seven every morning.",
+     "For breakfast, I usually have toast and eggs. I eat at about half past six."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "My mother have eggs for breakfast.",
+     "right": "My mother has eggs for breakfast.",
+     "vi": "Chủ ngữ ngôi thứ ba số ít đi với \"has\", người Việt hay giữ nguyên \"have\" vì động từ không chia."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I have breakfast in seven o'clock.",
+     "right": "I have breakfast at seven o'clock.",
+     "vi": "Trước giờ cụ thể tiếng Anh dùng \"at\", không dùng \"in\" như cách dịch \"vào lúc\" của tiếng Việt."
+    },
+    {
+     "type": "plural",
+     "wrong": "I eat two egg every morning.",
+     "right": "I eat two eggs every morning.",
+     "vi": "Sau \"two\" danh từ phải ở dạng số nhiều \"eggs\" mà tiếng Việt không đánh dấu số nhiều."
+    }
+   ]
+  },
+  {
+   "id": "A1-045",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "asking for the bill",
+   "speak": {
+    "en": "Could we have the bill, please?",
+    "vi": "Cho chúng tôi hóa đơn được không?"
+   },
+   "write": {
+    "prompt": "You finish lunch at a restaurant. Write two sentences asking for the bill and thanking the waiter.",
+    "vi": "Bạn ăn trưa xong ở một nhà hàng. Viết hai câu xin hóa đơn và cảm ơn người phục vụ.",
+    "models": [
+     "Could we have the bill, please? Thank you for the nice lunch.",
+     "Please bring us the bill now. The food was very good today."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "Could we have bill, please?",
+     "right": "Could we have the bill, please?",
+     "vi": "Hóa đơn cụ thể của bàn mình cần mạo từ \"the\" mà người Việt hay bỏ vì tiếng Việt không có mạo từ."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Want the bill, please.",
+     "right": "We want the bill, please.",
+     "vi": "Câu tiếng Anh cần chủ ngữ rõ ràng, trong khi tiếng Việt hay lược bỏ chủ ngữ khi đã hiểu ý."
+    },
+    {
+     "type": "collocation",
+     "wrong": "Can you make the bill, please?",
+     "right": "Can you bring the bill, please?",
+     "vi": "Người Việt dịch \"làm hóa đơn\" thành \"make\" nhưng tiếng Anh nói \"bring the bill\" khi xin hóa đơn."
+    }
+   ]
+  },
+  {
+   "id": "A1-046",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "paying cash for noodles",
+   "speak": {
+    "en": "Can I pay in cash?",
+    "vi": "Tôi trả tiền mặt được không?"
+   },
+   "write": {
+    "prompt": "You buy a bowl of noodles at a stall. Write two sentences asking the price and paying in cash.",
+    "vi": "Bạn mua một tô mì ở một quầy ăn. Viết hai câu hỏi giá và trả tiền mặt.",
+    "models": [
+     "Can I pay in cash today? How much is the bowl of noodles?",
+     "I have cash for the noodles. Please tell me the total price."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "Can I pay by cash?",
+     "right": "Can I pay in cash?",
+     "vi": "Cụm cố định là \"pay in cash\", người Việt hay dùng \"by\" vì nghĩ đến cách thức thanh toán."
+    },
+    {
+     "type": "article",
+     "wrong": "I want bowl of noodles.",
+     "right": "I want a bowl of noodles.",
+     "vi": "Trước \"bowl\" số ít cần mạo từ \"a\" mà tiếng Việt không có nên người học hay bỏ sót."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "How many are the noodles?",
+     "right": "How much are the noodles?",
+     "vi": "\"Many\" dùng cho danh từ đếm được, còn hỏi giá tiền phải dùng \"how much\" như người Việt hay nhầm lẫn."
+    }
+   ]
+  },
+  {
+   "id": "A1-047",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "arranging lunch with a friend",
+   "speak": {
+    "en": "Is lunch at one okay?",
+    "vi": "Ăn trưa lúc một giờ có được không?"
+   },
+   "write": {
+    "prompt": "Write a short message to Anna. Ask her to have lunch with you at one tomorrow.",
+    "vi": "Viết một tin nhắn ngắn cho Anna. Mời cô ấy ăn trưa với bạn lúc một giờ ngày mai.",
+    "models": [
+     "Hi Anna, can we have lunch tomorrow? Is one o'clock okay for you?",
+     "Hello Anna, I want to meet for lunch tomorrow. Can you come at one?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "Lunch is in one o'clock.",
+     "right": "Lunch is at one o'clock.",
+     "vi": "Trước giờ giấc tiếng Anh dùng \"at\", người Việt hay dịch \"vào lúc một giờ\" thành \"in\"."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Anna have lunch with me tomorrow.",
+     "right": "Anna has lunch with me tomorrow.",
+     "vi": "Chủ ngữ \"Anna\" là ngôi thứ ba số ít nên động từ phải là \"has\", không phải \"have\"."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Meet at one tomorrow, okay?",
+     "right": "Can we meet at one tomorrow?",
+     "vi": "Câu mời cần chủ ngữ \"we\" rõ ràng, tiếng Việt hay lược chủ ngữ nên người học dễ bỏ mất."
+    }
+   ]
+  },
+  {
+   "id": "A1-048",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "family dinner time",
+   "speak": {
+    "en": "We eat dinner at seven.",
+    "vi": "Chúng tôi ăn tối lúc bảy giờ."
+   },
+   "write": {
+    "prompt": "Write two sentences about dinner with your family and the time you eat.",
+    "vi": "Viết hai câu về bữa tối với gia đình bạn và giờ bạn ăn tối.",
+    "models": [
+     "My family eats dinner together every evening. We usually eat at seven o'clock.",
+     "I have dinner with my parents at home. Dinner is at about half past six."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "My mother cook dinner every evening.",
+     "right": "My mother cooks dinner every evening.",
+     "vi": "Chủ ngữ ngôi thứ ba số ít cần động từ thêm \"s\" như \"cooks\", điều tiếng Việt không có."
+    },
+    {
+     "type": "preposition",
+     "wrong": "We eat dinner in seven o'clock.",
+     "right": "We eat dinner at seven o'clock.",
+     "vi": "Giờ cụ thể đi với \"at\", người Việt hay dùng \"in\" theo cách nói \"vào lúc\" trong tiếng Việt."
+    },
+    {
+     "type": "article",
+     "wrong": "We eat dinner in kitchen.",
+     "right": "We eat dinner in the kitchen.",
+     "vi": "Phòng bếp cụ thể trong nhà cần mạo từ \"the\" mà người Việt hay bỏ vì tiếng Việt không có mạo từ."
+    }
+   ]
+  },
+  {
+   "id": "A1-049",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "asking the time now",
+   "speak": {
+    "en": "What time is it now?",
+    "vi": "Bây giờ là mấy giờ?"
+   },
+   "write": {
+    "prompt": "Your watch is not working today. Write two sentences asking a friend for the time and thanking them.",
+    "vi": "Hôm nay đồng hồ của bạn bị hỏng. Viết hai câu hỏi bạn mấy giờ và cảm ơn bạn ấy.",
+    "models": [
+     "Excuse me, what time is it now? Thank you very much for your help.",
+     "Sorry, I do not know the time. Can you tell me, please?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "What time it is now?",
+     "right": "What time is it now?",
+     "vi": "Trong câu hỏi, động từ \"is\" đứng trước chủ ngữ \"it\", khác trật tự câu trần thuật mà người Việt hay giữ nguyên."
+    },
+    {
+     "type": "article",
+     "wrong": "I do not have watch today.",
+     "right": "I do not have a watch today.",
+     "vi": "Danh từ đếm được số ít \"watch\" cần mạo từ \"a\" mà tiếng Việt không có."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is ten o'clock now.",
+     "right": "It is ten o'clock now.",
+     "vi": "Câu nói giờ cần chủ ngữ giả \"it\", trong khi tiếng Việt chỉ nói \"mười giờ rồi\" không cần chủ ngữ."
+    }
+   ]
+  },
+  {
+   "id": "A1-050",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "asking the day today",
+   "speak": {
+    "en": "What day is it today?",
+    "vi": "Hôm nay là thứ mấy?"
+   },
+   "write": {
+    "prompt": "You forget the day today. Write two sentences asking Emma about the day and saying you have class on Wednesday.",
+    "vi": "Bạn quên mất hôm nay là thứ mấy. Viết hai câu hỏi Emma hôm nay là thứ mấy và nói bạn có lớp vào thứ Tư.",
+    "models": [
+     "Hi Emma, what day is it today? I have class on Wednesday.",
+     "Sorry, Emma, is it Wednesday today? I have an English class then."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I have class in Wednesday.",
+     "right": "I have class on Wednesday.",
+     "vi": "Trước thứ trong tuần tiếng Anh dùng \"on\", người Việt hay dịch \"vào thứ Tư\" thành \"in\"."
+    },
+    {
+     "type": "word-order",
+     "wrong": "What day today is it?",
+     "right": "What day is it today?",
+     "vi": "Trật tự đúng là \"What day is it\" rồi mới đến \"today\", người Việt hay đặt \"hôm nay\" lên trước như tiếng Việt."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My classes is on Wednesday.",
+     "right": "My classes are on Wednesday.",
+     "vi": "Chủ ngữ \"classes\" là số nhiều nên động từ phải là \"are\", người Việt hay dùng \"is\" cho mọi chủ ngữ."
+    }
+   ]
+  },
+  {
+   "id": "A1-051",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "date of a class party",
+   "speak": {
+    "en": "When is the class party?",
+    "vi": "Tiệc của lớp vào khi nào?"
+   },
+   "write": {
+    "prompt": "Write two sentences asking Tom about the date of the class party and the time it starts.",
+    "vi": "Viết hai câu hỏi Tom về ngày tổ chức tiệc lớp và giờ tiệc bắt đầu.",
+    "models": [
+     "Hi Tom, when is the class party? What time does it start?",
+     "Hello Tom, please tell me the party date. Does it start in the evening?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "The party is in Friday evening.",
+     "right": "The party is on Friday evening.",
+     "vi": "Khi có thứ cụ thể như \"Friday evening\" tiếng Anh dùng \"on\", người Việt hay dùng \"in\" theo thói quen."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "What time do it start?",
+     "right": "What time does it start?",
+     "vi": "Chủ ngữ \"it\" đi với trợ động từ \"does\", người Việt hay dùng \"do\" cho mọi chủ ngữ."
+    },
+    {
+     "type": "article",
+     "wrong": "When is class party?",
+     "right": "When is the class party?",
+     "vi": "Buổi tiệc cụ thể đã biết cần mạo từ \"the\" mà tiếng Việt không có nên hay bị bỏ sót."
+    }
+   ]
+  },
+  {
+   "id": "A1-052",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "days of english classes",
+   "speak": {
+    "en": "My class is on Mondays.",
+    "vi": "Lớp của tôi học vào các ngày thứ Hai."
+   },
+   "write": {
+    "prompt": "Write two sentences about the days and times of your English classes each week.",
+    "vi": "Viết hai câu về các ngày và giờ học tiếng Anh của bạn mỗi tuần.",
+    "models": [
+     "I have English classes on Mondays and Wednesdays. They start at six in the evening.",
+     "My English class is every Tuesday and Thursday. It is from seven to eight."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "My class is in Mondays.",
+     "right": "My class is on Mondays.",
+     "vi": "Trước thứ trong tuần phải dùng \"on\", người Việt hay dịch \"vào thứ Hai\" thành \"in\"."
+    },
+    {
+     "type": "plural",
+     "wrong": "I have two class every week.",
+     "right": "I have two classes every week.",
+     "vi": "Sau \"two\" danh từ phải là \"classes\" ở dạng số nhiều, điều tiếng Việt không đánh dấu."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My classes starts at six.",
+     "right": "My classes start at six.",
+     "vi": "Chủ ngữ số nhiều \"classes\" đi với động từ không thêm \"s\", người Việt hay thêm \"s\" theo thói quen mới học."
+    }
+   ]
+  },
+  {
+   "id": "A1-053",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "bakery opening time",
+   "speak": {
+    "en": "What time does the bakery open?",
+    "vi": "Tiệm bánh mở cửa lúc mấy giờ?"
+   },
+   "write": {
+    "prompt": "You want bread in the morning. Write two sentences asking the bakery opening time and closing time.",
+    "vi": "Bạn muốn mua bánh mì vào buổi sáng. Viết hai câu hỏi giờ mở cửa và giờ đóng cửa của tiệm bánh.",
+    "models": [
+     "Excuse me, what time does the bakery open? When does it close today?",
+     "Hello, please tell me your opening time. Do you close in the evening?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "What time do the bakery open?",
+     "right": "What time does the bakery open?",
+     "vi": "Chủ ngữ số ít \"the bakery\" đi với \"does\", người Việt hay dùng \"do\" cho mọi trường hợp."
+    },
+    {
+     "type": "article",
+     "wrong": "The bakery opens at seven in morning.",
+     "right": "The bakery opens at seven in the morning.",
+     "vi": "Cụm cố định là \"in the morning\" có mạo từ \"the\" mà người Việt hay bỏ vì tiếng Việt không có mạo từ."
+    },
+    {
+     "type": "word-order",
+     "wrong": "What time the bakery does open?",
+     "right": "What time does the bakery open?",
+     "vi": "Trong câu hỏi, trợ động từ \"does\" đứng trước chủ ngữ, người Việt hay giữ trật tự của câu trần thuật."
+    }
+   ]
+  },
+  {
+   "id": "A1-054",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "market closing time",
+   "speak": {
+    "en": "When does the market close?",
+    "vi": "Chợ đóng cửa khi nào?"
+   },
+   "write": {
+    "prompt": "Write two sentences asking a seller when the market closes and if it is open on Sunday.",
+    "vi": "Viết hai câu hỏi người bán hàng chợ đóng cửa khi nào và chợ có mở vào Chủ nhật không.",
+    "models": [
+     "Excuse me, when does the market close today? Is it open on Sunday?",
+     "Hello, please tell me the closing time. Can I come here on Sunday?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "Is the market open in Sunday?",
+     "right": "Is the market open on Sunday?",
+     "vi": "Trước ngày trong tuần tiếng Anh dùng \"on\", người Việt hay dịch \"vào Chủ nhật\" thành \"in\"."
+    },
+    {
+     "type": "article",
+     "wrong": "When does market close?",
+     "right": "When does the market close?",
+     "vi": "Chợ cụ thể đang nói tới cần mạo từ \"the\" mà người Việt hay bỏ sót."
+    },
+    {
+     "type": "plural",
+     "wrong": "I buy vegetable at the market.",
+     "right": "I buy vegetables at the market.",
+     "vi": "Rau nói chung dùng dạng số nhiều \"vegetables\", trong khi tiếng Việt không chia số nhiều cho danh từ."
+    }
+   ]
+  },
+  {
+   "id": "A1-055",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "buying rice by the kilo",
+   "speak": {
+    "en": "I need two kilos of rice.",
+    "vi": "Tôi cần hai ký gạo."
+   },
+   "write": {
+    "prompt": "You are at a food shop. Write two sentences buying rice and asking the total price.",
+    "vi": "Bạn đang ở một cửa hàng thực phẩm. Viết hai câu mua gạo và hỏi tổng giá tiền.",
+    "models": [
+     "I need two kilos of rice, please. How much is it in total?",
+     "Please give me two kilos of rice today. Can you tell me the price?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I need two kilo of rice.",
+     "right": "I need two kilos of rice.",
+     "vi": "Sau số đếm \"two\" đơn vị \"kilo\" phải thêm \"s\", điều tiếng Việt không có."
+    },
+    {
+     "type": "article",
+     "wrong": "I buy rice at food shop.",
+     "right": "I buy rice at the food shop.",
+     "vi": "Cửa hàng cụ thể cần mạo từ \"the\" mà người Việt hay bỏ vì tiếng Việt không có mạo từ."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "How many is the rice?",
+     "right": "How much is the rice?",
+     "vi": "Gạo là danh từ không đếm được và hỏi giá dùng \"how much\", người Việt hay nhầm với \"how many\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-056",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "ordering chicken rice to take away",
+   "speak": {
+    "en": "Chicken rice to take away, please.",
+    "vi": "Cho tôi cơm gà mang về nhé."
+   },
+   "write": {
+    "prompt": "You are hungry and busy today. Write two sentences ordering chicken rice to take away.",
+    "vi": "Hôm nay bạn đói và bận. Viết hai câu gọi cơm gà mang về.",
+    "models": [
+     "Can I have chicken rice to take away? I am in a hurry today.",
+     "I would like chicken rice, please. Can you put it in a box?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I want box for my rice.",
+     "right": "I want a box for my rice.",
+     "vi": "Danh từ đếm được số ít \"box\" cần mạo từ \"a\" mà tiếng Việt không có."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I eat chicken rice in home.",
+     "right": "I eat chicken rice at home.",
+     "vi": "Cụm cố định là \"at home\", người Việt hay dịch \"ở nhà\" thành \"in home\"."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "I want chicken rice for bring home.",
+     "right": "I want chicken rice to take home.",
+     "vi": "Người Việt dịch từng chữ \"để mang về\" thành \"for bring\", tiếng Anh nói \"to take home\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-057",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "asking if the soup is spicy",
+   "speak": {
+    "en": "Is this soup very spicy?",
+    "vi": "Món súp này có cay lắm không?"
+   },
+   "write": {
+    "prompt": "Write two sentences asking a waiter about the spicy soup and ordering a mild dish.",
+    "vi": "Viết hai câu hỏi người phục vụ về món súp cay và gọi một món không cay.",
+    "models": [
+     "Is this soup very spicy today? I would like a mild dish, please.",
+     "Excuse me, does the soup have hot peppers? Please bring me something mild."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I want mild dish, please.",
+     "right": "I want a mild dish, please.",
+     "vi": "Trước cụm danh từ số ít \"mild dish\" cần mạo từ \"a\" mà người Việt hay bỏ sót."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I do not like spicy taste.",
+     "right": "I do not like spicy food.",
+     "vi": "Người Việt dịch \"vị cay\" thành \"spicy taste\" nhưng tiếng Anh thường nói \"spicy food\" cho món cay."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "The peppers is very hot.",
+     "right": "The peppers are very hot.",
+     "vi": "Chủ ngữ số nhiều \"peppers\" đi với \"are\", người Việt hay dùng \"is\" cho mọi chủ ngữ."
+    }
+   ]
+  },
+  {
+   "id": "A1-058",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "choosing dessert after lunch",
+   "speak": {
+    "en": "Can I see the dessert menu?",
+    "vi": "Cho tôi xem thực đơn món tráng miệng được không?"
+   },
+   "write": {
+    "prompt": "You finish lunch at a restaurant. Write two sentences asking for the dessert menu and choosing cake.",
+    "vi": "Bạn ăn trưa xong ở một nhà hàng. Viết hai câu xin thực đơn tráng miệng và chọn bánh.",
+    "models": [
+     "Can I see the dessert menu, please? I would like some chocolate cake.",
+     "Please show me the desserts today. The chocolate cake looks very good."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "There are three cake on the menu.",
+     "right": "There are three cakes on the menu.",
+     "vi": "Sau \"three\" danh từ phải là \"cakes\" ở dạng số nhiều mà tiếng Việt không đánh dấu."
+    },
+    {
+     "type": "article",
+     "wrong": "I want piece of cake.",
+     "right": "I want a piece of cake.",
+     "vi": "Trước \"piece\" số ít cần mạo từ \"a\" mà người Việt hay bỏ vì tiếng Việt không có mạo từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I eat cake after of lunch.",
+     "right": "I eat cake after lunch.",
+     "vi": "\"After\" đã là giới từ nên không thêm \"of\" như cách dịch từng chữ từ tiếng Việt."
+    }
+   ]
+  },
+  {
+   "id": "A1-059",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "planning a saturday morning market trip",
+   "speak": {
+    "en": "We go shopping on Saturday morning.",
+    "vi": "Chúng tôi đi mua sắm vào sáng thứ Bảy."
+   },
+   "write": {
+    "prompt": "Write two sentences about your Saturday morning plan and the time you leave home.",
+    "vi": "Viết hai câu về kế hoạch sáng thứ Bảy của bạn và giờ bạn rời nhà.",
+    "models": [
+     "I go to the market on Saturday morning. I leave home at eight o'clock.",
+     "On Saturday, I shop for food with Emma. We start at half past seven."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "We go shopping in Saturday morning.",
+     "right": "We go shopping on Saturday morning.",
+     "vi": "Buổi sáng của một ngày cụ thể đi với \"on\", người Việt hay dùng \"in\" như \"in the morning\"."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Emma go shopping on Saturday.",
+     "right": "Emma goes shopping on Saturday.",
+     "vi": "Chủ ngữ ngôi thứ ba số ít cần động từ \"goes\", điều tiếng Việt không chia động từ nên hay quên."
+    },
+    {
+     "type": "article",
+     "wrong": "I leave home in morning.",
+     "right": "I leave home in the morning.",
+     "vi": "Cụm \"in the morning\" cần mạo từ \"the\" mà người Việt hay bỏ sót."
+    }
+   ]
+  },
+  {
+   "id": "A1-060",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "asking the total at a food stall",
+   "speak": {
+    "en": "How much is that altogether?",
+    "vi": "Tất cả là bao nhiêu tiền?"
+   },
+   "write": {
+    "prompt": "You buy bread, milk and eggs. Write two sentences asking the total price and paying.",
+    "vi": "Bạn mua bánh mì, sữa và trứng. Viết hai câu hỏi tổng giá tiền và trả tiền.",
+    "models": [
+     "I have bread, milk and eggs. How much is that altogether, please?",
+     "Please tell me the total for these things. Here is my money, thank you."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I buy two egg and some milk.",
+     "right": "I buy two eggs and some milk.",
+     "vi": "Sau \"two\" danh từ phải là \"eggs\" ở dạng số nhiều, tiếng Việt không có dấu hiệu số nhiều này."
+    },
+    {
+     "type": "word-order",
+     "wrong": "How much that is altogether?",
+     "right": "How much is that altogether?",
+     "vi": "Trong câu hỏi giá, động từ \"is\" đứng trước \"that\", người Việt hay giữ trật tự câu trần thuật."
+    },
+    {
+     "type": "article",
+     "wrong": "I need bag for the food.",
+     "right": "I need a bag for the food.",
+     "vi": "Danh từ đếm được số ít \"bag\" cần mạo từ \"a\" mà tiếng Việt không có."
+    }
+   ]
+  },
+  {
+   "id": "A1-061",
+   "level": "A1",
+   "theme": "work",
+   "topic": "starting work in the morning",
+   "speak": {
+    "en": "I start work at eight.",
+    "vi": "Tôi bắt đầu làm việc lúc tám giờ."
+   },
+   "write": {
+    "prompt": "Write two sentences about the time you start work and the days you work.",
+    "vi": "Viết hai câu về giờ bạn bắt đầu làm việc và những ngày bạn đi làm.",
+    "models": [
+     "I start work at eight every morning. I work from Monday to Friday.",
+     "My work begins at half past eight. I am at work five days a week."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I start work in eight o'clock.",
+     "right": "I start work at eight o'clock.",
+     "vi": "Giờ bắt đầu làm việc đi với \"at\", người Việt hay dịch \"vào lúc tám giờ\" thành \"in\"."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My work begin at eight.",
+     "right": "My work begins at eight.",
+     "vi": "Chủ ngữ số ít \"my work\" cần động từ thêm \"s\" như \"begins\", điều tiếng Việt không có."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Start work at eight every day.",
+     "right": "I start work at eight every day.",
+     "vi": "Câu tiếng Anh cần chủ ngữ \"I\" rõ ràng, trong khi tiếng Việt hay lược bỏ chủ ngữ."
+    }
+   ]
+  },
+  {
+   "id": "A1-062",
+   "level": "A1",
+   "theme": "work",
+   "topic": "finishing work in the evening",
+   "speak": {
+    "en": "I finish work at five.",
+    "vi": "Tôi tan làm lúc năm giờ."
+   },
+   "write": {
+    "prompt": "Write two sentences about the time you finish work and what you do after work.",
+    "vi": "Viết hai câu về giờ bạn tan làm và việc bạn làm sau giờ làm.",
+    "models": [
+     "I finish work at five in the evening. Then I go home by bus.",
+     "My working day ends at half past five. After work, I cook dinner at home."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "Yesterday I finish work at five.",
+     "right": "Yesterday I finished work at five.",
+     "vi": "Việc hôm qua cần động từ quá khứ \"finished\", tiếng Việt dùng từ \"hôm qua\" nên hay quên chia thì."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I go home in bus after work.",
+     "right": "I go home by bus after work.",
+     "vi": "Phương tiện đi lại dùng \"by bus\", người Việt hay dịch \"đi bằng xe buýt\" thành \"in bus\"."
+    },
+    {
+     "type": "article",
+     "wrong": "I cook dinner at home in evening.",
+     "right": "I cook dinner at home in the evening.",
+     "vi": "Cụm cố định \"in the evening\" cần mạo từ \"the\" mà người Việt hay bỏ sót."
+    }
+   ]
+  },
+  {
+   "id": "A1-063",
+   "level": "A1",
+   "theme": "work",
+   "topic": "taking a lunch break at work",
+   "speak": {
+    "en": "My lunch break is at twelve.",
+    "vi": "Giờ nghỉ trưa của tôi là mười hai giờ."
+   },
+   "write": {
+    "prompt": "Write two sentences about your lunch break time and where you eat.",
+    "vi": "Viết hai câu về giờ nghỉ trưa của bạn và nơi bạn ăn trưa.",
+    "models": [
+     "My lunch break starts at twelve o'clock. I eat with Carlos near work.",
+     "I have one hour for lunch every day. I usually eat near my office."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I have thirty minute for lunch.",
+     "right": "I have thirty minutes for lunch.",
+     "vi": "Sau số đếm lớn hơn một, \"minute\" phải thêm \"s\" mà tiếng Việt không đánh dấu số nhiều."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I eat lunch in twelve o'clock.",
+     "right": "I eat lunch at twelve o'clock.",
+     "vi": "Giờ nghỉ trưa cụ thể đi với \"at\", người Việt hay dùng \"in\" theo cách nói \"vào lúc\"."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My lunch break start at twelve.",
+     "right": "My lunch break starts at twelve.",
+     "vi": "Chủ ngữ số ít \"my lunch break\" cần động từ \"starts\" thêm \"s\", điều tiếng Việt không có."
+    }
+   ]
+  },
+  {
+   "id": "A1-064",
+   "level": "A1",
+   "theme": "work",
+   "topic": "checking a meeting time tomorrow",
+   "speak": {
+    "en": "Is the meeting at ten tomorrow?",
+    "vi": "Cuộc họp ngày mai lúc mười giờ phải không?"
+   },
+   "write": {
+    "prompt": "Write a short message to James. Ask if the meeting is at ten tomorrow.",
+    "vi": "Viết một tin nhắn ngắn cho James. Hỏi xem cuộc họp ngày mai có phải lúc mười giờ không.",
+    "models": [
+     "Hi James, is the meeting at ten tomorrow? Please tell me if it changes.",
+     "Hello James, I want to check our meeting time. Do we meet at ten?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "The meeting is in ten tomorrow.",
+     "right": "The meeting is at ten tomorrow.",
+     "vi": "Giờ họp cụ thể đi với \"at\", người Việt hay dịch \"vào lúc mười giờ\" thành \"in\"."
+    },
+    {
+     "type": "word-order",
+     "wrong": "Is at ten the meeting tomorrow?",
+     "right": "Is the meeting at ten tomorrow?",
+     "vi": "Trật tự đúng là chủ ngữ \"the meeting\" đứng sau \"is\" rồi mới đến giờ, khác trật tự tiếng Việt."
+    },
+    {
+     "type": "article",
+     "wrong": "I have meeting tomorrow morning.",
+     "right": "I have a meeting tomorrow morning.",
+     "vi": "Danh từ đếm được số ít \"meeting\" cần mạo từ \"a\" mà tiếng Việt không có."
+    }
+   ]
+  },
+  {
+   "id": "A1-065",
+   "level": "A1",
+   "theme": "work",
+   "topic": "making an appointment with your manager",
+   "speak": {
+    "en": "Can we meet on Friday morning?",
+    "vi": "Chúng ta gặp nhau sáng thứ Sáu được không?"
+   },
+   "write": {
+    "prompt": "Write two sentences asking your manager for a meeting on Friday morning.",
+    "vi": "Viết hai câu xin quản lý của bạn một cuộc gặp vào sáng thứ Sáu.",
+    "models": [
+     "Hello, can we meet on Friday morning? I have a question about my work.",
+     "Are you free on Friday morning? I would like to talk with you."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "Can we meet in Friday morning?",
+     "right": "Can we meet on Friday morning?",
+     "vi": "Buổi sáng của ngày cụ thể đi với \"on\", người Việt hay dùng \"in\" như trong \"in the morning\"."
+    },
+    {
+     "type": "article",
+     "wrong": "I have question about my work.",
+     "right": "I have a question about my work.",
+     "vi": "Trước \"question\" số ít cần mạo từ \"a\" mà người Việt hay bỏ vì tiếng Việt không có mạo từ."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Want to meet on Friday morning.",
+     "right": "I want to meet on Friday morning.",
+     "vi": "Câu xin gặp cần chủ ngữ \"I\" rõ ràng, tiếng Việt hay lược chủ ngữ nên người học dễ bỏ mất."
+    }
+   ]
+  },
+  {
+   "id": "A1-066",
+   "level": "A1",
+   "theme": "work",
+   "topic": "phoning to ask for emma",
+   "speak": {
+    "en": "Can I speak to Emma, please?",
+    "vi": "Cho tôi nói chuyện với Emma được không?"
+   },
+   "write": {
+    "prompt": "You phone an office in the morning. Write two sentences asking for Emma and saying your name is Anna.",
+    "vi": "Bạn gọi điện đến một văn phòng vào buổi sáng. Viết hai câu hỏi gặp Emma và nói tên bạn là Anna.",
+    "models": [
+     "Hello, can I speak to Emma, please? My name is Anna.",
+     "Good morning, this is Anna calling. Is Emma in the office today?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I want to speak Emma, please.",
+     "right": "I want to speak to Emma, please.",
+     "vi": "Động từ \"speak\" cần giới từ \"to\" trước người nghe, tiếng Việt nói thẳng \"nói với\" nên hay bỏ sót."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "My name is Anna. She wants to speak to Emma.",
+     "right": "My name is Anna. I want to speak to Emma.",
+     "vi": "Người gọi tự nói về mình phải dùng \"I\", người Việt hay nhầm sang \"she\" khi giới thiệu tên."
+    },
+    {
+     "type": "collocation",
+     "wrong": "Can I make a phone to Emma?",
+     "right": "Can I phone Emma?",
+     "vi": "Người Việt dịch \"gọi điện\" thành \"make a phone\" nhưng tiếng Anh dùng động từ \"phone\" trực tiếp."
+    }
+   ]
+  },
+  {
+   "id": "A1-067",
+   "level": "A1",
+   "theme": "work",
+   "topic": "leaving a phone message for james",
+   "speak": {
+    "en": "Please tell James I called.",
+    "vi": "Nhờ nhắn với James là tôi đã gọi."
+   },
+   "write": {
+    "prompt": "James is busy and cannot talk now. Write two sentences leaving a message for him to call you back.",
+    "vi": "James đang bận và không nói chuyện được lúc này. Viết hai câu để lại lời nhắn nhờ anh ấy gọi lại cho bạn.",
+    "models": [
+     "Hello, please tell James I called today. Can he call me back later?",
+     "This is Tom. Please ask James to phone me this afternoon."
+    ]
+   },
+   "errors": [
+    {
+     "type": "pronoun",
+     "wrong": "Please tell James to call she back.",
+     "right": "Please tell James to call her back.",
+     "vi": "Sau động từ \"call\" phải dùng tân ngữ \"her\", người Việt hay dùng nguyên dạng \"she\" vì tiếng Việt không đổi dạng."
+    },
+    {
+     "type": "tense",
+     "wrong": "James calls me back yesterday.",
+     "right": "James called me back yesterday.",
+     "vi": "Việc hôm qua cần động từ quá khứ \"called\", tiếng Việt chỉ thêm từ chỉ thời gian nên hay quên chia thì."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Called James this morning.",
+     "right": "I called James this morning.",
+     "vi": "Câu kể việc đã gọi cần chủ ngữ \"I\", trong khi tiếng Việt hay lược bỏ chủ ngữ khi đã rõ người nói."
+    }
+   ]
+  },
+  {
+   "id": "A1-068",
+   "level": "A1",
+   "theme": "work",
+   "topic": "spelling your name on the phone",
+   "speak": {
+    "en": "My name is Anna, A-N-N-A.",
+    "vi": "Tên tôi là Anna, đánh vần A-N-N-A."
+   },
+   "write": {
+    "prompt": "A caller does not hear your name clearly. Write two sentences saying and spelling your name.",
+    "vi": "Người gọi không nghe rõ tên bạn. Viết hai câu nói tên và đánh vần tên của bạn.",
+    "models": [
+     "My name is Anna. That is A, N, N, A.",
+     "Hello, I am Tom. My name is T, O, M."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I am Anna on phone.",
+     "right": "I am Anna on the phone.",
+     "vi": "Cụm cố định là \"on the phone\" có mạo từ \"the\" mà người Việt hay bỏ sót."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "My name is Anna. She spells it A-N-N-A.",
+     "right": "My name is Anna. I spell it A-N-N-A.",
+     "vi": "Tự đánh vần tên mình phải dùng \"I\", người Việt hay nhầm sang \"she\" sau khi nói tên."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is Anna, A-N-N-A.",
+     "right": "My name is Anna, A-N-N-A.",
+     "vi": "Câu giới thiệu tên cần chủ ngữ \"my name\", tiếng Việt nói ngắn gọn nên người học hay bỏ mất."
+    }
+   ]
+  },
+  {
+   "id": "A1-069",
+   "level": "A1",
+   "theme": "work",
+   "topic": "changing an appointment by phone",
+   "speak": {
+    "en": "Can we change our appointment, please?",
+    "vi": "Chúng ta đổi lịch hẹn được không?"
+   },
+   "write": {
+    "prompt": "You cannot come on Tuesday. Write two sentences phoning to change the appointment to Thursday.",
+    "vi": "Bạn không đến được vào thứ Ba. Viết hai câu gọi điện đổi lịch hẹn sang thứ Năm.",
+    "models": [
+     "Hello, can we change our appointment, please? Is Thursday morning okay for you?",
+     "Sorry, I cannot come on Tuesday. Can we meet on Thursday instead?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I cannot come in Tuesday.",
+     "right": "I cannot come on Tuesday.",
+     "vi": "Trước thứ trong tuần tiếng Anh dùng \"on\", người Việt hay dịch \"vào thứ Ba\" thành \"in\"."
+    },
+    {
+     "type": "article",
+     "wrong": "Can we change appointment to Thursday?",
+     "right": "Can we change the appointment to Thursday?",
+     "vi": "Lịch hẹn cụ thể đã có cần mạo từ \"the\" mà người Việt hay bỏ vì tiếng Việt không có mạo từ."
+    },
+    {
+     "type": "tense",
+     "wrong": "Yesterday I change the appointment.",
+     "right": "Yesterday I changed the appointment.",
+     "vi": "Việc hôm qua cần động từ quá khứ \"changed\", tiếng Việt không chia thì nên người học hay quên."
+    }
+   ]
+  },
+  {
+   "id": "A1-070",
+   "level": "A1",
+   "theme": "work",
+   "topic": "describing your weekly work schedule",
+   "speak": {
+    "en": "I work five days a week.",
+    "vi": "Tôi làm việc năm ngày một tuần."
+   },
+   "write": {
+    "prompt": "Write two sentences about the days you work each week and your day off.",
+    "vi": "Viết hai câu về những ngày bạn làm việc mỗi tuần và ngày nghỉ của bạn.",
+    "models": [
+     "I work from Monday to Friday every week. Saturday is my day off.",
+     "My working week is five days long. I do not work on Sundays."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I work five day a week.",
+     "right": "I work five days a week.",
+     "vi": "Sau \"five\" danh từ phải là \"days\" ở dạng số nhiều mà tiếng Việt không đánh dấu."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I do not work in Sundays.",
+     "right": "I do not work on Sundays.",
+     "vi": "Trước ngày trong tuần dùng \"on\", người Việt hay dịch \"vào Chủ nhật\" thành \"in\"."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Saturdays is my day off.",
+     "right": "Saturday is my day off.",
+     "vi": "Chủ ngữ số ít \"Saturday\" đi với \"is\", người Việt hay thêm \"s\" vào ngày nghỉ rồi vẫn dùng \"is\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-071",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "writing your name and age",
+   "speak": {
+    "en": "I am nineteen years old.",
+    "vi": "Tôi mười chín tuổi."
+   },
+   "write": {
+    "prompt": "A form asks for your name and age. Write two sentences with this information.",
+    "vi": "Một biểu mẫu hỏi tên và tuổi của bạn. Viết hai câu cung cấp thông tin này.",
+    "models": [
+     "My name is Tom. I am nineteen years old.",
+     "I am Anna. My age is twenty-five."
+    ]
+   },
+   "errors": [
+    {
+     "type": "missing-subject",
+     "wrong": "Am twenty years old.",
+     "right": "I am nineteen years old.",
+     "vi": "Câu nói tuổi cần chủ ngữ \"I\", trong khi tiếng Việt hay nói ngắn gọn không chủ ngữ."
+    },
+    {
+     "type": "plural",
+     "wrong": "I am twenty year old.",
+     "right": "I am nineteen years old.",
+     "vi": "Sau số đếm lớn hơn một phải dùng \"years\" số nhiều, điều tiếng Việt không đánh dấu."
+    },
+    {
+     "type": "article",
+     "wrong": "I am student and twenty.",
+     "right": "I am a student and twenty.",
+     "vi": "Nghề nghiệp số ít cần mạo từ \"a\" như \"a student\", mà tiếng Việt không có mạo từ."
+    }
+   ]
+  },
+  {
+   "id": "A1-072",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "writing your town and street",
+   "speak": {
+    "en": "I live in a quiet village.",
+    "vi": "Tôi sống ở một ngôi làng yên tĩnh."
+   },
+   "write": {
+    "prompt": "A form asks where you live. Write two sentences with your town and street.",
+    "vi": "Một biểu mẫu hỏi nơi bạn sống. Viết hai câu ghi thị trấn và đường của bạn.",
+    "models": [
+     "I live in a quiet village. My street is Green Street.",
+     "My home is on Green Street. It is in a quiet town."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I live at a small town.",
+     "right": "I live in a quiet village.",
+     "vi": "Sống trong một thị trấn dùng \"in\", người Việt hay dùng \"at\" cho mọi địa điểm."
+    },
+    {
+     "type": "article",
+     "wrong": "I live in small town.",
+     "right": "I live in a quiet village.",
+     "vi": "Trước cụm danh từ số ít \"small town\" cần mạo từ \"a\" mà người Việt hay bỏ sót."
+    },
+    {
+     "type": "word-order",
+     "wrong": "My street Green is.",
+     "right": "My street is Green Street.",
+     "vi": "Trật tự đúng là chủ ngữ rồi động từ \"is\" rồi tên đường, khác cách đặt tính từ trong tiếng Việt."
+    }
+   ]
+  },
+  {
+   "id": "A1-073",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "writing your phone number clearly",
+   "speak": {
+    "en": "Here is my phone number.",
+    "vi": "Đây là số điện thoại của tôi."
+   },
+   "write": {
+    "prompt": "A form asks for your phone number. Write two sentences giving your number and your name.",
+    "vi": "Một biểu mẫu hỏi số điện thoại của bạn. Viết hai câu ghi số điện thoại và tên của bạn.",
+    "models": [
+     "My name is Anna. My phone number is 0912 345 678.",
+     "I am Tom. You can phone me at 0987 654 321."
+    ]
+   },
+   "errors": [
+    {
+     "type": "pronoun",
+     "wrong": "My name is Anna. Her phone number is 0912 345 678.",
+     "right": "My name is Anna. My phone number is 0912 345 678.",
+     "vi": "Số của chính mình phải dùng \"my\", người Việt hay nhầm sang \"her\" khi viết về bản thân."
+    },
+    {
+     "type": "article",
+     "wrong": "I write phone number on form.",
+     "right": "I write my phone number on the form.",
+     "vi": "Biểu mẫu cụ thể cần mạo từ \"the\" và số điện thoại cần từ sở hữu, điều tiếng Việt hay lược bỏ."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is 0912 345 678.",
+     "right": "My number is 0912 345 678.",
+     "vi": "Câu ghi số điện thoại cần chủ ngữ \"my number\", tiếng Việt nói ngắn gọn nên hay bỏ mất."
+    }
+   ]
+  },
+  {
+   "id": "A1-074",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "writing about your job simply",
+   "speak": {
+    "en": "I work in a shop.",
+    "vi": "Tôi làm việc trong một cửa hàng."
+   },
+   "write": {
+    "prompt": "Write two sentences about your job and the place where you work.",
+    "vi": "Viết hai câu về công việc của bạn và nơi bạn làm việc.",
+    "models": [
+     "I am a teacher. I work in a small school.",
+     "My job is in a shop. I help customers every day."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I am teacher.",
+     "right": "I am a teacher.",
+     "vi": "Nghề nghiệp số ít cần mạo từ \"a\" như \"a teacher\", mà tiếng Việt không có mạo từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I work on a shop.",
+     "right": "I work in a shop.",
+     "vi": "Làm việc bên trong cửa hàng dùng \"in\", người Việt hay dịch \"ở cửa hàng\" thành \"on\"."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "She work in a shop.",
+     "right": "She works in a shop.",
+     "vi": "Chủ ngữ \"she\" cần động từ thêm \"s\" như \"works\", điều tiếng Việt không chia động từ."
+    }
+   ]
+  },
+  {
+   "id": "A1-075",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "writing two sentences about family",
+   "speak": {
+    "en": "I have one brother.",
+    "vi": "Tôi có một người anh trai."
+   },
+   "write": {
+    "prompt": "Write two sentences about your family and one person in it.",
+    "vi": "Viết hai câu về gia đình bạn và một người trong gia đình.",
+    "models": [
+     "I have a small family. My brother is ten years old.",
+     "There are four people in my family. My mother is a teacher."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "There are four person in my family.",
+     "right": "There are four people in my family.",
+     "vi": "Dạng số nhiều của \"person\" là \"people\" bất quy tắc, người Việt hay giữ nguyên \"person\" sau số đếm."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My brother are ten years old.",
+     "right": "My brother is ten years old.",
+     "vi": "Chủ ngữ số ít \"my brother\" đi với \"is\", người Việt hay dùng \"are\" khi thấy số tuổi lớn."
+    },
+    {
+     "type": "article",
+     "wrong": "My mother is teacher.",
+     "right": "My mother is a teacher.",
+     "vi": "Nghề nghiệp của một người cần mạo từ \"a\" mà tiếng Việt không có nên hay bị bỏ sót."
+    }
+   ]
+  },
+  {
+   "id": "A1-076",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "writing about your favourite food",
+   "speak": {
+    "en": "My favourite food is chicken rice.",
+    "vi": "Món ăn yêu thích của tôi là cơm gà."
+   },
+   "write": {
+    "prompt": "Write two sentences about your favourite food and when you eat it.",
+    "vi": "Viết hai câu về món ăn yêu thích của bạn và khi nào bạn ăn món đó.",
+    "models": [
+     "My favourite food is chicken rice. I eat it for lunch on Sundays.",
+     "I really like tomato soup. It is hot and good for dinner."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "I very like chicken rice.",
+     "right": "I really like chicken rice.",
+     "vi": "Người Việt dịch \"rất thích\" thành \"very like\" nhưng tiếng Anh dùng trạng từ \"really\" trước động từ \"like\"."
+    },
+    {
+     "type": "plural",
+     "wrong": "I eat two bowl of chicken rice.",
+     "right": "I eat two bowls of chicken rice.",
+     "vi": "Sau \"two\" danh từ \"bowl\" phải thêm \"s\", điều tiếng Việt không đánh dấu số nhiều."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I eat it in Sundays.",
+     "right": "I eat it on Sundays.",
+     "vi": "Trước ngày trong tuần dùng \"on\", người Việt hay dịch \"vào Chủ nhật\" thành \"in\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-077",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "writing about your morning routine",
+   "speak": {
+    "en": "I get up at six.",
+    "vi": "Tôi thức dậy lúc sáu giờ."
+   },
+   "write": {
+    "prompt": "Write two sentences about your morning and the time you get up.",
+    "vi": "Viết hai câu về buổi sáng của bạn và giờ bạn thức dậy.",
+    "models": [
+     "I get up at six every morning. Then I eat breakfast at home.",
+     "My morning starts at half past six. I wash my face and eat toast."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I get up in six o'clock.",
+     "right": "I get up at six o'clock.",
+     "vi": "Giờ thức dậy cụ thể đi với \"at\", người Việt hay dịch \"vào lúc sáu giờ\" thành \"in\"."
+    },
+    {
+     "type": "tense",
+     "wrong": "Yesterday I get up at six.",
+     "right": "Yesterday I got up at six.",
+     "vi": "Việc hôm qua cần dạng quá khứ \"got up\", tiếng Việt không chia thì nên người học hay quên."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Get up at six every morning.",
+     "right": "I get up at six every morning.",
+     "vi": "Câu kể thói quen cần chủ ngữ \"I\", trong khi tiếng Việt hay lược bỏ chủ ngữ."
+    }
+   ]
+  },
+  {
+   "id": "A1-078",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "writing about weekend hobbies",
+   "speak": {
+    "en": "I play football on Sundays.",
+    "vi": "Tôi chơi bóng đá vào các ngày Chủ nhật."
+   },
+   "write": {
+    "prompt": "Write two sentences about your hobby and when you do it at the weekend.",
+    "vi": "Viết hai câu về sở thích của bạn và khi nào bạn làm việc đó vào cuối tuần.",
+    "models": [
+     "I play football on Sunday mornings. I play with my friends near home.",
+     "My hobby is reading books. I read at home on Saturday evenings."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I play football in Sunday mornings.",
+     "right": "I play football on Sunday mornings.",
+     "vi": "Buổi sáng của ngày cụ thể đi với \"on\", người Việt hay dùng \"in\" như \"in the morning\"."
+    },
+    {
+     "type": "plural",
+     "wrong": "I read book on Saturday evenings.",
+     "right": "I read books on Saturday evenings.",
+     "vi": "Đọc sách nói chung dùng dạng số nhiều \"books\", tiếng Việt không chia số nhiều cho danh từ."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My hobby are reading books.",
+     "right": "My hobby is reading books.",
+     "vi": "Chủ ngữ số ít \"my hobby\" đi với \"is\", người Việt hay dùng \"are\" khi phía sau có danh từ số nhiều."
+    }
+   ]
+  },
+  {
+   "id": "A1-079",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "writing about languages you speak",
+   "speak": {
+    "en": "I speak Vietnamese and English.",
+    "vi": "Tôi nói tiếng Việt và tiếng Anh."
+   },
+   "write": {
+    "prompt": "Write two sentences about the languages you speak and your English class.",
+    "vi": "Viết hai câu về những ngôn ngữ bạn nói và lớp tiếng Anh của bạn.",
+    "models": [
+     "I speak Vietnamese every day. I am learning English in a class.",
+     "My first language is Vietnamese. I can speak a little English too."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I speak a Vietnamese every day.",
+     "right": "I speak Vietnamese every day.",
+     "vi": "Tên ngôn ngữ không dùng mạo từ \"a\", người Việt hay thêm vào vì nghĩ nó là danh từ đếm được."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "I can talk English a little.",
+     "right": "I can speak English a little.",
+     "vi": "Nói một ngôn ngữ dùng động từ \"speak\", người Việt hay dịch \"nói\" thành \"talk\" cho mọi trường hợp."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "She speak Vietnamese and English.",
+     "right": "She speaks Vietnamese and English.",
+     "vi": "Chủ ngữ \"she\" cần động từ thêm \"s\" như \"speaks\", điều tiếng Việt không có."
+    }
+   ]
+  },
+  {
+   "id": "A1-080",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "writing where you live now",
+   "speak": {
+    "en": "I live near the market.",
+    "vi": "Tôi sống gần chợ."
+   },
+   "write": {
+    "prompt": "Write two sentences about where you live and one place near your home.",
+    "vi": "Viết hai câu về nơi bạn sống và một địa điểm gần nhà bạn.",
+    "models": [
+     "I live near the market in a small town. There is a park near my home.",
+     "My home is next to a school. I walk to the market every morning."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I live near from the market.",
+     "right": "I live near the market.",
+     "vi": "\"Near\" đã là giới từ nên không thêm \"from\" như cách dịch \"gần\" kèm nguồn trong tiếng Việt."
+    },
+    {
+     "type": "article",
+     "wrong": "There is park near my home.",
+     "right": "There is a park near my home.",
+     "vi": "Danh từ đếm được số ít \"park\" cần mạo từ \"a\" mà tiếng Việt không có."
+    },
+    {
+     "type": "plural",
+     "wrong": "I live near two market.",
+     "right": "I live near two markets.",
+     "vi": "Sau \"two\" danh từ phải là \"markets\" ở dạng số nhiều, điều tiếng Việt không đánh dấu."
+    }
+   ]
+  },
+  {
+   "id": "A1-081",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "asking the way to the library",
+   "speak": {
+    "en": "Excuse me, where is the library?",
+    "vi": "Xin lỗi, thư viện ở đâu ạ?"
+   },
+   "write": {
+    "prompt": "You are on a street and you cannot find the library. Write two sentences asking a woman for help.",
+    "vi": "Bạn đang ở trên phố và không tìm thấy thư viện. Viết hai câu nhờ một người phụ nữ giúp.",
+    "models": [
+     "Excuse me, I am looking for the library. Is it near here?",
+     "Hello, can you help me, please? Where is the library?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "Where is library, please?",
+     "right": "Where is the library, please?",
+     "vi": "Tiếng Việt không có mạo từ nên người học hay bỏ \"the\" trước địa điểm cụ thể."
+    },
+    {
+     "type": "preposition",
+     "wrong": "The library is next the park.",
+     "right": "The library is next to the park.",
+     "vi": "Cụm \"next to\" cần có \"to\"; dịch từng chữ \"cạnh công viên\" nên hay thiếu."
+    },
+    {
+     "type": "word-order",
+     "wrong": "Is where the library?",
+     "right": "Where is the library?",
+     "vi": "Tiếng Việt hỏi \"ở đâu\" ở cuối câu nên hay đặt \"where\" sai vị trí."
+    }
+   ]
+  },
+  {
+   "id": "A1-082",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "taking the bus to school",
+   "speak": {
+    "en": "I take the bus to school.",
+    "vi": "Tôi đi xe buýt đến trường."
+   },
+   "write": {
+    "prompt": "Write two sentences about how you go to school every day and who you go with.",
+    "vi": "Viết hai câu về cách bạn đến trường mỗi ngày và bạn đi cùng ai.",
+    "models": [
+     "I take the bus to school every day. I go with my friend Anna.",
+     "Every morning I go to school by bus. Anna sits next to me."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I go to school by the bus.",
+     "right": "I go to school by bus.",
+     "vi": "Sau \"by\" chỉ phương tiện không dùng \"the\"; người Việt hay thêm mạo từ thừa."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "She take the bus every day.",
+     "right": "She takes the bus every day.",
+     "vi": "Chủ ngữ \"she\" cần động từ thêm \"s\"; tiếng Việt không chia động từ nên hay quên."
+    },
+    {
+     "type": "article",
+     "wrong": "I wait for bus at the stop.",
+     "right": "I wait for a bus at the stop.",
+     "vi": "Danh từ đếm được số ít cần \"a\"; tiếng Việt không có mạo từ nên hay bỏ."
+    }
+   ]
+  },
+  {
+   "id": "A1-083",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "riding a bicycle to the market",
+   "speak": {
+    "en": "She rides her bicycle to the market.",
+    "vi": "Cô ấy đạp xe đạp đến chợ."
+   },
+   "write": {
+    "prompt": "Your friend Emma goes to the market by bicycle. Write two sentences about her trip.",
+    "vi": "Bạn Emma của bạn đi chợ bằng xe đạp. Viết hai câu về chuyến đi của cô ấy.",
+    "models": [
+     "Emma rides her bicycle to the market. She buys fruit and vegetables there.",
+     "She goes to the market by bicycle every morning. The trip is short and easy."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "She drives a bicycle to the market.",
+     "right": "She rides a bicycle to the market.",
+     "vi": "Đi xe đạp dùng \"ride\", không dùng \"drive\" như lái ô tô."
+    },
+    {
+     "type": "plural",
+     "wrong": "She buys vegetable at the market.",
+     "right": "She buys vegetables at the market.",
+     "vi": "Mua nhiều rau nói chung cần số nhiều; tiếng Việt không thêm dấu số nhiều."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "Emma rides his bicycle every day.",
+     "right": "Emma rides her bicycle every day.",
+     "vi": "Emma là nữ nên dùng \"her\"; người Việt hay nhầm \"his\" và \"her\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-084",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "waiting for a train at the station",
+   "speak": {
+    "en": "The train is late today.",
+    "vi": "Hôm nay tàu bị trễ."
+   },
+   "write": {
+    "prompt": "You are at the station and your train is late. Write two sentences to your friend Tom.",
+    "vi": "Bạn đang ở ga và tàu của bạn bị trễ. Viết hai câu nhắn cho bạn Tom.",
+    "models": [
+     "Hi Tom, I am at the station now. My train is late, so I will wait here.",
+     "Hello Tom, the train is late today. I am waiting at the station."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I am waiting the train.",
+     "right": "I am waiting for the train.",
+     "vi": "Động từ \"wait\" cần \"for\" trước tân ngữ; tiếng Việt nói \"đợi tàu\" nên hay bỏ."
+    },
+    {
+     "type": "article",
+     "wrong": "I am at station now.",
+     "right": "I am at the station now.",
+     "vi": "Địa điểm cụ thể đã biết cần \"the\"; người Việt hay bỏ mạo từ."
+    },
+    {
+     "type": "tense",
+     "wrong": "The train is late yesterday.",
+     "right": "The train was late yesterday.",
+     "vi": "Có \"yesterday\" phải dùng quá khứ \"was\"; tiếng Việt không đổi động từ theo thì."
+    }
+   ]
+  },
+  {
+   "id": "A1-085",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "finding a post office near here",
+   "speak": {
+    "en": "Is there a post office near here?",
+    "vi": "Gần đây có bưu điện không?"
+   },
+   "write": {
+    "prompt": "You need to send a letter but you do not know the town. Write two sentences asking for a post office.",
+    "vi": "Bạn cần gửi thư nhưng không biết thị trấn này. Viết hai câu hỏi tìm bưu điện.",
+    "models": [
+     "Excuse me, is there a post office near here? I need to send this letter.",
+     "Hello, where can I find a post office? I want to send a letter today."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "There is a post office near here?",
+     "right": "Is there a post office near here?",
+     "vi": "Câu hỏi cần đảo \"is\" lên trước \"there\"; tiếng Việt giữ nguyên trật tự nên hay sai."
+    },
+    {
+     "type": "article",
+     "wrong": "I need to send letter today.",
+     "right": "I need to send a letter today.",
+     "vi": "Danh từ số ít \"letter\" cần \"a\"; tiếng Việt không có mạo từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "The post office is in the left.",
+     "right": "The post office is on the left.",
+     "vi": "\"Bên trái\" nói là \"on the left\"; người Việt hay dịch thành \"in\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-086",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "sunny weather for a walk",
+   "speak": {
+    "en": "It is sunny and warm today.",
+    "vi": "Hôm nay trời nắng và ấm."
+   },
+   "write": {
+    "prompt": "It is a sunny day and you want to go for a walk. Write two sentences inviting Anna.",
+    "vi": "Hôm nay trời nắng và bạn muốn đi dạo. Viết hai câu mời Anna.",
+    "models": [
+     "Hi Anna, it is sunny and warm today. Do you want to go for a walk?",
+     "The weather is lovely this morning. Let us walk in the park together."
+    ]
+   },
+   "errors": [
+    {
+     "type": "missing-subject",
+     "wrong": "Is sunny today.",
+     "right": "It is sunny today.",
+     "vi": "Nói thời tiết cần chủ ngữ \"it\"; tiếng Việt nói \"trời nắng\" gọn nên hay bỏ."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "Today is sun and warm.",
+     "right": "It is sunny and warm today.",
+     "vi": "\"Sunny\" là tính từ chỉ trời nắng; \"sun\" là danh từ mặt trời."
+    },
+    {
+     "type": "collocation",
+     "wrong": "We go to a walk in the park.",
+     "right": "We go for a walk in the park.",
+     "vi": "Cụm đúng là \"go for a walk\"; người Việt hay dịch \"đi\" thành \"go to\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-087",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "rainy afternoon at home",
+   "speak": {
+    "en": "It is raining this afternoon.",
+    "vi": "Chiều nay trời đang mưa."
+   },
+   "write": {
+    "prompt": "It is raining and you cannot go out. Write two sentences about what you do at home.",
+    "vi": "Trời đang mưa và bạn không thể ra ngoài. Viết hai câu về việc bạn làm ở nhà.",
+    "models": [
+     "It is raining this afternoon, so I stay at home. I read a book and drink tea.",
+     "I cannot go out because of the rain. I watch a film with my sister."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "It rain now.",
+     "right": "It is raining now.",
+     "vi": "Việc đang xảy ra dùng \"is raining\"; tiếng Việt chỉ thêm \"đang\" nên hay quên."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I stay in home today.",
+     "right": "I stay at home today.",
+     "vi": "Cụm cố định là \"at home\"; người Việt hay dùng \"in\" theo nghĩa \"ở trong\"."
+    },
+    {
+     "type": "article",
+     "wrong": "I read book at home.",
+     "right": "I read a book at home.",
+     "vi": "Danh từ số ít cần \"a\"; tiếng Việt không có mạo từ nên hay bỏ."
+    }
+   ]
+  },
+  {
+   "id": "A1-088",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "cold morning in winter",
+   "speak": {
+    "en": "It is very cold this morning.",
+    "vi": "Sáng nay trời rất lạnh."
+   },
+   "write": {
+    "prompt": "It is a cold winter morning. Write two sentences about your clothes and your drink.",
+    "vi": "Đó là một buổi sáng mùa đông lạnh. Viết hai câu về quần áo và đồ uống của bạn.",
+    "models": [
+     "It is very cold this morning. I wear a warm coat and drink hot tea.",
+     "This morning is cold and windy. I put on a hat and make hot coffee."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "I am very cold weather today.",
+     "right": "It is very cold today.",
+     "vi": "Thời tiết dùng chủ ngữ \"it\"; \"I am cold\" chỉ cảm giác của người."
+    },
+    {
+     "type": "article",
+     "wrong": "I wear warm coat today.",
+     "right": "I wear a warm coat today.",
+     "vi": "Danh từ số ít \"coat\" cần \"a\"; người Việt hay bỏ mạo từ."
+    },
+    {
+     "type": "plural",
+     "wrong": "I wear glove on my hands.",
+     "right": "I wear gloves on my hands.",
+     "vi": "Găng tay đi theo đôi nên dùng số nhiều \"gloves\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-089",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "wearing a blue jacket today",
+   "speak": {
+    "en": "I am wearing a blue jacket.",
+    "vi": "Tôi đang mặc một chiếc áo khoác màu xanh dương."
+   },
+   "write": {
+    "prompt": "Write two sentences describing what you are wearing today and its colour.",
+    "vi": "Viết hai câu mô tả hôm nay bạn đang mặc gì và màu của nó.",
+    "models": [
+     "I am wearing a blue jacket today. I also have black trousers and white shoes.",
+     "Today I have a green shirt and a blue jacket. My shoes are brown."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "I am wearing a jacket blue.",
+     "right": "I am wearing a blue jacket.",
+     "vi": "Tính từ màu đứng trước danh từ; tiếng Việt nói \"áo xanh\" nên hay đảo ngược."
+    },
+    {
+     "type": "tense",
+     "wrong": "I wear a blue jacket now.",
+     "right": "I am wearing a blue jacket now.",
+     "vi": "Đang mặc lúc này dùng \"am wearing\"; tiếng Việt không chia thì tiếp diễn."
+    },
+    {
+     "type": "plural",
+     "wrong": "My shoe are white.",
+     "right": "My shoes are white.",
+     "vi": "Đôi giày dùng số nhiều \"shoes are\"; tiếng Việt không thêm \"s\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-090",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "choosing a red shirt",
+   "speak": {
+    "en": "I like the red shirt best.",
+    "vi": "Tôi thích chiếc áo sơ mi màu đỏ nhất."
+   },
+   "write": {
+    "prompt": "You are in a clothes shop with two shirts. Write two sentences choosing one and saying why.",
+    "vi": "Bạn đang ở cửa hàng quần áo với hai chiếc áo. Viết hai câu chọn một chiếc và nói lý do.",
+    "models": [
+     "I like the red shirt best. It is bright and it fits me well.",
+     "The blue shirt is nice, but I want the red one. Red is my favourite colour."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "I want the shirt red, please.",
+     "right": "I want the red shirt, please.",
+     "vi": "Màu sắc đứng trước danh từ; tiếng Việt đặt màu sau danh từ nên hay nhầm."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "The red shirt fit me well.",
+     "right": "The red shirt fits me well.",
+     "vi": "Chủ ngữ số ít cần động từ thêm \"s\"; tiếng Việt không chia động từ."
+    },
+    {
+     "type": "tense",
+     "wrong": "I like the red shirt and I buy it tomorrow.",
+     "right": "I like the red shirt and I will buy it tomorrow.",
+     "vi": "Việc ngày mai cần \"will\"; tiếng Việt không đổi động từ nên hay thiếu."
+    }
+   ]
+  },
+  {
+   "id": "A1-091",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "new shoes in black and white",
+   "speak": {
+    "en": "My new shoes are black.",
+    "vi": "Giày mới của tôi màu đen."
+   },
+   "write": {
+    "prompt": "Write two sentences about your new shoes and when you wear them.",
+    "vi": "Viết hai câu về đôi giày mới của bạn và khi nào bạn mang chúng.",
+    "models": [
+     "My new shoes are black and white. I wear them to school every day.",
+     "I have new brown shoes. They are comfortable for long walks."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "My new shoe is black.",
+     "right": "My new shoes are black.",
+     "vi": "Giày là một đôi nên dùng \"shoes are\"; người Việt hay để số ít."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I wear them in school.",
+     "right": "I wear them at school.",
+     "vi": "Ở trường nói \"at school\"; người Việt hay dịch \"ở\" thành \"in\"."
+    },
+    {
+     "type": "article",
+     "wrong": "They are comfortable shoes for walk.",
+     "right": "They are comfortable shoes for a walk.",
+     "vi": "Danh từ số ít \"walk\" cần \"a\" trong cụm này."
+    }
+   ]
+  },
+  {
+   "id": "A1-092",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "playing football on sunday",
+   "speak": {
+    "en": "We play football on Sunday.",
+    "vi": "Chúng tôi chơi bóng đá vào Chủ nhật."
+   },
+   "write": {
+    "prompt": "Write two sentences about playing football with your friends on Sunday.",
+    "vi": "Viết hai câu về việc chơi bóng đá với bạn bè vào Chủ nhật.",
+    "models": [
+     "We play football in the park on Sunday. I play with Tom and Carlos.",
+     "Every Sunday I play football with my friends. It is fun and good exercise."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "We play football in Sunday.",
+     "right": "We play football on Sunday.",
+     "vi": "Thứ trong tuần dùng giới từ \"on\"; tiếng Việt nói \"vào\" nên hay dùng \"in\"."
+    },
+    {
+     "type": "collocation",
+     "wrong": "We make football on Sunday.",
+     "right": "We play football on Sunday.",
+     "vi": "Chơi môn thể thao dùng \"play\"; dịch \"chơi\" thành \"make\" là sai."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Tom play football very well.",
+     "right": "Tom plays football very well.",
+     "vi": "Chủ ngữ số ít cần thêm \"s\" vào động từ; tiếng Việt không chia."
+    }
+   ]
+  },
+  {
+   "id": "A1-093",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "swimming at the weekend",
+   "speak": {
+    "en": "I go swimming every Saturday.",
+    "vi": "Tôi đi bơi mỗi thứ Bảy."
+   },
+   "write": {
+    "prompt": "Write two sentences about swimming at the weekend and who goes with you.",
+    "vi": "Viết hai câu về việc bơi vào cuối tuần và ai đi cùng bạn.",
+    "models": [
+     "I go swimming every Saturday morning. My sister Emma comes with me.",
+     "At the weekend I swim at the pool near my house. I go with Anna."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "I play swimming every Saturday.",
+     "right": "I go swimming every Saturday.",
+     "vi": "Bơi dùng \"go swimming\"; không phải môn bóng nên không dùng \"play\"."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I swim in Saturday morning.",
+     "right": "I swim on Saturday morning.",
+     "vi": "Buổi của một ngày cụ thể dùng \"on\"; người Việt hay dùng \"in\"."
+    },
+    {
+     "type": "tense",
+     "wrong": "Yesterday I go swimming with Emma.",
+     "right": "Yesterday I went swimming with Emma.",
+     "vi": "Có \"yesterday\" phải dùng quá khứ \"went\"; tiếng Việt không đổi động từ."
+    }
+   ]
+  },
+  {
+   "id": "A1-094",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "listening to music after school",
+   "speak": {
+    "en": "I love listening to music.",
+    "vi": "Tôi thích nghe nhạc."
+   },
+   "write": {
+    "prompt": "Write two sentences about the music you listen to after school.",
+    "vi": "Viết hai câu về nhạc bạn nghe sau giờ học.",
+    "models": [
+     "I love listening to music after school. My favourite songs are slow and quiet.",
+     "After school I listen to pop songs at home. Music helps me relax."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I listen music every evening.",
+     "right": "I listen to music every evening.",
+     "vi": "Động từ \"listen\" cần \"to\"; tiếng Việt nói \"nghe nhạc\" nên hay bỏ."
+    },
+    {
+     "type": "plural",
+     "wrong": "My favourite song are slow.",
+     "right": "My favourite songs are slow.",
+     "vi": "Động từ \"are\" cần chủ ngữ số nhiều \"songs\"; tiếng Việt không thêm \"s\"."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "Music helps me relaxing.",
+     "right": "Music helps me relax.",
+     "vi": "Sau \"help\" dùng động từ nguyên mẫu \"relax\"; người Việt hay thêm \"ing\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-095",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "reading books in the evening",
+   "speak": {
+    "en": "She reads books in the evening.",
+    "vi": "Cô ấy đọc sách vào buổi tối."
+   },
+   "write": {
+    "prompt": "Emma reads in the evening. Write two sentences about her books and her room.",
+    "vi": "Emma đọc sách vào buổi tối. Viết hai câu về sách và phòng của cô ấy.",
+    "models": [
+     "Emma reads story books in the evening. She sits in her quiet room.",
+     "In the evening she reads a short book. Her room is warm and bright."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "She read books every evening.",
+     "right": "She reads books every evening.",
+     "vi": "Chủ ngữ \"she\" cần động từ thêm \"s\"; tiếng Việt không chia động từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "She reads at the evening.",
+     "right": "She reads in the evening.",
+     "vi": "Buổi tối dùng \"in the evening\"; người Việt hay nhầm với \"at night\"."
+    },
+    {
+     "type": "article",
+     "wrong": "She sits in quiet room.",
+     "right": "She sits in a quiet room.",
+     "vi": "Danh từ số ít cần \"a\"; tiếng Việt không có mạo từ nên hay bỏ."
+    }
+   ]
+  },
+  {
+   "id": "A1-096",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "drawing pictures in free time",
+   "speak": {
+    "en": "I draw pictures in my free time.",
+    "vi": "Tôi vẽ tranh vào thời gian rảnh."
+   },
+   "write": {
+    "prompt": "Write two sentences about drawing pictures and what you like to draw.",
+    "vi": "Viết hai câu về việc vẽ tranh và bạn thích vẽ gì.",
+    "models": [
+     "I draw pictures in my free time. I like drawing trees, houses and cats.",
+     "Drawing is my favourite hobby. I often draw flowers in my notebook."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I draw picture of cats.",
+     "right": "I draw pictures of cats.",
+     "vi": "Vẽ nhiều tranh nói chung dùng số nhiều; tiếng Việt không thêm \"s\"."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "My hobby is draw pictures.",
+     "right": "My hobby is drawing pictures.",
+     "vi": "Sau \"is\" dùng danh động từ \"drawing\"; người Việt hay để nguyên mẫu."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I draw at my free time.",
+     "right": "I draw in my free time.",
+     "vi": "Cụm cố định là \"in my free time\"; người Việt hay nhầm \"at\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-097",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "weekend picnic in the park",
+   "speak": {
+    "en": "Let us have a picnic today.",
+    "vi": "Hôm nay chúng ta đi dã ngoại nhé."
+   },
+   "write": {
+    "prompt": "It is Saturday and the weather is fine. Write two sentences inviting James to a picnic.",
+    "vi": "Hôm nay là thứ Bảy và thời tiết đẹp. Viết hai câu mời James đi dã ngoại.",
+    "models": [
+     "Hi James, the weather is fine today. Let us have a picnic in the park.",
+     "It is Saturday and sunny. Do you want a picnic with bread and fruit?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "Let us make a picnic today.",
+     "right": "Let us have a picnic today.",
+     "vi": "Đi dã ngoại nói \"have a picnic\"; dịch từng chữ hay dùng \"make\"."
+    },
+    {
+     "type": "article",
+     "wrong": "We eat bread in park.",
+     "right": "We eat bread in the park.",
+     "vi": "Công viên cụ thể cần \"the\"; người Việt hay bỏ mạo từ."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "The weather are fine today.",
+     "right": "The weather is fine today.",
+     "vi": "\"Weather\" là danh từ không đếm được dùng \"is\"; tiếng Việt không chia động từ."
+    }
+   ]
+  },
+  {
+   "id": "A1-098",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "visiting grandparents on saturday",
+   "speak": {
+    "en": "I visit my grandparents on Saturday.",
+    "vi": "Tôi thăm ông bà vào thứ Bảy."
+   },
+   "write": {
+    "prompt": "Write two sentences about visiting your grandparents at the weekend.",
+    "vi": "Viết hai câu về việc thăm ông bà vào cuối tuần.",
+    "models": [
+     "I visit my grandparents every Saturday. We eat lunch and talk in their garden.",
+     "On Saturday I go to my grandparents' house. Grandma makes soup for us."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I visit my grandparent on Saturday.",
+     "right": "I visit my grandparents on Saturday.",
+     "vi": "Ông và bà là hai người nên dùng số nhiều \"grandparents\"."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I go to their house in Saturday.",
+     "right": "I go to their house on Saturday.",
+     "vi": "Ngày cụ thể dùng giới từ \"on\"; người Việt hay dùng \"in\"."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "Grandma makes soup for we.",
+     "right": "Grandma makes soup for us.",
+     "vi": "Sau giới từ dùng tân ngữ \"us\"; tiếng Việt không đổi đại từ nên hay nhầm."
+    }
+   ]
+  },
+  {
+   "id": "A1-099",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "playing badminton with a friend",
+   "speak": {
+    "en": "Do you play badminton well?",
+    "vi": "Bạn chơi cầu lông giỏi không?"
+   },
+   "write": {
+    "prompt": "Write two sentences inviting Carlos to play badminton this weekend.",
+    "vi": "Viết hai câu mời Carlos chơi cầu lông cuối tuần này.",
+    "models": [
+     "Hi Carlos, do you want to play badminton this weekend? We can play on Sunday morning.",
+     "Hello Carlos, I play badminton every Sunday. Please come and play with me."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "Do you make badminton well?",
+     "right": "Do you play badminton well?",
+     "vi": "Chơi cầu lông dùng \"play\"; dịch \"chơi\" thành \"make\" là sai."
+    },
+    {
+     "type": "word-order",
+     "wrong": "You play badminton well?",
+     "right": "Do you play badminton well?",
+     "vi": "Câu hỏi cần trợ động từ \"do\" ở đầu; tiếng Việt chỉ lên giọng nên hay thiếu."
+    },
+    {
+     "type": "preposition",
+     "wrong": "We play at Sunday morning.",
+     "right": "We play on Sunday morning.",
+     "vi": "Buổi sáng của ngày cụ thể dùng \"on\"; người Việt hay dùng \"at\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-100",
+   "level": "A1",
+   "theme": "daily",
+   "topic": "taking a taxi to the airport",
+   "speak": {
+    "en": "We need a taxi now.",
+    "vi": "Chúng ta cần một chiếc taxi ngay bây giờ."
+   },
+   "write": {
+    "prompt": "You and Anna must go to the airport. Write two sentences asking for a taxi.",
+    "vi": "Bạn và Anna phải đến sân bay. Viết hai câu gọi taxi.",
+    "models": [
+     "Excuse me, we need a taxi to the airport. Can you come in ten minutes?",
+     "Hello, please send a taxi to my house. Anna and I are going to the airport."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "We need taxi now.",
+     "right": "We need a taxi now.",
+     "vi": "Danh từ số ít cần \"a\"; tiếng Việt không có mạo từ nên hay bỏ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "We go at the airport by taxi.",
+     "right": "We go to the airport by taxi.",
+     "vi": "Đi đến nơi nào dùng \"to\"; người Việt hay nhầm \"at\" chỉ vị trí."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Need a taxi to the airport.",
+     "right": "We need a taxi to the airport.",
+     "vi": "Câu tiếng Anh cần chủ ngữ; tiếng Việt hay bỏ chủ ngữ khi đã rõ."
+    }
+   ]
+  },
+  {
+   "id": "A1-101",
+   "level": "A1",
+   "theme": "work",
+   "topic": "starting work at nine o'clock",
+   "speak": {
+    "en": "I start work at nine.",
+    "vi": "Tôi bắt đầu làm việc lúc chín giờ."
+   },
+   "write": {
+    "prompt": "Write two sentences about what time you start work and how you travel there.",
+    "vi": "Viết hai câu về giờ bạn bắt đầu làm việc và cách bạn đến đó.",
+    "models": [
+     "I start work at nine every morning. I go to the office by bus.",
+     "My work starts at half past eight. I walk there from my house."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I start work in eight o'clock.",
+     "right": "I start work at nine o'clock.",
+     "vi": "Giờ cụ thể dùng giới từ \"at\"; tiếng Việt nói \"lúc\" nên hay dùng \"in\"."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My work start at eight.",
+     "right": "My work starts at eight.",
+     "vi": "Chủ ngữ số ít cần động từ thêm \"s\"; tiếng Việt không chia động từ."
+    },
+    {
+     "type": "article",
+     "wrong": "I go to office by bus.",
+     "right": "I go to the office by bus.",
+     "vi": "Văn phòng cụ thể cần \"the\"; người Việt hay bỏ mạo từ."
+    }
+   ]
+  },
+  {
+   "id": "A1-102",
+   "level": "A1",
+   "theme": "work",
+   "topic": "lunch break at twelve thirty",
+   "speak": {
+    "en": "My lunch break is at twelve thirty.",
+    "vi": "Giờ nghỉ trưa của tôi là mười hai giờ rưỡi."
+   },
+   "write": {
+    "prompt": "Write two sentences about your lunch break and where you eat.",
+    "vi": "Viết hai câu về giờ nghỉ trưa của bạn và bạn ăn ở đâu.",
+    "models": [
+     "My lunch break is at twelve thirty. I eat rice and soup near the office.",
+     "I stop work for lunch at one o'clock. I eat with Anna in a small cafe."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "My break lunch is at twelve.",
+     "right": "My lunch break is at twelve.",
+     "vi": "Cụm đúng là \"lunch break\"; dịch \"giờ nghỉ trưa\" từng chữ hay đảo hai từ."
+    },
+    {
+     "type": "plural",
+     "wrong": "I eat noodle for lunch.",
+     "right": "I eat noodles for lunch.",
+     "vi": "Mì nói chung dùng số nhiều \"noodles\"; tiếng Việt không thêm \"s\"."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I eat lunch in twelve thirty.",
+     "right": "I eat lunch at twelve thirty.",
+     "vi": "Giờ cụ thể dùng \"at\"; người Việt hay dùng \"in\" theo nghĩa \"vào\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-103",
+   "level": "A1",
+   "theme": "work",
+   "topic": "working on saturday morning",
+   "speak": {
+    "en": "I work on Saturday morning.",
+    "vi": "Tôi làm việc vào sáng thứ Bảy."
+   },
+   "write": {
+    "prompt": "Write two sentences about working on Saturday morning and finishing at lunch time.",
+    "vi": "Viết hai câu về việc làm sáng thứ Bảy và kết thúc vào giờ trưa.",
+    "models": [
+     "I work on Saturday morning every week. I finish at twelve and go home.",
+     "On Saturday I work from eight to twelve. Then I rest in the afternoon."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I work in Saturday morning.",
+     "right": "I work on Saturday morning.",
+     "vi": "Buổi của ngày cụ thể dùng \"on\"; người Việt hay dùng \"in\"."
+    },
+    {
+     "type": "tense",
+     "wrong": "Yesterday I work all morning.",
+     "right": "Yesterday I worked all morning.",
+     "vi": "Việc hôm qua phải dùng quá khứ \"worked\"; tiếng Việt không đổi động từ."
+    },
+    {
+     "type": "other",
+     "wrong": "I finish at twelve and go to home.",
+     "right": "I finish at twelve and go home.",
+     "vi": "Cụm \"go home\" không có \"to\"; dịch \"về nhà\" hay thêm thừa."
+    }
+   ]
+  },
+  {
+   "id": "A1-104",
+   "level": "A1",
+   "theme": "work",
+   "topic": "meeting anna at ten tomorrow",
+   "speak": {
+    "en": "We meet Anna at ten tomorrow.",
+    "vi": "Ngày mai chúng ta gặp Anna lúc mười giờ."
+   },
+   "write": {
+    "prompt": "Write two sentences confirming a meeting with Anna at ten tomorrow.",
+    "vi": "Viết hai câu xác nhận cuộc gặp với Anna lúc mười giờ ngày mai.",
+    "models": [
+     "Hi Anna, we meet at ten tomorrow morning. Please bring your notebook with you.",
+     "Hello Anna, is ten o'clock tomorrow good for our meeting? I will wait in the office."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "We meet Anna in ten tomorrow.",
+     "right": "We meet Anna at ten tomorrow.",
+     "vi": "Giờ hẹn dùng giới từ \"at\"; tiếng Việt nói \"lúc\" nên hay nhầm."
+    },
+    {
+     "type": "word-order",
+     "wrong": "Please bring with you your notebook.",
+     "right": "Please bring your notebook with you.",
+     "vi": "Tân ngữ đứng ngay sau \"bring\"; dịch \"mang theo… của bạn\" hay đảo trật tự."
+    },
+    {
+     "type": "tense",
+     "wrong": "I wait for you tomorrow at ten.",
+     "right": "I will wait for you tomorrow at ten.",
+     "vi": "Kế hoạch ngày mai cần \"will\"; tiếng Việt không chia thì nên hay thiếu."
+    }
+   ]
+  },
+  {
+   "id": "A1-105",
+   "level": "A1",
+   "theme": "work",
+   "topic": "moving a meeting to the afternoon",
+   "speak": {
+    "en": "Can we meet in the afternoon?",
+    "vi": "Chúng ta gặp vào buổi chiều được không?"
+   },
+   "write": {
+    "prompt": "Your morning meeting is too early. Write two sentences asking James to meet in the afternoon instead.",
+    "vi": "Cuộc họp buổi sáng của bạn quá sớm. Viết hai câu nhờ James gặp vào buổi chiều thay vào đó.",
+    "models": [
+     "Hi James, the morning is difficult for me. Can we meet in the afternoon instead?",
+     "Hello James, can we move our meeting to three o'clock? I am busy in the morning."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "Can we meet at the afternoon?",
+     "right": "Can we meet in the afternoon?",
+     "vi": "Buổi chiều nói chung dùng \"in\"; người Việt hay nhầm với giờ cụ thể."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Can meet in the afternoon?",
+     "right": "Can we meet in the afternoon?",
+     "vi": "Câu hỏi cần chủ ngữ \"we\" sau \"can\"; tiếng Việt hay bỏ chủ ngữ khi đã rõ."
+    },
+    {
+     "type": "article",
+     "wrong": "I am busy in morning.",
+     "right": "I am busy in the morning.",
+     "vi": "Cụm cố định là \"in the morning\"; người Việt hay bỏ \"the\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-106",
+   "level": "A1",
+   "theme": "work",
+   "topic": "booking a room for a meeting",
+   "speak": {
+    "en": "I need a room for six people.",
+    "vi": "Tôi cần một phòng cho sáu người."
+   },
+   "write": {
+    "prompt": "Write two sentences booking a meeting room for tomorrow morning.",
+    "vi": "Viết hai câu đặt phòng họp cho sáng mai.",
+    "models": [
+     "Hello, I need a room for six people tomorrow. Can we use it from nine to eleven?",
+     "Please book a small meeting room for tomorrow morning. Six people are coming."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I need a room for six person.",
+     "right": "I need a room for six people.",
+     "vi": "Sau số đếm lớn hơn một dùng số nhiều \"people\"; tiếng Việt không đổi từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "The meeting is from nine until eleven o'clock in tomorrow.",
+     "right": "The meeting is from nine until eleven tomorrow.",
+     "vi": "Trước \"tomorrow\" không dùng giới từ; dịch \"vào ngày mai\" hay thêm thừa."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Six people is coming tomorrow.",
+     "right": "Six people are coming tomorrow.",
+     "vi": "Chủ ngữ số nhiều dùng \"are\"; người Việt hay dùng \"is\" cho mọi chủ ngữ."
+    }
+   ]
+  },
+  {
+   "id": "A1-107",
+   "level": "A1",
+   "theme": "work",
+   "topic": "answering the office phone politely",
+   "speak": {
+    "en": "Hello, how can I help you?",
+    "vi": "Xin chào, tôi có thể giúp gì cho bạn?"
+   },
+   "write": {
+    "prompt": "Write two sentences answering the office phone and asking the caller's name.",
+    "vi": "Viết hai câu trả lời điện thoại văn phòng và hỏi tên người gọi.",
+    "models": [
+     "Hello, good morning. How can I help you today?",
+     "Good afternoon, this is Emma speaking. May I ask your name, please?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "Hello, what can I help you?",
+     "right": "Hello, how can I help you?",
+     "vi": "Hỏi giúp gì dùng \"how\"; dịch từng chữ \"giúp cái gì\" thành \"what\" là sai."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is Emma speaking.",
+     "right": "This is Emma speaking.",
+     "vi": "Giới thiệu qua điện thoại cần chủ ngữ \"this\"; tiếng Việt hay nói gọn."
+    },
+    {
+     "type": "other",
+     "wrong": "May I ask name, please?",
+     "right": "May I ask your name, please?",
+     "vi": "Danh từ cần từ sở hữu \"your\" ở đây; tiếng Việt hay bỏ khi đã rõ."
+    }
+   ]
+  },
+  {
+   "id": "A1-108",
+   "level": "A1",
+   "theme": "work",
+   "topic": "asking who is calling now",
+   "speak": {
+    "en": "Who is calling, please?",
+    "vi": "Xin hỏi ai đang gọi ạ?"
+   },
+   "write": {
+    "prompt": "A man calls your office for Tom. Write two sentences asking his name and his reason.",
+    "vi": "Một người đàn ông gọi đến văn phòng của bạn tìm Tom. Viết hai câu hỏi tên và lý do của ông ấy.",
+    "models": [
+     "Hello, who is calling, please? Can I ask why you need Tom?",
+     "Good morning, may I have your name? What is this call about, please?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "Who is call, please?",
+     "right": "Who is calling, please?",
+     "vi": "Sau \"is\" động từ thêm \"ing\"; tiếng Việt không đổi dạng động từ nên hay thiếu."
+    },
+    {
+     "type": "preposition",
+     "wrong": "What is this call for about?",
+     "right": "What is this call about?",
+     "vi": "Chỉ cần một giới từ \"about\"; dịch hai ý cùng lúc hay thừa \"for\"."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "May I have you name?",
+     "right": "May I have your name?",
+     "vi": "Trước danh từ dùng \"your\"; tiếng Việt không đổi dạng đại từ nên hay nhầm."
+    }
+   ]
+  },
+  {
+   "id": "A1-109",
+   "level": "A1",
+   "theme": "work",
+   "topic": "leaving a message for james",
+   "speak": {
+    "en": "Please tell James to call me.",
+    "vi": "Xin nhắn James gọi lại cho tôi."
+   },
+   "write": {
+    "prompt": "James is not in the office. Write two sentences leaving a message for him.",
+    "vi": "James không có ở văn phòng. Viết hai câu để lại lời nhắn cho anh ấy.",
+    "models": [
+     "Hello, James is not here now. Please tell him to call me this afternoon.",
+     "Can you give James a message, please? I need to speak to him today."
+    ]
+   },
+   "errors": [
+    {
+     "type": "pronoun",
+     "wrong": "Please tell he to call me.",
+     "right": "Please tell him to call me.",
+     "vi": "Sau động từ dùng tân ngữ \"him\"; tiếng Việt không đổi đại từ nên hay sai."
+    },
+    {
+     "type": "collocation",
+     "wrong": "Can you make James a message?",
+     "right": "Can you give James a message?",
+     "vi": "Để lại lời nhắn nói \"give a message\"; dịch \"làm\" thành \"make\" là sai."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I need to speak him today.",
+     "right": "I need to speak to him today.",
+     "vi": "Động từ \"speak\" cần \"to\" trước người nghe; tiếng Việt nói thẳng nên hay bỏ."
+    }
+   ]
+  },
+  {
+   "id": "A1-110",
+   "level": "A1",
+   "theme": "work",
+   "topic": "calling a colleague back later",
+   "speak": {
+    "en": "I will call you back later.",
+    "vi": "Tôi sẽ gọi lại cho bạn sau."
+   },
+   "write": {
+    "prompt": "You are busy now. Write two sentences telling Carlos you will call him back after lunch.",
+    "vi": "Hiện bạn đang bận. Viết hai câu nói với Carlos rằng bạn sẽ gọi lại sau bữa trưa.",
+    "models": [
+     "Hi Carlos, I am busy now. I will call you back after lunch.",
+     "Hello Carlos, sorry, I cannot talk now. Please wait for my call at two."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "I call you back after lunch tomorrow.",
+     "right": "I will call you back after lunch tomorrow.",
+     "vi": "Hứa gọi lại cần \"will\"; tiếng Việt không chia thì nên hay thiếu."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I will call back you later.",
+     "right": "I will call you back later.",
+     "vi": "Tân ngữ đứng giữa \"call\" và \"back\"; trật tự này hay bị đảo."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I will call you in two o'clock.",
+     "right": "I will call you at two o'clock.",
+     "vi": "Giờ cụ thể dùng \"at\"; người Việt hay dùng \"in\" theo nghĩa \"vào\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-111",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "describing children playing in a park",
+   "speak": {
+    "en": "The children are playing outside.",
+    "vi": "Bọn trẻ đang chơi ở ngoài trời."
+   },
+   "write": {
+    "prompt": "Look at a picture of children in a park. Write two sentences describing the picture.",
+    "vi": "Nhìn bức tranh trẻ em trong công viên. Viết hai câu mô tả bức tranh.",
+    "models": [
+     "In the picture, three children are playing in a park. They are happy and the sun is shining.",
+     "I can see children with a ball under a tree. A small dog is running near them."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "Three child are playing outside.",
+     "right": "Three children are playing outside.",
+     "vi": "Số nhiều của \"child\" là \"children\" bất quy tắc; người Việt hay giữ nguyên."
+    },
+    {
+     "type": "tense",
+     "wrong": "The children play now in the picture.",
+     "right": "The children are playing in the picture.",
+     "vi": "Hành động trong tranh đang diễn ra dùng \"are playing\"."
+    },
+    {
+     "type": "article",
+     "wrong": "They play with ball under tree.",
+     "right": "They play with a ball under a tree.",
+     "vi": "Danh từ số ít cần \"a\"; tiếng Việt không có mạo từ nên hay bỏ."
+    }
+   ]
+  },
+  {
+   "id": "A1-112",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "describing a woman cooking dinner",
+   "speak": {
+    "en": "She is cooking in the kitchen.",
+    "vi": "Cô ấy đang nấu ăn trong bếp."
+   },
+   "write": {
+    "prompt": "Look at a picture of a woman in a kitchen. Write two sentences describing what she is doing.",
+    "vi": "Nhìn bức tranh một người phụ nữ trong bếp. Viết hai câu mô tả cô ấy đang làm gì.",
+    "models": [
+     "In the picture, a woman is cooking dinner. She is cutting vegetables on a table.",
+     "I can see Emma in a bright kitchen. She is making soup for her family."
+    ]
+   },
+   "errors": [
+    {
+     "type": "missing-subject",
+     "wrong": "Is cooking in the kitchen.",
+     "right": "She is cooking in the kitchen.",
+     "vi": "Câu tiếng Anh cần chủ ngữ; tiếng Việt hay bỏ khi đã rõ người."
+    },
+    {
+     "type": "plural",
+     "wrong": "She is cutting vegetable now.",
+     "right": "She is cutting vegetables now.",
+     "vi": "Cắt nhiều rau dùng số nhiều; tiếng Việt không thêm \"s\"."
+    },
+    {
+     "type": "preposition",
+     "wrong": "She is cooking at the kitchen.",
+     "right": "She is cooking in the kitchen.",
+     "vi": "Ở trong phòng dùng \"in\"; người Việt hay nhầm \"at\" chỉ điểm đến."
+    }
+   ]
+  },
+  {
+   "id": "A1-113",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "describing a man riding a bicycle",
+   "speak": {
+    "en": "He is riding a bicycle fast.",
+    "vi": "Anh ấy đang đạp xe đạp nhanh."
+   },
+   "write": {
+    "prompt": "Look at a picture of a man on a bicycle. Write two sentences describing the man and the street.",
+    "vi": "Nhìn bức tranh một người đàn ông trên xe đạp. Viết hai câu mô tả người đàn ông và con phố.",
+    "models": [
+     "In the picture, a man is riding a bicycle. He is wearing a blue shirt.",
+     "I can see Carlos on a red bicycle. The street is quiet and clean."
+    ]
+   },
+   "errors": [
+    {
+     "type": "pronoun",
+     "wrong": "She is riding his bicycle fast.",
+     "right": "He is riding his bicycle fast.",
+     "vi": "Người đàn ông dùng \"he\" và \"his\"; người Việt hay nhầm giới tính đại từ."
+    },
+    {
+     "type": "article",
+     "wrong": "He is riding bicycle on street.",
+     "right": "He is riding a bicycle on the street.",
+     "vi": "Danh từ số ít cần mạo từ; tiếng Việt không có nên hay bỏ cả hai."
+    },
+    {
+     "type": "word-order",
+     "wrong": "He is wearing a shirt blue.",
+     "right": "He is wearing a blue shirt.",
+     "vi": "Màu đứng trước danh từ; tiếng Việt nói \"áo xanh\" nên hay đảo ngược."
+    }
+   ]
+  },
+  {
+   "id": "A1-114",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "describing a family at the beach",
+   "speak": {
+    "en": "The family is at the beach.",
+    "vi": "Gia đình đang ở bãi biển."
+   },
+   "write": {
+    "prompt": "Look at a picture of a family at the beach. Write two sentences describing the picture.",
+    "vi": "Nhìn bức tranh một gia đình ở bãi biển. Viết hai câu mô tả bức tranh.",
+    "models": [
+     "In the picture, a family is sitting on the sand. The children are playing near the sea.",
+     "I can see parents and two children at the beach. It is sunny and warm."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "The family is in the beach.",
+     "right": "The family is at the beach.",
+     "vi": "Ở bãi biển nói \"at the beach\"; người Việt hay dịch \"ở\" thành \"in\"."
+    },
+    {
+     "type": "plural",
+     "wrong": "Two child are playing near the sea.",
+     "right": "Two children are playing near the sea.",
+     "vi": "Số nhiều của \"child\" là \"children\"; người Việt hay giữ dạng số ít."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "The children is playing on the sand.",
+     "right": "The children are playing on the sand.",
+     "vi": "Chủ ngữ số nhiều dùng \"are\"; tiếng Việt không chia động từ nên hay sai."
+    }
+   ]
+  },
+  {
+   "id": "A1-115",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "describing a busy classroom picture",
+   "speak": {
+    "en": "The students are studying English.",
+    "vi": "Các học sinh đang học tiếng Anh."
+   },
+   "write": {
+    "prompt": "Look at a picture of a classroom. Write two sentences describing the students and the teacher.",
+    "vi": "Nhìn bức tranh một lớp học. Viết hai câu mô tả học sinh và giáo viên.",
+    "models": [
+     "In the picture, students are sitting at small tables. The teacher is writing on the board.",
+     "I can see a busy classroom with many books. The students are listening to their teacher."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "Teacher is writing on board.",
+     "right": "The teacher is writing on the board.",
+     "vi": "Người và vật cụ thể cần \"the\"; tiếng Việt không có mạo từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "Students are sitting on small tables.",
+     "right": "Students are sitting at small tables.",
+     "vi": "Ngồi học tại bàn dùng \"at\"; \"on\" nghĩa là ngồi trên mặt bàn."
+    },
+    {
+     "type": "plural",
+     "wrong": "Many book are on the tables.",
+     "right": "Many books are on the tables.",
+     "vi": "Sau \"many\" danh từ phải số nhiều; tiếng Việt không thêm \"s\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-116",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "answering where you live now",
+   "speak": {
+    "en": "I live near the city centre.",
+    "vi": "Tôi sống gần trung tâm thành phố."
+   },
+   "write": {
+    "prompt": "Answer this exam question in two sentences: Where do you live?",
+    "vi": "Trả lời câu hỏi thi này trong hai câu: Bạn sống ở đâu?",
+    "models": [
+     "I live in a small house near the city centre. My street is quiet and friendly.",
+     "I live with my family in a flat. It is near a park and a market."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I live near of the city centre.",
+     "right": "I live near the city centre.",
+     "vi": "Sau \"near\" không thêm \"of\"; dịch \"gần của\" hay thừa giới từ."
+    },
+    {
+     "type": "article",
+     "wrong": "I live in small house.",
+     "right": "I live in a small house.",
+     "vi": "Danh từ số ít cần \"a\"; tiếng Việt không có mạo từ nên hay bỏ."
+    },
+    {
+     "type": "other",
+     "wrong": "I am live in a small house.",
+     "right": "I live in a small house.",
+     "vi": "Không dùng \"am\" trước động từ thường \"live\"; người Việt hay thêm \"là/ở\" thành \"am\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-117",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "answering about your favourite food",
+   "speak": {
+    "en": "My favourite food is beef noodles.",
+    "vi": "Món ăn yêu thích của tôi là phở bò."
+   },
+   "write": {
+    "prompt": "Answer this exam question in two sentences: What is your favourite food?",
+    "vi": "Trả lời câu hỏi thi này trong hai câu: Món ăn yêu thích của bạn là gì?",
+    "models": [
+     "My favourite food is beef noodles. I eat it with my family on Sundays.",
+     "I love noodle soup best. It is hot, fresh and not expensive."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "My food favourite is chicken rice.",
+     "right": "My favourite food is beef noodles.",
+     "vi": "Tính từ \"favourite\" đứng trước danh từ; tiếng Việt nói \"món yêu thích\" nên hay đảo."
+    },
+    {
+     "type": "plural",
+     "wrong": "I eat it on Sunday every weeks.",
+     "right": "I eat it on Sundays every week.",
+     "vi": "\"Every week\" không thêm \"s\"; thói quen Chủ nhật dùng \"on Sundays\"."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Noodle soup are my favourite.",
+     "right": "Noodle soup is my favourite.",
+     "vi": "Món ăn là danh từ số ít dùng \"is\"; người Việt hay nhầm số nhiều."
+    }
+   ]
+  },
+  {
+   "id": "A1-118",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "answering about your favourite subject",
+   "speak": {
+    "en": "I like English best at school.",
+    "vi": "Tôi thích môn tiếng Anh nhất ở trường."
+   },
+   "write": {
+    "prompt": "Answer this exam question in two sentences: What is your favourite subject?",
+    "vi": "Trả lời câu hỏi thi này trong hai câu: Môn học yêu thích của bạn là gì?",
+    "models": [
+     "My favourite subject is English. I like speaking with my teacher and friends.",
+     "I like maths best at school. The lessons are interesting and useful."
+    ]
+   },
+   "errors": [
+    {
+     "type": "other",
+     "wrong": "I like speaking English with my teacher very much good.",
+     "right": "I like speaking English with my teacher very much.",
+     "vi": "Không thêm \"good\" cuối câu; dịch \"rất tốt\" từng chữ gây thừa từ."
+    },
+    {
+     "type": "article",
+     "wrong": "I like maths best at the school.",
+     "right": "I like maths best at school.",
+     "vi": "Đi học nói \"at school\" không có \"the\"; người Việt hay thêm thừa."
+    },
+    {
+     "type": "plural",
+     "wrong": "The lesson are interesting.",
+     "right": "The lessons are interesting.",
+     "vi": "Động từ \"are\" cần chủ ngữ số nhiều \"lessons\"."
+    }
+   ]
+  },
+  {
+   "id": "A1-119",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "answering about your daily routine",
+   "speak": {
+    "en": "I get up at six every day.",
+    "vi": "Tôi dậy lúc sáu giờ mỗi ngày."
+   },
+   "write": {
+    "prompt": "Answer this exam question in two sentences: What do you do every morning?",
+    "vi": "Trả lời câu hỏi thi này trong hai câu: Mỗi buổi sáng bạn làm gì?",
+    "models": [
+     "I get up at six every morning. Then I eat breakfast and go to school.",
+     "Every morning I wake up early and wash my face. I have bread and milk for breakfast."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I get up in six o'clock.",
+     "right": "I get up at six o'clock.",
+     "vi": "Giờ cụ thể dùng \"at\"; tiếng Việt nói \"lúc\" nên hay dùng \"in\"."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "He get up at six every day.",
+     "right": "He gets up at six every day.",
+     "vi": "Chủ ngữ \"he\" cần động từ thêm \"s\"; tiếng Việt không chia."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I eat breakfast and go to the school by foot.",
+     "right": "I eat breakfast and walk to school.",
+     "vi": "Đi bộ nói \"walk\" hoặc \"on foot\"; \"by foot\" là dịch từng chữ."
+    }
+   ]
+  },
+  {
+   "id": "A1-120",
+   "level": "A1",
+   "theme": "exam",
+   "topic": "answering about your free time",
+   "speak": {
+    "en": "In my free time, I play sport.",
+    "vi": "Vào thời gian rảnh, tôi chơi thể thao."
+   },
+   "write": {
+    "prompt": "Answer this exam question in two sentences: What do you do in your free time?",
+    "vi": "Trả lời câu hỏi thi này trong hai câu: Bạn làm gì vào thời gian rảnh?",
+    "models": [
+     "In my free time, I play badminton with my friends. I also read short stories at home.",
+     "I like drawing and listening to music. At the weekend I visit my grandparents."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "At my free time, I play sport.",
+     "right": "In my free time, I play sport.",
+     "vi": "Cụm cố định là \"in my free time\"; người Việt hay nhầm \"at\"."
+    },
+    {
+     "type": "plural",
+     "wrong": "I read short story at home.",
+     "right": "I read short stories at home.",
+     "vi": "Đọc nhiều truyện dùng số nhiều \"stories\"; tiếng Việt không đổi từ."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "I visit to my grandparents at the weekend.",
+     "right": "I visit my grandparents at the weekend.",
+     "vi": "Động từ \"visit\" đi thẳng với tân ngữ, không thêm \"to\"."
+    }
+   ]
+  }
+ ]
+}
