@@ -70,6 +70,9 @@
   const QS = () => t('Câu hỏi kiểu đề thi, có giải thích ngay');
   const RK = [['tfng', 'True / False / Not Given'], ['completion', 'Sentence Completion'], ['mcq', 'Multiple Choice'], ['headings', 'Matching Headings'], ['ynng', 'Yes / No / Not Given'], ['info', 'Matching Information'], ['features', 'Matching Features'], ['multi', 'Multiple Answers']];
   const T1 = ['energy', 'leisure', 'spending', 'students', 'museums', 'commute'];
+  // Cờ "Hội thoại nghe-hiểu" trong luồng ngày: vb.flag.dlg '1'/'0' (ép trên máy này) > cấu hình từ xa dlg '1' (bật hết; '0'/trống = tắt = kill switch). Mặc định TẮT.
+  const dlgOn = () => { try { const f = localStorage.getItem('vb.flag.dlg'); if (f === '1' || f === '0') return f === '1'; const v = JSON.parse(localStorage.getItem('lk.cfg') || '{}').v || {}; return v.dlg === '1' || v.dlg === true; } catch (e) { return false; } };
+  const dlgId = (d, tier) => 'RP-' + (tier ? 'B1' : 'A2') + '-' + ('00' + ((d.n - 1) % 30 + 1)).slice(-3); // cùng quy tắc Dlg.idFor (dlg.js): xoay vòng 30 hội thoại/cấp
   const RP_DAY = ['cafe', 'shop', 'directions', 'hotel', 'doctor', 'neighbour'], CALL_DAY = ['coffee', 'weekend', 'apartment', 'doctor'];
   const RP_WORK = ['small-talk', 'manager', 'delay', 'client-call', 'complaint', 'presentation', 'leave', 'salary', 'dev-interview', 'marketing-interview'], CALL_WORK = ['first-day', 'standup'];
   const TF = [['cw', 'Complete the Words'], ['response', 'Listen and Choose a Response'], ['sentence', 'Build a Sentence'], ['daily', 'Read in Daily Life'], ['repeat', 'Listen and Repeat'], ['email', 'Write an Email'],
@@ -80,9 +83,11 @@
     comm(d, tier, X) {
       const i = Math.floor((d.n - 1) / 4);
       const rp = () => X('rp', '🎭', t('Hội thoại ngắn'), t('Dùng từ vừa học trong tình huống thật'), 3, '#/roleplay/' + at(RP_DAY, i * 2 + (d.n % 2 ? 0 : 1)), 'spoken');
-      return [[rp, () => X('pron', '🎙️', t('Luyện phát âm'), t('Nghe rồi nói lại'), 2, '#/pron', 'pron'),
+      const main = [rp, () => X('pron', '🎙️', t('Luyện phát âm'), t('Nghe rồi nói lại'), 2, '#/pron', 'pron'),
         () => X('call', '📞', t('Cuộc gọi luyện nói'), t('Trả lời theo kịch bản, có gợi ý'), 3, '#/call/' + at(CALL_DAY, i), 'spoken'),
-        () => (tier ? X('gram', '📐', t('Ngữ pháp nhanh'), t('{n} câu ngữ pháp ngắn', { n: 5 }), 2, '#/grammar/mix?n=5', 'grammar') : rp())][(d.n - 1) % 4]()];
+        () => (tier ? X('gram', '📐', t('Ngữ pháp nhanh'), t('{n} câu ngữ pháp ngắn', { n: 5 }), 2, '#/grammar/mix?n=5', 'grammar') : rp())][(d.n - 1) % 4]();
+      // 🎧 Hội thoại nghe-hiểu + nói (#/dlg, dlg.js): mỗi ngày 1 tình huống khi cờ bật (mặc định TẮT); ngày đã có "Hội thoại ngắn" thì không thêm để khỏi trùng
+      return dlgOn() && main.k !== 'rp' ? [main, X('dlg', '🎧', t('Hội thoại nghe-hiểu'), t('Nghe, chọn câu đáp rồi nói lại'), 4, '#/dlg/' + dlgId(d, tier), 'spoken')] : [main];
     },
     ielts(d, tier, X, v) {
       const i = Math.floor((d.n - 1) / 4);
