@@ -610,6 +610,7 @@
 "Nghe chép":"Dikte",
 "Nghe cả bài":"Putar semua",
 "Nghe hoặc đọc 1 bài":"Dengarkan atau baca 1 bagian",
+"Nghe hội thoại giọng người thật":"Dengarkan dialog dengan suara asli",
 "Nghe kỹ…":"Dengarkan baik-baik…",
 "Nghe liên tục":"Putar terus",
 "Nghe mẫu":"Dengar contoh",
@@ -620,6 +621,7 @@
 "Nghe từ, nghĩa và câu ví dụ liên tục – vừa đi bộ, lái xe hay làm việc nhà. Khóa màn hình vẫn nghe được, điều khiển từ màn hình khóa & tai nghe.":"Dengarkan kata, arti, dan contoh kalimat secara terus-menerus saat berjalan, mengemudi, atau beraktivitas. Tetap bersuara saat layar terkunci dengan kontrol headphone.",
 "Nghe và chọn từ đúng":"Dengarkan dan pilih kata yang benar",
 "Nghe và nhắc lại câu":"Mendengar dan mengulangi kalimat",
+"Nghe đề thi giọng người thật":"Dengarkan listening ujian dengan suara asli",
 "Nghe – gõ từ":"Dengar & ketik",
 "Nghe – Đọc – Viết – Nói, có quy đổi band":"Mendengarkan, Membaca, Menulis, Berbicara, dengan konversi band",
 "Nghĩa của từ":"Arti",
@@ -833,6 +835,8 @@
 "Trợ lý viết":"Asisten menulis",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"Hebat! Begitulah cara Lexkite membuat kata-kata melekat.",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"Besar! Anda menggunakan struktur pelajaran ini dengan benar.",
+"Tuần này bạn nhớ chắc {n} từ":"Minggu ini kamu mengingat kuat {n} kata",
+"Tuần này bạn đã nói {n} lượt":"Minggu ini kamu berbicara {n} kali",
 "Tuần này của bạn":"Mingguanmu",
 "Tuần này {pct}%":"Minggu ini {pct}%",
 "TÔ SÁNG:":"SOROT:",
@@ -1203,7 +1207,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Perkiraan otomatis berdasarkan kepadatan kata akademis, kolokasi, kata penghubung, variasi leksikal, dan pengulangan – hanya untuk referensi, bukan pengganti penguji.",
 "Ủng hộ":"Mendukung",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“Lagi” = Anda tidak dapat mengingatnya → kartu kembali ke langkah pembelajaran (1 menit) dan stabilitasnya menurun. “Sulit” = Anda mengingatnya dengan susah payah → intervalnya hanya bertambah sedikit. Jawab dengan jujur ​​– FSRS menggunakan ini untuk membuat jadwal terbaik untuk Anda.",
-"Tuần này bạn nhớ chắc {n} từ":"Minggu ini kamu mengingat kuat {n} kata",
-"Tuần này bạn đã nói {n} lượt":"Minggu ini kamu berbicara {n} kali",
 });
 })(typeof self !== 'undefined' ? self : this);

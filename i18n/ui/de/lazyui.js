@@ -610,6 +610,7 @@
 "Nghe chép":"Diktat",
 "Nghe cả bài":"Alles abspielen",
 "Nghe hoặc đọc 1 bài":"1 Lesetext anhören oder lesen",
+"Nghe hội thoại giọng người thật":"Dialoge mit echten Stimmen anhören",
 "Nghe kỹ…":"Genau zuhören…",
 "Nghe liên tục":"Dauerwiedergabe",
 "Nghe mẫu":"Muster anhören",
@@ -620,6 +621,7 @@
 "Nghe từ, nghĩa và câu ví dụ liên tục – vừa đi bộ, lái xe hay làm việc nhà. Khóa màn hình vẫn nghe được, điều khiển từ màn hình khóa & tai nghe.":"Hören Sie Wörter, Bedeutungen und Beispielsätze ohne Unterbrechung – beim Gehen, Fahren oder bei Hausarbeiten. Die Wiedergabe läuft auch bei gesperrtem Bildschirm weiter; steuern Sie sie über den Sperrbildschirm und die Kopfhörer.",
 "Nghe và chọn từ đúng":"Hören Sie zu und wählen Sie das richtige Wort",
 "Nghe và nhắc lại câu":"Sätze hören und wiederholen",
+"Nghe đề thi giọng người thật":"Prüfungs-Hörverstehen mit echten Stimmen anhören",
 "Nghe – gõ từ":"Hören & tippen",
 "Nghe – Đọc – Viết – Nói, có quy đổi band":"Hören, Lesen, Schreiben, Sprechen, mit Band-Umrechnung",
 "Nghĩa của từ":"Bedeutung",
@@ -833,6 +835,8 @@
 "Trợ lý viết":"Schreibassistent",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"Großartig! So hilft Lexkite Ihnen, sich Wörter einzuprägen.",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"Großartig! Sie haben die Struktur dieser Lektion richtig verwendet.",
+"Tuần này bạn nhớ chắc {n} từ":"Diese Woche sitzen {n} Wörter sicher",
+"Tuần này bạn đã nói {n} lượt":"Diese Woche haben Sie {n} Mal gesprochen",
 "Tuần này của bạn":"Ihre Woche",
 "Tuần này {pct}%":"Diese Woche {pct}%",
 "TÔ SÁNG:":"MARKIEREN:",
@@ -1203,7 +1207,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Automatische Schätzung anhand des Anteils akademischer Wörter, der Kollokationen, Bindewörter, Wortschatzvielfalt und Wiederholungen – nur zur Orientierung, kein Ersatz für eine prüfende Person.",
 "Ủng hộ":"Dafür",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"„Nochmal“ = Sie konnten sich nicht daran erinnern → die Karteikarte geht zurück zum Lernschritt (1 Min.) und ihre Stabilität sinkt. „Schwer“ = Sie haben sich nur mit Mühe daran erinnert → das Intervall verlängert sich nur wenig. Antworten Sie ehrlich – FSRS nutzt dies, um Ihren Wiederholungsplan zu optimieren.",
-"Tuần này bạn nhớ chắc {n} từ":"Diese Woche sitzen {n} Wörter sicher",
-"Tuần này bạn đã nói {n} lượt":"Diese Woche haben Sie {n} Mal gesprochen",
 });
 })(typeof self !== 'undefined' ? self : this);

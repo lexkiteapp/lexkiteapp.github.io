@@ -610,6 +610,7 @@
 "Nghe chép":"听写",
 "Nghe cả bài":"全部播放",
 "Nghe hoặc đọc 1 bài":"听或读 1 段文章",
+"Nghe hội thoại giọng người thật":"听真人配音的对话",
 "Nghe kỹ…":"仔细听…",
 "Nghe liên tục":"连续播放",
 "Nghe mẫu":"听示范",
@@ -620,6 +621,7 @@
 "Nghe từ, nghĩa và câu ví dụ liên tục – vừa đi bộ, lái xe hay làm việc nhà. Khóa màn hình vẫn nghe được, điều khiển từ màn hình khóa & tai nghe.":"在散步、开车或做家务时连续收听单词、释义和例句。支持锁屏后台播放，并可通过锁屏界面与耳机线控调节。",
 "Nghe và chọn từ đúng":"听音频，选出正确的单词",
 "Nghe và nhắc lại câu":"听并重复句子",
+"Nghe đề thi giọng người thật":"听真人配音的考试听力",
 "Nghe – gõ từ":"听写单词",
 "Nghe – Đọc – Viết – Nói, có quy đổi band":"听力、阅读、写作、口语，带频段转换",
 "Nghĩa của từ":"释义",
@@ -833,6 +835,8 @@
 "Trợ lý viết":"写作助手",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"太棒了！这就是 Lexkite 让文字牢牢记住的方式。",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"伟大的！您正确使用了本课程的结构。",
+"Tuần này bạn nhớ chắc {n} từ":"本周你牢牢记住了 {n} 个单词",
+"Tuần này bạn đã nói {n} lượt":"本周你开口说了 {n} 次",
 "Tuần này của bạn":"你的本周",
 "Tuần này {pct}%":"本周 {pct}%",
 "TÔ SÁNG:":"高亮：",
@@ -1203,7 +1207,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"基于学术单词密度、搭配、连接词、词汇多样性和重复的自动估计——仅供参考，不能替代考官。",
 "Ủng hộ":"支持",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“再次”=你无法回忆起它→卡片返回到学习步骤（1分钟）并且其稳定性下降。 “难”=你费了很大力气才回忆起来→间隔只增长了一点点。诚实回答 – FSRS 使用此为您制定最佳时间表。",
-"Tuần này bạn nhớ chắc {n} từ":"本周你牢牢记住了 {n} 个单词",
-"Tuần này bạn đã nói {n} lượt":"本周你开口说了 {n} 次",
 });
 })(typeof self !== 'undefined' ? self : this);

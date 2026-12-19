@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/hi/longaudio.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.hi=Object.assign(D.hi||{},{_rzeb:"असली आवाज़ों में परीक्षा की लिसनिंग",_o81d:"अभी कोई पाठ नहीं है – जल्द आएगा।",_obvd:"रोकें",_yqes:"असली आवाज़ें फ़िलहाल बंद हैं – ऐप कंप्यूटर की आवाज़ इस्तेमाल कर रहा है।",_6j0m:"असली आवाज़ों में रोज़मर्रा की बातचीत",_2lkl:"यह पाठ सुनें",_d64c:"स्क्रिप्ट देखें",_fqca:"स्क्रिप्ट छिपाएँ"});})(typeof self!=='undefined'?self:this);

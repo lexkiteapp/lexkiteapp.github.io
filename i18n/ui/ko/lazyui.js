@@ -610,6 +610,7 @@
 "Nghe chép":"받아쓰기",
 "Nghe cả bài":"전체 듣기",
 "Nghe hoặc đọc 1 bài":"1개의 구절을 듣거나 읽으세요",
+"Nghe hội thoại giọng người thật":"실제 목소리로 대화 듣기",
 "Nghe kỹ…":"집중해서 듣기…",
 "Nghe liên tục":"연속 재생",
 "Nghe mẫu":"원어민 발음 듣기",
@@ -620,6 +621,7 @@
 "Nghe từ, nghĩa và câu ví dụ liên tục – vừa đi bộ, lái xe hay làm việc nhà. Khóa màn hình vẫn nghe được, điều khiển từ màn hình khóa & tai nghe.":"걷기, 운전, 집안일 중에도 단어, 의미, 예문을 연속으로 들으세요. 화면 꺼짐 백그라운드 재생 및 잠금 화면과 이어폰 제어를 지원합니다.",
 "Nghe và chọn từ đúng":"듣고 알맞은 단어를 고르세요",
 "Nghe và nhắc lại câu":"문장을 듣고 반복해 보세요",
+"Nghe đề thi giọng người thật":"실제 목소리로 시험 듣기 연습",
 "Nghe – gõ từ":"듣고 쓰기",
 "Nghe – Đọc – Viết – Nói, có quy đổi band":"듣기, 읽기, 쓰기, 말하기, 밴드 변환 포함",
 "Nghĩa của từ":"뜻",
@@ -833,6 +835,8 @@
 "Trợ lý viết":"글쓰기 도우미",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"좋아요! 이것이 Lexkite가 단어를 굳게 만드는 방법입니다.",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"엄청난! 이번 강의의 구조를 올바르게 사용하셨습니다.",
+"Tuần này bạn nhớ chắc {n} từ":"이번 주 {n}개 단어를 확실히 기억하고 있어요",
+"Tuần này bạn đã nói {n} lượt":"이번 주 {n}번 말했어요",
 "Tuần này của bạn":"나의 이번 주",
 "Tuần này {pct}%":"이번 주 {pct}%",
 "TÔ SÁNG:":"강조:",
@@ -1203,7 +1207,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"학문적 단어 밀도, 연어, 연결 단어, 어휘 다양성 및 반복을 기반으로 한 자동 추정 – 참고용일 뿐 시험관을 대신할 수는 없습니다.",
 "Ủng hộ":"찬성",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“다시” = 기억할 수 없음 → 카드가 학습 단계(1분)로 돌아가고 안정성이 떨어집니다. “어려움” = 노력해서 기억해낸 것 → 간격이 약간만 늘어납니다. 솔직하게 답변하세요. FSRS는 이를 활용하여 귀하에게 가장 적합한 일정을 계획합니다.",
-"Tuần này bạn nhớ chắc {n} từ":"이번 주 {n}개 단어를 확실히 기억하고 있어요",
-"Tuần này bạn đã nói {n} lượt":"이번 주 {n}번 말했어요",
 });
 })(typeof self !== 'undefined' ? self : this);

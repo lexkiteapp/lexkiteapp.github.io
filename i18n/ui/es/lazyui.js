@@ -610,6 +610,7 @@
 "Nghe chép":"Dictado",
 "Nghe cả bài":"Reproducir todo",
 "Nghe hoặc đọc 1 bài":"Escuchar o leer 1 pasaje",
+"Nghe hội thoại giọng người thật":"Escuchar diálogos con voces reales",
 "Nghe kỹ…":"Escucha con atención…",
 "Nghe liên tục":"Escucha continua",
 "Nghe mẫu":"Escuchar modelo",
@@ -620,6 +621,7 @@
 "Nghe từ, nghĩa và câu ví dụ liên tục – vừa đi bộ, lái xe hay làm việc nhà. Khóa màn hình vẫn nghe được, điều khiển từ màn hình khóa & tai nghe.":"Escucha palabras, significados y ejemplos de forma continua mientras caminas, conduces o haces tareas. Compatible con pantalla bloqueada y control desde auriculares.",
 "Nghe và chọn từ đúng":"Escucha y elige la palabra correcta",
 "Nghe và nhắc lại câu":"Escuchar y repetir frases.",
+"Nghe đề thi giọng người thật":"Escuchar listening de examen con voces reales",
 "Nghe – gõ từ":"Escuchar y escribir",
 "Nghe – Đọc – Viết – Nói, có quy đổi band":"Escuchar, leer, escribir, hablar, con conversión de banda",
 "Nghĩa của từ":"Significado",
@@ -833,6 +835,8 @@
 "Trợ lý viết":"Asistente de escritura",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"¡Genial! Así es como Lexkite hace que las palabras permanezcan.",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"¡Excelente! Usaste la estructura de esta lección correctamente.",
+"Tuần này bạn nhớ chắc {n} từ":"Esta semana recuerdas con firmeza {n} palabras",
+"Tuần này bạn đã nói {n} lượt":"Esta semana has hablado {n} veces",
 "Tuần này của bạn":"Tu semana",
 "Tuần này {pct}%":"Esta semana {pct}%",
 "TÔ SÁNG:":"RESALTAR:",
@@ -1203,7 +1207,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Estimación automática basada en la densidad de palabras académicas, colocaciones, palabras de enlace, variedad léxica y repetición, solo como referencia, no como sustituto de un examinador.",
 "Ủng hộ":"A favor",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“Otra vez” = no pudiste recordarla → la tarjeta vuelve al paso de aprendizaje (1 min) y su estabilidad cae. “Difícil” = lo recordaste con esfuerzo → el intervalo crece sólo un poco. Responde honestamente: FSRS utiliza esto para crear el mejor cronograma para ti.",
-"Tuần này bạn nhớ chắc {n} từ":"Esta semana recuerdas con firmeza {n} palabras",
-"Tuần này bạn đã nói {n} lượt":"Esta semana has hablado {n} veces",
 });
 })(typeof self !== 'undefined' ? self : this);
