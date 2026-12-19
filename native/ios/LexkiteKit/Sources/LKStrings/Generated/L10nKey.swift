@@ -3754,6 +3754,8 @@ public enum L10nKey: String, CaseIterable, Sendable {
     case lessonPaceLast = "lesson.pace.last"
     case revSeeMore = "rev.seeMore"
     case revGradeHint = "rev.gradeHint"
+    case otaUpdateNow = "ota.updateNow"
+    case otaUpdateBody = "ota.updateBody"
 }
 
 public enum L10nLangs {
