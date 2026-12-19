@@ -5,13 +5,14 @@
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { nextVersion, cmp, publishable, baseOk, countCommits } from '../ext-version.mjs';
+import { loadLedger } from '../ops/lib.mjs';   // 19/12: sổ phát hành nằm ở bot-state (cây chỉ có hạt giống cũ) → đọc bản mới nhất khi có
 let bad = 0; const ok = (c, m) => { if (!c) { bad++; console.error('✗ ' + m); } };
 ok(nextVersion('2.7.0', 5) === '2.7.5' && nextVersion('2.7', 1) === '2.7.1' && nextVersion('3.0.0', 700) === '3.0.700', 'nextVersion: major.minor giữ, số vá = số commit');
 ok(nextVersion('2.7.0', 0) === '2.7.1', 'nextVersion: tối thiểu 1 (không bao giờ ra .0 trùng số danh nghĩa)');
 let e = ''; try { nextVersion('2.7.0', 70000); } catch (x) { e = x.message; } ok(/65535/.test(e), 'nextVersion: > 65535 → lỗi rõ ràng (không cắt âm thầm)');
 e = ''; try { nextVersion('abc', 3); } catch (x) { e = x.message; } ok(/sai định dạng/.test(e), 'nextVersion: manifest sai định dạng → lỗi');
 ok(cmp('2.7.1', '2.6.444') > 0 && cmp('2.6.445', '2.6.444') > 0 && cmp('2.6.444', '2.6.444') === 0, 'cmp so đúng từng số');
-const mf = JSON.parse(fs.readFileSync('extension/manifest.json', 'utf8')), rel = JSON.parse(fs.readFileSync('infra/backups/releases.json', 'utf8')).kinds['addon-zip'] || [];
+const mf = JSON.parse(fs.readFileSync('extension/manifest.json', 'utf8')), rel = (loadLedger('infra/backups/releases.json', { kinds: {} }).kinds || {})['addon-zip'] || [];
 const last = rel.map(r => r.version).sort(cmp).pop() || '0.0.0';
 // ca thật 08/11: đã đăng 2.7.760, manifest 2.7.0 → xanh khi số commit > 760, đỏ khi ≤ 760; không so với số vá tối thiểu (.1)
 ok(publishable('2.7.0', '2.7.760', 761) && publishable('2.7.0', '2.7.760', 900), 'đã đăng 2.7.760, manifest 2.7.0, commit > 760 → lần đăng kế 2.7.(N>760) hợp lệ');

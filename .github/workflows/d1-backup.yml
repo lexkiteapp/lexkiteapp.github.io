@@ -21,6 +21,8 @@ jobs:
         with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }   # đẩy main qua SSH khoá deploy (ruleset) – docs/CI-RUNNERS.md › required-gate
       - uses: actions/setup-node@v4
         with: { node-version: '24' }
+      - name: Nạp sổ từ nhánh bot-state (sổ bot không còn ghi vào main – ROADMAP-17-12 #5b)
+        run: node scripts/ops/ledger-sync.mjs
       - name: Thuê tài nguyên (điều phối việc nền, docs/JOBS.md)
         id: lease
         run: node scripts/jobs/lease.mjs acquire d1-backup
@@ -37,12 +39,15 @@ jobs:
         if: ${{ always() && steps.lease.outputs.skip != '1' }}
         uses: actions/cache/save@v4
         with: { path: out/d1-backup, key: 'd1-backup-state-${{ github.run_id }}' }
-      - name: Ghi sổ vào main
+      - name: Ghi sổ vào nhánh bot-state (không đụng main)
         id: commit
         if: ${{ steps.lease.outputs.skip != '1' }}
         run: |
           git config user.name "Lexkite CI"; git config user.email "lexkiteapp@users.noreply.github.com"
-          node scripts/ops/ledger-push.mjs infra/backups/d1-main.json "d1-backup #${{ github.run_number }}: sổ sao lưu D1 [CF-Pages-Skip] [skip ci]"
+          node scripts/ops/ledger-push.mjs infra/backups/d1-main.json "d1-backup #${{ github.run_number }}: sổ sao lưu D1 [CF-Pages-Skip] [skip ci]" --branch bot-state
+      - name: Nạp lại sổ mới nhất từ bot-state (cây vừa được đưa về commit ban đầu sau khi ghi sổ)
+        if: ${{ steps.lease.outputs.skip != '1' }}
+        run: node scripts/ops/ledger-sync.mjs
       - name: Diễn tập khôi phục (bản mới nhất → D1 cục bộ Miniflare, đối chiếu số dòng)
         if: ${{ steps.lease.outputs.skip != '1' && (steps.commit.outputs.changed == '1' || github.event_name == 'workflow_dispatch') }}   # chạy tay: diễn tập lại bản đang có, không phải đợi tuần sau mới gỡ được cờ
         run: |

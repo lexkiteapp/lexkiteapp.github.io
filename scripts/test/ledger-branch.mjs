@@ -4,7 +4,9 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { pushBranch } from '../ops/ledger-push.mjs';
-import { loadLedger } from '../ops/lib.mjs';
+import { loadLedger, BOT_LEDGERS } from '../ops/lib.mjs';
+import { syncLedgers } from '../ops/ledger-sync.mjs';
+import { shouldSkip, GAP_MIN } from '../ci/codemap-gap.mjs';
 let bad = 0, n = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.log('✗ ' + m); } };
 const T = fs.mkdtempSync(path.join(os.tmpdir(), 'ledger-branch-')), cwd0 = process.cwd();
 const sh = (d, ...a) => execFileSync('git', ['-c', 'user.name=t', '-c', 'user.email=t@t', '-c', 'commit.gpgsign=false', ...a], { cwd: d, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
@@ -35,7 +37,26 @@ try {
   fs.writeFileSync(F, JSON.stringify({ items: [item(99, '2020-01-01T00:00:00Z')] }));
   ok(loadLedger(F, null, 'refs/remotes/origin/bot-state').items[0].run === 3, 'loadLedger đọc nhánh bot-state');
   ok(loadLedger(F, null, 'refs/remotes/origin/khong-co').items[0].run === 99, 'thiếu nhánh → bản trong cây');
-  ok(loadLedger('infra/backups/media.json', { x: 1 }, 'refs/remotes/origin/bot-state').x === 1, 'sổ không thuộc danh sách bot → đọc cây như cũ');
+  ok(loadLedger('infra/backups/khac.json', { x: 1 }, 'refs/remotes/origin/bot-state').x === 1, 'sổ không thuộc danh sách bot → đọc cây như cũ');
+  // #5b (19/12): 6 sổ sao lưu đều ở bot-state; nạp từ nhánh vào cây; workflow đều ghi --branch bot-state và KHÔNG đẩy main
+  ok(BOT_LEDGERS.length === 6 && ['code-bundle', 'd1-main', 'media', 'offsite', 'releases', 'code-mirror'].every(k => BOT_LEDGERS.includes(`infra/backups/${k}.json`)), 'BOT_LEDGERS đủ 6 sổ');
+  fs.writeFileSync(F, JSON.stringify({ items: [item(99, '2020-01-01T00:00:00Z')] }));
+  ok(syncLedgers({ files: [F, 'infra/backups/releases.json'] }).join() === F && JSON.parse(fs.readFileSync(F, 'utf8')).items[0].run === 3, 'ledger-sync nạp sổ có trên bot-state, bỏ qua sổ chưa có (giữ hạt giống)');
+  ok(syncLedgers({ ref: 'refs/remotes/origin/khong-co', files: [F] }).length === 0, 'chưa có nhánh → không đổi gì');
+  for (const w of ['release-archive', 'offsite-sync', 'media-archive', 'd1-backup', 'code-bundle']) {
+    const t = fs.readFileSync(path.join(cwd0, `.github/workflows/${w}.yml`), 'utf8'), L = t.split('\n').filter(l => l.includes('ledger-push.mjs'));
+    ok(L.length === 1 && L[0].includes('--branch bot-state'), `${w}.yml: sổ ghi vào bot-state`);
+    ok(t.indexOf('ledger-sync.mjs') > 0 && t.indexOf('ledger-sync.mjs') < t.indexOf('ledger-push.mjs'), `${w}.yml: nạp sổ từ bot-state trước khi chạy`);
+    ok(!/HEAD:main/.test(t), `${w}.yml: không đẩy main`);
+  }
+  ok((fs.readFileSync(path.join(cwd0, '.github/workflows/d1-backup.yml'), 'utf8').match(/ledger-sync\.mjs/g) || []).length === 2, 'd1-backup.yml: nạp lại sổ sau khi ghi (diễn tập khôi phục dùng sổ mới)');
+  // codemap: giãn cách 4 giờ chỉ cho sự kiện push
+  const N = Date.parse('2026-12-19T12:00:00Z'), ago = m => new Date(N - m * 60e3).toISOString();
+  ok(GAP_MIN === 240 && shouldSkip('push', ago(30), N) && shouldSkip('push', ago(239), N) && !shouldSkip('push', ago(240), N) && !shouldSkip('push', ago(600), N), 'codemap: push trong 4 giờ → bỏ, quá 4 giờ → sinh');
+  ok(!shouldSkip('schedule', ago(5), N) && !shouldSkip('workflow_dispatch', ago(5), N), 'codemap: lịch/chạy tay luôn sinh');
+  ok(!shouldSkip('push', '', N) && !shouldSkip('push', 'hỏng', N) && !shouldSkip('push', undefined, N) && !shouldSkip('push', ago(-30), N), 'codemap: không rõ lần trước/đồng hồ lệch → vẫn sinh (an toàn)');
+  const cm = fs.readFileSync(path.join(cwd0, '.github/workflows/codemap.yml'), 'utf8');
+  ok(/codemap-gap\.mjs/.test(cm) && /schedule:/.test(cm) && (cm.match(/steps\.gap\.outputs\.skip != '1'/g) || []).length >= 2, 'codemap.yml: có giãn cách + cron dự phòng, các bước sinh/ghi đều chặn khi skip');
   const y = fs.readFileSync(path.join(cwd0, '.github/workflows/code-mirror.yml'), 'utf8');
   ok(/ledger-push\.mjs[^\n]*--branch bot-state/.test(y) && /git fetch -q origin \+refs\/heads\/bot-state/.test(y), 'code-mirror.yml: nạp + ghi sổ qua bot-state');
   ok(!/HEAD:main/.test(y), 'code-mirror.yml: không còn đẩy main');
