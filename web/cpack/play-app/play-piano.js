@@ -59,7 +59,8 @@
     if (!on()) { try { g.UI.toast(t('Chế độ khác')); } catch (e) { /* bỏ qua */ } location.hash = '#/practice'; return; }
     css();
     const list = (!src || src === 'deck' ? [...pool('due'), ...pool('weak'), ...pool('deck')] : pool(src)).filter(w => w && w.word && w.ex);
-    const sents = R.pick(B.order(list.map(norm), state.cards, endOfToday(), Math.random), Coach, accent(), g.UI.WEAK, N_SENT, [...Coach.SENTENCES].sort(() => Math.random() - 0.5));
+    const nSent = N_SENT + 2 * (g.GameAdapt ? g.GameAdapt.level('piano', 0.6, 0.9) : 0);   // dễ: 3 câu · thường: 5 · khó: 7 (độ khó thích ứng – cpack/game/adapt.js)
+    const sents = R.pick(B.order(list.map(norm), state.cards, endOfToday(), Math.random), Coach, accent(), g.UI.WEAK, nSent, [...Coach.SENTENCES].sort(() => Math.random() - 0.5));
     if (sents.length < 3) return emptySource(src);
     let muted = false, best = 0; try { muted = g.localStorage.getItem(MKEY) === '1'; best = +g.localStorage.getItem(BKEY) || 0; } catch (e) { /* riêng tư */ }
     const reduce = !!(g.matchMedia && g.matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -112,6 +113,7 @@
     async function end() {
       S.over = true; App.cleanup();
       const acc = S.total ? Math.round(S.hits / S.total * 100) : 0, xp = g.Game.xpFor('game', { right: S.hits, total: S.total }), isBest = S.hits > best;
+      if (g.GameAdapt) g.GameAdapt.record('piano', acc / 100);
       await App.reward({ quizzes: 1, piano: 1, perfect: acc === 100 ? 1 : 0, xp });
       if (location.hash !== hash0) return;
       if (isBest) try { g.localStorage.setItem(BKEY, String(S.hits)); } catch (e) { /* bỏ qua */ }
