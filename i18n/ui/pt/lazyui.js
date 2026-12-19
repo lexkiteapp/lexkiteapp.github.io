@@ -176,7 +176,6 @@
 "Chưa có từ nào để chia sẻ":"Ainda não há palavras para compartilhar",
 "Chưa có từ nào để nghe.":"Ainda não há palavras para jogar.",
 "Chưa có từ sắp quên":"Nenhuma palavra sendo esquecida ainda",
-"Chưa dịch được cả câu – nghĩa từng từ:":"Não foi possível traduzir a frase inteira. Significado de cada palavra:",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"Não foi possível enviar. Tente novamente ou envie um e-mail para support@lexkite.com.",
 "Chưa nêu rõ quan điểm.":"Posição não claramente declarada.",
 "Chưa thấy cấu trúc của bài trong câu.":"A estrutura desta lição ainda não está na sua frase.",

@@ -3748,6 +3748,8 @@ public enum L10nKey: String, CaseIterable, Sendable {
     case placeToday = "place.today"
     case lessonGoalDone = "lesson.goalDone"
     case lessonGoalProgress = "lesson.goalProgress"
+    case lessonPraiseGreat = "lesson.praise.great"
+    case lessonPraiseCombo = "lesson.praise.combo"
     case lessonPaceHalf = "lesson.pace.half"
     case lessonPaceLast = "lesson.pace.last"
     case revSeeMore = "rev.seeMore"

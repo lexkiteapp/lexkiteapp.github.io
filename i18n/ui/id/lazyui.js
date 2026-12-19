@@ -176,7 +176,6 @@
 "Chưa có từ nào để chia sẻ":"Belum ada kata-kata untuk dibagikan",
 "Chưa có từ nào để nghe.":"Belum ada kata untuk dimainkan.",
 "Chưa có từ sắp quên":"Belum ada kata yang mulai terlupa",
-"Chưa dịch được cả câu – nghĩa từng từ:":"Kalimat lengkap belum bisa diterjemahkan. Arti tiap kata:",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"Tidak dapat mengirim. Silakan coba lagi atau kirim email ke support@lexkite.com.",
 "Chưa nêu rõ quan điểm.":"Posisinya tidak disebutkan dengan jelas.",
 "Chưa thấy cấu trúc của bài trong câu.":"Struktur pelajaran ini belum ada dalam kalimat Anda.",

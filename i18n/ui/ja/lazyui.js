@@ -176,7 +176,6 @@
 "Chưa có từ nào để chia sẻ":"共有する言葉はまだありません",
 "Chưa có từ nào để nghe.":"再生する言葉はまだありません。",
 "Chưa có từ sắp quên":"忘れかけの単語はまだありません",
-"Chưa dịch được cả câu – nghĩa từng từ:":"文全体を翻訳できませんでした。各単語の意味：",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"送信できませんでした。もう一度試すか、support@lexkite.com に電子メールを送信してください。",
 "Chưa nêu rõ quan điểm.":"立場が明確に示されていない。",
 "Chưa thấy cấu trúc của bài trong câu.":"このレッスンの構造はまだ文章に含まれていません。",
