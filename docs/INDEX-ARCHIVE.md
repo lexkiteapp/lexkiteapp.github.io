@@ -121,3 +121,8 @@
 - [play-community-1211](specs/play-community-1211.md) — Chơi + cộng đồng 12/11: đối chuẩn Duolingo/Quizlet/Kahoot/Memrise/ELSA/Busuu/HelloTalk, 7 khoảng trống xếp theo D1/D7/D30; đọc khi làm đấu bóng ma, mini-game, bạn bè, kho bộ thẻ, sửa bài cộng đồng
 - [bg-audio](specs/bg-audio.md) — nghe nền LKBg (khóa màn hình, hẹn giờ); đọc khi: sửa nghe liên tục
 - [EXAM-BANK-STANDARD-V2.md](EXAM-BANK-STANDARD-V2.md) — Đề xuất chuẩn kho đề thi v2 (SCORE đã 100 %, nâng chuẩn đo được); đọc khi: nâng chuẩn kho đề thi hoặc mở lô đề mới
+
+## Chuyển từ INDEX.md (18/12, nguyên văn)
+- [voice-diary](specs/voice-diary.md) — Nhật ký giọng nói: thu 1 câu ở mốc 7–90 ngày, video 9:16 trên máy; đọc khi: sửa cpack/diary-app, vd_*.
+- [voice-diary-video](specs/voice-diary-video.md) — Video Day 1 vs Day 30 (mẫu progress, 30 tập viết sẵn); đọc khi: sửa progress.json/T_progress.
+- [target-language](specs/target-language.md) — Ngôn ngữ đích (học tiếng Bồ Đào Nha pt-BR, thử): Target/tl khác ngôn ngữ nghĩa, khóa thẻ `pt:`, giọng theo bảng, Kokoro + espeak pt-br, bộ 30 từ mẫu, cờ…; đọc khi: đụng thẻ/SRS, giọng, nội dung ngôn ngữ đích
