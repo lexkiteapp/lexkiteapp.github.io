@@ -1,0 +1,284 @@
+{
+ "items": [
+  {
+   "l1": "zh",
+   "id": "θ",
+   "ipa": "/θ/",
+   "pairs": [
+    {
+     "a": "think",
+     "b": "sink",
+     "ipa_a": "/θɪŋk/",
+     "ipa_b": "/sɪŋk/"
+    },
+    {
+     "a": "mouth",
+     "b": "mouse",
+     "ipa_a": "/maʊθ/",
+     "ipa_b": "/maʊs/"
+    },
+    {
+     "a": "path",
+     "b": "pass",
+     "ipa_a": "/pɑːθ/",
+     "ipa_b": "/pɑːs/"
+    }
+   ],
+   "tip_l1": "舌尖轻放在上下门牙之间，气流从舌尖和上牙的缝隙中摩擦而出，不要让舌尖碰到牙龈，也不要振动声带。",
+   "loi_en": "Speakers often replace it with an s sound, so think can sound like sink and mouth like mouse.",
+   "luyen_en": "I think this path is quiet."
+  },
+  {
+   "l1": "zh",
+   "id": "ð",
+   "ipa": "/ð/",
+   "pairs": [
+    {
+     "a": "they",
+     "b": "day",
+     "ipa_a": "/ðeɪ/",
+     "ipa_b": "/deɪ/"
+    },
+    {
+     "a": "then",
+     "b": "den",
+     "ipa_a": "/ðen/",
+     "ipa_b": "/den/"
+    },
+    {
+     "a": "breathe",
+     "b": "breed",
+     "ipa_a": "/briːð/",
+     "ipa_b": "/briːd/"
+    }
+   ],
+   "tip_l1": "舌尖轻触上门牙背面，声带要振动，让气流持续摩擦而出，不要把舌尖顶住牙龈发出短促的爆破音。",
+   "loi_en": "Speakers often use a d sound instead, so they sounds like day and then sounds like den.",
+   "luyen_en": "They breathe slowly and feel calm."
+  },
+  {
+   "l1": "zh",
+   "id": "v",
+   "ipa": "/v/",
+   "pairs": [
+    {
+     "a": "vest",
+     "b": "west",
+     "ipa_a": "/vest/",
+     "ipa_b": "/west/"
+    },
+    {
+     "a": "vine",
+     "b": "wine",
+     "ipa_a": "/vaɪn/",
+     "ipa_b": "/waɪn/"
+    },
+    {
+     "a": "leave",
+     "b": "leaf",
+     "ipa_a": "/liːv/",
+     "ipa_b": "/liːf/"
+    }
+   ],
+   "tip_l1": "上门牙轻咬下唇内侧，声带振动，气流从齿唇之间摩擦而出；双唇不要收圆，也不要离开下唇。",
+   "loi_en": "Speakers often round both lips for a w sound, so vest sounds like west and vine like wine.",
+   "luyen_en": "Please leave the vest here."
+  },
+  {
+   "l1": "zh",
+   "id": "z",
+   "ipa": "/z/",
+   "pairs": [
+    {
+     "a": "zoo",
+     "b": "sue",
+     "ipa_a": "/zuː/",
+     "ipa_b": "/suː/"
+    },
+    {
+     "a": "zip",
+     "b": "sip",
+     "ipa_a": "/zɪp/",
+     "ipa_b": "/sɪp/"
+    },
+    {
+     "a": "prize",
+     "b": "price",
+     "ipa_a": "/praɪz/",
+     "ipa_b": "/praɪs/"
+    }
+   ],
+   "tip_l1": "舌尖靠近上牙龈但不贴住，声带振动，气流从窄缝中持续摩擦而出；结尾也不要停掉振动变成清音。",
+   "loi_en": "Speakers often make it voiceless like s, especially at the end, so prize sounds like price.",
+   "luyen_en": "The prize is a nice surprise."
+  },
+  {
+   "l1": "zh",
+   "id": "r",
+   "ipa": "/r/",
+   "pairs": [
+    {
+     "a": "red",
+     "b": "led",
+     "ipa_a": "/red/",
+     "ipa_b": "/led/"
+    },
+    {
+     "a": "road",
+     "b": "load",
+     "ipa_a": "/rəʊd/",
+     "ipa_b": "/ləʊd/"
+    },
+    {
+     "a": "pray",
+     "b": "play",
+     "ipa_a": "/preɪ/",
+     "ipa_b": "/pleɪ/"
+    }
+   ],
+   "tip_l1": "舌尖向后卷起但不要碰到上颚任何地方，双唇稍稍收圆，声带振动；不要让舌尖顶住牙龈。",
+   "loi_en": "Speakers may touch the tongue tip to the ridge or use an l sound, so right sounds like light.",
+   "luyen_en": "Turn right at the next road."
+  },
+  {
+   "l1": "zh",
+   "id": "l",
+   "ipa": "/l/",
+   "pairs": [
+    {
+     "a": "light",
+     "b": "right",
+     "ipa_a": "/laɪt/",
+     "ipa_b": "/raɪt/"
+    },
+    {
+     "a": "glass",
+     "b": "grass",
+     "ipa_a": "/ɡlɑːs/",
+     "ipa_b": "/ɡrɑːs/"
+    },
+    {
+     "a": "collect",
+     "b": "correct",
+     "ipa_a": "/kəlekt/",
+     "ipa_b": "/kərekt/"
+    }
+   ],
+   "tip_l1": "发音时舌尖必须顶住上牙龈，气流从舌头两侧流出；词尾也不要松开舌尖或把这个音吞掉。",
+   "loi_en": "Speakers often drop the sound at the end of words, so feel can sound almost like fee.",
+   "luyen_en": "Please turn the light on."
+  },
+  {
+   "l1": "zh",
+   "id": "æ",
+   "ipa": "/æ/",
+   "pairs": [
+    {
+     "a": "and",
+     "b": "end",
+     "ipa_a": "/ænd/",
+     "ipa_b": "/end/"
+    },
+    {
+     "a": "bad",
+     "b": "bed",
+     "ipa_a": "/bæd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "sat",
+     "b": "set",
+     "ipa_a": "/sæt/",
+     "ipa_b": "/set/"
+    }
+   ],
+   "tip_l1": "嘴巴张得更大，下巴放低，舌头放平靠前，嘴角向两侧拉开，声音短而有力，不要滑向别的元音。",
+   "loi_en": "Speakers often raise the tongue toward a short e sound, so bad sounds like bed and sat like set.",
+   "luyen_en": "The bad cat sat down."
+  },
+  {
+   "l1": "zh",
+   "id": "ɪ",
+   "ipa": "/ɪ/",
+   "pairs": [
+    {
+     "a": "ship",
+     "b": "sheep",
+     "ipa_a": "/ʃɪp/",
+     "ipa_b": "/ʃiːp/"
+    },
+    {
+     "a": "live",
+     "b": "leave",
+     "ipa_a": "/lɪv/",
+     "ipa_b": "/liːv/"
+    },
+    {
+     "a": "bit",
+     "b": "beat",
+     "ipa_a": "/bɪt/",
+     "ipa_b": "/biːt/"
+    }
+   ],
+   "tip_l1": "舌头放松，位置比长元音低一点，嘴唇自然张开，声音短促干脆；不要拉长，也不要把嘴角用力向两侧拉。",
+   "loi_en": "Speakers often make it long and tense like the vowel in sheep, so ship sounds like sheep.",
+   "luyen_en": "The ship is big and fast."
+  },
+  {
+   "l1": "zh",
+   "id": "ʌ",
+   "ipa": "/ʌ/",
+   "pairs": [
+    {
+     "a": "cup",
+     "b": "cap",
+     "ipa_a": "/kʌp/",
+     "ipa_b": "/kæp/"
+    },
+    {
+     "a": "luck",
+     "b": "lack",
+     "ipa_a": "/lʌk/",
+     "ipa_b": "/læk/"
+    },
+    {
+     "a": "run",
+     "b": "ran",
+     "ipa_a": "/rʌn/",
+     "ipa_b": "/ræn/"
+    }
+   ],
+   "tip_l1": "嘴巴半张，下巴放松，舌头居中偏后，短促地从喉咙深处发出；不要张大嘴，也不要把嘴角向两侧拉开。",
+   "loi_en": "Speakers often spread the lips toward the vowel in cap, so cup and cap sound too similar.",
+   "luyen_en": "Put the cup on the table."
+  },
+  {
+   "l1": "zh",
+   "id": "ɜː",
+   "ipa": "/ɜː/",
+   "pairs": [
+    {
+     "a": "first",
+     "b": "fast",
+     "ipa_a": "/fɜːst/",
+     "ipa_b": "/fɑːst/"
+    },
+    {
+     "a": "work",
+     "b": "walk",
+     "ipa_a": "/wɜːk/",
+     "ipa_b": "/wɔːk/"
+    },
+    {
+     "a": "bird",
+     "b": "board",
+     "ipa_a": "/bɜːd/",
+     "ipa_b": "/bɔːd/"
+    }
+   ],
+   "tip_l1": "舌头居中放松，嘴唇自然张开不收圆，声音拉长而平稳；不要卷舌，也不要在后面加上明显的卷舌摩擦。",
+   "loi_en": "Speakers often shorten it or add a strong r colour, so word can sound clipped rather than long and steady.",
+   "luyen_en": "Work comes first every day."
+  }
+ ]
+}

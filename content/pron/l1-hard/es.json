@@ -1,0 +1,284 @@
+{
+ "items": [
+  {
+   "l1": "es",
+   "id": "v",
+   "ipa": "/v/",
+   "pairs": [
+    {
+     "a": "vest",
+     "b": "best",
+     "ipa_a": "/vest/",
+     "ipa_b": "/best/"
+    },
+    {
+     "a": "van",
+     "b": "ban",
+     "ipa_a": "/væn/",
+     "ipa_b": "/bæn/"
+    },
+    {
+     "a": "curve",
+     "b": "curb",
+     "ipa_a": "/kɜːv/",
+     "ipa_b": "/kɜːb/"
+    }
+   ],
+   "tip_l1": "Apoya los dientes superiores sobre el labio inferior y deja salir el aire vibrando; no juntes los dos labios.",
+   "loi_en": "Speakers often use a b sound with both lips, so vest sounds like best and van like ban.",
+   "luyen_en": "The van is near the school."
+  },
+  {
+   "l1": "es",
+   "id": "z",
+   "ipa": "/z/",
+   "pairs": [
+    {
+     "a": "zoo",
+     "b": "sue",
+     "ipa_a": "/zuː/",
+     "ipa_b": "/suː/"
+    },
+    {
+     "a": "zip",
+     "b": "sip",
+     "ipa_a": "/zɪp/",
+     "ipa_b": "/sɪp/"
+    },
+    {
+     "a": "lose",
+     "b": "loose",
+     "ipa_a": "/luːz/",
+     "ipa_b": "/luːs/"
+    }
+   ],
+   "tip_l1": "Acerca la lengua a los dientes superiores sin tocarlos y haz vibrar la garganta mientras sale el aire.",
+   "loi_en": "Speakers often make it voiceless like s, so lose sounds like loose and zip sounds like sip.",
+   "luyen_en": "Do not lose your keys today."
+  },
+  {
+   "l1": "es",
+   "id": "ʃ",
+   "ipa": "/ʃ/",
+   "pairs": [
+    {
+     "a": "ship",
+     "b": "chip",
+     "ipa_a": "/ʃɪp/",
+     "ipa_b": "/tʃɪp/"
+    },
+    {
+     "a": "sheep",
+     "b": "cheap",
+     "ipa_a": "/ʃiːp/",
+     "ipa_b": "/tʃiːp/"
+    },
+    {
+     "a": "wash",
+     "b": "watch",
+     "ipa_a": "/wɒʃ/",
+     "ipa_b": "/wɒtʃ/"
+    }
+   ],
+   "tip_l1": "Redondea un poco los labios, lleva la lengua hacia atrás sin tocar el paladar y sopla de forma continua.",
+   "loi_en": "Speakers often add a t-like start, so ship sounds like chip and wash sounds like watch.",
+   "luyen_en": "Wash the sheep with warm water."
+  },
+  {
+   "l1": "es",
+   "id": "dʒ",
+   "ipa": "/dʒ/",
+   "pairs": [
+    {
+     "a": "joke",
+     "b": "choke",
+     "ipa_a": "/dʒəʊk/",
+     "ipa_b": "/tʃəʊk/"
+    },
+    {
+     "a": "jet",
+     "b": "yet",
+     "ipa_a": "/dʒet/",
+     "ipa_b": "/jet/"
+    },
+    {
+     "a": "jam",
+     "b": "yam",
+     "ipa_a": "/dʒæm/",
+     "ipa_b": "/jæm/"
+    }
+   ],
+   "tip_l1": "Empieza con la lengua pegada al paladar, suéltala de golpe y haz vibrar la garganta; no soples solo.",
+   "loi_en": "Speakers often use a y-like sound without the firm start, so jet can sound like yet.",
+   "luyen_en": "The jet is ready to leave."
+  },
+  {
+   "l1": "es",
+   "id": "h",
+   "ipa": "/h/",
+   "pairs": [
+    {
+     "a": "hat",
+     "b": "at",
+     "ipa_a": "/hæt/",
+     "ipa_b": "/æt/"
+    },
+    {
+     "a": "hair",
+     "b": "air",
+     "ipa_a": "/heə/",
+     "ipa_b": "/eə/"
+    },
+    {
+     "a": "heat",
+     "b": "eat",
+     "ipa_a": "/hiːt/",
+     "ipa_b": "/iːt/"
+    }
+   ],
+   "tip_l1": "Abre la boca y deja salir un soplo suave desde la garganta, sin raspar ni cerrar los labios.",
+   "loi_en": "Speakers often drop the sound because written h is silent in Spanish, so hat sounds like at.",
+   "luyen_en": "My hat is on the chair."
+  },
+  {
+   "l1": "es",
+   "id": "æ",
+   "ipa": "/æ/",
+   "pairs": [
+    {
+     "a": "bad",
+     "b": "bed",
+     "ipa_a": "/bæd/",
+     "ipa_b": "/bed/"
+    },
+    {
+     "a": "bag",
+     "b": "beg",
+     "ipa_a": "/bæɡ/",
+     "ipa_b": "/beɡ/"
+    },
+    {
+     "a": "sat",
+     "b": "set",
+     "ipa_a": "/sæt/",
+     "ipa_b": "/set/"
+    }
+   ],
+   "tip_l1": "Abre bien la boca, baja la mandíbula y estira un poco las comisuras; es un sonido corto y abierto.",
+   "loi_en": "Speakers often use a higher e-like vowel, so bad sounds like bed and bag sounds like beg.",
+   "luyen_en": "Put the bag by the door."
+  },
+  {
+   "l1": "es",
+   "id": "ɪ",
+   "ipa": "/ɪ/",
+   "pairs": [
+    {
+     "a": "ship",
+     "b": "sheep",
+     "ipa_a": "/ʃɪp/",
+     "ipa_b": "/ʃiːp/"
+    },
+    {
+     "a": "sit",
+     "b": "seat",
+     "ipa_a": "/sɪt/",
+     "ipa_b": "/siːt/"
+    },
+    {
+     "a": "fill",
+     "b": "feel",
+     "ipa_a": "/fɪl/",
+     "ipa_b": "/fiːl/"
+    }
+   ],
+   "tip_l1": "Relaja la lengua, abre apenas la boca y di un sonido muy corto, sin estirar las comisuras ni alargarlo.",
+   "loi_en": "Speakers often make it long like the vowel in sheep, so ship and sheep sound the same.",
+   "luyen_en": "Please sit on this seat."
+  },
+  {
+   "l1": "es",
+   "id": "ʌ",
+   "ipa": "/ʌ/",
+   "pairs": [
+    {
+     "a": "cup",
+     "b": "cap",
+     "ipa_a": "/kʌp/",
+     "ipa_b": "/kæp/"
+    },
+    {
+     "a": "much",
+     "b": "match",
+     "ipa_a": "/mʌtʃ/",
+     "ipa_b": "/mætʃ/"
+    },
+    {
+     "a": "run",
+     "b": "ran",
+     "ipa_a": "/rʌn/",
+     "ipa_b": "/ræn/"
+    }
+   ],
+   "tip_l1": "Deja la boca entreabierta y relajada, con la lengua en el centro, y di un sonido breve desde la garganta.",
+   "loi_en": "Speakers often use a more open a-like vowel, so cup sounds like cap and much like match.",
+   "luyen_en": "How much is this cup?"
+  },
+  {
+   "l1": "es",
+   "id": "ɜː",
+   "ipa": "/ɜː/",
+   "pairs": [
+    {
+     "a": "learn",
+     "b": "lawn",
+     "ipa_a": "/lɜːn/",
+     "ipa_b": "/lɔːn/"
+    },
+    {
+     "a": "word",
+     "b": "ward",
+     "ipa_a": "/wɜːd/",
+     "ipa_b": "/wɔːd/"
+    },
+    {
+     "a": "bird",
+     "b": "bed",
+     "ipa_a": "/bɜːd/",
+     "ipa_b": "/bed/"
+    }
+   ],
+   "tip_l1": "Mantén la lengua relajada en el centro, los labios sin redondear, y alarga el sonido sin pronunciar una erre fuerte.",
+   "loi_en": "Speakers often shorten the vowel and add a strong r, so word sounds clipped instead of long and smooth.",
+   "luyen_en": "Learn this word by heart."
+  },
+  {
+   "l1": "es",
+   "id": "ð",
+   "ipa": "/ð/",
+   "pairs": [
+    {
+     "a": "they",
+     "b": "day",
+     "ipa_a": "/ðeɪ/",
+     "ipa_b": "/deɪ/"
+    },
+    {
+     "a": "those",
+     "b": "doze",
+     "ipa_a": "/ðəʊz/",
+     "ipa_b": "/dəʊz/"
+    },
+    {
+     "a": "breathe",
+     "b": "breed",
+     "ipa_a": "/briːð/",
+     "ipa_b": "/briːd/"
+    }
+   ],
+   "tip_l1": "Pon la punta de la lengua entre los dientes, haz vibrar la garganta y deja pasar el aire sin detenerlo.",
+   "loi_en": "Speakers often use a firm d at the start, so they sounds like day and those like doze.",
+   "luyen_en": "They breathe in and out slowly."
+  }
+ ]
+}

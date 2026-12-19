@@ -41,7 +41,7 @@ else {
   }
 }
 // 3) audio CI: mọi câu nghe + câu hỏi Speaking có trong corpus (scripts/sentence-audio/corpus.mjs)
-const { groups } = collect(), lines = T.reduce((a, x) => a + ((x.listening || {}).parts || []).flatMap(p => p.units).flatMap(u => u.script).filter(l => l.say || l.t).length, 0);
+const { groups } = collect(), lines = new Set(T.flatMap(x => ((x.listening || {}).parts || []).flatMap(p => p.units).flatMap(u => u.script).filter(l => l.say || l.t).map(l => `${l.say ? '' : l.s || ''}|${l.say || l.t}`))).size; // đếm câu DUY NHẤT (người nói+câu): corpus gom khoá theo giọng+câu nên nhãn lặp "Speaker 1…5" của các đề chỉ có 1 khoá
 if (!(groups.get('cambridge-listening') || new Set()).size || (groups.get('cambridge-listening').size < lines * 0.95)) errs.push(`corpus audio thiếu câu nghe Cambridge (${(groups.get('cambridge-listening') || new Set()).size}/${lines})`);
 if (!(groups.get('cambridge-speaking') || new Set()).size) errs.push('corpus audio thiếu câu hỏi Speaking Cambridge');
 if (errs.length) { console.error('✗ cambridge:\n  ' + errs.join('\n  ')); process.exit(1); }
