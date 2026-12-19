@@ -1,0 +1,20 @@
+// Gói MUSE CHỮ truyện ngắn (scripts/muse/pack-stories.mjs + ingest-stories.mjs): brief khớp cổng stories-check, kiem-tra.py đạt trên truyện es thật, combine thuần. Không mạng.
+import fs from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { brief, KIEM_TRA_PY, LEVELS, LANG } from '../muse/pack-stories.mjs';
+import { combine } from '../muse/ingest-stories.mjs';
+let n = 0, bad = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.error('✗ ' + m); } };
+const gate = fs.readFileSync('scripts/target/stories-check.mjs', 'utf8');
+ok(/\(30 = 8\+8\+8\+6/.test(fs.readFileSync('docs/specs/target-stories.md', 'utf8')) && Object.values(LEVELS).join() === '8,8,8,6', 'phân cấp 8+8+8+6 khớp spec target-stories');
+ok(gate.includes('L.length < 8 || L.length > 14') && gate.includes("(c.pairs || []).length !== 4") && gate.includes('nq < 2 || nt < 1 || nm < 1'), 'cổng vẫn đòi 8–14 dòng, match 4 cặp, ≥2 q + ≥1 tap + ≥1 match (brief nói đúng như vậy)');
+const b = brief('ko', 30); ok(/8–14 dòng/.test(b) && /đúng 4 cặp/.test(b) && /kết thúc bằng 요/.test(b) && /KHÔNG chữ Latin/.test(b) && b.includes('answers/stories.json'), 'brief ko: dòng, 4 cặp, 요, không Latin/Hanja, đường dẫn trả về');
+ok(/toàn chiều/.test(brief('ja', 30)) && Object.keys(LANG).join() === 'ja,ko', 'brief ja: dấu toàn chiều; chỉ ja/ko');
+fs.mkdirSync(process.env.TMPDIR || '/tmp', { recursive: true }); const py = (process.env.TMPDIR || '/tmp') + '/kiem-tra-test.py'; fs.writeFileSync(py, KIEM_TRA_PY);
+const r = spawnSync('python3', ['-I', py, 'content/target/es/stories.json', 'es'], { encoding: 'utf8' });
+ok(r.status === 0 && /^OK \d+ truyện/.test(r.stdout), 'kiem-tra.py đạt trên content/target/es/stories.json thật: ' + (r.stdout || r.stderr).slice(0, 120));
+const es = JSON.parse(fs.readFileSync('content/target/es/stories.json', 'utf8')); es.items[0].lines[0].tr.th = 'abc';
+fs.writeFileSync(py + '.json', JSON.stringify(es)); const r2 = spawnSync('python3', ['-I', py, py + '.json', 'es'], { encoding: 'utf8' });
+ok(r2.status === 1 && /th sai chữ viết/.test(r2.stdout), 'kiem-tra.py bắt bản dịch sai chữ viết');
+const c = combine([{ tl: 'ja', items: [{ id: 'ja-b', cefr: 'B1' }, { id: 'ja-a', cefr: 'A1' }] }, { tl: 'ja', items: [{ id: 'ja-a', cefr: 'A1' }, { id: 'ja-c', cefr: 'A1' }] }, { tl: 'ko', items: [] }], 'ja');
+ok(c.json.items.map(s => s.id).join() === 'ja-a,ja-c,ja-b' && c.skipped.length === 2 && c.json.v === 1, 'combine: bỏ trùng id và tệp sai tl, sắp theo cấp rồi id');
+console.log(bad ? `✗ muse-stories-pack: ${bad}/${n} lỗi` : `✓ muse-stories-pack: ${n} kiểm tra`); process.exit(bad ? 1 : 0);
