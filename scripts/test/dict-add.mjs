@@ -1,5 +1,4 @@
 // Cổng "200/200": mọi từ thí điểm (n=200) đạt ngưỡng index ở en + vi; dữ liệu bổ sung content/dict/add/* hợp lệ (docs/SEO-DICT-PAGES.md §12).
-import fs from 'node:fs';
 import { build } from '../dict/build.mjs';
 import { readJson, listAny } from '../lib/gz.mjs';
 const r = build({ n: 200, pool: 200, write: false }); let bad = 0;
