@@ -31,6 +31,7 @@
       }, null);
     }
     document.body.classList.remove('st', 'v2on'); // khung chung inner: giữ thanh trên (Back), thanh 5 tab và lề #view chung
+    if (!s) { const p = document.createElement('p'), a = document.createElement('a'); p.className = 'c'; a.className = 'btn ghost'; a.href = '#/longaudio/dialog'; a.textContent = '🎧 ' + t('Nghe hội thoại giọng người thật'); p.appendChild(a); view.appendChild(p); } // bài nghe dài giọng người thật (docs/specs/long-audio-ingest.md)
     App.bindCommon();
     view.querySelectorAll('[data-lv]').forEach(b => b.addEventListener('click', () => { R.setLevel(+b.getAttribute('data-lv')); App.roleplayV2(arg, list); }));
     view.querySelectorAll('[data-v]').forEach(b => b.addEventListener('click', async () => {
