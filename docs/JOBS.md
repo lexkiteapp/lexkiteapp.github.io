@@ -148,6 +148,7 @@ Sau mốc reset 00:00 UTC (hạn mức D1 miễn phí làm mới), thứ tự: v
 | Việc hạ nguồn | Đọc qua | Việc/lịch |
 |---|---|---|
 | `scripts/lexicon/syn-fill.mjs` – content/lexicon/syn.json – đồng nghĩa WordNet theo đúng nghĩa (dòng kho gốc + mục mở rộng theo synset đã khoá) | `loadExpand` | chạy tay/CI khi cần tính lại (WN_DIR = WordNet 3.0 từ nltk_data) |
+| `scripts/lexicon/syn-tier-apply.mjs` – content/lexicon/overrides.json – ghi cột syn (đồng nghĩa phân cấp same|easier|harder) từ content/lexicon/syn-tier.json cho từ#loại chưa có syn (dòng kho gốc + mục mở rộng) | `loadAllPlus` | chạy tay một lần sau khi PR nghĩa/syn gộp (npm run lexicon:syn-tier-apply [--write]) |
 | `scripts/content-score.mjs` – content/pipeline/SCORE.md – điểm mảng Kho từ (đếm từ#loại kể cả mở rộng 20k, độ phủ trường, ảnh) | `loadAllPlus` | content-qa.yml (score) |
 | `scripts/content-qa/learnability.mjs` – reports/learnability.json + content/pipeline/LEARN.md – thước đo 'Dễ học – dễ nhớ' (12 tiêu chí; dùng cấp CEFR kho từ cho i+1, kể cả mục mở rộng 20k) | `loadAllPlus` | content-qa.yml (score) + npm test |
 | `scripts/content-qa/level-fit.mjs` – content/pipeline/LEVEL-FIT.md + level-fit.baseline.json – cổng đúng cấp cho bài đọc/nghe (≥ 95 % từ trong cấp; cấp CEFR kho từ kể cả mục mở rộng 20k) | `loadAllPlus` | npm test |
