@@ -1,0 +1,4451 @@
+{
+ "_doc": "Vòng ngày nói + viết (Muse đợt 15, ROADMAP #2 outcomes-3-6m). theme: daily|work|exam. speak = câu nói mẫu; write = đề + 2 đáp án mẫu; errors = 3 lỗi người Việt hay mắc. Chưa có màn nạp trong app – gác bởi scripts/test/day-loop-data.mjs. Đã bỏ 6 bộ trùng ngữ nghĩa với roleplay (A1-026, A2-014, B1-021, B1-081, B1-090, C1-024).",
+ "sets": [
+  {
+   "id": "B1-001",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "remembering summers at my grandparents' house",
+   "speak": {
+    "en": "I used to spend every summer at my grandparents' house.",
+    "vi": "Ngày xưa, hè nào tôi cũng ở nhà ông bà."
+   },
+   "write": {
+    "prompt": "Write about a summer memory from your childhood. Say where you were and what you enjoyed doing.",
+    "vi": "Viết về một kỷ niệm mùa hè thời thơ ấu. Nói bạn ở đâu và thích làm gì.",
+    "models": [
+     "When I was a child, I spent my summers at my grandparents' house in the countryside. I loved picking fruit in their garden and listening to stories in the evening.",
+     "My happiest summer memories are from my grandparents' village, where I rode a bicycle with my cousins. We swam in the river almost every afternoon and ate dinner outside."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "I use to spend every summer there.",
+     "right": "I used to spend every summer there.",
+     "vi": "Thói quen trong quá khứ dùng used to; người Việt hay bỏ âm d cuối vì khó nghe."
+    },
+    {
+     "type": "preposition",
+     "wrong": "We arrived to their house in the evening.",
+     "right": "We arrived at their house in the evening.",
+     "vi": "Động từ arrive đi với at cho địa điểm nhỏ; tiếng Việt chỉ có một chữ đến nên hay dùng to."
+    },
+    {
+     "type": "plural",
+     "wrong": "We played many game in the garden.",
+     "right": "We played many games in the garden.",
+     "vi": "Sau many danh từ phải thêm s số nhiều; tiếng Việt không đổi dạng danh từ nên hay quên."
+    }
+   ]
+  },
+  {
+   "id": "B1-002",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "learning to ride a bicycle",
+   "speak": {
+    "en": "I fell off my bicycle twice before I learned.",
+    "vi": "Tôi ngã xe đạp hai lần trước khi biết đi."
+   },
+   "write": {
+    "prompt": "Write about learning to ride a bicycle. Say who helped you and how you felt.",
+    "vi": "Viết về việc học đi xe đạp. Nói ai đã giúp bạn và bạn cảm thấy thế nào.",
+    "models": [
+     "My father taught me to ride a bicycle in the park near our house. I fell off twice, but I felt very proud when I rode alone at last.",
+     "I learned to ride a bicycle when I was nine, with my older sister running beside me. At first I was scared, then I could not stop smiling."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I fell down my bicycle twice.",
+     "right": "I fell off my bicycle twice.",
+     "vi": "Ngã khỏi xe dùng fall off; dịch ngã xuống xe từng chữ nên người Việt hay nói fall down."
+    },
+    {
+     "type": "tense",
+     "wrong": "My father teach me to ride last year.",
+     "right": "My father taught me to ride last year.",
+     "vi": "Chuyện đã qua phải dùng quá khứ taught; tiếng Việt không chia động từ nên hay giữ nguyên dạng."
+    },
+    {
+     "type": "article",
+     "wrong": "I rode bicycle alone for first time.",
+     "right": "I rode a bicycle alone for the first time.",
+     "vi": "Danh từ đếm được số ít cần mạo từ và first đi với the; tiếng Việt không có mạo từ nên hay bỏ."
+    }
+   ]
+  },
+  {
+   "id": "B1-003",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "a morning walk before work",
+   "speak": {
+    "en": "I usually take a short walk before breakfast.",
+    "vi": "Tôi thường đi dạo một lúc ngắn trước bữa sáng."
+   },
+   "write": {
+    "prompt": "Write about a healthy habit you have in the morning. Say when you do it and why.",
+    "vi": "Viết về một thói quen tốt buổi sáng của bạn. Nói bạn làm lúc nào và vì sao.",
+    "models": [
+     "I take a short walk in my neighbourhood before breakfast every day. It wakes me up, and I feel calmer when I start work afterwards.",
+     "Every morning I walk around the lake near my home for twenty minutes. The fresh air helps me think clearly and gives me energy for the day."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "I make a short walk before breakfast.",
+     "right": "I take a short walk before breakfast.",
+     "vi": "Đi dạo dùng take a walk; người Việt hay dịch làm một chuyến đi thành make a walk."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I walk usually before breakfast every day.",
+     "right": "I usually walk before breakfast every day.",
+     "vi": "Trạng từ usually đứng trước động từ thường; trật tự tiếng Việt thường đặt sau nên hay đảo."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "This habit help me feel calmer.",
+     "right": "This habit helps me feel calmer.",
+     "vi": "Chủ ngữ số ít habit cần động từ thêm s; tiếng Việt không chia động từ theo chủ ngữ."
+    }
+   ]
+  },
+  {
+   "id": "B1-004",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "the washing machine stopped working",
+   "speak": {
+    "en": "Our washing machine stopped working yesterday morning.",
+    "vi": "Máy giặt nhà tôi ngừng hoạt động sáng hôm qua."
+   },
+   "write": {
+    "prompt": "Your washing machine has stopped working. Write a message to a repair shop asking for help.",
+    "vi": "Máy giặt của bạn bị hỏng. Viết tin nhắn cho tiệm sửa chữa để nhờ giúp.",
+    "models": [
+     "Hello, our washing machine stopped working yesterday and the clothes inside are still wet. Could someone come to check it this week, please?",
+     "Good morning. My washing machine makes a loud noise and then stops. Please let me know when a repair worker can visit my home."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "It stop working yesterday morning.",
+     "right": "It stopped working yesterday morning.",
+     "vi": "Việc hôm qua phải dùng quá khứ stopped; người Việt hay quên thêm ed vì không có chia thì."
+    },
+    {
+     "type": "article",
+     "wrong": "I need repair worker to come today.",
+     "right": "I need a repair worker to come today.",
+     "vi": "Danh từ số ít đếm được cần a; tiếng Việt không có mạo từ nên thường bị bỏ sót."
+    },
+    {
+     "type": "preposition",
+     "wrong": "Could someone come in this week, please?",
+     "right": "Could someone come this week, please?",
+     "vi": "This week không dùng giới từ in; dịch trong tuần này từng chữ nên người Việt hay thêm in."
+    }
+   ]
+  },
+  {
+   "id": "B1-005",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "missing the bus to class",
+   "speak": {
+    "en": "I missed the bus, so I arrived late.",
+    "vi": "Tôi lỡ xe buýt nên đến muộn."
+   },
+   "write": {
+    "prompt": "Write about a time you missed a bus or a train. Say what happened next.",
+    "vi": "Viết về một lần bạn lỡ xe buýt hoặc tàu. Nói chuyện gì xảy ra sau đó.",
+    "models": [
+     "Last Monday I missed the bus because I left home five minutes late. I had to wait for the next one, so I arrived at class after the lesson started.",
+     "I once ran to the station, but the train left without me. I called my friend, bought a coffee, and took the following train instead."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "I lost the bus this morning.",
+     "right": "I missed the bus this morning.",
+     "vi": "Lỡ chuyến xe dùng miss, còn lose là làm mất đồ; một chữ lỡ/mất trong tiếng Việt gây nhầm."
+    },
+    {
+     "type": "tense",
+     "wrong": "I arrive late because the bus was slow.",
+     "right": "I arrived late because the bus was slow.",
+     "vi": "Kể chuyện đã qua cần quá khứ arrived; tiếng Việt giữ nguyên động từ nên hay quên đổi dạng."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I waited the next bus at the stop.",
+     "right": "I waited for the next bus at the stop.",
+     "vi": "Động từ wait cần for trước tân ngữ; tiếng Việt chờ xe không có giới từ nên hay bỏ."
+    }
+   ]
+  },
+  {
+   "id": "B1-006",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "a cracked phone screen",
+   "speak": {
+    "en": "I dropped my phone and cracked the screen.",
+    "vi": "Tôi làm rơi điện thoại và làm nứt màn hình."
+   },
+   "write": {
+    "prompt": "Your phone screen is cracked. Write a message to a friend explaining what happened.",
+    "vi": "Màn hình điện thoại của bạn bị nứt. Viết tin nhắn cho bạn giải thích chuyện đã xảy ra.",
+    "models": [
+     "Hi Anna, I dropped my phone on the pavement this morning and cracked the screen. I can still use it, but I need to get it repaired soon.",
+     "Bad news: my phone fell out of my pocket while I was cycling. The screen is cracked, so please call my home number tonight instead."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "I drop my phone and the screen cracked.",
+     "right": "I dropped my phone and the screen cracked.",
+     "vi": "Hai hành động đã qua đều dùng quá khứ; người Việt hay chỉ đổi một động từ trong câu."
+    },
+    {
+     "type": "article",
+     "wrong": "Screen is cracked but phone still works.",
+     "right": "The screen is cracked but the phone still works.",
+     "vi": "Danh từ xác định cần the ở đầu câu; tiếng Việt không có mạo từ nên hay bỏ hẳn."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I need to make my phone screen repaired soon.",
+     "right": "I need to get my phone screen repaired soon.",
+     "vi": "Nhờ người khác sửa dùng get something repaired; dịch làm cho sửa thành make là lỗi hay gặp."
+    }
+   ]
+  },
+  {
+   "id": "B1-007",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "locking my keys inside the house",
+   "speak": {
+    "en": "I locked my keys inside the house again.",
+    "vi": "Tôi lại khóa chìa khóa ở trong nhà mất rồi."
+   },
+   "write": {
+    "prompt": "Write about a time you locked your keys inside. Say how you solved the problem.",
+    "vi": "Viết về một lần bạn khóa chìa khóa ở trong nhà. Nói bạn đã giải quyết thế nào.",
+    "models": [
+     "Yesterday I locked my keys inside the house when I went out to buy bread. Luckily, my neighbour had a spare key, so I did not wait long.",
+     "I once closed the door with my keys on the kitchen table. I called my sister, who lives nearby, and she brought her copy within an hour."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I left my keys in home this morning.",
+     "right": "I left my keys at home this morning.",
+     "vi": "Ở nhà dùng at home, không dùng in home; dịch trong nhà từng chữ nên hay sai giới từ."
+    },
+    {
+     "type": "article",
+     "wrong": "I forgot my keys inside house.",
+     "right": "I forgot my keys inside the house.",
+     "vi": "House xác định cần the; tiếng Việt không có mạo từ nên thường bị bỏ sót."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Was very lucky because my neighbour helped me.",
+     "right": "I was very lucky because my neighbour helped me.",
+     "vi": "Câu tiếng Anh bắt buộc có chủ ngữ I; tiếng Việt hay lược chủ ngữ nên dễ bỏ sót."
+    }
+   ]
+  },
+  {
+   "id": "B1-008",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "a leaking tap in the kitchen",
+   "speak": {
+    "en": "The kitchen tap has been leaking all night.",
+    "vi": "Vòi nước trong bếp rò rỉ suốt cả đêm."
+   },
+   "write": {
+    "prompt": "The tap in your kitchen is leaking. Write a note to your landlord asking for a repair.",
+    "vi": "Vòi nước trong bếp nhà bạn bị rò. Viết lời nhắn cho chủ nhà nhờ sửa.",
+    "models": [
+     "Hello, the kitchen tap has been leaking since last night and the floor is wet. Could you please send someone to repair it soon?",
+     "Hello, there is a problem with the tap in my kitchen. Water drips all day, so I would be grateful if you could arrange a repair."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "Water is leaking from the tap since last night.",
+     "right": "Water has been leaking from the tap since last night.",
+     "vi": "Since đi với hiện tại hoàn thành tiếp diễn; dịch từ tối qua nên hay dùng hiện tại đơn."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "The tap is broken water all night.",
+     "right": "The tap is leaking water all night.",
+     "vi": "Rò nước dùng leak; người Việt hay dùng broken chung cho mọi hỏng hóc nên câu sai nghĩa."
+    },
+    {
+     "type": "article",
+     "wrong": "Please send repair man this week.",
+     "right": "Please send a repair man this week.",
+     "vi": "Danh từ số ít cần mạo từ a; tiếng Việt không có mạo từ nên thường bị quên."
+    }
+   ]
+  },
+  {
+   "id": "B1-009",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "losing my wallet on the train",
+   "speak": {
+    "en": "I think I left my wallet on the train.",
+    "vi": "Tôi nghĩ mình đã để quên ví trên tàu."
+   },
+   "write": {
+    "prompt": "Write about losing something important while travelling. Say what you did to find it.",
+    "vi": "Viết về việc làm mất đồ quan trọng khi đi lại. Nói bạn đã làm gì để tìm lại.",
+    "models": [
+     "Last week I left my wallet on the train after a long day at work. I phoned the station at once, and a kind passenger had already handed it in.",
+     "I once lost my wallet during a train journey to visit my cousin. I checked every pocket, then asked the staff, who found it under my seat."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I left my wallet in the train.",
+     "right": "I left my wallet on the train.",
+     "vi": "Trên phương tiện công cộng dùng on the train; dịch trong tàu nên người Việt hay dùng in."
+    },
+    {
+     "type": "tense",
+     "wrong": "I phone the station and they help me.",
+     "right": "I phoned the station and they helped me.",
+     "vi": "Kể lại việc đã qua cần quá khứ cho cả hai động từ; tiếng Việt không chia thì nên hay quên."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "A passenger found it and gave to staff.",
+     "right": "A passenger found it and gave it to staff.",
+     "vi": "Động từ give cần tân ngữ it; tiếng Việt lược tân ngữ được nên hay bỏ mất."
+    }
+   ]
+  },
+  {
+   "id": "B1-010",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "a picnic ruined by rain",
+   "speak": {
+    "en": "Our picnic was ruined by sudden rain.",
+    "vi": "Buổi dã ngoại của chúng tôi bị hỏng vì mưa bất ngờ."
+   },
+   "write": {
+    "prompt": "Write about a picnic or a day out that went wrong. Say what you did instead.",
+    "vi": "Viết về một buổi dã ngoại hoặc đi chơi bị hỏng kế hoạch. Nói bạn đã làm gì thay thế.",
+    "models": [
+     "We planned a picnic by the lake, but heavy rain started as soon as we arrived. We ate our sandwiches in the car and laughed about our bad luck.",
+     "My friends and I took food to the park last Sunday, then a storm surprised us. We ran to a small cafe and played card games until the rain stopped."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "We had picnic by lake last Sunday.",
+     "right": "We had a picnic by the lake last Sunday.",
+     "vi": "Picnic và lake xác định cần mạo từ; tiếng Việt không có mạo từ nên hay bỏ cả hai."
+    },
+    {
+     "type": "word-order",
+     "wrong": "Rain heavy started when we arrived there.",
+     "right": "Heavy rain started when we arrived there.",
+     "vi": "Tính từ đứng trước danh từ trong tiếng Anh; tiếng Việt mưa lớn đặt sau nên hay đảo trật tự."
+    },
+    {
+     "type": "collocation",
+     "wrong": "We made a picnic in the park.",
+     "right": "We had a picnic in the park.",
+     "vi": "Đi dã ngoại dùng have a picnic; dịch làm buổi dã ngoại từng chữ thành make là lỗi hay gặp."
+    }
+   ]
+  },
+  {
+   "id": "B1-011",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "my grandmother's vegetable soup",
+   "speak": {
+    "en": "Nobody makes vegetable soup like my grandmother.",
+    "vi": "Không ai nấu súp rau ngon như bà tôi."
+   },
+   "write": {
+    "prompt": "Write about a dish someone in your family cooks well. Say why you like it.",
+    "vi": "Viết về một món ăn người trong gia đình bạn nấu ngon. Nói vì sao bạn thích món đó.",
+    "models": [
+     "My grandmother makes the best vegetable soup in our family, with carrots, potatoes and fresh herbs. It tastes simple, but it always reminds me of home.",
+     "Nobody in my family cooks soup like my grandmother does. She adds ginger at the end, and the warm smell fills the whole kitchen."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "Nobody make soup like my grandmother.",
+     "right": "Nobody makes soup like my grandmother.",
+     "vi": "Nobody là chủ ngữ số ít nên động từ thêm s; tiếng Việt không chia động từ nên hay quên."
+    },
+    {
+     "type": "preposition",
+     "wrong": "Her soup reminds me about home.",
+     "right": "Her soup reminds me of home.",
+     "vi": "Remind someone of something là cụm cố định; dịch nhớ về nhà nên hay dùng about."
+    },
+    {
+     "type": "plural",
+     "wrong": "She adds fresh herb at the end.",
+     "right": "She adds fresh herbs at the end.",
+     "vi": "Rau thơm nói chung dùng herbs số nhiều; tiếng Việt không thêm s nên hay giữ dạng số ít."
+    }
+   ]
+  },
+  {
+   "id": "B1-012",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "keeping a diary every evening",
+   "speak": {
+    "en": "I write in my diary every evening now.",
+    "vi": "Giờ tối nào tôi cũng viết nhật ký."
+   },
+   "write": {
+    "prompt": "Write about a small habit you started recently. Say how it helps you.",
+    "vi": "Viết về một thói quen nhỏ bạn mới bắt đầu gần đây. Nói nó giúp bạn thế nào.",
+    "models": [
+     "I started keeping a diary last month, and I write a few lines every evening. It helps me remember good moments and sleep with a clearer mind.",
+     "Every night I write down three things that happened during the day. This simple habit makes me feel grateful and less worried about small problems."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I write on my diary every evening.",
+     "right": "I write in my diary every evening.",
+     "vi": "Viết vào nhật ký dùng write in; dịch viết trên nhật ký nên người Việt hay dùng on."
+    },
+    {
+     "type": "tense",
+     "wrong": "I start this habit last month.",
+     "right": "I started this habit last month.",
+     "vi": "Last month là mốc quá khứ nên dùng started; tiếng Việt không đổi động từ nên hay quên."
+    },
+    {
+     "type": "plural",
+     "wrong": "This habit helps me remember good moment.",
+     "right": "This habit helps me remember good moments.",
+     "vi": "Sau good nói chung dùng moments số nhiều; tiếng Việt không đổi dạng danh từ nên hay thiếu s."
+    }
+   ]
+  },
+  {
+   "id": "B1-013",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "reading before going to sleep",
+   "speak": {
+    "en": "Reading in bed helps me fall asleep faster.",
+    "vi": "Đọc sách trên giường giúp tôi ngủ nhanh hơn."
+   },
+   "write": {
+    "prompt": "Write about what you usually do before going to sleep. Say why you enjoy it.",
+    "vi": "Viết về việc bạn thường làm trước khi đi ngủ. Nói vì sao bạn thích việc đó.",
+    "models": [
+     "Before bed, I read a few pages of a novel and drink warm water. This quiet routine helps me forget work and fall asleep more easily.",
+     "I usually listen to soft music and read in bed for fifteen minutes. It slows my thoughts down, so I sleep better through the night."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "Reading helps me fall in sleep faster.",
+     "right": "Reading helps me fall asleep faster.",
+     "vi": "Đi vào giấc ngủ là cụm cố định fall asleep; dịch rơi vào giấc ngủ nên hay nói fall in sleep."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I read usually in bed before sleep.",
+     "right": "I usually read in bed before sleep.",
+     "vi": "Usually đứng trước động từ thường; trật tự tiếng Việt thường đọc thường xuyên nên hay đặt sai chỗ."
+    },
+    {
+     "type": "article",
+     "wrong": "I read novel for fifteen minutes.",
+     "right": "I read a novel for fifteen minutes.",
+     "vi": "Danh từ đếm được số ít cần a; tiếng Việt đọc tiểu thuyết không cần mạo từ nên hay bỏ."
+    }
+   ]
+  },
+  {
+   "id": "B1-014",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "a power cut during dinner",
+   "speak": {
+    "en": "The lights went out in the middle of dinner.",
+    "vi": "Đèn tắt ngay giữa bữa tối."
+   },
+   "write": {
+    "prompt": "Write about a time the electricity went out at home. Say what your family did.",
+    "vi": "Viết về một lần nhà bạn mất điện. Nói gia đình bạn đã làm gì.",
+    "models": [
+     "Last night the lights went out while we were eating dinner together. My mother lit some candles, and we finished our meal while telling funny stories.",
+     "During a storm last summer, our house lost electricity for two hours. We played board games by candlelight and actually enjoyed the quiet evening."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "The electricity was broken during our dinner.",
+     "right": "The electricity went out during our dinner.",
+     "vi": "Mất điện nói go out hoặc lose power; dùng broken chung cho hỏng hóc là lỗi hay gặp."
+    },
+    {
+     "type": "tense",
+     "wrong": "My mother light candles and we eat together.",
+     "right": "My mother lit candles and we ate together.",
+     "vi": "Kể chuyện đã qua cần lit và ate; động từ bất quy tắc hay bị giữ nguyên dạng."
+    },
+    {
+     "type": "plural",
+     "wrong": "We played board game by candlelight.",
+     "right": "We played board games by candlelight.",
+     "vi": "Chơi nhiều trò dùng board games số nhiều; tiếng Việt không thêm s nên hay giữ số ít."
+    }
+   ]
+  },
+  {
+   "id": "B1-015",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "a flat bicycle tyre going home",
+   "speak": {
+    "en": "My bicycle tyre went flat halfway home.",
+    "vi": "Lốp xe đạp của tôi bị xẹp giữa đường về nhà."
+   },
+   "write": {
+    "prompt": "Write about a problem with your bicycle or motorbike. Say how you got home.",
+    "vi": "Viết về một sự cố với xe đạp hoặc xe máy của bạn. Nói bạn về nhà bằng cách nào.",
+    "models": [
+     "Yesterday my bicycle tyre went flat halfway home, so I walked beside the bike for twenty minutes. A small repair shop near the market fixed it quickly.",
+     "On my way home last Friday, my bicycle tyre suddenly went flat. I pushed the bike to the nearest shop and took a bus for the rest of the journey."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "My tyre was empty on the way home.",
+     "right": "My tyre went flat on the way home.",
+     "vi": "Lốp xẹp dùng go flat; dịch hết hơi từng chữ thành empty là lỗi chọn từ hay gặp."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I walked to home beside my bicycle.",
+     "right": "I walked home beside my bicycle.",
+     "vi": "Home là trạng từ nên không dùng to home; dịch về nhà từng chữ nên hay thêm to."
+    },
+    {
+     "type": "tense",
+     "wrong": "A repair shop fix it very quickly.",
+     "right": "A repair shop fixed it very quickly.",
+     "vi": "Việc đã xong dùng quá khứ fixed; tiếng Việt không chia thì nên hay giữ nguyên fix."
+    }
+   ]
+  },
+  {
+   "id": "B1-016",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "forgetting a close friend's birthday",
+   "speak": {
+    "en": "I completely forgot Emma's birthday last week.",
+    "vi": "Tuần trước tôi quên béng sinh nhật của Emma."
+   },
+   "write": {
+    "prompt": "You forgot a friend's birthday. Write a short message saying sorry and suggesting a plan.",
+    "vi": "Bạn quên sinh nhật một người bạn. Viết tin nhắn ngắn xin lỗi và gợi ý một kế hoạch.",
+    "models": [
+     "Hi Emma, I am so sorry I forgot your birthday last week. Can I take you out for lunch this Saturday to celebrate properly?",
+     "Dear Anna, please forgive me for missing your birthday yesterday. I would love to buy you a cake and spend Sunday afternoon together."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I am sorry about forget your birthday.",
+     "right": "I am sorry for forgetting your birthday.",
+     "vi": "Sorry for cộng động từ thêm ing; dịch xin lỗi về việc quên nên hay dùng about và nguyên mẫu."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I forgot completely your birthday last week.",
+     "right": "I completely forgot your birthday last week.",
+     "vi": "Completely thường đứng trước động từ chính; trật tự tiếng Việt quên béng đặt sau nên hay đảo."
+    },
+    {
+     "type": "article",
+     "wrong": "Can I buy cake for you tomorrow?",
+     "right": "Can I buy a cake for you tomorrow?",
+     "vi": "Cake đếm được số ít cần a; tiếng Việt mua bánh không cần mạo từ nên hay bỏ."
+    }
+   ]
+  },
+  {
+   "id": "B1-017",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "my first trip travelling alone",
+   "speak": {
+    "en": "Travelling alone for the first time felt exciting.",
+    "vi": "Đi du lịch một mình lần đầu cảm giác rất hào hứng."
+   },
+   "write": {
+    "prompt": "Write about the first time you travelled alone. Say where you went and what you learned.",
+    "vi": "Viết về lần đầu bạn đi du lịch một mình. Nói bạn đi đâu và học được gì.",
+    "models": [
+     "I travelled alone to a coastal town when I was twenty and stayed in a small family hotel. I learned to plan my days and ask strangers for directions confidently.",
+     "My first solo trip was to the mountains, with only a backpack and a paper map. It felt scary at first, but I became more independent by the end."
+    ]
+   },
+   "errors": [
+    {
+     "type": "missing-subject",
+     "wrong": "Was exciting to travel alone first time.",
+     "right": "It was exciting to travel alone for the first time.",
+     "vi": "Câu cần chủ ngữ giả It; tiếng Việt lược chủ ngữ được nên người học hay bỏ mất."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I arrived the coastal town in the morning.",
+     "right": "I arrived in the coastal town in the morning.",
+     "vi": "Arrive in dùng cho thành phố, arrive at cho nơi nhỏ; tiếng Việt chỉ có đến nên hay bỏ giới từ."
+    },
+    {
+     "type": "plural",
+     "wrong": "I asked stranger for directions many times.",
+     "right": "I asked strangers for directions many times.",
+     "vi": "Người lạ nói chung dùng số nhiều strangers; tiếng Việt không đổi dạng danh từ nên hay quên s."
+    }
+   ]
+  },
+  {
+   "id": "B1-018",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "an umbrella broken by strong wind",
+   "speak": {
+    "en": "The wind turned my umbrella inside out.",
+    "vi": "Gió thổi chiếc ô của tôi lật ngược ra ngoài."
+   },
+   "write": {
+    "prompt": "Write about bad weather that caused you a problem. Say what you did about it.",
+    "vi": "Viết về thời tiết xấu gây rắc rối cho bạn. Nói bạn đã xử lý thế nào.",
+    "models": [
+     "This morning strong wind turned my umbrella inside out on the way to the station. I arrived at work with wet shoes, so I changed into dry socks.",
+     "Last winter a sudden storm broke my umbrella while I was crossing the bridge. I ran into a bookshop and waited there until the rain became lighter."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "Wind broke my umbrella this morning.",
+     "right": "The wind broke my umbrella this morning.",
+     "vi": "Wind xác định trong ngữ cảnh cần the; tiếng Việt không có mạo từ nên hay bỏ ở đầu câu."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "My umbrella was turned opposite by wind.",
+     "right": "My umbrella was turned inside out by the wind.",
+     "vi": "Lật ngược ô dùng inside out; dịch ngược từng chữ thành opposite là lỗi chọn từ hay gặp."
+    },
+    {
+     "type": "tense",
+     "wrong": "I run into a shop and wait there.",
+     "right": "I ran into a shop and waited there.",
+     "vi": "Kể lại việc đã qua cần quá khứ ran và waited; tiếng Việt giữ nguyên động từ nên hay quên."
+    }
+   ]
+  },
+  {
+   "id": "B1-019",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "practising the piano after dinner",
+   "speak": {
+    "en": "I practise the piano for half an hour daily.",
+    "vi": "Tôi luyện đàn piano nửa tiếng mỗi ngày."
+   },
+   "write": {
+    "prompt": "Write about something you practise regularly. Say how you keep the habit going.",
+    "vi": "Viết về một việc bạn luyện tập thường xuyên. Nói bạn duy trì thói quen đó thế nào.",
+    "models": [
+     "I practise the piano for half an hour after dinner, even on busy days. Playing a little every day helps me improve slowly without feeling tired.",
+     "Every evening I play the piano before I check my phone. Keeping the instrument open reminds me to practise, so I rarely miss a day."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I practise the piano in half an hour daily.",
+     "right": "I practise the piano for half an hour daily.",
+     "vi": "Thời lượng dùng for, không dùng in; dịch trong nửa tiếng từng chữ nên hay sai giới từ."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Playing a little every day help me improve.",
+     "right": "Playing a little every day helps me improve.",
+     "vi": "Chủ ngữ là danh động từ playing số ít nên dùng helps; hay nhầm vì câu dài."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I make practice on the piano daily.",
+     "right": "I practise the piano daily.",
+     "vi": "Luyện đàn dùng practise the piano; dịch tập luyện thành make practice là lỗi kết hợp từ."
+    }
+   ]
+  },
+  {
+   "id": "B1-020",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "repairing my favourite old shoes",
+   "speak": {
+    "en": "I had my favourite shoes repaired yesterday.",
+    "vi": "Hôm qua tôi đã mang đôi giày yêu thích đi sửa."
+   },
+   "write": {
+    "prompt": "Write about an old thing you repaired instead of buying a new one. Say why.",
+    "vi": "Viết về một món đồ cũ bạn sửa thay vì mua mới. Nói lý do của bạn.",
+    "models": [
+     "Instead of buying new shoes, I had my favourite old pair repaired near the market. They are comfortable, and repairing them was cheaper and better for the environment.",
+     "I took my worn-out walking shoes to a small repair shop last week. The new soles feel strong, so I can keep using shoes that already fit me well."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "I made my favourite shoes repaired yesterday.",
+     "right": "I had my favourite shoes repaired yesterday.",
+     "vi": "Nhờ thợ sửa dùng have something repaired; dịch làm cho sửa thành make là lỗi hay gặp."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I bought shoes new instead of repairing them.",
+     "right": "I bought new shoes instead of repairing them.",
+     "vi": "Tính từ new đứng trước danh từ; tiếng Việt giày mới đặt sau nên hay đảo trật tự."
+    },
+    {
+     "type": "plural",
+     "wrong": "My old shoe are very comfortable.",
+     "right": "My old shoes are very comfortable.",
+     "vi": "Giày đi thành đôi nên dùng shoes số nhiều; tiếng Việt không phân biệt nên hay thiếu s."
+    }
+   ]
+  },
+  {
+   "id": "B1-022",
+   "level": "B1",
+   "theme": "work",
+   "topic": "asking my manager for feedback",
+   "speak": {
+    "en": "Could you give me some feedback on this draft?",
+    "vi": "Anh/chị cho em nhận xét về bản nháp này được không?"
+   },
+   "write": {
+    "prompt": "Write a polite message to your manager asking for feedback on your work.",
+    "vi": "Viết tin nhắn lịch sự gửi quản lý để xin nhận xét về công việc của bạn.",
+    "models": [
+     "Hello, I have finished the first draft of the proposal and would value your feedback. Please let me know which parts need clearer examples or stronger reasons.",
+     "Good afternoon. Could you look at my draft when you have time? I especially want to know whether the introduction is clear enough for new customers."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "Please give me some feedbacks on this draft.",
+     "right": "Please give me some feedback on this draft.",
+     "vi": "Feedback là danh từ không đếm được, không thêm s; người Việt hay thêm s cho mọi danh từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I need feedback about my proposal.",
+     "right": "I need feedback on my proposal.",
+     "vi": "Nhận xét về một bản thảo dùng feedback on; dịch về nên hay dùng about."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Hope you can check my draft soon.",
+     "right": "I hope you can check my draft soon.",
+     "vi": "Câu công việc vẫn cần chủ ngữ I; tiếng Việt lược chủ ngữ nên hay bỏ trong email."
+    }
+   ]
+  },
+  {
+   "id": "B1-023",
+   "level": "B1",
+   "theme": "work",
+   "topic": "missing a deadline for a report",
+   "speak": {
+    "en": "I am afraid the report will be late.",
+    "vi": "Tôi e là bản báo cáo sẽ bị chậm."
+   },
+   "write": {
+    "prompt": "You will miss a deadline for a report. Write a message explaining the problem and your new plan.",
+    "vi": "Bạn sẽ trễ hạn một bản báo cáo. Viết tin nhắn giải thích vấn đề và kế hoạch mới.",
+    "models": [
+     "I am sorry, but the report will be one day late because some sales figures arrived late. I will finish the final version by tomorrow afternoon and update you tonight.",
+     "Unfortunately, I cannot complete the report today as planned. I need more time to check the data carefully, so I will send it before noon tomorrow."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I will send it until tomorrow afternoon.",
+     "right": "I will send it by tomorrow afternoon.",
+     "vi": "Hạn chót dùng by, còn until là kéo dài tới; dịch đến mai nên hay nhầm hai giới từ."
+    },
+    {
+     "type": "tense",
+     "wrong": "The figures arrive late yesterday.",
+     "right": "The figures arrived late yesterday.",
+     "vi": "Việc hôm qua dùng quá khứ arrived; tiếng Việt không đổi động từ nên hay quên ed."
+    },
+    {
+     "type": "article",
+     "wrong": "I will finish final version tomorrow.",
+     "right": "I will finish the final version tomorrow.",
+     "vi": "Bản cuối xác định cần the; tiếng Việt không có mạo từ nên thường bị bỏ sót."
+    }
+   ]
+  },
+  {
+   "id": "B1-024",
+   "level": "B1",
+   "theme": "work",
+   "topic": "starting a short team meeting",
+   "speak": {
+    "en": "Shall we start with a quick update from everyone?",
+    "vi": "Chúng ta bắt đầu bằng cập nhật nhanh của mọi người nhé?"
+   },
+   "write": {
+    "prompt": "Write the opening lines for a short team meeting. Say the purpose and the first topic.",
+    "vi": "Viết phần mở đầu cho một cuộc họp nhóm ngắn. Nói mục đích và chủ đề đầu tiên.",
+    "models": [
+     "Good morning, everyone. Today we need to agree on the launch date, so let us start with a quick update from each team member.",
+     "Thanks for coming, everyone. This meeting will take twenty minutes, and first we will review the problems from last week together."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "Let us make a quick update from everyone.",
+     "right": "Let us have a quick update from everyone.",
+     "vi": "Cập nhật trong họp dùng have an update; dịch làm cập nhật thành make là lỗi hay gặp."
+    },
+    {
+     "type": "word-order",
+     "wrong": "We will review last week problems first.",
+     "right": "We will review last week's problems first.",
+     "vi": "Cần sở hữu cách last week's trước problems; tiếng Việt không có dạng này nên hay bỏ dấu sở hữu."
+    },
+    {
+     "type": "plural",
+     "wrong": "Each team members will speak for a minute.",
+     "right": "Each team member will speak for a minute.",
+     "vi": "Sau each danh từ số ít member; người Việt hay thêm s vì nghĩ nhiều người."
+    }
+   ]
+  },
+  {
+   "id": "B1-025",
+   "level": "B1",
+   "theme": "work",
+   "topic": "reporting finished tasks to my team",
+   "speak": {
+    "en": "I have sent the updated list to everyone.",
+    "vi": "Tôi đã gửi danh sách đã cập nhật cho mọi người."
+   },
+   "write": {
+    "prompt": "Write a message to your team reporting the tasks you finished today.",
+    "vi": "Viết tin nhắn cho nhóm báo cáo các việc bạn đã hoàn thành hôm nay.",
+    "models": [
+     "Hi everyone, I have updated the customer list and sent it to the whole team. The meeting notes are also ready in our shared folder for checking.",
+     "Today I finished the price list, answered the pending emails and booked the meeting room. Please tell me if anything else needs my attention."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "I have sent the list yesterday afternoon.",
+     "right": "I sent the list yesterday afternoon.",
+     "vi": "Yesterday đi với quá khứ đơn, không dùng have sent; người Việt hay trộn hai thì này."
+    },
+    {
+     "type": "preposition",
+     "wrong": "The notes are ready on our shared folder.",
+     "right": "The notes are ready in our shared folder.",
+     "vi": "Trong thư mục dùng in; dịch trên thư mục từng chữ nên hay dùng on."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "I updated the list and sent to everyone.",
+     "right": "I updated the list and sent it to everyone.",
+     "vi": "Send cần tân ngữ it; tiếng Việt lược tân ngữ được nên câu tiếng Anh hay thiếu."
+    }
+   ]
+  },
+  {
+   "id": "B1-026",
+   "level": "B1",
+   "theme": "work",
+   "topic": "asking a colleague to review slides",
+   "speak": {
+    "en": "Would you mind checking my slides before Friday?",
+    "vi": "Bạn kiểm tra giúp mình các slide trước thứ Sáu được không?"
+   },
+   "write": {
+    "prompt": "Write a message asking a colleague to review your presentation slides.",
+    "vi": "Viết tin nhắn nhờ đồng nghiệp xem lại các slide thuyết trình của bạn.",
+    "models": [
+     "Hi James, would you mind checking my slides before Friday's meeting? I want to be sure the charts are clear and the order makes sense.",
+     "Hello Anna, could you review my presentation when you have a moment? Your comments on the opening slide would be especially helpful for me."
+    ]
+   },
+   "errors": [
+    {
+     "type": "other",
+     "wrong": "Would you mind to check my slides?",
+     "right": "Would you mind checking my slides?",
+     "vi": "Sau would you mind dùng động từ thêm ing; người Việt hay dùng to check như cấu trúc nhờ vả khác."
+    },
+    {
+     "type": "preposition",
+     "wrong": "Please check my slides until Friday.",
+     "right": "Please check my slides by Friday.",
+     "vi": "Trước hạn thứ Sáu dùng by; dịch đến thứ Sáu nên hay nhầm until."
+    },
+    {
+     "type": "article",
+     "wrong": "I want to be sure charts are clear.",
+     "right": "I want to be sure the charts are clear.",
+     "vi": "Biểu đồ xác định trong slide cần the; tiếng Việt không có mạo từ nên hay bỏ."
+    }
+   ]
+  },
+  {
+   "id": "B1-027",
+   "level": "B1",
+   "theme": "work",
+   "topic": "explaining a delay to my team",
+   "speak": {
+    "en": "The new materials have not arrived yet.",
+    "vi": "Vật liệu mới vẫn chưa đến."
+   },
+   "write": {
+    "prompt": "Materials for your project are delayed. Write a message to your team explaining the new schedule.",
+    "vi": "Vật liệu cho dự án của bạn bị chậm. Viết tin nhắn cho nhóm giải thích lịch mới.",
+    "models": [
+     "Team, the new materials have not arrived yet, so we cannot start building the display today. We will prepare the labels instead and begin assembly on Thursday.",
+     "I am sorry for the change of plan: our delivery is delayed by two days. Let us finish the written parts first, then complete the display when the boxes arrive."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "The materials have not arrive yet.",
+     "right": "The materials have not arrived yet.",
+     "vi": "Hiện tại hoàn thành cần phân từ arrived; người Việt hay giữ nguyên động từ sau have."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "The new materials has not arrived yet.",
+     "right": "The new materials have not arrived yet.",
+     "vi": "Materials số nhiều nên dùng have; hay nhầm vì delivery số ít đứng gần trong ý nghĩ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "We will begin assembly in Thursday.",
+     "right": "We will begin assembly on Thursday.",
+     "vi": "Ngày cụ thể dùng on Thursday; dịch vào thứ Năm nên hay dùng in."
+    }
+   ]
+  },
+  {
+   "id": "B1-028",
+   "level": "B1",
+   "theme": "work",
+   "topic": "preparing notes before a meeting",
+   "speak": {
+    "en": "I always prepare my notes before a meeting.",
+    "vi": "Tôi luôn chuẩn bị ghi chú trước cuộc họp."
+   },
+   "write": {
+    "prompt": "Write about how you prepare for an important meeting at work.",
+    "vi": "Viết về cách bạn chuẩn bị cho một cuộc họp quan trọng ở nơi làm việc.",
+    "models": [
+     "Before an important meeting, I read the agenda and write down my main questions. I also check last week's notes so I do not repeat old points.",
+     "I prepare for meetings by listing three things I must say and one decision we need. This keeps me focused and saves time for everyone."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I read agenda before every meeting.",
+     "right": "I read the agenda before every meeting.",
+     "vi": "Chương trình họp xác định cần the; tiếng Việt không có mạo từ nên thường bỏ."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I write down questions main before meetings.",
+     "right": "I write down my main questions before meetings.",
+     "vi": "Tính từ main đứng trước questions; tiếng Việt câu hỏi chính đặt sau nên hay đảo."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I make ready my notes before meetings.",
+     "right": "I prepare my notes before meetings.",
+     "vi": "Chuẩn bị ghi chú dùng prepare my notes; dịch làm sẵn từng chữ thành make ready là lỗi hay gặp."
+    }
+   ]
+  },
+  {
+   "id": "B1-029",
+   "level": "B1",
+   "theme": "work",
+   "topic": "asking for clearer instructions at work",
+   "speak": {
+    "en": "Sorry, could you explain that part again, please?",
+    "vi": "Xin lỗi, anh/chị giải thích lại phần đó được không ạ?"
+   },
+   "write": {
+    "prompt": "Write a polite message asking your manager to explain a task more clearly.",
+    "vi": "Viết tin nhắn lịch sự nhờ quản lý giải thích một nhiệm vụ rõ hơn.",
+    "models": [
+     "Hello, thank you for explaining the new task this morning. Could you clarify the final step, please, so I do not prepare the wrong documents?",
+     "Sorry to trouble you, but I am not sure which customers to contact first. Could you give me an example of the order you would prefer?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "Could you explain me that part again?",
+     "right": "Could you explain that part to me again?",
+     "vi": "Explain không đi thẳng với người, phải explain something to someone; dịch giải thích cho tôi nên hay sai."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I am not sure about which customers contact first.",
+     "right": "I am not sure which customers to contact first.",
+     "vi": "Sau sure dùng mệnh đề which và to contact; dịch không chắc về nên hay thêm about thừa."
+    },
+    {
+     "type": "article",
+     "wrong": "Could you give me example of the order?",
+     "right": "Could you give me an example of the order?",
+     "vi": "Example số ít cần an; tiếng Việt không có mạo từ nên hay bỏ trước danh từ."
+    }
+   ]
+  },
+  {
+   "id": "B1-030",
+   "level": "B1",
+   "theme": "work",
+   "topic": "apologising for sending a file late",
+   "speak": {
+    "en": "Sorry for sending the file later than promised.",
+    "vi": "Xin lỗi vì gửi tệp muộn hơn đã hứa."
+   },
+   "write": {
+    "prompt": "Write a message to your team apologising for sending an important file late.",
+    "vi": "Viết tin nhắn cho nhóm xin lỗi vì gửi một tệp quan trọng muộn.",
+    "models": [
+     "Hi everyone, I am sorry for sending the budget file later than promised. I checked the figures twice, and the final version is attached to this message.",
+     "Please accept my apologies for the late file. A mistake in the table took longer to fix than I expected, but everything is correct now."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "Sorry for send the file late.",
+     "right": "Sorry for sending the file late.",
+     "vi": "Sau sorry for dùng động từ thêm ing; tiếng Việt xin lỗi vì gửi không đổi dạng nên hay dùng nguyên mẫu."
+    },
+    {
+     "type": "tense",
+     "wrong": "A mistake in the table take a long time to fix.",
+     "right": "A mistake in the table took a long time to fix.",
+     "vi": "Việc đã qua dùng took; động từ bất quy tắc hay bị giữ nguyên dạng take."
+    },
+    {
+     "type": "article",
+     "wrong": "The final version is attached to message.",
+     "right": "The final version is attached to this message.",
+     "vi": "Message xác định cần this hoặc the; tiếng Việt không có mạo từ nên câu hay thiếu."
+    }
+   ]
+  },
+  {
+   "id": "B1-031",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "wearing school uniforms every day",
+   "speak": {
+    "en": "I think school uniforms make mornings much easier.",
+    "vi": "Tôi nghĩ đồng phục học sinh giúp buổi sáng dễ dàng hơn nhiều."
+   },
+   "write": {
+    "prompt": "Do you think students should wear school uniforms? Write a short paragraph with your opinion, one reason and one example.",
+    "vi": "Bạn có nghĩ học sinh nên mặc đồng phục không? Viết đoạn ngắn nêu ý kiến, một lý do và một ví dụ.",
+    "models": [
+     "I think students should wear school uniforms because nobody needs to worry about fashion in the morning. For example, my sister gets ready quickly and feels equal to her classmates.",
+     "In my opinion, school uniforms are a good idea since they save families time and money. For instance, parents buy fewer clothes, and students focus more on lessons than appearance."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "Students should wear school uniforms every days.",
+     "right": "Students should wear school uniforms every day.",
+     "vi": "Sau every danh từ số ít day; người Việt hay thêm s vì nghĩ nhiều ngày."
+    },
+    {
+     "type": "preposition",
+     "wrong": "Uniforms help students focus in lessons.",
+     "right": "Uniforms help students focus on lessons.",
+     "vi": "Focus đi với on; dịch tập trung vào bài học nên người Việt hay dùng in."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "Uniforms make students feel same with classmates.",
+     "right": "Uniforms make students feel equal to classmates.",
+     "vi": "Bình đẳng dùng equal to; dịch giống như từng chữ thành same with là lỗi chọn từ."
+    }
+   ]
+  },
+  {
+   "id": "B1-032",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "doing homework at the weekend",
+   "speak": {
+    "en": "Weekends should leave some time for rest.",
+    "vi": "Cuối tuần nên để lại chút thời gian nghỉ ngơi."
+   },
+   "write": {
+    "prompt": "Should students do homework at the weekend? Write a short paragraph with your opinion, one reason and one example.",
+    "vi": "Học sinh có nên làm bài tập vào cuối tuần không? Viết đoạn ngắn nêu ý kiến, một lý do và một ví dụ.",
+    "models": [
+     "I believe students should do a little homework at the weekend because it keeps new lessons fresh in their minds. For example, reviewing vocabulary on Sunday helps me remember words on Monday.",
+     "In my view, weekends should be mostly free, since rest helps students return to school with energy. For instance, after a family trip, I concentrate much better in Monday lessons."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I review vocabulary in Sunday morning.",
+     "right": "I review vocabulary on Sunday morning.",
+     "vi": "Buổi sáng ngày cụ thể dùng on Sunday morning; dịch vào sáng chủ nhật nên hay dùng in."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Rest help students return with energy.",
+     "right": "Rest helps students return with energy.",
+     "vi": "Rest là danh từ không đếm được số ít nên dùng helps; tiếng Việt không chia động từ nên hay quên s."
+    },
+    {
+     "type": "article",
+     "wrong": "Weekend should be mostly free for students.",
+     "right": "The weekend should be mostly free for students.",
+     "vi": "Weekend xác định cần the ở đầu câu; tiếng Việt không có mạo từ nên hay bỏ."
+    }
+   ]
+  },
+  {
+   "id": "B1-033",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "keeping a pet at home",
+   "speak": {
+    "en": "A pet can teach children to be responsible.",
+    "vi": "Một thú cưng có thể dạy trẻ biết có trách nhiệm."
+   },
+   "write": {
+    "prompt": "Is keeping a pet at home a good idea? Write a short paragraph with your opinion, one reason and one example.",
+    "vi": "Nuôi thú cưng ở nhà có phải ý hay không? Viết đoạn ngắn nêu ý kiến, một lý do và một ví dụ.",
+    "models": [
+     "I think keeping a pet is a good idea because children learn to care for another living thing. For example, my cousin feeds her cat every morning before school without being reminded.",
+     "In my opinion, families should keep a pet only if they have enough time, since animals need daily attention. For instance, a dog left alone all day may become noisy and unhappy."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "Children learn to take care another animal.",
+     "right": "Children learn to take care of another animal.",
+     "vi": "Take care of là cụm cố định cần of; tiếng Việt chăm sóc không có giới từ nên hay bỏ."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My cousin feed her cat every morning.",
+     "right": "My cousin feeds her cat every morning.",
+     "vi": "Thói quen hằng ngày với chủ ngữ số ít cần feeds; tiếng Việt không chia động từ nên hay thiếu s."
+    },
+    {
+     "type": "word-order",
+     "wrong": "A dog alone all day may become unhappy.",
+     "right": "A dog left alone all day may become unhappy.",
+     "vi": "Cần phân từ left bổ nghĩa cho dog; dịch chó một mình từng chữ làm câu thiếu động từ."
+    }
+   ]
+  },
+  {
+   "id": "B1-034",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "cycling to school instead of driving",
+   "speak": {
+    "en": "Cycling to school keeps students fit and awake.",
+    "vi": "Đạp xe đến trường giúp học sinh khỏe và tỉnh táo."
+   },
+   "write": {
+    "prompt": "Should students cycle to school instead of travelling by car? Write a short paragraph with your opinion, one reason and one example.",
+    "vi": "Học sinh có nên đạp xe đến trường thay vì đi ô tô không? Viết đoạn ngắn nêu ý kiến, một lý do và một ví dụ.",
+    "models": [
+     "I believe students should cycle to school when the journey is short because it keeps them fit. For example, my neighbour cycles daily and arrives awake, while car passengers often feel sleepy.",
+     "In my view, cycling is better than driving for short school journeys, since it saves money and reduces traffic. For instance, our street is much quieter when families leave their cars at home."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I go to school with bicycle every day.",
+     "right": "I go to school by bicycle every day.",
+     "vi": "Phương tiện dùng by bicycle; dịch đi bằng xe thành with là lỗi giới từ hay gặp."
+    },
+    {
+     "type": "plural",
+     "wrong": "Car passenger often feel sleepy in the morning.",
+     "right": "Car passengers often feel sleepy in the morning.",
+     "vi": "Hành khách nói chung dùng số nhiều passengers; tiếng Việt không đổi dạng nên hay thiếu s."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "Cycling helps students keep health and awake.",
+     "right": "Cycling helps students stay fit and awake.",
+     "vi": "Khỏe mạnh dùng fit hoặc healthy, không dùng danh từ health sau keep; dịch giữ sức khỏe gây lỗi này."
+    }
+   ]
+  },
+  {
+   "id": "B1-035",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "learning to swim as a child",
+   "speak": {
+    "en": "Every child should learn to swim safely.",
+    "vi": "Mọi trẻ em đều nên học bơi an toàn."
+   },
+   "write": {
+    "prompt": "Should every child learn to swim? Write a short paragraph with your opinion, one reason and one example.",
+    "vi": "Mọi trẻ em có nên học bơi không? Viết đoạn ngắn nêu ý kiến, một lý do và một ví dụ.",
+    "models": [
+     "I think every child should learn to swim because it is an important safety skill near water. For example, my younger brother became confident at the beach after only one summer of lessons.",
+     "In my opinion, swimming lessons are worth the time, since children gain exercise and confidence together. For instance, shy students in my class made friends while practising in the pool."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "Swimming is important safety skill for children.",
+     "right": "Swimming is an important safety skill for children.",
+     "vi": "Skill số ít cần an trước important; tiếng Việt không có mạo từ nên hay bỏ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "He became confident in the beach.",
+     "right": "He became confident at the beach.",
+     "vi": "Ở bãi biển dùng at the beach; dịch trong bãi biển nên người Việt hay dùng in."
+    },
+    {
+     "type": "tense",
+     "wrong": "My brother become confident after one summer.",
+     "right": "My brother became confident after one summer.",
+     "vi": "Chuyện đã qua dùng became; động từ bất quy tắc become hay bị giữ nguyên dạng."
+    }
+   ]
+  },
+  {
+   "id": "B1-036",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "eating breakfast before school or work",
+   "speak": {
+    "en": "Breakfast gives me energy for the whole morning.",
+    "vi": "Bữa sáng cho tôi năng lượng suốt buổi sáng."
+   },
+   "write": {
+    "prompt": "Is eating breakfast every day important? Write a short paragraph with your opinion, one reason and one example.",
+    "vi": "Ăn sáng mỗi ngày có quan trọng không? Viết đoạn ngắn nêu ý kiến, một lý do và một ví dụ.",
+    "models": [
+     "I believe breakfast is important because it gives people energy to concentrate in the morning. For example, when I eat eggs and bread, I do not feel hungry during my first lessons.",
+     "In my view, a simple breakfast is better than skipping the meal, since an empty stomach makes people tired. For instance, my friend often feels dizzy at school when she eats nothing."
+    ]
+   },
+   "errors": [
+    {
+     "type": "missing-subject",
+     "wrong": "Is important to eat breakfast every day.",
+     "right": "It is important to eat breakfast every day.",
+     "vi": "Câu cần chủ ngữ giả It; tiếng Việt quan trọng là... lược chủ ngữ nên hay bỏ."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "I feel hungry and cannot concentrate myself.",
+     "right": "I feel hungry and cannot concentrate.",
+     "vi": "Concentrate không cần myself; dịch tập trung bản thân từng chữ nên hay thêm thừa."
+    },
+    {
+     "type": "preposition",
+     "wrong": "She feels dizzy in school without breakfast.",
+     "right": "She feels dizzy at school without breakfast.",
+     "vi": "Ở trường dùng at school; dịch trong trường nên người Việt hay dùng in."
+    }
+   ]
+  },
+  {
+   "id": "B1-037",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "having a part-time job as a student",
+   "speak": {
+    "en": "A part-time job can teach students useful skills.",
+    "vi": "Một công việc bán thời gian có thể dạy học sinh kỹ năng hữu ích."
+   },
+   "write": {
+    "prompt": "Should students have a part-time job? Write a short paragraph with your opinion, one reason and one example.",
+    "vi": "Học sinh có nên làm việc bán thời gian không? Viết đoạn ngắn nêu ý kiến, một lý do và một ví dụ.",
+    "models": [
+     "I think a part-time job is good for older students because it teaches them to manage money and time. For example, my friend works in a bookshop on Saturdays and saves for her bicycle.",
+     "In my opinion, students should work only a few hours a week, since study must come first. For instance, a classmate who worked every evening became too tired to finish his homework."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "A part-time job teaches students manage money.",
+     "right": "A part-time job teaches students to manage money.",
+     "vi": "Teach someone to do something cần to; dịch dạy quản lý tiền từng chữ nên hay bỏ to."
+    },
+    {
+     "type": "article",
+     "wrong": "She works in bookshop on Saturdays.",
+     "right": "She works in a bookshop on Saturdays.",
+     "vi": "Bookshop số ít chưa xác định cần a; tiếng Việt không có mạo từ nên hay bỏ."
+    },
+    {
+     "type": "tense",
+     "wrong": "He become too tired to finish his homework.",
+     "right": "He became too tired to finish his homework.",
+     "vi": "Kể chuyện đã qua dùng became; động từ bất quy tắc become hay bị giữ nguyên dạng."
+    }
+   ]
+  },
+  {
+   "id": "B1-038",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "studying in a quiet library",
+   "speak": {
+    "en": "I concentrate best in a quiet library.",
+    "vi": "Tôi tập trung tốt nhất trong thư viện yên tĩnh."
+   },
+   "write": {
+    "prompt": "Is a library the best place to study? Write a short paragraph with your opinion, one reason and one example.",
+    "vi": "Thư viện có phải nơi học tốt nhất không? Viết đoạn ngắn nêu ý kiến, một lý do và một ví dụ.",
+    "models": [
+     "I think a library is the best place to study because it is quiet and free from distractions at home. For example, I finished my history project there in one afternoon without checking my phone.",
+     "In my view, libraries help students study seriously, since everyone around them is also working. For instance, seeing other people read quietly makes me keep going when a task feels difficult."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I study best in library near my house.",
+     "right": "I study best in the library near my house.",
+     "vi": "Thư viện xác định gần nhà cần the; tiếng Việt không có mạo từ nên hay bỏ."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I finished project history in one afternoon.",
+     "right": "I finished my history project in one afternoon.",
+     "vi": "History đứng trước project như tính từ; tiếng Việt dự án lịch sử đặt sau nên hay đảo."
+    },
+    {
+     "type": "plural",
+     "wrong": "Library help students study seriously.",
+     "right": "Libraries help students study seriously.",
+     "vi": "Nói chung về thư viện dùng libraries số nhiều; tiếng Việt không đổi dạng nên hay giữ số ít."
+    }
+   ]
+  },
+  {
+   "id": "B1-039",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "cooking meals at home together",
+   "speak": {
+    "en": "Cooking together brings my family closer.",
+    "vi": "Nấu ăn cùng nhau giúp gia đình tôi gần gũi hơn."
+   },
+   "write": {
+    "prompt": "Is cooking meals at home better than eating out? Write a short paragraph with your opinion, one reason and one example.",
+    "vi": "Nấu ăn ở nhà có tốt hơn ăn ngoài không? Viết đoạn ngắn nêu ý kiến, một lý do và một ví dụ.",
+    "models": [
+     "I believe cooking at home is better because families can choose fresh ingredients and spend time together. For example, on Sundays we make soup together and talk about our week.",
+     "In my opinion, home cooking saves money and is usually healthier than restaurant food. For instance, a big pot of vegetable soup costs little and feeds my whole family twice."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "Cooking together bring my family closer.",
+     "right": "Cooking together brings my family closer.",
+     "vi": "Chủ ngữ cooking số ít nên dùng brings; hay nhầm vì family đứng gần động từ."
+    },
+    {
+     "type": "article",
+     "wrong": "Cooking at home is better than the eating out.",
+     "right": "Cooking at home is better than eating out.",
+     "vi": "Eating out nói chung không dùng the; người Việt hay thêm the trước mọi danh động từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "We make soup together in Sundays.",
+     "right": "We make soup together on Sundays.",
+     "vi": "Ngày trong tuần dùng on Sundays; dịch vào chủ nhật nên người Việt hay dùng in."
+    }
+   ]
+  },
+  {
+   "id": "B1-040",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "joining a school club after lessons",
+   "speak": {
+    "en": "Joining a club helps students make new friends.",
+    "vi": "Tham gia câu lạc bộ giúp học sinh kết bạn mới."
+   },
+   "write": {
+    "prompt": "Should students join a school club? Write a short paragraph with your opinion, one reason and one example.",
+    "vi": "Học sinh có nên tham gia câu lạc bộ ở trường không? Viết đoạn ngắn nêu ý kiến, một lý do và một ví dụ.",
+    "models": [
+     "I think students should join a school club because it helps them discover interests beyond their lessons. For example, I joined the photography club and learned to take better pictures of our town.",
+     "In my view, clubs are valuable since students practise teamwork while doing something they enjoy. For instance, members of our drama club learned to speak confidently in front of an audience."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I joined in the photography club last year.",
+     "right": "I joined the photography club last year.",
+     "vi": "Join đi thẳng với tân ngữ, không dùng in; dịch tham gia vào nên người Việt hay thêm in."
+    },
+    {
+     "type": "tense",
+     "wrong": "Members learn to speak confidently last term.",
+     "right": "Members learned to speak confidently last term.",
+     "vi": "Last term là quá khứ nên dùng learned; tiếng Việt không chia thì nên hay quên."
+    },
+    {
+     "type": "collocation",
+     "wrong": "Clubs help students make friendship with others.",
+     "right": "Clubs help students make friends with others.",
+     "vi": "Kết bạn dùng make friends; dịch tạo tình bạn thành make friendship là lỗi kết hợp từ."
+    }
+   ]
+  },
+  {
+   "id": "B1-041",
+   "level": "B1",
+   "topic": "recommending a comedy film to a friend",
+   "theme": "daily",
+   "speak": {
+    "en": "You should watch it, the ending really surprised me.",
+    "vi": "Bạn nên xem phim đó, đoạn kết thật sự làm mình bất ngờ."
+   },
+   "write": {
+    "prompt": "Your friend wants a funny film for Friday night. Write a message recommending a comedy and giving one reason.",
+    "vi": "Bạn của bạn muốn xem một phim hài tối thứ Sáu. Viết tin nhắn giới thiệu một phim hài và nêu một lý do.",
+    "models": [
+     "I recommend the comedy we talked about because the actors are funny and the story moves quickly. The ending is surprising, but it still makes sense.",
+     "Why not try that new comedy on Friday? I laughed a lot, and the main character is easy to like from the very start."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "It is best comedy I have seen.",
+     "right": "It is the best comedy I have seen.",
+     "vi": "Tiếng Việt không có mạo từ nên hay bỏ \"the\" trước dạng so sánh nhất."
+    },
+    {
+     "type": "tense",
+     "wrong": "I watch it last night with Emma.",
+     "right": "I watched it last night with Emma.",
+     "vi": "\"Last night\" là quá khứ nhưng tiếng Việt không đổi động từ nên hay quên đuôi \"-ed\"."
+    },
+    {
+     "type": "preposition",
+     "wrong": "The film is full with funny scenes.",
+     "right": "The film is full of funny scenes.",
+     "vi": "Dịch từng chữ \"đầy với\" nên dùng \"with\", trong khi cụm đúng là \"full of\"."
+    }
+   ]
+  },
+  {
+   "id": "B1-042",
+   "level": "B1",
+   "topic": "describing a novel ending you liked",
+   "theme": "daily",
+   "speak": {
+    "en": "I liked the ending because it felt honest.",
+    "vi": "Mình thích đoạn kết vì nó cảm giác rất thật."
+   },
+   "write": {
+    "prompt": "You have just finished a novel. Write two sentences to a friend explaining why you liked the ending.",
+    "vi": "Bạn vừa đọc xong một cuốn tiểu thuyết. Viết hai câu cho bạn giải thích vì sao bạn thích đoạn kết.",
+    "models": [
+     "I liked the ending because the main character finally told the truth to her family. It was sad at first, but it also gave me hope.",
+     "The last chapter worked for me because nothing felt forced or too perfect. The writer left one small question open, so I kept thinking about it."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "The ending made me feel very touching.",
+     "right": "The ending made me feel very touched.",
+     "vi": "Người Việt hay nhầm tính từ chỉ cảm xúc của người là \"touched\", còn \"touching\" tả sự vật gây xúc động."
+    },
+    {
+     "type": "plural",
+     "wrong": "The last chapter answered all my question.",
+     "right": "The last chapter answered all my questions.",
+     "vi": "Sau \"all\" danh từ đếm được phải ở số nhiều, tiếng Việt không thêm \"-s\" nên hay bỏ sót."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I finished yesterday the novel at home.",
+     "right": "I finished the novel at home yesterday.",
+     "vi": "Trạng từ thời gian trong tiếng Anh thường đứng cuối câu, không chen giữa động từ và tân ngữ như thói quen dịch."
+    }
+   ]
+  },
+  {
+   "id": "B1-043",
+   "level": "B1",
+   "topic": "preferring live music to recordings",
+   "theme": "daily",
+   "speak": {
+    "en": "Live music feels warmer and much more exciting.",
+    "vi": "Nhạc trực tiếp nghe ấm hơn và thú vị hơn nhiều."
+   },
+   "write": {
+    "prompt": "A friend asks whether you prefer live music or recordings. Write your opinion with one reason.",
+    "vi": "Một người bạn hỏi bạn thích nhạc trực tiếp hay bản thu hơn. Viết ý kiến của bạn kèm một lý do.",
+    "models": [
+     "I prefer live music because I can feel the energy of the singers and the crowd around me. Even small mistakes make the performance feel real.",
+     "Recordings are convenient, but a live concert stays in my memory much longer. Seeing the musicians play together is part of the pleasure for me."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "I like to listen live music at weekends.",
+     "right": "I like to listen to live music at weekends.",
+     "vi": "Cụm đúng là \"listen to\", người Việt hay bỏ \"to\" vì \"nghe nhạc\" không cần giới từ."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "The singers in the band is excellent.",
+     "right": "The singers in the band are excellent.",
+     "vi": "Chủ ngữ thật là \"singers\" số nhiều, dễ nhầm với \"band\" đứng gần động từ."
+    },
+    {
+     "type": "article",
+     "wrong": "It was best concert of my life.",
+     "right": "It was the best concert of my life.",
+     "vi": "Trước so sánh nhất cần \"the\"; tiếng Việt không có mạo từ nên thường bị bỏ qua."
+    }
+   ]
+  },
+  {
+   "id": "B1-044",
+   "level": "B1",
+   "topic": "explaining why spicy food is difficult",
+   "theme": "daily",
+   "speak": {
+    "en": "I enjoy spicy food, but only a little.",
+    "vi": "Mình thích đồ cay, nhưng chỉ một chút thôi."
+   },
+   "write": {
+    "prompt": "Your friend invites you to try a very spicy dish. Write a polite reply explaining your taste.",
+    "vi": "Bạn của bạn mời bạn thử một món rất cay. Viết câu trả lời lịch sự giải thích khẩu vị của bạn.",
+    "models": [
+     "Thank you for inviting me, but very spicy food is difficult for me to eat. I would love to try a milder dish with you instead.",
+     "It sounds interesting, although my mouth cannot handle too much chili. Could we choose something tasty but less hot for my first time?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "This dish is too hot for my tongue to eat.",
+     "right": "This dish is too spicy for me to eat.",
+     "vi": "\"Hot\" dễ hiểu là nóng về nhiệt độ; vị cay phải dùng \"spicy\" nên dịch từng chữ hay gây nhầm."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I am not used with eating chili.",
+     "right": "I am not used to eating chili.",
+     "vi": "Cụm \"be used to\" nghĩa là quen với, người Việt hay thay \"to\" bằng \"with\" theo nghĩa tiếng Việt."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is too spicy for me, so I cannot eat it.",
+     "right": "It is too spicy for me, so I cannot eat it.",
+     "vi": "Tiếng Việt hay lược chủ ngữ khi đã rõ ý, nhưng câu tiếng Anh vẫn cần chủ ngữ \"it\"."
+    }
+   ]
+  },
+  {
+   "id": "B1-045",
+   "level": "B1",
+   "topic": "cooking a simple healthy dinner at home",
+   "theme": "daily",
+   "speak": {
+    "en": "Tonight I am cooking vegetables with grilled fish.",
+    "vi": "Tối nay mình nấu rau với cá nướng."
+   },
+   "write": {
+    "prompt": "Write two sentences about a simple healthy dinner you cook at home and why you choose it.",
+    "vi": "Viết hai câu về một bữa tối lành mạnh đơn giản bạn nấu ở nhà và vì sao bạn chọn món đó.",
+    "models": [
+     "At home I often cook grilled fish with rice and green vegetables. It is quick to prepare, and I feel light and comfortable after eating it.",
+     "My favourite easy dinner is vegetable soup with beans and wholemeal bread. It gives me energy without making me feel too full before bed."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I cook fish with two kind of vegetables.",
+     "right": "I cook fish with two kinds of vegetables.",
+     "vi": "Sau số đếm lớn hơn một, \"kind\" phải thêm \"-s\"; tiếng Việt không đổi danh từ theo số lượng."
+    },
+    {
+     "type": "collocation",
+     "wrong": "This meal is good for my healthy.",
+     "right": "This meal is good for my health.",
+     "vi": "\"Healthy\" là tính từ, còn sau \"my\" cần danh từ \"health\"; người Việt hay nhầm hai dạng này."
+    },
+    {
+     "type": "tense",
+     "wrong": "Yesterday I cook soup for my family.",
+     "right": "Yesterday I cooked soup for my family.",
+     "vi": "\"Yesterday\" báo quá khứ nhưng động từ tiếng Việt không chia nên hay quên đổi \"cook\" thành \"cooked\"."
+    }
+   ]
+  },
+  {
+   "id": "B1-046",
+   "level": "B1",
+   "topic": "walking after dinner for better health",
+   "theme": "daily",
+   "speak": {
+    "en": "A short walk after dinner helps me relax.",
+    "vi": "Đi bộ ngắn sau bữa tối giúp mình thư giãn."
+   },
+   "write": {
+    "prompt": "Write two sentences explaining why you walk after dinner and how it makes you feel.",
+    "vi": "Viết hai câu giải thích vì sao bạn đi bộ sau bữa tối và cảm giác của bạn thế nào.",
+    "models": [
+     "I usually walk around my neighbourhood for twenty minutes after dinner. The fresh air clears my head and helps me sleep better later.",
+     "After eating, I prefer a gentle walk instead of sitting in front of a screen. My body feels lighter, and I have time to think quietly."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I walk in park after dinner every day.",
+     "right": "I walk in the park after dinner every day.",
+     "vi": "Công viên cụ thể gần nhà cần \"the\"; tiếng Việt không có mạo từ nên hay bị bỏ sót."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Walking after dinner help me sleep well.",
+     "right": "Walking after dinner helps me sleep well.",
+     "vi": "Chủ ngữ là danh động từ \"walking\" số ít nên động từ cần \"-s\", dễ bị bỏ vì tiếng Việt không chia."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "I feel more light after a short walk.",
+     "right": "I feel lighter after a short walk.",
+     "vi": "Tính từ ngắn dùng dạng \"lighter\", không thêm \"more\" như cách nói \"nhẹ hơn\" trong tiếng Việt."
+    }
+   ]
+  },
+  {
+   "id": "B1-047",
+   "level": "B1",
+   "topic": "stretching gently before starting the day",
+   "theme": "daily",
+   "speak": {
+    "en": "I stretch for a few minutes every morning.",
+    "vi": "Mình giãn cơ vài phút mỗi buổi sáng."
+   },
+   "write": {
+    "prompt": "Write two sentences about your morning stretching routine and one benefit you notice.",
+    "vi": "Viết hai câu về thói quen giãn cơ buổi sáng của bạn và một lợi ích bạn nhận thấy.",
+    "models": [
+     "Every morning I stretch my neck, shoulders and back before breakfast. It only takes a few minutes, but my body feels less stiff at my desk.",
+     "I start the day with slow stretches beside my bed while the room is quiet. This simple habit wakes me up and improves my mood."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I stretch in morning before breakfast.",
+     "right": "I stretch in the morning before breakfast.",
+     "vi": "Cụm cố định là \"in the morning\"; tiếng Việt nói \"buổi sáng\" không mạo từ nên hay bỏ \"the\"."
+    },
+    {
+     "type": "plural",
+     "wrong": "I stretch my shoulder and my arm every day.",
+     "right": "I stretch my shoulders and my arms every day.",
+     "vi": "Khi nói cả hai vai và hai tay phải dùng số nhiều, người Việt hay giữ dạng số ít."
+    },
+    {
+     "type": "tense",
+     "wrong": "This morning I stretch and then I feel better.",
+     "right": "This morning I stretched and then I felt better.",
+     "vi": "Việc đã xảy ra sáng nay cần quá khứ, nhưng tiếng Việt không đổi động từ nên dễ giữ nguyên mẫu."
+    }
+   ]
+  },
+  {
+   "id": "B1-048",
+   "level": "B1",
+   "topic": "sleeping better without a phone nearby",
+   "theme": "daily",
+   "speak": {
+    "en": "I sleep better when my phone is away.",
+    "vi": "Mình ngủ ngon hơn khi để điện thoại xa ra."
+   },
+   "write": {
+    "prompt": "Write two sentences giving advice to a friend who sleeps badly because of late phone use.",
+    "vi": "Viết hai câu khuyên một người bạn ngủ không ngon vì dùng điện thoại khuya.",
+    "models": [
+     "Try putting your phone in another room an hour before bed. Your mind will feel calmer, and you may fall asleep much more easily.",
+     "If late messages keep you awake, turn your phone off before you get into bed. A book or quiet music can help you relax instead."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I keep my phone next my bed at night.",
+     "right": "I keep my phone next to my bed at night.",
+     "vi": "Cụm \"next to\" nghĩa là bên cạnh; người Việt hay bỏ \"to\" vì \"bên cạnh giường\" không cần giới từ."
+    },
+    {
+     "type": "other",
+     "wrong": "I sleep more better without my phone.",
+     "right": "I sleep much better without my phone.",
+     "vi": "\"Better\" đã là dạng so sánh nên không thêm \"more\" như \"ngủ ngon hơn\" trong tiếng Việt."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is difficult to sleep after using a phone.",
+     "right": "It is difficult to sleep after using a phone.",
+     "vi": "Câu tiếng Anh cần chủ ngữ giả \"it\", trong khi tiếng Việt có thể bắt đầu thẳng bằng tính từ."
+    }
+   ]
+  },
+  {
+   "id": "B1-049",
+   "level": "B1",
+   "topic": "calming yourself before a busy day",
+   "theme": "daily",
+   "speak": {
+    "en": "Slow breathing helps me feel calm and ready.",
+    "vi": "Hít thở chậm giúp mình thấy bình tĩnh và sẵn sàng."
+   },
+   "write": {
+    "prompt": "Write two sentences about what you do to reduce stress before a busy day.",
+    "vi": "Viết hai câu về việc bạn làm để giảm căng thẳng trước một ngày bận rộn.",
+    "models": [
+     "Before a busy day, I breathe slowly and write a short list of my main tasks. Seeing the plan on paper makes the day feel more manageable.",
+     "When I feel stressed in the morning, I make tea and sit quietly for five minutes. I remind myself to handle one thing at a time."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "I make a deep breath to relax.",
+     "right": "I take a deep breath to relax.",
+     "vi": "Cụm tự nhiên là \"take a deep breath\"; dịch \"làm một hơi thở\" thành \"make\" là lỗi dịch từng chữ."
+    },
+    {
+     "type": "article",
+     "wrong": "I write list of tasks every morning.",
+     "right": "I write a list of tasks every morning.",
+     "vi": "Danh từ đếm được số ít \"list\" cần \"a\", tiếng Việt không có mạo từ nên hay bị bỏ."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "A short plan help me feel less stressed.",
+     "right": "A short plan helps me feel less stressed.",
+     "vi": "Chủ ngữ số ít \"plan\" cần động từ thêm \"-s\", điều tiếng Việt không có nên dễ quên."
+    }
+   ]
+  },
+  {
+   "id": "B1-050",
+   "level": "B1",
+   "topic": "remembering to drink enough water daily",
+   "theme": "daily",
+   "speak": {
+    "en": "I keep a bottle of water beside me.",
+    "vi": "Mình để một chai nước bên cạnh mình."
+   },
+   "write": {
+    "prompt": "Write two sentences explaining how you remember to drink enough water during the day.",
+    "vi": "Viết hai câu giải thích cách bạn nhớ uống đủ nước trong ngày.",
+    "models": [
+     "I keep a bottle of water on my desk and drink a little whenever I take a break. This habit stops me from feeling tired in the afternoon.",
+     "To drink enough water, I fill my bottle after breakfast and again after lunch. Seeing it near me reminds me to sip regularly."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I drink two bottle of water every day.",
+     "right": "I drink two bottles of water every day.",
+     "vi": "Sau \"two\" danh từ đếm được phải số nhiều; tiếng Việt nói \"hai chai\" mà \"chai\" không đổi dạng."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I drink water in the morning and in afternoon.",
+     "right": "I drink water in the morning and in the afternoon.",
+     "vi": "\"In the afternoon\" là cụm cố định có \"the\", người Việt hay bỏ mạo từ ở vế thứ hai."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "Water makes me feel less thirsty and more fresh.",
+     "right": "Water makes me feel less thirsty and fresher.",
+     "vi": "Tính từ ngắn \"fresh\" dùng \"fresher\"; thêm \"more\" là do dịch \"tươi hơn\" từng chữ."
+    }
+   ]
+  },
+  {
+   "id": "B1-051",
+   "level": "B1",
+   "topic": "joining a weekend running group nearby",
+   "theme": "daily",
+   "speak": {
+    "en": "Running with friends keeps me motivated every week.",
+    "vi": "Chạy cùng bạn bè giúp mình có động lực mỗi tuần."
+   },
+   "write": {
+    "prompt": "Write a short message to a friend inviting them to join a weekend running group with you.",
+    "vi": "Viết tin nhắn ngắn mời bạn tham gia nhóm chạy cuối tuần cùng bạn.",
+    "models": [
+     "Hi Tom, would you like to join a small running group near the park this Saturday? We run slowly, chat a lot, and finish with breakfast together.",
+     "I found a friendly running group that meets every Sunday morning near my home. Come with me once and see if you enjoy the relaxed pace."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "We meet at the park in Saturday morning.",
+     "right": "We meet at the park on Saturday morning.",
+     "vi": "Ngày cụ thể dùng \"on\", không dùng \"in\" như \"vào sáng thứ Bảy\" trong tiếng Việt."
+    },
+    {
+     "type": "tense",
+     "wrong": "Last Sunday we run five kilometres together.",
+     "right": "Last Sunday we ran five kilometres together.",
+     "vi": "\"Last Sunday\" là quá khứ nên \"run\" phải thành \"ran\"; tiếng Việt không chia động từ nên hay quên."
+    },
+    {
+     "type": "article",
+     "wrong": "I joined running group near my house.",
+     "right": "I joined a running group near my house.",
+     "vi": "Nhắc một nhóm lần đầu cần \"a\" trước danh từ số ít, mạo từ này hay bị bỏ khi dịch từ tiếng Việt."
+    }
+   ]
+  },
+  {
+   "id": "B1-052",
+   "level": "B1",
+   "topic": "choosing a light book for a holiday",
+   "theme": "daily",
+   "speak": {
+    "en": "I want a light book for my holiday.",
+    "vi": "Mình muốn một cuốn sách nhẹ nhàng cho kỳ nghỉ."
+   },
+   "write": {
+    "prompt": "Write two sentences to a bookseller explaining what kind of book you want for your holiday.",
+    "vi": "Viết hai câu cho người bán sách giải thích bạn muốn loại sách nào cho kỳ nghỉ.",
+    "models": [
+     "I am looking for a light, funny book to read on my holiday next week. Could you recommend a short novel with a happy ending, please?",
+     "For my trip, I would like a story that is easy to follow and not too serious. A book about friendship or travel would suit me well."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "I want a book which is easy and not heavy content.",
+     "right": "I want a book that is easy and not too serious.",
+     "vi": "\"Heavy content\" là dịch từng chữ \"nội dung nặng\"; tiếng Anh tự nhiên nói \"not too serious\"."
+    },
+    {
+     "type": "plural",
+     "wrong": "I like story about friendship and travel.",
+     "right": "I like stories about friendship and travel.",
+     "vi": "Nói sở thích chung chung dùng danh từ số nhiều \"stories\", người Việt hay giữ số ít."
+    },
+    {
+     "type": "collocation",
+     "wrong": "This book is suitable for reading in holiday.",
+     "right": "This book is suitable for reading on holiday.",
+     "vi": "Cụm cố định là \"on holiday\"; dịch \"trong kỳ nghỉ\" thành \"in holiday\" là lỗi giới từ thường gặp."
+    }
+   ]
+  },
+  {
+   "id": "B1-053",
+   "level": "B1",
+   "topic": "singing along to favourite songs at home",
+   "theme": "daily",
+   "speak": {
+    "en": "I love singing along to my favourite songs.",
+    "vi": "Mình thích hát theo những bài hát yêu thích."
+   },
+   "write": {
+    "prompt": "Write two sentences about how music at home changes your mood after a long day.",
+    "vi": "Viết hai câu về cách âm nhạc ở nhà thay đổi tâm trạng của bạn sau một ngày dài.",
+    "models": [
+     "After a long day, I play my favourite songs and sing along while I cook. The music lifts my mood and makes the evening feel lighter.",
+     "Music at home helps me forget small worries from the day. When a song I love comes on, I cannot help smiling and singing quietly."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I sing along my favourite songs every evening.",
+     "right": "I sing along to my favourite songs every evening.",
+     "vi": "Cụm \"sing along to a song\" cần \"to\"; tiếng Việt \"hát theo bài hát\" không giới từ nên hay bị bỏ."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Music make me feel happy after work.",
+     "right": "Music makes me feel happy after work.",
+     "vi": "\"Music\" là danh từ không đếm được coi như số ít nên động từ thêm \"-s\", dễ bị bỏ sót."
+    },
+    {
+     "type": "article",
+     "wrong": "She has beautiful voice and sings very well.",
+     "right": "She has a beautiful voice and sings very well.",
+     "vi": "Danh từ số ít \"voice\" có tính từ đi kèm vẫn cần \"a\"; tiếng Việt không có mạo từ nên hay thiếu."
+    }
+   ]
+  },
+  {
+   "id": "B1-054",
+   "level": "B1",
+   "topic": "watching foreign films with clear subtitles",
+   "theme": "daily",
+   "speak": {
+    "en": "Subtitles help me understand films much more easily.",
+    "vi": "Phụ đề giúp mình hiểu phim dễ dàng hơn nhiều."
+   },
+   "write": {
+    "prompt": "Write two sentences giving your opinion on watching foreign films with subtitles.",
+    "vi": "Viết hai câu nêu ý kiến của bạn về việc xem phim nước ngoài có phụ đề.",
+    "models": [
+     "I enjoy foreign films more when the subtitles are clear and easy to read. They help me follow the story while I also listen to the original voices.",
+     "Subtitles are useful because I can learn new words without stopping the film. However, I prefer them small so they do not cover the actors' faces."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "The subtitle help me understand the story.",
+     "right": "The subtitles help me understand the story.",
+     "vi": "\"Subtitle\" thường dùng số nhiều \"subtitles\"; tiếng Việt không thêm \"-s\" nên hay để số ít."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I can understand more easily the film with subtitles.",
+     "right": "I can understand the film more easily with subtitles.",
+     "vi": "Trạng từ không chen giữa động từ và tân ngữ; trật tự tự nhiên đặt \"more easily\" sau tân ngữ."
+    },
+    {
+     "type": "tense",
+     "wrong": "Last night I see a film with subtitles.",
+     "right": "Last night I saw a film with subtitles.",
+     "vi": "\"Last night\" yêu cầu quá khứ \"saw\", nhưng tiếng Việt giữ nguyên động từ nên dễ quên đổi."
+    }
+   ]
+  },
+  {
+   "id": "B1-055",
+   "level": "B1",
+   "topic": "using less sugar in everyday drinks",
+   "theme": "daily",
+   "speak": {
+    "en": "I am trying to use less sugar now.",
+    "vi": "Mình đang cố dùng ít đường hơn bây giờ."
+   },
+   "write": {
+    "prompt": "Write two sentences explaining how you are reducing sugar in your everyday drinks.",
+    "vi": "Viết hai câu giải thích cách bạn giảm đường trong đồ uống hằng ngày.",
+    "models": [
+     "I have started putting only half a spoon of sugar in my tea. After two weeks, sweet drinks from shops began to taste too strong for me.",
+     "To use less sugar, I choose plain tea at home and ask for less sweetness when I buy a drink. Small changes feel easier than stopping completely."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "I drink tea with less sweet than before.",
+     "right": "I drink tea with less sugar than before.",
+     "vi": "\"Sweet\" là tính từ, danh từ cần dùng là \"sugar\"; nhầm do tiếng Việt \"ít ngọt\" và \"ít đường\" gần nhau."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I make a habit to drink plain tea.",
+     "right": "I have made a habit of drinking plain tea.",
+     "vi": "Cụm đúng là \"make a habit of doing\"; dịch từng chữ \"tạo thói quen để\" dễ sai cấu trúc."
+    },
+    {
+     "type": "article",
+     "wrong": "I put a sugar in my tea every morning.",
+     "right": "I put sugar in my tea every morning.",
+     "vi": "\"Sugar\" là danh từ không đếm được nên không dùng \"a\"; người Việt hay thêm mạo từ cho chắc."
+    }
+   ]
+  },
+  {
+   "id": "B1-056",
+   "level": "B1",
+   "topic": "resting properly when you feel tired",
+   "theme": "daily",
+   "speak": {
+    "en": "I need to rest when I feel tired.",
+    "vi": "Mình cần nghỉ ngơi khi cảm thấy mệt."
+   },
+   "write": {
+    "prompt": "Write two sentences advising a friend who works too much and rarely rests.",
+    "vi": "Viết hai câu khuyên một người bạn làm việc quá nhiều và hiếm khi nghỉ ngơi.",
+    "models": [
+     "You should rest before you become completely exhausted, not only after you feel ill. Short breaks during the day can protect your energy and your mood.",
+     "Please do not treat rest as wasted time, because your body needs it to recover. Even a quiet half hour can help you work better later."
+    ]
+   },
+   "errors": [
+    {
+     "type": "missing-subject",
+     "wrong": "Is important to rest when you are tired.",
+     "right": "It is important to rest when you are tired.",
+     "vi": "Tiếng Việt có thể nói \"quan trọng là...\" không chủ ngữ, tiếng Anh cần chủ ngữ giả \"it\"."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I rest at home in the weekend.",
+     "right": "I rest at home at the weekend.",
+     "vi": "Cụm cố định là \"at the weekend\"; dịch \"vào cuối tuần\" thành \"in\" là lỗi hay gặp."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "I feel tired and want to relax my body.",
+     "right": "I feel tired and want to rest.",
+     "vi": "\"Relax\" thường không đi với tân ngữ \"my body\" theo cách này; \"rest\" tự nhiên hơn khi nói nghỉ ngơi."
+    }
+   ]
+  },
+  {
+   "id": "B1-057",
+   "level": "B1",
+   "topic": "trying gentle yoga for a stiff back",
+   "theme": "daily",
+   "speak": {
+    "en": "Gentle yoga helps my back feel less stiff.",
+    "vi": "Yoga nhẹ nhàng giúp lưng mình bớt cứng hơn."
+   },
+   "write": {
+    "prompt": "Write two sentences about why you started gentle yoga and how you feel after a class.",
+    "vi": "Viết hai câu về lý do bạn bắt đầu tập yoga nhẹ nhàng và cảm giác sau buổi tập.",
+    "models": [
+     "I started gentle yoga because my back felt stiff after sitting all day. After each class, I move more easily and my shoulders feel relaxed.",
+     "A friend suggested slow yoga when I complained about my stiff back. The gentle stretches suit me, and I now look forward to every session."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I do yoga in evening twice a week.",
+     "right": "I do yoga in the evening twice a week.",
+     "vi": "\"In the evening\" là cụm cố định; bỏ \"the\" là lỗi mạo từ người Việt rất hay mắc."
+    },
+    {
+     "type": "tense",
+     "wrong": "Yesterday my back feel stiff after work.",
+     "right": "Yesterday my back felt stiff after work.",
+     "vi": "\"Yesterday\" là quá khứ nên \"feel\" phải thành \"felt\"; tiếng Việt không chia thì nên dễ quên."
+    },
+    {
+     "type": "plural",
+     "wrong": "Slow stretch help my back and shoulders.",
+     "right": "Slow stretches help my back and shoulders.",
+     "vi": "Chủ ngữ số nhiều \"stretches\" mới khớp với \"help\"; người Việt hay để danh từ số ít."
+    }
+   ]
+  },
+  {
+   "id": "B1-058",
+   "level": "B1",
+   "topic": "planning balanced meals for the week",
+   "theme": "daily",
+   "speak": {
+    "en": "Planning meals saves me time and money.",
+    "vi": "Lên kế hoạch bữa ăn giúp mình tiết kiệm thời gian và tiền."
+   },
+   "write": {
+    "prompt": "Write two sentences explaining how you plan balanced meals for a busy week.",
+    "vi": "Viết hai câu giải thích cách bạn lên kế hoạch bữa ăn cân bằng cho một tuần bận rộn.",
+    "models": [
+     "On Sunday I plan simple meals with vegetables, rice, eggs and fish for the week. Having a list stops me from buying snacks when I am hungry.",
+     "I choose three easy dinners and repeat them on different days to keep things simple. This way, my meals stay balanced even when work is busy."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "I make a plan for meals every Sunday.",
+     "right": "I plan my meals every Sunday.",
+     "vi": "Dịch \"lập kế hoạch cho bữa ăn\" từng chữ nghe cứng; động từ \"plan\" đi thẳng với tân ngữ tự nhiên hơn."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "A weekly list help me buy the right food.",
+     "right": "A weekly list helps me buy the right food.",
+     "vi": "Chủ ngữ số ít \"list\" cần \"helps\"; thiếu \"-s\" là lỗi chia động từ quen thuộc của người Việt."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I buy usually vegetables on Sunday morning.",
+     "right": "I usually buy vegetables on Sunday morning.",
+     "vi": "Trạng từ tần suất \"usually\" đứng trước động từ thường, không đứng sau như trật tự dịch từ tiếng Việt."
+    }
+   ]
+  },
+  {
+   "id": "B1-059",
+   "level": "B1",
+   "topic": "listening to calm music before bed",
+   "theme": "daily",
+   "speak": {
+    "en": "Calm music helps me fall asleep more quickly.",
+    "vi": "Nhạc nhẹ giúp mình dễ ngủ nhanh hơn."
+   },
+   "write": {
+    "prompt": "Write two sentences describing your bedtime routine with calm music.",
+    "vi": "Viết hai câu mô tả thói quen trước khi ngủ của bạn với nhạc nhẹ.",
+    "models": [
+     "Before bed, I turn the lights low and listen to calm piano music for a short time. The slow rhythm helps my thoughts become quieter.",
+     "My bedtime routine is simple: a warm shower, a few pages of a book, and soft music. By the time the music ends, I am ready to sleep."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I listen music before I go to bed.",
+     "right": "I listen to music before I go to bed.",
+     "vi": "\"Listen\" cần \"to\" trước tân ngữ; tiếng Việt \"nghe nhạc\" không giới từ nên hay bị bỏ."
+    },
+    {
+     "type": "article",
+     "wrong": "I go to the bed early when I am tired.",
+     "right": "I go to bed early when I am tired.",
+     "vi": "Cụm \"go to bed\" chỉ việc đi ngủ thì không dùng \"the\"; thêm mạo từ là do dịch từng chữ."
+    },
+    {
+     "type": "tense",
+     "wrong": "Last night the music help me sleep well.",
+     "right": "Last night the music helped me sleep well.",
+     "vi": "Việc tối qua cần quá khứ \"helped\"; tiếng Việt không đổi động từ nên hay giữ nguyên mẫu."
+    }
+   ]
+  },
+  {
+   "id": "B1-060",
+   "level": "B1",
+   "topic": "taking regular breaks from a screen",
+   "theme": "daily",
+   "speak": {
+    "en": "I look away from the screen every hour.",
+    "vi": "Mình nhìn ra xa khỏi màn hình mỗi giờ."
+   },
+   "write": {
+    "prompt": "Write two sentences advising a colleague whose eyes feel tired from screen work.",
+    "vi": "Viết hai câu khuyên một đồng nghiệp bị mỏi mắt vì làm việc với màn hình.",
+    "models": [
+     "Try looking away from your screen for a minute every hour and blinking slowly. Standing up to get water also gives your eyes and back a rest.",
+     "If your eyes feel dry, lower the screen brightness and take short breaks away from your desk. A walk to the window can help more than you expect."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "My eye feel tired after long screen work.",
+     "right": "My eyes feel tired after long screen work.",
+     "vi": "Hai mắt phải dùng \"eyes\" số nhiều; tiếng Việt nói \"mắt\" không đổi dạng nên hay thiếu \"-s\"."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is better to take a break every hour.",
+     "right": "It is better to take a break every hour.",
+     "vi": "Câu tiếng Anh cần chủ ngữ giả \"it\", trong khi tiếng Việt thường lược bỏ chủ ngữ."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I make a break every hour at work.",
+     "right": "I take a break every hour at work.",
+     "vi": "Cụm cố định là \"take a break\"; dịch \"làm một lần nghỉ\" thành \"make\" là lỗi collocation thường gặp."
+    }
+   ]
+  },
+  {
+   "id": "B1-061",
+   "level": "B1",
+   "topic": "interviewing for a hotel receptionist job",
+   "theme": "work",
+   "speak": {
+    "en": "I enjoy welcoming guests and solving small problems.",
+    "vi": "Tôi thích chào đón khách và giải quyết những vấn đề nhỏ."
+   },
+   "write": {
+    "prompt": "You are interviewing for a hotel receptionist job. Write two sentences explaining why you suit the role.",
+    "vi": "Bạn đang phỏng vấn vị trí lễ tân khách sạn. Viết hai câu giải thích vì sao bạn phù hợp với công việc.",
+    "models": [
+     "I enjoy meeting new people and I stay calm when guests need help quickly. I also speak clearly on the phone and I am careful with bookings and payments.",
+     "This role suits me because I am friendly, organised and patient with visitors from different places. I would make sure every guest feels welcome from the moment they arrive."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I am good in welcoming guests at reception.",
+     "right": "I am good at welcoming guests at reception.",
+     "vi": "Cụm \"good at\" chỉ giỏi việc gì; dịch \"giỏi trong\" thành \"good in\" là lỗi giới từ hay gặp."
+    },
+    {
+     "type": "article",
+     "wrong": "I want to work as receptionist in this hotel.",
+     "right": "I want to work as a receptionist in this hotel.",
+     "vi": "Nghề nghiệp số ít cần \"a\"; tiếng Việt nói \"làm lễ tân\" không mạo từ nên hay bị bỏ."
+    },
+    {
+     "type": "tense",
+     "wrong": "I work in a cafe last year and learned a lot.",
+     "right": "I worked in a cafe last year and learned a lot.",
+     "vi": "\"Last year\" là quá khứ nên \"work\" phải thành \"worked\"; tiếng Việt không chia thì."
+    }
+   ]
+  },
+  {
+   "id": "B1-062",
+   "level": "B1",
+   "topic": "showing teamwork as a personal strength",
+   "theme": "work",
+   "speak": {
+    "en": "I work well with others under pressure.",
+    "vi": "Tôi làm việc tốt với người khác khi có áp lực."
+   },
+   "write": {
+    "prompt": "In a job interview, write two sentences giving an example of your teamwork as a strength.",
+    "vi": "Trong buổi phỏng vấn xin việc, viết hai câu đưa ví dụ về khả năng làm việc nhóm là điểm mạnh của bạn.",
+    "models": [
+     "Teamwork is one of my strengths because I listen carefully and share tasks fairly. When our shop was busy, I helped new staff while still serving my own customers.",
+     "I believe I work well in a team because I stay positive when plans change suddenly. Colleagues often ask me to help because I explain things patiently."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "I have a strong ability of teamwork.",
+     "right": "Teamwork is one of my strengths.",
+     "vi": "\"Ability of teamwork\" là dịch từng chữ \"khả năng làm việc nhóm\"; tiếng Anh tự nhiên nói \"strength\"."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "My colleagues says I am easy to work with.",
+     "right": "My colleagues say I am easy to work with.",
+     "vi": "Chủ ngữ số nhiều \"colleagues\" đi với \"say\" không \"-s\"; người Việt hay thêm \"-s\" theo thói quen."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I am patient with explain things to new staff.",
+     "right": "I am patient when explaining things to new staff.",
+     "vi": "\"Patient with\" đi với người, còn trước động từ \"-ing\" cần cấu trúc khác; dịch từng chữ dễ sai."
+    }
+   ]
+  },
+  {
+   "id": "B1-063",
+   "level": "B1",
+   "topic": "asking about salary for a library job",
+   "theme": "work",
+   "speak": {
+    "en": "Could you tell me about the salary, please?",
+    "vi": "Anh/chị có thể cho tôi biết về mức lương được không ạ?"
+   },
+   "write": {
+    "prompt": "You are interviewing for a library assistant job. Write two polite sentences asking about the salary.",
+    "vi": "Bạn đang phỏng vấn vị trí trợ lý thư viện. Viết hai câu lịch sự hỏi về mức lương.",
+    "models": [
+     "Thank you for explaining the duties so clearly. Could you please tell me what salary range you offer for this library assistant position?",
+     "I am very interested in the role and the working hours suit me well. May I ask how the monthly salary is calculated for part-time staff?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "Could you tell me the salary is how much?",
+     "right": "Could you tell me how much the salary is?",
+     "vi": "Trong câu gián tiếp trật tự là \"how much the salary is\", không đảo như câu hỏi trực tiếp."
+    },
+    {
+     "type": "article",
+     "wrong": "What is salary for this position?",
+     "right": "What is the salary for this position?",
+     "vi": "Lương của một vị trí cụ thể cần \"the\"; tiếng Việt không mạo từ nên hay bị bỏ."
+    },
+    {
+     "type": "collocation",
+     "wrong": "How much money do I receive every month salary?",
+     "right": "How much salary would I receive each month?",
+     "vi": "Dịch từng chữ \"tiền lương mỗi tháng\" gây thừa từ; \"how much salary\" đã đủ ý."
+    }
+   ]
+  },
+  {
+   "id": "B1-064",
+   "level": "B1",
+   "topic": "describing experience as a shop assistant",
+   "theme": "work",
+   "speak": {
+    "en": "I helped customers and handled payments every day.",
+    "vi": "Tôi đã giúp khách hàng và xử lý thanh toán mỗi ngày."
+   },
+   "write": {
+    "prompt": "In an interview, write two sentences describing your experience as a shop assistant.",
+    "vi": "Trong buổi phỏng vấn, viết hai câu mô tả kinh nghiệm làm nhân viên bán hàng của bạn.",
+    "models": [
+     "As a shop assistant, I welcomed customers, answered questions about sizes, and handled card payments. I also checked stock each evening so the shelves were ready the next morning.",
+     "My previous job taught me to stay friendly even when the shop was crowded. I learned to listen first, then suggest products that truly suited each customer."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I helped many customer during the busy season.",
+     "right": "I helped many customers during the busy season.",
+     "vi": "Sau \"many\" danh từ phải số nhiều; tiếng Việt \"nhiều khách\" không thêm \"-s\" nên hay thiếu."
+    },
+    {
+     "type": "tense",
+     "wrong": "I have work in a shop for two years.",
+     "right": "I have worked in a shop for two years.",
+     "vi": "Sau \"have\" cần quá khứ phân từ \"worked\"; người Việt hay giữ nguyên mẫu động từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I was responsible to check the stock.",
+     "right": "I was responsible for checking the stock.",
+     "vi": "Cụm đúng là \"responsible for doing\"; dịch \"chịu trách nhiệm để\" dễ dẫn tới \"to\"."
+    }
+   ]
+  },
+  {
+   "id": "B1-065",
+   "level": "B1",
+   "topic": "answering a weakness question politely",
+   "theme": "work",
+   "speak": {
+    "en": "I sometimes check details too carefully at first.",
+    "vi": "Đôi khi lúc đầu tôi kiểm tra chi tiết quá kỹ."
+   },
+   "write": {
+    "prompt": "In a job interview, write two sentences answering a question about one weakness honestly and positively.",
+    "vi": "Trong buổi phỏng vấn, viết hai câu trả lời câu hỏi về một điểm yếu một cách trung thực và tích cực.",
+    "models": [
+     "One weakness is that I sometimes spend too long checking small details. I now set a time limit for each task, so my work stays accurate and on schedule.",
+     "I used to feel nervous when speaking to large groups at work. I have been practising short presentations, and I feel more confident each time."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "My weakness is I am too perfectionist.",
+     "right": "My weakness is that I am too much of a perfectionist.",
+     "vi": "\"Perfectionist\" là danh từ nên không đứng sau \"too\" như tính từ; đây là lỗi dịch từng chữ."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is difficult for me to speak in public.",
+     "right": "It is difficult for me to speak in public.",
+     "vi": "Câu tiếng Anh cần chủ ngữ giả \"it\"; tiếng Việt hay bắt đầu thẳng bằng \"khó cho tôi\"."
+    },
+    {
+     "type": "tense",
+     "wrong": "I practise presentations since last month.",
+     "right": "I have been practising presentations since last month.",
+     "vi": "\"Since\" chỉ việc kéo dài tới nay cần hiện tại hoàn thành tiếp diễn, tiếng Việt không chia thì nên dễ sai."
+    }
+   ]
+  },
+  {
+   "id": "B1-066",
+   "level": "B1",
+   "topic": "asking about training for a tour guide",
+   "theme": "work",
+   "speak": {
+    "en": "Will I receive training before guiding my first group?",
+    "vi": "Tôi có được đào tạo trước khi dẫn đoàn đầu tiên không?"
+   },
+   "write": {
+    "prompt": "You are interviewing to become a tour guide. Write two sentences asking about training for new guides.",
+    "vi": "Bạn đang phỏng vấn để làm hướng dẫn viên du lịch. Viết hai câu hỏi về đào tạo cho hướng dẫn viên mới.",
+    "models": [
+     "I know the city well, but I would like to learn your company's style of guiding. Could you tell me what training new guides receive before their first tour?",
+     "Thank you for describing the routes and group sizes. May I ask whether an experienced guide will join me during my first few tours?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I want to become tour guide in this city.",
+     "right": "I want to become a tour guide in this city.",
+     "vi": "Nghề nghiệp số ít cần mạo từ \"a\"; tiếng Việt nói \"làm hướng dẫn viên\" không có mạo từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I am interested to learn about local history.",
+     "right": "I am interested in learning about local history.",
+     "vi": "Cụm \"interested in doing\" cố định; dịch \"quan tâm để học\" dễ dẫn tới \"interested to\"."
+    },
+    {
+     "type": "plural",
+     "wrong": "I can guide group of twenty visitor.",
+     "right": "I can guide groups of twenty visitors.",
+     "vi": "Danh từ sau số đếm và nói chung chung cần số nhiều; tiếng Việt không thêm \"-s\" nên hay thiếu."
+    }
+   ]
+  },
+  {
+   "id": "B1-067",
+   "level": "B1",
+   "topic": "presenting careful work as a strength",
+   "theme": "work",
+   "speak": {
+    "en": "I check my work carefully before sending it.",
+    "vi": "Tôi kiểm tra công việc cẩn thận trước khi gửi đi."
+   },
+   "write": {
+    "prompt": "In an interview for an office job, write two sentences presenting careful, accurate work as your strength.",
+    "vi": "Trong buổi phỏng vấn việc văn phòng, viết hai câu giới thiệu sự cẩn thận, chính xác là điểm mạnh của bạn.",
+    "models": [
+     "Accuracy is one of my strengths, so I check names, dates and numbers before I send any document. This habit has helped my team avoid mistakes with customer orders.",
+     "I am careful with details and I keep my files organised so others can find them quickly. Managers trust me with important records because I rarely need corrections."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "Careful checking help me avoid mistakes.",
+     "right": "Careful checking helps me avoid mistakes.",
+     "vi": "Chủ ngữ danh động từ số ít cần \"helps\"; thiếu \"-s\" là lỗi chia động từ quen thuộc."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I check always my work before sending it.",
+     "right": "I always check my work before sending it.",
+     "vi": "Trạng từ tần suất đứng trước động từ thường; đặt sau động từ là do trật tự dịch từ tiếng Việt."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I pay attention on small details.",
+     "right": "I pay attention to small details.",
+     "vi": "Cụm cố định là \"pay attention to\"; dịch \"chú ý vào\" thành \"on\" là lỗi giới từ hay gặp."
+    }
+   ]
+  },
+  {
+   "id": "B1-068",
+   "level": "B1",
+   "topic": "asking about pay and holiday arrangements",
+   "theme": "work",
+   "speak": {
+    "en": "May I ask about pay and holiday arrangements?",
+    "vi": "Tôi có thể hỏi về lương và chế độ nghỉ phép không ạ?"
+   },
+   "write": {
+    "prompt": "Near the end of an interview, write two polite sentences asking about pay and holidays.",
+    "vi": "Gần cuối buổi phỏng vấn, viết hai câu lịch sự hỏi về lương và ngày nghỉ.",
+    "models": [
+     "Thank you, the role sounds like a good fit for my experience. May I ask how pay is reviewed each year and how many holidays staff receive?",
+     "I have one final question about the contract, if that is all right. Could you explain the starting salary and the holiday arrangements for full-time staff?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "How many holiday do staff receive each year?",
+     "right": "How many holidays do staff receive each year?",
+     "vi": "Sau \"how many\" danh từ đếm được phải số nhiều; tiếng Việt không thêm \"-s\" nên hay bỏ sót."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "How many money will I get each month?",
+     "right": "How much money will I get each month?",
+     "vi": "\"Money\" không đếm được nên dùng \"how much\", không dùng \"how many\" như với danh từ đếm được."
+    },
+    {
+     "type": "article",
+     "wrong": "May I ask question about the contract?",
+     "right": "May I ask a question about the contract?",
+     "vi": "Danh từ số ít \"question\" cần \"a\"; mạo từ hay bị bỏ khi dịch từ tiếng Việt."
+    }
+   ]
+  },
+  {
+   "id": "B1-069",
+   "level": "B1",
+   "topic": "interviewing for a school assistant role",
+   "theme": "work",
+   "speak": {
+    "en": "I enjoy helping children learn with patience.",
+    "vi": "Tôi thích giúp trẻ em học tập với sự kiên nhẫn."
+   },
+   "write": {
+    "prompt": "You are interviewing for a school assistant role. Write two sentences explaining why you want the job.",
+    "vi": "Bạn đang phỏng vấn vị trí trợ lý trường học. Viết hai câu giải thích vì sao bạn muốn công việc này.",
+    "models": [
+     "I would like this job because I enjoy helping children feel confident while they learn. I am patient, I listen carefully, and I can support the teacher during busy lessons.",
+     "Working in a school appeals to me because every day brings something different. I have helped younger cousins with reading, and I find that work rewarding."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I am patient to help children with reading.",
+     "right": "I am patient when helping children with reading.",
+     "vi": "\"Patient\" không đi với \"to\" theo nghĩa này; dịch \"kiên nhẫn để giúp\" từng chữ gây sai cấu trúc."
+    },
+    {
+     "type": "tense",
+     "wrong": "I help my cousins with homework since I was young.",
+     "right": "I have helped my cousins with homework since I was young.",
+     "vi": "\"Since\" chỉ khoảng thời gian tới nay cần hiện tại hoàn thành; tiếng Việt không chia thì nên dễ sai."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "Children learn better when he feel safe.",
+     "right": "Children learn better when they feel safe.",
+     "vi": "Chủ ngữ số nhiều \"children\" phải đi với \"they\"; người Việt hay dùng một đại từ cho mọi trường hợp."
+    }
+   ]
+  },
+  {
+   "id": "B1-070",
+   "level": "B1",
+   "topic": "asking when interview results will come",
+   "theme": "work",
+   "speak": {
+    "en": "When will I hear about the interview result?",
+    "vi": "Khi nào tôi sẽ biết kết quả phỏng vấn ạ?"
+   },
+   "write": {
+    "prompt": "At the end of an interview, write two polite sentences asking when you will hear the result.",
+    "vi": "Cuối buổi phỏng vấn, viết hai câu lịch sự hỏi khi nào bạn sẽ biết kết quả.",
+    "models": [
+     "Thank you very much for your time and for answering my questions today. Could you please let me know when I will hear about the result?",
+     "I have enjoyed learning more about the team and the role this morning. May I ask what the next step is and when you plan to contact candidates?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "Could you tell me when will I hear the result?",
+     "right": "Could you tell me when I will hear the result?",
+     "vi": "Câu hỏi gián tiếp không đảo trợ động từ; người Việt hay giữ trật tự câu hỏi trực tiếp."
+    },
+    {
+     "type": "article",
+     "wrong": "Thank you for time you gave me today.",
+     "right": "Thank you for the time you gave me today.",
+     "vi": "Thời gian cụ thể của buổi phỏng vấn cần \"the\"; mạo từ này hay bị bỏ khi dịch."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I look forward to hear from you soon.",
+     "right": "I look forward to hearing from you soon.",
+     "vi": "Sau \"look forward to\" phải dùng động từ \"-ing\"; \"to\" ở đây là giới từ, không phải dấu hiệu nguyên mẫu."
+    }
+   ]
+  },
+  {
+   "id": "B1-071",
+   "level": "B1",
+   "topic": "complaining about a noisy hotel room",
+   "theme": "exam",
+   "speak": {
+    "en": "I am writing to complain about the noise.",
+    "vi": "Tôi viết thư này để phàn nàn về tiếng ồn."
+   },
+   "write": {
+    "prompt": "Write a short semi-formal email to a hotel complaining about noise in your room last night.",
+    "vi": "Viết email bán trang trọng ngắn cho khách sạn phàn nàn về tiếng ồn trong phòng của bạn tối qua.",
+    "models": [
+     "Dear Sir or Madam, I am writing to complain about loud music outside my room until after midnight last night. I could not sleep well, so I would appreciate a quieter room tonight.",
+     "Dear Manager, I stayed at your hotel last night, but noise from the street kept me awake for hours. Please could you move me to a room away from the road?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I am writing to complain for the noise.",
+     "right": "I am writing to complain about the noise.",
+     "vi": "Cụm đúng là \"complain about\"; dịch \"phàn nàn cho/về\" dễ dẫn tới giới từ \"for\"."
+    },
+    {
+     "type": "tense",
+     "wrong": "Last night I cannot sleep because of the noise.",
+     "right": "Last night I could not sleep because of the noise.",
+     "vi": "\"Last night\" là quá khứ nên \"cannot\" phải thành \"could not\"; tiếng Việt không đổi động từ."
+    },
+    {
+     "type": "article",
+     "wrong": "Please give me quieter room tonight.",
+     "right": "Please give me a quieter room tonight.",
+     "vi": "Danh từ số ít \"room\" cần \"a\" dù có tính từ so sánh đi kèm; mạo từ hay bị bỏ."
+    }
+   ]
+  },
+  {
+   "id": "B1-072",
+   "level": "B1",
+   "topic": "asking a library about a lost card",
+   "theme": "exam",
+   "speak": {
+    "en": "I have lost my library card this week.",
+    "vi": "Tuần này tôi đã làm mất thẻ thư viện."
+   },
+   "write": {
+    "prompt": "Write a short semi-formal email to a library asking how to replace your lost membership card.",
+    "vi": "Viết email bán trang trọng ngắn cho thư viện hỏi cách làm lại thẻ thành viên bị mất.",
+    "models": [
+     "Dear Sir or Madam, I have lost my library membership card and I would like to replace it. Could you please tell me what documents I need to bring?",
+     "Dear Library Team, I am writing because I cannot find my membership card. Please could you explain how I can get a new one and whether there is a fee?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "I lost my card and want to renew it.",
+     "right": "I lost my card and want to replace it.",
+     "vi": "\"Renew\" là gia hạn thẻ còn hạn, còn thẻ bị mất phải dùng \"replace\" là làm lại; người Việt hay nhầm hai từ này."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is possible to replace my lost card?",
+     "right": "Is it possible to replace my lost card?",
+     "vi": "Câu hỏi tiếng Anh cần chủ ngữ \"it\"; tiếng Việt hay lược bỏ chủ ngữ trong câu hỏi."
+    },
+    {
+     "type": "plural",
+     "wrong": "What document do I need to bring?",
+     "right": "What documents do I need to bring?",
+     "vi": "Hỏi giấy tờ nói chung dùng số nhiều \"documents\"; người Việt hay giữ dạng số ít."
+    }
+   ]
+  },
+  {
+   "id": "B1-073",
+   "level": "B1",
+   "topic": "suggesting longer opening hours at a gym",
+   "theme": "exam",
+   "speak": {
+    "en": "Longer opening hours would help many members.",
+    "vi": "Giờ mở cửa dài hơn sẽ giúp nhiều hội viên."
+   },
+   "write": {
+    "prompt": "Write a short semi-formal email to a gym suggesting longer opening hours in the evening.",
+    "vi": "Viết email bán trang trọng ngắn cho phòng tập đề nghị kéo dài giờ mở cửa buổi tối.",
+    "models": [
+     "Dear Sir or Madam, I am a regular member and I enjoy using your gym after work. Would it be possible to stay open one hour later on weekdays?",
+     "Dear Manager, many members arrive after work and have little time before closing. I would like to suggest longer evening hours, especially during the winter months."
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "Longer hours helps members who work late.",
+     "right": "Longer hours help members who work late.",
+     "vi": "Chủ ngữ số nhiều \"hours\" đi với \"help\" không \"-s\"; người Việt hay thêm \"-s\" theo thói quen."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I suggest you to open later in the evening.",
+     "right": "I suggest opening later in the evening.",
+     "vi": "Sau \"suggest\" dùng động từ \"-ing\", không dùng \"suggest someone to do\" như dịch từng chữ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "The gym closes at nine in weekdays.",
+     "right": "The gym closes at nine on weekdays.",
+     "vi": "Ngày trong tuần dùng \"on\"; dịch \"vào các ngày thường\" thành \"in\" là lỗi hay gặp."
+    }
+   ]
+  },
+  {
+   "id": "B1-074",
+   "level": "B1",
+   "topic": "complaining about a late bus service",
+   "theme": "exam",
+   "speak": {
+    "en": "The bus arrived forty minutes late again.",
+    "vi": "Xe buýt lại đến muộn bốn mươi phút."
+   },
+   "write": {
+    "prompt": "Write a short semi-formal email to a bus company complaining about a repeatedly late service.",
+    "vi": "Viết email bán trang trọng ngắn cho công ty xe buýt phàn nàn về chuyến xe thường xuyên đến muộn.",
+    "models": [
+     "Dear Sir or Madam, I am writing about the morning bus to the city centre, which has been late several times this week. This makes many passengers late for work, so please investigate the problem.",
+     "Dear Customer Service Team, the bus I take each morning rarely arrives on time. I would be grateful if you could check the timetable and improve this service."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "Yesterday the bus arrive late again.",
+     "right": "Yesterday the bus arrived late again.",
+     "vi": "\"Yesterday\" yêu cầu quá khứ \"arrived\"; tiếng Việt giữ nguyên động từ nên hay quên \"-ed\"."
+    },
+    {
+     "type": "article",
+     "wrong": "I take bus to work every morning.",
+     "right": "I take the bus to work every morning.",
+     "vi": "Phương tiện quen thuộc trong cụm \"take the bus\" cần \"the\"; mạo từ hay bị bỏ khi dịch."
+    },
+    {
+     "type": "word-order",
+     "wrong": "The bus was late very yesterday morning.",
+     "right": "The bus was very late yesterday morning.",
+     "vi": "\"Very\" đứng trước tính từ \"late\"; đặt sau là do trật tự \"muộn rất\" dịch từng chữ."
+    }
+   ]
+  },
+  {
+   "id": "B1-075",
+   "level": "B1",
+   "topic": "asking a school about evening classes",
+   "theme": "exam",
+   "speak": {
+    "en": "Are there places left in the evening class?",
+    "vi": "Lớp buổi tối còn chỗ trống không ạ?"
+   },
+   "write": {
+    "prompt": "Write a short semi-formal email to a school asking about places and fees for an evening class.",
+    "vi": "Viết email bán trang trọng ngắn cho trường học hỏi về chỗ trống và học phí lớp buổi tối.",
+    "models": [
+     "Dear Sir or Madam, I am interested in your evening English class for adult learners. Could you please tell me whether places are available and how much the course costs?",
+     "Dear School Office, I would like to join the evening class that starts next month. Please could you send me details about the timetable, fees and how to register?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I am interested about your evening class.",
+     "right": "I am interested in your evening class.",
+     "vi": "Cụm cố định là \"interested in\"; dịch \"quan tâm về\" dễ dẫn tới \"about\"."
+    },
+    {
+     "type": "plural",
+     "wrong": "How much is the fee for adult learner?",
+     "right": "How much is the fee for adult learners?",
+     "vi": "Nói nhóm học viên nói chung dùng số nhiều \"learners\"; tiếng Việt không thêm \"-s\" nên hay thiếu."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I would like to know how much does the course cost.",
+     "right": "I would like to know how much the course costs.",
+     "vi": "Câu hỏi gián tiếp không đảo trợ động từ \"does\"; người Việt hay giữ trật tự câu hỏi trực tiếp."
+    }
+   ]
+  },
+  {
+   "id": "B1-076",
+   "level": "B1",
+   "topic": "suggesting more seats in a waiting area",
+   "theme": "exam",
+   "speak": {
+    "en": "More seats would make waiting much more comfortable.",
+    "vi": "Thêm ghế sẽ khiến việc chờ đợi thoải mái hơn nhiều."
+   },
+   "write": {
+    "prompt": "Write a short semi-formal email to a clinic suggesting more seats in the waiting area.",
+    "vi": "Viết email bán trang trọng ngắn cho phòng khám đề nghị thêm ghế ở khu vực chờ.",
+    "models": [
+     "Dear Sir or Madam, I visited your clinic yesterday and noticed that many patients had to stand while waiting. I would like to suggest adding more seats in the waiting area.",
+     "Dear Manager, your staff were kind and helpful during my visit this morning. However, the waiting area needs more chairs, as older patients found it difficult to stand."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "Many patient had to stand while waiting.",
+     "right": "Many patients had to stand while waiting.",
+     "vi": "Sau \"many\" danh từ phải số nhiều; tiếng Việt \"nhiều bệnh nhân\" không đổi dạng danh từ."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I suggest to add more seats here.",
+     "right": "I suggest adding more seats here.",
+     "vi": "Sau \"suggest\" dùng động từ \"-ing\"; cấu trúc \"suggest to do\" là lỗi dịch từng chữ."
+    },
+    {
+     "type": "article",
+     "wrong": "Waiting area needs more chairs for older patients.",
+     "right": "The waiting area needs more chairs for older patients.",
+     "vi": "Khu vực chờ cụ thể của phòng khám cần \"the\"; mạo từ đầu câu hay bị bỏ khi dịch."
+    }
+   ]
+  },
+  {
+   "id": "B1-077",
+   "level": "B1",
+   "topic": "complaining about cold delivered food",
+   "theme": "exam",
+   "speak": {
+    "en": "Our food arrived cold and much too late.",
+    "vi": "Đồ ăn của chúng tôi đến nơi đã nguội và quá muộn."
+   },
+   "write": {
+    "prompt": "Write a short semi-formal email to a restaurant complaining about cold food delivered to your home.",
+    "vi": "Viết email bán trang trọng ngắn cho nhà hàng phàn nàn về đồ ăn giao đến nhà bị nguội.",
+    "models": [
+     "Dear Sir or Madam, I ordered dinner from your restaurant last night, but the food arrived cold and almost an hour late. I would appreciate a refund or a replacement meal.",
+     "Dear Manager, I am writing about a delivery we received yesterday evening. The soup and rice were cold when they arrived, so please could you look into this?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "The food arrive cold last night.",
+     "right": "The food arrived cold last night.",
+     "vi": "Việc tối qua cần quá khứ \"arrived\"; tiếng Việt không chia thì nên hay giữ nguyên mẫu."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I am writing to complain for the cold food.",
+     "right": "I am writing to complain about the cold food.",
+     "vi": "Cụm đúng là \"complain about\"; dịch \"phàn nàn cho\" dễ dẫn tới giới từ \"for\"."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "The food was cold and tasted badly.",
+     "right": "The food was cold and tasted bad.",
+     "vi": "Sau động từ nối \"taste\" dùng tính từ \"bad\", không dùng trạng từ \"badly\"; người Việt hay nhầm hai dạng này."
+    }
+   ]
+  },
+  {
+   "id": "B1-078",
+   "level": "B1",
+   "topic": "asking a museum about group discounts",
+   "theme": "exam",
+   "speak": {
+    "en": "Do you offer discounts for school groups?",
+    "vi": "Bảo tàng có giảm giá cho đoàn học sinh không ạ?"
+   },
+   "write": {
+    "prompt": "Write a short semi-formal email to a museum asking about discounts for a school group visit.",
+    "vi": "Viết email bán trang trọng ngắn cho bảo tàng hỏi về giảm giá cho chuyến thăm của đoàn học sinh.",
+    "models": [
+     "Dear Sir or Madam, I am planning a visit to your museum with a group of school students next month. Could you please tell me whether you offer a group discount?",
+     "Dear Museum Team, our class would like to visit your exhibition on a weekday morning. Please could you send information about ticket prices for groups and how to book?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "Do you offer discount for school group?",
+     "right": "Do you offer discounts for school groups?",
+     "vi": "Nói chung chung về giảm giá và các đoàn cần số nhiều; tiếng Việt không thêm \"-s\" nên hay thiếu."
+    },
+    {
+     "type": "article",
+     "wrong": "We plan to visit museum next month.",
+     "right": "We plan to visit the museum next month.",
+     "vi": "Bảo tàng cụ thể đang viết thư tới cần \"the\"; mạo từ hay bị bỏ khi dịch từ tiếng Việt."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I am writing to ask information about tickets.",
+     "right": "I am writing to ask for information about tickets.",
+     "vi": "Cụm đúng là \"ask for information\"; tiếng Việt \"hỏi thông tin\" không giới từ nên hay bỏ \"for\"."
+    }
+   ]
+  },
+  {
+   "id": "B1-079",
+   "level": "B1",
+   "topic": "suggesting quieter music in a restaurant",
+   "theme": "exam",
+   "speak": {
+    "en": "Quieter music would make conversation much easier.",
+    "vi": "Nhạc nhỏ hơn sẽ giúp trò chuyện dễ dàng hơn nhiều."
+   },
+   "write": {
+    "prompt": "Write a short semi-formal email to a restaurant suggesting quieter background music.",
+    "vi": "Viết email bán trang trọng ngắn cho nhà hàng đề nghị nhạc nền nhỏ hơn.",
+    "models": [
+     "Dear Sir or Madam, I enjoyed dinner at your restaurant last weekend and the food was excellent. However, the music was rather loud, so I would like to suggest turning it down a little.",
+     "Dear Manager, thank you for the friendly service during our family meal yesterday. We found conversation difficult because of the loud music, and quieter background music would improve the experience."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "The music was too big for conversation.",
+     "right": "The music was too loud for conversation.",
+     "vi": "Âm lượng lớn dùng \"loud\", không dùng \"big\" như dịch từng chữ \"nhạc to\"."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Quieter music make conversation easier.",
+     "right": "Quieter music makes conversation easier.",
+     "vi": "\"Music\" không đếm được coi như số ít nên cần \"makes\"; thiếu \"-s\" là lỗi quen thuộc."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I suggest you to turn down the music.",
+     "right": "I suggest turning down the music.",
+     "vi": "Sau \"suggest\" dùng động từ \"-ing\"; cấu trúc \"suggest someone to do\" không đúng trong tiếng Anh."
+    }
+   ]
+  },
+  {
+   "id": "B1-080",
+   "level": "B1",
+   "topic": "asking a sports center about lessons",
+   "theme": "exam",
+   "speak": {
+    "en": "Could you tell me about swimming lessons, please?",
+    "vi": "Anh/chị có thể cho tôi biết về lớp học bơi không ạ?"
+   },
+   "write": {
+    "prompt": "Write a short semi-formal email to a sports center asking about swimming lessons for beginners.",
+    "vi": "Viết email bán trang trọng ngắn cho trung tâm thể thao hỏi về lớp học bơi cho người mới bắt đầu.",
+    "models": [
+     "Dear Sir or Madam, I am interested in swimming lessons for adult beginners at your sports center. Could you please tell me the class times and the cost of a course?",
+     "Dear Sports Center Team, I would like to learn to swim and I am looking for a beginner class. Please could you send details about lessons, prices and what I should bring?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I am interested about swimming lessons for beginners.",
+     "right": "I am interested in swimming lessons for beginners.",
+     "vi": "Cụm cố định là \"interested in\"; dịch \"quan tâm về\" dễ dẫn tới giới từ \"about\"."
+    },
+    {
+     "type": "plural",
+     "wrong": "What are the class time for beginner?",
+     "right": "What are the class times for beginners?",
+     "vi": "Giờ học và người mới nói chung đều cần số nhiều; tiếng Việt không thêm \"-s\" nên hay thiếu."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is possible to join a class next month?",
+     "right": "Is it possible to join a class next month?",
+     "vi": "Câu hỏi tiếng Anh cần chủ ngữ \"it\"; tiếng Việt hay lược bỏ chủ ngữ khi hỏi."
+    }
+   ]
+  },
+  {
+   "id": "B1-082",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "asking landlord about the deposit",
+   "speak": {
+    "en": "How much is the deposit for this room?",
+    "vi": "Tiền đặt cọc cho phòng này là bao nhiêu ạ?"
+   },
+   "write": {
+    "prompt": "You are interested in renting a room. Write a message asking about the deposit and the monthly rent.",
+    "vi": "Bạn quan tâm thuê một phòng. Viết tin nhắn hỏi về tiền cọc và tiền thuê hằng tháng.",
+    "models": [
+     "Hello, I am interested in the room and would like to know the monthly rent. Could you also tell me how much deposit I need to pay?",
+     "Good afternoon. Before I decide, please could you confirm the rent each month and the amount of the deposit? Thank you very much."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I have two question about the deposit.",
+     "right": "I have two questions about the deposit.",
+     "vi": "Sau số đếm lớn hơn một, danh từ phải thêm “s”, điều tiếng Việt không thể hiện."
+    },
+    {
+     "type": "collocation",
+     "wrong": "When should I do the deposit?",
+     "right": "When should I pay the deposit?",
+     "vi": "Tiếng Anh nói “pay a deposit”, không nói “do a deposit” như dịch từng chữ."
+    },
+    {
+     "type": "tense",
+     "wrong": "I will moved in next week.",
+     "right": "I will move in next week.",
+     "vi": "Sau “will” phải dùng động từ nguyên mẫu, không thêm “ed” như thì quá khứ."
+    }
+   ]
+  },
+  {
+   "id": "B1-083",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "moving boxes into a new home",
+   "speak": {
+    "en": "Could you help me carry these boxes upstairs?",
+    "vi": "Bạn giúp mình bê mấy thùng này lên lầu được không?"
+   },
+   "write": {
+    "prompt": "You are moving home on Saturday. Write a message asking a friend to help you carry boxes.",
+    "vi": "Bạn chuyển nhà vào thứ Bảy. Viết tin nhắn nhờ một người bạn giúp bê thùng đồ.",
+    "models": [
+     "Hi Tom, I am moving on Saturday morning and I have quite a few heavy boxes. Could you help me for an hour? I will buy lunch afterwards.",
+     "Hello Anna, would you be free on Saturday to help me move some boxes upstairs? It should not take long, and I would really appreciate it."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "I need help carry boxes heavy.",
+     "right": "I need help carrying heavy boxes.",
+     "vi": "Tính từ đứng trước danh từ trong tiếng Anh, khác trật tự “thùng nặng” của tiếng Việt."
+    },
+    {
+     "type": "preposition",
+     "wrong": "We are moving to a new flat in Saturday.",
+     "right": "We are moving to a new flat on Saturday.",
+     "vi": "Trước thứ trong tuần dùng “on”, người Việt hay dùng “in” cho mọi mốc thời gian."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is very heavy, so please help me.",
+     "right": "It is very heavy, so please help me.",
+     "vi": "Tiếng Việt hay lược chủ ngữ, nhưng tiếng Anh cần “it” đứng đầu câu."
+    }
+   ]
+  },
+  {
+   "id": "B1-084",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "reporting a leaking tap to landlord",
+   "speak": {
+    "en": "The kitchen tap has been leaking since yesterday.",
+    "vi": "Vòi nước trong bếp bị rò rỉ từ hôm qua đến giờ."
+   },
+   "write": {
+    "prompt": "The tap in your rented kitchen is leaking. Write a message to your landlord asking for a repair.",
+    "vi": "Vòi nước trong bếp nhà thuê của bạn bị rò. Viết tin nhắn cho chủ nhà nhờ sửa chữa.",
+    "models": [
+     "Hello, the kitchen tap has been leaking since yesterday and the floor is getting wet. Could you please send someone to repair it soon?",
+     "Good morning. I am writing because there is a leak under the kitchen sink. Please let me know when a plumber can come and fix it."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "The tap leaks since yesterday.",
+     "right": "The tap has been leaking since yesterday.",
+     "vi": "Việc bắt đầu trong quá khứ và còn tiếp diễn cần hiện tại hoàn thành tiếp diễn."
+    },
+    {
+     "type": "article",
+     "wrong": "There is leak under sink.",
+     "right": "There is a leak under the sink.",
+     "vi": "Danh từ đếm được số ít cần mạo từ, điều tiếng Việt không bắt buộc."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "Please repair the water for me.",
+     "right": "Please repair the tap for me.",
+     "vi": "Người Việt nói “sửa nước” nhưng tiếng Anh sửa cái vòi, không sửa nước."
+    }
+   ]
+  },
+  {
+   "id": "B1-085",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "questioning a high electricity bill",
+   "speak": {
+    "en": "Why is my electricity bill so high this month?",
+    "vi": "Sao hoá đơn điện tháng này của tôi cao thế?"
+   },
+   "write": {
+    "prompt": "Your electricity bill is much higher than usual. Write a message asking the company to check it.",
+    "vi": "Hoá đơn điện của bạn cao hơn thường lệ nhiều. Viết tin nhắn nhờ công ty kiểm tra lại.",
+    "models": [
+     "Hello, my electricity bill is much higher than usual this month, although I have not used more power. Could you please check the meter reading?",
+     "Good afternoon. I was surprised by this month's electricity bill because it is nearly double the last one. Please could you look into it for me?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "I have not used more electricities this month.",
+     "right": "I have not used more electricity this month.",
+     "vi": "“Electricity” là danh từ không đếm được nên không thêm “s” ở cuối."
+    },
+    {
+     "type": "preposition",
+     "wrong": "My bill is higher then last month.",
+     "right": "My bill is higher than last month.",
+     "vi": "So sánh hơn dùng “than”, dễ nhầm với “then” vì phát âm gần giống nhau."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "The charges on this bill seems wrong.",
+     "right": "The charges on this bill seem wrong.",
+     "vi": "Chủ ngữ “charges” số nhiều nên động từ không thêm “s”."
+    }
+   ]
+  },
+  {
+   "id": "B1-086",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "arranging internet installation at home",
+   "speak": {
+    "en": "When can someone come and install the internet?",
+    "vi": "Khi nào có người đến lắp mạng internet được ạ?"
+   },
+   "write": {
+    "prompt": "You have moved into a new flat and need internet. Write a message arranging an installation visit.",
+    "vi": "Bạn vừa chuyển vào căn hộ mới và cần mạng internet. Viết tin nhắn hẹn lịch lắp đặt.",
+    "models": [
+     "Hello, I have just moved into a new flat and I would like internet installed. I am at home on Friday morning if someone can come then.",
+     "Good morning. Please could you arrange an installation visit this week? I work from home, so a morning appointment would suit me best."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "I want to make an internet in my flat.",
+     "right": "I want to have internet installed in my flat.",
+     "vi": "Người Việt nói “lắp mạng”, tiếng Anh dùng “have internet installed” chứ không “make”."
+    },
+    {
+     "type": "tense",
+     "wrong": "I just move into a new flat yesterday.",
+     "right": "I just moved into a new flat yesterday.",
+     "vi": "Có “yesterday” thì động từ phải ở quá khứ, tiếng Việt không chia động từ."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "The engineer can call me when he arrives at my flat.",
+     "right": "The engineer can call me when they arrive at my flat.",
+     "vi": "Chưa biết giới tính của kỹ thuật viên thì dùng “they”, tránh mặc định là nam."
+    }
+   ]
+  },
+  {
+   "id": "B1-087",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "booking a cleaner for a new flat",
+   "speak": {
+    "en": "Could you clean the flat before we move in?",
+    "vi": "Bạn có thể dọn căn hộ trước khi chúng tôi chuyển vào không?"
+   },
+   "write": {
+    "prompt": "You want a cleaner before moving into a flat. Write a message asking about the price and available days.",
+    "vi": "Bạn muốn thuê người dọn nhà trước khi chuyển vào căn hộ. Viết tin nhắn hỏi giá và ngày trống lịch.",
+    "models": [
+     "Hello, we are moving into a flat next week and we would like it cleaned first. How much do you charge, and are you free on Thursday?",
+     "Good afternoon. Please could you give me a price for cleaning a two-bedroom flat? We hope to move in at the weekend, so Thursday would be ideal."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "How much money do you take for cleaning?",
+     "right": "How much do you charge for cleaning?",
+     "vi": "Hỏi giá dịch vụ dùng “charge”, không dịch từng chữ “lấy bao nhiêu tiền”."
+    },
+    {
+     "type": "article",
+     "wrong": "We need cleaner before the weekend.",
+     "right": "We need a cleaner before the weekend.",
+     "vi": "Danh từ nghề nghiệp số ít cần “a”, người Việt hay bỏ mạo từ này."
+    },
+    {
+     "type": "preposition",
+     "wrong": "Are you free in Thursday morning?",
+     "right": "Are you free on Thursday morning?",
+     "vi": "Trước thứ kèm buổi vẫn dùng “on”, không dùng “in” như với tháng."
+    }
+   ]
+  },
+  {
+   "id": "B1-088",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "booking train tickets for a weekend trip",
+   "speak": {
+    "en": "Are there any cheap tickets left for Saturday morning?",
+    "vi": "Sáng thứ Bảy còn vé rẻ nào không ạ?"
+   },
+   "write": {
+    "prompt": "You want train tickets for a weekend trip with a friend. Write a message asking about times and prices.",
+    "vi": "Bạn muốn mua vé tàu đi chơi cuối tuần cùng bạn. Viết tin nhắn hỏi giờ tàu và giá vé.",
+    "models": [
+     "Hello, my friend and I would like to travel on Saturday morning and return on Sunday evening. Are there any cheap tickets left for those times?",
+     "Good morning. Please could you tell me the train times for this weekend and the cheapest return fare for two people? Thank you for your help."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "We need two ticket for Saturday.",
+     "right": "We need two tickets for Saturday.",
+     "vi": "Sau “two” danh từ phải ở số nhiều, tiếng Việt không đổi dạng danh từ."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I want a ticket cheap for the morning train.",
+     "right": "I want a cheap ticket for the morning train.",
+     "vi": "Tính từ đứng trước danh từ, ngược với trật tự “vé rẻ” trong tiếng Việt."
+    },
+    {
+     "type": "tense",
+     "wrong": "We will returns on Sunday evening.",
+     "right": "We will return on Sunday evening.",
+     "vi": "Sau “will” dùng động từ nguyên mẫu, không thêm “s” như hiện tại đơn."
+    }
+   ]
+  },
+  {
+   "id": "B1-089",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "planning a day trip itinerary",
+   "speak": {
+    "en": "Shall we visit the old town before lunch?",
+    "vi": "Hay là mình thăm phố cổ trước bữa trưa nhé?"
+   },
+   "write": {
+    "prompt": "You are planning a day trip with a friend. Write a message suggesting an itinerary for the day.",
+    "vi": "Bạn đang lên lịch đi chơi một ngày với bạn. Viết tin nhắn đề xuất lịch trình trong ngày.",
+    "models": [
+     "Hi Emma, shall we take the early bus and visit the old town before lunch? After that, we could walk by the river and catch the evening bus home.",
+     "Hello Carlos, here is my idea for Saturday. We can see the castle in the morning, have lunch in the market, and then visit the museum."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "We will arrive to the old town at nine.",
+     "right": "We will arrive in the old town at nine.",
+     "vi": "“Arrive” đi với “in” hoặc “at”, không đi với “to” như “đến” trong tiếng Việt."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Sounds like a good plan for Saturday.",
+     "right": "It sounds like a good plan for Saturday.",
+     "vi": "Câu tiếng Anh cần chủ ngữ “it”, dù tiếng Việt có thể nói trống chủ ngữ."
+    },
+    {
+     "type": "collocation",
+     "wrong": "We can make a walk by the river.",
+     "right": "We can take a walk by the river.",
+     "vi": "Đi dạo là “take a walk”, không dùng “make” như dịch “làm một chuyến đi dạo”."
+    }
+   ]
+  },
+  {
+   "id": "B1-091",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "missing a ferry connection",
+   "speak": {
+    "en": "We missed the ferry because our train was late.",
+    "vi": "Chúng tôi lỡ chuyến phà vì tàu của chúng tôi đến muộn."
+   },
+   "write": {
+    "prompt": "Your train was late and you missed a ferry. Write a message asking to change your ferry ticket.",
+    "vi": "Tàu của bạn đến muộn khiến bạn lỡ chuyến phà. Viết tin nhắn xin đổi vé phà.",
+    "models": [
+     "Hello, our train arrived late this morning, so we missed the ferry we had booked. Could we use our tickets on the next crossing instead, please?",
+     "Good afternoon. I am sorry, but a delayed train made us miss our ferry. Is it possible to move our booking to a later boat today?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "subject-verb",
+     "wrong": "The trains from the city was late today.",
+     "right": "The trains from the city were late today.",
+     "vi": "Chủ ngữ “trains” số nhiều nên dùng “were”, không dùng “was”."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "We lost the ferry because of the train.",
+     "right": "We missed the ferry because of the train.",
+     "vi": "Lỡ chuyến dùng “miss”, còn “lose” là làm mất đồ vật."
+    },
+    {
+     "type": "preposition",
+     "wrong": "We arrived late for the station.",
+     "right": "We arrived late at the station.",
+     "vi": "Đến một nơi dùng “arrive at”, không dùng “for” như “đến cho kịp”."
+    }
+   ]
+  },
+  {
+   "id": "B1-092",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "complaining politely about a noisy room",
+   "speak": {
+    "en": "Excuse me, our room was very noisy last night.",
+    "vi": "Xin lỗi, phòng của chúng tôi tối qua rất ồn."
+   },
+   "write": {
+    "prompt": "Your hotel room was noisy last night. Write a polite message asking to move to a quieter room.",
+    "vi": "Phòng khách sạn của bạn tối qua rất ồn. Viết tin nhắn lịch sự xin chuyển sang phòng yên tĩnh hơn.",
+    "models": [
+     "Excuse me, our room was very noisy last night because it faces the main road. Would it be possible to move to a quieter room tonight, please?",
+     "Hello, we slept badly last night as there was a lot of noise outside our window. Please could you move us to a room at the back?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "Our room is very noisy last night.",
+     "right": "Our room was very noisy last night.",
+     "vi": "Có “last night” thì phải dùng quá khứ “was”, không giữ “is”."
+    },
+    {
+     "type": "article",
+     "wrong": "Could we move to quieter room?",
+     "right": "Could we move to a quieter room?",
+     "vi": "Danh từ số ít “room” cần mạo từ “a” phía trước tính từ so sánh."
+    },
+    {
+     "type": "collocation",
+     "wrong": "We could not make sleep because of the noise.",
+     "right": "We could not get to sleep because of the noise.",
+     "vi": "Ngủ được là “get to sleep”, không dịch từng chữ “làm giấc ngủ”."
+    }
+   ]
+  },
+  {
+   "id": "B1-093",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "complaining about cold food politely",
+   "speak": {
+    "en": "Sorry, but this soup has gone a bit cold.",
+    "vi": "Xin lỗi, nhưng món súp này hơi nguội rồi ạ."
+   },
+   "write": {
+    "prompt": "Your food arrived cold in a cafe. Write a polite message to the cafe explaining the problem.",
+    "vi": "Đồ ăn của bạn ở quán bị nguội khi mang ra. Viết tin nhắn lịch sự giải thích vấn đề với quán.",
+    "models": [
+     "Hello, I visited your cafe at lunchtime and my soup arrived cold, although the staff were friendly. I wanted to let you know so it can be improved.",
+     "Good afternoon. I usually enjoy your food, but yesterday my meal was cold when it reached the table. Please could you check this with the kitchen?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "The soup was coldly when it arrived.",
+     "right": "The soup was cold when it arrived.",
+     "vi": "Sau “was” cần tính từ “cold”, không dùng trạng từ “coldly” nghĩa là lạnh lùng."
+    },
+    {
+     "type": "plural",
+     "wrong": "The staffs were friendly but slow.",
+     "right": "The staff were friendly but slow.",
+     "vi": "“Staff” đã là danh từ tập hợp, không thêm “s” thành “staffs”."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Was cold when it arrived at the table.",
+     "right": "It was cold when it arrived at the table.",
+     "vi": "Tiếng Anh không lược chủ ngữ như tiếng Việt, cần thêm “it” ở đầu câu."
+    }
+   ]
+  },
+  {
+   "id": "B1-094",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "asking a neighbour to reduce noise",
+   "speak": {
+    "en": "Would you mind keeping the music down after ten?",
+    "vi": "Bạn có thể vặn nhỏ nhạc sau mười giờ được không?"
+   },
+   "write": {
+    "prompt": "Your neighbour plays loud music late at night. Write a polite note asking them to turn it down.",
+    "vi": "Hàng xóm của bạn mở nhạc to vào đêm khuya. Viết lời nhắn lịch sự nhờ họ vặn nhỏ lại.",
+    "models": [
+     "Hello, I hope you do not mind me writing. Your music is quite loud late at night, so would you mind turning it down after ten? Thank you.",
+     "Hi, I have to get up early for work and the music keeps me awake. Please could you keep it down later in the evening? I would appreciate it."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "The music keeps me awake in the night late.",
+     "right": "The music keeps me awake late at night.",
+     "vi": "Cụm cố định là “late at night”, không sắp xếp theo trật tự tiếng Việt."
+    },
+    {
+     "type": "word-order",
+     "wrong": "Please turn down it after ten.",
+     "right": "Please turn it down after ten.",
+     "vi": "Với cụm động từ, đại từ “it” đứng giữa “turn” và “down”."
+    },
+    {
+     "type": "article",
+     "wrong": "I have to get up early for the work.",
+     "right": "I have to get up early for work.",
+     "vi": "“Go to work / for work” không dùng “the” khi nói việc đi làm nói chung."
+    }
+   ]
+  },
+  {
+   "id": "B1-095",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "planning to learn to drive",
+   "speak": {
+    "en": "I am hoping to learn to drive this year.",
+    "vi": "Tôi hy vọng năm nay sẽ học lái xe."
+   },
+   "write": {
+    "prompt": "You plan to learn to drive this year. Write a short message to a friend explaining your plan.",
+    "vi": "Bạn dự định học lái xe trong năm nay. Viết tin nhắn ngắn cho bạn giải thích kế hoạch của mình.",
+    "models": [
+     "Hi Anna, I am hoping to learn to drive this year because my new job is far from home. I have already found a teacher near my street.",
+     "Hello Tom, I have decided to take driving lessons this spring. It will make visiting my parents much easier, and I am quite excited about it."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "I will make driving lessons this spring.",
+     "right": "I will take driving lessons this spring.",
+     "vi": "Học một khoá là “take lessons”, không dùng “make” như “làm bài học”."
+    },
+    {
+     "type": "tense",
+     "wrong": "I decide yesterday to learn to drive.",
+     "right": "I decided yesterday to learn to drive.",
+     "vi": "Quyết định hôm qua cần quá khứ “decided”, tiếng Việt không chia động từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "My job is far with my home.",
+     "right": "My job is far from my home.",
+     "vi": "“Far” đi với “from”, không đi với “with” như cách nói “xa với nhà”."
+    }
+   ]
+  },
+  {
+   "id": "B1-096",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "dreaming of opening a small bakery",
+   "speak": {
+    "en": "One day, I would love to open a bakery.",
+    "vi": "Một ngày nào đó, tôi rất muốn mở một tiệm bánh."
+   },
+   "write": {
+    "prompt": "You dream of opening a small bakery one day. Write a few sentences explaining why and how you will prepare.",
+    "vi": "Bạn mơ một ngày mở tiệm bánh nhỏ. Viết vài câu giải thích lý do và cách bạn sẽ chuẩn bị.",
+    "models": [
+     "One day, I would love to open a small bakery in my neighbourhood. I enjoy baking for friends, so I am saving money and taking a course first.",
+     "My dream is to run a little bakery where people can buy fresh bread every morning. To prepare, I practise at weekends and save a little each month."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I want to open bakery in my street.",
+     "right": "I want to open a bakery in my street.",
+     "vi": "Danh từ số ít đếm được cần “a”, người Việt hay bỏ mạo từ này."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Fresh bread and cakes makes people happy.",
+     "right": "Fresh bread and cakes make people happy.",
+     "vi": "Chủ ngữ gồm hai thứ nối bằng “and” nên động từ ở số nhiều."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "I am learning to cook bread at weekends.",
+     "right": "I am learning to bake bread at weekends.",
+     "vi": "Làm bánh dùng “bake”, còn “cook” là nấu ăn nói chung."
+    }
+   ]
+  },
+  {
+   "id": "B1-097",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "choosing between two cities to live in",
+   "speak": {
+    "en": "I cannot decide which city to live in.",
+    "vi": "Tôi không quyết định được nên sống ở thành phố nào."
+   },
+   "write": {
+    "prompt": "You must choose between living in a big city or a small town. Write sentences explaining your choice.",
+    "vi": "Bạn phải chọn sống ở thành phố lớn hay thị trấn nhỏ. Viết vài câu giải thích lựa chọn của bạn.",
+    "models": [
+     "I cannot decide which city to live in, but I am leaning towards the smaller town. It is quieter and cheaper, although there are fewer jobs there.",
+     "After thinking carefully, I would choose the big city for now. There are more opportunities for work, and I can always move somewhere quieter later."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "I do not know live where is better.",
+     "right": "I do not know where it is better to live.",
+     "vi": "Câu hỏi gián tiếp giữ trật tự câu kể, không đảo như câu hỏi trực tiếp."
+    },
+    {
+     "type": "plural",
+     "wrong": "There are fewer job in the small town.",
+     "right": "There are fewer jobs in the small town.",
+     "vi": "Sau “fewer” danh từ phải ở số nhiều, tiếng Việt không thể hiện điều này."
+    },
+    {
+     "type": "preposition",
+     "wrong": "The town is cheaper then the city.",
+     "right": "The town is cheaper than the city.",
+     "vi": "So sánh hơn dùng “than”, dễ nhầm với “then” vì âm gần giống."
+    }
+   ]
+  },
+  {
+   "id": "B1-098",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "saving money for a house deposit",
+   "speak": {
+    "en": "We are saving a little money every month.",
+    "vi": "Chúng tôi đang để dành một ít tiền mỗi tháng."
+   },
+   "write": {
+    "prompt": "You are saving for a deposit on a home. Write a few sentences explaining how you are saving.",
+    "vi": "Bạn đang tiết kiệm tiền đặt cọc mua nhà. Viết vài câu giải thích cách bạn tiết kiệm.",
+    "models": [
+     "We are saving a little money every month for a deposit on a small home. We cook at home more often and avoid buying things we do not need.",
+     "To save for a house deposit, I put part of my salary aside as soon as I am paid. It is slow, but seeing the amount grow keeps me motivated."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "I keep money every month for a house.",
+     "right": "I save money every month for a house.",
+     "vi": "Để dành tiền là “save money”, “keep money” chỉ là giữ tiền không mất."
+    },
+    {
+     "type": "tense",
+     "wrong": "We saved money since last year.",
+     "right": "We have been saving money since last year.",
+     "vi": "Việc kéo dài từ năm ngoái đến nay cần hiện tại hoàn thành tiếp diễn."
+    },
+    {
+     "type": "article",
+     "wrong": "We want to buy small home near park.",
+     "right": "We want to buy a small home near a park.",
+     "vi": "Hai danh từ số ít đều cần mạo từ “a” phía trước."
+    }
+   ]
+  },
+  {
+   "id": "B1-099",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "deciding to study abroad next year",
+   "speak": {
+    "en": "I have decided to study abroad next year.",
+    "vi": "Tôi đã quyết định đi du học vào năm tới."
+   },
+   "write": {
+    "prompt": "You have decided to study in another country next year. Write a message telling a friend your reasons.",
+    "vi": "Bạn đã quyết định học ở nước khác vào năm tới. Viết tin nhắn kể cho bạn lý do của mình.",
+    "models": [
+     "Hi Emma, I have decided to study abroad next year because I want to improve my English and live independently. I am nervous, but also very excited.",
+     "Hello James, I will study in another country next year. The course looks excellent, and I think living away from home will help me grow up."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "I will study in abroad next year.",
+     "right": "I will study abroad next year.",
+     "vi": "“Abroad” là trạng từ nên không đứng sau “in” như tên một nơi."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is nervous but also very excited.",
+     "right": "I am nervous but also very excited.",
+     "vi": "Tiếng Việt hay lược “tôi”, nhưng tiếng Anh bắt buộc có chủ ngữ."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "I want to live independent in another country.",
+     "right": "I want to live independently in another country.",
+     "vi": "Sau động từ “live” cần trạng từ “independently”, không dùng tính từ “independent”."
+    }
+   ]
+  },
+  {
+   "id": "B1-100",
+   "level": "B1",
+   "theme": "daily",
+   "topic": "planning a long cycling trip",
+   "speak": {
+    "en": "Next summer, we are cycling along the coast.",
+    "vi": "Mùa hè tới, chúng tôi sẽ đạp xe dọc bờ biển."
+   },
+   "write": {
+    "prompt": "You are planning a long cycling trip next summer. Write a message to a friend describing the plan.",
+    "vi": "Bạn đang lên kế hoạch chuyến đạp xe dài vào mùa hè tới. Viết tin nhắn cho bạn mô tả kế hoạch.",
+    "models": [
+     "Hi Carlos, next summer we are cycling along the coast for a week. We will stay in small villages each night and carry everything in our bags.",
+     "Hello Anna, I am planning a long cycling trip with two friends. We hope to ride a little further each day and stop wherever looks interesting."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "We will stay in small village each night.",
+     "right": "We will stay in small villages each night.",
+     "vi": "Nói chung nhiều ngôi làng khác nhau nên danh từ cần ở số nhiều."
+    },
+    {
+     "type": "preposition",
+     "wrong": "We are cycling along of the coast.",
+     "right": "We are cycling along the coast.",
+     "vi": "“Along” đã là giới từ, không thêm “of” như dịch “dọc theo của”."
+    },
+    {
+     "type": "tense",
+     "wrong": "We cycle along the coast next summer, we booked hotels.",
+     "right": "We are cycling along the coast next summer and have booked hotels.",
+     "vi": "Kế hoạch đã sắp xếp dùng hiện tại tiếp diễn, việc đã đặt dùng hoàn thành."
+    }
+   ]
+  },
+  {
+   "id": "B1-101",
+   "level": "B1",
+   "theme": "work",
+   "topic": "describing customer service experience",
+   "speak": {
+    "en": "I have worked in customer service for three years.",
+    "vi": "Tôi đã làm dịch vụ khách hàng được ba năm."
+   },
+   "write": {
+    "prompt": "In a job interview, describe your customer service experience. Write two or three sentences about it.",
+    "vi": "Trong buổi phỏng vấn, hãy mô tả kinh nghiệm dịch vụ khách hàng của bạn. Viết hai đến ba câu.",
+    "models": [
+     "I have worked in customer service for three years, mainly answering calls and solving problems for customers. I enjoy helping people stay calm when something goes wrong.",
+     "For the past three years, I have helped customers in a busy shop. I learned to listen carefully, explain choices clearly, and follow up until each problem was solved."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "I work in customer service since three years.",
+     "right": "I have worked in customer service for three years.",
+     "vi": "Khoảng thời gian kéo dài đến nay dùng hiện tại hoàn thành với “for”."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I am good in solving problems for customers.",
+     "right": "I am good at solving problems for customers.",
+     "vi": "“Good” đi với “at”, không đi với “in” như “giỏi trong việc”."
+    },
+    {
+     "type": "plural",
+     "wrong": "I answer many call every day.",
+     "right": "I answer many calls every day.",
+     "vi": "Sau “many” danh từ phải ở số nhiều, tiếng Việt không đổi dạng."
+    }
+   ]
+  },
+  {
+   "id": "B1-102",
+   "level": "B1",
+   "theme": "work",
+   "topic": "explaining why you want a receptionist job",
+   "speak": {
+    "en": "I would love to work at your front desk.",
+    "vi": "Tôi rất muốn làm việc tại quầy lễ tân của quý công ty."
+   },
+   "write": {
+    "prompt": "In an interview for a receptionist job, explain why you want the job. Write two or three sentences.",
+    "vi": "Trong phỏng vấn vị trí lễ tân, hãy giải thích vì sao bạn muốn công việc này. Viết hai đến ba câu.",
+    "models": [
+     "I would love to work at your front desk because I enjoy meeting people and keeping things organised. Your hotel also has a friendly reputation in this area.",
+     "This receptionist job suits me because I am patient, clear on the phone, and happy to help visitors. I would also like to build a career in hospitality."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "I want to be receptionist at your hotel.",
+     "right": "I want to be a receptionist at your hotel.",
+     "vi": "Tên nghề số ít cần “a”, người Việt hay bỏ mạo từ trước nghề nghiệp."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "I am good to meet new people.",
+     "right": "I am good at meeting new people.",
+     "vi": "Sau “good at” dùng động từ thêm “ing”, không dùng “to” nguyên mẫu."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Meeting new people make me happy.",
+     "right": "Meeting new people makes me happy.",
+     "vi": "Chủ ngữ là cụm động từ “meeting” nên động từ chính thêm “s”."
+    }
+   ]
+  },
+  {
+   "id": "B1-103",
+   "level": "B1",
+   "theme": "work",
+   "topic": "giving an example of handling complaints",
+   "speak": {
+    "en": "Once, I calmed an angry customer by listening carefully.",
+    "vi": "Có lần, tôi làm dịu một khách hàng giận dữ bằng cách lắng nghe kỹ."
+   },
+   "write": {
+    "prompt": "In an interview, give an example of handling a difficult customer. Write two or three sentences.",
+    "vi": "Trong phỏng vấn, hãy cho ví dụ xử lý một khách hàng khó tính. Viết hai đến ba câu.",
+    "models": [
+     "Once, a customer was angry about a late delivery, so I listened carefully and apologised. Then I checked the order and called her back with a clear solution.",
+     "In my last job, a man complained loudly at the counter. I stayed calm, repeated his problem to check I understood, and arranged a replacement for him."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "Yesterday a customer complain about a delivery.",
+     "right": "Yesterday a customer complained about a delivery.",
+     "vi": "Việc hôm qua cần quá khứ “complained”, tiếng Việt không chia động từ."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "I listened to the customer and helped her problem.",
+     "right": "I listened to the customer and helped her with her problem.",
+     "vi": "“Help someone with something” mới đúng; không nói “help her problem”."
+    },
+    {
+     "type": "collocation",
+     "wrong": "I made an apology to the customer.",
+     "right": "I apologised to the customer.",
+     "vi": "Xin lỗi dùng động từ “apologise”, tránh dịch từng chữ “làm lời xin lỗi”."
+    }
+   ]
+  },
+  {
+   "id": "B1-104",
+   "level": "B1",
+   "theme": "work",
+   "topic": "presenting organised and reliable strengths",
+   "speak": {
+    "en": "My main strengths are organisation and reliability.",
+    "vi": "Điểm mạnh chính của tôi là tính tổ chức và sự đáng tin cậy."
+   },
+   "write": {
+    "prompt": "In an interview, present two of your strengths with brief evidence. Write two or three sentences.",
+    "vi": "Trong phỏng vấn, hãy trình bày hai điểm mạnh kèm bằng chứng ngắn. Viết hai đến ba câu.",
+    "models": [
+     "My main strengths are organisation and reliability. I keep a clear list of tasks, and my manager could always trust me to finish work on time.",
+     "I am organised and reliable, which helped my last team a lot. For example, I prepared weekly schedules and rarely missed a deadline, even when we were busy."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "One of my strength is organisation.",
+     "right": "One of my strengths is organisation.",
+     "vi": "Sau “one of” danh từ phải ở số nhiều dù chỉ chọn một điểm mạnh."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I always finish work in time every day.",
+     "right": "I always finish work on time every day.",
+     "vi": "Đúng giờ hẹn là “on time”, còn “in time” là kịp trước một sự việc khác."
+    },
+    {
+     "type": "word-order",
+     "wrong": "I am a person very organised at work.",
+     "right": "I am a very organised person at work.",
+     "vi": "Tính từ đứng trước danh từ, ngược trật tự “người rất ngăn nắp”."
+    }
+   ]
+  },
+  {
+   "id": "B1-105",
+   "level": "B1",
+   "theme": "work",
+   "topic": "discussing a weakness you are improving",
+   "speak": {
+    "en": "I used to feel nervous about speaking in meetings.",
+    "vi": "Trước đây tôi hay thấy lo khi phát biểu trong cuộc họp."
+   },
+   "write": {
+    "prompt": "In an interview, describe a weakness and how you are improving it. Write two or three sentences.",
+    "vi": "Trong phỏng vấn, hãy mô tả một điểm yếu và cách bạn đang cải thiện. Viết hai đến ba câu.",
+    "models": [
+     "I used to feel nervous about speaking in meetings, so I started preparing my points in advance. Now I speak more confidently and ask questions when I need to.",
+     "Public speaking was a weakness for me in the past. I joined a small practice group, and giving short updates each week has made it much easier."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "I am used to feel nervous in meetings.",
+     "right": "I used to feel nervous in meetings.",
+     "vi": "Thói quen quá khứ là “used to”, còn “be used to” nghĩa là đã quen."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I am nervous to speak in front of people.",
+     "right": "I am nervous about speaking in front of people.",
+     "vi": "“Nervous about” cộng động từ “ing”, không dùng “to” nguyên mẫu."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Is improving because I practise every week.",
+     "right": "It is improving because I practise every week.",
+     "vi": "Câu tiếng Anh cần chủ ngữ “it”, không lược như tiếng Việt."
+    }
+   ]
+  },
+  {
+   "id": "B1-106",
+   "level": "B1",
+   "theme": "work",
+   "topic": "asking politely about salary range",
+   "speak": {
+    "en": "Could you tell me the salary range for this role?",
+    "vi": "Anh/chị có thể cho tôi biết khoảng lương của vị trí này không?"
+   },
+   "write": {
+    "prompt": "After an interview, ask politely about the salary range. Write a short, professional message.",
+    "vi": "Sau buổi phỏng vấn, hãy hỏi lịch sự về khoảng lương. Viết tin nhắn ngắn, chuyên nghiệp.",
+    "models": [
+     "Thank you for the interview today. So that I can consider the role fully, could you please tell me the salary range you have in mind?",
+     "I enjoyed meeting you and learning about the position. Would you mind sharing the expected salary range, as this will help me make a decision?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-choice",
+     "wrong": "How many money will I get each month?",
+     "right": "How much money will I get each month?",
+     "vi": "“Money” không đếm được nên hỏi bằng “how much”, không dùng “how many”."
+    },
+    {
+     "type": "article",
+     "wrong": "Could you tell me salary for this role?",
+     "right": "Could you tell me the salary for this role?",
+     "vi": "Mức lương cụ thể của vị trí này cần mạo từ “the” phía trước."
+    },
+    {
+     "type": "word-order",
+     "wrong": "Please tell me range salary for this job.",
+     "right": "Please tell me the salary range for this job.",
+     "vi": "Danh từ bổ nghĩa đứng trước: “salary range”, ngược trật tự tiếng Việt."
+    }
+   ]
+  },
+  {
+   "id": "B1-107",
+   "level": "B1",
+   "theme": "work",
+   "topic": "asking about overtime pay",
+   "speak": {
+    "en": "Is overtime paid, or do we take time off instead?",
+    "vi": "Làm thêm giờ được trả lương hay được nghỉ bù ạ?"
+   },
+   "write": {
+    "prompt": "In an interview, ask about overtime pay and working hours. Write two polite sentences.",
+    "vi": "Trong phỏng vấn, hãy hỏi về lương làm thêm và giờ làm việc. Viết hai câu lịch sự.",
+    "models": [
+     "Could I ask about working hours, please? If the team sometimes stays late, is overtime paid, or do staff take time off instead on another day?",
+     "I would like to understand the schedule better. How often is overtime needed, and how is it paid when employees work extra hours in the evening?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "How many hour do we work each week?",
+     "right": "How many hours do we work each week?",
+     "vi": "Sau “how many” danh từ phải ở số nhiều, tiếng Việt không đổi dạng."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Overtime hours is paid at the same rate.",
+     "right": "Overtime hours are paid at the same rate.",
+     "vi": "Chủ ngữ “hours” số nhiều nên dùng “are”, không dùng “is”."
+    },
+    {
+     "type": "collocation",
+     "wrong": "Do we make overtime every weekend?",
+     "right": "Do we work overtime every weekend?",
+     "vi": "Làm thêm giờ là “work overtime”, không dịch từng chữ “làm overtime”."
+    }
+   ]
+  },
+  {
+   "id": "B1-108",
+   "level": "B1",
+   "theme": "work",
+   "topic": "asking about training opportunities",
+   "speak": {
+    "en": "What training would I receive in the first months?",
+    "vi": "Tôi sẽ được đào tạo những gì trong những tháng đầu?"
+   },
+   "write": {
+    "prompt": "In an interview, ask about training for a new employee. Write two polite sentences.",
+    "vi": "Trong phỏng vấn, hãy hỏi về đào tạo cho nhân viên mới. Viết hai câu lịch sự.",
+    "models": [
+     "What training would I receive in the first months if I joined the team? I learn quickly, but I would value guidance on your systems and customers.",
+     "Could you tell me how new staff are trained here? I am especially interested in learning your booking system and any courses you offer later on."
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "What training will I received at the start?",
+     "right": "What training will I receive at the start?",
+     "vi": "Sau “will” dùng nguyên mẫu “receive”, không thêm “ed”."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I am interested to learn your system.",
+     "right": "I am interested in learning your system.",
+     "vi": "“Interested in” cộng động từ “ing” là cấu trúc cố định."
+    },
+    {
+     "type": "article",
+     "wrong": "I would like to join training course later.",
+     "right": "I would like to join a training course later.",
+     "vi": "Khoá học số ít chưa xác định cần mạo từ “a” phía trước."
+    }
+   ]
+  },
+  {
+   "id": "B1-109",
+   "level": "B1",
+   "theme": "work",
+   "topic": "giving a teamwork example at interview",
+   "speak": {
+    "en": "Our team finished the project early by sharing tasks.",
+    "vi": "Nhóm của chúng tôi hoàn thành dự án sớm nhờ chia sẻ công việc."
+   },
+   "write": {
+    "prompt": "In an interview, give an example of good teamwork. Write two or three sentences.",
+    "vi": "Trong phỏng vấn, hãy cho ví dụ về làm việc nhóm tốt. Viết hai đến ba câu.",
+    "models": [
+     "In my last job, our team had to prepare a big event in two weeks. We shared the tasks clearly, checked progress every morning, and finished a day early.",
+     "When a colleague was ill, the rest of us divided her work between us. By helping each other and staying organised, we still met the deadline for our client."
+    ]
+   },
+   "errors": [
+    {
+     "type": "pronoun",
+     "wrong": "We divided her work between we.",
+     "right": "We divided her work between us.",
+     "vi": "Sau giới từ dùng đại từ tân ngữ “us”, không dùng “we”."
+    },
+    {
+     "type": "tense",
+     "wrong": "Last year our team finish a project early.",
+     "right": "Last year our team finished a project early.",
+     "vi": "Có “last year” thì động từ phải ở quá khứ “finished”."
+    },
+    {
+     "type": "collocation",
+     "wrong": "We made progress checks every morning together.",
+     "right": "We checked progress every morning together.",
+     "vi": "Kiểm tra tiến độ dùng “check progress”, tránh cụm dịch từng chữ dài dòng."
+    }
+   ]
+  },
+  {
+   "id": "B1-110",
+   "level": "B1",
+   "theme": "work",
+   "topic": "asking about salary review timing",
+   "speak": {
+    "en": "When would my salary first be reviewed?",
+    "vi": "Khi nào lương của tôi sẽ được xét lại lần đầu ạ?"
+   },
+   "write": {
+    "prompt": "You have been offered a job. Write a message asking when your salary will first be reviewed.",
+    "vi": "Bạn đã được nhận vào một công việc. Viết tin nhắn hỏi khi nào lương sẽ được xét lại lần đầu.",
+    "models": [
+     "Thank you for offering me the job, which I am pleased to accept. Could you please confirm when my salary will first be reviewed after I start?",
+     "I am delighted to accept the position and I look forward to starting. Before I sign, please could you tell me when salary reviews normally take place?"
+    ]
+   },
+   "errors": [
+    {
+     "type": "tense",
+     "wrong": "When will my salary first be review?",
+     "right": "When will my salary first be reviewed?",
+     "vi": "Câu bị động sau “be” cần phân từ “reviewed”, tiếng Việt không đổi dạng động từ."
+    },
+    {
+     "type": "preposition",
+     "wrong": "I look forward to start next month.",
+     "right": "I look forward to starting next month.",
+     "vi": "Sau “look forward to” dùng động từ “ing” vì “to” ở đây là giới từ."
+    },
+    {
+     "type": "missing-subject",
+     "wrong": "Am pleased to accept the job offer.",
+     "right": "I am pleased to accept the job offer.",
+     "vi": "Tiếng Anh bắt buộc có chủ ngữ “I”, không lược như tiếng Việt."
+    }
+   ]
+  },
+  {
+   "id": "B1-111",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "opinion on school uniforms",
+   "speak": {
+    "en": "In my opinion, school uniforms are a good idea.",
+    "vi": "Theo tôi, đồng phục học sinh là một ý hay."
+   },
+   "write": {
+    "prompt": "Give your opinion on school uniforms, with a reason and an example. Write a short paragraph.",
+    "vi": "Nêu ý kiến về đồng phục học sinh, kèm một lý do và một ví dụ. Viết một đoạn ngắn.",
+    "models": [
+     "In my opinion, school uniforms are a good idea because they make students feel equal. For example, nobody worries about wearing expensive clothes, so everyone can focus on learning.",
+     "I think uniforms help schools because mornings become simpler for families. A child can get dressed quickly without choosing an outfit, and parents may spend less on fashion."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "Uniforms make student feel equal at school.",
+     "right": "Uniforms make students feel equal at school.",
+     "vi": "Nói học sinh nói chung cần danh từ số nhiều “students”."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Wearing a uniform help children feel equal.",
+     "right": "Wearing a uniform helps children feel equal.",
+     "vi": "Chủ ngữ là cụm “wearing” nên động từ chính thêm “s”."
+    },
+    {
+     "type": "article",
+     "wrong": "Uniform is good idea for school.",
+     "right": "A uniform is a good idea for school.",
+     "vi": "Danh từ số ít đếm được cần mạo từ “a” ở cả hai vị trí."
+    }
+   ]
+  },
+  {
+   "id": "B1-112",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "opinion on learning a second language",
+   "speak": {
+    "en": "Learning another language opens many doors for young people.",
+    "vi": "Học thêm một ngôn ngữ mở ra nhiều cơ hội cho người trẻ."
+   },
+   "write": {
+    "prompt": "Give your opinion on learning a second language at school, with a reason and an example.",
+    "vi": "Nêu ý kiến về việc học ngoại ngữ thứ hai ở trường, kèm một lý do và một ví dụ.",
+    "models": [
+     "In my view, learning a second language at school is very useful because it helps young people travel and work abroad. For example, my cousin found a hotel job thanks to her French.",
+     "I believe schools should teach another language from an early age. Children learn sounds easily, and later they can read, travel, and make friends in other countries."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "She is good in speaking French at work.",
+     "right": "She is good at speaking French at work.",
+     "vi": "“Good” đi với “at”, không đi với “in” như “giỏi trong việc”."
+    },
+    {
+     "type": "tense",
+     "wrong": "My cousin find a job because of her French.",
+     "right": "My cousin found a job because of her French.",
+     "vi": "Việc đã xảy ra cần quá khứ “found”, tiếng Việt không chia động từ."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "Learning a language opens many chances for students.",
+     "right": "Learning a language opens many doors for students.",
+     "vi": "Cụm cố định là “open doors” nghĩa là mở ra cơ hội, không nói “open chances”."
+    }
+   ]
+  },
+  {
+   "id": "B1-113",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "opinion on teenagers having part-time jobs",
+   "speak": {
+    "en": "Part-time jobs can teach teenagers useful life skills.",
+    "vi": "Việc làm bán thời gian có thể dạy thiếu niên kỹ năng sống hữu ích."
+   },
+   "write": {
+    "prompt": "Give your opinion on teenagers having part-time jobs, with a reason and an example.",
+    "vi": "Nêu ý kiến về việc thiếu niên làm việc bán thời gian, kèm một lý do và một ví dụ.",
+    "models": [
+     "I think part-time jobs are good for teenagers if the hours are short. They learn to manage money and time; for example, my brother saved his cafe wages for a bicycle.",
+     "In my opinion, teenagers should focus mainly on school, although a few hours of work can help. Serving customers teaches patience, but too many shifts can harm their studies."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "Part-time job teach teenagers useful skills.",
+     "right": "Part-time jobs teach teenagers useful skills.",
+     "vi": "Nói chung chung dùng danh từ số nhiều và động từ không thêm “s”."
+    },
+    {
+     "type": "collocation",
+     "wrong": "He saved money for buy a bicycle.",
+     "right": "He saved money to buy a bicycle.",
+     "vi": "Mục đích dùng “to” cộng nguyên mẫu, không dùng “for buy”."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "Teenagers should not work too much hours.",
+     "right": "Teenagers should not work too many hours.",
+     "vi": "“Hours” đếm được nên dùng “many”, không dùng “much” như danh từ không đếm."
+    }
+   ]
+  },
+  {
+   "id": "B1-114",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "opinion on keeping pets in flats",
+   "speak": {
+    "en": "Keeping a pet in a flat needs careful thought.",
+    "vi": "Nuôi thú cưng trong căn hộ cần suy nghĩ cẩn thận."
+   },
+   "write": {
+    "prompt": "Give your opinion on keeping pets in flats, with a reason and an example.",
+    "vi": "Nêu ý kiến về việc nuôi thú cưng trong căn hộ, kèm một lý do và một ví dụ.",
+    "models": [
+     "In my opinion, people can keep small pets in flats if they have enough time for them. For example, a quiet cat may be happy indoors, but a large dog needs space.",
+     "I think flat owners should think carefully before getting a pet. Animals need exercise and attention, and neighbours may complain if a dog barks all day while everyone is out."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "A large dog needs a space to run.",
+     "right": "A large dog needs space to run.",
+     "vi": "“Space” nghĩa là không gian nói chung không dùng “a” phía trước."
+    },
+    {
+     "type": "preposition",
+     "wrong": "The cat is happy in indoors all day.",
+     "right": "The cat is happy indoors all day.",
+     "vi": "“Indoors” là trạng từ nên không đứng sau giới từ “in”."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Neighbours may complains about the noise.",
+     "right": "Neighbours may complain about the noise.",
+     "vi": "Sau “may” dùng động từ nguyên mẫu, không thêm “s”."
+    }
+   ]
+  },
+  {
+   "id": "B1-115",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "opinion on shopping in local shops",
+   "speak": {
+    "en": "Local shops give a neighbourhood its friendly character.",
+    "vi": "Cửa hàng địa phương tạo nên nét thân thiện cho khu phố."
+   },
+   "write": {
+    "prompt": "Give your opinion on shopping in local shops instead of large stores, with a reason and an example.",
+    "vi": "Nêu ý kiến về mua sắm ở cửa hàng địa phương thay vì siêu thị lớn, kèm lý do và ví dụ.",
+    "models": [
+     "I prefer shopping in local shops because the owners know their customers. For example, the baker near my home remembers my usual order and always asks about my family.",
+     "In my view, local shops are important even if prices are sometimes higher. They keep money in the neighbourhood and give older people a friendly place to visit."
+    ]
+   },
+   "errors": [
+    {
+     "type": "word-order",
+     "wrong": "The baker remembers my order usual every day.",
+     "right": "The baker remembers my usual order every day.",
+     "vi": "Tính từ đứng trước danh từ: “usual order”, ngược trật tự “đơn hàng quen thuộc”."
+    },
+    {
+     "type": "plural",
+     "wrong": "Local shop gives a street its character.",
+     "right": "Local shops give a street its character.",
+     "vi": "Nói cửa hàng nói chung dùng số nhiều và động từ “give”."
+    },
+    {
+     "type": "tense",
+     "wrong": "Yesterday the owner ask about my family.",
+     "right": "Yesterday the owner asked about my family.",
+     "vi": "Có “yesterday” thì động từ phải ở quá khứ “asked”."
+    }
+   ]
+  },
+  {
+   "id": "B1-116",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "opinion on homework at weekends",
+   "speak": {
+    "en": "Children also need free time at the weekend.",
+    "vi": "Trẻ em cũng cần thời gian rảnh vào cuối tuần."
+   },
+   "write": {
+    "prompt": "Give your opinion on giving children homework at weekends, with a reason and an example.",
+    "vi": "Nêu ý kiến về giao bài tập cuối tuần cho trẻ em, kèm một lý do và một ví dụ.",
+    "models": [
+     "In my opinion, children should have very little homework at weekends because they need time to rest and play. For example, my daughter reads for pleasure when she is not studying.",
+     "I think a small amount of weekend homework can be useful for revision. However, families also need time together, so schools should not fill both days with exercises."
+    ]
+   },
+   "errors": [
+    {
+     "type": "missing-subject",
+     "wrong": "Is important for children to rest at weekends.",
+     "right": "It is important for children to rest at weekends.",
+     "vi": "Câu cần chủ ngữ giả “it”, không lược như tiếng Việt."
+    },
+    {
+     "type": "preposition",
+     "wrong": "She reads books in the weekend for pleasure.",
+     "right": "She reads books at the weekend for pleasure.",
+     "vi": "Cuối tuần dùng “at the weekend” trong tiếng Anh Anh, không dùng “in”."
+    },
+    {
+     "type": "collocation",
+     "wrong": "Children need time to make rest and play.",
+     "right": "Children need time to rest and play.",
+     "vi": "Nghỉ ngơi là động từ “rest”, không dịch từng chữ “làm sự nghỉ”."
+    }
+   ]
+  },
+  {
+   "id": "B1-117",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "opinion on cycling in busy cities",
+   "speak": {
+    "en": "Cycling is healthy, but busy roads can feel unsafe.",
+    "vi": "Đạp xe tốt cho sức khoẻ, nhưng đường đông có thể thấy không an toàn."
+   },
+   "write": {
+    "prompt": "Give your opinion on cycling in busy cities, with a reason and an example.",
+    "vi": "Nêu ý kiến về đạp xe trong thành phố đông đúc, kèm một lý do và một ví dụ.",
+    "models": [
+     "I think cycling in busy cities is a good idea if there are safe cycle lanes. For example, my friend rides to work every day and arrives faster than the bus.",
+     "In my opinion, cities should encourage cycling because it is cheap and healthy. However, riders need protected lanes, otherwise heavy traffic makes many people afraid to try."
+    ]
+   },
+   "errors": [
+    {
+     "type": "article",
+     "wrong": "Cycling is good idea in busy city.",
+     "right": "Cycling is a good idea in a busy city.",
+     "vi": "Danh từ số ít “idea” và “city” đều cần mạo từ “a”."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "She rides fastly to work every day.",
+     "right": "She rides quickly to work every day.",
+     "vi": "“Fast” không thêm “ly” thành “fastly”; trạng từ tự nhiên ở đây là “quickly”."
+    },
+    {
+     "type": "pronoun",
+     "wrong": "Cyclists need lanes to protect theirselves.",
+     "right": "Cyclists need lanes to protect themselves.",
+     "vi": "Đại từ phản thân đúng là “themselves”, không phải “theirselves”."
+    }
+   ]
+  },
+  {
+   "id": "B1-118",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "opinion on public libraries today",
+   "speak": {
+    "en": "Public libraries still matter in every neighbourhood.",
+    "vi": "Thư viện công cộng vẫn quan trọng trong mọi khu phố."
+   },
+   "write": {
+    "prompt": "Give your opinion on whether public libraries are still useful, with a reason and an example.",
+    "vi": "Nêu ý kiến thư viện công cộng còn hữu ích hay không, kèm một lý do và một ví dụ.",
+    "models": [
+     "In my view, public libraries are still very useful because not everyone can buy books or study at home. For example, students in my street revise there before exams.",
+     "I believe libraries matter more than ever as quiet, free places for everyone. Older people read newspapers there, while children discover stories without their parents spending money."
+    ]
+   },
+   "errors": [
+    {
+     "type": "plural",
+     "wrong": "Library are useful places for student.",
+     "right": "Libraries are useful places for students.",
+     "vi": "Nói chung chung cần danh từ số nhiều ở cả chủ ngữ và tân ngữ."
+    },
+    {
+     "type": "tense",
+     "wrong": "Last week I study in the library every evening.",
+     "right": "Last week I studied in the library every evening.",
+     "vi": "Tuần trước là quá khứ nên động từ phải là “studied”."
+    },
+    {
+     "type": "preposition",
+     "wrong": "Students revise there before of exams.",
+     "right": "Students revise there before exams.",
+     "vi": "“Before” đã là giới từ, không thêm “of” như dịch “trước của”."
+    }
+   ]
+  },
+  {
+   "id": "B1-119",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "opinion on children learning music",
+   "speak": {
+    "en": "Learning music teaches children patience and confidence.",
+    "vi": "Học nhạc dạy trẻ em sự kiên nhẫn và tự tin."
+   },
+   "write": {
+    "prompt": "Give your opinion on children learning a musical instrument, with a reason and an example.",
+    "vi": "Nêu ý kiến về trẻ em học một nhạc cụ, kèm một lý do và một ví dụ.",
+    "models": [
+     "In my opinion, learning an instrument is wonderful for children because regular practice teaches patience. For example, my son felt proud when he finally played a whole song for us.",
+     "I think music lessons benefit children even if they never become musicians. Playing with others builds confidence, and practising a little each day teaches them not to give up."
+    ]
+   },
+   "errors": [
+    {
+     "type": "collocation",
+     "wrong": "He played piano song for his family.",
+     "right": "He played a song on the piano for his family.",
+     "vi": "Chơi một bài trên đàn nói “play a song on the piano”."
+    },
+    {
+     "type": "subject-verb",
+     "wrong": "Music lessons helps children become confident.",
+     "right": "Music lessons help children become confident.",
+     "vi": "Chủ ngữ “lessons” số nhiều nên động từ không thêm “s”."
+    },
+    {
+     "type": "word-choice",
+     "wrong": "Children should not give up easily when practise is hard.",
+     "right": "Children should not give up easily when practising is hard.",
+     "vi": "Ở vị trí chủ ngữ cần dạng “practising”, không dùng động từ nguyên mẫu “practise”."
+    }
+   ]
+  },
+  {
+   "id": "B1-120",
+   "level": "B1",
+   "theme": "exam",
+   "topic": "opinion on team sports for teenagers",
+   "speak": {
+    "en": "Team sports teach teenagers to support each other.",
+    "vi": "Thể thao đồng đội dạy thiếu niên hỗ trợ lẫn nhau."
+   },
+   "write": {
+    "prompt": "Give your opinion on team sports for teenagers, with a reason and an example.",
+    "vi": "Nêu ý kiến về thể thao đồng đội cho thiếu niên, kèm một lý do và một ví dụ.",
+    "models": [
+     "I believe team sports are excellent for teenagers because they learn to cooperate and accept defeat gracefully. For example, my daughter's football team encourages every player, even after a loss.",
+     "In my view, playing in a team is better than exercising alone for many teenagers. They make friends, stay active, and learn that success depends on everyone, not one star."
+    ]
+   },
+   "errors": [
+    {
+     "type": "preposition",
+     "wrong": "Success depends of every player in the team.",
+     "right": "Success depends on every player in the team.",
+     "vi": "“Depend” đi với “on”, không đi với “of” như dịch “phụ thuộc của”."
+    },
+    {
+     "type": "article",
+     "wrong": "Playing in team teaches cooperation.",
+     "right": "Playing in a team teaches cooperation.",
+     "vi": "Danh từ số ít “team” cần mạo từ “a” phía trước."
+    },
+    {
+     "type": "tense",
+     "wrong": "Last season her team encourage every player.",
+     "right": "Last season her team encouraged every player.",
+     "vi": "Mùa giải trước là quá khứ nên động từ phải là “encouraged”."
+    }
+   ]
+  }
+ ]
+}
