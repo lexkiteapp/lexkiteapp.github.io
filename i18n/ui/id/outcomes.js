@@ -63,5 +63,6 @@
 "Ước tính tổng: {cefr}":"Perkiraan keseluruhan: {cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"Diperkirakan dengan rubrik CEFR Lexkite – bukan sertifikat.",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"Diperkirakan dengan rubrik CEFR Lexkite – bukan sertifikat. Hanya kesalahan umum yang terdeteksi.",
+"Chia sẻ chứng nhận":"Bagikan sertifikat",
 });
 })(typeof self !== 'undefined' ? self : this);

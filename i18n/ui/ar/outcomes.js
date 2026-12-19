@@ -63,5 +63,6 @@
 "Ước tính tổng: {cefr}":"التقدير الإجمالي: {cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"تقدير وفق معيار CEFR الخاص بـ Lexkite – وليس شهادة.",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"تقدير وفق معيار CEFR الخاص بـ Lexkite – وليس شهادة. يكتشف الأخطاء الشائعة فقط.",
+"Chia sẻ chứng nhận":"مشاركة الشهادة",
 });
 })(typeof self !== 'undefined' ? self : this);

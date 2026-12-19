@@ -63,5 +63,6 @@
 "Ước tính tổng: {cefr}":"Gesamtschätzung: {cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"Geschätzt mit dem CEFR-Raster von Lexkite – kein Zertifikat.",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"Geschätzt mit dem CEFR-Raster von Lexkite – kein Zertifikat. Es werden nur häufige Fehler erkannt.",
+"Chia sẻ chứng nhận":"Zertifikat teilen",
 });
 })(typeof self !== 'undefined' ? self : this);

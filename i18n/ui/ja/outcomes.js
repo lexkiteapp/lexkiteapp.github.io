@@ -63,5 +63,6 @@
 "Ước tính tổng: {cefr}":"総合推定:{cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"LexkiteのCEFRルーブリックによる推定です。資格・認定ではありません。",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"LexkiteのCEFRルーブリックによる推定です。資格・認定ではありません。検出できるのは一般的なミスのみです。",
+"Chia sẻ chứng nhận":"認定証をシェア",
 });
 })(typeof self !== 'undefined' ? self : this);

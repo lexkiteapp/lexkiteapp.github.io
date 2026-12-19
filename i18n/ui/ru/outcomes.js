@@ -63,5 +63,6 @@
 "Ước tính tổng: {cefr}":"Общая оценка: {cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"Оценка по шкале CEFR от Lexkite – это не сертификат.",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"Оценка по шкале CEFR от Lexkite – это не сертификат. Обнаруживаются только распространённые ошибки.",
+"Chia sẻ chứng nhận":"Поделиться сертификатом",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -63,5 +63,6 @@
 "Ước tính tổng: {cefr}":"Genel tahmin: {cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"Lexkite'ın CEFR rubriğiyle tahmin edilmiştir – sertifika değildir.",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"Lexkite'ın CEFR rubriğiyle tahmin edilmiştir – sertifika değildir. Yalnızca yaygın hatalar yakalanır.",
+"Chia sẻ chứng nhận":"Sertifikayı paylaş",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -21,5 +21,9 @@
 "Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé":"Bild gespeichert – Link kopiert, fügen Sie ihn in Ihren Beitrag ein",
 "🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 Ein Freund hat Sie eingeladen! Sie erhalten +{xp} XP und 1 Serienschutz",
 "🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 {n} Ihrer eingeladenen Freunde haben die erste Lektion geschafft – Sie erhalten +{xp} XP und 1 Serienschutz",
+"Chứng nhận Can-do":"Can-do-Zertifikat",
+"Ước tính CEFR {cefr}":"Geschätztes GER-Niveau {cefr}",
+"Ước tính theo rubric CEFR của Lexkite, không phải chứng chỉ chính thức.":"Geschätzt mit dem GER-Raster von Lexkite – kein offizielles Zertifikat.",
+"Mình vừa đo tiếng Anh ở mức ước tính {cefr} cùng Lexkite 🎯 Thử miễn phí tại {url}":"Ich habe mein Englisch mit Lexkite gemessen: geschätzt {cefr} 🎯 Kostenlos testen unter {url}",
 });
 })(typeof self !== 'undefined' ? self : this);

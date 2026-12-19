@@ -63,5 +63,6 @@
 "Ước tính tổng: {cefr}":"总体估算:{cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"根据 Lexkite 的 CEFR 评分标准估算,并非正式证书。",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"根据 Lexkite 的 CEFR 评分标准估算,并非正式证书。仅能检测常见错误。",
+"Chia sẻ chứng nhận":"分享证书",
 });
 })(typeof self !== 'undefined' ? self : this);

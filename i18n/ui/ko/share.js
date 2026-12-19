@@ -21,5 +21,9 @@
 "Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé":"이미지 저장됨 – 링크가 복사되었어요, 게시물에 붙여 넣으세요",
 "🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 친구가 초대했어요! +{xp} XP와 연속 학습 보호 1회를 받으세요",
 "🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 초대한 친구 {n}명이 첫 수업을 마쳤어요 – +{xp} XP와 연속 학습 보호 1회를 받아요",
+"Chứng nhận Can-do":"Can-do 인증서",
+"Ước tính CEFR {cefr}":"추정 CEFR {cefr}",
+"Ước tính theo rubric CEFR của Lexkite, không phải chứng chỉ chính thức.":"Lexkite의 CEFR 기준으로 추정한 결과이며 공식 인증서가 아닙니다.",
+"Mình vừa đo tiếng Anh ở mức ước tính {cefr} cùng Lexkite 🎯 Thử miễn phí tại {url}":"Lexkite로 영어 실력을 측정했어요. 추정 {cefr} 🎯 무료로 해보세요: {url}",
 });
 })(typeof self !== 'undefined' ? self : this);

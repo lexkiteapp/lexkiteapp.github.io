@@ -63,5 +63,6 @@
 "Ước tính tổng: {cefr}":"종합 추정: {cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"Lexkite의 CEFR 평가 기준으로 추정한 값이며 공인 자격증이 아니에요.",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"Lexkite의 CEFR 평가 기준으로 추정한 값이며 공인 자격증이 아니에요. 흔한 오류만 감지해요.",
+"Chia sẻ chứng nhận":"인증서 공유",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -63,5 +63,6 @@
 "Ước tính tổng: {cefr}":"कुल अनुमान: {cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"Lexkite के CEFR रूब्रिक से अनुमानित – यह कोई प्रमाणपत्र नहीं है।",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"Lexkite के CEFR रूब्रिक से अनुमानित – यह कोई प्रमाणपत्र नहीं है। सिर्फ़ आम गलतियाँ पकड़ी जाती हैं।",
+"Chia sẻ chứng nhận":"प्रमाणपत्र साझा करें",
 });
 })(typeof self !== 'undefined' ? self : this);

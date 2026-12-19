@@ -21,5 +21,9 @@
 "Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé":"Resim kaydedildi – bağlantı kopyalandı, gönderine yapıştır",
 "🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 Bir arkadaşın seni davet etti! +{xp} XP ve 1 seri dondurma kazan",
 "🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 Davet ettiğin {n} arkadaşın ilk dersini bitirdi – +{xp} XP ve 1 seri dondurma kazandın",
+"Chứng nhận Can-do":"Can-do sertifikası",
+"Ước tính CEFR {cefr}":"Tahmini CEFR {cefr}",
+"Ước tính theo rubric CEFR của Lexkite, không phải chứng chỉ chính thức.":"Lexkite'in CEFR ölçütüyle tahmin edilmiştir; resmî sertifika değildir.",
+"Mình vừa đo tiếng Anh ở mức ước tính {cefr} cùng Lexkite 🎯 Thử miễn phí tại {url}":"İngilizcemi Lexkite ile ölçtüm: tahmini {cefr} 🎯 Ücretsiz dene: {url}",
 });
 })(typeof self !== 'undefined' ? self : this);

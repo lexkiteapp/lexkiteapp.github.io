@@ -63,5 +63,6 @@
 "Ước tính tổng: {cefr}":"ประเมินโดยรวม: {cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"ประเมินด้วยเกณฑ์ CEFR ของ Lexkite – ไม่ใช่ใบรับรอง",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"ประเมินด้วยเกณฑ์ CEFR ของ Lexkite – ไม่ใช่ใบรับรอง ตรวจจับได้เฉพาะข้อผิดพลาดที่พบบ่อย",
+"Chia sẻ chứng nhận":"แชร์ใบรับรอง",
 });
 })(typeof self !== 'undefined' ? self : this);
