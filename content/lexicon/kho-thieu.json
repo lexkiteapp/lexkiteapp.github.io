@@ -1,0 +1,92 @@
+{
+ "_doc": "Số đo THIẾU của kho từ#loại (scripts/lexicon/kho-thieu.mjs; docs/LEXICON.md). floor = sàn chỉ đi xuống.",
+ "target": 13000,
+ "senseKeys": 10960,
+ "gapToTarget": 2040,
+ "museViDuStaged": 1200,
+ "weakExNotInMusePack": 545,
+ "by": {
+  "all": {
+   "n": 10960,
+   "weakEx": 1744,
+   "noCol": 57,
+   "noSyn": 2337,
+   "noImg": 128
+  },
+  "level:A1": {
+   "n": 888,
+   "weakEx": 84,
+   "noCol": 0,
+   "noSyn": 197,
+   "noImg": 67
+  },
+  "level:A2": {
+   "n": 1157,
+   "weakEx": 103,
+   "noCol": 3,
+   "noSyn": 214,
+   "noImg": 23
+  },
+  "level:B1": {
+   "n": 2087,
+   "weakEx": 206,
+   "noCol": 15,
+   "noSyn": 276,
+   "noImg": 14
+  },
+  "level:B2": {
+   "n": 2813,
+   "weakEx": 544,
+   "noCol": 11,
+   "noSyn": 487,
+   "noImg": 11
+  },
+  "level:C1": {
+   "n": 2655,
+   "weakEx": 328,
+   "noCol": 8,
+   "noSyn": 648,
+   "noImg": 11
+  },
+  "level:C2": {
+   "n": 1360,
+   "weakEx": 479,
+   "noCol": 20,
+   "noSyn": 515,
+   "noImg": 2
+  },
+  "list:AWL": {
+   "n": 1069,
+   "weakEx": 68,
+   "noCol": 0,
+   "noSyn": 127,
+   "noImg": 10
+  },
+  "list:BSL": {
+   "n": 746,
+   "weakEx": 8,
+   "noCol": 20,
+   "noSyn": 100,
+   "noImg": 1
+  },
+  "list:NGSL": {
+   "n": 2809,
+   "weakEx": 365,
+   "noCol": 1,
+   "noSyn": 305,
+   "noImg": 115
+  }
+ },
+ "needAny": {
+  "A1": 298,
+  "A2": 297,
+  "B1": 341,
+  "B2": 652,
+  "C1": 715,
+  "C2": 564
+ },
+ "floor": {
+  "gapToTarget": 2040,
+  "weakExNotInMusePack": 545
+ }
+}
