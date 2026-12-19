@@ -110,6 +110,7 @@
     const mistakes = (await Store.get('mistakes', [])).filter(x => !x.fixed).length;
     if (mistakes) tasks.push({ em: '📕', t: t('Làm lại {n} lỗi sai', { n: mistakes }), sub: t('Tự nhớ lại đáp án – sửa lỗi = tăng điểm nhanh nhất'), href: '#/mistakes?retry=1', mins: Math.min(10, 2 + mistakes), done: false });
     if (mistakes) { const mv = await App.lazy('mvar').then(() => MVar.todayTask()).catch(() => null); if (mv) tasks.push(mv); }
+    { const fg = await App.lazy('fgt').then(() => window.FGT && FGT.task(App.forgetting(), Core.SRS.retention)).catch(() => null); if (fg) tasks.splice(Math.min(2, tasks.length), 0, fg); } // 🧠 top-5 từ sắp quên (cpack/fgt)
     const sk = await skillTask(ex, dow, d);
     if (sk && !tasks.some(x => x.href === sk.href)) tasks.push(sk);
     return tasks.slice(0, 5);
