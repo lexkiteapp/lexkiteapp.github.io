@@ -1204,5 +1204,6 @@
 "Ủng hộ":"Lehte",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"\"Tekrar\" = hatırlayamadınız → kart öğrenme adımına (1 dakika) geri döner ve kararlılığı düşer. “Zor” = çaba harcayarak hatırladınız → aralık sadece biraz uzuyor. Dürüstçe cevap verin – FSRS bunu sizin için en iyi programı oluşturmak için kullanır.",
 "Tuần này bạn nhớ chắc {n} từ":"Bu hafta {n} kelimeyi sağlam hatırlıyorsun",
+"Tuần này bạn đã nói {n} lượt":"Bu hafta {n} kez konuştun",
 });
 })(typeof self !== 'undefined' ? self : this);

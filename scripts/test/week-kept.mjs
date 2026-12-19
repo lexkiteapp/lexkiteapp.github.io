@@ -15,3 +15,16 @@ assert.match(src, /keptOn\(\) && \(kept = keptWords\(state\.cards\)\) > 0/, 'n�
 for (const l of ['es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr']) { const s = fs.readFileSync(`i18n/ui/${l}/lazyui.js`, 'utf8'); assert.ok(s.includes('"Tuần này bạn nhớ chắc {n} từ":"') && /Tuần này bạn nhớ chắc \{n\} từ":"[^"]*\{n\}/.test(s), l + ' thiếu/ mất biến'); }
 assert.ok(fs.readFileSync('web/js/i18n/en/lazyui.js', 'utf8').includes('Tuần này bạn nhớ chắc {n} từ'));
 console.log('✓ week-kept');
+// "Tuần này bạn đã nói N lượt" (spokenSince): cộng days[k].spoken từ thứ Hai; cờ tắt khẩn cfg wkspoken=0
+{
+  const grab = re => { const m = re.exec(src); assert.ok(m, 'thiếu ' + re); return m[0]; };
+  const tk = d => d.toISOString().slice(0, 10);
+  const f = new Function('todayKey', 'DAY', 'localStorage', grab(/const spokenOn = [^\n]+/) + '\n' + grab(/const spokenSince = [^\n]+/) + '; return { spokenOn, spokenSince };');
+  const m2 = {}, ls = { getItem: k => (k in m2 ? m2[k] : null) }, F = f(tk, DAY, ls);
+  const D = { [tk(new Date(NOW))]: { spoken: 3 }, [tk(new Date(NOW - DAY))]: { spoken: 4 }, [tk(new Date(NOW - 2 * DAY))]: { spoken: 10 }, x: {} };
+  assert.equal(F.spokenSince(D, NOW, 2), 7, 'chỉ n ngày gần nhất'); assert.equal(F.spokenSince(D, NOW, 1), 3); assert.equal(F.spokenSince(null, NOW, 7), 0);
+  assert.equal(F.spokenOn(), true); m2['lk.cfg'] = JSON.stringify({ v: { wkspoken: '0' } }); assert.equal(F.spokenOn(), false); m2['lk.wkspoken'] = '1'; assert.equal(F.spokenOn(), true);
+  assert.match(src, /spokenOn\(\) && \(spk = spokenSince\(D, Date\.now\(\), dow \+ 1\)\) > 0/, 'nối dây, ẩn khi 0');
+  for (const l of ['es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr']) assert.ok(/"Tuần này bạn đã nói \{n\} lượt":"[^"]*\{n\}/.test(fs.readFileSync(`i18n/ui/${l}/lazyui.js`, 'utf8')), l + ' thiếu/mất biến');
+  console.log('✓ week-spoken');
+}

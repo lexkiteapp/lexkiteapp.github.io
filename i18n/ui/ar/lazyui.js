@@ -1204,5 +1204,6 @@
 "Ủng hộ":"مؤيد",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"\"مرة أخرى\" = لا يمكنك تذكرها ← تعود البطاقة إلى خطوة التعلم (دقيقة واحدة) وينخفض ​​ثباتها. \"صعب\" = تذكرته بجهد ← الفاصل الزمني لا يزيد إلا قليلاً. أجب بصراحة - تستخدم FSRS هذا لإنشاء أفضل جدول زمني لك.",
 "Tuần này bạn nhớ chắc {n} từ":"هذا الأسبوع تتذكر {n} كلمة بثبات",
+"Tuần này bạn đã nói {n} lượt":"هذا الأسبوع تحدثت {n} مرة",
 });
 })(typeof self !== 'undefined' ? self : this);
