@@ -683,4 +683,5 @@ node scripts/test/syn-tier-data.mjs
 node scripts/test/day-loop-data.mjs
 node scripts/test/pron-l1-data.mjs
 node scripts/test/why-l1-data.mjs
+node scripts/test/opt-letter.mjs
 node scripts/test/usage-vi-data.mjs
