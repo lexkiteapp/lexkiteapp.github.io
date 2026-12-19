@@ -29,14 +29,18 @@
       }
     }
 
+  // 🧠 "Tuần này bạn nhớ chắc N từ" (ROADMAP-17-12 #14): thẻ đã ôn trong 7 ngày qua mà độ nhớ FSRS hiện còn ≥ 90 % (số THẬT từ lịch ôn, không đếm lượt). Tắt khẩn: cfg wkkept='0' / lk.wkkept='0'.
+  const keptOn = () => { try { const f = localStorage.getItem('lk.wkkept'); if (f === '0' || f === '1') return f === '1'; return ((JSON.parse(localStorage.getItem('lk.cfg') || '{}') || {}).v || {}).wkkept !== '0'; } catch (e) { return true; } };
+  const keptWords = (cards, now = Date.now()) => Object.values(cards || {}).filter(c => c && c.srs && c.srs.last && now - c.srs.last <= 7 * DAY && c.srs.reps > 0 && SRS.retention(c.srs, now) >= 0.9).length;
   function weekSummary(el) {
       const D = state.game.days || {}, sum = (from, n) => { const o = { newWords: 0, reviews: 0, quizzes: 0, xp: 0, active: 0 }; for (let i = 0; i < n; i++) { const d = new Date(from); d.setDate(d.getDate() - i); const x = D[todayKey(d)]; if (x) { o.newWords += x.newWords || 0; o.reviews += x.reviews || 0; o.quizzes += x.quizzes || 0; o.xp += x.xp || 0; if (x.xp || x.reviews) o.active++; } } return o; };
       const now = new Date(), dow = (now.getDay() + 6) % 7, cur = sum(now, dow + 1), lastEnd = new Date(now); lastEnd.setDate(now.getDate() - dow - 1); const prev = sum(lastEnd, 7);
       if (!prev.xp && !cur.xp) return;
+      let kept = 0;
       const cell = (em, label, a, b) => { const d = a - b; return `<div class="wk-cell"><span>${UI.glyph(em)}</span><b>${a}</b><small>${label}</small>${b || a ? `<i class="${d >= 0 ? 'up' : 'down'}">${d >= 0 ? '▲' : '▼'} ${Math.abs(d)}</i>` : ''}</div>`; };
       if (!el) return;
       el.innerHTML = `<div class="card" style="margin-top:1rem"><div class="row between"><b>${UI.icon('calendar')} ${t('Tuần này của bạn')}</b><span class="tiny muted">${t('so với cả tuần trước')}</span></div>
-        <div class="wk-grid">${cell('✨', t('Từ mới'), cur.newWords, prev.newWords)}${cell('🔁', t('Lượt ôn'), cur.reviews, prev.reviews)}${cell('🎯', t('Bài luyện'), cur.quizzes, prev.quizzes)}${cell('🔥', t('Ngày học'), cur.active, prev.active)}</div></div>`;
+        <div class="wk-grid">${cell('✨', t('Từ mới'), cur.newWords, prev.newWords)}${cell('🔁', t('Lượt ôn'), cur.reviews, prev.reviews)}${cell('🎯', t('Bài luyện'), cur.quizzes, prev.quizzes)}${cell('🔥', t('Ngày học'), cur.active, prev.active)}</div>${keptOn() && (kept = keptWords(state.cards)) > 0 ? `<p class="small muted" style="margin:.6rem 0 0">🧠 ${t('Tuần này bạn nhớ chắc {n} từ', { n: kept })}</p>` : ''}</div>`;
   }
 
   function levelBars() {
