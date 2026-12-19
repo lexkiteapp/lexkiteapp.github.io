@@ -78,6 +78,176 @@
    "gen1"
   ]
  },
+ "tplText": {
+  "due": [
+   {
+    "id": "due1",
+    "title": "Kit đây! {n} thẻ đang chờ bạn",
+    "body": "Ôn 5 phút là xong – nhớ lâu hơn hẳn."
+   },
+   {
+    "id": "due4",
+    "title": "{n} từ đã đến lúc ôn",
+    "body": "Ôn ngay bây giờ là lúc nhớ lâu nhất."
+   },
+   {
+    "id": "due3",
+    "title": "Một vòng ôn nhanh nhé?",
+    "body": "{n} thẻ đến hạn hôm nay. Mình làm cùng nhau!"
+   }
+  ],
+  "word": [
+   {
+    "id": "word1",
+    "title": "Còn nhớ “{w}” không?",
+    "body": "“{c}” – bạn còn nhớ nghĩa chứ?"
+   },
+   {
+    "id": "word2",
+    "title": "Từ của bạn hôm nay: {w}",
+    "body": "“{c}” – chạm để ôn lại."
+   },
+   {
+    "id": "word3",
+    "title": "“{w}” đang đợi bạn",
+    "body": "Bạn đã lưu từ này trong câu: “{c}”"
+   }
+  ],
+  "streak": [
+   {
+    "id": "st3",
+    "title": "Đã 🔥{s} ngày liên tiếp – thêm hôm nay nhé?",
+    "body": "Một phút ôn là đủ cho hôm nay."
+   },
+   {
+    "id": "st4",
+    "title": "Chuỗi {s} ngày của bạn thật tuyệt",
+    "body": "Vài thẻ hôm nay là nối dài thêm – Kit tin bạn!"
+   }
+  ],
+  "conf": [
+   {
+    "id": "cf1",
+    "title": "Thử một bài tự tin 3 phút?",
+    "body": "Luyện nói câu thật, không áp lực."
+   },
+   {
+    "id": "cf2",
+    "title": "Nói tiếng Anh tự tin hơn mỗi ngày",
+    "body": "Một bài ngắn hôm nay – bạn làm được!"
+   }
+  ],
+  "week": [
+   {
+    "id": "wk1",
+    "title": "Tuần này: {n} lượt ôn 🎉",
+    "body": "Xem tiến bộ của bạn trong tuần."
+   },
+   {
+    "id": "wk2",
+    "title": "Bạn đã học {d}/7 ngày tuần này",
+    "body": "Mở để xem bảng tiến bộ tuần."
+   }
+  ],
+  "goal": [
+   {
+    "id": "gl1",
+    "title": "Đã xong {n}/{g} thẻ hôm nay",
+    "body": "Còn {r} thẻ nữa là đạt mục tiêu – bạn sắp tới rồi!"
+   },
+   {
+    "id": "gl2",
+    "title": "Sắp đạt mục tiêu hôm nay rồi",
+    "body": "Thêm {r} thẻ là xong mục tiêu {g} thẻ. Nhẹ nhàng thôi!"
+   }
+  ],
+  "path": [
+   {
+    "id": "ls1",
+    "title": "Bài “{u}” đang chờ bạn",
+    "body": "Bạn đang học dở – thêm 5 phút cho bước tiếp theo."
+   },
+   {
+    "id": "ls2",
+    "title": "Học tiếp “{u}” nhé?",
+    "body": "Bước tiếp theo đã sẵn sàng. 5 phút là đủ."
+   }
+  ],
+  "gstart": [
+   {
+    "id": "gs1",
+    "title": "Mục tiêu hôm nay: {g} thẻ",
+    "body": "Bắt đầu nhẹ nhàng – 5 phút là đủ."
+   },
+   {
+    "id": "gs2",
+    "title": "{g} thẻ hôm nay – bạn làm được!",
+    "body": "Học một chút mỗi ngày là nhớ lâu."
+   }
+  ],
+  "save": [
+   {
+    "id": "sv1",
+    "title": "Chỉ cần 5 phút giữ chuỗi 🔥",
+    "body": "Vài thẻ là đủ – Kit đợi bạn!"
+   },
+   {
+    "id": "sv2",
+    "title": "Chuỗi {s} ngày đang chờ bạn 🔥",
+    "body": "Một phút ôn là giữ được rồi."
+   },
+   {
+    "id": "sv3",
+    "title": "Còn kịp ôn nhanh hôm nay nhé?",
+    "body": "Chỉ vài thẻ thôi – nhẹ nhàng nhé."
+   }
+  ],
+  "bk3": [
+   {
+    "id": "bk3a",
+    "title": "Kit nhớ bạn rồi 🐦",
+    "body": "{n} từ đang chờ ôn – 3 phút là đủ."
+   },
+   {
+    "id": "bk3b",
+    "title": "Kit nhớ bạn rồi 🐦",
+    "body": "Quay lại nhẹ nhàng nhé – chỉ vài từ thôi."
+   }
+  ],
+  "bk7": [
+   {
+    "id": "bk7a",
+    "title": "Vẫn còn nguyên những gì bạn đã học",
+    "body": "Ôn vài thẻ, 2 phút thôi – Kit ở đây cùng bạn."
+   }
+  ],
+  "miss": [
+   {
+    "id": "ms1",
+    "title": "Kit sẽ tạm ngừng nhắc bạn 🐦",
+    "body": "Để không làm phiền bạn. Quay lại lúc nào cũng được – mọi thứ bạn đã học vẫn ở đây."
+   }
+  ],
+  "diary": [
+   {
+    "id": "vd1",
+    "title": "Mốc ngày {m} của nhật ký giọng nói 🎙️",
+    "body": "Thu lại câu của bạn – 1 phút để nghe mình tiến bộ."
+   },
+   {
+    "id": "vd2",
+    "title": "Giọng ngày {m} của bạn đang chờ",
+    "body": "Đọc lại câu cũ rồi so với ngày 1 nhé."
+   }
+  ],
+  "gen": [
+   {
+    "id": "gen1",
+    "title": "Đến giờ học với Kit rồi!",
+    "body": "Mở Lexkite để ôn vài từ nhé."
+   }
+  ]
+ },
  "plan": [
   {
    "name": "base",
