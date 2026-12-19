@@ -9,7 +9,7 @@
  * Không IP, không PII. 8 tuần ≈ 3 câu đọc (stats_day đã chốt + ext_events + vid_attr). */
 import { loadDays, merge, addDays } from './_rollup.js';
 
-const DAY = 86400e3, VN = 7 * 3600e3;
+const VN = 7 * 3600e3;
 const dayOf = ms => new Date(ms + VN).toISOString().slice(0, 10);
 const mondayOf = d => addDays(d, -((new Date(d + 'T00:00:00Z').getUTCDay() + 6) % 7));
 const r1 = x => Math.round(x * 10) / 10, r2 = x => Math.round(x * 100) / 100;
