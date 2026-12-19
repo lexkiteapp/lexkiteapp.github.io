@@ -511,7 +511,9 @@ Return ONLY JSON: {"score": number (holistic task score on a 0-5 scale, may use 
         <table class="tx-table"><thead><tr><th>${t('Phần')}</th><th>${t('Band')}</th><th>${t('Chi tiết')}</th></tr></thead><tbody>${SECTIONS.map(sec => `<tr><td>${sec.ic} <span lang="en" translate="no">${sec.name}</span></td><td><b>${bands[sec.key]}</b></td><td class="small muted">${sec.tasks.map(k => { const r = res[k] || {}; return `${esc(TASKS[k].name)}: ${r.skipped ? t('hết giờ') : r.auto && r.total ? `${r.right}/${r.total}` : `${Math.round(stagePct(r) * 100)}% ${t('(tự đánh giá)')}`}`; }).join(' · ')}</td></tr>`).join('')}</tbody></table>
         <div class="card"><b>🎯 ${t('Nên luyện thêm: {s}', { s: weak.name })}</b><div class="row" style="margin-top:.6rem">${weak.tasks.map(k => `<a class="btn sm" href="#/toefl-p/${k}">${TASKS[k].ic} ${esc(TASKS[k].name)}</a>`).join('')}</div>
         <div class="tiny muted" style="margin-top:.6rem">${t('Band quy đổi tuyến tính từ tỉ lệ đúng trên đề tự biên soạn; Writing và Speaking có phần tự đối chiếu. Không phải điểm chính thức của ETS. Câu sai đã vào Sổ lỗi sai.')}</div></div>
+        <div id="xpHost"></div>
         <div class="row" style="margin:1rem 0"><a class="btn primary" href="#/toefl/mock">${t('Thi đề khác')}</a><a class="btn" href="#/toefl">${t('Về TOEFL iBT')}</a></div>`;
+      App.lazy('xplan').then(() => XPlan.show($('#xpHost'), 'toefl', SECTIONS.flatMap(sec => sec.tasks.map(k => ({ key: k, label: TASKS[k].name, s: stagePct(res[k]), href: '#/toefl-p/' + k }))))).catch(() => { /* bỏ qua */ });
     };
     if (si >= STAGES.length) return resultView();
     startSection();
