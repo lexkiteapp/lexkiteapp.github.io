@@ -1,0 +1,130 @@
+{
+ "id": "m91",
+ "level": "C2",
+ "lo": "M.C2.10",
+ "activity": "summarise",
+ "title": "Green space and health, for newcomers",
+ "scenario": "You are welcoming new members to a research reading group on cities and health. They have the dense overview below and need the shape of the whole field: what is broadly agreed, how it might work, and where the evidence is still weak.",
+ "source": {
+  "kind": "text",
+  "text": [
+   "Four decades of research associate residential greenness with lower rates of depression, cardiovascular disease and premature mortality, with the most consistent findings for mental health and the weakest for respiratory outcomes, where pollen and pollution complicate the picture.",
+   "Short experimental studies, in which volunteers walk in parks rather than beside traffic, reliably show modest improvements in mood, attention and blood pressure, though such studies cannot demonstrate effects on disease over years.",
+   "Proposed mechanisms cluster into three families: restoration from stress and mental fatigue; increased physical activity and social contact; and reduced exposure to heat, noise and air pollution. Their relative importance remains contested and probably varies by place and population.",
+   "Causality is the field's persistent difficulty, because wealthier and healthier people can choose greener neighbourhoods, and studies that follow people who move, or exploit sudden changes such as new parks, are still few. Benefits may also be unevenly distributed, and greening can raise rents, displacing the residents it was meant to help.",
+   "One much-cited study followed a single coastal city; its journal's impact factor is often quoted."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "newcomers to a research group who need the map of a whole field",
+  "prompt": "Give the newcomers an overview (180–240 words). Cover the consensus, the mechanisms, the limits of the evidence and the open questions.",
+  "min_words": 180,
+  "max_words": 240
+ },
+ "points": [
+  {
+   "id": "consensus",
+   "idea": "Greener areas are associated with better mental and physical health; mental health evidence is most consistent.",
+   "checks": [
+    [
+     "green",
+     "greenness",
+     "parks"
+    ],
+    [
+     "mental health"
+    ],
+    [
+     "associated",
+     "linked",
+     "lower",
+     "better"
+    ]
+   ]
+  },
+  {
+   "id": "mechanisms",
+   "idea": "Three mechanism families: stress restoration, activity/social contact, reduced heat/noise/pollution.",
+   "checks": [
+    [
+     "stress",
+     "restoration",
+     "attention"
+    ],
+    [
+     "activity",
+     "exercise",
+     "social"
+    ],
+    [
+     "heat",
+     "noise",
+     "pollution"
+    ]
+   ]
+  },
+  {
+   "id": "causality",
+   "idea": "Causality is hard because richer/healthier people choose greener areas; long-term and mover studies are few.",
+   "checks": [
+    [
+     "causal",
+     "cause",
+     "causality"
+    ],
+    [
+     "wealthier",
+     "richer",
+     "healthier people choose",
+     "choose greener"
+    ],
+    [
+     "few",
+     "limited",
+     "short"
+    ]
+   ]
+  },
+  {
+   "id": "equity",
+   "idea": "Benefits may be uneven and greening can raise rents and displace residents.",
+   "checks": [
+    [
+     "uneven",
+     "equity",
+     "who benefits",
+     "distributed"
+    ],
+    [
+     "rent",
+     "displace",
+     "displacing"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The single coastal-city study and its journal's impact factor.",
+   "checks": [
+    [
+     "coastal city",
+     "impact factor"
+    ]
+   ]
+  }
+ ],
+ "model": "Here is the map of the field in four moves. First, the broad consensus: people who live in greener areas tend to have better health, with the most consistent evidence for mental health, and fairly consistent links to heart disease and earlier death. Second, how might it work? Researchers group the mechanisms into three families: nature restores attention and lowers stress; parks encourage physical activity and social contact; and trees reduce heat, noise and air pollution. Short experiments support the first two, since a park walk reliably improves mood and blood pressure compared with a walk beside traffic. Third, the weakness: almost all the long-term evidence is associational. Wealthier, healthier people can choose greener neighbourhoods, so we cannot yet say how much of the benefit the greenery itself causes, and studies following people who move are still few. Finally, the open question is equity: who actually benefits? Greening can raise rents and displace poorer residents, so a healthier neighbourhood on paper may simply contain different people. Keep those four layers separate and the literature becomes much easier to read critically.",
+ "useful": [
+  "Here is the map of the field in … moves.",
+  "The broad consensus is …",
+  "Researchers group the mechanisms into …",
+  "Keep those layers separate and …"
+ ],
+ "tips": [
+  "Synthesising a field means giving structure first: consensus, mechanisms, limits, open questions.",
+  "Distinguish association from causation explicitly; newcomers often merge them."
+ ],
+ "explain": "The overview organises forty years of research into consensus, three mechanism families, the causality problem and the equity question, without drowning newcomers in individual studies."
+}

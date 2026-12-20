@@ -1,0 +1,150 @@
+{
+ "id": "m90",
+ "level": "C2",
+ "lo": "M.C2.09",
+ "activity": "summarise",
+ "title": "Two reports, one market fire",
+ "scenario": "Your friend has seen two very different reports about the same fire at a night market and asks which one to believe. Explain how each report frames the event, what each emphasises or plays down, and what effect that has on the reader.",
+ "source": {
+  "kind": "text",
+  "text": [
+   "LOCAL GAZETTE: 'Traders lose everything as fire guts market.' Stallholders who had traded at the night market for twenty years watched their livelihoods burn on Tuesday. 'We built this place stall by stall,' said one, as neighbours brought tea and blankets. The council promised emergency grants and a temporary site. Everyone escaped safely after an orderly evacuation.",
+   "NATIONAL NEWS SITE: 'Death trap market: warnings ignored before blaze.' A fire tore through a crowded market on Tuesday, exposing years of ignored safety warnings. Inspectors had twice criticised blocked exits and faulty wiring. Officials refused to say why the market was allowed to open. Miraculously, nobody died in the chaos.",
+   "Both reports agree the fire began near the food stalls at about nine in the evening and that its cause is not yet known. One names a reporter; the weather that night was dry."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "a friend deciding which report of the same fire to believe",
+  "prompt": "Explain the two reports to your friend (180–240 words). Compare focus, language and effect, and say what neither report proves.",
+  "min_words": 180,
+  "max_words": 240
+ },
+ "points": [
+  {
+   "id": "same-facts",
+   "idea": "Both agree on core facts: fire near food stalls, evening, nobody died, cause unknown.",
+   "checks": [
+    [
+     "both"
+    ],
+    [
+     "food stalls",
+     "nobody died",
+     "no one died",
+     "cause"
+    ],
+    [
+     "unknown",
+     "not yet known",
+     "not known",
+     "nobody died",
+     "no one died"
+    ]
+   ]
+  },
+  {
+   "id": "local",
+   "idea": "The local paper focuses on traders, community and help, creating sympathy.",
+   "checks": [
+    [
+     "local"
+    ],
+    [
+     "traders",
+     "stallholders",
+     "community"
+    ],
+    [
+     "sympathy",
+     "human",
+     "loss",
+     "livelihood"
+    ]
+   ]
+  },
+  {
+   "id": "national",
+   "idea": "The national site focuses on warnings, blame and danger, creating anger/alarm.",
+   "checks": [
+    [
+     "national"
+    ],
+    [
+     "warnings",
+     "blame",
+     "safety",
+     "ignored"
+    ],
+    [
+     "anger",
+     "alarm",
+     "outrage",
+     "danger"
+    ]
+   ]
+  },
+  {
+   "id": "language",
+   "idea": "Word choices (orderly evacuation vs chaos/death trap) steer the reader's judgement.",
+   "checks": [
+    [
+     "orderly"
+    ],
+    [
+     "chaos",
+     "death trap"
+    ],
+    [
+     "words",
+     "language",
+     "framing",
+     "steer",
+     "shape"
+    ]
+   ]
+  },
+  {
+   "id": "limits",
+   "idea": "Neither report proves the cause or who is responsible.",
+   "checks": [
+    [
+     "neither"
+    ],
+    [
+     "prove",
+     "proves",
+     "establish"
+    ],
+    [
+     "cause",
+     "responsible",
+     "blame"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The reporter's name and the dry weather.",
+   "checks": [
+    [
+     "reporter named",
+     "dry weather"
+    ]
+   ]
+  }
+ ],
+ "model": "The two reports are not really contradicting each other on facts; they are framing the same fire for different feelings. Both agree the fire started by the food stalls around nine, that nobody died, and that the cause is still unknown. The local paper puts the traders at the centre: twenty years of livelihoods, neighbours with tea and blankets, emergency grants. Its language, like 'orderly evacuation', invites sympathy and asks, how do we help these people rebuild? The national site puts blame at the centre instead: 'death trap', warnings ignored, blocked exits, officials refusing to answer. Its word 'chaos' for the same evacuation invites anger and asks, who allowed this danger? Notice how selection does the work. The local report plays down the earlier safety criticism; the national one barely mentions the community response. Neither, on its own, proves the cause of the fire or who is legally responsible. So read the local one for the human cost, the national one for the accountability questions, and wait for the investigators before deciding what actually happened that evening at the market.",
+ "useful": [
+  "They are framing the same event for …",
+  "Its language invites … and asks …",
+  "Notice how selection does the work.",
+  "Neither report proves …"
+ ],
+ "tips": [
+  "Comparing media means separating shared facts from selection, ordering and loaded vocabulary.",
+  "Name the emotion each frame produces; that is usually the point of the framing."
+ ],
+ "explain": "The comparison identifies the shared facts, contrasts the local sympathy frame with the national blame frame, shows how single words steer judgement, and states clearly what neither report proves."
+}

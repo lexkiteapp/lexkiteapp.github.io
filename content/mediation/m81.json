@@ -1,0 +1,155 @@
+{
+ "id": "m81",
+ "level": "C1",
+ "lo": "M.C1.11",
+ "activity": "facilitate",
+ "title": "Linking the seminar views",
+ "scenario": "You are leading a postgraduate seminar on whether cities should invest in more green space. Three students have spoken. Maya, who has relevant research experience, has not said anything yet, and the discussion is starting to repeat itself. It is your turn to move it forward.",
+ "source": {
+  "kind": "dialogue",
+  "lines": [
+   {
+    "s": "Nina",
+    "t": "The evidence that parks improve mental health is fairly consistent, although most of the studies rely on people reporting their own wellbeing, so there is a risk of bias."
+   },
+   {
+    "s": "Omar",
+    "t": "That may be true, but a park nobody feels safe in after dark delivers very little. Lighting and sightlines matter as much as trees. Our local football pitch has a broken bench and no lights at all."
+   },
+   {
+    "s": "Leila",
+    "t": "And who pays for upkeep? Councils plant trees for the photographs and then cut the maintenance budget two years later. Community gardening groups can help, but they cannot do everything."
+   },
+   {
+    "s": "Nina",
+    "t": "So perhaps the benefit is real but conditional. It depends on design and on long-term care, not just on the amount of green space."
+   },
+   {
+    "s": "Omar",
+    "t": "Exactly. I am not against parks. I am against counting hectares and calling it a policy."
+   }
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "the seminar group, including Maya who has not spoken",
+  "prompt": "Speak as seminar leader (140-190 words). Link the contributions so far, name the point of agreement and the remaining tension, invite Maya in, and pose a question that moves the discussion to the next stage.",
+  "min_words": 140,
+  "max_words": 190
+ },
+ "points": [
+  {
+   "id": "link-benefit",
+   "idea": "Link Nina's evidence of benefit with her own caution about self-reported data and bias.",
+   "checks": [
+    [
+     "nina"
+    ],
+    [
+     "mental health",
+     "wellbeing",
+     "benefit"
+    ],
+    [
+     "bias",
+     "self-report",
+     "self-reported",
+     "caution",
+     "reported their own"
+    ]
+   ]
+  },
+  {
+   "id": "conditions",
+   "idea": "Link Omar's safety point and Leila's maintenance point as conditions on that benefit.",
+   "checks": [
+    [
+     "omar"
+    ],
+    [
+     "leila"
+    ],
+    [
+     "safe",
+     "safety",
+     "lighting"
+    ],
+    [
+     "maintenance",
+     "upkeep",
+     "budget"
+    ]
+   ]
+  },
+  {
+   "id": "agreement",
+   "idea": "Name the agreement: green space alone is not a policy; design and long-term care decide its value.",
+   "checks": [
+    [
+     "agree",
+     "agreement",
+     "common ground",
+     "shared"
+    ],
+    [
+     "design"
+    ],
+    [
+     "long-term care",
+     "long term",
+     "care",
+     "upkeep"
+    ]
+   ]
+  },
+  {
+   "id": "invite-forward",
+   "idea": "Invite Maya to contribute and pose a forward question, e.g. how to choose when budgets are limited.",
+   "checks": [
+    [
+     "maya"
+    ],
+    [
+     "budget",
+     "limited",
+     "choose",
+     "priority",
+     "trade-off",
+     "tradeoff"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The broken bench at Omar's local football pitch.",
+   "checks": [
+    [
+     "broken bench",
+     "football pitch"
+    ]
+   ]
+  },
+  {
+   "idea": "Counting hectares as a policy, in Omar's exact phrase.",
+   "checks": [
+    [
+     "counting hectares"
+    ]
+   ]
+  }
+ ],
+ "model": "Thank you, that gives us a clearer shape than 'parks: yes or no'. Nina, you argued that the mental health benefit is fairly consistent, but you also flagged the weakness in the evidence, since wellbeing is usually self-reported and that invites bias. Omar and Leila, you have each added a condition on that benefit: Omar, a space people do not feel safe in after dark delivers little, however green it is; Leila, planting without a maintenance budget simply stores up decline. So our common ground seems to be that green space alone is not a policy: design, safety and long-term care decide its value. The tension that remains is money. Maya, you have worked on exactly this, and we have not heard from you yet. If a council can afford either one large new park or proper upkeep and lighting for three existing ones, which should it choose, and what evidence would settle that choice?",
+ "useful": [
+  "That gives us a clearer shape than …",
+  "you also flagged the weakness in the evidence",
+  "each added a condition on that benefit",
+  "Our common ground seems to be …",
+  "The tension that remains is …"
+ ],
+ "tips": [
+  "Leading a discussion means summarising links between speakers, not repeating each point in turn.",
+  "Invite a quiet participant by naming their relevant experience, then give them a precise question to answer."
+ ],
+ "explain": "The leader connects benefit, evidence quality, safety and upkeep into one conditional claim, then opens the next stage with a budget trade-off and a named invitation."
+}

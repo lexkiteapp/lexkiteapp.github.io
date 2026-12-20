@@ -1,0 +1,111 @@
+{
+ "id": "m60",
+ "level": "B1",
+ "lo": "M.B1.02",
+ "activity": "simplify",
+ "title": "The lighthouse keeper's daughter",
+ "scenario": "Your friend Tom is looking for a novel to read on holiday. You have just read the description on the back of a book in a shop. Tell him the story so far, but do not give away the ending.",
+ "source": {
+  "kind": "text",
+  "text": [
+   "When sixteen-year-old Mara moves to a small island with her father, the new lighthouse keeper, she expects a quiet and boring winter. There is no school on the island, no shops, and only one other family.",
+   "Then, during a storm, Mara finds an old wooden box hidden in the lighthouse wall. Inside are letters written by a girl who lived there a hundred years ago. As Mara reads them, she begins to understand why her father never talks about his childhood.",
+   "In the final chapters, Mara learns that the letter writer was her grandmother, and she finally persuades her father to visit his sister on the mainland.",
+   "The author wrote the novel in a small fishing village and has published five other books for young readers."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "a friend choosing a book for his holiday",
+  "prompt": "Explain the plot to Tom (55-90 words). Say who the main character is, where the story happens, and what problem she finds. Do not tell him how the book ends.",
+  "min_words": 55,
+  "max_words": 90
+ },
+ "points": [
+  {
+   "id": "mara",
+   "idea": "The main character is Mara, aged sixteen, who moves to an island with her father.",
+   "checks": [
+    [
+     "mara"
+    ],
+    [
+     "island"
+    ]
+   ]
+  },
+  {
+   "id": "father",
+   "idea": "Her father is the new lighthouse keeper.",
+   "checks": [
+    [
+     "father",
+     "dad"
+    ],
+    [
+     "lighthouse"
+    ]
+   ]
+  },
+  {
+   "id": "box",
+   "idea": "She finds a hidden box with old letters in the lighthouse.",
+   "checks": [
+    [
+     "box"
+    ],
+    [
+     "letter"
+    ]
+   ]
+  },
+  {
+   "id": "mystery",
+   "idea": "The letters connect to a family secret: her father never talks about his childhood.",
+   "checks": [
+    [
+     "father",
+     "dad"
+    ],
+    [
+     "childhood",
+     "secret",
+     "past"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The ending: the writer was her grandmother and her father visits his sister.",
+   "checks": [
+    [
+     "grandmother",
+     "grandma",
+     "his sister"
+    ]
+   ]
+  },
+  {
+   "idea": "Information about the author and her other books.",
+   "checks": [
+    [
+     "author",
+     "five other books"
+    ]
+   ]
+  }
+ ],
+ "model": "It's about Mara, a sixteen-year-old girl who goes to live on a small island with her dad. He's the new lighthouse keeper, and at first Mara thinks life there will be really boring. But during a storm she finds an old box hidden in the lighthouse wall, full of letters written a century ago by a girl who lived in the lighthouse. The letters slowly explain a family secret, because her dad never talks about his childhood. I won't tell you the ending!",
+ "useful": [
+  "It's about a girl who …",
+  "At first she thinks …, but then …",
+  "She finds … hidden in …",
+  "I won't tell you the ending!"
+ ],
+ "tips": [
+  "Tell the beginning and the problem, then stop. A good plot summary makes your friend want to read the rest.",
+  "Say what kind of story it is (a mystery, a love story) so your friend can decide if it suits him."
+ ],
+ "explain": "The model introduces Mara, the island and the hidden letters, and points to the family mystery, but carefully leaves out who wrote the letters and how the story ends."
+}

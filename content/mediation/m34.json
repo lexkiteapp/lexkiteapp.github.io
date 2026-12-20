@@ -1,0 +1,88 @@
+{
+ "id": "m34",
+ "level": "A2",
+ "lo": "M.A1.04",
+ "activity": "relay",
+ "title": "Story time on Saturday",
+ "scenario": "You see a notice at the library. Your neighbour Sara has a small daughter and loves stories, but Sara did not see the notice. Copy the key words and tell her about it.",
+ "source": {
+  "kind": "notice",
+  "text": [
+   "STORY TIME FOR CHILDREN",
+   "Every Saturday at 10 in the morning",
+   "Children's room, first floor",
+   "Bring your library card. Free stickers for every child!",
+   "Please arrive five minutes early."
+  ]
+ },
+ "task": {
+  "mode": "write",
+  "audience": "your neighbour Sara, who has a small daughter",
+  "prompt": "Write a short note to Sara (20-40 words). Tell her the day, the time and the place of story time.",
+  "min_words": 20,
+  "max_words": 40
+ },
+ "points": [
+  {
+   "id": "day",
+   "idea": "Story time is on Saturday.",
+   "checks": [
+    [
+     "saturday"
+    ]
+   ]
+  },
+  {
+   "id": "time",
+   "idea": "It is at 10 in the morning.",
+   "checks": [
+    [
+     "10",
+     "ten"
+    ]
+   ]
+  },
+  {
+   "id": "place",
+   "idea": "It is in the children's room.",
+   "checks": [
+    [
+     "children's room",
+     "childrens room",
+     "kids' room",
+     "children room"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Free stickers for every child.",
+   "checks": [
+    [
+     "sticker"
+    ]
+   ]
+  },
+  {
+   "idea": "Arrive five minutes early.",
+   "checks": [
+    [
+     "five minutes early",
+     "5 minutes early"
+    ]
+   ]
+  }
+ ],
+ "model": "Hi Sara! There is story time for children on Saturday at 10 in the morning. It is in the children's room at the library. Your daughter will love it!",
+ "useful": [
+  "There is … on Saturday.",
+  "It is at … in the morning.",
+  "It is in the … room."
+ ],
+ "tips": [
+  "Copy only the key words: the day, the time and the place.",
+  "A short note is enough. Sara can ask for more later."
+ ],
+ "explain": "The note passes on the three key facts from the notice: Saturday, 10 in the morning, and the children's room. Stickers and early arrival are extra details."
+}

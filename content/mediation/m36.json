@@ -1,0 +1,88 @@
+{
+ "id": "m36",
+ "level": "A2",
+ "lo": "M.A1.06",
+ "activity": "relay",
+ "title": "The film starts at six twenty",
+ "scenario": "You are at the cinema with your brother Tom. Tom is buying drinks and cannot see the screen with the film times. Tell him the time and the ticket price.",
+ "source": {
+  "kind": "notice",
+  "text": [
+   "CINEMA TODAY",
+   "The Lost Dog — 6:20 in the evening",
+   "Tickets: 8 dollars",
+   "Popcorn: 4 dollars. Cold drinks: 3 dollars.",
+   "Please turn off your phones in the cinema."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "your brother Tom, who cannot see the screen",
+  "prompt": "Speak to Tom (20-40 words). Tell him the film name, the start time and the ticket price.",
+  "min_words": 20,
+  "max_words": 40
+ },
+ "points": [
+  {
+   "id": "film",
+   "idea": "The film is The Lost Dog.",
+   "checks": [
+    [
+     "lost dog"
+    ]
+   ]
+  },
+  {
+   "id": "time",
+   "idea": "It starts at 6:20.",
+   "checks": [
+    [
+     "6:20",
+     "six twenty",
+     "twenty past six"
+    ]
+   ]
+  },
+  {
+   "id": "price",
+   "idea": "A ticket is 8 dollars.",
+   "checks": [
+    [
+     "8 dollars",
+     "eight dollars",
+     "$8"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Popcorn and drink prices.",
+   "checks": [
+    [
+     "popcorn"
+    ]
+   ]
+  },
+  {
+   "idea": "Turn off your phones.",
+   "checks": [
+    [
+     "turn off",
+     "phones off"
+    ]
+   ]
+  }
+ ],
+ "model": "Tom, the film is The Lost Dog. It starts at 6:20 in the evening. A ticket is 8 dollars. Come on, let's go!",
+ "useful": [
+  "The film is …",
+  "It starts at …",
+  "A ticket is … dollars."
+ ],
+ "tips": [
+  "Read the two numbers slowly: the time first, then the price.",
+  "Tom does not need the popcorn price from you. He can see it at the counter."
+ ],
+ "explain": "The model gives Tom exactly what the screen shows that he needs: the film, the 6:20 start and the 8-dollar ticket. Food prices and the phone rule are left out."
+}

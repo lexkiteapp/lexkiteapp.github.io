@@ -1,0 +1,112 @@
+{
+ "id": "m35",
+ "level": "A2",
+ "lo": "M.A1.05",
+ "activity": "facilitate",
+ "title": "A big bag, please",
+ "scenario": "In a market, a visitor wants a bag but speaks very little English. The shop assistant does not understand him. Help them with gestures and single words.",
+ "source": {
+  "kind": "dialogue",
+  "lines": [
+   {
+    "s": "Visitor",
+    "t": "Bag... big? For books."
+   },
+   {
+    "s": "Assistant",
+    "t": "Sorry? We have red bags and blue bags. The small ones are two dollars."
+   },
+   {
+    "s": "Visitor",
+    "t": "No, no. Big bag. Many books."
+   },
+   {
+    "s": "Assistant",
+    "t": "Ah, the big bag is five dollars."
+   }
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "a visitor and a shop assistant who do not understand each other",
+  "prompt": "Speak to them (10-30 words). Use very short words. Say which bag the visitor wants and the price, and check he is happy.",
+  "min_words": 10,
+  "max_words": 30
+ },
+ "points": [
+  {
+   "id": "big-bag",
+   "idea": "The visitor wants the big bag.",
+   "checks": [
+    [
+     "big"
+    ],
+    [
+     "bag"
+    ]
+   ]
+  },
+  {
+   "id": "books",
+   "idea": "It is for his books.",
+   "checks": [
+    [
+     "book"
+    ]
+   ]
+  },
+  {
+   "id": "price",
+   "idea": "The big bag is five dollars.",
+   "checks": [
+    [
+     "five dollars",
+     "5 dollars",
+     "$5"
+    ]
+   ]
+  },
+  {
+   "id": "check",
+   "idea": "Check with the visitor (OK?).",
+   "checks": [
+    [
+     "ok",
+     "yes?",
+     "good?"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The colours of the bags.",
+   "checks": [
+    [
+     "red",
+     "blue"
+    ]
+   ]
+  },
+  {
+   "idea": "The price of the small bags.",
+   "checks": [
+    [
+     "two dollars",
+     "2 dollars"
+    ]
+   ]
+  }
+ ],
+ "model": "Look — this one. Big bag. For your books. Five dollars. OK?",
+ "useful": [
+  "Look — this one.",
+  "Big bag.",
+  "Five dollars. OK?"
+ ],
+ "tips": [
+  "Point at the thing and use one or two words at a time.",
+  "Finish with OK? so the visitor can say yes or no."
+ ],
+ "explain": "With pointing and single words, the model shows the big bag, says it is for the books, gives the price, and checks. Colours and small-bag prices only make it harder."
+}

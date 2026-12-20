@@ -1,0 +1,82 @@
+{
+ "id": "m33",
+ "level": "A2",
+ "lo": "M.A1.03",
+ "activity": "relay",
+ "title": "No swimming today",
+ "scenario": "You are at the swimming pool with your young cousin Ben. Ben sees a sign on the door but does not understand it. Tell him what the sign means in simple words.",
+ "source": {
+  "kind": "notice",
+  "text": [
+   "NO SWIMMING TODAY",
+   "The pool is closed for cleaning.",
+   "We open again tomorrow at 7 in the morning.",
+   "Thank you for your understanding."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "your young cousin Ben, who cannot read the sign",
+  "prompt": "Speak to Ben (20-40 words). Tell him what the sign means and when you can come back.",
+  "min_words": 20,
+  "max_words": 40
+ },
+ "points": [
+  {
+   "id": "no-swim",
+   "idea": "You cannot swim today.",
+   "checks": [
+    [
+     "cannot swim",
+     "can't swim",
+     "no swimming",
+     "not swim"
+    ]
+   ]
+  },
+  {
+   "id": "closed",
+   "idea": "The pool is closed today.",
+   "checks": [
+    [
+     "closed"
+    ]
+   ]
+  },
+  {
+   "id": "tomorrow",
+   "idea": "Come back tomorrow at 7.",
+   "checks": [
+    [
+     "tomorrow"
+    ],
+    [
+     "at 7",
+     "seven"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The reason: cleaning.",
+   "checks": [
+    [
+     "cleaning",
+     "clean"
+    ]
+   ]
+  }
+ ],
+ "model": "Ben, we cannot swim today. The pool is closed. We can come back tomorrow at 7 in the morning, OK?",
+ "useful": [
+  "We cannot … today.",
+  "It is closed.",
+  "We can come back tomorrow at …"
+ ],
+ "tips": [
+  "Say the important part first: no swimming today.",
+  "Then give the new plan, so Ben knows what happens next."
+ ],
+ "explain": "The model turns the sign into three simple facts for Ben: no swimming, the pool is closed, and tomorrow at 7 is the new time. The cleaning reason is not needed."
+}

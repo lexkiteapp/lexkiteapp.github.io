@@ -1,0 +1,101 @@
+{
+ "id": "m32",
+ "level": "A2",
+ "lo": "M.A1.02",
+ "activity": "relay",
+ "title": "Reading the lunch menu",
+ "scenario": "You are in a small cafe with your friend Leo. Leo cannot read the English menu. Point to the food names and tell him the choices in simple words.",
+ "source": {
+  "kind": "text",
+  "text": [
+   "TODAY'S MENU",
+   "Tomato soup with bread",
+   "Chicken and rice",
+   "Fish with green salad",
+   "Apple cake",
+   "The kitchen is open until 9 in the evening. Ask Anna about today's special drink."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "your friend Leo, who cannot read the menu",
+  "prompt": "Speak to Leo (20-40 words). Name three foods on the menu and ask him what he wants.",
+  "min_words": 20,
+  "max_words": 40
+ },
+ "points": [
+  {
+   "id": "soup",
+   "idea": "There is tomato soup.",
+   "checks": [
+    [
+     "soup"
+    ]
+   ]
+  },
+  {
+   "id": "chicken",
+   "idea": "There is chicken and rice.",
+   "checks": [
+    [
+     "chicken"
+    ],
+    [
+     "rice"
+    ]
+   ]
+  },
+  {
+   "id": "cake",
+   "idea": "There is apple cake.",
+   "checks": [
+    [
+     "cake"
+    ]
+   ]
+  },
+  {
+   "id": "choice",
+   "idea": "Ask Leo what he wants.",
+   "checks": [
+    [
+     "what do you want",
+     "which one",
+     "do you want"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The kitchen closing time.",
+   "checks": [
+    [
+     "9 in the evening",
+     "until 9",
+     "kitchen is open"
+    ]
+   ]
+  },
+  {
+   "idea": "Ask Anna about the special drink.",
+   "checks": [
+    [
+     "anna",
+     "special drink"
+    ]
+   ]
+  }
+ ],
+ "model": "Look, Leo. This is tomato soup. This one is chicken and rice. And here is apple cake. What do you want to eat?",
+ "useful": [
+  "Look, this is …",
+  "This one is …",
+  "What do you want to eat?"
+ ],
+ "tips": [
+  "Point to each food name as you say it, so Leo can match the word and the line.",
+  "Name the foods only. Leo does not need the kitchen times now."
+ ],
+ "explain": "The model names three clear choices while pointing at the menu, then asks Leo to choose. It leaves out the closing time and the special drink."
+}

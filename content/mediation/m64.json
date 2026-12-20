@@ -1,0 +1,109 @@
+{
+ "id": "m64",
+ "level": "B1",
+ "lo": "M.B1p.02",
+ "activity": "summarise",
+ "title": "Ideas for the school fair",
+ "scenario": "Your class is planning a school fair. You listened to your group discuss ideas, but your teacher, Ms Carter, was in another meeting. Report the group's ideas back to her clearly.",
+ "source": {
+  "kind": "dialogue",
+  "lines": [
+   {
+    "s": "Mia",
+    "t": "I think we should have a cake stall. My mum can bake, and cakes always sell well."
+   },
+   {
+    "s": "Leo",
+    "t": "Good idea. I can organise a football game for younger children. We need a small prize for the winners."
+   },
+   {
+    "s": "Sofia",
+    "t": "What about music? The school band can play for thirty minutes. But we must ask them this week."
+   },
+   {
+    "s": "Leo",
+    "t": "And face painting! My sister is good at that. She did it at my birthday and everyone loved it."
+   },
+   {
+    "s": "Mia",
+    "t": "OK, so cakes, football, music and face painting. We still need to decide the date: the last Saturday in May or the first Saturday in June?"
+   }
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "the teacher who missed the group discussion",
+  "prompt": "Report the group's ideas to Ms Carter (55-90 words). List the four ideas, say who offered to help, and mention what the group still has to decide.",
+  "min_words": 55,
+  "max_words": 90
+ },
+ "points": [
+  {
+   "id": "ideas",
+   "idea": "Four ideas: cake stall, football game, school band music, face painting.",
+   "checks": [
+    [
+     "cake"
+    ],
+    [
+     "football"
+    ],
+    [
+     "music",
+     "band"
+    ],
+    [
+     "face painting"
+    ]
+   ]
+  },
+  {
+   "id": "helpers",
+   "idea": "Helpers: Mia's mum bakes, Leo organises football, Leo's sister paints faces.",
+   "checks": [
+    [
+     "mum",
+     "mother"
+    ],
+    [
+     "sister"
+    ]
+   ]
+  },
+  {
+   "id": "undecided",
+   "idea": "The date is not decided: last Saturday in May or first in June; the band must be asked this week.",
+   "checks": [
+    [
+     "date"
+    ],
+    [
+     "may",
+     "june"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The story about Leo's birthday party.",
+   "checks": [
+    [
+     "birthday"
+    ]
+   ]
+  }
+ ],
+ "model": "Ms Carter, our group has four ideas for the school fair. First, Mia suggested a cake stall, and her mum can help with the baking. Leo can organise a football game for the younger children, with a small prize. Sofia would like the school band to play some music, but we need to ask them this week. Leo's sister can do face painting. We have not decided the date yet: a Saturday at the end of May or the start of June.",
+ "useful": [
+  "Our group has … ideas for …",
+  "First, … suggested …",
+  "… can help with …",
+  "We have not decided … yet."
+ ],
+ "tips": [
+  "Reporting back means grouping ideas, not repeating who said every word. A short list with names is clearest.",
+  "Always report what is still undecided, so the teacher knows where a decision is needed."
+ ],
+ "explain": "The model collects all four ideas with the people who offered help, and clearly separates what is agreed from the date the group still has to choose."
+}

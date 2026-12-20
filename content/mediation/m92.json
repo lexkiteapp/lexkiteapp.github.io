@@ -1,0 +1,118 @@
+{
+ "id": "m92",
+ "level": "C2",
+ "lo": "M.C2.11",
+ "activity": "simplify",
+ "title": "Path dependence, explained with a footpath",
+ "scenario": "Your cousin has received an email from a lecturer using the abstract idea of path dependence, and cannot see what it has to do with real life. Explain the idea to her through a well-chosen analogy, and show where the analogy stops working.",
+ "source": {
+  "kind": "email",
+  "text": [
+   "Dear students, next week's seminar introduces path dependence: the process by which early choices, sometimes made for reasons that later disappear, constrain the options available thereafter, because institutions, skills, infrastructure and expectations adapt around the initial choice.",
+   "Note that the resulting arrangement need not be optimal; it persists partly because switching would require coordinated change by many actors, each of whom has invested in the existing arrangement. Path dependence is therefore neither determinism nor mere habit: critical junctures can redirect a path, but usually at considerable cost and only when alternatives have been prepared.",
+   "The reading list and seminar room are on the course page."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "a cousin who needs an abstract theory made concrete",
+  "prompt": "Explain path dependence to your cousin (170–230 words) using an analogy. Cover early choices, self-reinforcement, why the result need not be best, and how change is still possible.",
+  "min_words": 170,
+  "max_words": 230
+ },
+ "points": [
+  {
+   "id": "early",
+   "idea": "An early choice, made for reasons that may vanish, shapes later options.",
+   "checks": [
+    [
+     "early choice",
+     "first choice",
+     "initial choice"
+    ],
+    [
+     "later",
+     "options",
+     "constrain",
+     "limits"
+    ]
+   ]
+  },
+  {
+   "id": "reinforce",
+   "idea": "People and systems adapt around it, making it stronger over time.",
+   "checks": [
+    [
+     "adapt",
+     "build around",
+     "invest"
+    ],
+    [
+     "stronger",
+     "reinforce",
+     "harder to leave",
+     "locked in",
+     "lock-in"
+    ]
+   ]
+  },
+  {
+   "id": "not-best",
+   "idea": "The surviving arrangement need not be the best one.",
+   "checks": [
+    [
+     "not the best",
+     "not necessarily best",
+     "need not be best",
+     "not optimal",
+     "need not be the best",
+     "not the most efficient"
+    ]
+   ]
+  },
+  {
+   "id": "change",
+   "idea": "Change is possible but costly and needs coordination/prepared alternatives.",
+   "checks": [
+    [
+     "change",
+     "switch"
+    ],
+    [
+     "costly",
+     "expensive",
+     "cost"
+    ],
+    [
+     "coordinated",
+     "together",
+     "prepared alternative",
+     "many people"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The reading list and seminar room.",
+   "checks": [
+    [
+     "reading list",
+     "seminar room"
+    ]
+   ]
+  }
+ ],
+ "model": "Imagine the first walkers crossing a muddy field. They pick a line that avoids one big puddle, and their feet flatten a faint path. The next walkers follow it because it is drier, so it becomes clearer; then someone puts gravel on it, a gate is built where it meets the road, and maps start printing it. Years later the puddle is gone and a straighter line would be shorter, but nobody walks it, because the gate, the gravel and everyone's habits all point to the old route. That is path dependence. An early choice, made for a reason that may later disappear, limits what feels possible afterwards, because people, skills and infrastructure adapt around it and make it stronger. Crucially, the surviving arrangement need not be the best one; it may simply be the one everyone invested in first. And the analogy has a limit: fields do not argue back, but societies can. Change is possible, yet switching is costly and usually needs many people to move together towards a prepared alternative. So history does not decide everything, but it does tilt the field.",
+ "useful": [
+  "Imagine the first …",
+  "That is … in everyday form.",
+  "The surviving arrangement need not be …",
+  "The analogy has a limit: …"
+ ],
+ "tips": [
+  "A good analogy maps the structure of an idea, not just its surface, and you should say where it breaks down.",
+  "Keep the abstract terms, but earn them with the concrete picture first."
+ ],
+ "explain": "The footpath analogy carries the theory's structure: an early choice, adaptation that reinforces it, a result that need not be optimal, and costly coordinated change, with the analogy's limit stated."
+}

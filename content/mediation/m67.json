@@ -1,0 +1,110 @@
+{
+ "id": "m67",
+ "level": "B2",
+ "lo": "M.B2.05",
+ "activity": "summarise",
+ "title": "Two studies on sleep and memory",
+ "scenario": "Your seminar group is discussing how sleep affects learning. Two short academic texts were set as reading, but one member, Daniel, has not had time to read them. Summarise and compare the texts for him before the seminar.",
+ "source": {
+  "kind": "text",
+  "text": [
+   "Text 1 (Journal of Cognitive Psychology): In an experiment with 120 university students, those who slept for eight hours after learning new vocabulary remembered 22% more words the next day than students who slept for only five hours. The authors conclude that sleep after learning actively strengthens new memories, rather than simply preventing forgetting.",
+   "Text 2 (Review of Learning Science): This review of 40 studies agrees that sleep supports memory, but argues that timing matters more than length. A short nap soon after learning was often as effective as a full night. However, most studies used young adults, so the findings may not apply to children or older learners.",
+   "Text 1 was funded by a national research council. Text 2's authors are based at three different universities."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "a seminar member who has not read the two texts",
+  "prompt": "Summarise and compare the two texts for Daniel (85-130 words). Give each text's main finding, where they agree and differ, and one limitation.",
+  "min_words": 85,
+  "max_words": 130
+ },
+ "points": [
+  {
+   "id": "text1",
+   "idea": "Text 1: students who slept 8 hours remembered 22% more words than those who slept 5 hours.",
+   "checks": [
+    [
+     "22"
+    ],
+    [
+     "eight hours",
+     "8 hours"
+    ]
+   ]
+  },
+  {
+   "id": "text2",
+   "idea": "Text 2: timing matters more than length; a short nap soon after learning can be as effective as a full night.",
+   "checks": [
+    [
+     "timing",
+     "nap"
+    ],
+    [
+     "length",
+     "full night",
+     "all night",
+     "sleeping all night"
+    ]
+   ]
+  },
+  {
+   "id": "agree",
+   "idea": "Both agree sleep after learning helps memory.",
+   "checks": [
+    [
+     "both",
+     "agree"
+    ],
+    [
+     "sleep"
+    ],
+    [
+     "memory",
+     "remember"
+    ]
+   ]
+  },
+  {
+   "id": "limit",
+   "idea": "Limitation: most studies used young adults, so results may not apply to children or older learners.",
+   "checks": [
+    [
+     "young adult",
+     "young people",
+     "students"
+    ],
+    [
+     "children",
+     "older"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Who funded Text 1 and where Text 2's authors work.",
+   "checks": [
+    [
+     "funded",
+     "research council",
+     "three different universities"
+    ]
+   ]
+  }
+ ],
+ "model": "Both texts agree that sleep after learning helps memory, but they emphasise different things. The first is an experiment: students who had eight hours of sleep after studying remembered 22% more of the new words the following day than those who managed only five hours. The authors argue that sleep actively strengthens memories. The second text reviews forty studies and says timing matters more than length: even a brief nap shortly after studying often worked as well as sleeping all night. One warning, though: most of the research used young adults, so we cannot be sure the results apply to children or older learners.",
+ "useful": [
+  "Both texts agree that …, but they emphasise …",
+  "The first text argues that …",
+  "By contrast, the second …",
+  "One warning, though: …"
+ ],
+ "tips": [
+  "In a seminar summary, separate findings from conclusions: what the researchers found, and what they claim it means.",
+  "Always mention a limitation if the text gives one. It shows you read critically, not just quickly."
+ ],
+ "explain": "The model compares the two texts on agreement, difference and evidence, keeps the key figure from the experiment, and passes on the limitation about young adult participants."
+}

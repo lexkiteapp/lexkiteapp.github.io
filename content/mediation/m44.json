@@ -1,0 +1,99 @@
+{
+ "id": "m44",
+ "level": "A2",
+ "lo": "M.A1.14",
+ "activity": "relay",
+ "title": "Call Anna back",
+ "scenario": "Anna phones your flat, but your flatmate Tom is out. Anna leaves a message with you. When Tom comes home, pass the message on.",
+ "source": {
+  "kind": "email",
+  "text": [
+   "Hi, this is Anna. Please tell Tom to call me back after 5.",
+   "It is about our picnic on Saturday.",
+   "I am making sandwiches, and the weather looks sunny.",
+   "Thank you!"
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "your flatmate Tom, who was out when Anna phoned",
+  "prompt": "Speak to Tom (15-35 words). Pass on Anna's message: who, what to do, and when.",
+  "min_words": 15,
+  "max_words": 35
+ },
+ "points": [
+  {
+   "id": "anna",
+   "idea": "Anna phoned.",
+   "checks": [
+    [
+     "anna"
+    ]
+   ]
+  },
+  {
+   "id": "call-back",
+   "idea": "Tom must call her back.",
+   "checks": [
+    [
+     "call her back",
+     "call anna back",
+     "phone her back",
+     "ring her back"
+    ]
+   ]
+  },
+  {
+   "id": "time",
+   "idea": "After 5.",
+   "checks": [
+    [
+     "after 5",
+     "after five"
+    ]
+   ]
+  },
+  {
+   "id": "picnic",
+   "idea": "It is about Saturday's picnic.",
+   "checks": [
+    [
+     "picnic"
+    ],
+    [
+     "saturday"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Anna is making sandwiches.",
+   "checks": [
+    [
+     "sandwich"
+    ]
+   ]
+  },
+  {
+   "idea": "The weather looks sunny.",
+   "checks": [
+    [
+     "sunny",
+     "weather"
+    ]
+   ]
+  }
+ ],
+ "model": "Tom, Anna phoned. Please call her back after 5. It is about the picnic on Saturday.",
+ "useful": [
+  "… phoned.",
+  "Please call her back after …",
+  "It is about …"
+ ],
+ "tips": [
+  "A phone message needs three things: who, what to do, and when.",
+  "Sandwiches and weather can wait for Anna to tell Tom herself."
+ ],
+ "explain": "The model passes on who called, what Tom must do, when, and what it is about. The sandwiches and weather are details Anna can share on the call."
+}

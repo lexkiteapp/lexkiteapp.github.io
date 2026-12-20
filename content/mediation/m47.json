@@ -1,0 +1,79 @@
+{
+ "id": "m47",
+ "level": "A2",
+ "lo": "M.A2.01",
+ "activity": "relay",
+ "title": "Dance class is in Hall B",
+ "scenario": "You and your friend Emma go to a dance class every Friday. Emma was in the changing room when the teacher made an announcement. She asks you what the teacher said.",
+ "source": {
+  "kind": "announcement",
+  "text": [
+   "Hello, everyone. A quick message about Friday's dance class.",
+   "This Friday, our class is in Hall B, not Hall A. Hall A is getting new mirrors this week.",
+   "The class also starts later, at 7 o'clock in the evening, not at half past six.",
+   "Please bring a bottle of water with you. See you on Friday!"
+  ]
+ },
+ "task": {
+  "mode": "write",
+  "audience": "your friend Emma, who missed the announcement",
+  "prompt": "Write a message to Emma (35-55 words). Tell her the main changes for Friday and what to bring.",
+  "min_words": 35,
+  "max_words": 55
+ },
+ "points": [
+  {
+   "id": "hall",
+   "idea": "The class is in Hall B this Friday.",
+   "checks": [
+    [
+     "hall b"
+    ]
+   ]
+  },
+  {
+   "id": "time",
+   "idea": "It starts at 7 o'clock, later than usual.",
+   "checks": [
+    [
+     "7 o'clock",
+     "7:00",
+     "seven o'clock",
+     "at 7",
+     "at seven"
+    ]
+   ]
+  },
+  {
+   "id": "water",
+   "idea": "Bring a bottle of water.",
+   "checks": [
+    [
+     "water"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Hall A is getting new mirrors.",
+   "checks": [
+    [
+     "mirror"
+    ]
+   ]
+  }
+ ],
+ "model": "Hi Emma! Quick news about dance class this Friday. We are not in Hall A this time - the class is in Hall B. It also starts later than usual, at seven o'clock in the evening. Bring some water in a bottle, please. See you there!",
+ "useful": [
+  "Quick news about …",
+  "We are in … this time.",
+  "It starts later than usual, at …",
+  "Please bring … with you."
+ ],
+ "tips": [
+  "Emma needs the new hall, the new time and the water bottle.",
+  "The reason for the change does not change Emma's plans, so you can leave it out."
+ ],
+ "explain": "The message passes on the three things Emma must act on - Hall B, seven o'clock and water - and drops the new mirrors, which she does not need to know."
+}

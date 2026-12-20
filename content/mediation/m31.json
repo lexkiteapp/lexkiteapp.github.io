@@ -1,0 +1,87 @@
+{
+ "id": "m31",
+ "level": "A2",
+ "lo": "M.A1.01",
+ "activity": "relay",
+ "title": "Art club is in a new room",
+ "scenario": "You are at school with your friend Mia. Mia is outside, so she does not hear the announcement about art club. Send her a short message with the place and time.",
+ "source": {
+  "kind": "announcement",
+  "text": [
+   "Good afternoon, students. Art club is not in the hall today.",
+   "The hall is closed because workers are painting the walls.",
+   "Please go to Room 12 for art club. We start at 3:30.",
+   "Bring your pencils and paper with you."
+  ]
+ },
+ "task": {
+  "mode": "write",
+  "audience": "your friend Mia, who missed the announcement",
+  "prompt": "Write a short message to Mia (20-40 words). Tell her where art club is today and when it starts.",
+  "min_words": 20,
+  "max_words": 40
+ },
+ "points": [
+  {
+   "id": "room",
+   "idea": "Art club is in Room 12 today.",
+   "checks": [
+    [
+     "room 12",
+     "room twelve"
+    ]
+   ]
+  },
+  {
+   "id": "time",
+   "idea": "It starts at 3:30.",
+   "checks": [
+    [
+     "3:30",
+     "half past three",
+     "three thirty"
+    ]
+   ]
+  },
+  {
+   "id": "today",
+   "idea": "It is today / a clear meeting point.",
+   "checks": [
+    [
+     "today",
+     "see you"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The reason: workers are painting the hall.",
+   "checks": [
+    [
+     "painting",
+     "paint"
+    ]
+   ]
+  },
+  {
+   "idea": "Bring pencils and paper (Mia already has her bag).",
+   "checks": [
+    [
+     "pencil"
+    ]
+   ]
+  }
+ ],
+ "model": "Hi Mia! Art club is in Room 12 today, not in the hall. It starts at 3:30. See you at Room 12!",
+ "useful": [
+  "Art club is in … today.",
+  "It starts at …",
+  "See you at …!"
+ ],
+ "tips": [
+  "A simple message needs the place and the time first.",
+  "You do not need to say why the room changed."
+ ],
+ "explain": "The model gives Mia the new room and the start time, and ends with a clear meeting point. It leaves out the painting and the pencils, which do not change where she must go."
+}

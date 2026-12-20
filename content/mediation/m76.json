@@ -1,0 +1,160 @@
+{
+ "id": "m76",
+ "level": "C1",
+ "lo": "M.C1.03",
+ "activity": "relay",
+ "title": "The centre is closed, in plain words",
+ "scenario": "You work at the Riverside Community Centre. The manager has posted a technical announcement about a closure. Families are arriving at reception, including young children and older visitors who find technical English hard. You are asked to put a clear version on the noticeboard, with a short part children can understand.",
+ "source": {
+  "kind": "announcement",
+  "text": [
+   "Riverside Community Centre: temporary closure. Following abnormal readings from the carbon dioxide sensors in the sports hall, which rose above 1,800 parts per million on two consecutive afternoons, the centre will close from Monday to Thursday inclusive while the air-handling unit is repaired.",
+   "Our contractor, VentServe Ltd, will replace the fan motor (model AHU-440) and recalibrate the sensor array. The building will reopen on Friday only if two independent air-quality tests, taken at least six hours apart, both meet the required standard. A further notice will confirm the position on Thursday evening.",
+   "During the closure, children's clubs and the lunch club will move to the school hall across the road at their usual times. Swimming and gym sessions are cancelled. Tickets already bought remain valid for the same session next week, or a full refund is available from reception. We apologise for the disruption."
+  ]
+ },
+ "task": {
+  "mode": "write",
+  "audience": "families at reception, including young children and older visitors",
+  "prompt": "Write the noticeboard version (160-210 words). Start with a short 'For children' part in very simple words, then a clear 'For grown-ups' part with the days, the reason, what moves where, and what happens to tickets. Leave out the technical detail.",
+  "min_words": 160,
+  "max_words": 210
+ },
+ "points": [
+  {
+   "id": "closed",
+   "idea": "The centre is closed from Monday to Thursday.",
+   "checks": [
+    [
+     "monday"
+    ],
+    [
+     "thursday"
+    ],
+    [
+     "closed",
+     "close",
+     "shut"
+    ]
+   ]
+  },
+  {
+   "id": "reason",
+   "idea": "The reason in plain words: the system that brings in fresh air is broken.",
+   "checks": [
+    [
+     "fresh air",
+     "air system",
+     "ventilation"
+    ],
+    [
+     "broken",
+     "not working",
+     "repair",
+     "fixed"
+    ]
+   ]
+  },
+  {
+   "id": "moved",
+   "idea": "Children's clubs and the lunch club move to the school hall at the usual times; swimming and gym are cancelled.",
+   "checks": [
+    [
+     "school hall"
+    ],
+    [
+     "usual time",
+     "usual times",
+     "same time",
+     "normal times"
+    ],
+    [
+     "swimming",
+     "gym"
+    ],
+    [
+     "cancelled",
+     "canceled",
+     "will not run",
+     "no swimming"
+    ]
+   ]
+  },
+  {
+   "id": "tickets",
+   "idea": "Tickets stay valid next week or can be refunded.",
+   "checks": [
+    [
+     "ticket",
+     "tickets"
+    ],
+    [
+     "valid",
+     "use them",
+     "next week"
+    ],
+    [
+     "refund",
+     "money back"
+    ]
+   ]
+  },
+  {
+   "id": "reopen",
+   "idea": "It reopens on Friday only if air tests show the air is safe.",
+   "checks": [
+    [
+     "friday"
+    ],
+    [
+     "test",
+     "tests",
+     "checked",
+     "checks"
+    ],
+    [
+     "safe",
+     "clean air",
+     "air is clean"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The contractor's name and the fan motor model.",
+   "checks": [
+    [
+     "ventserve"
+    ],
+    [
+     "ahu-440",
+     "fan motor"
+    ]
+   ]
+  },
+  {
+   "idea": "The carbon dioxide readings in parts per million.",
+   "checks": [
+    [
+     "parts per million",
+     "1,800",
+     "carbon dioxide"
+    ]
+   ]
+  }
+ ],
+ "model": "For children: Our centre is shut for a few days because the machine that brings in fresh air is broken. We cannot play or swim here until it is fixed. Your clubs will be in the school hall instead, so you will still see your friends. Thank you for waiting.\n\nFor grown-ups: The centre will be closed from Monday to Thursday while the ventilation system is repaired. Children's clubs and the lunch club will meet in the school hall over the road, at their normal times, so please go straight there. Swimming and gym sessions are cancelled this week. If you already have tickets, you can use them for the same session next week, or ask at reception for a full refund. We plan to reopen on Friday, but only if two air tests show that the air is safe and clean. We will put a new notice here on Thursday evening to confirm. Sorry for the trouble, and thank you for your patience.",
+ "useful": [
+  "For children: …",
+  "In plain words, …",
+  "will meet in … at their usual times",
+  "You can use them next week, or …",
+  "only if the tests show that …"
+ ],
+ "tips": [
+  "When one message must serve different ages, separate the versions clearly instead of mixing baby words with adult detail.",
+  "Keep the facts people act on (days, places, tickets) and drop the technical evidence behind them."
+ ],
+ "explain": "The notice gives children a short, reassuring version and adults every practical fact, while the engineering detail that neither group needs is left out."
+}

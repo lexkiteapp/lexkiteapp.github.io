@@ -1,0 +1,108 @@
+{
+ "id": "m74",
+ "level": "B2",
+ "lo": "M.B2p.06",
+ "activity": "simplify",
+ "title": "Resetting your router, step by step",
+ "scenario": "You work for an internet provider's help desk. A customer, Mrs Grant, has a technical manual she cannot follow. Turn it into clear instructions she can use at home.",
+ "source": {
+  "kind": "text",
+  "text": [
+   "Technical note: To restore factory settings on the XR-200 router, depress the recessed RESET switch on the rear panel for a minimum of ten seconds using a pointed object, until the POWER LED extinguishes and re-illuminates. Release the switch and allow approximately three minutes for the device to reboot. Note: all customised settings, including the wireless network name and password, will be erased and must be reconfigured. If the INTERNET LED remains red after reboot, contact technical support; do not repeat the reset procedure more than twice.",
+   "Firmware version 4.2.1. This device complies with radio equipment regulations."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "a home customer who cannot follow the technical manual",
+  "prompt": "Give Mrs Grant clear instructions (85-130 words). Put the steps in order, warn her what will be erased, and tell her when to call for help.",
+  "min_words": 85,
+  "max_words": 130
+ },
+ "points": [
+  {
+   "id": "hold",
+   "idea": "Press and hold the small RESET button at the back for ten seconds, e.g. with a paperclip.",
+   "checks": [
+    [
+     "reset"
+    ],
+    [
+     "ten seconds",
+     "10 seconds"
+    ]
+   ]
+  },
+  {
+   "id": "wait",
+   "idea": "Release it and wait about three minutes while the router restarts; the power light goes off and on.",
+   "checks": [
+    [
+     "three minutes",
+     "3 minutes"
+    ],
+    [
+     "light"
+    ]
+   ]
+  },
+  {
+   "id": "warning",
+   "idea": "Warning: settings are erased, including wifi name and password, and must be set up again.",
+   "checks": [
+    [
+     "erased",
+     "erases",
+     "erase",
+     "deleted",
+     "lost",
+     "gone",
+     "wiped"
+    ],
+    [
+     "password"
+    ]
+   ]
+  },
+  {
+   "id": "help",
+   "idea": "If the internet light stays red, call support; do not reset more than twice.",
+   "checks": [
+    [
+     "red"
+    ],
+    [
+     "call",
+     "contact"
+    ],
+    [
+     "twice"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Firmware version and radio regulations.",
+   "checks": [
+    [
+     "firmware",
+     "4.2.1",
+     "regulations"
+    ]
+   ]
+  }
+ ],
+ "model": "Let's do it together, Mrs Grant. First, find the small RESET button on the back of the router. Push it in with a paperclip and hold it for ten seconds, until the power light goes off and comes back on. Then let go and wait about three minutes while the router restarts. One important warning: this erases your settings, including your wifi name and password, so we will need to set those up again afterwards. If the internet light stays red, please call us rather than trying again, and never reset it more than twice.",
+ "useful": [
+  "First, find …",
+  "Push it in and hold it for …",
+  "One important warning: …",
+  "If … stays red, please call us."
+ ],
+ "tips": [
+  "Good instructions have one action per sentence, in the order the user must do them.",
+  "Put the warning before the point of no return, and always end with what to do if it does not work."
+ ],
+ "explain": "The model turns the technical note into ordered actions with everyday words, warns Mrs Grant about losing her wifi settings, and tells her exactly when to call for help."
+}

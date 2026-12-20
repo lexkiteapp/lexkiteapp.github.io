@@ -182,7 +182,7 @@ public enum Mediate {
     }
 
     // MARK: voices
-    private static let pool: [String: [String]] = ["f": ["bf_isabella", "bf_lily", "bf_alice"], "m": ["bm_lewis", "bm_daniel", "bm_fable"]]
+    private static let pool: [String: [String]] = ["f": ["bf_isabella", "bf_lily", "bf_alice"], "m": ["bm_lewis", "bm_daniel", "bm_fable", "bm_george"]]
     public static let narrator = "bf_emma"
     private static func rx(_ p: String, _ o: NSRegularExpression.Options = []) -> NSRegularExpression { try! NSRegularExpression(pattern: p, options: o) }
     private static let reFem = rx("^(Ms|Mrs|Miss)\\b"), reMr = rx("^Mr\\b"), reNeutral = rx("^(Dr|Professor|Prof)\\b|^(Customer|Shop|Speaker)"), reName = rx("(a|ei|ie)$", .caseInsensitive)
@@ -194,7 +194,7 @@ public enum Mediate {
         for l in src.lines where !who.contains(l.s) { who.append(l.s) }
         for (i, s) in who.enumerated() {
             let g = matches(reFem, s) ? "f" : matches(reMr, s) ? "m" : matches(reNeutral, s) ? (i % 2 == 1 ? "f" : "m") : matches(reName, s) ? "f" : "m"
-            out[s] = pool[g]![used[g]! % 3]; used[g]! += 1
+            out[s] = pool[g]![used[g]! % pool[g]!.count]; used[g]! += 1
         }
         return out
     }

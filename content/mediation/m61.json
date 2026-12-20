@@ -1,0 +1,94 @@
+{
+ "id": "m61",
+ "level": "B1",
+ "lo": "M.B1.04",
+ "activity": "simplify",
+ "title": "What does break the ice mean?",
+ "scenario": "Your classmate Ana has just moved to your town and saw a notice at the community centre. She understands most of it, but she asks you what one expression means. Explain it in simple words.",
+ "source": {
+  "kind": "notice",
+  "text": [
+   "NEW IN TOWN? Come to our Welcome Evening at the community centre on Saturday at 6 p.m.",
+   "Meet other new neighbours over tea and cake. We will play short games to break the ice, and our volunteers can answer questions about buses, doctors and schools.",
+   "Please bring a friend if you like. The evening is free, but please sign up at the desk so we know how many chairs we need. Room 4, ground floor."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "a classmate who is new in town and does not know the expression",
+  "prompt": "Explain 'break the ice' to Ana in simple words (50-85 words). Say what it means, that it is not about real ice, and give an example from the evening.",
+  "min_words": 50,
+  "max_words": 85
+ },
+ "points": [
+  {
+   "id": "meaning",
+   "idea": "It means helping people who do not know each other start talking and feel relaxed.",
+   "checks": [
+    [
+     "start talking",
+     "start to talk",
+     "begin talking",
+     "talk to each other"
+    ],
+    [
+     "relaxed",
+     "comfortable",
+     "less shy",
+     "not shy"
+    ]
+   ]
+  },
+  {
+   "id": "not-literal",
+   "idea": "It has nothing to do with real ice.",
+   "checks": [
+    [
+     "not about real ice",
+     "nothing to do with ice",
+     "no real ice",
+     "not real ice"
+    ]
+   ]
+  },
+  {
+   "id": "example",
+   "idea": "Example: short games at the welcome evening help strangers chat.",
+   "checks": [
+    [
+     "game"
+    ],
+    [
+     "stranger",
+     "new people",
+     "people you don't know",
+     "people you do not know"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Practical details such as the room number and signing up at the desk.",
+   "checks": [
+    [
+     "room 4",
+     "sign up at the desk",
+     "ground floor"
+    ]
+   ]
+  }
+ ],
+ "model": "Good question! 'Break the ice' means helping people who don't know each other to start talking and feel relaxed. It's not about real ice at all. At the start of a party, everyone can feel a bit shy and quiet. A short game gives strangers something easy to chat about, like their name or their favourite food. After that, talking feels much easier. That's why the notice says games to break the ice.",
+ "useful": [
+  "It means …",
+  "It's not about real … at all.",
+  "For example, …",
+  "After that, … feels much easier."
+ ],
+ "tips": [
+  "Explain an expression with a situation, not with a dictionary sentence. One small example is worth three definitions.",
+  "Check the picture in the words: the 'ice' is the cold, quiet feeling between strangers."
+ ],
+ "explain": "The model gives the meaning in plain words, warns Ana not to take it literally, and shows it working at the welcome evening with games and easy first questions."
+}

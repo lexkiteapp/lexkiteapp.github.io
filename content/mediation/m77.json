@@ -1,0 +1,144 @@
+{
+ "id": "m77",
+ "level": "C1",
+ "lo": "M.C1.05",
+ "activity": "summarise",
+ "title": "What the traffic plan means for your shop",
+ "scenario": "Your friend Ana runs a small bakery on Market Street. She has seen the headline about the council's traffic decision but has not read the report, and she asks you what it actually means for her business. You have read the full news story.",
+ "source": {
+  "kind": "text",
+  "text": [
+   "The council voted on Tuesday to make the Market Street area a low-traffic zone from September. Private cars will be banned between 8 a.m. and 6 p.m., although buses, bicycles and vehicles displaying a disabled badge may still enter. Delivery vehicles may enter with a permit between 7 and 10 a.m. only.",
+   "Councillor Reed told the meeting the scheme would 'give the street back to people' and pointed to a 2019 survey showing that most visitors already arrive on foot or by bus. Traders are divided: cafes welcome quieter pavements, while shops selling bulky goods fear losing customers who drive. Similar schemes elsewhere have raised footfall for food businesses but reduced it for furniture and hardware stores.",
+   "The zone will run as a twelve-month trial. The council will review air quality, bus times and shop takings before deciding whether to make it permanent, and traders will be invited to submit evidence during the review. Parking will remain available at the edge of the zone, a five-minute walk from Market Street."
+  ]
+ },
+ "task": {
+  "mode": "write",
+  "audience": "Ana, who runs a bakery inside the proposed zone",
+  "prompt": "Write to Ana (150-200 words). Give her the key facts briefly, then explain what they are likely to mean for her bakery: deliveries, customers, and the uncertainty of the trial. Do not just repeat the story.",
+  "min_words": 150,
+  "max_words": 200
+ },
+ "points": [
+  {
+   "id": "facts",
+   "idea": "From September, private cars are banned 8-6 in the zone, with exceptions for buses, bikes and disabled badges.",
+   "checks": [
+    [
+     "september"
+    ],
+    [
+     "car",
+     "cars"
+    ],
+    [
+     "8 a.m",
+     "eight"
+    ],
+    [
+     "6 p.m",
+     "six"
+    ]
+   ]
+  },
+  {
+   "id": "deliveries",
+   "idea": "Her deliveries will need a permit and must arrive in the 7-10 morning window, so she should renegotiate times.",
+   "checks": [
+    [
+     "deliver",
+     "deliveries"
+    ],
+    [
+     "permit"
+    ],
+    [
+     "7 and 10",
+     "seven"
+    ],
+    [
+     "10 in the morning",
+     "ten"
+    ]
+   ]
+  },
+  {
+   "id": "customers",
+   "idea": "Driving customers must park at the edge and walk; quieter pavements may bring more browsers, especially for food businesses.",
+   "checks": [
+    [
+     "park",
+     "parking"
+    ],
+    [
+     "walk",
+     "on foot"
+    ],
+    [
+     "quieter",
+     "footfall",
+     "browsers",
+     "more people",
+     "passing trade"
+    ]
+   ]
+  },
+  {
+   "id": "trial",
+   "idea": "It is a twelve-month trial with a review of takings, so the outcome is uncertain and she can submit evidence.",
+   "checks": [
+    [
+     "trial",
+     "twelve-month",
+     "12-month",
+     "twelve months"
+    ],
+    [
+     "review"
+    ],
+    [
+     "evidence",
+     "takings",
+     "sales",
+     "submit",
+     "have her say",
+     "have your say"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The councillor's slogan about giving the street back to people.",
+   "checks": [
+    [
+     "councillor reed",
+     "give the street back"
+    ]
+   ]
+  },
+  {
+   "idea": "The 2019 survey of how visitors arrive.",
+   "checks": [
+    [
+     "2019 survey",
+     "2019"
+    ]
+   ]
+  }
+ ],
+ "model": "Ana, the headline matters more for your bakery than it first looks. From September, private cars will be banned from the Market Street area between 8 a.m. and 6 p.m., though buses, bicycles and disabled badge holders can still come in. The immediate headache is deliveries: vans will need a permit and can only enter between 7 and 10 in the morning, so you will probably have to renegotiate your flour delivery time well before September. For customers, anyone who drives will have to park at the edge of the zone and walk about five minutes, which may deter a few. Against that, quieter pavements tend to bring more browsers, and food businesses in similar schemes have usually gained passing trade rather than lost it. Nothing is settled, though: this is a twelve-month trial, and the council will review shop takings before making it permanent. Keep a simple record of your sales from September, because traders can submit evidence, and your own figures will carry more weight than general complaints.",
+ "useful": [
+  "The headline matters more than it first looks.",
+  "The immediate headache is …",
+  "Against that, …",
+  "Nothing is settled, though: …",
+  "your own figures will carry more weight than …"
+ ],
+ "tips": [
+  "Explaining implications means answering 'so what does this change for you?' after each fact, not retelling the whole story.",
+  "Mark uncertainty honestly: a trial with a review is not the same as a permanent decision."
+ ],
+ "explain": "The message keeps the facts brief and spends most of its words on consequences for Ana's deliveries, customers and evidence, which is what she actually asked for."
+}

@@ -1,0 +1,131 @@
+{
+ "id": "m85",
+ "level": "C2",
+ "lo": "M.C2.01",
+ "activity": "simplify",
+ "title": "What the housing notice really implies",
+ "scenario": "Your neighbour Mrs Alvarez has received a formal notice from the housing association that owns your block. She understands the individual words but is unsure whether she is being asked to leave. Explain the notice to her, including what it implies but does not say directly, so she can decide what to do next.",
+ "source": {
+  "kind": "notice",
+  "text": [
+   "Residents are invited to explore alternative accommodation as part of our long-term regeneration programme. While no final decision has been taken about the future of the block, early conversations will allow us to understand household preferences before options narrow.",
+   "Residents who engage with the process at this stage will be best placed to secure a property that meets their needs. A support package may be available, subject to individual assessment and to homes becoming available in the areas requested.",
+   "Please note that, should redevelopment proceed, we are unable to guarantee that households will be able to return to the completed scheme, where the mix of homes may differ from the present one.",
+   "Drop-in sessions are held on Thursday coffee mornings. The new bike store opens next week."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "a neighbour who is unsure whether she must move",
+  "prompt": "Explain the notice to Mrs Alvarez (170–230 words). Separate what it says from what it implies, and end with a sensible next step.",
+  "min_words": 170,
+  "max_words": 230
+ },
+ "points": [
+  {
+   "id": "not-final",
+   "idea": "No final decision has been made, so this is not yet an order to leave.",
+   "checks": [
+    [
+     "no final decision",
+     "not yet decided",
+     "not an order",
+     "not being told to leave",
+     "no decision yet"
+    ]
+   ]
+  },
+  {
+   "id": "pressure",
+   "idea": "The wording quietly creates pressure to act early before choices narrow.",
+   "checks": [
+    [
+     "pressure",
+     "pushing",
+     "urging"
+    ],
+    [
+     "early",
+     "sooner",
+     "before options",
+     "choices narrow",
+     "fewer choices"
+    ]
+   ]
+  },
+  {
+   "id": "no-return",
+   "idea": "There is no promise that residents can return after redevelopment.",
+   "checks": [
+    [
+     "no promise",
+     "not guaranteed",
+     "cannot guarantee",
+     "no guarantee"
+    ],
+    [
+     "return",
+     "come back",
+     "move back"
+    ]
+   ]
+  },
+  {
+   "id": "conditional",
+   "idea": "Help and a suitable home depend on assessment and availability.",
+   "checks": [
+    [
+     "depends on",
+     "subject to",
+     "conditional",
+     "only if"
+    ],
+    [
+     "assessment",
+     "available",
+     "availability"
+    ]
+   ]
+  },
+  {
+   "id": "advice",
+   "idea": "She should get independent advice and not sign anything yet.",
+   "checks": [
+    [
+     "independent advice",
+     "get advice",
+     "advice service",
+     "speak to an adviser"
+    ],
+    [
+     "sign",
+     "agree to anything",
+     "commit"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The Thursday coffee mornings and the new bike store.",
+   "checks": [
+    [
+     "coffee morning",
+     "bike store"
+    ]
+   ]
+  }
+ ],
+ "model": "The first thing to say is that this is not an order to leave. The association has not made a final decision about the block yet, whatever happens later. But read between the lines: the letter is gently pushing you to start talking early. When it says people who engage now will be 'best placed', and warns that options may narrow, it implies that waiting could leave you with fewer choices, even though it never says so outright. Two other phrases matter. A support package 'may' be available, subject to assessment and to suitable homes actually being free, so help is conditional, not promised. And if rebuilding goes ahead, there is no guarantee that you could return afterwards, because the new homes may be different. So the honest summary is: nothing is settled, but the association is preparing the ground and rewarding early movers. Please do not sign or agree to anything at a drop-in session. Take the letter to an independent advice service first, and ask what rights you keep if you wait.",
+ "useful": [
+  "This is not yet …, whatever it may imply.",
+  "Read between the lines: …",
+  "When it says …, it implies that …",
+  "That help is conditional, not promised."
+ ],
+ "tips": [
+  "At this level, mediation means naming the implication as well as the literal meaning, while making clear which is which.",
+  "Watch softening words such as 'may', 'explore' and 'best placed': they often carry the real message."
+ ],
+ "explain": "The explanation separates the literal position (no final decision) from the implied pressure to move early, flags the conditional support and the missing promise of return, and ends with protective advice rather than repeating irrelevant details."
+}

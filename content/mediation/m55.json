@@ -1,0 +1,112 @@
+{
+ "id": "m55",
+ "level": "A2",
+ "lo": "M.A2p.03",
+ "activity": "facilitate",
+ "title": "Beach in the morning, film later",
+ "scenario": "Your two friends, Mia and Tom, want to do different things on Saturday. They are talking at the same time and not listening. Help them agree by repeating each person's idea in simple words.",
+ "source": {
+  "kind": "dialogue",
+  "lines": [
+   {
+    "s": "Mia",
+    "t": "I want to go to the beach on Saturday morning. We can swim in the sea!"
+   },
+   {
+    "s": "Tom",
+    "t": "No, the beach is too hot. I want to see the new film at the cinema in the afternoon."
+   },
+   {
+    "s": "Mia",
+    "t": "But the sea is cool in the morning. And my sister can come with us."
+   },
+   {
+    "s": "Tom",
+    "t": "The film tickets are cheap on Saturday. Please, let us go to the cinema."
+   }
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "your friends Mia and Tom, who want different plans",
+  "prompt": "Speak to Mia and Tom (45-70 words). Repeat each person's idea in simple words, then suggest a plan they can both like.",
+  "min_words": 45,
+  "max_words": 70
+ },
+ "points": [
+  {
+   "id": "mia",
+   "idea": "Mia wants the beach / swimming on Saturday morning.",
+   "checks": [
+    [
+     "mia"
+    ],
+    [
+     "beach",
+     "swim"
+    ],
+    [
+     "morning"
+    ]
+   ]
+  },
+  {
+   "id": "tom",
+   "idea": "Tom wants the cinema / a film in the afternoon.",
+   "checks": [
+    [
+     "tom"
+    ],
+    [
+     "cinema",
+     "film",
+     "movie"
+    ],
+    [
+     "afternoon"
+    ]
+   ]
+  },
+  {
+   "id": "plan",
+   "idea": "Suggest doing both: beach in the morning and film in the afternoon.",
+   "checks": [
+    [
+     "both",
+     "beach in the morning",
+     "first the beach",
+     "morning and"
+    ],
+    [
+     "afternoon",
+     "later",
+     "after lunch",
+     "then the cinema"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Mia's sister and the cheap tickets.",
+   "checks": [
+    [
+     "sister",
+     "cheap"
+    ]
+   ]
+  }
+ ],
+ "model": "Wait, let me say your ideas slowly. Mia, your idea is the beach on Saturday morning, swimming in the cool sea. Tom, you want to see a film at the cinema in the afternoon, because the beach is too hot later. Why not do both? Beach in the morning, then the cinema after lunch!",
+ "useful": [
+  "Let me say your ideas slowly.",
+  "You want to …",
+  "Why not do both?",
+  "First …, then …"
+ ],
+ "tips": [
+  "Repeat each idea fairly, with the person's name, before you suggest anything.",
+  "A good plan often uses both ideas at different times of day."
+ ],
+ "explain": "Both friends hear their own idea repeated fairly - beach and swimming in the morning for Mia, cinema in the afternoon for Tom - and then a plan that gives each of them what they want."
+}

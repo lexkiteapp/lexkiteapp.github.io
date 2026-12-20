@@ -13,7 +13,7 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
-/** P13 "Trung gian": every case of vectors/mediate.json (words, hit, copied, sourceText, check, voices) against the Kotlin logic, plus the bundled 30 lessons and the route registration. */
+/** P13 "Trung gian": every case of vectors/mediate.json (words, hit, copied, sourceText, check, voices) against the Kotlin logic, plus the bundled 95 lessons and the route registration. */
 class MediateVectorsTest {
     private fun res(n: String) = Json.parseToJsonElement(javaClass.classLoader!!.getResource(n)!!.readText()).jsonObject
     private val v = res("mediate.json")
@@ -62,7 +62,7 @@ class MediateVectorsTest {
 
     /** The P13 gate (scripts/test/native-parity.mjs): the bundled lessons load, the web vectors replay, listen-first follows the level rule and the route is registered in the Skills tab. */
     @Test fun parity_P13() {
-        assertEquals(30, pack.items.size); assertEquals(listOf("A2", "B1", "B2", "C1", "C2"), pack.levels); assertEquals(8, pack.copyRun)
+        assertEquals(95, pack.items.size); assertEquals(listOf("A2", "B1", "B2", "C1", "C2"), pack.levels); assertEquals(8, pack.copyRun)
         assertTrue(v.getValue("check").jsonArray.isNotEmpty() && v.getValue("words").jsonArray.isNotEmpty())
         for (c in v.getValue("hit").jsonArray.map { it.jsonObject }) assertEquals(c.getValue("out").jsonPrimitive.content.toBoolean(), Mediate.hit(c.s("text"), c.getValue("checks").jsonArray.map { strs(it) }))
         for (x in pack.items) assertEquals(x.id, x.level in pack.listenFirst && x.source.kind != "chart", Mediate.listenFirst(x, pack.listenFirst))

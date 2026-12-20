@@ -1,0 +1,85 @@
+{
+ "id": "m37",
+ "level": "A2",
+ "lo": "M.A1.07",
+ "activity": "notes",
+ "title": "Write down this number",
+ "scenario": "Your teacher is speaking quickly. She wants your classmate Zoe to phone the school office. Zoe is not in class today, so write the name and number down for her exactly.",
+ "source": {
+  "kind": "talk",
+  "text": [
+   "Please tell Zoe to phone the school office this week.",
+   "She must speak to Mr Patel about her new class.",
+   "The number is 555-014-228. I will say it again: 555-014-228.",
+   "The office is open from nine to four. Thank you."
+  ]
+ },
+ "task": {
+  "mode": "write",
+  "audience": "your classmate Zoe, who is not in class today",
+  "prompt": "Write a short note for Zoe (12-30 words). Give her the name and the phone number exactly.",
+  "min_words": 12,
+  "max_words": 30
+ },
+ "points": [
+  {
+   "id": "name",
+   "idea": "Phone Mr Patel.",
+   "checks": [
+    [
+     "patel"
+    ]
+   ]
+  },
+  {
+   "id": "number-1",
+   "idea": "The number starts 555.",
+   "checks": [
+    [
+     "555"
+    ]
+   ]
+  },
+  {
+   "id": "number-2",
+   "idea": "The middle part is 014.",
+   "checks": [
+    [
+     "014"
+    ]
+   ]
+  },
+  {
+   "id": "number-3",
+   "idea": "The last part is 228.",
+   "checks": [
+    [
+     "228"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The office opening hours.",
+   "checks": [
+    [
+     "nine to four",
+     "9 to 4",
+     "office is open"
+    ]
+   ]
+  }
+ ],
+ "model": "Hi Zoe. Please phone Mr Patel at the school office. His number is 555-014-228.",
+ "useful": [
+  "Please phone …",
+  "His number is …",
+  "Her number is …"
+ ],
+ "tips": [
+  "Write a phone number in small groups, exactly as you hear it.",
+  "Check the name letter by letter before you give the note to Zoe."
+ ],
+ "explain": "The note keeps the two things Zoe must have exactly right: Mr Patel and 555-014-228. The office hours are not part of the message."
+}

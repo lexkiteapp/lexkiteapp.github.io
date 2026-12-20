@@ -1,0 +1,107 @@
+{
+ "id": "m62",
+ "level": "B1",
+ "lo": "M.B1.10",
+ "activity": "simplify",
+ "title": "The gym offer, in plain words",
+ "scenario": "You work at the front desk of a sports centre. A customer, Mr Lee, has received an email about a special offer but finds it confusing. Explain the main terms to him clearly.",
+ "source": {
+  "kind": "email",
+  "text": [
+   "Dear member, join our All-Inclusive Plan before Friday and pay no joining fee (usually 40 pounds). Your first month is free. After that, the plan costs 25 pounds a month, paid by direct debit.",
+   "The plan includes the gym, all fitness classes and the swimming pool. You can cancel at any time after the first three months by writing to us 30 days before you want to stop.",
+   "Please note: the sauna will be closed for repairs in June. Premium members can also book personal training at a discount."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "a customer who finds the offer email confusing",
+  "prompt": "Explain the offer to Mr Lee (55-90 words). Cover the price, the free month, what is included, and how he can cancel. Leave out things that are not part of the offer.",
+  "min_words": 55,
+  "max_words": 90
+ },
+ "points": [
+  {
+   "id": "price",
+   "idea": "No joining fee if he joins before Friday, first month free, then 25 pounds a month.",
+   "checks": [
+    [
+     "25 pounds",
+     "£25",
+     "twenty-five pounds"
+    ],
+    [
+     "first month is free",
+     "first month free",
+     "free first month",
+     "month one costs nothing",
+     "first month costs nothing",
+     "free month"
+    ]
+   ]
+  },
+  {
+   "id": "included",
+   "idea": "The gym, fitness classes and pool are included.",
+   "checks": [
+    [
+     "classes",
+     "fitness class",
+     "class"
+    ],
+    [
+     "pool",
+     "swimming"
+    ]
+   ]
+  },
+  {
+   "id": "cancel",
+   "idea": "He can cancel after three months, giving 30 days' notice in writing.",
+   "checks": [
+    [
+     "cancel"
+    ],
+    [
+     "three months",
+     "3 months"
+    ],
+    [
+     "30 days",
+     "thirty days"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The sauna repairs in June.",
+   "checks": [
+    [
+     "sauna"
+    ]
+   ]
+  },
+  {
+   "idea": "The premium personal training discount.",
+   "checks": [
+    [
+     "personal training",
+     "premium"
+    ]
+   ]
+  }
+ ],
+ "model": "Of course, Mr Lee. If you join before Friday, there is no joining fee, and month one costs nothing. After that, you pay 25 pounds a month, covering the gym, every fitness class and the pool. You need to stay for at least three months. After that, you can cancel at any time, but you must write to us at least 30 days before stopping. Would you like me to sign you up today?",
+ "useful": [
+  "If you join before …, …",
+  "Your first month is free.",
+  "That price includes …",
+  "You can cancel at any time, but …"
+ ],
+ "tips": [
+  "With offers, always cover four things: the price, what is included, how long it lasts, and how to cancel.",
+  "Say the conditions out loud ('after three months', '30 days before') so the customer is not surprised later."
+ ],
+ "explain": "The model turns the email into the four things a customer needs to decide: price and free month, what is included, the minimum stay, and the cancellation rule."
+}

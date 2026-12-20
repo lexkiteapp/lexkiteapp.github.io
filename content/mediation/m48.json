@@ -1,0 +1,89 @@
+{
+ "id": "m48",
+ "level": "A2",
+ "lo": "M.A2.04",
+ "activity": "summarise",
+ "title": "Our museum trip on Monday",
+ "scenario": "Your class is going on a trip next week. Your friend Leo was ill and did not read the teacher's email. He asks you to tell him the important things in a few simple sentences.",
+ "source": {
+  "kind": "email",
+  "text": [
+   "Dear class,",
+   "Next Monday we are going to the city museum. Please meet at the school gate at 8:45 in the morning. The bus leaves at 9 o'clock.",
+   "Bring your lunch and a bottle of water. We will eat in the museum garden.",
+   "The museum is one hundred years old this year, and it has a new room about trains.",
+   "See you on Monday! Mr Reed"
+  ]
+ },
+ "task": {
+  "mode": "write",
+  "audience": "your friend Leo, who was ill and missed the email",
+  "prompt": "Write a short summary for Leo (40-60 words). Tell him where you are going, where and when to meet, and what to bring.",
+  "min_words": 40,
+  "max_words": 60
+ },
+ "points": [
+  {
+   "id": "trip",
+   "idea": "The class is going to the city museum on Monday.",
+   "checks": [
+    [
+     "museum"
+    ],
+    [
+     "monday"
+    ]
+   ]
+  },
+  {
+   "id": "meet",
+   "idea": "Meet at the school gate at 8:45.",
+   "checks": [
+    [
+     "school gate",
+     "gate"
+    ],
+    [
+     "8:45",
+     "quarter to nine"
+    ]
+   ]
+  },
+  {
+   "id": "lunch",
+   "idea": "Bring lunch and water.",
+   "checks": [
+    [
+     "lunch"
+    ],
+    [
+     "water"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The museum is one hundred years old and has a train room.",
+   "checks": [
+    [
+     "hundred years",
+     "trains",
+     "train room"
+    ]
+   ]
+  }
+ ],
+ "model": "Hi Leo, here is the important news. On Monday our class is going to the city museum. Please be at the school gate at quarter to nine in the morning, because the bus leaves at nine. Bring your lunch and some water too. We can eat in the garden.",
+ "useful": [
+  "Here is the important news.",
+  "On … we are going to …",
+  "Please be at … at …",
+  "Bring your … and …"
+ ],
+ "tips": [
+  "A summary keeps the plan: where, when, where to meet and what to bring.",
+  "Interesting facts about the museum are nice, but Leo does not need them to get ready."
+ ],
+ "explain": "Leo gets the trip, the meeting place and time, and the lunch and water, in his friend's own words, without the museum's history."
+}

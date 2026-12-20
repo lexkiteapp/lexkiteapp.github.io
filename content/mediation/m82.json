@@ -1,0 +1,143 @@
+{
+ "id": "m82",
+ "level": "C1",
+ "lo": "M.C1.12",
+ "activity": "simplify",
+ "title": "Finding fish from a bottle of water",
+ "scenario": "You are an ecology postgraduate presenting at an interdisciplinary research evening. The audience is mostly historians and linguists. Your poster describes your method in technical language, and a historian asks you to explain, in plain terms, how you can tell which fish live in a river without catching any.",
+ "source": {
+  "kind": "notice",
+  "text": [
+   "Method summary: environmental DNA (eDNA) survey. At each site, three replicate 2-litre water samples are collected and passed through AquaFilter membranes in the field, then frozen. Field blanks of distilled water are processed identically at every site.",
+   "In the laboratory, DNA is extracted from the filters and a short barcode region is amplified by PCR and sequenced. Sequences are matched against a reference library of known species. A species is recorded as present only if it appears in at least two of the three replicates and in none of the blanks.",
+   "The method detects species that are rare, shy or nocturnal and would be missed by netting. However, it indicates presence, not abundance: a strong signal may mean many fish or one fish shedding a great deal of DNA. DNA can also drift downstream, so the exact location is uncertain. This work is supported under grant code EK-221."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "postgraduate historians and linguists with no ecology background",
+  "prompt": "Explain your method to them (160-210 words). Cover what you collect, how the laboratory identifies species, why the blanks and repeats matter, and what the method cannot tell you. Avoid unexplained jargon.",
+  "min_words": 160,
+  "max_words": 210
+ },
+ "points": [
+  {
+   "id": "collect",
+   "idea": "Collect water samples and filter them to trap DNA shed by fish.",
+   "checks": [
+    [
+     "water"
+    ],
+    [
+     "filter"
+    ],
+    [
+     "dna"
+    ],
+    [
+     "shed",
+     "skin",
+     "scales",
+     "waste",
+     "cells"
+    ]
+   ]
+  },
+  {
+   "id": "identify",
+   "idea": "In the lab, a short DNA section is copied and matched against a reference library of known species.",
+   "checks": [
+    [
+     "laboratory",
+     "lab"
+    ],
+    [
+     "match",
+     "matched",
+     "compare",
+     "compared"
+    ],
+    [
+     "reference",
+     "library",
+     "known species"
+    ]
+   ]
+  },
+  {
+   "id": "controls",
+   "idea": "Blank samples and three repeats guard against contamination and false records.",
+   "checks": [
+    [
+     "blank"
+    ],
+    [
+     "repeat",
+     "replicate",
+     "three samples",
+     "three"
+    ],
+    [
+     "contamination",
+     "false",
+     "mistake",
+     "error"
+    ]
+   ]
+  },
+  {
+   "id": "limits",
+   "idea": "It shows presence, not numbers, and DNA drifting downstream makes exact location uncertain.",
+   "checks": [
+    [
+     "presence",
+     "present"
+    ],
+    [
+     "not how many",
+     "not numbers",
+     "abundance",
+     "how many"
+    ],
+    [
+     "downstream",
+     "drift",
+     "exact location",
+     "where exactly"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The brand of filter membrane.",
+   "checks": [
+    [
+     "aquafilter"
+    ]
+   ]
+  },
+  {
+   "idea": "The grant code supporting the work.",
+   "checks": [
+    [
+     "ek-221",
+     "grant code"
+    ]
+   ]
+  }
+ ],
+ "model": "The short answer is that fish leave traces of themselves everywhere. As they swim, they shed skin cells, scales and waste into the water, and all of that carries their DNA. So instead of catching fish, we collect bottles of river water and pass them through a fine filter, which traps those traces. Back in the laboratory, we extract the DNA from the filter and copy one short section of it many times, rather like photocopying a single identifying page. We then match that section against a reference library built from known species, which tells us which fish have been in the water. Two safeguards matter. We also process blank samples of pure water, so if a species turns up there, we know contamination has crept in. And we take three samples at every site, recording a species only when it shows up in two or more of them, which protects us against one-off errors. What the method cannot do is count: it shows presence, not how many fish there are, and because DNA drifts downstream, it cannot always say where exactly a fish was.",
+ "useful": [
+  "The short answer is that …",
+  "rather like photocopying a single identifying page",
+  "Two safeguards matter.",
+  "which protects us against one-off errors",
+  "What the method cannot do is …"
+ ],
+ "tips": [
+  "Explaining a method to another discipline means replacing each technical term with what it does, and using one familiar analogy.",
+  "State the limits as clearly as the powers; peers trust a method more when its blind spots are named."
+ ],
+ "explain": "The explanation follows the physical journey from river to result, translates the controls into their purpose, and is explicit that presence is not abundance."
+}

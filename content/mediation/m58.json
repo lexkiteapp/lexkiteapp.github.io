@@ -1,0 +1,91 @@
+{
+ "id": "m58",
+ "level": "A2",
+ "lo": "M.A2p.06",
+ "activity": "simplify",
+ "title": "Stay safe in the kitchen",
+ "scenario": "You work in a cafe kitchen. A new colleague, Dan, starts today, and the manager's safety email is in difficult English. Explain the safety rules to Dan in simple words.",
+ "source": {
+  "kind": "email",
+  "text": [
+   "Dear kitchen team,",
+   "Safety rules for everyone. Wash your hands with soap before you touch any food. If water falls on the floor, clean it immediately, because people can fall.",
+   "Use gloves when you carry hot pans. If you hurt yourself, inform the manager at once.",
+   "Our fire practice is on the first Monday of every month. Please wear a blue uniform in the kitchen."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "Dan, a new colleague in the cafe kitchen",
+  "prompt": "Explain the safety rules to Dan (45-70 words) in simple words. Give him the rules he must follow today.",
+  "min_words": 45,
+  "max_words": 70
+ },
+ "points": [
+  {
+   "id": "hands",
+   "idea": "Wash your hands before you touch food.",
+   "checks": [
+    [
+     "wash"
+    ],
+    [
+     "hands"
+    ]
+   ]
+  },
+  {
+   "id": "floor",
+   "idea": "Clean water on the floor at once, because people can fall.",
+   "checks": [
+    [
+     "clean",
+     "dry"
+    ],
+    [
+     "floor",
+     "water"
+    ]
+   ]
+  },
+  {
+   "id": "gloves-hurt",
+   "idea": "Use gloves for hot pans and tell the manager if you hurt yourself.",
+   "checks": [
+    [
+     "gloves"
+    ],
+    [
+     "hot"
+    ],
+    [
+     "manager",
+     "hurt"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The fire practice and the blue uniform.",
+   "checks": [
+    [
+     "fire",
+     "uniform"
+    ]
+   ]
+  }
+ ],
+ "model": "Dan, here are our safety rules. First, before touching any food, always wash both hands well with soap. Second, if the floor gets wet, clean the water up at once, because people can fall and hurt themselves. Third, wear gloves when you carry hot pans. And if you hurt yourself, tell the manager immediately.",
+ "useful": [
+  "Here are our safety rules.",
+  "Always … before you …",
+  "If …, clean it at once.",
+  "Tell the manager immediately."
+ ],
+ "tips": [
+  "Give the rules as short orders Dan can remember: wash, clean, wear gloves, tell.",
+  "Rules for today come first; monthly practice dates can wait."
+ ],
+ "explain": "Dan hears the rules he must follow today - wash hands, clean spills at once, gloves for hot pans, tell the manager - in simple order words."
+}
