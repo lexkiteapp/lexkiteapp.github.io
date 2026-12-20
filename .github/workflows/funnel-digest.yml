@@ -1,4 +1,4 @@
-# Tóm tắt phễu tăng trưởng 1 tin/ngày (08:05 giờ VN – ngoài giờ yên lặng) → comment issue "Phễu tăng trưởng – hằng ngày" (nhãn growth-funnel). scripts/growth/funnel-digest.mjs (test chạy trong npm test: scripts/test/funnel-digest.mjs)
+# Tóm tắt phễu tăng trưởng 1 tin/ngày (08:05 giờ VN – ngoài giờ yên lặng) → comment issue "Phễu tăng trưởng – hằng ngày" (nhãn growth-funnel). scripts/growth/funnel-digest.mjs (test chạy trong npm test: scripts/test/funnel-digest.mjs; báo cáo tuần: scripts/growth/funnel-report.mjs, cổng giữ số đo: scripts/test/funnel-measure.mjs)
 name: Funnel digest
 on:
   schedule:
@@ -19,6 +19,7 @@ jobs:
             scripts/growth
             scripts/ci
             scripts/lib
+            functions/api/_funnel.js
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Lấy số + đăng
@@ -30,3 +31,8 @@ jobs:
         run: |
           args=(); [ "$DRY" = true ] && args+=(--dry)
           node scripts/growth/funnel-digest.mjs "${args[@]}"
+      - name: Báo cáo tuần (đủ 7 ngày liên tiếp → 1 tin/tuần ISO)
+        if: ${{ !cancelled() && inputs.dry != true }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/growth/funnel-report.mjs
