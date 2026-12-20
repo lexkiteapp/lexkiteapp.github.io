@@ -8,6 +8,7 @@
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"시작을 누르고 크고 또렷하게 말하세요. 끝나면 다시 눌러 주세요.",
 "Bắt đầu bài đo":"점검 시작",
 "Bắt đầu ghi âm":"녹음 시작",
+"Chia sẻ chứng nhận":"인증서 공유",
 "Chỉ số qua từng lần đo":"시간에 따른 내 수치",
 "Cố gắng nói ít nhất 1 phút. Máy tự dừng ở 2 phút.":"최소 1분은 말해 보세요. 2분이 되면 자동으로 멈춰요.",
 "Dừng ghi âm":"녹음 중지",

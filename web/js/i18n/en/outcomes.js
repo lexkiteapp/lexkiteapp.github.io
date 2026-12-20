@@ -63,4 +63,5 @@
 "Ước tính tổng: {cefr}": "Overall estimate: {cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.": "Estimated with Lexkite's CEFR rubric – not a certificate.",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.": "Estimated with Lexkite's CEFR rubric – not a certificate. Only common errors are detected.",
+  'Chia sẻ chứng nhận': 'Share certificate',
 }); })(typeof self !== 'undefined' ? self : this);

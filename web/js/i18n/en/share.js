@@ -22,4 +22,8 @@
   'Link mời đã được chép – dán gửi bạn nhé': 'Invite link copied – paste it to a friend',
   '🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi': '🎁 A friend invited you! Get +{xp} XP and 1 streak freeze',
   '🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi': '🎉 {n} of your invited friends finished their first lesson – you get +{xp} XP and 1 streak freeze',
+  'Chứng nhận Can-do': 'Can-do Certificate',
+  'Ước tính CEFR {cefr}': 'Estimated CEFR {cefr}',
+  'Ước tính theo rubric CEFR của Lexkite, không phải chứng chỉ chính thức.': 'Estimated with Lexkite\'s CEFR rubric – not an official certificate.',
+  'Mình vừa đo tiếng Anh ở mức ước tính {cefr} cùng Lexkite 🎯 Thử miễn phí tại {url}': 'I just measured my English at an estimated {cefr} with Lexkite 🎯 Try it free at {url}',
 }); })(typeof self !== 'undefined' ? self : this);
