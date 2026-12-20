@@ -5,26 +5,13 @@
 //  3. sw MỚI (CACHE đổi tên): cập nhật → cache khung cũ bị xóa, cache mới có khung; lk-meta/lk-audio (dữ liệu người dùng) và localStorage còn nguyên.
 //  4. Sau cập nhật vẫn mở được app khi mất mạng.
 // Dùng: node scripts/test/pwa-offline.mjs [thư-mục-dist]   (mặc định dist/ nếu có, không thì web/; cần playwright + chromium – CI: .github/workflows/web-sweep.yml)
-import http from 'node:http';
-import fs from 'node:fs';
-import path from 'node:path';
+import { serveDist, defaultRoot } from './lib/static-dist.mjs';
 import { noProd } from './lib/no-prod.mjs'; // CI không chạm prod (scripts/test/no-prod-hosts.mjs); route chặn mọi host ngoài localhost đăng ký SAU nên vẫn thắng
 let pw; try { pw = await import('playwright'); } catch (e) { console.log('pwa-offline: playwright chưa cài – bỏ qua'); process.exit(0); }
-const ROOT = path.resolve(process.argv[2] || (fs.existsSync('dist/app/index.html') ? 'dist' : 'web'));
-if (!fs.existsSync(path.join(ROOT, 'sw.js')) || !fs.existsSync(path.join(ROOT, 'app/index.html'))) { console.log(`✗ pwa-offline: ${ROOT} thiếu sw.js hoặc app/index.html`); process.exit(1); }
-const MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', json: 'application/json', webmanifest: 'application/manifest+json', svg: 'image/svg+xml', png: 'image/png', webp: 'image/webp', mp3: 'audio/mpeg', woff2: 'font/woff2', ico: 'image/x-icon' };
-let swBump = '';            // khác rỗng → phục vụ sw.js với tên CACHE mới (mô phỏng bản phát hành mới)
-const server = http.createServer((req, res) => {
-  let p = decodeURIComponent(new URL(req.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html';
-  const f = path.join(ROOT, p); if (!f.startsWith(ROOT) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); return res.end('nf'); }
-  let body = fs.readFileSync(f);
-  if (p === '/sw.js' && swBump) body = Buffer.from(String(body).replace(/lexkite-\d+(?:-[0-9a-f]+)?(?=['\"])/, m => m + swBump));
-  res.writeHead(200, { 'content-type': MIME[p.split('.').pop()] || 'application/octet-stream', 'cache-control': 'no-store' }); res.end(body);
-});
-await new Promise(r => server.listen(0, '127.0.0.1', r));
-const ORIGIN = 'http://localhost:' + server.address().port;
+const srv = await serveDist(process.argv[2] || defaultRoot()).catch(e => { console.log('✗ pwa-offline: ' + e.message); process.exit(1); });
+const ORIGIN = srv.origin;
 const browser = await pw.chromium.launch().catch(e => { console.log('✗ pwa-offline: không mở được Chromium (' + String(e).split('\n')[0] + ')'); return null; });
-if (!browser) { server.close(); process.exit(1); }
+if (!browser) { srv.close(); process.exit(1); }
 const fails = []; let n = 0; const ok = (c, m) => { n++; console.log((c ? '✓ ' : '✗ ') + m); if (!c) fails.push(m); };
 const NETERR = /Failed to fetch|NetworkError|Load failed|net::ERR|fetch|ERR_INTERNET_DISCONNECTED/i; // app đã bắt lỗi mạng; chỉ lỗi logic mới tính
 const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale: 'en-US' }); await noProd(ctx);
@@ -60,7 +47,7 @@ try {
   ok(await page.evaluate(() => localStorage.getItem('lk-pwa-probe')) === 'day1', 'mất mạng: dữ liệu localStorage còn nguyên');
   await ctx.setOffline(false); phase = 'update';
   // 3. sw mới
-  swBump = '-pwa-test-v2';
+  srv.bump('-pwa-test-v2');
   await page.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration('/app/'); await r.update(); });
   const swSrc = await (await fetch(`${ORIGIN}/sw.js`)).text(); ok(swSrc.includes('-pwa-test-v2'), 'máy chủ thử phục vụ sw.js với tên cache mới (nếu đỏ: dòng CACHE trong sw.js dist đổi dạng – ' + (swSrc.match(/.{0,30}lexkite-\d.{0,30}/) || ['không thấy hằng lexkite-<số>'])[0] + ')');
   for (let i = 0; i < 30 && !(await keys()).some(k => /-pwa-test-v2$/.test(k)); i++) await page.waitForTimeout(500);
@@ -91,6 +78,6 @@ try {
   ok(await view() > 20, 'sau cập nhật + mất mạng: /app/ vẫn mở được');
   ok(errs.length === 0, 'không lỗi JS ở mọi bước' + (errs.length ? ' – ' + [...new Set(errs)].slice(0, 4).join(' | ') : ''));
 } catch (e) { ok(false, 'pwa-offline: ngoại lệ ' + String(e && e.stack || e).split('\n').slice(0, 3).join(' ')); }
-await browser.close(); server.close();
+await browser.close(); srv.close();
 console.log(fails.length ? `✗ pwa-offline: ${fails.length}/${n} lỗi` : `✓ pwa-offline: ${n} kiểm tra – app mở được khi mất mạng, sw mới thay cache khung không mất dữ liệu`);
 process.exit(fails.length ? 1 : 0);

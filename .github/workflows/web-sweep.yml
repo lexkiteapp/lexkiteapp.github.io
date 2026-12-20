@@ -6,10 +6,10 @@
 name: Web sweep
 on:
   pull_request:
-    paths: ['web/**', '!web/**/*.md', '!web/**/*.txt', '!web/app/**', 'scripts/build-*.mjs', 'scripts/build-web.sh', 'scripts/lib/**', 'scripts/dict/**', 'workers/dict/**', 'content/legal/**', 'content/authority/**', 'scripts/test/web-sweep.*', 'scripts/test/pwa-offline.mjs', 'scripts/test/lib/static-dist.mjs', 'scripts/test/seo-pages.known.txt', 'scripts/test/seo-pages.mjs', 'scripts/test/links-js.mjs', 'scripts/test/seo-sitemap.mjs', 'content/seo-en/**', 'content/blog/**', '.github/workflows/web-sweep.yml']
+    paths: ['web/**', '!web/**/*.md', '!web/**/*.txt', '!web/app/**', 'scripts/build-*.mjs', 'scripts/build-web.sh', 'scripts/lib/**', 'scripts/dict/**', 'workers/dict/**', 'content/legal/**', 'content/authority/**', 'scripts/test/web-sweep.*', 'scripts/test/pwa-offline.mjs', 'scripts/test/rtl-layout.mjs', 'scripts/test/lib/static-dist.mjs', 'scripts/test/seo-pages.known.txt', 'scripts/test/seo-pages.mjs', 'scripts/test/links-js.mjs', 'scripts/test/seo-sitemap.mjs', 'content/seo-en/**', 'content/blog/**', '.github/workflows/web-sweep.yml']
   push:
     branches: [main]
-    paths: ['web/**', '!web/**/*.md', '!web/**/*.txt', '!web/app/**', 'scripts/build-*.mjs', 'scripts/build-web.sh', 'scripts/lib/**', 'scripts/dict/**', 'workers/dict/**', 'content/legal/**', 'content/authority/**', 'scripts/test/web-sweep.*', 'scripts/test/pwa-offline.mjs', 'scripts/test/lib/static-dist.mjs', 'scripts/test/seo-pages.known.txt', 'scripts/test/seo-pages.mjs', 'scripts/test/links-js.mjs', 'scripts/test/seo-sitemap.mjs', 'content/seo-en/**', 'content/blog/**', '.github/workflows/web-sweep.yml']
+    paths: ['web/**', '!web/**/*.md', '!web/**/*.txt', '!web/app/**', 'scripts/build-*.mjs', 'scripts/build-web.sh', 'scripts/lib/**', 'scripts/dict/**', 'workers/dict/**', 'content/legal/**', 'content/authority/**', 'scripts/test/web-sweep.*', 'scripts/test/pwa-offline.mjs', 'scripts/test/rtl-layout.mjs', 'scripts/test/lib/static-dist.mjs', 'scripts/test/seo-pages.known.txt', 'scripts/test/seo-pages.mjs', 'scripts/test/links-js.mjs', 'scripts/test/seo-sitemap.mjs', 'content/seo-en/**', 'content/blog/**', '.github/workflows/web-sweep.yml']
   workflow_dispatch:
     inputs:
       write_known: { description: '1 = ghi ngưỡng mới vào artifact (không commit)', required: false, default: '0' }
@@ -105,6 +105,9 @@ jobs:
       - name: PWA ngoại tuyến + cập nhật sw (#24)
         if: ${{ !cancelled() }}
         run: node scripts/test/pwa-offline.mjs dist
+      - name: RTL ar – bố cục (#24)
+        if: ${{ !cancelled() }}
+        run: node scripts/test/rtl-layout.mjs dist
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: web-sweep, path: web-sweep-out, retention-days: 7 }
