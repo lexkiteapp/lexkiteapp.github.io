@@ -1166,6 +1166,7 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
   'Đã nhập {n} thẻ': 'Imported {n} cards',
   'File không hợp lệ': 'Invalid file',
   "Bạn lỡ quên 1 ngày?": "Missed a day?",
+  "Bạn lỡ quên 2 ngày?": "Missed two days?",
   "Xem 1 video ngắn để khôi phục chuỗi 🔥 {n} ngày!": "Watch a short video to restore your 🔥 {n}-day streak!",
   "Dùng khiên miễn phí (1 lần mỗi tháng) để khôi phục chuỗi 🔥 {n} ngày!": "Use your free shield (once a month) to restore your 🔥 {n}-day streak!",
   "Xem video để cứu chuỗi": "Watch video to save streak",

@@ -102,6 +102,7 @@
 "Bạn có thể nói:":"Você pode dizer:",
 "Bạn lần trước: {n}":"Você da última vez: {n}",
 "Bạn lỡ quên 1 ngày?":"Perdeu um dia?",
+"Bạn lỡ quên 2 ngày?":"Missed two days?",
 "Bạn muốn học với cường độ nào?":"Com que intensidade você deseja estudar?",
 "Bạn nói":"Você disse",
 "Bạn vừa tra vài từ. Với add-on Lexkite, bạn tra được ngay trên mọi trang web mình đọc – miễn phí.":"Você já consultou algumas palavras. Com a extensão gratuita do Lexkite, você consulta palavras direto em qualquer site que estiver lendo.",

@@ -102,6 +102,7 @@
 "Bạn có thể nói:":"يمكنك أن تقول:",
 "Bạn lần trước: {n}":"أنت في المرة السابقة: {n}",
 "Bạn lỡ quên 1 ngày?":"فاتك يوم؟",
+"Bạn lỡ quên 2 ngày?":"Missed two days?",
 "Bạn muốn học với cường độ nào?":"ما مدى كثافة رغبتك في الدراسة؟",
 "Bạn nói":"أنت قلت",
 "Bạn vừa tra vài từ. Với add-on Lexkite, bạn tra được ngay trên mọi trang web mình đọc – miễn phí.":"لقد بحثت عن عدة كلمات. مع إضافة Lexkite المجانية يمكنك البحث عن الكلمات مباشرةً في أي موقع تقرؤه.",

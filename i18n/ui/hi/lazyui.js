@@ -102,6 +102,7 @@
 "Bạn có thể nói:":"आप कह सकते हैं:",
 "Bạn lần trước: {n}":"पिछली बार का आप: {n}",
 "Bạn lỡ quên 1 ngày?":"एक दिन छूट गया?",
+"Bạn lỡ quên 2 ngày?":"Missed two days?",
 "Bạn muốn học với cường độ nào?":"आप कितनी तीव्रता से अध्ययन करना चाहते हैं?",
 "Bạn nói":"आपने कहा",
 "Bạn vừa tra vài từ. Với add-on Lexkite, bạn tra được ngay trên mọi trang web mình đọc – miễn phí.":"आपने कुछ शब्द देखे हैं। मुफ़्त Lexkite एक्सटेंशन से आप जो भी वेबसाइट पढ़ें, वहीं शब्दों का अर्थ देख सकते हैं।",

@@ -25,7 +25,7 @@
 "Dùng dịch vụ của trình duyệt (âm thanh được gửi đi để nhận dạng)":"ブラウザの音声サービスを使用します (音声は認識されるために送信されます)",
 "Dùng nhận dạng giọng nói của hệ thống (âm thanh được gửi đi để nhận dạng)":"システムの音声認識を使う（音声は認識のために送信されます）",
 "Dùng thêm từ nối như because, so, however, for example để câu trả lời liền mạch như bài thi band cao.":"回答がハイバンドの回答のように流れるように、「だから」「だから」「たとえば」などの接続語を使用します。",
-"Dừng nghe":"聞き取りを停止",
+"Dừng nghe":"停止",
 "Gõ câu trả lời":"回答を入力",
 "Gọi cho Ama & Carlos":"Ama と Carlos に電話",
 "Gọi cho {a} & {b}":"{a} と {b} に電話",

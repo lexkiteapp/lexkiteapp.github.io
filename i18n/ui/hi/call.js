@@ -25,7 +25,7 @@
 "Dùng dịch vụ của trình duyệt (âm thanh được gửi đi để nhận dạng)":"ब्राउज़र की वाक् सेवा का उपयोग करें (आपका ऑडियो पहचाने जाने के लिए भेज दिया जाता है)",
 "Dùng nhận dạng giọng nói của hệ thống (âm thanh được gửi đi để nhận dạng)":"सिस्टम की वॉइस पहचान इस्तेमाल करें (आपकी आवाज़ पहचान के लिए भेजी जाती है)",
 "Dùng thêm từ nối như because, so, however, for example để câu trả lời liền mạch như bài thi band cao.":"लिंकिंग शब्दों जैसे क्योंकि, इसलिए, तथापि और उदाहरण के लिए उपयोग करें ताकि आपके उत्तर हाई-बैंड उत्तर की तरह प्रवाहित हों।",
-"Dừng nghe":"सुनना बंद करें",
+"Dừng nghe":"रोकें",
 "Gõ câu trả lời":"अपना उत्तर लिखें",
 "Gọi cho Ama & Carlos":"Ama और Carlos को कॉल करें",
 "Gọi cho {a} & {b}":"{a} और {b} को कॉल करें",
