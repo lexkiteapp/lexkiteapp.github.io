@@ -1,5 +1,6 @@
 # Báo cáo tiến độ cụ thể + bài Can-do hằng tháng có chứng nhận (spec, 20/12/2026 – ROADMAP-17-12 #14)
 
+> TL;DR: Tiến độ tuần có đầu ra (từ đã nói, 30 ngày, Can-do tháng) + bài Can-do 10 câu mỗi tháng `#/cando` (6 đề/cấp, Can-do đạt 15 ngôn ngữ) + chứng nhận PNG dùng thẻ có sẵn khi ≥ 8/10; 3 PR, mỗi PR một kill switch.
 > Đọc khi: sửa `#/stats` (khối "Tuần này"), làm `#/cando`, thẻ chia sẻ loại `cando`. Không lặp: bài đo nói/viết 4 tuần → `outcomes-3-6m.md`; khung Can-do → `content/framework/lkf.json`; thẻ chia sẻ → `web/js/share-card.js`.
 
 ## 0. Đo (main 73175e51)
