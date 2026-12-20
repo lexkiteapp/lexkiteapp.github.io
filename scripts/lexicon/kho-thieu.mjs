@@ -21,12 +21,12 @@ const LISTS = { NGSL: s => /^ngsl/.test(s), AWL: s => /^(awl|nawl)/.test(s), BSL
 const fileSets = new Map(); for (const e of all) { const k = key(e.row), f = String(e.file || '').split('/').pop(); (fileSets.get(k) || fileSets.set(k, new Set()).get(k)).add(f); }
 const by = {}, bump = (g, f) => { const o = by[g] || (by[g] = { n: 0, weakEx: 0, noCol: 0, noSyn: 0, noImg: 0 }); o.n++; for (const [a, b] of Object.entries(f)) if (b) o[a]++; };
 const out = { target: WORD_TARGET, senseKeys: rows.size, gapToTarget: Math.max(0, WORD_TARGET - rows.size), museViDuStaged: MUSE.size };
-let weakAll = 0, weakNotMuse = 0; const prio = [];
+let weakNotMuse = 0; const prio = [];
 for (const [k, r] of rows) {
   const f = { weakEx: weakEx(r), noCol: !String(r[6] || '').trim(), noSyn: !String(r[7] || '').trim() && !SYNL[k], noImg: !img[k] };
   bump('all', f); bump('level:' + (r[8] || '?'), f);
   for (const [name, test] of Object.entries(LISTS)) if ([...(fileSets.get(k) || [])].some(test)) bump('list:' + name, f);
-  if (f.weakEx) { weakAll++; if (!MUSE.has(k)) { weakNotMuse++; } }
+  if (f.weakEx && !MUSE.has(k)) weakNotMuse++;
   const miss = f.noCol + f.noSyn + f.noImg + (f.weakEx && !MUSE.has(k));
   if (miss) prio.push({ k, miss, lv: r[8] });
 }
@@ -35,6 +35,6 @@ out.weakExNotInMusePack = weakNotMuse; out.by = Object.fromEntries(Object.entrie
 out.needAny = Object.fromEntries(LV.map(l => [l, prio.filter(p => p.lv === l).length]));
 const floorKeys = ['gapToTarget', 'weakExNotInMusePack'];
 if (process.argv.includes('--write')) { const old = fs.existsSync(REPORT) ? JSON.parse(rd(REPORT)) : null; const floor = old?.floor || Object.fromEntries(floorKeys.map(k => [k, out[k]])); for (const k of floorKeys) floor[k] = Math.min(floor[k], out[k]); fs.writeFileSync(REPORT, JSON.stringify({ _doc: 'Số đo THIẾU của kho từ#loại (scripts/lexicon/kho-thieu.mjs; docs/LEXICON.md). floor = sàn chỉ đi xuống.', ...out, floor }, null, 1) + '\n'); console.log('ghi', REPORT); }
-if (process.argv.includes('--check')) { const cur = JSON.parse(rd(REPORT)), errs = []; for (const k of floorKeys) if (out[k] > cur.floor[k]) errs.push(`${k}: ${out[k]} > sàn ${cur.floor[k]}`); const { floor, _doc, ...rep } = cur; if (JSON.stringify(rep) !== JSON.stringify(out)) errs.push('báo cáo cũ – chạy: node scripts/lexicon/kho-thieu.mjs --write');
+if (process.argv.includes('--check')) { const cur = JSON.parse(rd(REPORT)), errs = []; for (const k of floorKeys) if (out[k] > cur.floor[k]) errs.push(`${k}: ${out[k]} > sàn ${cur.floor[k]}`); const rep = { ...cur }; delete rep.floor; delete rep._doc; if (JSON.stringify(rep) !== JSON.stringify(out)) errs.push('báo cáo cũ – chạy: node scripts/lexicon/kho-thieu.mjs --write');
   if (errs.length) { console.error('✗ kho-thieu:\n' + errs.join('\n')); process.exit(1); } console.log(`✓ kho-thieu: ${out.senseKeys}/${out.target} từ#loại (thiếu ${out.gapToTarget}) · ví dụ yếu chưa có gói ${out.weakExNotInMusePack}`); }
 else console.log(JSON.stringify(out, null, 1));
