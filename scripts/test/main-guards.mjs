@@ -136,4 +136,19 @@ ok(queueAlert({ running: 17, queued: 37 }) && /KHÔNG phải thiếu runner/.tes
   ok(toCheck(w, [{ workflow_id: 2 }], [{ title: 'main đỏ: c' }], false).map(x => x.id).join() === '2,3', 'lượt thường: chỉ workflow có lượt đỏ + có issue mở');
   ok(toCheck(w, [], [], true).length === 3, 'quét đủ: mọi workflow');
   ok(fullSweepDue(Date.parse('2026-12-05T06:05:00Z')) && !fullSweepDue(Date.parse('2026-12-05T07:05:00Z')) && !fullSweepDue(Date.parse('2026-12-05T06:30:00Z')), 'quét đủ 4 lần/ngày'); }
+// 19/12 (#5a): mở rộng tệp bot + đường đo thông lượng
+{
+  const fs = await import('node:fs'), { flowStats, isMainMerge, isBotCommit } = await import('../ci/flow-report.mjs');
+  ok(['content/protection/ots/a.ots', 'content/protection/tsa/x', 'content/protection/ots-orphan/y', 'content/protection/registry.jsonl', 'web/free-tier-state.json', 'infra/city-keys.txt', 'content/seo/lastmod.json'].every(isBotFile), 'sổ bot mới được nhận ra');
+  ok(!['content/protection/watermark.mjs', 'content/protection/canaries.json', 'web/js/app.js', 'web/free-tier-state.json.bak', 'scripts/test/cpack-floor.json'].some(isBotFile), 'không nuốt tệp thật (watermark, canaries, cpack-floor, mã web)');
+  // chứng minh "không check rẻ nào đọc": mã 5 check + content-qa không nhắc tên các tệp bot mới (thêm tên vào đó → test này đỏ, buộc bỏ khỏi BOT_FILES)
+  const src = ['scripts/test/size-budget.mjs', 'scripts/test/docs-budget.mjs', 'scripts/test/fmt-stable.mjs', 'scripts/test/no-conflict-markers.mjs', 'scripts/fmt-stable.mjs', ...fs.readdirSync('scripts/content-qa').filter(f => f.endsWith('.mjs')).map(f => 'scripts/content-qa/' + f)].map(f => fs.readFileSync(f, 'utf8')).join('\n');
+  for (const name of ['free-tier-state', 'city-keys', 'seo/lastmod', 'protection/ots', 'protection/tsa', 'protection/registry']) ok(!src.includes(name), `check rẻ không đọc ${name} (nếu đọc → bỏ khỏi BOT_FILES)`);
+  ok(isMainMerge("Merge branch 'main' into feat/x") && isMainMerge("Merge remote-tracking branch 'origin/main' into x") && !isMainMerge('Merge pull request #1 from a/b') && !isMainMerge("Merge branch 'feat' into main"), 'nhận ra commit gộp main');
+  ok(isBotCommit({ author: 'lexkite-bot', message: 'x' }) && isBotCommit({ author: 'a', message: 'y [CF-Pages-Skip]' }) && !isBotCommit({ author: 'lexkiteapp', message: 'Sửa lỗi (#1)' }), 'nhận ra commit bot');
+  const H = h => new Date(Date.UTC(2026, 11, 1) + h * 36e5).toISOString(), pr = (h, merge) => ({ created_at: H(0), merged_at: H(h), commits: merge === undefined ? null : [{ message: 'a' }, ...(merge ? [{ message: "Merge branch 'main' into x" }] : [])] });
+  const st = flowStats([pr(1, false), pr(2, true), pr(3, false), pr(30, true), pr(4, undefined)], [{ author: 'lexkite-bot', message: 'm' }, { author: 'u', message: 'n' }]);
+  ok(st.n === 5 && st.p50h === 3 && st.p90h === 30 && st.remerged === 2 && st.sampled === 4 && st.remergedPct === 50 && st.botPct === 50, 'flowStats: p50/p90, % gộp main lại (bỏ PR không rõ commit), % commit bot ' + JSON.stringify(st));
+  ok(flowStats([]).p90h === 0 && flowStats([]).remergedPct === null, 'mẫu rỗng không nổ');
+}
 console.log(`✓ main-guards: ${n} kiểm tra đạt (tự revert check rẻ, kiểm lại trên main mới, không đốt runner khi main đỏ, chống dispatch trùng)`);

@@ -23,7 +23,7 @@
   "mcq:conditionals-0-1#0": 1,
   "mcq:conditionals-2-3#0": 2,
   "mcq:conjunctions#0": 2,
-  "mcq:countable-uncountable#0": 1,
+  "mcq:countable-uncountable#0": 2,
   "mcq:dependent-prepositions#0": 1,
   "mcq:idioms-style#0": 2,
   "mcq:imperatives-suggestions#0": 2,
@@ -143,7 +143,7 @@
   "mcq:abstract-articles-c1#0": 2,
   "mcq:paraphrase-ielts#1": 2,
   "mcq:past-perfect#1": 2,
-  "mcq:modal-aspect-c2#1": 1,
+  "mcq:modal-aspect-c2#1": 2,
   "mcq:modals-ability-permission#1": 2,
   "mcq:nominal-style-c2#1": 3,
   "mcq:imperatives-suggestions#1": 2,
@@ -189,15 +189,15 @@
   "mcq:the-places-reflexive-b1#2": 2,
   "mcq:past-perfect-continuous-b1#0": 1,
   "mcq:question-tags-a2#0": 1,
-  "mcq:adjective-order-adverbs-b1#0": 1,
-  "mcq:adjectives-very-a1#0": 1,
+  "mcq:adjective-order-adverbs-b1#0": 2,
+  "mcq:adjectives-very-a1#0": 2,
   "mcq:past-perfect-continuous-b1#1": 1,
   "mcq:quantity-adjective-comparison-c1#0": 1,
   "mcq:register-phrasal-idiom-c1#0": 1,
-  "mcq:comparing-a2#0": 1,
-  "mcq:word-formation-creative-c2#0": 1,
-  "mcq:noun-phrases-articles-b2#0": 1,
-  "mcq:numbers-dates-times-a1#1": 1,
+  "mcq:comparing-a2#0": 2,
+  "mcq:word-formation-creative-c2#0": 2,
+  "mcq:noun-phrases-articles-b2#0": 2,
+  "mcq:numbers-dates-times-a1#1": 2,
   "mcq:ellipsis-punctuation-parallel-c1#0": 1,
   "mcq:verb-ing-to-meaning-b2#0": 1,
   "mcq:compound-possessive-a2#0": 1,
@@ -208,15 +208,25 @@
   "mcq:past-continuous-stative-a2#0": 1,
   "mcq:used-to-ever-a2#0": 1,
   "mcq:reference-substitution#1": 1,
-  "mcq:wh-questions-a1#1": 1,
+  "mcq:wh-questions-a1#1": 2,
   "mcq:precision-genre-c2#0": 1,
   "mcq:able-allowed-b1#0": 1,
   "mcq:precision-genre-c2#2": 1,
-  "mcq:comparing-a2#1": 1,
-  "mcq:adjective-order-adverbs-b1#1": 1,
+  "mcq:comparing-a2#1": 2,
+  "mcq:adjective-order-adverbs-b1#1": 2,
   "mcq:want-to-purpose-a2#2": 1,
   "mcq:cleft-sentences-b2#1": 1,
-  "mcq:literary-relative-comparison-c2#2": 1
+  "mcq:literary-relative-comparison-c2#2": 2,
+  "mcq:formal-linkers-c1#2": 1,
+  "mcq:quantity-advanced#2": 1,
+  "mcq:present-simple#3": 1,
+  "mcq:modal-nuance-c1#1": 1,
+  "mcq:articles-generic-names-c2#2": 1,
+  "mcq:questions#1": 1,
+  "mcq:verb-complementation-c1#0": 1,
+  "mcq:phrasal-verbs-grammar#0": 1,
+  "mcq:ellipsis-punctuation-parallel-c1#1": 1,
+  "mcq:rhetoric-style-ambiguity-c2#1": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -338,6 +348,12 @@
   },
   {
    "at": "2026-12-18",
+   "accepted": {
+    "grammar/mcq": 0
+   }
+  },
+  {
+   "at": "2026-12-19",
    "accepted": {
     "grammar/mcq": 0
    }

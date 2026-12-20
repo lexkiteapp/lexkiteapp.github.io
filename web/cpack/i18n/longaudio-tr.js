@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/tr/longaudio.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.tr=Object.assign(D.tr||{},{_rzeb:"Gerçek seslerle sınav dinleme",_o81d:"Henüz ders yok – yakında geliyor.",_obvd:"Durdur",_yqes:"Gerçek sesler şimdilik kapalı – uygulama bilgisayar sesini kullanıyor.",_6j0m:"Gerçek seslerle günlük diyaloglar",_2lkl:"Bu dersi dinle",_d64c:"Metni göster",_fqca:"Metni gizle"});})(typeof self!=='undefined'?self:this);
