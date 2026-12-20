@@ -14,10 +14,10 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 - `.github/workflows/` (297 file): CI/CD + việc nền theo lịch (xem mục Workflows)
 - `infra/` (23 file): Sổ hạ tầng JSON: resources, jobs (nguồn của docs/JOBS.md), media-repos, schema.lock
 - `brand/` (1209 file): tokens.json (màu), logo, stitch/ (ref + DTCG), library/ (kho cảnh/clip video)
-- `content/` (11348 file): Nội dung nguồn: blog, authority, dict, confidence, explain, brand (dữ liệu lớn – bỏ khỏi map)
+- `content/` (11357 file): Nội dung nguồn: blog, authority, dict, confidence, explain, brand (dữ liệu lớn – bỏ khỏi map)
 - `mobile/` (219 file): Capacitor iOS/Android (ios/ android/ bỏ khỏi map)
 - `store/` (48 file): Hồ sơ listing Chrome/Edge/Apple/Play
-- `docs/` (365 file): Luật + tài liệu chủ đề (README.md → INDEX.md); cũ: docs/archive
+- `docs/` (366 file): Luật + tài liệu chủ đề (README.md → INDEX.md); cũ: docs/archive
 - API `/api/*` (50): account,admin,admin-accounts,admin-clips,admin-prefs,admin-shared,admin-shorts,ads-report,ads-reward,ai,aiearn,backlinks,capacity,challenge…
 - Thư mục con (số file; js/=web/js, s/=scripts): js/i18n:918 s/test:907 s/video:140 s/stitch:103 s/lib:87 s/ci:78 js/col:64 js/vimg:64 s/cine:54 js/st:52 s/lexicon:45 s/vocab-img:45 s/target:42 s/native:36 js/notes:27 js/meo:25 s/content-qa:22 s/ops:21 s/pron:21 js/call:17 s/lesson:16 s/social:15 js/get-app:15 js/irv:15 s/muse:14 s/teach:14 s/word-audio:14 s/audio-v3:13 s/sentence-audio:13 s/lipsync:12
 
