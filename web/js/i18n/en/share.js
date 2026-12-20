@@ -22,4 +22,8 @@
   'Link mời đã được chép – dán gửi bạn nhé': 'Invite link copied – paste it to a friend',
   '🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi': '🎁 A friend invited you! Get +{xp} XP and 1 streak freeze',
   '🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi': '🎉 {n} of your invited friends finished their first lesson – you get +{xp} XP and 1 streak freeze',
+"Chứng nhận Can-do {lv}":"Can-do certificate {lv}",
+"Can-do đạt":"Can-dos achieved",
+"Chia sẻ chứng nhận Can-do":"Share Can-do certificate",
+"Mình vừa đạt {score}/10 bài Can-do {lv} trên Lexkite 🏅 Học miễn phí tại {url}":"I just scored {score}/10 on the Lexkite Can-do check {lv} 🏅 Learn for free at {url}"
 }); })(typeof self !== 'undefined' ? self : this);

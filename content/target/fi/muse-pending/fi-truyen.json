@@ -1,0 +1,1160 @@
+{
+ "v": 1,
+ "tl": "fi",
+ "status": "cho-dich",
+ "note": "8 truyện B1/B2 Muse (17/12), đạt máy kiểm gói; chờ dịch tr 13 ngôn ngữ (titleTr, tr từng dòng, qTr) rồi chuyển vào stories.json (stories-check --tl fi). Không phải stories.json nên app/test chưa nạp.",
+ "items": [
+  {
+   "id": "fi-cancelled-flight",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "✈️",
+   "title": "Peruttu lento",
+   "titleEn": "The cancelled flight",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "Anteeksi, sain juuri viestin, että lentoni on peruttu, enkä tiedä, miten pääsen kotiin tänään.",
+     "en": "Excuse me, I just got a message that my flight has been cancelled, and I do not know how I will get home today."
+    },
+    {
+     "who": "carlos",
+     "t": "Olen todella pahoillani tilanteesta. Katsotaan yhdessä rauhassa, millaisia vaihtoehtoja voimme tarjota teille.",
+     "en": "I am really sorry about the situation. Let us look together calmly at what options we can offer you."
+    },
+    {
+     "who": "ama",
+     "t": "Minun pitäisi olla huomenna aamulla töissä, joten toivon, ettei matka veny kovin myöhäiseksi.",
+     "en": "I should be at work tomorrow morning, so I hope the journey does not stretch too late."
+    },
+    {
+     "who": "carlos",
+     "t": "Seuraava suora lento lähtee vasta huomenna, mutta voin varata teille paikan iltalennolle toisen kaupungin kautta.",
+     "en": "The next direct flight leaves only tomorrow, but I can book you a seat for an evening flight via another city."
+    },
+    {
+     "who": "ama",
+     "t": "Kuinka pitkä vaihto siinä olisi? En haluaisi juosta kentällä raskaiden matkalaukkujen kanssa.",
+     "en": "How long would the transfer be? I would not like to run around the airport with heavy suitcases."
+    },
+    {
+     "who": "carlos",
+     "t": "Vaihtoaika on puolitoista tuntia, joten ehditte hyvin, vaikka ensimmäinen lento olisi hieman myöhässä.",
+     "en": "The transfer time is one and a half hours, so you will have plenty of time even if the first flight is a little late."
+    },
+    {
+     "who": "ama",
+     "t": "Se kuulostaa hyväksyttävältä. Entä matkalaukkuni, siirtyykö se automaattisesti uudelle lennolle ilman minua?",
+     "en": "That sounds acceptable. What about my suitcase, will it be transferred automatically to the new flight without me?"
+    },
+    {
+     "who": "carlos",
+     "t": "Kyllä, laukku siirretään suoraan, eikä teidän tarvitse hakea sitä välissä ollenkaan.",
+     "en": "Yes, the suitcase will be transferred directly, and you do not need to collect it in between at all."
+    },
+    {
+     "who": "ama",
+     "t": "Hyvä kuulla. Saanko myös ruokakuponin, koska joudun odottamaan kentällä useita tunteja?",
+     "en": "Good to hear. Will I also get a meal voucher, because I have to wait at the airport for several hours?"
+    },
+    {
+     "who": "carlos",
+     "t": "Totta kai, annamme teille kupongin ja uuden maihinnousukortin heti, kun varaus on vahvistettu.",
+     "en": "Of course, we will give you a voucher and a new boarding pass as soon as the booking is confirmed."
+    },
+    {
+     "who": "ama",
+     "t": "Entä korvaus perutusta lennosta? Luin, että matkustajalla voi olla oikeus korvaukseen tällaisissa tilanteissa.",
+     "en": "What about compensation for the cancelled flight? I read that a passenger may have a right to compensation in such situations."
+    },
+    {
+     "who": "carlos",
+     "t": "Voitte hakea korvausta verkkosivuillamme, ja liittäkää hakemukseen alkuperäinen varausnumero sekä lippu.",
+     "en": "You can apply for compensation through our website, and attach the original booking number and ticket to the application."
+    },
+    {
+     "who": "ama",
+     "t": "Kiitos tiedosta. Soitan vielä perheelleni, jotta he tietävät, että saapumiseni viivästyy illalla.",
+     "en": "Thank you for the information. I will still call my family so they know that my arrival will be delayed in the evening."
+    },
+    {
+     "who": "carlos",
+     "t": "Se on hyvä ajatus. Uusi lentonne saapuu perille kello yksitoista illalla.",
+     "en": "That is a good idea. Your new flight arrives at eleven o'clock in the evening."
+    },
+    {
+     "who": "ama",
+     "t": "Vaikka tilanne on harmillinen, arvostan sitä, että asiat järjestyivät näin nopeasti ja ystävällisesti.",
+     "en": "Even though the situation is annoying, I appreciate that things were arranged so quickly and kindly."
+    },
+    {
+     "who": "carlos",
+     "t": "Kiitos ymmärryksestänne. Toivon teille rauhallista loppumatkaa ja turvallista kotiinpaluuta tänä iltana.",
+     "en": "Thank you for your understanding. I wish you a peaceful rest of the journey and a safe return home this evening."
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 4,
+     "q": "Milloin seuraava suora lento lähtee?",
+     "qEn": "When does the next direct flight leave?",
+     "options": [
+      "Tänä iltana",
+      "Huomenna",
+      "Ensi viikolla"
+     ],
+     "answer": 1,
+     "why": "Carlos: “Seuraava suora lento lähtee vasta huomenna” → the next direct flight leaves only tomorrow"
+    },
+    {
+     "type": "q",
+     "at": 6,
+     "q": "Kuinka pitkä vaihtoaika on?",
+     "qEn": "How long is the transfer time?",
+     "options": [
+      "Puoli tuntia",
+      "Puolitoista tuntia",
+      "Kolme tuntia"
+     ],
+     "answer": 1,
+     "why": "Carlos: “Vaihtoaika on puolitoista tuntia” → the transfer time is one and a half hours"
+    },
+    {
+     "type": "q",
+     "at": 8,
+     "q": "Mitä matkalaukulle tapahtuu?",
+     "qEn": "What happens to the suitcase?",
+     "options": [
+      "Ama hakee sen välissä",
+      "Se siirretään suoraan",
+      "Se jää kentälle"
+     ],
+     "answer": 1,
+     "why": "Carlos: “laukku siirretään suoraan” → the suitcase will be transferred directly"
+    },
+    {
+     "type": "q",
+     "at": 12,
+     "q": "Mistä korvausta haetaan?",
+     "qEn": "Where is compensation applied for?",
+     "options": [
+      "Verkkosivuilta",
+      "Puhelimitse",
+      "Kentän kaupasta"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Voitte hakea korvausta verkkosivuillamme” → you can apply for compensation on our website"
+    }
+   ]
+  },
+  {
+   "id": "fi-housework",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "🧹",
+   "title": "Kotityöt jakoon",
+   "titleEn": "Sharing the housework",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "Carlos, meidän täytyy puhua kotitöistä, koska keittiö on taas täynnä likaisia astioita ja ruokaa pöydällä.",
+     "en": "Carlos, we need to talk about the housework, because the kitchen is again full of dirty dishes and food left across the table."
+    },
+    {
+     "who": "carlos",
+     "t": "Tiedän, mutta tällä viikolla olen tehnyt pitkiä päiviä töissä, eikä minulla ole ollut voimia siivota iltaisin.",
+     "en": "I know, but this week I have worked long days, and I have not had the energy to clean in the evenings."
+    },
+    {
+     "who": "ama",
+     "t": "Ymmärrän kiireesi, mutta minäkin käyn töissä, ja silti pesen pyykit ja siivoan kylpyhuoneen melkein joka viikko.",
+     "en": "I understand that you are busy, but I also work, and yet I do the laundry and clean the bathroom almost every week."
+    },
+    {
+     "who": "carlos",
+     "t": "Se on totta, ja olen pahoillani siitä. Ongelmana on lähinnä se, ettei meillä ole selkeää suunnitelmaa.",
+     "en": "That is true, and I am sorry about it. The problem is mainly that we do not have a clear plan."
+    },
+    {
+     "who": "ama",
+     "t": "Juuri siksi ehdotan, että jaamme työt kirjallisesti, jotta kummankin ei tarvitse muistuttaa toista jatkuvasti.",
+     "en": "That is exactly why I suggest that we divide the tasks in writing, so neither of us has to remind the other constantly."
+    },
+    {
+     "who": "carlos",
+     "t": "Hyvä ajatus. Voisin ottaa vastuulleni roskat ja imuroinnin, koska ne hoituvat minulta nopeasti aamuisin.",
+     "en": "Good idea. I could take responsibility for the rubbish and the vacuuming, because I can do them quickly in the mornings."
+    },
+    {
+     "who": "ama",
+     "t": "Minulle sopii kylpyhuone ja pyykit, mutta keittiön haluaisin jakaa vuoroviikoin, koska se likaantuu eniten.",
+     "en": "The bathroom and laundry suit me, but I would like to share the kitchen in alternate weeks, because it gets dirtiest."
+    },
+    {
+     "who": "carlos",
+     "t": "Entä ruokaostokset? Jos käyn kaupassa perjantaisin, voisitko sinä huolehtia siitä, että jääkaappi tyhjennetään ennen viikonloppua?",
+     "en": "What about food shopping? If I go to the shop each Friday, could you make sure the fridge is emptied before the weekend?"
+    },
+    {
+     "who": "ama",
+     "t": "Sopii, kunhan kirjoitamme yhteisen ostoslistan, muuten ostamme helposti samoja asioita kahteen kertaan.",
+     "en": "That works, as long as we write a shared shopping list, otherwise we easily buy the same things twice."
+    },
+    {
+     "who": "carlos",
+     "t": "Lisäksi sovitaan, että astiat pestään samana iltana, vaikka väsyttäisi, koska aamulla sotku ärsyttää vielä enemmän.",
+     "en": "Let us also agree that the dishes are washed the same evening, even if we are tired, because in the morning the mess is even more annoying."
+    },
+    {
+     "who": "ama",
+     "t": "Olen samaa mieltä, mutta jos toinen on sairas tai matkoilla, toinen tekee työt ilman valittamista.",
+     "en": "I agree, but if one of us is ill or travelling, the other does the tasks without complaining."
+    },
+    {
+     "who": "carlos",
+     "t": "Reilua. Voisimme myös kokeilla uutta järjestelmää kuukauden ja arvioida sitten, toimiiko se käytännössä.",
+     "en": "Fair. We could also try the new system for a month and then evaluate whether it works in practice."
+    },
+    {
+     "who": "ama",
+     "t": "Laitan listan jääkaapin oveen, ja merkitsemme siihen rastin aina, kun jokin työ on tehty.",
+     "en": "I will put the list onto the fridge door, and we will mark a tick beside it whenever a task is done."
+    },
+    {
+     "who": "carlos",
+     "t": "Se kuulostaa ehkä hieman lapselliselta, mutta ainakin näemme heti, missä mennään ja mitä puuttuu.",
+     "en": "That may sound a bit childish, but at least we will see immediately where we are and what is missing."
+    },
+    {
+     "who": "ama",
+     "t": "Tärkeintä on, ettei kumpikaan tunne tekevänsä kaikkea yksin, koska se syö nopeasti hyvää tunnelmaa kotona.",
+     "en": "The most important thing is that neither of us feels they are doing everything alone, because that quickly eats away at the good atmosphere at home."
+    },
+    {
+     "who": "carlos",
+     "t": "Sovittu siis. Aloitetaan jo tänään, ja minä pesen nämä astiat ennen kuin lähden lenkille.",
+     "en": "Agreed then. Let us start already today, and I will wash these dishes before I go for a run."
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 4,
+     "q": "Mikä on Carlosin mielestä ongelman ydin?",
+     "qEn": "What does Carlos think is the core of the problem?",
+     "options": [
+      "Asunto on liian pieni",
+      "Heillä ei ole selkeää suunnitelmaa",
+      "Ama ei tee mitään"
+     ],
+     "answer": 1,
+     "why": "Carlos: “ettei meillä ole selkeää suunnitelmaa” → we do not have a clear plan"
+    },
+    {
+     "type": "q",
+     "at": 6,
+     "q": "Mitkä työt Carlos ottaa vastuulleen?",
+     "qEn": "Which tasks does Carlos take responsibility for?",
+     "options": [
+      "Roskat ja imuroinnin",
+      "Pyykit ja kylpyhuoneen",
+      "Keittiön joka viikko"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Voisin ottaa vastuulleni roskat ja imuroinnin” → the rubbish and the vacuuming"
+    },
+    {
+     "type": "q",
+     "at": 7,
+     "q": "Miten keittiö jaetaan?",
+     "qEn": "How is the kitchen shared?",
+     "options": [
+      "Ama hoitaa sen aina",
+      "Vuoroviikoin",
+      "Carlos hoitaa sen aina"
+     ],
+     "answer": 1,
+     "why": "Ama: “keittiön haluaisin jakaa vuoroviikoin” → share the kitchen in alternate weeks"
+    },
+    {
+     "type": "q",
+     "at": 12,
+     "q": "Kuinka kauan uutta järjestelmää kokeillaan?",
+     "qEn": "How long will the new system be tried?",
+     "options": [
+      "Viikon",
+      "Kuukauden",
+      "Vuoden"
+     ],
+     "answer": 1,
+     "why": "Carlos: “kokeilla uutta järjestelmää kuukauden” → try the new system for a month"
+    }
+   ]
+  },
+  {
+   "id": "fi-job-interview",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "💼",
+   "title": "Työhaastattelu aamulla",
+   "titleEn": "A job interview in the morning",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "Tervetuloa haastatteluun, Carlos. Kertoisitko ensin hieman aiemmasta työkokemuksestasi?",
+     "en": "Welcome to the interview, Carlos. Could you first tell me a little about your earlier work experience?"
+    },
+    {
+     "who": "carlos",
+     "t": "Kiitos. Olen työskennellyt kolme vuotta asiakaspalvelussa ja yhden vuoden toimistossa.",
+     "en": "Thank you. I have worked for three years in customer service and one year in an office."
+    },
+    {
+     "who": "ama",
+     "t": "Mitä tehtäviä sinulla oli edellisessä työpaikassasi joka viikko?",
+     "en": "What tasks did you have at your previous workplace every week?"
+    },
+    {
+     "who": "carlos",
+     "t": "Vastasin asiakkaiden kysymyksiin, järjestin kokouksia ja kirjoitin lyhyitä raportteja tiimille.",
+     "en": "I answered customers' questions, organised meetings and wrote short reports for the team."
+    },
+    {
+     "who": "ama",
+     "t": "Mikä on mielestäsi suurin vahvuutesi tässä uudessa työssä?",
+     "en": "What do you think is your greatest strength in this new job?"
+    },
+    {
+     "who": "carlos",
+     "t": "Olen rauhallinen kiireessä, ja opin uusia tietokoneohjelmia melko nopeasti.",
+     "en": "I stay calm when things are busy, and I learn new computer programs quite quickly."
+    },
+    {
+     "who": "ama",
+     "t": "Entä mitä haluaisit vielä kehittää itsessäsi tulevaisuudessa?",
+     "en": "And what would you still like to improve in yourself in the future?"
+    },
+    {
+     "who": "carlos",
+     "t": "Haluan parantaa englannin puhumista, joten harjoittelen sitä ystävän kanssa joka viikko.",
+     "en": "I want to improve my spoken English, so I practise it with a friend every week."
+    },
+    {
+     "who": "ama",
+     "t": "Työ alkaa yleensä kello kahdeksan, mutta perjantaisin voimme aloittaa hieman myöhemmin.",
+     "en": "Work usually starts at eight o'clock, but each Friday we can start a little later."
+    },
+    {
+     "who": "carlos",
+     "t": "Se sopii minulle hyvin, koska asun melko lähellä tätä toimistoa.",
+     "en": "That suits me well, because I live quite close to this office."
+    },
+    {
+     "who": "ama",
+     "t": "Palkka on aluksi kaksi tuhatta kahdeksansataa euroa kuukaudessa.",
+     "en": "The salary is two thousand eight hundred euros a month at first."
+    },
+    {
+     "who": "carlos",
+     "t": "Kuulostaa kohtuulliselta. Onko työssä myös mahdollisuus etäpäiviin joskus?",
+     "en": "That sounds reasonable. Is there also a possibility of remote days sometimes?"
+    },
+    {
+     "who": "ama",
+     "t": "Kyllä, yksi etäpäivä viikossa on mahdollinen koeajan jälkeen.",
+     "en": "Yes, one remote day a week is possible after the trial period."
+    },
+    {
+     "who": "carlos",
+     "t": "Hienoa kuulla. Milloin ilmoitatte päätöksestä kaikille hakijoille?",
+     "en": "Great to hear. When will you inform all the applicants about the decision?"
+    },
+    {
+     "who": "ama",
+     "t": "Ilmoitamme tuloksen ensi viikon tiistaihin mennessä sähköpostilla.",
+     "en": "We will announce the result by Tuesday next week by email."
+    },
+    {
+     "who": "carlos",
+     "t": "Kiitos paljon ajastanne. Toivon todella, että pääsen mukaan tiimiinne.",
+     "en": "Thank you very much for your time. I really hope I can join your team."
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 2,
+     "q": "Kuinka kauan Carlos on työskennellyt asiakaspalvelussa?",
+     "qEn": "How long has Carlos worked in customer service?",
+     "options": [
+      "Yhden vuoden",
+      "Kolme vuotta",
+      "Viisi vuotta"
+     ],
+     "answer": 1,
+     "why": "Carlos: “Olen työskennellyt kolme vuotta asiakaspalvelussa” → three years in customer service"
+    },
+    {
+     "type": "q",
+     "at": 6,
+     "q": "Mikä on Carlosin vahvuus?",
+     "qEn": "What is Carlos's strength?",
+     "options": [
+      "Hän on rauhallinen kiireessä",
+      "Hän puhuu montaa kieltä",
+      "Hän asuu toimistossa"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Olen rauhallinen kiireessä” → he stays calm when things are busy"
+    },
+    {
+     "type": "q",
+     "at": 11,
+     "q": "Paljonko palkka on aluksi kuukaudessa?",
+     "qEn": "How much is the salary at first per month?",
+     "options": [
+      "Tuhat kahdeksansataa euroa",
+      "Kolme tuhatta euroa",
+      "Kaksi tuhatta kahdeksansataa euroa"
+     ],
+     "answer": 2,
+     "why": "Ama: “kaksi tuhatta kahdeksansataa euroa kuukaudessa” → two thousand eight hundred euros a month"
+    },
+    {
+     "type": "q",
+     "at": 15,
+     "q": "Miten tulos ilmoitetaan hakijoille?",
+     "qEn": "How will the result be announced to the applicants?",
+     "options": [
+      "Sähköpostilla",
+      "Puhelimitse",
+      "Kirjeellä"
+     ],
+     "answer": 0,
+     "why": "Ama: “Ilmoitamme tuloksen ensi viikon tiistaihin mennessä sähköpostilla” → by email by Tuesday next week"
+    }
+   ]
+  },
+  {
+   "id": "fi-new-flat",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "📦",
+   "title": "Uusi koti lauantaina",
+   "titleEn": "Moving home this Saturday",
+   "lines": [
+    {
+     "who": "carlos",
+     "t": "Muutan uuteen asuntoon lauantaina, mutta tavaraa on enemmän kuin luulin.",
+     "en": "I am moving to a new flat this Saturday, but there is more stuff than I thought."
+    },
+    {
+     "who": "ama",
+     "t": "Voin auttaa sinua aamulla, jos vuokraamme yhdessä pienen pakettiauton.",
+     "en": "I can help you in the morning if we rent a small van together."
+    },
+    {
+     "who": "carlos",
+     "t": "Kiitos paljon! Sohva ja kirjahylly ovat painavimmat huonekaluni.",
+     "en": "Thank you very much! The sofa and the bookcase are my heaviest pieces of furniture."
+    },
+    {
+     "who": "ama",
+     "t": "Pyydän myös veljeäni mukaan, koska hän asuu lähellä uutta taloa.",
+     "en": "I will also ask my brother to join us, because he lives near the new building."
+    },
+    {
+     "who": "carlos",
+     "t": "Naapuri alakerrassa pyysi, ettemme metelöi liian aikaisin aamulla.",
+     "en": "The neighbour downstairs asked us not to make noise too early in the morning."
+    },
+    {
+     "who": "ama",
+     "t": "Aloitetaan sitten kello kymmenen, niin kaikki saavat nukkua rauhassa.",
+     "en": "Let's start at ten o'clock then, so everyone can sleep in peace."
+    },
+    {
+     "who": "carlos",
+     "t": "Internetin asentaja tulee maanantaina, mutta jääkaappi puuttuu asunnosta vielä.",
+     "en": "The internet installer is coming this Monday, but the flat still has no fridge."
+    },
+    {
+     "who": "ama",
+     "t": "Torilla myydään käytettyjä jääkaappeja, ja voimme katsoa niitä iltapäivällä.",
+     "en": "Used fridges are sold at the market, and we can look at them in the afternoon."
+    },
+    {
+     "who": "carlos",
+     "t": "Hyvä ajatus. Tarvitsen lisäksi verhot ja uuden suihkuverhon kylpyhuoneeseen.",
+     "en": "Good idea. I also need curtains and a new shower curtain for the bathroom."
+    },
+    {
+     "who": "ama",
+     "t": "Kirjoitan ostoslistan puhelimeeni, ettemme unohda mitään tärkeää kaupassa.",
+     "en": "I will write a shopping list into my phone so we do not forget anything important at the shop."
+    },
+    {
+     "who": "carlos",
+     "t": "Keittiön lamppu on rikki, joten tarvitsemmeko myös uuden lampun?",
+     "en": "The kitchen lamp is broken, so do we also need a new lamp?"
+    },
+    {
+     "who": "ama",
+     "t": "Isännöitsijä lupasi korjata lampun ennen muuttoa, muistatko sen?",
+     "en": "The property manager promised to fix the lamp before the move, do you remember that?"
+    },
+    {
+     "who": "carlos",
+     "t": "Totta, hän soittaa perjantaina ja kertoo tarkemman korjausajan.",
+     "en": "True, he will call this Friday and tell us a more exact repair time."
+    },
+    {
+     "who": "ama",
+     "t": "Kun tavarat ovat sisällä, tilaamme pizzaa ja juomme kahvia parvekkeella.",
+     "en": "When the things are inside, we will order pizza and drink coffee at the balcony."
+    },
+    {
+     "who": "carlos",
+     "t": "Kuulostaa hyvältä. Ensimmäinen ilta uudessa kodissa tuntuu varmasti erityiseltä.",
+     "en": "That sounds good. The first evening in a new home will surely feel special."
+    },
+    {
+     "who": "ama",
+     "t": "Niin tuntuu, ja pian uusi koti näyttää jo aivan omalta.",
+     "en": "It will, and soon the new home will already look quite like your own."
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 1,
+     "q": "Milloin Carlos muuttaa uuteen asuntoon?",
+     "qEn": "When is Carlos moving to the new flat?",
+     "options": [
+      "Sunnuntaina",
+      "Lauantaina",
+      "Maanantaina"
+     ],
+     "answer": 1,
+     "why": "Carlos: “Muutan uuteen asuntoon lauantaina” → he is moving on Saturday"
+    },
+    {
+     "type": "q",
+     "at": 6,
+     "q": "Mihin aikaan muutto aloitetaan?",
+     "qEn": "At what time will the move start?",
+     "options": [
+      "Kello kymmenen",
+      "Kello kahdeksan",
+      "Kello kaksitoista"
+     ],
+     "answer": 0,
+     "why": "Ama: “Aloitetaan sitten kello kymmenen” → let's start at ten o'clock"
+    },
+    {
+     "type": "q",
+     "at": 7,
+     "q": "Mitä asunnosta puuttuu vielä?",
+     "qEn": "What is still missing from the flat?",
+     "options": [
+      "Sohva",
+      "Kirjahylly",
+      "Jääkaappi"
+     ],
+     "answer": 2,
+     "why": "Carlos: “jääkaappi puuttuu asunnosta vielä” → the flat still has no fridge"
+    },
+    {
+     "type": "q",
+     "at": 13,
+     "q": "Milloin isännöitsijä soittaa?",
+     "qEn": "When will the property manager call?",
+     "options": [
+      "Lauantaina",
+      "Perjantaina",
+      "Maanantaina"
+     ],
+     "answer": 1,
+     "why": "Carlos: “hän soittaa perjantaina” → he will call on Friday"
+    }
+   ]
+  },
+  {
+   "id": "fi-rainy-trip",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "🌧️",
+   "title": "Sateinen viikonloppu",
+   "titleEn": "A rainy weekend",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "Oletko nähnyt viikonlopun sääennusteen? Lauantaille luvataan kovaa sadetta.",
+     "en": "Have you seen the weekend weather forecast? Heavy rain is forecast for Saturday."
+    },
+    {
+     "who": "carlos",
+     "t": "Näin sen jo aamulla. Retki järvelle ei ehkä ole hyvä ajatus.",
+     "en": "I saw it already in the morning. A trip to the lake may not be a good idea."
+    },
+    {
+     "who": "ama",
+     "t": "Olen samaa mieltä, koska polut voivat olla liukkaita ja hyvin märkiä.",
+     "en": "I agree, because the paths can be slippery and very wet."
+    },
+    {
+     "who": "carlos",
+     "t": "Mitä jos menemme museoon ja syömme lounasta vanhassa kaupungissa?",
+     "en": "What if we go to a museum and have lunch in the old town?"
+    },
+    {
+     "who": "ama",
+     "t": "Se kuulostaa mukavalta, mutta museoliput kannattaa varata jo tänään.",
+     "en": "That sounds nice, but it is worth booking the museum tickets already today."
+    },
+    {
+     "who": "carlos",
+     "t": "Varaan kaksi lippua iltapäiväksi, niin aamulla voimme nukkua pitkään.",
+     "en": "I will book two tickets for the afternoon, so in the morning we can sleep late."
+    },
+    {
+     "who": "ama",
+     "t": "Sunnuntaina sää paranee, joten voimme kävellä rannalla iltapäivällä.",
+     "en": "Sunday the weather will improve, so we can walk along the beach in the afternoon."
+    },
+    {
+     "who": "carlos",
+     "t": "Hyvä suunnitelma. Otan mukaan sateenvarjon ja lämpimän takin varmuuden vuoksi.",
+     "en": "Good plan. I will take an umbrella and a warm coat just in case."
+    },
+    {
+     "who": "ama",
+     "t": "Minä tuon termospullossa kahvia ja voileipiä meille molemmille.",
+     "en": "I will bring coffee in a thermos flask and sandwiches for both of us."
+    },
+    {
+     "who": "carlos",
+     "t": "Jos sade alkaa uudelleen, voimme mennä läheiseen kahvilaan suojaan.",
+     "en": "If the rain starts again, we can go into a nearby café for shelter."
+    },
+    {
+     "who": "ama",
+     "t": "Siellä on iso ikkuna, josta näkee satamaan ja veneisiin.",
+     "en": "There is a big window there with a view of the harbour and the boats."
+    },
+    {
+     "who": "carlos",
+     "t": "Täydellistä. Viikonloppu voi olla hauska, vaikka suunnitelma muuttuu kokonaan.",
+     "en": "Perfect. A weekend can be fun even if the plan changes completely."
+    },
+    {
+     "who": "ama",
+     "t": "Niin voi. Joskus parhaat päivät syntyvät juuri yllättävistä muutoksista.",
+     "en": "It can. Sometimes the best days come from surprising changes."
+    },
+    {
+     "who": "carlos",
+     "t": "Sovitaan siis museo lauantaina ja rauhallinen rantakävely sunnuntaina.",
+     "en": "So let's settle the plan: the museum this Saturday and a peaceful beach walk this Sunday."
+    },
+    {
+     "who": "ama",
+     "t": "Sovittu. Lähetän sinulle museon osoitteen vielä tänä iltana.",
+     "en": "Agreed. I will send you the museum's address this evening."
+    },
+    {
+     "who": "carlos",
+     "t": "Kiitos. Nähdään lauantaina puolelta päivin museon ovella.",
+     "en": "Thank you. See you this Saturday at midday at the museum door."
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 1,
+     "q": "Millaista säätä luvataan lauantaille?",
+     "qEn": "What weather is forecast for Saturday?",
+     "options": [
+      "Aurinkoista",
+      "Kovaa sadetta",
+      "Lumisadetta"
+     ],
+     "answer": 1,
+     "why": "Ama: “Lauantaille luvataan kovaa sadetta” → heavy rain is forecast for Saturday"
+    },
+    {
+     "type": "q",
+     "at": 4,
+     "q": "Mitä Carlos ehdottaa lauantaille?",
+     "qEn": "What does Carlos suggest for Saturday?",
+     "options": [
+      "Museota ja lounasta",
+      "Retkeä järvelle",
+      "Elokuvaa kotona"
+     ],
+     "answer": 0,
+     "why": "Carlos: “Mitä jos menemme museoon” → what if we go to a museum"
+    },
+    {
+     "type": "q",
+     "at": 7,
+     "q": "Mitä he tekevät sunnuntaina iltapäivällä?",
+     "qEn": "What will they do Sunday afternoon?",
+     "options": [
+      "Kävelevät rannalla",
+      "Menevät museoon",
+      "Syövät lounasta kaupungissa"
+     ],
+     "answer": 0,
+     "why": "Ama: “voimme kävellä rannalla iltapäivällä” → we can walk on the beach in the afternoon"
+    },
+    {
+     "type": "q",
+     "at": 14,
+     "q": "Minä päivänä rantakävely on?",
+     "qEn": "Which day is the beach walk?",
+     "options": [
+      "Lauantaina",
+      "Perjantaina",
+      "Sunnuntaina"
+     ],
+     "answer": 2,
+     "why": "Carlos: “rauhallinen rantakävely sunnuntaina” → a peaceful beach walk on Sunday"
+    }
+   ]
+  },
+  {
+   "id": "fi-remote-work",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "🏠",
+   "title": "Etätyö vai toimisto",
+   "titleEn": "Remote work or the office",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "Olen miettinyt viime aikoina, pitäisikö meidän ehdottaa esihenkilölle joustavampaa työaikaa koko tiimille.",
+     "en": "I have been thinking lately whether we should suggest more flexible working hours to our supervisor for the whole team."
+    },
+    {
+     "who": "carlos",
+     "t": "Se voisi toimia hyvin, mutta ensin meidän kannattaa miettiä, mitkä ovat etätyön suurimmat hyödyt ja haitat.",
+     "en": "It could work well, but first we should think about what the biggest benefits and drawbacks of remote work are."
+    },
+    {
+     "who": "ama",
+     "t": "Minulle suurin hyöty on se, että säästän joka päivä melkein tunnin työmatkoihin käytettävää aikaa.",
+     "en": "For me the biggest benefit is that I save almost an hour every day that would be spent commuting."
+    },
+    {
+     "who": "carlos",
+     "t": "Ymmärrän sen hyvin, mutta kotona keskittyminen on joskus vaikeaa, varsinkin kun naapurit remontoivat asuntoaan.",
+     "en": "I understand that well, but concentrating at home is sometimes difficult, especially when the neighbours are renovating their flat."
+    },
+    {
+     "who": "ama",
+     "t": "Toisaalta toimistollakin on paljon häiriöitä, eikä hiljaista tilaa ole aina helppo löytää.",
+     "en": "At the same time, there are also many distractions at the office, and a quiet space is not always easy to find."
+    },
+    {
+     "who": "carlos",
+     "t": "Totta. Minä kaipaan silti työkavereiden kanssa käytyjä nopeita keskusteluja, joissa ongelmat ratkeavat usein heti.",
+     "en": "True. I still miss the quick conversations with colleagues, in which problems are often solved immediately."
+    },
+    {
+     "who": "ama",
+     "t": "Niitä ei tarvitse menettää kokonaan, jos olemme toimistolla esimerkiksi tiistaisin ja torstaisin yhdessä.",
+     "en": "We do not need to lose those completely if we are at the office together each Tuesday and Thursday, for example."
+    },
+    {
+     "who": "carlos",
+     "t": "Hybridimalli kuulostaa järkevältä, kunhan kokoukset suunnitellaan niin, että myös etänä olevat pääsevät ääneen.",
+     "en": "A hybrid model sounds sensible, as long as meetings are planned so that those joining remotely also get to speak."
+    },
+    {
+     "who": "ama",
+     "t": "Lisäksi ehdottaisin, että jokainen voi aloittaa työnsä kello seitsemän ja kymmenen välillä oman rytminsä mukaan.",
+     "en": "In addition, I would suggest that everyone can start work between seven and ten o'clock according to their own rhythm."
+    },
+    {
+     "who": "carlos",
+     "t": "Se auttaisi niitä, joilla on pieniä lapsia, mutta asiakaspalvelun täytyy silti toimia koko päivän.",
+     "en": "That would help those who have small children, but customer service still has to function all day."
+    },
+    {
+     "who": "ama",
+     "t": "Siksi tarvitsemme yhteisen kalenterin, josta näkee selvästi, kuka on paikalla ja milloin.",
+     "en": "That is why we need a shared calendar from which you can clearly see who is present and when."
+    },
+    {
+     "who": "carlos",
+     "t": "Jos esittelemme ehdotuksen rauhallisesti ja perustelemme sen hyvin, esihenkilö saattaa suostua kokeiluun.",
+     "en": "If we present the proposal calmly and justify it well, the supervisor might agree to a trial."
+    },
+    {
+     "who": "ama",
+     "t": "Voisimme ehdottaa kolmen kuukauden kokeilua, jonka jälkeen arvioimme tulokset yhdessä koko tiimin kanssa.",
+     "en": "We could suggest a three-month trial, after which we evaluate the results together with the whole team."
+    },
+    {
+     "who": "carlos",
+     "t": "Hyvä ajatus. Kerätään ensin mielipiteet kaikilta, jotta ehdotus ei näytä vain meidän kahden toiveelta.",
+     "en": "Good idea. Let us first collect opinions from everyone, so the proposal does not look like just the wish of the two of us."
+    },
+    {
+     "who": "ama",
+     "t": "Lähetän kyselyn huomenna aamulla ja kokoan vastaukset ennen perjantain tiimikokousta.",
+     "en": "I will send the survey tomorrow morning and compile the answers before Friday's team meeting."
+    },
+    {
+     "who": "carlos",
+     "t": "Sovittu. Jos kokeilu onnistuu, työ voi jatkossa sopia paremmin sekä työntekijöille että asiakkaille.",
+     "en": "Agreed. If the trial succeeds, work may in future suit both employees and customers better."
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 3,
+     "q": "Kuinka paljon aikaa Ama säästää työmatkoissa?",
+     "qEn": "How much time does Ama save from commuting?",
+     "options": [
+      "Melkein tunnin päivässä",
+      "Kaksi tuntia päivässä",
+      "Vain kymmenen minuuttia"
+     ],
+     "answer": 0,
+     "why": "Ama: “säästän joka päivä melkein tunnin” → I save almost an hour every day"
+    },
+    {
+     "type": "q",
+     "at": 6,
+     "q": "Mitä Carlos kaipaa toimistolla?",
+     "qEn": "What does Carlos miss at the office?",
+     "options": [
+      "Hiljaista tilaa",
+      "Nopeita keskusteluja työkavereiden kanssa",
+      "Pitkiä kokouksia"
+     ],
+     "answer": 1,
+     "why": "Carlos: “kaipaan silti työkavereiden kanssa käytyjä nopeita keskusteluja” → I miss the quick conversations with colleagues"
+    },
+    {
+     "type": "q",
+     "at": 7,
+     "q": "Minä päivinä he olisivat toimistolla?",
+     "qEn": "Which days would they be at the office?",
+     "options": [
+      "Maanantaisin ja keskiviikkoisin",
+      "Tiistaisin ja torstaisin",
+      "Vain perjantaisin"
+     ],
+     "answer": 1,
+     "why": "Ama: “olemme toimistolla esimerkiksi tiistaisin ja torstaisin” → we are at the office on Tuesdays and Thursdays"
+    },
+    {
+     "type": "q",
+     "at": 13,
+     "q": "Kuinka pitkä kokeilu ehdotetaan?",
+     "qEn": "How long a trial is suggested?",
+     "options": [
+      "Kuukauden",
+      "Kolmen kuukauden",
+      "Vuoden"
+     ],
+     "answer": 1,
+     "why": "Ama: “ehdottaa kolmen kuukauden kokeilua” → suggest a three-month trial"
+    }
+   ]
+  },
+  {
+   "id": "fi-return-item",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "🛍️",
+   "title": "Palautus kaupassa",
+   "titleEn": "A return at the shop",
+   "lines": [
+    {
+     "who": "carlos",
+     "t": "Hei, ostin nämä kuulokkeet viime viikolla, mutta toinen puoli ei toimi.",
+     "en": "Hello, I bought these headphones last week, but one side does not work."
+    },
+    {
+     "who": "ama",
+     "t": "Olen todella pahoillani. Onko teillä kuitti mukana tänään?",
+     "en": "I am really sorry. Do you have the receipt with you today?"
+    },
+    {
+     "who": "carlos",
+     "t": "Kyllä, kuitti on tässä, ja alkuperäinen pakkaus on vielä tallessa.",
+     "en": "Yes, the receipt is here, and the original packaging is still kept."
+    },
+    {
+     "who": "ama",
+     "t": "Tarkistan kuulokkeet heti. Milloin huomasitte vian ensimmäisen kerran?",
+     "en": "I will check the headphones right away. When did you notice the fault for the first time?"
+    },
+    {
+     "who": "carlos",
+     "t": "Eilen illalla, kun kuuntelin musiikkia rauhassa kotona.",
+     "en": "Yesterday evening, when I was listening to music peacefully at home."
+    },
+    {
+     "who": "ama",
+     "t": "Näyttää siltä, että johto on rikki sisältä.",
+     "en": "It looks like the cable is broken inside."
+    },
+    {
+     "who": "carlos",
+     "t": "Haluaisin vaihtaa ne uusiin, koska tarvitsen kuulokkeita työssäni joka päivä.",
+     "en": "I would like to exchange them for new ones, because I need headphones in my work every day."
+    },
+    {
+     "who": "ama",
+     "t": "Valitettavasti samaa mallia ei ole enää varastossa tällä hetkellä.",
+     "en": "Unfortunately, the same model is no longer in stock at the moment."
+    },
+    {
+     "who": "carlos",
+     "t": "Mitä vaihtoehtoja minulla on? En haluaisi odottaa kovin kauan.",
+     "en": "What options do I have? I would not like to wait very long."
+    },
+    {
+     "who": "ama",
+     "t": "Voitte valita toisen mallin tai saada rahat takaisin.",
+     "en": "You can choose another model or get your money back."
+    },
+    {
+     "who": "carlos",
+     "t": "Tämä musta malli näyttää hyvältä, mutta se maksaa kymmenen euroa enemmän.",
+     "en": "This black model looks good, but it costs ten euros more."
+    },
+    {
+     "who": "ama",
+     "t": "Annamme teille alennuksen, joten hinta pysyy teille samana.",
+     "en": "We will give you a discount, so the price stays the same for you."
+    },
+    {
+     "who": "carlos",
+     "t": "Se sopii minulle hyvin. Voinko kokeilla niitä vielä täällä?",
+     "en": "That suits me well. Can I try them here still?"
+    },
+    {
+     "who": "ama",
+     "t": "Totta kai. Jos ongelmia tulee, palautus onnistuu kolmenkymmenen päivän aikana.",
+     "en": "Of course. If problems come up, a return is possible within thirty days."
+    },
+    {
+     "who": "carlos",
+     "t": "Nämä kuulostavat paljon paremmilta. Kiitos hyvästä ja nopeasta palvelusta!",
+     "en": "These sound much better. Thank you for the good and fast service!"
+    },
+    {
+     "who": "ama",
+     "t": "Olkaa hyvä. Toivottavasti uusi pari toimii hyvin pitkään.",
+     "en": "You are welcome. I hope the new pair works well for a long time."
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 1,
+     "q": "Milloin Carlos osti kuulokkeet?",
+     "qEn": "When did Carlos buy the headphones?",
+     "options": [
+      "Eilen",
+      "Viime viikolla",
+      "Viime kuussa"
+     ],
+     "answer": 1,
+     "why": "Carlos: “ostin nämä kuulokkeet viime viikolla” → I bought these headphones last week"
+    },
+    {
+     "type": "q",
+     "at": 6,
+     "q": "Mikä kuulokkeissa on rikki?",
+     "qEn": "What is broken in the headphones?",
+     "options": [
+      "Johto",
+      "Pakkaus",
+      "Kuitti"
+     ],
+     "answer": 0,
+     "why": "Ama: “johto on rikki sisältä” → the cable is broken inside"
+    },
+    {
+     "type": "q",
+     "at": 8,
+     "q": "Miksi Carlos ei saa samaa mallia?",
+     "qEn": "Why can Carlos not get the same model?",
+     "options": [
+      "Se on liian kallis",
+      "Sitä ei ole varastossa",
+      "Se on väärän värinen"
+     ],
+     "answer": 1,
+     "why": "Ama: “samaa mallia ei ole enää varastossa” → the same model is no longer in stock"
+    },
+    {
+     "type": "q",
+     "at": 12,
+     "q": "Miten kauppa ratkaisee hintaeron?",
+     "qEn": "How does the shop solve the price difference?",
+     "options": [
+      "Carlos maksaa enemmän",
+      "Kauppa antaa alennuksen",
+      "Carlos odottaa viikon"
+     ],
+     "answer": 1,
+     "why": "Ama: “Annamme teille alennuksen” → we will give you a discount"
+    }
+   ]
+  },
+  {
+   "id": "fi-surprise-party",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "🎉",
+   "title": "Yllätysjuhlat ystävälle",
+   "titleEn": "A surprise party for a friend",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "Haluaisin järjestää yllätysjuhlat ystävällemme ensi kuussa, mutta tarvitsen apuasi, jotta salaisuus pysyy todella salaisuutena.",
+     "en": "I would like to organise a surprise party for our friend next month, but I need your help so that the secret really stays a secret."
+    },
+    {
+     "who": "carlos",
+     "t": "Totta kai autan mielelläni. Ensimmäinen kysymys on tietenkin se, missä juhlat pidetään ja kuinka monta vierasta kutsumme.",
+     "en": "Of course I will gladly help. The first question is of course where the party will be held and how many guests we invite."
+    },
+    {
+     "who": "ama",
+     "t": "Ajattelin vuokrata kerhohuoneen talostamme, koska sinne mahtuu noin kaksikymmentä ihmistä eikä vuokra ole kovin korkea.",
+     "en": "I thought of renting the club room in our building, because about twenty people fit there and the rent is not very high."
+    },
+    {
+     "who": "carlos",
+     "t": "Se kuulostaa järkevältä, mutta meidän täytyy varmistaa, ettei hän kuule suunnitelmista etukäteen keneltäkään.",
+     "en": "That sounds sensible, but we must make sure she does not hear about the plans in advance from anyone."
+    },
+    {
+     "who": "ama",
+     "t": "Siksi kutsut lähetetään vain viestillä, ja jokaiselle vieraalle kerrotaan selvästi, että kyseessä on yllätys.",
+     "en": "That is why the invitations are sent only by message, and every guest is told clearly that it is a surprise."
+    },
+    {
+     "who": "carlos",
+     "t": "Entä budjetti? Jos jokainen tuo jotain syötävää, meidän ei tarvitse ostaa kaikkea itse kaupasta.",
+     "en": "What about the budget? If everyone brings something to eat, we do not need to buy everything ourselves from the shop."
+    },
+    {
+     "who": "ama",
+     "t": "Juuri niin ajattelin itsekin. Minä hoidan kakun ja koristeet, ja sinä voisit vastata musiikista ja juomista.",
+     "en": "That is exactly what I thought too. I will take care of the cake and decorations, and you could be responsible for the music and drinks."
+    },
+    {
+     "who": "carlos",
+     "t": "Sopii minulle, mutta tarvitsen listan vieraiden allergioista, jotta en osta mitään heille sopimatonta.",
+     "en": "That suits me, but I need a list of the guests' allergies so I do not buy anything unsuitable for them."
+    },
+    {
+     "who": "ama",
+     "t": "Kysyn allergiat samalla, kun lähetän kutsut, ja kokoan kaikki vastaukset yhteen selkeään taulukkoon.",
+     "en": "I will ask about allergies at the same time as I send the invitations, and gather all the answers into one clear table."
+    },
+    {
+     "who": "carlos",
+     "t": "Mitä teemme, jos hän saapuu paikalle liian aikaisin tai arvaa yllätyksen ennen juhlia?",
+     "en": "What do we do if she arrives too early or guesses the surprise before the party?"
+    },
+    {
+     "who": "ama",
+     "t": "Pyydän hänen siskoaan viemään hänet kahville, ja he tulevat kerhohuoneelle vasta sovittuun aikaan.",
+     "en": "I will ask her sister to take her for coffee, and they will come to the club room only at the agreed time."
+    },
+    {
+     "who": "carlos",
+     "t": "Hyvä suunnitelma. Entä jos kerhohuone onkin varattu juuri sinä lauantaina, jota ajattelit?",
+     "en": "Good plan. What if the club room is booked for exactly the Saturday you had in mind?"
+    },
+    {
+     "who": "ama",
+     "t": "Silloin siirrämme juhlat seuraavalle viikolle, koska tärkeintä on, että mahdollisimman moni pääsee paikalle.",
+     "en": "Then we will move the party to the following week, because the most important thing is that as many people as possible can come."
+    },
+    {
+     "who": "carlos",
+     "t": "Voin myös tehdä lyhyen videon vanhoista kuvista, jos lähetät minulle parhaat otokset ajoissa.",
+     "en": "I can also make a short video from old photos if you send me the best shots in time."
+    },
+    {
+     "who": "ama",
+     "t": "Ihana idea, mutta älä tee videosta liian pitkää, koska vieraat haluavat myös jutella keskenään rauhassa.",
+     "en": "Lovely idea, but do not make the video too long, because the guests also want to chat with each other in peace."
+    },
+    {
+     "who": "carlos",
+     "t": "Sovittu. Aloitan vieraslistan kokoamisen tänä iltana, ja pidämme huomenna ensimmäisen suunnittelupalaverin.",
+     "en": "Agreed. I will start putting together the guest list this evening, and tomorrow we will hold the first planning meeting."
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 3,
+     "q": "Kuinka monta ihmistä kerhohuoneeseen mahtuu?",
+     "qEn": "How many people fit in the club room?",
+     "options": [
+      "Noin kymmenen",
+      "Noin kaksikymmentä",
+      "Noin viisikymmentä"
+     ],
+     "answer": 1,
+     "why": "Ama: “sinne mahtuu noin kaksikymmentä ihmistä” → about twenty people fit there"
+    },
+    {
+     "type": "q",
+     "at": 7,
+     "q": "Mistä Carlos vastaa juhlissa?",
+     "qEn": "What is Carlos responsible for at the party?",
+     "options": [
+      "Kakusta ja koristeista",
+      "Musiikista ja juomista",
+      "Kutsuista ja allergioista"
+     ],
+     "answer": 1,
+     "why": "Ama: “sinä voisit vastata musiikista ja juomista” → you could be responsible for the music and drinks"
+    },
+    {
+     "type": "q",
+     "at": 11,
+     "q": "Kuka vie ystävän kahville ennen juhlia?",
+     "qEn": "Who takes the friend for coffee before the party?",
+     "options": [
+      "Hänen siskonsa",
+      "Carlos",
+      "Ama"
+     ],
+     "answer": 0,
+     "why": "Ama: “Pyydän hänen siskoaan viemään hänet kahville” → I will ask her sister to take her for coffee"
+    },
+    {
+     "type": "q",
+     "at": 13,
+     "q": "Mitä tehdään, jos kerhohuone on varattu?",
+     "qEn": "What will they do if the club room is booked?",
+     "options": [
+      "Juhlat perutaan",
+      "Juhlat siirretään seuraavalle viikolle",
+      "Juhlat pidetään ulkona"
+     ],
+     "answer": 1,
+     "why": "Ama: “siirrämme juhlat seuraavalle viikolle” → we will move the party to the following week"
+    }
+   ]
+  }
+ ]
+}

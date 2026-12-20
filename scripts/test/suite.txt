@@ -451,6 +451,7 @@ node scripts/test/sitemap-indexnow.mjs
 node scripts/test/seo-tiers.mjs
 node scripts/test/serp-overrides.mjs
 node scripts/test/outcomes.mjs
+node scripts/test/cando-monthly.mjs
 node scripts/test/today-debt.mjs
 node scripts/test/ci-shards-busy.mjs
 node scripts/test/brand-logo-stitch.mjs

@@ -10,6 +10,7 @@
   {"id": "day-loop", "paths": ["content/outcomes"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/day-loop-data.mjs"], "doc": "docs/CONTENT-QA.md"},
   {"id": "pron-l1-hard", "paths": ["content/pron", "web/cpack/pron-l1"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/pron-l1-data.mjs", "test/pron-wrong.mjs"], "doc": "docs/CONTENT-QA.md"},
   {"id": "outcomes", "paths": ["web/cpack/outcomes"], "owner": "claude", "gen": false, "checks": ["schema", "cefr"], "delegate": ["test/outcomes.mjs"], "doc": "docs/specs/outcomes-3-6m.md"},
+  {"id": "cando", "paths": ["content/cando", "web/cpack/cando"], "owner": "claude", "gen": false, "checks": ["schema", "cefr", "translation"], "delegate": ["test/cando-monthly.mjs"], "doc": "docs/specs/cando-monthly.md"},
   {
    "id": "stories",
    "paths": [
@@ -631,6 +632,7 @@
   "web/cpack/play-app": "MÃ giao diện Thử thách 60 giây (play-blitz.js) dời khỏi web/js để vào ngân sách người học – không phải nội dung học; test scripts/test/play-blitz.mjs",
   "web/cpack/importdeck-app": "MÃ giao diện Nhập tài liệu → bộ thẻ (importdeck.js) dời khỏi web/js để vào ngân sách người học – không phải nội dung học; test scripts/test/importdeck.mjs",
   "web/cpack/outcomes-app": "MÃ giao diện bài đo (outcomes.js, outcomes-core.js) dời khỏi web/js để vào ngân sách người học – không phải nội dung học; dữ liệu đề ở web/cpack/outcomes (nguồn 'outcomes'), test scripts/test/outcomes.mjs",
+  "web/cpack/cando-app": "MÃ giao diện bài Can-do hằng tháng (cando.js, cando-core.js), không phải nội dung học; đề ở content/cando → web/cpack/cando (nguồn 'cando', kiểm bởi scripts/build-cando.mjs check()), test scripts/test/cando-monthly.mjs",
   "content/seo": "sổ máy sinh lastmod.json (URL → băm nội dung chính + ngày sửa thật cho sitemap) – không phải nội dung học; scripts/lib/lastmod.mjs, test scripts/test/lastmod.mjs",
   "web/cpack/d2": "mã giao diện khối \"Ngày mai\" ở màn kết bài (D2) – chỉ ghép nhãn UI qua t() (khóa i18n do cổng i18n-qa/reminders kiểm 15 ngôn ngữ) với tên tình huống + 3 từ LẤY từ dữ liệu có sẵn (Ux1.plan/unitAt, App.pathNext, đã qua cổng của nguồn gốc); KHÔNG có từ/câu/đề soạn mới; kiểm bởi scripts/test/reminders.mjs",
   "web/cpack/teacher": "mã gắn giáo viên ảnh (photo.js) + ảnh WebP hình minh họa do AI tạo (Emma Carter, James Miller; scripts/teach/photo-build.sh) + clip idle/trạng thái MP4 câm ghép nền bài học (motion/, footage Muse FT001/FT021 + FT002/FT006/FT026 + FT004/FT005/FT024/FT025 + FT009/FT029 chào + FT003/FT007/FT019/FT020/FT023/FT027/FT034/FT039/FT040 lô 3 qua CI ft-pilot) – không có từ/câu/đề học soạn mới; chữ UI qua t() (15 ngôn ngữ, cổng i18n-qa); kiểm bởi scripts/test/tphoto.mjs",

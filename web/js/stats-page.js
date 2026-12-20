@@ -29,14 +29,26 @@
       }
     }
 
+  // Báo cáo đầu ra (docs/specs/cando-monthly.md PR-A): từ đã NÓI tuần này, tổng 30 ngày, Can-do tháng này. Kill switch lk.cfg.v.wkout = '0' · máy: vb.flag.wkout = '0'
+  const wkOut = () => { try { const f = localStorage.getItem('vb.flag.wkout'); if (f === '0' || f === '1') return f === '1'; const v = (JSON.parse(localStorage.getItem('lk.cfg') || '{}') || {}).v || {}; return !(v.wkout === 0 || v.wkout === '0' || v.wkout === false); } catch (e) { return true; } };
+  function outLines(cur, prev, m) {
+    const d = cur.spoken - prev.spoken, now = new Date(), mon = x => { const t0 = new Date(x && x.at); return t0.getFullYear() === now.getFullYear() && t0.getMonth() === now.getMonth(); };
+    const cd = ((state.settings && state.settings.cando) || []).filter(mon).pop();
+    return `<div class="wk-out small">`
+      + `<p>${UI.glyph('🎙️')} ${cur.spoken ? t('Tuần này bạn đã nói {n} từ', { n: cur.spoken }) : t('Tuần này chưa có lượt nói – thử nói to 1 câu nhé')}${cur.spoken || prev.spoken ? ` <i class="${d >= 0 ? 'up' : 'down'}">${d >= 0 ? '▲' : '▼'} ${Math.abs(d)}</i>` : ''}</p>`
+      + `<p class="muted">${t('30 ngày qua: {d} ngày học · {w} từ mới · {s} từ đã nói', { d: m.active, w: m.newWords, s: m.spoken })}</p>`
+      + (cd ? `<p><a href="#/cando">${UI.glyph('🏅')} ${t('Can-do tháng này: {x}/10 · {lv}', { x: cd.score, lv: esc(cd.lv) })}</a></p>` : '')
+      + `</div>`;
+  }
+
   function weekSummary(el) {
-      const D = state.game.days || {}, sum = (from, n) => { const o = { newWords: 0, reviews: 0, quizzes: 0, xp: 0, active: 0 }; for (let i = 0; i < n; i++) { const d = new Date(from); d.setDate(d.getDate() - i); const x = D[todayKey(d)]; if (x) { o.newWords += x.newWords || 0; o.reviews += x.reviews || 0; o.quizzes += x.quizzes || 0; o.xp += x.xp || 0; if (x.xp || x.reviews) o.active++; } } return o; };
+      const D = state.game.days || {}, sum = (from, n) => { const o = { newWords: 0, reviews: 0, quizzes: 0, xp: 0, active: 0, spoken: 0 }; for (let i = 0; i < n; i++) { const d = new Date(from); d.setDate(d.getDate() - i); const x = D[todayKey(d)]; if (x) { o.newWords += x.newWords || 0; o.reviews += x.reviews || 0; o.quizzes += x.quizzes || 0; o.xp += x.xp || 0; o.spoken += x.spoken || 0; if (x.xp || x.reviews) o.active++; } } return o; };
       const now = new Date(), dow = (now.getDay() + 6) % 7, cur = sum(now, dow + 1), lastEnd = new Date(now); lastEnd.setDate(now.getDate() - dow - 1); const prev = sum(lastEnd, 7);
       if (!prev.xp && !cur.xp) return;
       const cell = (em, label, a, b) => { const d = a - b; return `<div class="wk-cell"><span>${UI.glyph(em)}</span><b>${a}</b><small>${label}</small>${b || a ? `<i class="${d >= 0 ? 'up' : 'down'}">${d >= 0 ? '▲' : '▼'} ${Math.abs(d)}</i>` : ''}</div>`; };
       if (!el) return;
       el.innerHTML = `<div class="card" style="margin-top:1rem"><div class="row between"><b>${UI.icon('calendar')} ${t('Tuần này của bạn')}</b><span class="tiny muted">${t('so với cả tuần trước')}</span></div>
-        <div class="wk-grid">${cell('✨', t('Từ mới'), cur.newWords, prev.newWords)}${cell('🔁', t('Lượt ôn'), cur.reviews, prev.reviews)}${cell('🎯', t('Bài luyện'), cur.quizzes, prev.quizzes)}${cell('🔥', t('Ngày học'), cur.active, prev.active)}</div></div>`;
+        <div class="wk-grid">${cell('✨', t('Từ mới'), cur.newWords, prev.newWords)}${cell('🔁', t('Lượt ôn'), cur.reviews, prev.reviews)}${cell('🎯', t('Bài luyện'), cur.quizzes, prev.quizzes)}${cell('🔥', t('Ngày học'), cur.active, prev.active)}</div>${wkOut() ? outLines(cur, prev, sum(now, 30)) : ''}</div>`;
   }
 
   function levelBars() {
