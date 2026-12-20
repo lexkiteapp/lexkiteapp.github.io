@@ -1,0 +1,27 @@
+/* UI pt – cando (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["pt"] = Object.assign(D["pt"] || {}, {
+"10 câu ngắn mỗi tháng · nhận chứng nhận khi đạt 8/10":"10 perguntas curtas por mês · certificado ao atingir 8/10",
+"Bài Can-do hằng tháng đang được chuẩn bị. Trong lúc chờ, hãy đo nói + viết.":"O teste Can-do mensal está sendo preparado. Enquanto isso, meça sua fala e escrita.",
+"Bài tiếp theo: còn {n} ngày":"Próximo teste: em {n} dias",
+"Bạn đã làm được:":"Agora você consegue:",
+"Can-do hằng tháng":"Can-do mensal",
+"Chia sẻ chứng nhận":"Compartilhar certificado",
+"Chưa mở được, thử lại sau nhé":"Não foi possível abrir – tente novamente mais tarde",
+"Chưa tải được đề, kiểm tra mạng rồi thử lại.":"Não foi possível carregar o teste. Verifique a conexão e tente de novo.",
+"Các tháng trước":"Meses anteriores",
+"Kết quả Can-do tháng này":"Resultado Can-do deste mês",
+"Làm bài Can-do tháng này":"Fazer o teste Can-do deste mês",
+"Làm lại ngay":"Refazer agora",
+"Lần gần nhất: {date}":"Último teste: {date}",
+"Mỗi tháng 10 câu ngắn: xem bạn đã làm được những gì bằng tiếng Anh.":"10 perguntas curtas por mês: veja o que você já consegue fazer em inglês.",
+"Tự đánh giá theo khung Can-do của Lexkite, không phải chứng chỉ.":"Autoavaliação com base no quadro Can-do da Lexkite, não é um certificado oficial.",
+"Xem kết quả tháng này":"Ver o resultado do mês",
+"Xóa từ cuối":"Remover a última palavra",
+"{n} câu sai đã vào sổ lỗi để ôn lại.":"{n} respostas erradas foram para o seu caderno de erros para revisar.",
+"Ôn câu sai":"Revisar erros",
+"Đo nói + viết":"Medir fala e escrita",
+"Đáp án: {a}":"Resposta: {a}",
+"Đề tháng này · cấp {lv} · 10 câu ≈ 6 phút":"Teste deste mês · nível {lv} · 10 perguntas ≈ 6 minutos",
+"điều bạn làm được":"coisas que você consegue fazer",
+});
+})(typeof self !== 'undefined' ? self : this);
