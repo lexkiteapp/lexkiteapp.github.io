@@ -36,7 +36,7 @@ khóa	lý do trượt cổng audio-v3
 10dntp8	WER 0.40: "Checkout is at 11."
 10dpy92	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 10e0u1f	WER 0.12: "Inspectors scrutinize the company's accounts for errors."
-10edz0i	WER 0.13: "My home phone doesn't really get used anymore so my mobile i"
+10edz0i	WER 0.13: "My home phone doesn't really get used anymore, so my mobile "
 10fuiew	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 10g3e4a	WER 1.00: "A lot."
 10g5ec0	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -1392,7 +1392,7 @@ khóa	lý do trượt cổng audio-v3
 1qs1n5u	lỗi ValueError: nhiễu nền SNR 25 dB
 1qt9z1k	WER 1.00: "P."
 1quoikh	lỗi ValueError: nhiễu nền SNR 16 dB
-1qv29f9	WER 0.20: "Thank you Miss Lindquist and is the group a company or a sch"
+1qv29f9	WER 0.13: "Thank you Ms Lindquist and is the group a company or a schoo"
 1qwixt4	WER 7.00: "or G-A-N-I-C-H."
 1qx2ztc	lỗi ValueError: nhiễu nền SNR 24 dB
 1qxd5wh	WER 2.00: "Miss here, miss heard, miss heard."
@@ -2089,7 +2089,7 @@ dflx3z	lỗi ValueError: nhiễu nền SNR 24 dB
 dg239g	lỗi ValueError: nhiễu nền SNR 13 dB
 dhpx7f	WER 1.00: "jaw."
 djdjni	lỗi ValueError: nhiễu nền SNR 23 dB
-dkfs1o	WER 0.12: "Oh, that's true. The evening crowd is mostly post-graduates,"
+dkfs1o	WER 0.12: "Oh, that's true. The evening crowd is mostly post-graduates "
 dl0e2x	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 dm8za0	lỗi ValueError: nhiễu nền SNR 22 dB
 dot5s2	lỗi ValueError: nhiễu nền SNR 25 dB
@@ -2263,6 +2263,7 @@ j3b2n6	lỗi ValueError: nhiễu nền SNR 24 dB
 j4ccty	WER 0.25: "Many doctors advocate attacks on sugary drinks."
 j5ljpf	WER 0.33: "Outrun. Outran. Outrunned."
 j5o6lk	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+j5zp66	WER 0.17: "Alright, go ahead. Can I borrow a car in the meantime?"
 j68zvs	lỗi ValueError: nhiễu nền SNR 24 dB
 j8ctkz	lỗi ValueError: nhiễu nền SNR 24 dB
 j8lxwg	WER 0.15: "Please fasten your seatbelts and return your seats to an upr"
