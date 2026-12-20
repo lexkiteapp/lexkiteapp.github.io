@@ -20,7 +20,7 @@
   const KINDS = { ios: 'App Store', play: 'Google Play', cws: 'Chrome Web Store' };
   const kind = () => { const k = W.LKGetApp && W.LKGetApp.kind(); return KINDS[k] ? k : ''; };
   // màn KHÔNG hiện: onboarding/bài đầu, bài học, luyện, bài thi, thi thử (cùng họ với script data-lkf của app/index.html + exit-guard)
-  const HIDE = /^#\/(welcome|onboard|firstlesson|lesson|quick|reflex|paraphrase|placement|handsfree|review|rtype|cbt|call|task1|write|speaking|practice|listen-test|dictation|grammar\/|read\/|mock|test|exam|toefl|toeic|ielts\/|irregular\/practice|quiz|game\/)/;
+  const HIDE = /^#\/(welcome|onboard|firstlesson|lesson|quick|reflex|paraphrase|placement|handsfree|review|rtype|cbt|call|task1|write|speaking|practice|listen-test|dictation|grammar\/|read\/|mock|cando\/go|test|exam|toefl|toeic|ielts\/|irregular\/practice|quiz|game\/)/;
   const hidden = () => { const s = App.state && App.state.settings; return !s || !s.onboarded || HIDE.test(location.hash) || D.documentElement.classList.contains('lk-f') || !!D.querySelector('#modal:not([hidden]),dialog[open]'); };
   const snoozed = () => (rd().u || 0) > Date.now();
   let installed = false; // Android: app Play đã cài (manifest related_applications + assetlinks) → không mời
