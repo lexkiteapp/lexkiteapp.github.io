@@ -71,6 +71,28 @@ const own = Object.keys(dict('web/js/i18n/en/cando.js').en), langs = R('scripts/
 for (const l of langs) { const d = dict(`i18n/ui/${l}/cando.js`)[l]; ok(own.every(k => d[k] && d[k] !== k), `${l}: đủ ${own.length} chuỗi cando`); }
 ok(langs.length === 13, '13 ngôn ngữ + vi + en = 15');
 
+// 8c. Cổng nội dung build-cando.check (content/qa/sources.json › cando): đề hợp lệ đạt; mỗi lỗi lược đồ/cấp/kỹ năng/dịch đều bị bắt
+{ const { check } = await import('../build-cando.mjs');
+  const L15 = s => Object.fromEntries(['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'].map(l => [l, s + ' ' + l]));
+  const obj = JSON.parse(R('content/framework/lkf.json')).objectives.filter(o => o.level.replace('+', '') === 'B1'), by = k => obj.filter(o => o.skill === k).map(o => o.id);
+  const plan = [['read', 'R', 0], ['read', 'R', 1], ['listen', 'L', 0], ['listen', 'L', 1], ['reply', 'I', 0], ['reply', 'I', 1], ['order', 'W', 0], ['order', 'W', 1], ['mediate', 'M', 0], ['read', 'R', 2]];
+  const mk = (f, i, [type, sk, j]) => { const id = by(sk)[j], base = { id: `B1-f${f}-${String(i + 1).padStart(2, '0')}`, form: f, n: i + 1, cando: id, skill: sk, type, q: 'Choose the best answer.', qTr: L15('q') };
+    return type === 'order' ? { ...base, answer: 'We decided to walk home after the film.' } : { ...base, text: 'Man: The museum opens at nine on Sundays.', options: ['At nine', 'At ten', 'At noon', 'At eight'], answer: 0, why: type === 'reply' || type === 'mediate' ? 'It answers the question.' : 'opens at nine' }; };
+  const good = () => ({ v: 1, lv: 'B1', items: [1, 2, 3, 4, 5, 6].flatMap(f => plan.map((p, i) => mk(f, i, p))), candoTr: Object.fromEntries(plan.map(([, sk, j]) => [by(sk)[j], L15('You can')])), notes: ['top', 'good', 'mid', 'low'].flatMap(b => [1, 2].map(v => ({ lv: 'B1', band: b, v, tr: L15('note') }))) });
+  ok(check('B1', good()).length === 0, 'check: đề hợp lệ đạt ' + check('B1', good()).slice(0, 3).join(' | '));
+  const bad = (m, re, msg) => { const d = good(); m(d); ok(check('B1', d).some(e => re.test(e)), 'check bắt: ' + msg); };
+  bad(d => d.items.pop(), /đề 6 có 9\/10/, 'thiếu câu');
+  bad(d => { d.items[1].cando = d.items[0].cando; }, /lặp Can-do/, 'lặp Can-do trong đề');
+  bad(d => { d.items[0].cando = 'R.A1.01'; }, /cấp A1 ≠ B1/, 'Can-do sai cấp');
+  bad(d => { d.items[0].type = 'listen'; }, /không khớp Can-do/, 'kỹ năng không khớp');
+  bad(d => { delete d.items[0].qTr.th; }, /qTr 15/, 'thiếu bản dịch câu hỏi');
+  bad(d => { d.items[0].options[1] = 'at nine'; }, /4 lựa chọn khác nhau/, 'lựa chọn trùng');
+  bad(d => { d.items[0].why = 'closes at five'; }, /trích nguyên văn/, 'why không trích từ text');
+  bad(d => { d.items[6].answer = 'Too short'; }, /5–14 từ/, 'câu sắp xếp quá ngắn');
+  bad(d => { d.items[0].text = Array(81).fill('word').join(' '); }, /quá 80 từ/, 'đoạn đọc quá dài');
+  bad(d => { delete d.candoTr[d.items[0].cando].ar; }, /candoTr .* 15/, 'candoTr thiếu ngôn ngữ');
+  bad(d => { d.notes.pop(); }, /notes low v2/, 'thiếu lời nhận xét'); }
+
 // 9. Nội dung: build khớp nguồn content/cando/monthly
 let built = true; try { execFileSync('node', ['scripts/build-cando.mjs', '--check'], { stdio: 'pipe' }); } catch (e) { built = false; console.log(String(e.stdout || '') + String(e.stderr || '')); }
 ok(built, 'web/cpack/cando khớp content/cando/monthly (node scripts/build-cando.mjs)');
