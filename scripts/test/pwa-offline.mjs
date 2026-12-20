@@ -18,7 +18,7 @@ const server = http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html';
   const f = path.join(ROOT, p); if (!f.startsWith(ROOT) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); return res.end('nf'); }
   let body = fs.readFileSync(f);
-  if (p === '/sw.js' && swBump) body = Buffer.from(String(body).replace(/(const CACHE = ')([^']*)(')/, `$1$2${swBump}$3`));
+  if (p === '/sw.js' && swBump) body = Buffer.from(String(body).replace(/lexkite-\d+(?:-[0-9a-f]+)?(?=['\"])/, m => m + swBump));
   res.writeHead(200, { 'content-type': MIME[p.split('.').pop()] || 'application/octet-stream', 'cache-control': 'no-store' }); res.end(body);
 });
 await new Promise(r => server.listen(0, '127.0.0.1', r));
@@ -35,13 +35,18 @@ const keys = () => page.evaluate(() => caches.keys());
 const view = () => page.evaluate(() => { const v = document.getElementById('view'); return v ? (v.innerText || '').trim().length : -1; });
 const cacheHas = (name, p) => page.evaluate(async ([n, u]) => !!(await (await caches.open(n)).match(u)), [name, p]);
 const cacheName = ks => ks.find(k => /^lexkite-/.test(k));
+// Tên file trong cache khung có thể đã băm (build-hash.mjs: /js/app.<hash>.js) → kiểm theo LOẠI, không theo tên cố định; khi đỏ in rõ mọi cache + khoá để đọc log là biết nguyên nhân
+const keysOf = n => page.evaluate(async n => (await (await caches.open(n)).keys()).map(r => new URL(r.url).pathname), n);
+const dump = async tag => { const out = await page.evaluate(async () => { const o = {}; for (const k of await caches.keys()) o[k] = (await (await caches.open(k)).keys()).map(r => new URL(r.url).pathname); return o; }); for (const [k, v] of Object.entries(out)) console.log(`  ℹ [${tag}] cache ${k}: ${v.length} khoá` + (/^lexkite-/.test(k) ? ' → ' + v.slice(0, 40).join(' ') : '')); };
+const hasShell = ks => ks.includes('/app/') || ks.includes('/app/index.html');
 try {
   // 1. lần đầu: cài sw, cache khung
   await page.goto(`${ORIGIN}/app/?sandbox=1#/welcome/setup`, { waitUntil: 'load' });
   await page.evaluate(() => navigator.serviceWorker.ready); await page.waitForTimeout(1500);
   let ks = await keys(); const C1 = cacheName(ks);
   ok(!!C1, `sw cài xong, có cache khung (${C1})`);
-  ok(await cacheHas(C1, '/app/') && await cacheHas(C1, '/js/app.js') && await cacheHas(C1, '/css/style.css'), 'cache khung có /app/, /js/app.js, /css/style.css');
+  const K1 = C1 ? await keysOf(C1) : []; await dump('sau cài sw');
+  ok(hasShell(K1) && K1.some(k => /\.js$/.test(k)) && K1.some(k => /\.css$/.test(k)), `cache khung có /app/ + ≥1 .js + ≥1 .css (${K1.length} khoá: ${K1.slice(0, 6).join(' ')} …)`);
   // dữ liệu người dùng "ngày 1": phải còn nguyên qua mọi lần cập nhật
   await page.evaluate(async () => { localStorage.setItem('lk-pwa-probe', 'day1'); await (await caches.open('lk-meta')).put('/__probe', new Response('meta')); await (await caches.open('lk-audio')).put('/__probe.mp3', new Response('a')); });
   await page.reload({ waitUntil: 'load' }); await page.waitForTimeout(800);
@@ -57,11 +62,13 @@ try {
   // 3. sw mới
   swBump = '-pwa-test-v2';
   await page.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration('/app/'); await r.update(); });
-  await page.waitForFunction(async () => { const ks = await caches.keys(); return ks.some(k => /-pwa-test-v2$/.test(k)); }, null, { timeout: 15000 }).catch(() => {});
+  const swSrc = await (await fetch(`${ORIGIN}/sw.js`)).text(); ok(swSrc.includes('-pwa-test-v2'), 'máy chủ thử phục vụ sw.js với tên cache mới (nếu đỏ: dòng CACHE trong sw.js dist đổi dạng – ' + (swSrc.match(/.{0,30}lexkite-\d.{0,30}/) || ['không thấy hằng lexkite-<số>'])[0] + ')');
+  for (let i = 0; i < 30 && !(await keys()).some(k => /-pwa-test-v2$/.test(k)); i++) await page.waitForTimeout(500);
   await page.waitForTimeout(1500); ks = await keys(); const C2 = ks.find(k => /-pwa-test-v2$/.test(k));
-  ok(!!C2, `sw mới cài, tạo cache khung mới (${C2})`);
-  ok(!ks.includes(C1), 'cache khung cũ bị xóa khi sw mới kích hoạt');
-  ok(C2 && await cacheHas(C2, '/app/') && await cacheHas(C2, '/js/app.js'), 'cache khung mới có /app/ và /js/app.js');
+  ok(!!C2, `sw mới cài, tạo cache khung mới (${C2}; mọi cache: ${ks.join(', ')})`);
+  ok(!ks.includes(C1), `cache khung cũ bị xóa khi sw mới kích hoạt (còn: ${ks.join(', ')})`);
+  const K2 = C2 ? await keysOf(C2) : []; await dump('sau cập nhật sw');
+  ok(hasShell(K2) && K2.some(k => /\.js$/.test(k)), `cache khung mới có /app/ + ≥1 .js (${K2.length} khoá)`);
   ok(await cacheHas('lk-meta', '/__probe') && await cacheHas('lk-audio', '/__probe.mp3'), 'lk-meta và lk-audio (dữ liệu người dùng) còn nguyên sau cập nhật');
   ok(await page.evaluate(() => localStorage.getItem('lk-pwa-probe')) === 'day1', 'cập nhật: localStorage còn nguyên');
   // 4. sau cập nhật, mất mạng vẫn mở được
