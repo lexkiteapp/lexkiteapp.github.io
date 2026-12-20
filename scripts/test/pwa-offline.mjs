@@ -8,6 +8,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import { noProd } from './lib/no-prod.mjs'; // CI không chạm prod (scripts/test/no-prod-hosts.mjs); route chặn mọi host ngoài localhost đăng ký SAU nên vẫn thắng
 let pw; try { pw = await import('playwright'); } catch (e) { console.log('pwa-offline: playwright chưa cài – bỏ qua'); process.exit(0); }
 const ROOT = path.resolve(process.argv[2] || (fs.existsSync('dist/app/index.html') ? 'dist' : 'web'));
 if (!fs.existsSync(path.join(ROOT, 'sw.js')) || !fs.existsSync(path.join(ROOT, 'app/index.html'))) { console.log(`✗ pwa-offline: ${ROOT} thiếu sw.js hoặc app/index.html`); process.exit(1); }
@@ -26,7 +27,7 @@ const browser = await pw.chromium.launch().catch(e => { console.log('✗ pwa-off
 if (!browser) { server.close(); process.exit(1); }
 const fails = []; let n = 0; const ok = (c, m) => { n++; console.log((c ? '✓ ' : '✗ ') + m); if (!c) fails.push(m); };
 const NETERR = /Failed to fetch|NetworkError|Load failed|net::ERR|fetch|ERR_INTERNET_DISCONNECTED/i; // app đã bắt lỗi mạng; chỉ lỗi logic mới tính
-const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale: 'en-US' });
+const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale: 'en-US' }); await noProd(ctx);
 await ctx.route(u => new URL(u).hostname !== 'localhost', r => r.abort()); // hermetic: không đi ra ngoài
 const page = await ctx.newPage(); const errs = []; let phase = 'online';
 page.on('pageerror', e => { if (!NETERR.test(String(e.message))) errs.push(`${phase}: ${String(e.message).slice(0, 160)}`); });
