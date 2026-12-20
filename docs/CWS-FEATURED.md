@@ -26,7 +26,7 @@ Ký hiệu: ✅ đã đạt · 🟡 đạt một phần / cần kiểm lại · 
 | Video giới thiệu (YouTube) | 🟡 | Không bắt buộc nhưng có điểm cộng – xem `store/chrome/YOUTUBE.md`. |
 | Icon rõ ở 16/32/48/128 | ✅ | `extension/icons/`. |
 | UX tốt, trực quan cho người mới | 🟡 | Kiểm lại luồng lần đầu cài: thẻ chào/hướng dẫn bấm đúp, popup không trống khi chưa có từ. |
-| Trợ năng (accessibility) | ⬜ | Rà nhanh: điều hướng bàn phím trong popup và thẻ tra từ, `aria-label` cho nút chỉ có icon, độ tương phản chữ (chế độ sáng/tối), Esc đóng thẻ. |
+| Trợ năng (accessibility) | 🟡 | Đã có: nút chỉ-biểu-tượng đều có `aria-label` (cổng `scripts/test/ext-a11y.mjs`), Esc đóng thẻ tra từ. Còn rà tay: điều hướng bàn phím trong popup, độ tương phản chữ sáng/tối. |
 | Hỗ trợ & liên hệ phản hồi nhanh | ✅ | Support URL `https://lexkite.com/app/#/contact`, `support@lexkite.com`, nút "Report a problem" trong popup. Mục tiêu: trả lời trong 1–2 ngày. |
 | Đánh giá & trả lời đánh giá | 🟡 | Trả lời **mọi** đánh giá trên https://chromewebstore.google.com/detail/idalfipabpfcajpkfkifbdlpejcdmfcd/reviews (lịch sự, cụ thể, nói rõ bản nào đã sửa). Không mua, không đổi quà lấy đánh giá, không xin đánh giá 5 sao. |
 | Nhà phát triển đã xác minh | 🟡 | Dashboard → Account: xác minh email, thông tin nhà phát triển, (nếu có) website lexkite.com đã xác minh trong Google Search Console – giúp có thêm huy hiệu "Established publisher". |
