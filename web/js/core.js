@@ -231,7 +231,8 @@
   // ---------- Thẻ ----------
   // Ghi tuần tự để các thao tác đọc-sửa-ghi không đè nhau
   let cardLock = Promise.resolve();
-  const serial = fn => (cardLock = cardLock.then(fn, fn));
+  // + Web Locks `lk-cards` chung mọi tab: 2 tab cùng thêm/sửa thẻ không còn đè nhau (scripts/test/multi-tab.mjs); trình duyệt không có navigator.locks → chỉ tuần tự trong tab
+  const serial = fn => { const run = () => { const L = typeof navigator !== 'undefined' && navigator.locks; return L && L.request ? L.request('lk-cards', () => fn()) : fn(); }; return (cardLock = cardLock.then(run, run)); };
   // Khóa duy nhất cho mỗi từ/cụm: chữ thường, gộp khoảng trắng, dấu nháy thẳng → không trùng lặp
   const keyOf = w => String(w || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/\s+/g, ' ').trim();
   // Ngôn ngữ đích (web/js/target.js, docs/specs/target-language.md): thẻ tiếng Anh giữ khóa cũ (không di chuyển dữ liệu);
