@@ -4,7 +4,8 @@ import numpy as np
 MOS_MIN, WER_MAX, EDGE_MAX, GAP_MAX, WPS = 3.5, 0.10, 0.35, 0.8, (0.9, 5.0)
 from whisper_normalizer.english import EnglishTextNormalizer
 from optletter import align as _optalign
-N = EnglishTextNormalizer()
+from spellvar import wrap as _spellwrap
+N = _spellwrap(EnglishTextNormalizer())   # + biến thể chính tả đồng nghĩa cố định (spellvar.py)
 def _num(t):
     """7:45 / 7.45 / $1,250.99 / 3rd: Whisper và văn bản viết số khác nhau → bỏ dấu ngăn trong số và hậu tố thứ tự trước khi so (không đổi ngưỡng WER)."""
     return re.sub(r'\b(\d+)(?:st|nd|rd|th)\b', r'\1', re.sub(r'(?<=\d)[:.,](?=\d)', '', t))
