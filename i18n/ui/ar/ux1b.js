@@ -1,6 +1,7 @@
 /* UI ar – ux1b (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ar"] = Object.assign(D["ar"] || {}, {
 "Bộ từ":"المجموعة",
+"Can-do tháng này":"Can-do هذا الشهر",
 "Chia sẻ":"مشاركة",
 "Chưa mở khóa":"مقفلة",
 "Còn {n} XP":"متبقٍ {n} XP",
@@ -10,6 +11,7 @@
 "Làm mới lúc 0 giờ · {a}/{b}":"يُعاد الضبط عند منتصف الليل · {a}/{b}",
 "Mẹo:":"نصيحة:",
 "Nguồn":"المصدر",
+"Ngày học (30 ngày)":"أيام الدراسة (30 يومًا)",
 "Sắp xếp: dễ quên trước":"الترتيب: مدى التذكّر",
 "Sắp xếp: mới thêm":"الترتيب: الأحدث",
 "Thu gọn":"عرض أقل",
@@ -18,6 +20,7 @@
 "Tăng {n} so với tuần trước":"زيادة {n} عن الأسبوع الماضي",
 "Tổng +{n} XP":"المجموع ‎+{n} XP",
 "Từ đã lưu ({n} đang hiện)":"الكلمات المحفوظة (يظهر {n})",
+"Từ đã nói":"كلمات منطوقة",
 "XP tới cấp {n}":"نقاط XP حتى المستوى {n}",
 "Xem cả {n} huy hiệu":"عرض كل الشارات ({n})",
 "Xem cả {n} từ":"عرض كل الكلمات ({n})",

@@ -110,6 +110,7 @@
         <p class="small muted">${t('Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.')}</p>
         ${d.due ? `<a class="btn primary lg block" href="#/outcome/go">${t('Làm bài đo tháng này')}</a>` : `<p><b>${t('Lần đo tiếp theo: còn {n} ngày', { n: d.days })}</b></p><a class="btn block" href="#/outcome/go">${t('Đo lại ngay')}</a>`}
       </div>
+      ${cdLink()}
       <div class="card"><h2>${t('Chỉ số qua từng lần đo')}</h2><div class="oc-chart">${metrics}</div></div>
       ${checks.length > 1 ? `<div class="card"><h2>${t('Nghe lại: lần đầu và mới nhất')}</h2><div class="oc-cmp">${col(first, t('Lần đầu'))}${col(last, t('Mới nhất'))}</div></div>` : ''}
       <div class="card"><p class="small muted">${t('Ghi âm chỉ lưu trên máy này (giữ lần đầu + 5 lần gần nhất), không gửi đi đâu. Chỉ số và bài viết được đồng bộ khi bạn đăng nhập.')}</p>
@@ -124,6 +125,10 @@
     const del = $('#ocDelAud');
     if (del) del.onclick = async () => { if (!await LXDialog.confirm(t('Xóa mọi ghi âm bài đo trên máy này? Chỉ số và bài viết vẫn giữ.'))) return; for (const k of await clipKeys() || []) await clipDel(k); toast(t('Đã xóa ghi âm')); hub(view); };
   }
+
+  // Lối vào bài Can-do hằng tháng (docs/specs/cando-monthly.md) – chỉ khi đã có nội dung (cpack/cando/index.js) và cờ bật
+  const cdLink = () => { let off = false; try { const f = localStorage.getItem('vb.flag.cando'), v = (JSON.parse(localStorage.getItem('lk.cfg') || '{}') || {}).v || {}; off = f === '0' || (f !== '1' && (v.cando === 0 || v.cando === '0' || v.cando === false)); } catch (e) { off = false; }
+    return !off && Array.isArray(g.CANDO_LEVELS) && g.CANDO_LEVELS.length ? `<a class="card hover row nowrap" href="#/cando" style="color:var(--text)"><span style="font-size:1.6rem">🏅</span><span class="grow"><b>${t('Can-do hằng tháng')}</b><br><span class="small muted">${t('10 câu ngắn mỗi tháng · nhận chứng nhận khi đạt 8/10')}</span></span></a>` : ''; };
 
   // ---------- Bài đo 3 phần ----------
   function run(view) {
