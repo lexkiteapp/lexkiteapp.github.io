@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import { execFileSync } from 'node:child_process';
+import { appSrc } from './lib/app-src.mjs';
 const R = p => fs.readFileSync(new URL('../../' + p, import.meta.url), 'utf8');
 let n = 0, bad = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.log('✗ ' + m); } };
 const ctx = { console }; ctx.self = ctx; vm.createContext(ctx);
@@ -50,7 +51,7 @@ ok(tk.join(' ') !== s && tk.slice().sort().join() === s.split(' ').sort().join()
 ok(C.tokens('Hi there', 7).join(' ') === 'there Hi', 'tokens: 2 từ vẫn đảo');
 
 // 7. Nối route/gói/khung/lối vào + kill switch + dạng lưu khớp PR-A
-const B = R('web/js/bundles.js'), APP = R('web/js/app.js'), UI = R('web/cpack/cando-app/cando.js');
+const B = R('web/js/bundles.js'), APP = appSrc(), UI = R('web/cpack/cando-app/cando.js');
 ok(/cando: \['js\/i18n\/en\/cando\.js'.*'cpack\/cando\/index\.js', 'cpack\/cando-app\/cando-core\.js', 'cpack\/cando-app\/cando\.js'\]/.test(B), 'BUNDLES.cando');
 ok(/outcome: \[[^\]]*'js\/i18n\/en\/cando\.js'[^\]]*'cpack\/cando\/index\.js'/.test(B), 'gói outcome có index + chuỗi lối vào');
 ok(/\n {4}cando: 'cando',/.test(APP), 'ROUTE_BUNDLE.cando');

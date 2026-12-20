@@ -4,6 +4,8 @@
 //   bản dịch đủ 15 ngôn ngữ (qTr, candoTr, notes 4 dải × 2). Lỗi → exit 1 (scripts/test/cando-monthly.mjs chạy --check).
 // Chạy: node scripts/build-cando.mjs [--check]
 import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 const ROOT = new URL('../', import.meta.url), P = p => new URL(p, ROOT);
 const CHECK = process.argv.includes('--check'), LV = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const OBJ = new Map(JSON.parse(fs.readFileSync(P('content/framework/lkf.json'), 'utf8')).objectives.map(o => [o.id, o]));
@@ -56,4 +58,4 @@ function main() {
   if (bad) process.exit(1);
   console.log(`✓ build-cando: ${have.length ? have.join(' ') : 'chưa có cấp nào'}${CHECK ? ' (khớp)' : ''}`);
 }
-if (process.argv[1] && new URL(import.meta.url).pathname.endsWith('/scripts/build-cando.mjs') && process.argv[1].endsWith('build-cando.mjs')) main(); // import { check } (test) không chạy build
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) main(); // import { check } (test) không chạy build
