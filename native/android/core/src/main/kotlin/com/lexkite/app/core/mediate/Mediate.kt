@@ -77,7 +77,7 @@ object Mediate {
         val used = mutableMapOf('f' to 0, 'm' to 0)
         src?.lines?.map { it.first }?.distinct()?.forEachIndexed { i, s ->
             val g = if (FEM.containsMatchIn(s)) 'f' else if (MAS.containsMatchIn(s)) 'm' else if (NEUTRAL.containsMatchIn(s)) (if (i % 2 == 1) 'f' else 'm') else if (FEM_END.containsMatchIn(s)) 'f' else 'm'
-            val n = used.getValue(g); used[g] = n + 1; out[s] = POOL.getValue(g)[n % 3]
+            val n = used.getValue(g); used[g] = n + 1; out[s] = POOL.getValue(g).let { it[n % it.size] }
         }
         return out
     }
