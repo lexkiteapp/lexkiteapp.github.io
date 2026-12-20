@@ -1,5 +1,5 @@
 {
- "total": 94.9,
+ "total": 95,
  "areas": {
   "grammar": {
    "name": "Ngữ pháp",
@@ -42,13 +42,13 @@
   "vocab": {
    "name": "Bộ từ",
    "units": 121,
-   "score": 85.1,
+   "score": 85.5,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 96.7,
-    "e": 86.9,
+    "e": 88.4,
     "f": 88.6,
     "g": null,
     "h": null,
@@ -60,19 +60,19 @@
   },
   "skills": {
    "name": "Kỹ năng",
-   "units": 583,
+   "units": 660,
    "score": 96.6,
    "crit": {
-    "a": 87.2,
+    "a": 93.5,
     "b": null,
     "c": 98.8,
     "d": 99.7,
     "e": 99.6,
-    "f": 96.4,
-    "g": 99.3,
+    "f": 97.1,
+    "g": 99.1,
     "h": null,
     "i": 100,
-    "j": 86.8,
+    "j": 82.2,
     "k": null,
     "l": 100
    }
@@ -3786,13 +3786,13 @@
    "id": "ngsl1",
    "title": "ngsl1",
    "level": "A1",
-   "score": 80.3,
+   "score": 86.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.89,
-    "e": 0.56,
+    "e": 0.78,
     "f": 0.88,
     "g": null,
     "h": null,
@@ -3801,22 +3801,20 @@
     "k": 0.75,
     "l": null
    },
-   "fix": [
-    "ví dụ: thiếu collocation/đồng nghĩa"
-   ]
+   "fix": []
   },
   {
    "area": "vocab",
    "id": "ngsl2",
    "title": "ngsl2",
    "level": "A2",
-   "score": 81,
+   "score": 87.3,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.91,
-    "e": 0.57,
+    "e": 0.81,
     "f": 0.96,
     "g": null,
     "h": null,
@@ -3825,22 +3823,20 @@
     "k": 0.59,
     "l": null
    },
-   "fix": [
-    "ví dụ: thiếu collocation/đồng nghĩa"
-   ]
+   "fix": []
   },
   {
    "area": "vocab",
    "id": "ngsl3",
    "title": "ngsl3",
    "level": "A2",
-   "score": 81.1,
+   "score": 86.4,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.94,
-    "e": 0.58,
+    "e": 0.78,
     "f": 0.96,
     "g": null,
     "h": null,
@@ -3849,22 +3845,20 @@
     "k": 0.52,
     "l": null
    },
-   "fix": [
-    "ví dụ: thiếu collocation/đồng nghĩa"
-   ]
+   "fix": []
   },
   {
    "area": "vocab",
    "id": "ngsl4",
    "title": "ngsl4",
    "level": "A2",
-   "score": 79,
+   "score": 84.7,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.95,
-    "e": 0.54,
+    "e": 0.76,
     "f": 0.97,
     "g": null,
     "h": null,
@@ -3874,8 +3868,7 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 37%",
-    "ví dụ: thiếu collocation/đồng nghĩa"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 37%"
    ]
   },
   {
@@ -3883,13 +3876,13 @@
    "id": "ngsl5",
    "title": "ngsl5",
    "level": "B1",
-   "score": 80.6,
+   "score": 84.5,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.96,
-    "e": 0.57,
+    "e": 0.72,
     "f": 0.97,
     "g": null,
     "h": null,
@@ -3899,8 +3892,7 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 40%",
-    "ví dụ: thiếu collocation/đồng nghĩa"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 40%"
    ]
   },
   {
@@ -3908,13 +3900,13 @@
    "id": "ngsl6",
    "title": "ngsl6",
    "level": "B1",
-   "score": 80.4,
+   "score": 84.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.99,
-    "e": 0.57,
+    "e": 0.71,
     "f": 0.97,
     "g": null,
     "h": null,
@@ -3924,8 +3916,7 @@
     "l": null
    },
    "fix": [
-    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 32%",
-    "ví dụ: thiếu collocation/đồng nghĩa"
+    "mẹo nhớ cho từ dễ nhầm (gold \"why\"): 32%"
    ]
   },
   {
@@ -3933,13 +3924,13 @@
    "id": "ngsl7",
    "title": "ngsl7",
    "level": "B1",
-   "score": 78.9,
+   "score": 82.3,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.55,
+    "e": 0.69,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -3958,13 +3949,13 @@
    "id": "ngsl8",
    "title": "ngsl8",
    "level": "B1",
-   "score": 78.5,
+   "score": 80.8,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.56,
+    "e": 0.65,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -3983,13 +3974,13 @@
    "id": "ngsl9",
    "title": "ngsl9",
    "level": "B2",
-   "score": 79.8,
+   "score": 82.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.56,
+    "e": 0.66,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -4008,7 +3999,7 @@
    "id": "ngsl10",
    "title": "ngsl10",
    "level": "B2",
-   "score": 87.9,
+   "score": 88,
    "crit": {
     "a": null,
     "b": null,
@@ -4606,13 +4597,13 @@
    "id": "everyday",
    "title": "everyday",
    "level": "B1",
-   "score": 85,
+   "score": 87.7,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.96,
-    "e": 0.58,
+    "e": 0.69,
     "f": 0.97,
     "g": null,
     "h": null,
@@ -5535,13 +5526,13 @@
    "id": "toeic1",
    "title": "toeic1",
    "level": "B1",
-   "score": 82.7,
+   "score": 83,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.88,
-    "e": 0.79,
+    "e": 0.8,
     "f": 0.97,
     "g": null,
     "h": null,
@@ -5559,13 +5550,13 @@
    "id": "toeic2",
    "title": "toeic2",
    "level": "B1",
-   "score": 83.8,
+   "score": 84.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.94,
-    "e": 0.82,
+    "e": 0.84,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -5607,13 +5598,13 @@
    "id": "toeic4",
    "title": "toeic4",
    "level": "B2",
-   "score": 85,
+   "score": 85.5,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.78,
+    "e": 0.8,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -5631,13 +5622,13 @@
    "id": "toeic5",
    "title": "toeic5",
    "level": "B2",
-   "score": 84,
+   "score": 84.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.96,
-    "e": 0.82,
+    "e": 0.83,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -5655,13 +5646,13 @@
    "id": "toeic6",
    "title": "toeic6",
    "level": "B1",
-   "score": 82.8,
+   "score": 83.1,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.92,
-    "e": 0.8,
+    "e": 0.82,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -5679,13 +5670,13 @@
    "id": "toeic7",
    "title": "toeic7",
    "level": "B2",
-   "score": 85.9,
+   "score": 86.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.84,
+    "e": 0.87,
     "f": 0.99,
     "g": null,
     "h": null,
@@ -5703,13 +5694,13 @@
    "id": "toeic8",
    "title": "toeic8",
    "level": "B2",
-   "score": 83.9,
+   "score": 84.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.93,
-    "e": 0.86,
+    "e": 0.88,
     "f": 0.97,
     "g": null,
     "h": null,
@@ -5727,13 +5718,13 @@
    "id": "toeic9",
    "title": "toeic9",
    "level": "B2",
-   "score": 85.8,
+   "score": 86.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.87,
+    "e": 0.88,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -5751,13 +5742,13 @@
    "id": "toeic10",
    "title": "toeic10",
    "level": "B2",
-   "score": 84.7,
+   "score": 85.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.96,
-    "e": 0.84,
+    "e": 0.86,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -5988,13 +5979,13 @@
    "id": "bsl1",
    "title": "bsl1",
    "level": "B2",
-   "score": 85.6,
+   "score": 86.2,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.91,
+    "e": 0.93,
     "f": 0.97,
     "g": null,
     "h": null,
@@ -6012,13 +6003,13 @@
    "id": "bsl2",
    "title": "bsl2",
    "level": "B2",
-   "score": 87.4,
+   "score": 87.9,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.93,
+    "e": 0.95,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -6036,13 +6027,13 @@
    "id": "bsl3",
    "title": "bsl3",
    "level": "B2",
-   "score": 87.3,
+   "score": 87.7,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.94,
+    "e": 0.96,
     "f": 0.97,
     "g": null,
     "h": null,
@@ -6060,7 +6051,7 @@
    "id": "bsl4",
    "title": "bsl4",
    "level": "B2",
-   "score": 88.1,
+   "score": 88.2,
    "crit": {
     "a": null,
     "b": null,
@@ -6084,13 +6075,13 @@
    "id": "bsl5",
    "title": "bsl5",
    "level": "B2",
-   "score": 88.6,
+   "score": 89,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 1,
-    "e": 0.94,
+    "e": 0.95,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -6108,13 +6099,13 @@
    "id": "bsl6",
    "title": "bsl6",
    "level": "B1",
-   "score": 85.5,
+   "score": 85.8,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.95,
-    "e": 0.93,
+    "e": 0.94,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -6132,13 +6123,13 @@
    "id": "dom-it",
    "title": "dom-it",
    "level": "B2",
-   "score": 82.1,
+   "score": 82.3,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.67,
+    "e": 0.68,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -6182,13 +6173,13 @@
    "id": "dom-med",
    "title": "dom-med",
    "level": "B2",
-   "score": 82.6,
+   "score": 82.8,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.98,
-    "e": 0.71,
+    "e": 0.72,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -6206,7 +6197,7 @@
    "id": "dom-eng",
    "title": "dom-eng",
    "level": "B2",
-   "score": 81.2,
+   "score": 81.3,
    "crit": {
     "a": null,
     "b": null,
@@ -6231,13 +6222,13 @@
    "id": "dom-law",
    "title": "dom-law",
    "level": "B2",
-   "score": 83.5,
+   "score": 83.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.8,
+    "e": 0.81,
     "f": 0.94,
     "g": null,
     "h": null,
@@ -6255,13 +6246,13 @@
    "id": "dom-mkt",
    "title": "dom-mkt",
    "level": "B2",
-   "score": 80.2,
+   "score": 80.5,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.97,
-    "e": 0.65,
+    "e": 0.66,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -6280,7 +6271,7 @@
    "id": "dom-env",
    "title": "dom-env",
    "level": "B2",
-   "score": 81.4,
+   "score": 81.5,
    "crit": {
     "a": null,
     "b": null,
@@ -6305,13 +6296,13 @@
    "id": "dom-hosp",
    "title": "dom-hosp",
    "level": "B1",
-   "score": 79.5,
+   "score": 79.6,
    "crit": {
     "a": null,
     "b": null,
     "c": null,
     "d": 0.87,
-    "e": 0.63,
+    "e": 0.64,
     "f": 0.98,
     "g": null,
     "h": null,
@@ -6355,7 +6346,7 @@
    "id": "dom-log",
    "title": "dom-log",
    "level": "B2",
-   "score": 81.2,
+   "score": 81.4,
    "crit": {
     "a": null,
     "b": null,
@@ -8583,15 +8574,15 @@
    "id": "read:language-extinction",
    "title": "The Silent Loss of Languages",
    "level": "C1",
-   "score": 83.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 0.9,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -8599,7 +8590,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8608,9 +8598,9 @@
    "id": "read:space-debris",
    "title": "The Growing Problem of Space Debris",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -8624,7 +8614,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8708,15 +8697,15 @@
    "id": "read:ageing-healthcare",
    "title": "Ageing Populations and Healthcare",
    "level": "C1",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -8724,7 +8713,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9059,9 +9047,9 @@
    "id": "read:ai-medicine",
    "title": "Artificial Intelligence at the Bedside",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9075,7 +9063,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9084,9 +9071,9 @@
    "id": "read:silk-road",
    "title": "Beyond Silk: The Ancient Trade Routes of Asia",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9100,7 +9087,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9109,9 +9095,9 @@
    "id": "read:attention-economy",
    "title": "The Attention Economy",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9125,7 +9111,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9134,9 +9119,9 @@
    "id": "read:rewilding",
    "title": "Rewilding: Letting Nature Take the Lead",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9150,7 +9135,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9159,9 +9143,9 @@
    "id": "read:placebo-effect",
    "title": "The Curious Power of the Placebo",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9175,7 +9159,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9184,9 +9167,9 @@
    "id": "read:basic-income",
    "title": "Universal Basic Income: Utopia or Necessity?",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9200,7 +9183,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9209,9 +9191,9 @@
    "id": "read:antibiotic-resistance",
    "title": "The Slow Pandemic: Antibiotic Resistance",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9225,7 +9207,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9810,9 +9791,9 @@
    "id": "read:free-shipping",
    "title": "The Economics of \"Free\" Shipping",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9826,7 +9807,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9835,9 +9815,9 @@
    "id": "read:noise-pollution",
    "title": "Noise: The Invisible Pollutant",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9851,7 +9831,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9860,9 +9839,9 @@
    "id": "read:history-of-weekend",
    "title": "How the Weekend Was Invented",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9876,7 +9855,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9885,15 +9863,15 @@
    "id": "read:decision-fatigue",
    "title": "Too Many Choices?",
    "level": "C1",
-   "score": 85.1,
+   "score": 91.1,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.88,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -9901,7 +9879,7 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
+    "phản hồi: giải thích chưa cụ thể",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10534,9 +10512,9 @@
    "id": "read:c2-linguistic-relativity",
    "title": "Does Language Shape Thought?",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10550,7 +10528,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10559,15 +10536,15 @@
    "id": "read:c2-tragedy-commons",
    "title": "The Commons Revisited",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10575,7 +10552,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10584,15 +10560,15 @@
    "id": "read:c2-neuroplasticity",
    "title": "The Brain That Rewires Itself",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10600,7 +10576,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10609,15 +10584,15 @@
    "id": "read:c2-translation-untranslatable",
    "title": "The Myth of the Untranslatable Word",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10625,7 +10600,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10634,9 +10608,9 @@
    "id": "read:c2-medieval-plague",
    "title": "After the Black Death",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10650,7 +10624,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10659,9 +10632,9 @@
    "id": "read:c2-modern-architecture",
    "title": "Form, Function and the Fate of Concrete",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10675,7 +10648,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10684,15 +10656,15 @@
    "id": "read:c2-moral-luck",
    "title": "Moral Luck",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10700,7 +10672,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10709,9 +10680,9 @@
    "id": "read:c2-antibiotic-resistance",
    "title": "The Slow Failure of Antibiotics",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10725,7 +10696,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10734,15 +10704,15 @@
    "id": "read:c2-novel-form",
    "title": "Why We Still Read Novels",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10750,7 +10720,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10759,15 +10728,15 @@
    "id": "read:c2-gig-economy",
    "title": "Flexibility at a Price",
    "level": "C2",
-   "score": 85.1,
+   "score": 91.1,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.88,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10775,7 +10744,7 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
+    "phản hồi: giải thích chưa cụ thể",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10784,15 +10753,15 @@
    "id": "read:c2-dead-languages",
    "title": "The Last Speakers",
    "level": "C2",
-   "score": 85.1,
+   "score": 91.1,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.88,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10800,7 +10769,7 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
+    "phản hồi: giải thích chưa cụ thể",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10809,15 +10778,15 @@
    "id": "read:c2-music-cognition",
    "title": "Why Music Moves Us",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10825,7 +10794,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10834,15 +10802,15 @@
    "id": "read:c2-urban-heat",
    "title": "Cities Under Heat",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10850,7 +10818,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10859,15 +10826,15 @@
    "id": "read:c2-scientific-method",
    "title": "Falsification and Its Discontents",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10875,7 +10842,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10884,15 +10850,15 @@
    "id": "read:c2-attention-economy",
    "title": "The Price of Attention",
    "level": "C2",
-   "score": 85.1,
+   "score": 91.1,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.88,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10900,7 +10866,7 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
+    "phản hồi: giải thích chưa cụ thể",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10909,15 +10875,15 @@
    "id": "read:c2-memory-reliability",
    "title": "The Unreliable Witness",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10925,7 +10891,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10934,9 +10899,9 @@
    "id": "read:c2-economic-growth",
    "title": "Is Growth Everything?",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10950,7 +10915,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -11034,15 +10998,15 @@
    "id": "read:c1-remote-work",
    "title": "The Office Reconsidered",
    "level": "C1",
-   "score": 85.1,
+   "score": 91.1,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.88,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -11050,7 +11014,7 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
+    "phản hồi: giải thích chưa cụ thể",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -11059,9 +11023,9 @@
    "id": "read:c1-microplastics",
    "title": "The Particles We Cannot See",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -11075,7 +11039,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -11084,7 +11047,7 @@
    "id": "read:cam-night-market",
    "title": "The Return of the Night Market",
    "level": "B2",
-   "score": 75.8,
+   "score": 82.3,
    "crit": {
     "a": 0.5,
     "b": null,
@@ -11095,7 +11058,7 @@
     "g": 1,
     "h": null,
     "i": 1,
-    "j": 0,
+    "j": 0.5,
     "k": null,
     "l": 1
    },
@@ -11109,7 +11072,7 @@
    "id": "read:cam-remote-teams",
    "title": "Working Together from a Distance",
    "level": "B2",
-   "score": 75.8,
+   "score": 82.3,
    "crit": {
     "a": 0.5,
     "b": null,
@@ -11120,7 +11083,7 @@
     "g": 1,
     "h": null,
     "i": 1,
-    "j": 0,
+    "j": 0.5,
     "k": null,
     "l": 1
    },
@@ -11134,23 +11097,23 @@
    "id": "read:cam-quiet-cities",
    "title": "Cities Learn to Be Quieter",
    "level": "C1",
-   "score": 75.8,
+   "score": 89.3,
    "crit": {
-    "a": 0.5,
+    "a": 0.88,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.93,
     "h": null,
     "i": 1,
-    "j": 0,
+    "j": 0.5,
     "k": null,
     "l": 1
    },
    "fix": [
-    "truy hồi: 4 câu hỏi (cần ≥ 8)",
+    "truy hồi: 7 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -11159,7 +11122,7 @@
    "id": "read:cam-museum-change",
    "title": "Why Museums Are Changing",
    "level": "B2",
-   "score": 75.8,
+   "score": 82.3,
    "crit": {
     "a": 0.5,
     "b": null,
@@ -11170,7 +11133,7 @@
     "g": 1,
     "h": null,
     "i": 1,
-    "j": 0,
+    "j": 0.5,
     "k": null,
     "l": 1
    },
@@ -11520,14 +11483,14 @@
    "id": "read:second-hand-economy",
    "title": "The Rise of the Second-Hand Economy",
    "level": "B2",
-   "score": 93,
+   "score": 93.5,
    "crit": {
     "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
-    "f": 0.95,
+    "f": 1,
     "g": 1,
     "h": null,
     "i": 1,
@@ -11536,7 +11499,6 @@
     "l": 1
    },
    "fix": [
-    "audio 95%",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -11617,14 +11579,14 @@
    "id": "read:trust-in-online-reviews",
    "title": "How Far Can We Trust Online Reviews?",
    "level": "B2",
-   "score": 92.9,
+   "score": 93.5,
    "crit": {
     "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
-    "f": 0.95,
+    "f": 1,
     "g": 1,
     "h": null,
     "i": 1,
@@ -11633,7 +11595,6 @@
     "l": 1
    },
    "fix": [
-    "audio 95%",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -11641,6 +11602,1856 @@
    "area": "skills",
    "id": "read:weather-and-mood",
    "title": "Does the Weather Change Our Mood?",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:a-farewell-to-the-team",
+   "title": "A Farewell to the Team",
+   "level": "C1",
+   "score": 92.3,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 0.94,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:a-proposal-for-the-school-canteen",
+   "title": "A Proposal for a New School Canteen",
+   "level": "C1",
+   "score": 92.3,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 0.94,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:fast-fashion-and-the-long-view",
+   "title": "Fast Fashion and the Long View",
+   "level": "C1",
+   "score": 92.3,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 0.94,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:how-bridges-carry-weight",
+   "title": "How Bridges Carry Weight",
+   "level": "C1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:how-cities-forget-their-floods",
+   "title": "How Cities Forget Their Floods",
+   "level": "C1",
+   "score": 92.3,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 0.94,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:installing-a-rainwater-system",
+   "title": "Installing a Rainwater Collection System",
+   "level": "C1",
+   "score": 92.3,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 0.94,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:minutes-library-extension-meeting",
+   "title": "Minutes of the Library Extension Meeting",
+   "level": "C1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:storms-seeds-and-spin",
+   "title": "Storms, Seeds and Spin: Metaphor in the News",
+   "level": "C1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-case-for-boredom",
+   "title": "The Case for Boredom",
+   "level": "C1",
+   "score": 92.3,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 0.94,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-fine-print-of-free-trials",
+   "title": "The Fine Print of Free Trials",
+   "level": "C1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-night-train-to-the-coast",
+   "title": "The Night Train to the Coast",
+   "level": "C1",
+   "score": 92.3,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 0.94,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-quiet-power-of-hedging",
+   "title": "The Quiet Power of Hedging",
+   "level": "C1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:three-reviews-one-restaurant",
+   "title": "Three Reviews, One Restaurant",
+   "level": "C1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:travelling-through-a-lens",
+   "title": "Travelling Through a Lens",
+   "level": "C1",
+   "score": 92.3,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 0.94,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:urban-heat-and-the-politics-of-shade",
+   "title": "Urban Heat and the Politics of Shade",
+   "level": "C1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:what-a-small-study-can-tell-us",
+   "title": "What a Small Study Can and Cannot Tell Us",
+   "level": "C1",
+   "score": 92.3,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 0.94,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:what-translators-cannot-carry",
+   "title": "What Translators Cannot Carry Across",
+   "level": "C1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:a-day-without-a-car",
+   "title": "A Day Without a Car",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:a-letter-from-a-new-city",
+   "title": "A Letter From a New City",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:breakfast-around-the-world",
+   "title": "Breakfast Around the World",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:craft-skills-comeback",
+   "title": "The Comeback of Craft Skills",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:dark-sky-reserves",
+   "title": "Protecting the Night Sky",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:growing-herbs-on-a-windowsill",
+   "title": "Growing Herbs on a Windowsill",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:hidden-costs-of-convenience",
+   "title": "The Hidden Costs of Convenience",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:how-to-fall-asleep-faster",
+   "title": "How to Fall Asleep More Easily",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:learning-a-song-by-ear",
+   "title": "Learning a Song by Ear",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:moving-abroad-for-work",
+   "title": "Moving Abroad for Work: The Reality",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:office-recycling-rules",
+   "title": "New Recycling Rules at the Office",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:reading-on-screens",
+   "title": "Reading on Screens or on Paper?",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:shared-bikes-in-town",
+   "title": "Shared Bikes in the Town Centre",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:sleep-and-shift-work",
+   "title": "Working Through the Night",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-future-of-the-high-street",
+   "title": "The Future of the High Street",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-psychology-of-queues",
+   "title": "The Psychology of Queues",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-quiet-carriage",
+   "title": "The Quiet Carriage",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:translating-humour",
+   "title": "Can Humour Be Translated?",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:why-we-lose-our-keys",
+   "title": "Why We Keep Losing Our Keys",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:why-we-love-lists",
+   "title": "Why We Love Lists",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:a-weekend-at-a-farm-stay",
+   "title": "A Weekend at a Farm Stay",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:a-year-of-no-shopping",
+   "title": "A Year Without New Clothes",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:festivals-and-local-economies",
+   "title": "Festivals and Local Economies",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:how-maps-shape-our-view",
+   "title": "How Maps Shape Our View of the World",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:how-to-book-a-doctor-appointment",
+   "title": "How to Book a Doctor's Appointment",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:learning-english-through-films",
+   "title": "Learning English Through Films",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:learning-from-failure",
+   "title": "Learning From Failure at Work",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:microbes-in-our-food",
+   "title": "Microbes and the Food We Eat",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:open-plan-or-private",
+   "title": "Open-Plan or Private Offices?",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:stargazing-for-beginners",
+   "title": "Stargazing for Beginners",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-ethics-of-pet-ownership",
+   "title": "The Ethics of Pet Ownership",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-joy-of-a-library-card",
+   "title": "The Joy of a Library Card",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-limits-of-multitasking",
+   "title": "The Limits of Multitasking",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-office-lunch-club",
+   "title": "The Office Lunch Club",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-rise-of-remote-learning",
+   "title": "The Rise of Remote Learning",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-school-sports-day",
+   "title": "The School Sports Day",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:walking-as-urban-planning",
+   "title": "Designing Cities for Walkers",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:what-is-a-smart-meter",
+   "title": "What Is a Smart Meter?",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:why-we-collect-things",
+   "title": "Why We Collect Things",
+   "level": "B1",
+   "score": 91.6,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 0.85,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "audio 85%",
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:why-we-over-plan-trips",
+   "title": "Why We Over-Plan Our Trips",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:a-holiday-booking-confirmation",
+   "title": "Your Holiday Booking Confirmation",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:a-picnic-in-the-rain",
+   "title": "A Picnic in the Rain",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:a-winter-walk-in-the-hills",
+   "title": "A Winter Walk in the Hills",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:an-electric-bus-trial",
+   "title": "An Electric Bus Trial",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:cities-and-wildlife",
+   "title": "When Wildlife Moves Into the City",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:customer-reviews-and-trust",
+   "title": "Customer Reviews and Trust",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:healthy-snacks-at-school",
+   "title": "Healthy Snacks at School",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:how-bees-make-honey",
+   "title": "How Bees Make Honey",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:how-languages-borrow-words",
+   "title": "How Languages Borrow Words",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:invisible-labour",
+   "title": "The Invisible Work We Never Count",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:learning-a-musical-instrument-late",
+   "title": "Learning an Instrument Later in Life",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:memory-and-smell",
+   "title": "Memory and the Sense of Smell",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:renewable-energy-storage",
+   "title": "Storing Renewable Energy",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-appeal-of-minimalist-design",
+   "title": "The Appeal of Minimalist Design",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-business-of-sport-clubs",
+   "title": "Why Local Sports Clubs Struggle",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-economics-of-attention-at-work",
+   "title": "Interruptions at Work",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:the-gap-year-debate",
+   "title": "The Gap Year Debate",
+   "level": "B2",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:using-the-self-checkout",
+   "title": "Using the Self-Checkout",
+   "level": "B1",
+   "score": 93.5,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 1,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:why-we-need-friends",
+   "title": "Why Friends Matter",
+   "level": "B1",
+   "score": 92.8,
+   "crit": {
+    "a": 1,
+    "b": null,
+    "c": null,
+    "d": 1,
+    "e": null,
+    "f": 0.94,
+    "g": 1,
+    "h": null,
+    "i": 1,
+    "j": 0.5,
+    "k": null,
+    "l": 1
+   },
+   "fix": [
+    "audio 94%",
+    "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
+   ]
+  },
+  {
+   "area": "skills",
+   "id": "read:writing-a-thank-you-note",
+   "title": "Writing a Good Thank-You Note",
    "level": "B1",
    "score": 93.5,
    "crit": {
