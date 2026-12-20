@@ -1,7 +1,7 @@
 {
- "_doc": "Ảnh khẩu hình L1 (Muse đợt 18): 26 âm, mỗi ảnh vuông 1:1 gồm HAI mặt cắt cạnh nhau – trái = lỗi hay gặp (cam), phải = đúng (xanh ngọc); không chữ. Khoá = id âm trong content/pron/l1-hard. URL = base + h + \"-480.\" + webp|avif (kho m4 qua blog-media-push, ≤ 100 KB/tệp). Chưa nối UI: chờ PR nạp l1-hard (4682/4684/4719).",
+ "_doc": "Ảnh khẩu hình L1 (Muse đợt 18 + 21): 52 ảnh (26 âm + 8 ảnh lỗi thứ hai, khoá <ipa>~b + 18 âm bổ sung), mỗi ảnh vuông 1:1 gồm HAI mặt cắt cạnh nhau – trái = lỗi hay gặp (cam), phải = đúng (xanh ngọc); không chữ. Khoá = id âm trong content/pron/l1-hard. URL = base + h + \"-480.\" + webp|avif (kho m4 qua blog-media-push, ≤ 100 KB/tệp). Chưa nối UI: chờ PR nạp l1-hard (4682/4684/4719).",
  "base": "https://media.lexkite.com/blog/p/",
- "count": 26,
+ "count": 52,
  "items": {
   "p": {
    "h": "bcb2dc5c5de45ad5",
@@ -236,6 +236,240 @@
    "h_px": 480,
    "webp": 9178,
    "avif": 5717
+  },
+  "iː": {
+   "h": "78b3a1c4cf6ef6bc",
+   "n": 1,
+   "slug": "ii",
+   "w": 480,
+   "h_px": 480,
+   "webp": 10500,
+   "avif": 6908
+  },
+  "ɑː": {
+   "h": "a36445a471cd5f6c",
+   "n": 5,
+   "slug": "aa",
+   "w": 480,
+   "h_px": 480,
+   "webp": 10438,
+   "avif": 7282
+  },
+  "ɔː": {
+   "h": "7dc908f64ac62b3c",
+   "n": 7,
+   "slug": "oo",
+   "w": 480,
+   "h_px": 480,
+   "webp": 11238,
+   "avif": 7705
+  },
+  "uː": {
+   "h": "58e88ec5fb7f2dd8",
+   "n": 9,
+   "slug": "uu",
+   "w": 480,
+   "h_px": 480,
+   "webp": 10426,
+   "avif": 7063
+  },
+  "aɪ": {
+   "h": "6188c5c27d869598",
+   "n": 14,
+   "slug": "ai",
+   "w": 480,
+   "h_px": 480,
+   "webp": 12378,
+   "avif": 8424
+  },
+  "ɔɪ": {
+   "h": "6c580f212d60bc2c",
+   "n": 15,
+   "slug": "oi",
+   "w": 480,
+   "h_px": 480,
+   "webp": 11334,
+   "avif": 7466
+  },
+  "aʊ": {
+   "h": "ff3a9b093feac669",
+   "n": 16,
+   "slug": "au",
+   "w": 480,
+   "h_px": 480,
+   "webp": 11040,
+   "avif": 7138
+  },
+  "ɪə": {
+   "h": "8da0912cdac631a0",
+   "n": 18,
+   "slug": "ia",
+   "w": 480,
+   "h_px": 480,
+   "webp": 11926,
+   "avif": 8389
+  },
+  "eə": {
+   "h": "a71dfae71b86d658",
+   "n": 19,
+   "slug": "ea",
+   "w": 480,
+   "h_px": 480,
+   "webp": 13626,
+   "avif": 8994
+  },
+  "ʊə": {
+   "h": "cabc0e8a566578a9",
+   "n": 20,
+   "slug": "ua",
+   "w": 480,
+   "h_px": 480,
+   "webp": 9428,
+   "avif": 6283
+  },
+  "b": {
+   "h": "801a02e9fb7c7a95",
+   "n": 22,
+   "slug": "b",
+   "w": 480,
+   "h_px": 480,
+   "webp": 11866,
+   "avif": 7520
+  },
+  "t": {
+   "h": "0c8f591f082ed247",
+   "n": 23,
+   "slug": "t",
+   "w": 480,
+   "h_px": 480,
+   "webp": 13888,
+   "avif": 8700
+  },
+  "d": {
+   "h": "8e9eb8eb4c54525c",
+   "n": 24,
+   "slug": "d",
+   "w": 480,
+   "h_px": 480,
+   "webp": 11224,
+   "avif": 7278
+  },
+  "k": {
+   "h": "275c417dd19d138b",
+   "n": 25,
+   "slug": "k",
+   "w": 480,
+   "h_px": 480,
+   "webp": 12016,
+   "avif": 7894
+  },
+  "g": {
+   "h": "cd82fd1681dbf4df",
+   "n": 26,
+   "slug": "g",
+   "w": 480,
+   "h_px": 480,
+   "webp": 10344,
+   "avif": 7289
+  },
+  "v~b": {
+   "h": "d9af351b1d7e5813",
+   "n": 28,
+   "slug": "v-b",
+   "w": 480,
+   "h_px": 480,
+   "webp": 11508,
+   "avif": 7854
+  },
+  "θ~b": {
+   "h": "d8df276a1194ee58",
+   "n": 29,
+   "slug": "th-b",
+   "w": 480,
+   "h_px": 480,
+   "webp": 10770,
+   "avif": 7234
+  },
+  "ð~b": {
+   "h": "cabe3fb168ba15fa",
+   "n": 30,
+   "slug": "dh-b",
+   "w": 480,
+   "h_px": 480,
+   "webp": 11208,
+   "avif": 7918
+  },
+  "ʃ~b": {
+   "h": "6659b5595cc621f6",
+   "n": 33,
+   "slug": "sh-b",
+   "w": 480,
+   "h_px": 480,
+   "webp": 11472,
+   "avif": 7832
+  },
+  "h~b": {
+   "h": "7ab93804a156001d",
+   "n": 35,
+   "slug": "h-b",
+   "w": 480,
+   "h_px": 480,
+   "webp": 10516,
+   "avif": 7077
+  },
+  "m": {
+   "h": "6a14ef7eb43ff929",
+   "n": 38,
+   "slug": "m",
+   "w": 480,
+   "h_px": 480,
+   "webp": 13542,
+   "avif": 9113
+  },
+  "n": {
+   "h": "ca445ef40461d2a3",
+   "n": 39,
+   "slug": "n",
+   "w": 480,
+   "h_px": 480,
+   "webp": 12788,
+   "avif": 8484
+  },
+  "l~b": {
+   "h": "03f77c0694ddf27a",
+   "n": 41,
+   "slug": "l-b",
+   "w": 480,
+   "h_px": 480,
+   "webp": 13564,
+   "avif": 8950
+  },
+  "r~b": {
+   "h": "c37a9072c1d72a29",
+   "n": 42,
+   "slug": "r-b",
+   "w": 480,
+   "h_px": 480,
+   "webp": 14092,
+   "avif": 9456
+  },
+  "w~b": {
+   "h": "cd839f0e59b23ebd",
+   "n": 43,
+   "slug": "w-b",
+   "w": 480,
+   "h_px": 480,
+   "webp": 10268,
+   "avif": 7126
+  },
+  "j": {
+   "h": "ff50cb4c4d7bbb3c",
+   "n": 44,
+   "slug": "y",
+   "w": 480,
+   "h_px": 480,
+   "webp": 12036,
+   "avif": 8004
   }
  }
 }
