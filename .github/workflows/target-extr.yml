@@ -16,6 +16,7 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with: { persist-credentials: false }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Dịch + 2 giám khảo + dịch ngược + cổng (thoát 75 nếu free-tier đang shed)
