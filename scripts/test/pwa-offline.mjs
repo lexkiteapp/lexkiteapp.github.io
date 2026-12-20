@@ -4,7 +4,7 @@
 //  2. "Ngày 2" MẤT MẠNG: mở lại /app/ và chuyển trang #/home → #/vocab → #/settings vẫn có nội dung, không lỗi JS.
 //  3. sw MỚI (CACHE đổi tên): cập nhật → cache khung cũ bị xóa, cache mới có khung; lk-meta/lk-audio (dữ liệu người dùng) và localStorage còn nguyên.
 //  4. Sau cập nhật vẫn mở được app khi mất mạng.
-// Dùng: node scripts/test/pwa-offline.mjs [thư-mục-dist]   (mặc định dist/ nếu có, không thì web/; cần playwright + chromium – CI: .github/workflows/pwa-offline.yml)
+// Dùng: node scripts/test/pwa-offline.mjs [thư-mục-dist]   (mặc định dist/ nếu có, không thì web/; cần playwright + chromium – CI: .github/workflows/web-sweep.yml)
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
