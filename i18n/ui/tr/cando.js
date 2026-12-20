@@ -1,0 +1,27 @@
+/* UI tr – cando (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["tr"] = Object.assign(D["tr"] || {}, {
+"10 câu ngắn mỗi tháng · nhận chứng nhận khi đạt 8/10":"Ayda 10 kısa soru · 8/10'da sertifika",
+"Bài Can-do hằng tháng đang được chuẩn bị. Trong lúc chờ, hãy đo nói + viết.":"Aylık Can-do testi hazırlanıyor. Bu arada konuşma ve yazma becerinizi ölçün.",
+"Bài tiếp theo: còn {n} ngày":"Sonraki test: {n} gün sonra",
+"Bạn đã làm được:":"Artık şunları yapabiliyorsunuz:",
+"Can-do hằng tháng":"Aylık Can-do",
+"Chia sẻ chứng nhận":"Sertifikayı paylaş",
+"Chưa mở được, thử lại sau nhé":"Açılamadı – lütfen daha sonra tekrar deneyin",
+"Chưa tải được đề, kiểm tra mạng rồi thử lại.":"Test yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.",
+"Các tháng trước":"Önceki aylar",
+"Kết quả Can-do tháng này":"Bu ayın Can-do sonucu",
+"Làm bài Can-do tháng này":"Bu ayın Can-do testini çöz",
+"Làm lại ngay":"Şimdi tekrar çöz",
+"Lần gần nhất: {date}":"Son test: {date}",
+"Mỗi tháng 10 câu ngắn: xem bạn đã làm được những gì bằng tiếng Anh.":"Her ay 10 kısa soru: İngilizceyle gerçekten neler yapabildiğinizi görün.",
+"Tự đánh giá theo khung Can-do của Lexkite, không phải chứng chỉ.":"Lexkite Can-do çerçevesine göre öz değerlendirmedir, resmî bir sertifika değildir.",
+"Xem kết quả tháng này":"Bu ayın sonucunu gör",
+"Xóa từ cuối":"Son kelimeyi sil",
+"{n} câu sai đã vào sổ lỗi để ôn lại.":"{n} yanlış cevap tekrar için hata defterinize eklendi.",
+"Ôn câu sai":"Hataları tekrar et",
+"Đo nói + viết":"Konuşma + yazmayı ölç",
+"Đáp án: {a}":"Cevap: {a}",
+"Đề tháng này · cấp {lv} · 10 câu ≈ 6 phút":"Bu ayın testi · seviye {lv} · 10 soru ≈ 6 dakika",
+"điều bạn làm được":"yapabildiğiniz şey",
+});
+})(typeof self !== 'undefined' ? self : this);

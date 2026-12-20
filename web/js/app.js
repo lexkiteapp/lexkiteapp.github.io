@@ -268,6 +268,7 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
   const ROUTE_BUNDLE = {
     call: 'call',
     cambridge: ['listening', 'cambridge'],
+    cando: 'cando',
     cbt: 'readings',
     class: 'classroom',
     confidence: ['roleplay', 'confidence'],
