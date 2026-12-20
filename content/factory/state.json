@@ -136,7 +136,7 @@
   "mcq:present-simple-a1#1": 2,
   "mcq:imperatives-lets-a1#0": 2,
   "mcq:ellipsis-substitution-c2#1": 2,
-  "mcq:be-am-is-are#1": 1,
+  "mcq:be-am-is-are#1": 2,
   "mcq:ing-ed-adjectives-prepositions#1": 2,
   "mcq:mixed-conditionals-wish#1": 2,
   "mcq:a-an-plurals#0": 2,
@@ -192,25 +192,25 @@
   "mcq:adjective-order-adverbs-b1#0": 2,
   "mcq:adjectives-very-a1#0": 2,
   "mcq:past-perfect-continuous-b1#1": 1,
-  "mcq:quantity-adjective-comparison-c1#0": 1,
+  "mcq:quantity-adjective-comparison-c1#0": 2,
   "mcq:register-phrasal-idiom-c1#0": 1,
   "mcq:comparing-a2#0": 2,
   "mcq:word-formation-creative-c2#0": 2,
   "mcq:noun-phrases-articles-b2#0": 2,
   "mcq:numbers-dates-times-a1#1": 2,
-  "mcq:ellipsis-punctuation-parallel-c1#0": 1,
+  "mcq:ellipsis-punctuation-parallel-c1#0": 2,
   "mcq:verb-ing-to-meaning-b2#0": 1,
-  "mcq:compound-possessive-a2#0": 1,
+  "mcq:compound-possessive-a2#0": 2,
   "mcq:indirect-questions-b1#1": 1,
   "mcq:past-simple#1": 1,
   "mcq:indirect-questions-b1#0": 1,
-  "mcq:literary-relative-comparison-c2#0": 1,
-  "mcq:past-continuous-stative-a2#0": 1,
+  "mcq:literary-relative-comparison-c2#0": 2,
+  "mcq:past-continuous-stative-a2#0": 2,
   "mcq:used-to-ever-a2#0": 1,
   "mcq:reference-substitution#1": 1,
   "mcq:wh-questions-a1#1": 2,
-  "mcq:precision-genre-c2#0": 1,
-  "mcq:able-allowed-b1#0": 1,
+  "mcq:precision-genre-c2#0": 2,
+  "mcq:able-allowed-b1#0": 2,
   "mcq:precision-genre-c2#2": 1,
   "mcq:comparing-a2#1": 2,
   "mcq:adjective-order-adverbs-b1#1": 2,
@@ -225,8 +225,19 @@
   "mcq:questions#1": 1,
   "mcq:verb-complementation-c1#0": 1,
   "mcq:phrasal-verbs-grammar#0": 1,
-  "mcq:ellipsis-punctuation-parallel-c1#1": 1,
-  "mcq:rhetoric-style-ambiguity-c2#1": 1
+  "mcq:ellipsis-punctuation-parallel-c1#1": 2,
+  "mcq:rhetoric-style-ambiguity-c2#1": 2,
+  "mcq:ellipsis-punctuation-parallel-c1#3": 1,
+  "mcq:used-to-would#1": 1,
+  "mcq:future-forms#1": 1,
+  "mcq:participle-clauses#1": 1,
+  "mcq:rhetoric-style-ambiguity-c2#2": 1,
+  "mcq:participle-absolute-c1#1": 1,
+  "mcq:passive-advanced-c1#0": 1,
+  "mcq:hedging#0": 1,
+  "mcq:literary-relative-comparison-c2#1": 1,
+  "mcq:narrative-voice-c2#1": 1,
+  "mcq:word-formation-creative-c2#1": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -354,6 +365,12 @@
   },
   {
    "at": "2026-12-19",
+   "accepted": {
+    "grammar/mcq": 0
+   }
+  },
+  {
+   "at": "2026-12-20",
    "accepted": {
     "grammar/mcq": 0
    }
