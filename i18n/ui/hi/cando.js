@@ -1,0 +1,27 @@
+/* UI hi – cando (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["hi"] = Object.assign(D["hi"] || {}, {
+"10 câu ngắn mỗi tháng · nhận chứng nhận khi đạt 8/10":"हर महीने 10 छोटे सवाल · 8/10 पर प्रमाणपत्र",
+"Bài Can-do hằng tháng đang được chuẩn bị. Trong lúc chờ, hãy đo nói + viết.":"मासिक Can-do जाँच तैयार हो रही है। तब तक अपनी बोलने और लिखने की क्षमता मापें।",
+"Bài tiếp theo: còn {n} ngày":"अगली जाँच: {n} दिन बाद",
+"Bạn đã làm được:":"अब आप कर सकते हैं:",
+"Can-do hằng tháng":"मासिक Can-do",
+"Chia sẻ chứng nhận":"प्रमाणपत्र साझा करें",
+"Chưa mở được, thử lại sau nhé":"खुल नहीं सका – कृपया बाद में फिर कोशिश करें",
+"Chưa tải được đề, kiểm tra mạng rồi thử lại.":"जाँच लोड नहीं हो सकी। कनेक्शन देखकर फिर कोशिश करें।",
+"Các tháng trước":"पिछले महीने",
+"Kết quả Can-do tháng này":"इस महीने का Can-do नतीजा",
+"Làm bài Can-do tháng này":"इस महीने की Can-do जाँच दें",
+"Làm lại ngay":"अभी दोबारा करें",
+"Lần gần nhất: {date}":"पिछली जाँच: {date}",
+"Mỗi tháng 10 câu ngắn: xem bạn đã làm được những gì bằng tiếng Anh.":"हर महीने 10 छोटे सवाल: देखें कि आप अंग्रेज़ी में सच में क्या कर सकते हैं।",
+"Tự đánh giá theo khung Can-do của Lexkite, không phải chứng chỉ.":"Lexkite के Can-do ढाँचे पर आधारित स्व-मूल्यांकन, कोई आधिकारिक प्रमाणपत्र नहीं।",
+"Xem kết quả tháng này":"इस महीने का नतीजा देखें",
+"Xóa từ cuối":"आख़िरी शब्द हटाएँ",
+"{n} câu sai đã vào sổ lỗi để ôn lại.":"{n} गलत जवाब दोहराने के लिए आपकी गलतियों की कॉपी में जोड़ दिए गए।",
+"Ôn câu sai":"गलतियाँ दोहराएँ",
+"Đo nói + viết":"बोलना + लिखना मापें",
+"Đáp án: {a}":"जवाब: {a}",
+"Đề tháng này · cấp {lv} · 10 câu ≈ 6 phút":"इस महीने की जाँच · स्तर {lv} · 10 सवाल ≈ 6 मिनट",
+"điều bạn làm được":"चीज़ें जो आप कर सकते हैं",
+});
+})(typeof self !== 'undefined' ? self : this);
