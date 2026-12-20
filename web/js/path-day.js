@@ -266,7 +266,8 @@
     const st = plan(d), okN = st.filter(s => s.ok).length, nx = st.find(s => !s.ok), stage = d.unit.stage, nextDay = ds[d.n], pct = Math.round(okN / st.length * 100);
     const cnt = t('{a}/{b} hoạt động', { a: okN, b: st.length }), more = nextDay && nextDay.status !== 'locked';
     const chev = UI.icon('chevron-right', 'i-dir');
-    const IC = { review: 'repeat', learn: 'brain', match: 'zap', mcq: 'puzzle', listen: 'headphones', cloze: 'pen-line', test: 'flag', gl: 'book-a', pr: 'mic', dsay: 'mic' };
+    const IC = { review: 'repeat', learn: 'brain', match: 'zap', mcq: 'puzzle', listen: 'headphones', cloze: 'pen-line', test: 'flag', gl: 'book-a', pr: 'mic' };
+    IC.dsay = 'mic'; // 🗣️ bước nói (cờ dsw)
     const stepIco = s => { const g = IC[s.k] ? UI.icon(IC[s.k]) : UI.glyph(s.em); return g.startsWith('<svg') ? g : UI.icon('sparkles'); }; // luôn icon Lucide (emoji lạ như 😁 bị cắt trong vòng tròn 40 px)
     const cta = nx ? { t: (okN ? t('Tiếp tục Ngày {n}', { n: d.n }) : t('Bắt đầu Ngày {n}', { n: d.n })) + ': ' + nx.name, href: nx.href, k: nx.k }
       : { t: more ? t('Học tiếp Ngày {n}', { n: d.n + 1 }) : t('Lộ trình từ vựng'), href: more ? '#/day/' + (d.n + 1) : '#/path', k: null };
