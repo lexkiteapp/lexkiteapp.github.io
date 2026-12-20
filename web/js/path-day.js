@@ -64,11 +64,19 @@
     }
     // Phần cuối buổi = kỹ năng riêng của gói (hội thoại, dạng câu đề thi, email…); ngày cuối bài: kiểm tra cuối bài thay thế → buổi vẫn ≤ 10 phút (kể cả SAU khi đạt kiểm tra: đổi danh sách bước lúc đó → ngày cuối không bao giờ xong, mất +XP)
     const last = d.j === d.of, sk = last ? [] : TK().skill(tr, d, tier, X);
+    out.push(...swSteps(d, sk, X)); // 🗣️ 1 câu nói chấm ngay (cờ dsw)
     out.push(...mix(d, sk, X)); // 1 bài ngữ pháp + 1 bài phát âm đúng trình độ chặng (nếu có bài khớp)
     out.push(...sk);
     if (last) out.push({ ...S('test', '🏁', t('Kiểm tra bài'), sub('test'), 3), href: P().stepHref(d.unit.topic.id, 'test'), src: 'topic:' + d.unit.topic.id });
     for (const s of out) s.ok = s.k === 'test' ? d.unit.status === 'done' : d.done || (d.rec.s || []).includes(s.k);
     return out;
+  }
+  // 🗣️ Vòng ngày có NÓI (ROADMAP-17-12 #2, js/day-sw.js): cờ lk.cfg.v.dsw (kill switch từ xa '0') · vb.flag.dsw '0' tắt / '1' bật trên máy này · người học tắt phần nói 1 giờ (lk.lsn.off.speak, dùng chung bài học)
+  const dswOn = () => { const f = ls('flag.dsw'); if (f === '0' || f === '1') return f === '1'; try { const v = (JSON.parse(localStorage.getItem('lk.cfg') || '{}').v || {}).dsw; return v === 1 || v === '1' || v === true; } catch (e) { return false; } };
+  const speakOff = () => { try { return (JSON.parse(localStorage.getItem('lk.lsn.off') || '{}').speak || 0) > Date.now(); } catch (e) { return false; } };
+  function swSteps(d, sk, X) {
+    if (!dswOn() || d.n < 2 || speakOff() || sk.some(s => s.ext === 'spoken') || !d.topic.words.some(w => w.ex)) return []; // ngày 1 = bài đầu; bước gói đã là nói/gọi → không thêm bài nói thứ 2
+    return [X('dsay', '🎙️', t('Nói 1 câu'), t('Nghe mẫu, nói lại – chấm ngay từng từ'), 1, '#/dsay/' + d.n, 'spoken')];
   }
   // CEFR của chặng ('A1 – B1', 'B2', 'C1 – C2') → danh sách mức; chọn bài theo thứ tự ngày trong chặng (dễ → khó, xoay vòng)
   const CE = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -258,7 +266,7 @@
     const st = plan(d), okN = st.filter(s => s.ok).length, nx = st.find(s => !s.ok), stage = d.unit.stage, nextDay = ds[d.n], pct = Math.round(okN / st.length * 100);
     const cnt = t('{a}/{b} hoạt động', { a: okN, b: st.length }), more = nextDay && nextDay.status !== 'locked';
     const chev = UI.icon('chevron-right', 'i-dir');
-    const IC = { review: 'repeat', learn: 'brain', match: 'zap', mcq: 'puzzle', listen: 'headphones', cloze: 'pen-line', test: 'flag', gl: 'book-a', pr: 'mic' };
+    const IC = { review: 'repeat', learn: 'brain', match: 'zap', mcq: 'puzzle', listen: 'headphones', cloze: 'pen-line', test: 'flag', gl: 'book-a', pr: 'mic', dsay: 'mic' };
     const stepIco = s => { const g = IC[s.k] ? UI.icon(IC[s.k]) : UI.glyph(s.em); return g.startsWith('<svg') ? g : UI.icon('sparkles'); }; // luôn icon Lucide (emoji lạ như 😁 bị cắt trong vòng tròn 40 px)
     const cta = nx ? { t: (okN ? t('Tiếp tục Ngày {n}', { n: d.n }) : t('Bắt đầu Ngày {n}', { n: d.n })) + ': ' + nx.name, href: nx.href, k: nx.k }
       : { t: more ? t('Học tiếp Ngày {n}', { n: d.n + 1 }) : t('Lộ trình từ vựng'), href: more ? '#/day/' + (d.n + 1) : '#/path', k: null };
