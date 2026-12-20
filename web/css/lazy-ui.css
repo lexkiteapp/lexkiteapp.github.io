@@ -479,7 +479,7 @@ html.native #view .sticky.bottom-3 { bottom: calc(var(--sp-3) + env(safe-area-in
 @media (max-width: 560px) { .hub-hero > .btn { flex: 1 1 100%; justify-content: center; text-align: center; }
 }
 /* 🏅 #/cando – bài Can-do hằng tháng (cpack/cando-app/cando.js) */
-.cd-wrap { max-width: 720px; margin: 0 auto; display: grid; gap: var(--sp-3); }
+.cd-wrap { display: grid; gap: var(--sp-3); } /* bề rộng + lề do khung #view (frame-consistency) */
 .cd-score { font-size: var(--fs-xl); margin: var(--sp-1) 0; } .cd-score b { font-size: inherit; }
 .cd-list, .cd-hist { margin: var(--sp-2) 0; padding: 0; list-style: none; display: grid; gap: var(--sp-1); }
 .cd-hist li { display: flex; justify-content: space-between; gap: var(--sp-2); min-height: 44px; align-items: center; border-bottom: 1px solid var(--line); }
