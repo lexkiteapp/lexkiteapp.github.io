@@ -1,0 +1,84 @@
+{
+ "_": "Sổ chỉ-tăng trang từ dày đo từ nguồn (scripts/test/seo-words-source.mjs --write). near = mỏng nhưng ≥ 80 % ngưỡng chữ (ứng viên làm dày).",
+ "min": {
+  "blocks": 5,
+  "words": 150
+ },
+ "langs": {
+  "vi": {
+   "cand": 5673,
+   "deep": 4333,
+   "near": 399
+  },
+  "en": {
+   "cand": 5673,
+   "deep": 4403,
+   "near": 548
+  },
+  "es": {
+   "cand": 355,
+   "deep": 341,
+   "near": 14
+  },
+  "pt": {
+   "cand": 325,
+   "deep": 296,
+   "near": 29
+  },
+  "fr": {
+   "cand": 439,
+   "deep": 382,
+   "near": 57
+  },
+  "de": {
+   "cand": 439,
+   "deep": 345,
+   "near": 92
+  },
+  "id": {
+   "cand": 325,
+   "deep": 260,
+   "near": 65
+  },
+  "th": {
+   "cand": 292,
+   "deep": 292,
+   "near": 0
+  },
+  "zh": {
+   "cand": 265,
+   "deep": 134,
+   "near": 123
+  },
+  "ja": {
+   "cand": 439,
+   "deep": 369,
+   "near": 69
+  },
+  "ko": {
+   "cand": 578,
+   "deep": 544,
+   "near": 34
+  },
+  "hi": {
+   "cand": 265,
+   "deep": 265,
+   "near": 0
+  },
+  "ar": {
+   "cand": 264,
+   "deep": 170,
+   "near": 93
+  },
+  "ru": {
+   "cand": 325,
+   "deep": 228,
+   "near": 97
+  },
+  "tr": {
+   "cand": 325,
+   "deep": 196,
+   "near": 128
+  }
+ }
+}
