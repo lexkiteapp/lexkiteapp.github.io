@@ -1,5 +1,5 @@
 {
- "total": 95.1,
+ "total": 95,
  "areas": {
   "grammar": {
    "name": "Ngữ pháp",
@@ -61,15 +61,15 @@
   "skills": {
    "name": "Kỹ năng",
    "units": 660,
-   "score": 96.9,
+   "score": 96.6,
    "crit": {
-    "a": 95.1,
+    "a": 93.5,
     "b": null,
     "c": 98.8,
     "d": 99.7,
     "e": 99.6,
-    "f": 97.2,
-    "g": 99.4,
+    "f": 97.1,
+    "g": 99.1,
     "h": null,
     "i": 100,
     "j": 82.2,
@@ -8474,9 +8474,9 @@
    "id": "read:urban-farming",
    "title": "The Rise of Urban Farming",
    "level": "B1",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8490,6 +8490,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8498,9 +8499,9 @@
    "id": "read:four-day-week",
    "title": "The Four-Day Working Week",
    "level": "B2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8514,6 +8515,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8522,9 +8524,9 @@
    "id": "read:ocean-microplastics",
    "title": "Microplastics in the Ocean",
    "level": "B2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8538,6 +8540,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8546,9 +8549,9 @@
    "id": "read:sleep-memory",
    "title": "How Sleep Affects Memory",
    "level": "B1",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8562,6 +8565,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8618,9 +8622,9 @@
    "id": "read:advertising-children",
    "title": "The Psychology of Advertising to Children",
    "level": "B2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8634,6 +8638,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8642,9 +8647,9 @@
    "id": "read:ev-power-grid",
    "title": "Electric Vehicles and the Power Grid",
    "level": "B2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8658,6 +8663,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8666,9 +8672,9 @@
    "id": "read:digital-museums",
    "title": "Museums in the Digital Age",
    "level": "B1",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8682,6 +8688,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8690,7 +8697,7 @@
    "id": "read:ageing-healthcare",
    "title": "Ageing Populations and Healthcare",
    "level": "C1",
-   "score": 93.5,
+   "score": 92.3,
    "crit": {
     "a": 1,
     "b": null,
@@ -8698,7 +8705,7 @@
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -8714,9 +8721,9 @@
    "id": "read:food-waste",
    "title": "Why We Throw Away So Much Food",
    "level": "A2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8730,6 +8737,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8738,9 +8746,9 @@
    "id": "read:citizen-science",
    "title": "Science for Everyone: Citizen Scientists",
    "level": "A2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8754,6 +8762,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8762,9 +8771,9 @@
    "id": "read:remote-work",
    "title": "Working from Home: The New Normal?",
    "level": "B1",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8778,6 +8787,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8786,9 +8796,9 @@
    "id": "read:minimalism",
    "title": "Living with Less",
    "level": "B1",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8802,6 +8812,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8810,9 +8821,9 @@
    "id": "read:fast-fashion",
    "title": "The Hidden Cost of Cheap Clothes",
    "level": "B1",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8826,6 +8837,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8834,15 +8846,15 @@
    "id": "read:gig-economy",
    "title": "The Gig Economy: Freedom or Insecurity?",
    "level": "B2",
-   "score": 92.3,
+   "score": 83.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 0.94,
+    "g": 0.9,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -8850,6 +8862,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8858,9 +8871,9 @@
    "id": "read:coral-restoration",
    "title": "Can We Rebuild Coral Reefs?",
    "level": "B2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8874,6 +8887,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8882,9 +8896,9 @@
    "id": "read:sports-psychology",
    "title": "Winning in the Mind: Sports Psychology",
    "level": "B2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8898,6 +8912,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8906,9 +8921,9 @@
    "id": "read:water-scarcity",
    "title": "A Thirsty Planet: Managing Water Scarcity",
    "level": "B2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -8922,6 +8937,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8930,15 +8946,15 @@
    "id": "read:smart-cities",
    "title": "How Smart Should a City Be?",
    "level": "B2",
-   "score": 91.1,
+   "score": 81.2,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 0.88,
+    "g": 0.8,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -8946,6 +8962,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "phản hồi: giải thích chưa cụ thể",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
@@ -8955,15 +8972,15 @@
    "id": "read:bilingual-brains",
    "title": "The Bilingual Brain",
    "level": "B2",
-   "score": 92.3,
+   "score": 83.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 0.94,
+    "g": 0.9,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -8971,6 +8988,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -8979,15 +8997,15 @@
    "id": "read:volcano-monitoring",
    "title": "Listening to Volcanoes",
    "level": "B2",
-   "score": 92.3,
+   "score": 83.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 0.94,
+    "g": 0.9,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -8995,6 +9013,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9003,15 +9022,15 @@
    "id": "read:overtourism",
    "title": "When Tourism Becomes Too Much",
    "level": "B2",
-   "score": 92.3,
+   "score": 83.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 0.94,
+    "g": 0.9,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -9019,6 +9038,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9195,15 +9215,15 @@
    "id": "read:school-gardens",
    "title": "Learning in the School Garden",
    "level": "A2",
-   "score": 90.4,
+   "score": 80.5,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 0.96,
     "e": null,
     "f": 1,
-    "g": 0.88,
+    "g": 0.8,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -9211,6 +9231,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "phản hồi: giải thích chưa cụ thể",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
@@ -9220,9 +9241,9 @@
    "id": "read:libraries-today",
    "title": "What Do Libraries Do Today?",
    "level": "A2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -9236,6 +9257,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9244,9 +9266,9 @@
    "id": "read:daily-walk",
    "title": "The Power of a Daily Walk",
    "level": "A2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -9260,6 +9282,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9268,9 +9291,9 @@
    "id": "read:street-food",
    "title": "Street Food Around the World",
    "level": "A2",
-   "score": 91.4,
+   "score": 83,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 0.87,
@@ -9284,6 +9307,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9292,9 +9316,9 @@
    "id": "read:teen-sleep",
    "title": "Why Teenagers Find It Hard to Wake Up",
    "level": "B1",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -9308,6 +9332,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9316,15 +9341,15 @@
    "id": "read:night-markets",
    "title": "The Magic of Night Markets",
    "level": "B1",
-   "score": 92.3,
+   "score": 83.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 0.94,
+    "g": 0.9,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -9332,6 +9357,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9340,9 +9366,9 @@
    "id": "read:learning-apps",
    "title": "Can an App Teach You a Language?",
    "level": "B1",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -9356,6 +9382,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9364,9 +9391,9 @@
    "id": "read:first-job",
    "title": "My First Part-Time Job",
    "level": "A2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -9380,6 +9407,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9388,9 +9416,9 @@
    "id": "read:home-recycling",
    "title": "Recycling Starts at Home",
    "level": "A2",
-   "score": 91.5,
+   "score": 83,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 0.87,
@@ -9404,6 +9432,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9412,15 +9441,15 @@
    "id": "read:learning-to-swim",
    "title": "Learning to Swim as an Adult",
    "level": "A2",
-   "score": 92.3,
+   "score": 83.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 0.94,
+    "g": 0.9,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -9428,6 +9457,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9436,9 +9466,9 @@
    "id": "read:volunteering",
    "title": "Why People Volunteer",
    "level": "B1",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -9452,6 +9482,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9460,15 +9491,15 @@
    "id": "read:why-we-dream",
    "title": "Why Do We Dream?",
    "level": "B1",
-   "score": 92.3,
+   "score": 83.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 0.94,
+    "g": 0.9,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -9476,6 +9507,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9484,9 +9516,9 @@
    "id": "read:farmers-market",
    "title": "A Morning at the Farmers' Market",
    "level": "A2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -9500,6 +9532,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9508,9 +9541,9 @@
    "id": "read:bank-account",
    "title": "Opening a Bank Account",
    "level": "A2",
-   "score": 93.5,
+   "score": 85.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
@@ -9524,6 +9557,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9532,15 +9566,15 @@
    "id": "read:taking-the-bus",
    "title": "Taking the Bus in a New City",
    "level": "A2",
-   "score": 92.3,
+   "score": 83.1,
    "crit": {
-    "a": 1,
+    "a": 0.63,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 0.94,
+    "g": 0.9,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -9548,6 +9582,7 @@
     "l": 1
    },
    "fix": [
+    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9756,9 +9791,9 @@
    "id": "read:free-shipping",
    "title": "The Economics of \"Free\" Shipping",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9772,7 +9807,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9781,9 +9815,9 @@
    "id": "read:noise-pollution",
    "title": "Noise: The Invisible Pollutant",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9797,7 +9831,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9806,9 +9839,9 @@
    "id": "read:history-of-weekend",
    "title": "How the Weekend Was Invented",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9822,7 +9855,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -9831,9 +9863,9 @@
    "id": "read:decision-fatigue",
    "title": "Too Many Choices?",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -9847,7 +9879,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10480,9 +10511,9 @@
    "id": "read:c2-linguistic-relativity",
    "title": "Does Language Shape Thought?",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10496,7 +10527,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10505,9 +10535,9 @@
    "id": "read:c2-tragedy-commons",
    "title": "The Commons Revisited",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10521,7 +10551,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10530,9 +10559,9 @@
    "id": "read:c2-neuroplasticity",
    "title": "The Brain That Rewires Itself",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10546,7 +10575,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10555,9 +10583,9 @@
    "id": "read:c2-translation-untranslatable",
    "title": "The Myth of the Untranslatable Word",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10571,7 +10599,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10580,9 +10607,9 @@
    "id": "read:c2-medieval-plague",
    "title": "After the Black Death",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10596,7 +10623,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10605,9 +10631,9 @@
    "id": "read:c2-modern-architecture",
    "title": "Form, Function and the Fate of Concrete",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10621,7 +10647,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10630,15 +10655,15 @@
    "id": "read:c2-moral-luck",
    "title": "Moral Luck",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10646,7 +10671,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10655,9 +10679,9 @@
    "id": "read:c2-antibiotic-resistance",
    "title": "The Slow Failure of Antibiotics",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10671,7 +10695,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10680,15 +10703,15 @@
    "id": "read:c2-novel-form",
    "title": "Why We Still Read Novels",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10696,7 +10719,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10705,15 +10727,15 @@
    "id": "read:c2-gig-economy",
    "title": "Flexibility at a Price",
    "level": "C2",
-   "score": 85.1,
+   "score": 91.1,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.88,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10721,7 +10743,7 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
+    "phản hồi: giải thích chưa cụ thể",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10730,15 +10752,15 @@
    "id": "read:c2-dead-languages",
    "title": "The Last Speakers",
    "level": "C2",
-   "score": 85.1,
+   "score": 91.1,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.88,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10746,7 +10768,7 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
+    "phản hồi: giải thích chưa cụ thể",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10755,15 +10777,15 @@
    "id": "read:c2-music-cognition",
    "title": "Why Music Moves Us",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10771,7 +10793,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10780,15 +10801,15 @@
    "id": "read:c2-urban-heat",
    "title": "Cities Under Heat",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10796,7 +10817,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10805,15 +10825,15 @@
    "id": "read:c2-scientific-method",
    "title": "Falsification and Its Discontents",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10821,7 +10841,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10830,15 +10849,15 @@
    "id": "read:c2-attention-economy",
    "title": "The Price of Attention",
    "level": "C2",
-   "score": 85.1,
+   "score": 91.1,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.88,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10846,7 +10865,7 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
+    "phản hồi: giải thích chưa cụ thể",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10855,15 +10874,15 @@
    "id": "read:c2-memory-reliability",
    "title": "The Unreliable Witness",
    "level": "C2",
-   "score": 85.1,
+   "score": 92.3,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10871,7 +10890,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10880,9 +10898,9 @@
    "id": "read:c2-economic-growth",
    "title": "Is Growth Everything?",
    "level": "C2",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -10896,7 +10914,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10980,15 +10997,15 @@
    "id": "read:c1-remote-work",
    "title": "The Office Reconsidered",
    "level": "C1",
-   "score": 85.1,
+   "score": 91.1,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.88,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10996,7 +11013,7 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
+    "phản hồi: giải thích chưa cụ thể",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -11005,9 +11022,9 @@
    "id": "read:c1-microplastics",
    "title": "The Particles We Cannot See",
    "level": "C1",
-   "score": 85.1,
+   "score": 93.5,
    "crit": {
-    "a": 0.63,
+    "a": 1,
     "b": null,
     "c": null,
     "d": 1,
@@ -11021,7 +11038,6 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 5 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -11030,9 +11046,9 @@
    "id": "read:cam-night-market",
    "title": "The Return of the Night Market",
    "level": "B2",
-   "score": 90.7,
+   "score": 82.3,
    "crit": {
-    "a": 0.88,
+    "a": 0.5,
     "b": null,
     "c": null,
     "d": 1,
@@ -11046,7 +11062,7 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 7 câu hỏi (cần ≥ 8)",
+    "truy hồi: 4 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -11055,9 +11071,9 @@
    "id": "read:cam-remote-teams",
    "title": "Working Together from a Distance",
    "level": "B2",
-   "score": 90.7,
+   "score": 82.3,
    "crit": {
-    "a": 0.88,
+    "a": 0.5,
     "b": null,
     "c": null,
     "d": 1,
@@ -11071,7 +11087,7 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 7 câu hỏi (cần ≥ 8)",
+    "truy hồi: 4 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -11080,7 +11096,7 @@
    "id": "read:cam-quiet-cities",
    "title": "Cities Learn to Be Quieter",
    "level": "C1",
-   "score": 90.7,
+   "score": 89.3,
    "crit": {
     "a": 0.88,
     "b": null,
@@ -11088,7 +11104,7 @@
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.93,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -11105,9 +11121,9 @@
    "id": "read:cam-museum-change",
    "title": "Why Museums Are Changing",
    "level": "B2",
-   "score": 90.7,
+   "score": 82.3,
    "crit": {
-    "a": 0.88,
+    "a": 0.5,
     "b": null,
     "c": null,
     "d": 1,
@@ -11121,7 +11137,7 @@
     "l": 1
    },
    "fix": [
-    "truy hồi: 7 câu hỏi (cần ≥ 8)",
+    "truy hồi: 4 câu hỏi (cần ≥ 8)",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -12930,14 +12946,14 @@
    "id": "read:why-we-collect-things",
    "title": "Why We Collect Things",
    "level": "B1",
-   "score": 93.5,
+   "score": 91.6,
    "crit": {
     "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
-    "f": 1,
+    "f": 0.85,
     "g": 1,
     "h": null,
     "i": 1,
@@ -12946,6 +12962,7 @@
     "l": 1
    },
    "fix": [
+    "audio 85%",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -13410,14 +13427,14 @@
    "id": "read:why-we-need-friends",
    "title": "Why Friends Matter",
    "level": "B1",
-   "score": 93.5,
+   "score": 92.8,
    "crit": {
     "a": 1,
     "b": null,
     "c": null,
     "d": 1,
     "e": null,
-    "f": 1,
+    "f": 0.94,
     "g": 1,
     "h": null,
     "i": 1,
@@ -13426,6 +13443,7 @@
     "l": 1
    },
    "fix": [
+    "audio 94%",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
