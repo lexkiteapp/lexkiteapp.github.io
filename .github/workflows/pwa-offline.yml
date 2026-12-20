@@ -1,0 +1,33 @@
+# Cổng #24: app mở được khi MẤT MẠNG + service worker cập nhật không phá dữ liệu – Chromium thật trên dist (scripts/test/pwa-offline.mjs).
+name: PWA ngoại tuyến + cập nhật sw
+on:
+  pull_request:
+    paths: ['web/sw.js', 'web/app/index.html', 'web/js/app.js', 'web/manifest.webmanifest', 'scripts/lib/sw-version.mjs', 'scripts/build-web.sh', 'scripts/test/pwa-offline.mjs', '.github/workflows/pwa-offline.yml']
+  push:
+    branches: [main]
+    paths: ['web/sw.js', 'web/app/index.html', 'web/js/app.js', 'web/manifest.webmanifest', 'scripts/lib/sw-version.mjs', 'scripts/build-web.sh', 'scripts/test/pwa-offline.mjs', '.github/workflows/pwa-offline.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  offline:
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --no-audit --no-fund && bash scripts/build-web.sh >/dev/null
+      - uses: ./.github/actions/playwright-cache
+        with: { browsers: '--with-deps chromium' }
+      - name: Playwright
+        timeout-minutes: 14
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1.48.2
+          bash scripts/ci/pw-install.sh --with-deps chromium
+      - name: Mở app khi mất mạng + cập nhật sw
+        run: node scripts/test/pwa-offline.mjs dist

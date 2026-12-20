@@ -1,0 +1,75 @@
+// 📴 PWA ngoại tuyến + cập nhật service worker trên Chromium thật (cổng chất lượng #24 – trước đây chỉ có test sw giả lập ở landing-routing.mjs).
+// Máy chủ tĩnh cục bộ (localhost = ngữ cảnh an toàn → sw chạy thật), mọi nguồn ngoài bị chặn nên bước "online" cũng không phụ thuộc mạng. Kiểm:
+//  1. Mở /app/ lần đầu → sw cài, cache khung (CACHE) có /app/ + file lõi, trang được sw điều khiển sau khi tải lại.
+//  2. "Ngày 2" MẤT MẠNG: mở lại /app/ và chuyển trang #/home → #/vocab → #/settings vẫn có nội dung, không lỗi JS.
+//  3. sw MỚI (CACHE đổi tên): cập nhật → cache khung cũ bị xóa, cache mới có khung; lk-meta/lk-audio (dữ liệu người dùng) và localStorage còn nguyên.
+//  4. Sau cập nhật vẫn mở được app khi mất mạng.
+// Dùng: node scripts/test/pwa-offline.mjs [thư-mục-dist]   (mặc định dist/ nếu có, không thì web/; cần playwright + chromium – CI: .github/workflows/pwa-offline.yml)
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+let pw; try { pw = await import('playwright'); } catch (e) { console.log('pwa-offline: playwright chưa cài – bỏ qua'); process.exit(0); }
+const ROOT = path.resolve(process.argv[2] || (fs.existsSync('dist/app/index.html') ? 'dist' : 'web'));
+if (!fs.existsSync(path.join(ROOT, 'sw.js')) || !fs.existsSync(path.join(ROOT, 'app/index.html'))) { console.log(`✗ pwa-offline: ${ROOT} thiếu sw.js hoặc app/index.html`); process.exit(1); }
+const MIME = { html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', json: 'application/json', webmanifest: 'application/manifest+json', svg: 'image/svg+xml', png: 'image/png', webp: 'image/webp', mp3: 'audio/mpeg', woff2: 'font/woff2', ico: 'image/x-icon' };
+let swBump = '';            // khác rỗng → phục vụ sw.js với tên CACHE mới (mô phỏng bản phát hành mới)
+const server = http.createServer((req, res) => {
+  let p = decodeURIComponent(new URL(req.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html';
+  const f = path.join(ROOT, p); if (!f.startsWith(ROOT) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { res.writeHead(404); return res.end('nf'); }
+  let body = fs.readFileSync(f);
+  if (p === '/sw.js' && swBump) body = Buffer.from(String(body).replace(/(const CACHE = ')([^']*)(')/, `$1$2${swBump}$3`));
+  res.writeHead(200, { 'content-type': MIME[p.split('.').pop()] || 'application/octet-stream', 'cache-control': 'no-store' }); res.end(body);
+});
+await new Promise(r => server.listen(0, '127.0.0.1', r));
+const ORIGIN = 'http://localhost:' + server.address().port;
+const browser = await pw.chromium.launch().catch(e => { console.log('✗ pwa-offline: không mở được Chromium (' + String(e).split('\n')[0] + ')'); return null; });
+if (!browser) { server.close(); process.exit(1); }
+const fails = []; let n = 0; const ok = (c, m) => { n++; console.log((c ? '✓ ' : '✗ ') + m); if (!c) fails.push(m); };
+const NETERR = /Failed to fetch|NetworkError|Load failed|net::ERR|fetch|ERR_INTERNET_DISCONNECTED/i; // app đã bắt lỗi mạng; chỉ lỗi logic mới tính
+const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale: 'en-US' });
+await ctx.route(u => new URL(u).hostname !== 'localhost', r => r.abort()); // hermetic: không đi ra ngoài
+const page = await ctx.newPage(); const errs = []; let phase = 'online';
+page.on('pageerror', e => { if (!NETERR.test(String(e.message))) errs.push(`${phase}: ${String(e.message).slice(0, 160)}`); });
+const keys = () => page.evaluate(() => caches.keys());
+const view = () => page.evaluate(() => { const v = document.getElementById('view'); return v ? (v.innerText || '').trim().length : -1; });
+const cacheHas = (name, p) => page.evaluate(async ([n, u]) => !!(await (await caches.open(n)).match(u)), [name, p]);
+const cacheName = ks => ks.find(k => /^lexkite-/.test(k));
+try {
+  // 1. lần đầu: cài sw, cache khung
+  await page.goto(`${ORIGIN}/app/?sandbox=1#/welcome/setup`, { waitUntil: 'load' });
+  await page.evaluate(() => navigator.serviceWorker.ready); await page.waitForTimeout(1500);
+  let ks = await keys(); const C1 = cacheName(ks);
+  ok(!!C1, `sw cài xong, có cache khung (${C1})`);
+  ok(await cacheHas(C1, '/app/') && await cacheHas(C1, '/js/app.js') && await cacheHas(C1, '/css/style.css'), 'cache khung có /app/, /js/app.js, /css/style.css');
+  // dữ liệu người dùng "ngày 1": phải còn nguyên qua mọi lần cập nhật
+  await page.evaluate(async () => { localStorage.setItem('lk-pwa-probe', 'day1'); await (await caches.open('lk-meta')).put('/__probe', new Response('meta')); await (await caches.open('lk-audio')).put('/__probe.mp3', new Response('a')); });
+  await page.reload({ waitUntil: 'load' }); await page.waitForTimeout(800);
+  ok(await page.evaluate(() => !!navigator.serviceWorker.controller), 'sau khi tải lại trang được sw điều khiển');
+  // 2. ngày 2: mất mạng
+  phase = 'offline'; await ctx.setOffline(true);
+  await page.goto(`${ORIGIN}/app/?sandbox=1#/home`, { waitUntil: 'load' }).catch(e => ok(false, 'mất mạng: không mở được /app/ – ' + String(e).split('\n')[0]));
+  await page.waitForTimeout(1500);
+  ok(await view() > 20, 'mất mạng: /app/ mở được, khung #view có nội dung');
+  for (const r of ['vocab', 'settings', 'home']) { await page.evaluate(h => { location.hash = h; }, '#/' + r); await page.waitForTimeout(700); ok(await view() > 20, `mất mạng: #/${r} có nội dung`); }
+  ok(await page.evaluate(() => localStorage.getItem('lk-pwa-probe')) === 'day1', 'mất mạng: dữ liệu localStorage còn nguyên');
+  await ctx.setOffline(false); phase = 'update';
+  // 3. sw mới
+  swBump = '-pwa-test-v2';
+  await page.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration('/app/'); await r.update(); });
+  await page.waitForFunction(async () => { const ks = await caches.keys(); return ks.some(k => /-pwa-test-v2$/.test(k)); }, null, { timeout: 15000 }).catch(() => {});
+  await page.waitForTimeout(1500); ks = await keys(); const C2 = ks.find(k => /-pwa-test-v2$/.test(k));
+  ok(!!C2, `sw mới cài, tạo cache khung mới (${C2})`);
+  ok(!ks.includes(C1), 'cache khung cũ bị xóa khi sw mới kích hoạt');
+  ok(C2 && await cacheHas(C2, '/app/') && await cacheHas(C2, '/js/app.js'), 'cache khung mới có /app/ và /js/app.js');
+  ok(await cacheHas('lk-meta', '/__probe') && await cacheHas('lk-audio', '/__probe.mp3'), 'lk-meta và lk-audio (dữ liệu người dùng) còn nguyên sau cập nhật');
+  ok(await page.evaluate(() => localStorage.getItem('lk-pwa-probe')) === 'day1', 'cập nhật: localStorage còn nguyên');
+  // 4. sau cập nhật, mất mạng vẫn mở được
+  phase = 'offline2'; await ctx.setOffline(true);
+  await page.goto(`${ORIGIN}/app/?sandbox=1#/vocab`, { waitUntil: 'load' }).catch(e => ok(false, 'sau cập nhật + mất mạng: không mở được /app/ – ' + String(e).split('\n')[0]));
+  await page.waitForTimeout(1500);
+  ok(await view() > 20, 'sau cập nhật + mất mạng: /app/ vẫn mở được');
+  ok(errs.length === 0, 'không lỗi JS ở mọi bước' + (errs.length ? ' – ' + [...new Set(errs)].slice(0, 4).join(' | ') : ''));
+} catch (e) { ok(false, 'pwa-offline: ngoại lệ ' + String(e && e.stack || e).split('\n').slice(0, 3).join(' ')); }
+await browser.close(); server.close();
+console.log(fails.length ? `✗ pwa-offline: ${fails.length}/${n} lỗi` : `✓ pwa-offline: ${n} kiểm tra – app mở được khi mất mạng, sw mới thay cache khung không mất dữ liệu`);
+process.exit(fails.length ? 1 : 0);
