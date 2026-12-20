@@ -1,6 +1,7 @@
 /* UI pt – ux1b (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["pt"] = Object.assign(D["pt"] || {}, {
 "Bộ từ":"Conjunto",
+"Can-do tháng này":"Can-do do mês",
 "Chia sẻ":"Compartilhar",
 "Chưa mở khóa":"Bloqueada",
 "Còn {n} XP":"Faltam {n} XP",
@@ -10,6 +11,7 @@
 "Làm mới lúc 0 giờ · {a}/{b}":"Reinicia à meia-noite · {a}/{b}",
 "Mẹo:":"Dica:",
 "Nguồn":"Fonte",
+"Ngày học (30 ngày)":"Dias de estudo (30 dias)",
 "Sắp xếp: dễ quên trước":"Ordem: retenção",
 "Sắp xếp: mới thêm":"Ordem: mais recentes",
 "Thu gọn":"Mostrar menos",
@@ -18,6 +20,7 @@
 "Tăng {n} so với tuần trước":"{n} a mais que a semana passada",
 "Tổng +{n} XP":"+{n} XP no total",
 "Từ đã lưu ({n} đang hiện)":"Palavras salvas ({n} exibidas)",
+"Từ đã nói":"Palavras faladas",
 "XP tới cấp {n}":"XP até o nível {n}",
 "Xem cả {n} huy hiệu":"Ver todas as {n} medalhas",
 "Xem cả {n} từ":"Ver todas as {n} palavras",
@@ -32,8 +35,5 @@
 "{n} đã thuộc":"{n} dominadas",
 "Đã mở {a}/{b} huy hiệu":"{a} / {b} medalhas desbloqueadas",
 "Đến hạn":"Pendentes",
-"Từ đã nói":"Palavras faladas",
-"Can-do tháng này":"Can-do do mês",
-"Ngày học (30 ngày)":"Dias de estudo (30 dias)"
 });
 })(typeof self !== 'undefined' ? self : this);

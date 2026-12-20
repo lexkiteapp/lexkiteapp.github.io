@@ -1,6 +1,7 @@
 /* UI hi – ux1b (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["hi"] = Object.assign(D["hi"] || {}, {
 "Bộ từ":"सेट",
+"Can-do tháng này":"इस महीने का Can-do",
 "Chia sẻ":"शेयर करें",
 "Chưa mở khóa":"लॉक है",
 "Còn {n} XP":"{n} XP बाकी",
@@ -10,6 +11,7 @@
 "Làm mới lúc 0 giờ · {a}/{b}":"आधी रात को रीसेट · {a}/{b}",
 "Mẹo:":"सुझाव:",
 "Nguồn":"स्रोत",
+"Ngày học (30 ngày)":"पढ़ाई के दिन (30 दिन)",
 "Sắp xếp: dễ quên trước":"क्रम: याद रहने की दर",
 "Sắp xếp: mới thêm":"क्रम: नवीनतम",
 "Thu gọn":"कम दिखाएँ",
@@ -18,6 +20,7 @@
 "Tăng {n} so với tuần trước":"पिछले हफ़्ते से {n} अधिक",
 "Tổng +{n} XP":"कुल +{n} XP",
 "Từ đã lưu ({n} đang hiện)":"सहेजे गए शब्द ({n} दिख रहे)",
+"Từ đã nói":"बोले गए शब्द",
 "XP tới cấp {n}":"स्तर {n} तक XP",
 "Xem cả {n} huy hiệu":"सभी {n} बैज देखें",
 "Xem cả {n} từ":"सभी {n} शब्द देखें",
@@ -32,8 +35,5 @@
 "{n} đã thuộc":"{n} याद हो गए",
 "Đã mở {a}/{b} huy hiệu":"{a} / {b} बैज अनलॉक",
 "Đến hạn":"देय",
-"Từ đã nói":"बोले गए शब्द",
-"Can-do tháng này":"इस महीने का Can-do",
-"Ngày học (30 ngày)":"पढ़ाई के दिन (30 दिन)"
 });
 })(typeof self !== 'undefined' ? self : this);

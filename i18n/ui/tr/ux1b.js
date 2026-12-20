@@ -1,6 +1,7 @@
 /* UI tr – ux1b (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["tr"] = Object.assign(D["tr"] || {}, {
 "Bộ từ":"Set",
+"Can-do tháng này":"Bu ayın Can-do sonucu",
 "Chia sẻ":"Paylaş",
 "Chưa mở khóa":"Kilitli",
 "Còn {n} XP":"{n} XP kaldı",
@@ -10,6 +11,7 @@
 "Làm mới lúc 0 giờ · {a}/{b}":"Gece yarısı sıfırlanır · {a}/{b}",
 "Mẹo:":"İpucu:",
 "Nguồn":"Kaynak",
+"Ngày học (30 ngày)":"Çalışma günleri (30 gün)",
 "Sắp xếp: dễ quên trước":"Sırala: hatırlama",
 "Sắp xếp: mới thêm":"Sırala: en yeni",
 "Thu gọn":"Daha az göster",
@@ -18,6 +20,7 @@
 "Tăng {n} so với tuần trước":"Geçen haftadan {n} fazla",
 "Tổng +{n} XP":"Toplam +{n} XP",
 "Từ đã lưu ({n} đang hiện)":"Kayıtlı kelimeler ({n} gösteriliyor)",
+"Từ đã nói":"Söylenen kelimeler",
 "XP tới cấp {n}":"Seviye {n} için XP",
 "Xem cả {n} huy hiệu":"{n} rozetin tümünü gör",
 "Xem cả {n} từ":"{n} kelimenin tümünü gör",
@@ -32,8 +35,5 @@
 "{n} đã thuộc":"{n} öğrenildi",
 "Đã mở {a}/{b} huy hiệu":"{a} / {b} rozet açıldı",
 "Đến hạn":"Vadesi gelen",
-"Từ đã nói":"Söylenen kelimeler",
-"Can-do tháng này":"Bu ayın Can-do sonucu",
-"Ngày học (30 ngày)":"Çalışma günleri (30 gün)"
 });
 })(typeof self !== 'undefined' ? self : this);

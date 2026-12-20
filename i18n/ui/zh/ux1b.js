@@ -1,6 +1,7 @@
 /* UI zh – ux1b (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["zh"] = Object.assign(D["zh"] || {}, {
 "Bộ từ":"词集",
+"Can-do tháng này":"本月 Can-do",
 "Chia sẻ":"分享",
 "Chưa mở khóa":"未解锁",
 "Còn {n} XP":"还差 {n} XP",
@@ -10,6 +11,7 @@
 "Làm mới lúc 0 giờ · {a}/{b}":"午夜重置 · {a}/{b}",
 "Mẹo:":"提示：",
 "Nguồn":"来源",
+"Ngày học (30 ngày)":"学习天数（30 天）",
 "Sắp xếp: dễ quên trước":"排序：记忆保持率",
 "Sắp xếp: mới thêm":"排序：最新",
 "Thu gọn":"收起",
@@ -18,6 +20,7 @@
 "Tăng {n} so với tuần trước":"比上周多 {n}",
 "Tổng +{n} XP":"共 +{n} XP",
 "Từ đã lưu ({n} đang hiện)":"已保存的单词（显示 {n} 个）",
+"Từ đã nói":"已说出的词",
 "XP tới cấp {n}":"距离等级 {n} 的 XP",
 "Xem cả {n} huy hiệu":"查看全部 {n} 枚徽章",
 "Xem cả {n} từ":"查看全部 {n} 个词",
@@ -32,8 +35,5 @@
 "{n} đã thuộc":"已掌握 {n}",
 "Đã mở {a}/{b} huy hiệu":"已解锁 {a} / {b} 枚徽章",
 "Đến hạn":"待复习",
-"Từ đã nói":"已说出的词",
-"Can-do tháng này":"本月 Can-do",
-"Ngày học (30 ngày)":"学习天数（30 天）"
 });
 })(typeof self !== 'undefined' ? self : this);
