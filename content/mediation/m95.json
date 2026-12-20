@@ -1,0 +1,165 @@
+{
+ "id": "m95",
+ "level": "C2",
+ "lo": "M.C2.14",
+ "activity": "facilitate",
+ "title": "A hall both sides can afford",
+ "scenario": "You are facilitating a negotiation between a youth theatre group and the committee that runs their community hall. The group cannot afford the new rent; the committee cannot afford repairs without it. Speak to both sides and move them towards an agreement neither has to lose face over.",
+ "source": {
+  "kind": "dialogue",
+  "lines": [
+   {
+    "s": "Leah",
+    "t": "The rent has doubled. We charge families almost nothing, so if we pay the new rate, the youth theatre closes by spring."
+   },
+   {
+    "s": "Mr Osei",
+    "t": "And if we keep the old rate, the roof fund stays empty. When the roof leaks, there will be no hall for anyone, including you."
+   },
+   {
+    "s": "Leah",
+    "t": "We are here three evenings a week. We clean up, we lock up, we even repainted the corridor. That must count for something."
+   },
+   {
+    "s": "Mr Osei",
+    "t": "It does count. But neighbours complain about noise after nine, and the committee carries the blame. I cannot defend a cheap rate and late noise together."
+   },
+   {
+    "s": "Leah",
+    "t": "We could finish rehearsals by nine on weeknights. And our parents would help with a fundraising evening for the roof."
+   },
+   {
+    "s": "Mr Osei",
+    "t": "A fundraising evening helps once. I need something I can show the committee every quarter."
+   },
+   {
+    "s": "Leah",
+    "t": "Then let us try a lower rate for six months and review it with real numbers, not fears."
+   },
+   {
+    "s": "Mr Osei",
+    "t": "Six months, with the noise condition in writing, and a cleaning deposit. That I could defend."
+   }
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "a youth theatre group and a hall committee with conflicting interests",
+  "prompt": "Facilitate the negotiation (180–240 words). State both interests fairly, build a package of trade-offs, and close with a trial agreement and review.",
+  "min_words": 180,
+  "max_words": 240
+ },
+ "points": [
+  {
+   "id": "interests",
+   "idea": "Both interests stated fairly: affordable rent to survive vs repair income to keep the hall.",
+   "checks": [
+    [
+     "leah",
+     "theatre",
+     "group"
+    ],
+    [
+     "afford",
+     "closes",
+     "survive",
+     "rent"
+    ],
+    [
+     "roof",
+     "repairs",
+     "committee"
+    ],
+    [
+     "hall",
+     "fund",
+     "income"
+    ]
+   ]
+  },
+  {
+   "id": "package",
+   "idea": "A package of trade-offs: lower rate in exchange for cleaning, earlier finish, fundraising/contribution.",
+   "checks": [
+    [
+     "lower rate",
+     "reduced rent",
+     "lower rent"
+    ],
+    [
+     "cleaning",
+     "clean up"
+    ],
+    [
+     "nine",
+     "earlier finish",
+     "finish by"
+    ],
+    [
+     "fundraising",
+     "contribution",
+     "deposit"
+    ]
+   ]
+  },
+  {
+   "id": "trial",
+   "idea": "Six-month trial with written conditions and a review using real numbers.",
+   "checks": [
+    [
+     "six months",
+     "trial"
+    ],
+    [
+     "writing",
+     "written"
+    ],
+    [
+     "review"
+    ],
+    [
+     "numbers",
+     "evidence",
+     "figures"
+    ]
+   ]
+  },
+  {
+   "id": "face",
+   "idea": "Frame it so both can defend the deal to their own side.",
+   "checks": [
+    [
+     "defend",
+     "show the committee",
+     "explain to",
+     "both sides",
+     "neither loses",
+     "win"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Personal details about committee members' holidays.",
+   "checks": [
+    [
+     "holiday in",
+     "on holiday"
+    ]
+   ]
+  }
+ ],
+ "model": "Let me state both interests plainly, because neither side is being unreasonable. Leah, the youth theatre charges families almost nothing, so a doubled rent does not squeeze you; it closes you by spring. Mr Osei, the committee is not profiting either: without more income the roof fund stays empty, and a leaking roof means no hall for anyone. So the question is not who wins, but what package lets both survive. Here is the shape of one. The group pays a lower rate than the new standard, and in exchange gives things the committee genuinely values: cleaning and locking up reliably, rehearsals finished by nine on weeknights so the noise complaints stop, a cleaning deposit, and a parents' fundraising evening for the roof. That gives you, Mr Osei, something you can show the committee every quarter, not just once. And it gives you, Leah, a rate you can actually afford. Shall we write it as a six-month trial, with the noise condition in writing, and review it together with real numbers: attendance, costs, complaints? Then both of you can defend the deal to your own side as fair, temporary and evidence-based.",
+ "useful": [
+  "Neither side is being unreasonable.",
+  "The question is not who wins, but …",
+  "In exchange, … gives things … genuinely values.",
+  "Both of you can defend the deal as …"
+ ],
+ "tips": [
+  "Facilitating negotiation means moving from positions to interests, then trading things each side values differently.",
+  "A written trial with a review lowers the risk of saying yes for both parties."
+ ],
+ "explain": "The facilitator states both interests fairly, builds a trade-off package of rent against cleaning, timing and fundraising, and closes with a written six-month trial both sides can defend."
+}

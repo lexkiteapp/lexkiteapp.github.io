@@ -1,0 +1,128 @@
+{
+ "id": "m84",
+ "level": "C1",
+ "lo": "M.C1.16",
+ "activity": "facilitate",
+ "title": "Questions before Priya decides",
+ "scenario": "Your colleague Priya has been offered the chance to lead a new Saturday workshop programme. She has emailed you asking you to tell her what to do. You know she thinks best when she talks her own reasoning through, so you reply as a coach, with questions rather than advice.",
+ "source": {
+  "kind": "email",
+  "text": [
+   "Hi, I need you to tell me what to do. My manager has offered me the new Saturday workshop programme, starting next term. Part of me is excited: I love teaching, the group would be small, and it could lead to a senior role. The supplement would help with the mortgage too.",
+   "But Saturdays are when I see my parents and actually rest, and I am already tired by Friday most weeks. Tom is on leave next month, so my weekday workload is about to rise as well. My manager wants an answer by Monday, and every time I make a list of pros and cons, it comes out exactly even.",
+   "What would you do? Please just decide for me. Priya."
+  ]
+ },
+ "task": {
+  "mode": "write",
+  "audience": "Priya, a colleague who asked you to decide for her",
+  "prompt": "Write a coaching reply (150-200 words). Do not decide for her. Ask questions that help her clarify what she wants, what she would have to give up, what information she is missing, and what a small next step could be before Monday.",
+  "min_words": 150,
+  "max_words": 200
+ },
+ "points": [
+  {
+   "id": "outcome",
+   "idea": "A question clarifying what outcome she actually wants, beyond the immediate offer.",
+   "checks": [
+    [
+     "what do you want",
+     "what are you hoping",
+     "what would success",
+     "what matters most",
+     "hoping this leads",
+     "want this to lead"
+    ]
+   ]
+  },
+  {
+   "id": "tradeoff",
+   "idea": "A question about what she would give up: rest, parents, energy, and whether that is negotiable.",
+   "checks": [
+    [
+     "give up",
+     "giving up",
+     "lose",
+     "sacrifice"
+    ],
+    [
+     "rest",
+     "parents",
+     "saturday",
+     "energy",
+     "tired"
+    ]
+   ]
+  },
+  {
+   "id": "missing-info",
+   "idea": "A question identifying missing information or untested assumptions, e.g. hours, support, trial period.",
+   "checks": [
+    [
+     "do you know",
+     "have you asked",
+     "what information",
+     "missing",
+     "assumption",
+     "assuming"
+    ],
+    [
+     "hours",
+     "support",
+     "trial",
+     "how long",
+     "cover"
+    ]
+   ]
+  },
+  {
+   "id": "next-step",
+   "idea": "A small next step before Monday, such as asking the manager a question or testing one Saturday.",
+   "checks": [
+    [
+     "before monday",
+     "by monday"
+    ],
+    [
+     "ask",
+     "test",
+     "try one",
+     "small step",
+     "next step"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The supplement and the mortgage.",
+   "checks": [
+    [
+     "supplement",
+     "mortgage"
+    ]
+   ]
+  },
+  {
+   "idea": "Her colleague's leave next month.",
+   "checks": [
+    [
+     "tom is on leave"
+    ]
+   ]
+  }
+ ],
+ "model": "Priya, I am not going to decide for you, but let me ask the questions your pros and cons list may be hiding. First, what are you hoping this leads to? If the senior role is the real prize, does this programme genuinely move you towards it, or is it simply flattering to be asked? Second, what would you actually be giving up? Saturdays hold your rest and time with your parents, and you are already tired by Friday, so which of those could move, and which is non-negotiable? Third, what information are you missing? Do you know the real hours, what support you would get, and whether you could try one term as a trial before committing? You may be agonising over an offer whose shape you have not yet tested. So here is a small step before Monday: ask your manager those three factual questions, and notice which answer changes your feelings most. That reaction will tell you what you want more honestly than another list.",
+ "useful": [
+  "Let me ask the questions your list may be hiding.",
+  "What are you hoping this leads to?",
+  "Which of those is non-negotiable?",
+  "What information are you missing?",
+  "notice which answer changes your feelings most"
+ ],
+ "tips": [
+  "Coaching questions clarify the goal, the trade-off and the missing facts; they do not smuggle in the coach's own answer.",
+  "End with one small, dated step so reflection turns into information rather than more agonising."
+ ],
+ "explain": "The reply refuses the requested decision and instead questions Priya's goal, costs and assumptions, leaving her with a concrete step before the deadline."
+}

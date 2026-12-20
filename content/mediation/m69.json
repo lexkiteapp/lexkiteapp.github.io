@@ -1,0 +1,106 @@
+{
+ "id": "m69",
+ "level": "B2",
+ "lo": "M.B2.08",
+ "activity": "relay",
+ "title": "Paraphrasing the tree-cooling study",
+ "scenario": "You are writing an essay about greener cities. You want to use an idea from a research paragraph, but you must put it in your own words and credit the source. Write the paraphrase for your essay.",
+ "source": {
+  "kind": "text",
+  "text": [
+   "Urban trees do far more than make streets look attractive. Measurements in twelve cities show that streets with mature tree cover were, on average, 2.5 degrees cooler on hot afternoons than similar streets without trees. The cooling comes from two processes: shade reduces the heat absorbed by pavements and buildings, while water evaporating from leaves lowers the temperature of the surrounding air. The effect is strongest where trees form a continuous canopy; single isolated trees have only a small local impact.",
+   "Dr Elena Marsh, who led the study, grew up in a farming family and has planted trees since she was a child."
+  ]
+ },
+ "task": {
+  "mode": "write",
+  "audience": "readers of your essay on greener cities",
+  "prompt": "Paraphrase the paragraph for your essay (70-110 words). Keep the main claim, the 2.5-degree figure and both cooling processes, credit the study, and do not copy phrases from the source.",
+  "min_words": 70,
+  "max_words": 110
+ },
+ "points": [
+  {
+   "id": "claim",
+   "idea": "Tree-lined streets are cooler: on average 2.5 degrees cooler on hot afternoons.",
+   "checks": [
+    [
+     "2.5"
+    ],
+    [
+     "cooler",
+     "cooling"
+    ]
+   ]
+  },
+  {
+   "id": "shade",
+   "idea": "Shade stops pavements and buildings absorbing so much heat.",
+   "checks": [
+    [
+     "shade"
+    ],
+    [
+     "pavement",
+     "building",
+     "surface"
+    ]
+   ]
+  },
+  {
+   "id": "evaporation",
+   "idea": "Water evaporating from leaves cools the surrounding air.",
+   "checks": [
+    [
+     "evaporat",
+     "water from leaves",
+     "leaves release"
+    ],
+    [
+     "air"
+    ]
+   ]
+  },
+  {
+   "id": "canopy",
+   "idea": "The effect is strongest with a continuous canopy; isolated trees help only a little.",
+   "checks": [
+    [
+     "continuous",
+     "connected",
+     "row of trees",
+     "canopy"
+    ],
+    [
+     "isolated",
+     "single tree",
+     "on their own"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Dr Marsh's childhood and farming family.",
+   "checks": [
+    [
+     "farming family",
+     "since she was a child",
+     "grew up"
+    ]
+   ]
+  }
+ ],
+ "model": "Research across twelve cities suggests that trees play a practical role in keeping urban streets comfortable. On hot afternoons, roads lined with established trees were typically 2.5 degrees cooler than comparable roads without them. Two mechanisms explain this difference. First, the shade prevents pavements and buildings from soaking up heat. Second, moisture released from the leaves cools the air around them as it evaporates. The benefits are greatest where trees form a continuous canopy overhead; a single tree on its own makes only a modest difference to its immediate surroundings.",
+ "useful": [
+  "Research suggests that …",
+  "Two mechanisms explain this difference.",
+  "First, … Second, …",
+  "The benefits are greatest where …"
+ ],
+ "tips": [
+  "A paraphrase changes the structure, not just a few words. If your sentence follows the original word by word, start again.",
+  "Keep the numbers and the conditions (here, the continuous canopy). Accuracy matters more than sounding different."
+ ],
+ "explain": "The model keeps the claim, the figure and both mechanisms, adds the canopy condition, and rebuilds every sentence so no phrase is copied from the source."
+}

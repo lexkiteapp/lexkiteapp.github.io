@@ -1,0 +1,131 @@
+{
+ "id": "m80",
+ "level": "C1",
+ "lo": "M.C1.09",
+ "activity": "simplify",
+ "title": "Polite words, serious warning",
+ "scenario": "Your colleague Sam has forwarded you an email from his manager and written 'Just a routine reminder, right?' You read it differently. Sam has sent two client reports late this month. Explain to him what the email is really saying before he replies.",
+ "source": {
+  "kind": "email",
+  "text": [
+   "Subject: Client reports. Dear Sam, I hope you are well. I am writing about the monthly client reports, the last two of which reached me after the agreed deadline. I would appreciate it if this month's report could be with me by noon on Friday, complete and checked, as the client meeting follows on Monday morning.",
+   "I am sure you understand that when figures arrive late, the whole team has to rearrange its work at short notice, and clients notice. I have attached the rota for the next quarter and booked Room 4B for Friday afternoon in case we need to go through the figures together.",
+   "I trust I will not need to revisit how this work is allocated. Please confirm that Friday noon is achievable. Kind regards, Helen."
+  ]
+ },
+ "task": {
+  "mode": "write",
+  "audience": "Sam, who thinks the email is a routine reminder",
+  "prompt": "Write to Sam (150-200 words). Explain the practical request, but mainly the tone: how polite wording carries frustration, a warning about trust, and an implied consequence. Advise him how to reply.",
+  "min_words": 150,
+  "max_words": 200
+ },
+ "points": [
+  {
+   "id": "request",
+   "idea": "The practical request: this month's report, complete and checked, by noon on Friday, and confirmation that it is achievable.",
+   "checks": [
+    [
+     "report"
+    ],
+    [
+     "noon on friday",
+     "friday noon",
+     "friday at noon"
+    ],
+    [
+     "confirm",
+     "confirmation"
+    ]
+   ]
+  },
+  {
+   "id": "tone",
+   "idea": "The tone is polite on the surface but firm and frustrated, not routine.",
+   "checks": [
+    [
+     "polite"
+    ],
+    [
+     "firm",
+     "frustrated",
+     "annoyed",
+     "serious"
+    ],
+    [
+     "not routine",
+     "not just a reminder",
+     "more than a reminder",
+     "warning"
+    ]
+   ]
+  },
+  {
+   "id": "implication",
+   "idea": "'Revisit how this work is allocated' implies the work, and trust, could be taken away if it happens again.",
+   "checks": [
+    [
+     "allocated",
+     "allocation",
+     "taken away",
+     "given to someone else",
+     "reassigned"
+    ],
+    [
+     "trust",
+     "confidence"
+    ]
+   ]
+  },
+  {
+   "id": "reply",
+   "idea": "Advice: reply briefly, acknowledge the lateness without excuses, and give a concrete plan.",
+   "checks": [
+    [
+     "acknowledge",
+     "admit",
+     "apologise",
+     "apologize"
+    ],
+    [
+     "plan",
+     "excuses",
+     "no excuses",
+     "without excuses"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The room booked for Friday afternoon.",
+   "checks": [
+    [
+     "room 4b"
+    ]
+   ]
+  },
+  {
+   "idea": "The attached rota for next quarter.",
+   "checks": [
+    [
+     "attached the rota",
+     "rota for the next quarter"
+    ]
+   ]
+  }
+ ],
+ "model": "Sam, this is not just a routine reminder, so please do not reply as if it were. On the surface the email is polite, but read the choices of words. 'I would appreciate it if' and 'I am sure you understand' are the formal wrapping managers use when they are firm and, frankly, frustrated. The practical request is clear: this month's report, complete and checked, by noon on Friday, and your confirmation that you can do it. The sentence that matters most is the last one, where she hints she may have to reconsider how this work is allocated. That is a warning in polite dress: if the report is late again, she may give the work to someone else, because her trust in you is wearing thin. She is also reminding you that clients notice, which raises the stakes beyond your own desk. Reply briefly today: acknowledge the two late reports without excuses, confirm Friday noon, and say exactly when you will send a draft for checking. That shows you have heard the warning, not just the deadline.",
+ "useful": [
+  "On the surface it is polite, but …",
+  "a warning in polite dress",
+  "her trust is wearing thin",
+  "which raises the stakes",
+  "shows you have heard the warning, not just the deadline"
+ ],
+ "tips": [
+  "Tone often lives in set phrases: 'I trust I will not need to…' signals a consequence without stating it.",
+  "When explaining an email, separate what it asks for from what it implies about the relationship."
+ ],
+ "explain": "The message decodes the polite formulas into frustration and an implied threat to Sam's responsibilities, then turns that reading into a concrete reply strategy."
+}

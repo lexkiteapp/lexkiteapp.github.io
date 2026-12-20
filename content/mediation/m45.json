@@ -1,0 +1,86 @@
+{
+ "id": "m45",
+ "level": "A2",
+ "lo": "M.A1.15",
+ "activity": "relay",
+ "title": "Team meeting on Thursday morning",
+ "scenario": "You work in a small office. Your colleague Ben was away yesterday and did not read the manager's email. He asks you about the team meeting. Tell him the important things in simple words.",
+ "source": {
+  "kind": "email",
+  "text": [
+   "Dear team,",
+   "Our team meeting is on Thursday this week. It starts at 10:30 in the morning. Please come to Room 204 on the second floor.",
+   "Bring your notebook with you. We will talk about the new work plan for next month.",
+   "The coffee machine on the second floor is not working this week. Sorry about that.",
+   "Best wishes, Mrs Lane"
+  ]
+ },
+ "task": {
+  "mode": "write",
+  "audience": "your colleague Ben, who did not read the email",
+  "prompt": "Write a short message to Ben (35-55 words). Tell him the day, the time and the room of the meeting, and what to bring.",
+  "min_words": 35,
+  "max_words": 55
+ },
+ "points": [
+  {
+   "id": "day-time",
+   "idea": "The meeting is on Thursday at 10:30.",
+   "checks": [
+    [
+     "thursday"
+    ],
+    [
+     "10:30",
+     "10.30",
+     "half past ten"
+    ]
+   ]
+  },
+  {
+   "id": "room",
+   "idea": "It is in Room 204.",
+   "checks": [
+    [
+     "204",
+     "two oh four",
+     "two hundred and four"
+    ]
+   ]
+  },
+  {
+   "id": "bring",
+   "idea": "Bring a notebook.",
+   "checks": [
+    [
+     "notebook",
+     "note book",
+     "bring your notes"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The coffee machine is not working.",
+   "checks": [
+    [
+     "coffee machine",
+     "coffee"
+    ]
+   ]
+  }
+ ],
+ "model": "Hi Ben, we have a team meeting this Thursday. It starts at half past ten. Come to Room 204, upstairs on floor two. Do not forget your notebook, because we will talk about the new plan. See you there!",
+ "useful": [
+  "We have a meeting on …",
+  "It starts at …",
+  "Please come to Room …",
+  "Do not forget your …"
+ ],
+ "tips": [
+  "Ben only needs the day, the time, the room and what to bring.",
+  "Say the time in simple words, like 'half past ten', so it is easy to hear."
+ ],
+ "explain": "The message gives Ben the day, time, room and notebook in short sentences, and leaves out the coffee machine because it does not change what Ben must do."
+}

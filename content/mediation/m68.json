@@ -1,0 +1,118 @@
+{
+ "id": "m68",
+ "level": "B2",
+ "lo": "M.B2.07",
+ "activity": "facilitate",
+ "title": "Who does what for the clean-up?",
+ "scenario": "You are organising a community clean-up day with three neighbours. They have told you what they are good at and when they are free. Now speak to the group: state the aim, assign roles, and check everyone understands.",
+ "source": {
+  "kind": "dialogue",
+  "lines": [
+   {
+    "s": "Priya",
+    "t": "I know everyone on our street, so I am happy to talk to neighbours and get more volunteers. But I cannot lift heavy things because of my back."
+   },
+   {
+    "s": "Marco",
+    "t": "I have a van, so I can take the rubbish bags to the recycling centre. I am only free in the morning, though."
+   },
+   {
+    "s": "June",
+    "t": "I used to work in a cafe, so I can organise tea and sandwiches for everyone. I will need a small budget for food."
+   },
+   {
+    "s": "Priya",
+    "t": "So the aim is to clean the park and the river path in one day, right? We need to finish before the children's football match at four."
+   }
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "three neighbours in your clean-up group",
+  "prompt": "Speak to the group (85-130 words). State the aim and deadline, give each person a role that fits what they said, and check that everyone understands and agrees.",
+  "min_words": 85,
+  "max_words": 130
+ },
+ "points": [
+  {
+   "id": "aim",
+   "idea": "The aim: clean the park and river path in one day, finishing before the 4 p.m. football match.",
+   "checks": [
+    [
+     "park"
+    ],
+    [
+     "river"
+    ],
+    [
+     "four",
+     "4 p.m",
+     "football"
+    ]
+   ]
+  },
+  {
+   "id": "roles",
+   "idea": "Roles fit people: Priya recruits neighbours, Marco drives the van in the morning, June organises food.",
+   "checks": [
+    [
+     "priya"
+    ],
+    [
+     "marco"
+    ],
+    [
+     "june"
+    ],
+    [
+     "van"
+    ],
+    [
+     "food",
+     "sandwich",
+     "tea"
+    ]
+   ]
+  },
+  {
+   "id": "check",
+   "idea": "Check understanding/agreement and invite objections.",
+   "checks": [
+    [
+     "does that sound",
+     "is everyone happy",
+     "any questions",
+     "does everyone agree",
+     "sound OK",
+     "sound okay"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Priya's back problem as a topic in itself (mentioning it only to justify her role is fine, but do not dwell on health details).",
+   "checks": [
+    [
+     "her back",
+     "bad back",
+     "back problem",
+     "back pain",
+     "lift heavy"
+    ]
+   ]
+  }
+ ],
+ "model": "Right, everyone, our goal today is a clean park and river path, and we must be done by four, when the children's football starts. Priya, since you know everyone on the street, could you talk to neighbours this week and find more volunteers? Marco, your van is perfect for carrying the rubbish bags away to be recycled, so let's do the heavy work in the morning while you are free. June, would you organise tea and sandwiches? I will sort out a small budget for food. Does that sound fair to everyone, and does anyone see a problem?",
+ "useful": [
+  "Our aim is to …, and we must finish before …",
+  "Since you …, could you …?",
+  "Let's do … while you are free.",
+  "Does that sound fair to everyone?"
+ ],
+ "tips": [
+  "Assign roles by matching them to what people offered. People accept tasks that use their strengths.",
+  "End by checking understanding out loud. Silence is not the same as agreement."
+ ],
+ "explain": "The model states the shared aim and deadline, matches each role to what Priya, Marco and June offered, and closes by checking that everyone understands and agrees."
+}

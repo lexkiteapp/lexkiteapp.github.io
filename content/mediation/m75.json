@@ -1,0 +1,139 @@
+{
+ "id": "m75",
+ "level": "C1",
+ "lo": "M.C1.02",
+ "activity": "simplify",
+ "title": "Why the gift stayed wrapped",
+ "scenario": "Your colleague Jonas has just had dinner with the hosts from a partner organisation abroad. He is worried that he offended them: they did not open his gift, an older host answered his suggestion with 'That may be difficult', and he used first names straight away. You have read the hosts' visitor guide. Write to Jonas before tonight's second dinner.",
+ "source": {
+  "kind": "text",
+  "text": [
+   "Notes for visitors. Our community's harvest festival was first recorded in 1874, and a river proverb still opens the meal: 'Still water carries the deepest thanks.' Guests are warmly welcomed, but several customs may look unfamiliar.",
+   "Gifts are received with both hands and set aside unopened. This is not a lack of gratitude. Opening a gift in front of other guests invites comparison between givers and can embarrass someone whose gift is smaller. The host family opens gifts privately later and thanks each giver the next day.",
+   "Refusals are usually softened. 'That may be difficult' or 'We shall see' often means a polite no, especially from an older host. Pressing for a direct yes in front of others puts the host in an uncomfortable position; a change of subject is understood as acceptance of the answer.",
+   "At table, older hosts are greeted first and addressed by their titles until they invite a guest to use first names. Food may be offered more than once as a sign of generosity. A guest may accept a small amount, or decline warmly with thanks; leaving a little food shows the host provided plenty."
+  ]
+ },
+ "task": {
+  "mode": "write",
+  "audience": "your colleague Jonas, who fears he offended his hosts",
+  "prompt": "Write a reassuring message to Jonas (150-200 words). Explain what the gift, the soft refusal and the use of titles meant, and tell him what to do tonight. Be tactful: do not present the hosts' customs as strange.",
+  "min_words": 150,
+  "max_words": 200
+ },
+ "points": [
+  {
+   "id": "gift",
+   "idea": "The gift will be opened privately later; not opening it avoids comparison and is not rejection.",
+   "checks": [
+    [
+     "gift",
+     "present"
+    ],
+    [
+     "later",
+     "privately",
+     "in private",
+     "afterwards"
+    ],
+    [
+     "comparison",
+     "compare",
+     "embarrass",
+     "not a rejection",
+     "not rejection"
+    ]
+   ]
+  },
+  {
+   "id": "soft-no",
+   "idea": "'That may be difficult' was probably a polite, indirect no; Jonas should not press for a direct answer.",
+   "checks": [
+    [
+     "may be difficult",
+     "soft no",
+     "polite no",
+     "indirect"
+    ],
+    [
+     "press",
+     "push",
+     "insist",
+     "direct answer",
+     "direct yes"
+    ]
+   ]
+  },
+  {
+   "id": "titles",
+   "idea": "Older hosts are greeted first and keep their titles until they invite first names.",
+   "checks": [
+    [
+     "older",
+     "elder",
+     "senior"
+    ],
+    [
+     "title",
+     "titles"
+    ],
+    [
+     "first name",
+     "first names"
+    ]
+   ]
+  },
+  {
+   "id": "tonight",
+   "idea": "Practical advice for tonight: thank the hosts and accept a small amount or decline warmly.",
+   "checks": [
+    [
+     "thank",
+     "thanks"
+    ],
+    [
+     "small amount",
+     "small portion",
+     "decline warmly",
+     "politely decline",
+     "decline politely"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "The history of the harvest festival and its date.",
+   "checks": [
+    [
+     "harvest festival"
+    ],
+    [
+     "1874"
+    ]
+   ]
+  },
+  {
+   "idea": "The river proverb that opens the meal.",
+   "checks": [
+    [
+     "river proverb",
+     "still water carries"
+    ]
+   ]
+  }
+ ],
+ "model": "Jonas, I really do not think you offended anyone, so please do not go into tonight apologising. The gift was set aside because hosts open gifts privately later, once the guests have gone. Opening yours at the table would invite comparison with everyone else's, which could embarrass another giver, so leaving it wrapped was a kindness, not a rejection. When your host said, 'That may be difficult,' that was almost certainly a soft, polite no. The tactful response is to smile and move on rather than press for a direct yes in front of the group. One small adjustment for tonight: greet the older hosts first and keep using their titles until they invite you to use first names. If food is offered again, either accept a small amount or decline warmly and thank them for their generosity. None of this means you were unwelcome; it simply means politeness is expressed a little more indirectly here.",
+ "useful": [
+  "Please do not read that as …",
+  "It was a kindness, not a rejection.",
+  "That was probably a soft, polite no.",
+  "The tactful response is to …",
+  "Politeness is expressed a little more indirectly here."
+ ],
+ "tips": [
+  "Explaining a cultural difference tactfully means giving the reason behind a custom, not just the rule, so the other person stops taking it personally.",
+  "Avoid words like 'strange' or 'old-fashioned' for the hosts' behaviour; describe what the custom protects, such as everyone's dignity."
+ ],
+ "explain": "The message reframes each worrying moment with its underlying reason, gives Jonas concrete behaviour for tonight, and keeps the tone respectful towards both Jonas and the hosts."
+}

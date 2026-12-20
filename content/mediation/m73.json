@@ -1,0 +1,111 @@
+{
+ "id": "m73",
+ "level": "B2",
+ "lo": "M.B2p.04",
+ "activity": "simplify",
+ "title": "Antibiotic resistance without the jargon",
+ "scenario": "You study biology. A classmate from another subject, Sam, keeps hearing about antibiotic resistance in the news and asks you to explain it. Make the complex idea clear to a non-specialist.",
+ "source": {
+  "kind": "text",
+  "text": [
+   "Antibiotic resistance occurs when bacteria evolve mechanisms that allow them to survive exposure to antibiotic drugs. Each time antibiotics are used, susceptible bacteria are killed, while any bacteria carrying resistance genes survive and multiply. Over time, resistant strains become dominant in the population. Misuse, such as taking antibiotics for viral infections like colds, or stopping a course early, accelerates this selection process. As a result, infections that were once easily treated may become difficult or impossible to cure with standard medicines.",
+   "Researchers are studying specific resistance genes such as blaNDM-1 and the horizontal transfer of plasmids between bacterial species."
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "a classmate from another subject who is not a specialist",
+  "prompt": "Explain antibiotic resistance to Sam (85-130 words). Use plain language and an everyday comparison, explain why misuse makes it worse, and say why it matters.",
+  "min_words": 85,
+  "max_words": 130
+ },
+ "points": [
+  {
+   "id": "definition",
+   "idea": "Bacteria change so that antibiotic medicines no longer kill them.",
+   "checks": [
+    [
+     "bacteria"
+    ],
+    [
+     "no longer kill",
+     "stop working",
+     "don't work",
+     "does not kill",
+     "survive"
+    ]
+   ]
+  },
+  {
+   "id": "selection",
+   "idea": "The medicine kills weak bacteria; the strong, resistant ones survive and multiply.",
+   "checks": [
+    [
+     "survive"
+    ],
+    [
+     "multiply",
+     "spread",
+     "more of them"
+    ]
+   ]
+  },
+  {
+   "id": "misuse",
+   "idea": "Misuse (antibiotics for colds/viruses, stopping early) speeds the process up.",
+   "checks": [
+    [
+     "cold",
+     "virus",
+     "viral"
+    ],
+    [
+     "stop",
+     "early",
+     "finish"
+    ]
+   ]
+  },
+  {
+   "id": "why",
+   "idea": "Infections that were easy to treat can become hard or impossible to cure.",
+   "checks": [
+    [
+     "infection"
+    ],
+    [
+     "hard to treat",
+     "difficult to cure",
+     "impossible to cure",
+     "hard to cure",
+     "impossible",
+     "very hard"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Technical gene names and plasmid transfer details.",
+   "checks": [
+    [
+     "blandm",
+     "plasmid",
+     "horizontal transfer"
+    ]
+   ]
+  }
+ ],
+ "model": "Think of it like this, Sam. Antibiotics are medicines that kill bacteria, but bacteria can change. When you take an antibiotic, it kills the weak bacteria, while any bacteria that happen to be stronger survive and multiply. After a while, most of the bacteria are the strong kind, and the medicine no longer kills them. We make this worse when people take antibiotics for colds, which are caused by viruses, or stop taking them too early. The danger is that infections doctors once treated easily can become very hard, or even impossible, to cure.",
+ "useful": [
+  "Think of it like this …",
+  "… kills the weak …, while … survive.",
+  "We make this worse when …",
+  "The danger is that …"
+ ],
+ "tips": [
+  "Start with what the listener already knows (medicines kill bacteria) and add one new idea at a time.",
+  "An everyday comparison helps, but check it stays accurate: here, 'stronger bacteria survive' is the heart of the idea."
+ ],
+ "explain": "The model rebuilds the technical paragraph in plain steps: bacteria change, the strong survive, misuse speeds it up, and simple infections become dangerous again."
+}

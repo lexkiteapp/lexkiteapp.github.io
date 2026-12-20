@@ -1,0 +1,141 @@
+{
+ "id": "m93",
+ "level": "C2",
+ "lo": "M.C2.12",
+ "activity": "facilitate",
+ "title": "Moderating the flood panel",
+ "scenario": "You are moderating an interdisciplinary panel on how a river town should live with flooding. Each speaker has made a strong point from their own field, but nobody has connected them. Speak as moderator: link the contributions, name the real tension, and open the next question.",
+ "source": {
+  "kind": "dialogue",
+  "lines": [
+   {
+    "s": "Engineer",
+    "t": "A higher flood wall protects four thousand homes. We can model exactly where the water goes, and the design is ready."
+   },
+   {
+    "s": "Ecologist",
+    "t": "A wall also cuts the river off from its floodplain. Restored wetlands upstream would slow the water before it reaches the town, and bring back wildlife."
+   },
+   {
+    "s": "Economist",
+    "t": "Both options cost money, but in different ways. The wall is one large payment; wetlands need land bought from farmers, year after year. And insurance prices already tell us who is bearing the risk now: poorer households."
+   },
+   {
+    "s": "Historian",
+    "t": "This town has flooded for centuries. Older residents remember water in the streets as a shared event, with boats and neighbours. What they distrust is not the river; it is promises from authorities that were broken before."
+   },
+   {
+    "s": "Engineer",
+    "t": "Wetlands alone will not stop the largest floods. I need the ecologist to admit that."
+   },
+   {
+    "s": "Ecologist",
+    "t": "And I need the engineer to admit a wall moves the problem downstream to the next town."
+   }
+  ]
+ },
+ "task": {
+  "mode": "speak",
+  "audience": "an interdisciplinary panel and its audience, who need the contributions connected",
+  "prompt": "Moderate the panel (180–240 words). Link at least three contributions, name the underlying tension, and pose a question that moves the discussion forward.",
+  "min_words": 180,
+  "max_words": 240
+ },
+ "points": [
+  {
+   "id": "link-wall-wetland",
+   "idea": "Connect engineer and ecologist: wall protects here but moves water/cuts floodplain; wetlands slow water but insufficient alone.",
+   "checks": [
+    [
+     "wall"
+    ],
+    [
+     "wetland"
+    ],
+    [
+     "downstream",
+     "floodplain",
+     "moves the problem",
+     "slow"
+    ]
+   ]
+  },
+  {
+   "id": "cost-who",
+   "idea": "Bring in the economist: different cost shapes and who bears risk now.",
+   "checks": [
+    [
+     "cost",
+     "pay",
+     "insurance"
+    ],
+    [
+     "who bears",
+     "poorer",
+     "risk now",
+     "who pays"
+    ]
+   ]
+  },
+  {
+   "id": "trust",
+   "idea": "Bring in the historian: trust and memory shape whether any plan is accepted.",
+   "checks": [
+    [
+     "historian",
+     "memory",
+     "remember"
+    ],
+    [
+     "trust",
+     "distrust",
+     "promises"
+    ]
+   ]
+  },
+  {
+   "id": "tension-question",
+   "idea": "Name the tension (control vs living with water) and ask a forward question.",
+   "checks": [
+    [
+     "control",
+     "keep water out",
+     "protection"
+    ],
+    [
+     "live with",
+     "living with"
+    ],
+    [
+     "question",
+     "ask",
+     "what would",
+     "how do we"
+    ]
+   ]
+  }
+ ],
+ "leave_out": [
+  {
+   "idea": "Applause or the speakers' universities.",
+   "checks": [
+    [
+     "applause",
+     "university of"
+    ]
+   ]
+  }
+ ],
+ "model": "Let me connect what we have heard, because the four contributions are really one argument viewed from four sides. Our engineer offers certainty: a wall that protects four thousand homes, with models to show where the water goes. Our ecologist replies that certainty here is bought by moving the problem downstream and cutting the river off from its floodplain, whereas wetlands slow the water before it arrives, though she has not claimed they stop the largest floods alone. Our economist then asks the question underneath both designs: who pays, and who is already paying? A wall is one large payment; wetlands mean buying land year after year; and insurance prices show poorer households bearing the risk right now. And our historian reminds us that none of this lands on neutral ground. A town that remembers floods as shared events, and remembers broken promises too, will judge any plan by trust as much as by engineering. So the real tension is between controlling the river and learning to live with it. My question to all four of you is this: what would a combined plan look like that each of you could defend in your own field, and what would you need from the others to sign it?",
+ "useful": [
+  "The contributions are one argument viewed from … sides.",
+  "The question underneath both designs is …",
+  "None of this lands on neutral ground.",
+  "What would a combined plan look like …?"
+ ],
+ "tips": [
+  "Moderating across fields means translating each contribution into terms the others can answer, then naming the shared tension.",
+  "A good panel question forces combination, not repetition of opening positions."
+ ],
+ "explain": "The moderator links wall and wetlands, adds the economist's who-pays question and the historian's point about trust, names the control-versus-coexistence tension, and asks a question requiring a combined plan."
+}

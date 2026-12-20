@@ -33,7 +33,7 @@
     };
   }
   // Hội thoại: Ms/Mrs/Miss hoặc tên kết thúc -a/-ei/-ie (Hana, Mei) → giọng nữ; Mr hoặc tên khác → giọng nam; danh xưng trung tính (Dr, Professor…) xen kẽ; mỗi người một giọng
-  const POOL = { f: ['bf_isabella', 'bf_lily', 'bf_alice'], m: ['bm_lewis', 'bm_daniel', 'bm_fable'] }, NARRATOR = 'bf_emma';
+  const POOL = { f: ['bf_isabella', 'bf_lily', 'bf_alice'], m: ['bm_lewis', 'bm_daniel', 'bm_fable', 'bm_george'] }, NARRATOR = 'bf_emma';
   function voices(src) {
     const out = { _narrator: NARRATOR }, used = { f: 0, m: 0 };
     const who = [...new Set(((src && src.lines) || []).map(l => l.s))];
