@@ -64,7 +64,9 @@ try {
   await page.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration('/app/'); await r.update(); });
   const swSrc = await (await fetch(`${ORIGIN}/sw.js`)).text(); ok(swSrc.includes('-pwa-test-v2'), 'máy chủ thử phục vụ sw.js với tên cache mới (nếu đỏ: dòng CACHE trong sw.js dist đổi dạng – ' + (swSrc.match(/.{0,30}lexkite-\d.{0,30}/) || ['không thấy hằng lexkite-<số>'])[0] + ')');
   for (let i = 0; i < 30 && !(await keys()).some(k => /-pwa-test-v2$/.test(k)); i++) await page.waitForTimeout(500);
-  await page.waitForTimeout(1500); ks = await keys(); const C2 = ks.find(k => /-pwa-test-v2$/.test(k));
+  // cache mới xuất hiện ngay lúc install (caches.open) – SAU đó mới tới skipWaiting → activate → xóa cache cũ: chờ tới khi cache cũ biến mất (tối đa 15 s) rồi mới kết luận
+  for (let i = 0; i < 30 && (await keys()).includes(C1); i++) await page.waitForTimeout(500);
+  await page.waitForTimeout(500); ks = await keys(); const C2 = ks.find(k => /-pwa-test-v2$/.test(k));
   ok(!!C2, `sw mới cài, tạo cache khung mới (${C2}; mọi cache: ${ks.join(', ')})`);
   ok(!ks.includes(C1), `cache khung cũ bị xóa khi sw mới kích hoạt (còn: ${ks.join(', ')})`);
   const K2 = C2 ? await keysOf(C2) : []; await dump('sau cập nhật sw');
