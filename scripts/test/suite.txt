@@ -100,6 +100,7 @@ node scripts/test/pron-gop.mjs
 node scripts/test/pron-pairs.mjs
 node scripts/test/pron-coach.mjs
 node scripts/test/pron-shadow.mjs
+node scripts/test/pron-wrong.mjs
 node scripts/test/call-engine.mjs
 node scripts/test/call-rt.mjs
 node scripts/test/feedback-eval.mjs
@@ -450,6 +451,7 @@ node scripts/test/sitemap-indexnow.mjs
 node scripts/test/seo-tiers.mjs
 node scripts/test/serp-overrides.mjs
 node scripts/test/outcomes.mjs
+node scripts/test/cando-monthly.mjs
 node scripts/test/today-debt.mjs
 node scripts/test/ci-shards-busy.mjs
 node scripts/test/brand-logo-stitch.mjs

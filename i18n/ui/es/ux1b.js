@@ -1,6 +1,7 @@
 /* UI es – ux1b (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["es"] = Object.assign(D["es"] || {}, {
 "Bộ từ":"Conjunto",
+"Can-do tháng này":"Can-do del mes",
 "Chia sẻ":"Compartir",
 "Chưa mở khóa":"Bloqueada",
 "Còn {n} XP":"Faltan {n} XP",
@@ -10,6 +11,7 @@
 "Làm mới lúc 0 giờ · {a}/{b}":"Se reinicia a medianoche · {a}/{b}",
 "Mẹo:":"Consejo:",
 "Nguồn":"Fuente",
+"Ngày học (30 ngày)":"Días de estudio (30 días)",
 "Sắp xếp: dễ quên trước":"Orden: retención",
 "Sắp xếp: mới thêm":"Orden: más recientes",
 "Thu gọn":"Mostrar menos",
@@ -18,6 +20,7 @@
 "Tăng {n} so với tuần trước":"{n} más que la semana pasada",
 "Tổng +{n} XP":"+{n} XP en total",
 "Từ đã lưu ({n} đang hiện)":"Palabras guardadas ({n} visibles)",
+"Từ đã nói":"Palabras dichas",
 "XP tới cấp {n}":"XP para el nivel {n}",
 "Xem cả {n} huy hiệu":"Ver las {n} insignias",
 "Xem cả {n} từ":"Ver las {n} palabras",
