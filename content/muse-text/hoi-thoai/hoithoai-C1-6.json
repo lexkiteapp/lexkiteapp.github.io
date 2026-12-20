@@ -1,0 +1,1264 @@
+{
+ "dialogues": [
+  {
+   "id": "RP-C1-051",
+   "level": "C1",
+   "theme": "work",
+   "title": "Resolving a Patent Licensing Dispute",
+   "setting": "You are in a legal negotiation to discuss a patent licensing dispute and reach a workable agreement.",
+   "settingVi": "Bạn đang trong cuộc đàm phán pháp lý để trao đổi về tranh chấp cấp phép bằng sáng chế.",
+   "ai": {
+    "name": "Olivia",
+    "role": "intellectual property lawyer"
+   },
+   "turns": [
+    {
+     "ai": "Thank you for coming. Where do you stand on a patent licensing dispute?",
+     "options": [
+      {
+       "text": "On balance, I favour cross-licensing with royalty sharing, although the trade-offs deserve careful scrutiny.",
+       "why": "“On balance, I favour cross-licensing with royalty sharing, although…” lịch sự, đúng cấu trúc khi nói về tranh chấp cấp phép bằng sáng chế."
+      },
+      {
+       "text": "On balance, I favour to cross-licensing with royalty sharing, although trade-offs deserve scrutiny careful.",
+       "why": "Lỗi ở “On balance, I favour to cross-licensing with royalty sharing…”: favour không đi với to và trật tự tính từ sai trong ngữ cảnh tranh chấp cấp phép bằng sáng chế."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Critics argue the costs would fall disproportionately on some groups. How do you respond?",
+     "options": [
+      {
+       "text": "That concern is legitimate, which is why safeguards should built in from outset.",
+       "why": "“That concern is legitimate, which is why safeguards should…” chưa đạt vì thiếu be trong bị động và thiếu mạo từ, dễ gây hiểu lầm về tranh chấp cấp phép bằng sáng chế."
+      },
+      {
+       "text": "That concern is legitimate, which is precisely why safeguards should be built in from the outset.",
+       "why": "Câu “That concern is legitimate, which is precisely why safeguards…” tự nhiên và rõ ý trong ngữ cảnh tranh chấp cấp phép bằng sáng chế."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Would a buyout of the patent rights not achieve much the same outcome with less disruption?",
+     "options": [
+      {
+       "text": "Arguably not: it might appear simpler, yet it would leave the underlying problem largely untouched.",
+       "why": "Chọn “Arguably not: it might appear simpler, yet it would…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về tranh chấp cấp phép bằng sáng chế."
+      },
+      {
+       "text": "Arguably not: it might appears simpler, yet it leaves problem underlying untouched largely.",
+       "why": "Câu “Arguably not: it might appears simpler, yet it leaves…” sai hòa hợp sau might và trật tự từ gượng; nên tránh khi trao đổi tranh chấp cấp phép bằng sáng chế."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What evidence would persuade you to change your position?",
+     "options": [
+      {
+       "text": "Robust evidence independently evaluated — particularly if it shows benefits overstated was.",
+       "why": "“Robust evidence independently evaluated — particularly if it shows…” trật tự từ và thì trong câu điều kiện sai, khiến câu về tranh chấp cấp phép bằng sáng chế nghe gượng."
+      },
+      {
+       "text": "Robust, independently evaluated evidence — particularly if it showed the benefits had been overstated.",
+       "why": "“Robust, independently evaluated evidence — particularly if it showed…” dùng đúng collocation, nghe như người bản ngữ khi bàn tranh chấp cấp phép bằng sáng chế."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "How realistic is the proposed timescale, within ninety days?",
+     "options": [
+      {
+       "text": "It is ambitious but defensible, provided implementation is phased and properly resourced.",
+       "why": "“It is ambitious but defensible, provided implementation is phased…” lịch sự, đúng cấu trúc khi nói về tranh chấp cấp phép bằng sáng chế."
+      },
+      {
+       "text": "It is ambitious but defensible, provided implementation phased and resourced proper.",
+       "why": "Lỗi ở “It is ambitious but defensible, provided implementation phased and…”: thiếu động từ be và sai dạng trạng từ trong ngữ cảnh tranh chấp cấp phép bằng sáng chế."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Who should ultimately be accountable if the policy fails?",
+     "options": [
+      {
+       "text": "Accountability should rests with designers, rather than pass down to staffs frontline.",
+       "why": "“Accountability should rests with designers, rather than pass down…” chưa đạt vì sai hòa hợp, dạng động từ và danh từ staff, dễ gây hiểu lầm về tranh chấp cấp phép bằng sáng chế."
+      },
+      {
+       "text": "Accountability should rest with those who designed it, rather than being passed down to frontline staff.",
+       "why": "Câu “Accountability should rest with those who designed it, rather…” tự nhiên và rõ ý trong ngữ cảnh tranh chấp cấp phép bằng sáng chế."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Is there room for compromise here?",
+     "options": [
+      {
+       "text": "Certainly — might mediation precede formal litigation?",
+       "why": "Chọn “Certainly — might mediation precede formal litigation?…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về tranh chấp cấp phép bằng sáng chế."
+      },
+      {
+       "text": "Certainly — we must might mediation precede formal litigation and ignore objections principal.",
+       "why": "Câu “Certainly — we must might mediation precede formal litigation…” giọng đối đầu và trật tự tính từ sai; nên tránh khi trao đổi tranh chấp cấp phép bằng sáng chế."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you; this has been a constructive discussion.",
+     "options": [
+      {
+       "text": "I appreciate opportunity explore it proper, and I hope continue conversation.",
+       "why": "“I appreciate opportunity explore it proper, and I hope…” thiếu mạo từ, to và dạng trạng từ, khiến câu về tranh chấp cấp phép bằng sáng chế nghe gượng."
+      },
+      {
+       "text": "I appreciate the opportunity to explore it properly, and I hope we can continue the conversation.",
+       "why": "“I appreciate the opportunity to explore it properly, and…” dùng đúng collocation, nghe như người bản ngữ khi bàn tranh chấp cấp phép bằng sáng chế."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-052",
+   "level": "C1",
+   "theme": "study",
+   "title": "Curating a Controversial Exhibition",
+   "setting": "You are in a museum curators' meeting to discuss a controversial exhibition and reach a workable agreement.",
+   "settingVi": "Bạn đang trong cuộc họp giám tuyển bảo tàng để trao đổi về triển lãm gây tranh cãi.",
+   "ai": {
+    "name": "Lucas",
+    "role": "museum director"
+   },
+   "turns": [
+    {
+     "ai": "Thank you for coming. Where do you stand on a controversial exhibition?",
+     "options": [
+      {
+       "text": "On balance, I favour to contextual interpretation with community voices, although trade-offs deserve scrutiny careful.",
+       "why": "“On balance, I favour to contextual interpretation with community…” chưa đạt vì favour không đi với to và trật tự tính từ sai, dễ gây hiểu lầm về triển lãm gây tranh cãi."
+      },
+      {
+       "text": "On balance, I favour contextual interpretation with community voices, although the trade-offs deserve careful scrutiny.",
+       "why": "Câu “On balance, I favour contextual interpretation with community voices…” tự nhiên và rõ ý trong ngữ cảnh triển lãm gây tranh cãi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Critics argue the costs would fall disproportionately on some groups. How do you respond?",
+     "options": [
+      {
+       "text": "That concern is legitimate, which is precisely why safeguards should be built in from the outset.",
+       "why": "Chọn “That concern is legitimate, which is precisely why safeguards…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về triển lãm gây tranh cãi."
+      },
+      {
+       "text": "That concern is legitimate, which is why safeguards should built in from outset.",
+       "why": "Câu “That concern is legitimate, which is why safeguards should…” thiếu be trong bị động và thiếu mạo từ; nên tránh khi trao đổi triển lãm gây tranh cãi."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Would delaying the exhibition for further consultation not achieve much the same outcome with less disruption?",
+     "options": [
+      {
+       "text": "Arguably not: it might appears simpler, yet it leaves problem underlying untouched largely.",
+       "why": "“Arguably not: it might appears simpler, yet it leaves…” sai hòa hợp sau might và trật tự từ gượng, khiến câu về triển lãm gây tranh cãi nghe gượng."
+      },
+      {
+       "text": "Arguably not: it might appear simpler, yet it would leave the underlying problem largely untouched.",
+       "why": "“Arguably not: it might appear simpler, yet it would…” dùng đúng collocation, nghe như người bản ngữ khi bàn triển lãm gây tranh cãi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What evidence would persuade you to change your position?",
+     "options": [
+      {
+       "text": "Robust, independently evaluated evidence — particularly if it showed the benefits had been overstated.",
+       "why": "“Robust, independently evaluated evidence — particularly if it showed…” lịch sự, đúng cấu trúc khi nói về triển lãm gây tranh cãi."
+      },
+      {
+       "text": "Robust evidence independently evaluated — particularly if it shows benefits overstated was.",
+       "why": "Lỗi ở “Robust evidence independently evaluated — particularly if it shows…”: trật tự từ và thì trong câu điều kiện sai trong ngữ cảnh triển lãm gây tranh cãi."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "How realistic is the proposed timescale, next spring?",
+     "options": [
+      {
+       "text": "It is ambitious but defensible, provided implementation phased and resourced proper.",
+       "why": "“It is ambitious but defensible, provided implementation phased and…” chưa đạt vì thiếu động từ be và sai dạng trạng từ, dễ gây hiểu lầm về triển lãm gây tranh cãi."
+      },
+      {
+       "text": "It is ambitious but defensible, provided implementation is phased and properly resourced.",
+       "why": "Câu “It is ambitious but defensible, provided implementation is phased…” tự nhiên và rõ ý trong ngữ cảnh triển lãm gây tranh cãi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who should ultimately be accountable if the policy fails?",
+     "options": [
+      {
+       "text": "Accountability should rest with those who designed it, rather than being passed down to frontline staff.",
+       "why": "Chọn “Accountability should rest with those who designed it, rather…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về triển lãm gây tranh cãi."
+      },
+      {
+       "text": "Accountability should rests with designers, rather than pass down to staffs frontline.",
+       "why": "Câu “Accountability should rests with designers, rather than pass down…” sai hòa hợp, dạng động từ và danh từ staff; nên tránh khi trao đổi triển lãm gây tranh cãi."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Is there room for compromise here?",
+     "options": [
+      {
+       "text": "Certainly — we must could an advisory panel review the interpretation and ignore objections principal.",
+       "why": "“Certainly — we must could an advisory panel review…” giọng đối đầu và trật tự tính từ sai, khiến câu về triển lãm gây tranh cãi nghe gượng."
+      },
+      {
+       "text": "Certainly — could an advisory panel review the interpretation?",
+       "why": "“Certainly — could an advisory panel review the interpretation?…” dùng đúng collocation, nghe như người bản ngữ khi bàn triển lãm gây tranh cãi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you; this has been a constructive discussion.",
+     "options": [
+      {
+       "text": "I appreciate the opportunity to explore it properly, and I hope we can continue the conversation.",
+       "why": "“I appreciate the opportunity to explore it properly, and…” lịch sự, đúng cấu trúc khi nói về triển lãm gây tranh cãi."
+      },
+      {
+       "text": "I appreciate opportunity explore it proper, and I hope continue conversation.",
+       "why": "Lỗi ở “I appreciate opportunity explore it proper, and I hope…”: thiếu mạo từ, to và dạng trạng từ trong ngữ cảnh triển lãm gây tranh cãi."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-053",
+   "level": "C1",
+   "theme": "social",
+   "title": "Reforming Local Election Systems",
+   "setting": "You are at a civic reform forum to discuss local election system reform and reach a workable agreement.",
+   "settingVi": "Bạn đang ở diễn đàn cải cách dân sự để trao đổi về cải cách hệ thống bầu cử địa phương.",
+   "ai": {
+    "name": "Sophia",
+    "role": "electoral reform advocate"
+   },
+   "turns": [
+    {
+     "ai": "Thank you for coming. Where do you stand on local election system reform?",
+     "options": [
+      {
+       "text": "On balance, I favour proportional representation for council seats, although the trade-offs deserve careful scrutiny.",
+       "why": "Chọn “On balance, I favour proportional representation for council seats…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về cải cách hệ thống bầu cử địa phương."
+      },
+      {
+       "text": "On balance, I favour to proportional representation for council seats, although trade-offs deserve scrutiny careful.",
+       "why": "Câu “On balance, I favour to proportional representation for council…” favour không đi với to và trật tự tính từ sai; nên tránh khi trao đổi cải cách hệ thống bầu cử địa phương."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Critics argue the costs would fall disproportionately on some groups. How do you respond?",
+     "options": [
+      {
+       "text": "That concern is legitimate, which is why safeguards should built in from outset.",
+       "why": "“That concern is legitimate, which is why safeguards should…” thiếu be trong bị động và thiếu mạo từ, khiến câu về cải cách hệ thống bầu cử địa phương nghe gượng."
+      },
+      {
+       "text": "That concern is legitimate, which is precisely why safeguards should be built in from the outset.",
+       "why": "“That concern is legitimate, which is precisely why safeguards…” dùng đúng collocation, nghe như người bản ngữ khi bàn cải cách hệ thống bầu cử địa phương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Would citizens' assemblies alongside elections not achieve much the same outcome with less disruption?",
+     "options": [
+      {
+       "text": "Arguably not: it might appear simpler, yet it would leave the underlying problem largely untouched.",
+       "why": "“Arguably not: it might appear simpler, yet it would…” lịch sự, đúng cấu trúc khi nói về cải cách hệ thống bầu cử địa phương."
+      },
+      {
+       "text": "Arguably not: it might appears simpler, yet it leaves problem underlying untouched largely.",
+       "why": "Lỗi ở “Arguably not: it might appears simpler, yet it leaves…”: sai hòa hợp sau might và trật tự từ gượng trong ngữ cảnh cải cách hệ thống bầu cử địa phương."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What evidence would persuade you to change your position?",
+     "options": [
+      {
+       "text": "Robust evidence independently evaluated — particularly if it shows benefits overstated was.",
+       "why": "“Robust evidence independently evaluated — particularly if it shows…” chưa đạt vì trật tự từ và thì trong câu điều kiện sai, dễ gây hiểu lầm về cải cách hệ thống bầu cử địa phương."
+      },
+      {
+       "text": "Robust, independently evaluated evidence — particularly if it showed the benefits had been overstated.",
+       "why": "Câu “Robust, independently evaluated evidence — particularly if it showed…” tự nhiên và rõ ý trong ngữ cảnh cải cách hệ thống bầu cử địa phương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "How realistic is the proposed timescale, before the next election cycle?",
+     "options": [
+      {
+       "text": "It is ambitious but defensible, provided implementation is phased and properly resourced.",
+       "why": "Chọn “It is ambitious but defensible, provided implementation is phased…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về cải cách hệ thống bầu cử địa phương."
+      },
+      {
+       "text": "It is ambitious but defensible, provided implementation phased and resourced proper.",
+       "why": "Câu “It is ambitious but defensible, provided implementation phased and…” thiếu động từ be và sai dạng trạng từ; nên tránh khi trao đổi cải cách hệ thống bầu cử địa phương."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Who should ultimately be accountable if the policy fails?",
+     "options": [
+      {
+       "text": "Accountability should rests with designers, rather than pass down to staffs frontline.",
+       "why": "“Accountability should rests with designers, rather than pass down…” sai hòa hợp, dạng động từ và danh từ staff, khiến câu về cải cách hệ thống bầu cử địa phương nghe gượng."
+      },
+      {
+       "text": "Accountability should rest with those who designed it, rather than being passed down to frontline staff.",
+       "why": "“Accountability should rest with those who designed it, rather…” dùng đúng collocation, nghe như người bản ngữ khi bàn cải cách hệ thống bầu cử địa phương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Is there room for compromise here?",
+     "options": [
+      {
+       "text": "Certainly — might a referendum settle the question?",
+       "why": "“Certainly — might a referendum settle the question?…” lịch sự, đúng cấu trúc khi nói về cải cách hệ thống bầu cử địa phương."
+      },
+      {
+       "text": "Certainly — we must might a referendum settle the question and ignore objections principal.",
+       "why": "Lỗi ở “Certainly — we must might a referendum settle the…”: giọng đối đầu và trật tự tính từ sai trong ngữ cảnh cải cách hệ thống bầu cử địa phương."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you; this has been a constructive discussion.",
+     "options": [
+      {
+       "text": "I appreciate opportunity explore it proper, and I hope continue conversation.",
+       "why": "“I appreciate opportunity explore it proper, and I hope…” chưa đạt vì thiếu mạo từ, to và dạng trạng từ, dễ gây hiểu lầm về cải cách hệ thống bầu cử địa phương."
+      },
+      {
+       "text": "I appreciate the opportunity to explore it properly, and I hope we can continue the conversation.",
+       "why": "Câu “I appreciate the opportunity to explore it properly, and…” tự nhiên và rõ ý trong ngữ cảnh cải cách hệ thống bầu cử địa phương."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-054",
+   "level": "C1",
+   "theme": "daily",
+   "title": "Negotiating Care for an Ageing Parent",
+   "setting": "You are at a family meeting with a care adviser to discuss care arrangements for an ageing parent and reach a workable agreement.",
+   "settingVi": "Bạn đang ở cuộc họp gia đình cùng tư vấn chăm sóc để trao đổi về sắp xếp chăm sóc cha mẹ già.",
+   "ai": {
+    "name": "Logan",
+    "role": "care adviser"
+   },
+   "turns": [
+    {
+     "ai": "Thank you for coming. Where do you stand on care arrangements for an ageing parent?",
+     "options": [
+      {
+       "text": "On balance, I favour to home care with family support, although trade-offs deserve scrutiny careful.",
+       "why": "“On balance, I favour to home care with family…” favour không đi với to và trật tự tính từ sai, khiến câu về sắp xếp chăm sóc cha mẹ già nghe gượng."
+      },
+      {
+       "text": "On balance, I favour home care with family support, although the trade-offs deserve careful scrutiny.",
+       "why": "“On balance, I favour home care with family support…” dùng đúng collocation, nghe như người bản ngữ khi bàn sắp xếp chăm sóc cha mẹ già."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Critics argue the costs would fall disproportionately on some groups. How do you respond?",
+     "options": [
+      {
+       "text": "That concern is legitimate, which is precisely why safeguards should be built in from the outset.",
+       "why": "“That concern is legitimate, which is precisely why safeguards…” lịch sự, đúng cấu trúc khi nói về sắp xếp chăm sóc cha mẹ già."
+      },
+      {
+       "text": "That concern is legitimate, which is why safeguards should built in from outset.",
+       "why": "Lỗi ở “That concern is legitimate, which is why safeguards should…”: thiếu be trong bị động và thiếu mạo từ trong ngữ cảnh sắp xếp chăm sóc cha mẹ già."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Would residential care near family not achieve much the same outcome with less disruption?",
+     "options": [
+      {
+       "text": "Arguably not: it might appears simpler, yet it leaves problem underlying untouched largely.",
+       "why": "“Arguably not: it might appears simpler, yet it leaves…” chưa đạt vì sai hòa hợp sau might và trật tự từ gượng, dễ gây hiểu lầm về sắp xếp chăm sóc cha mẹ già."
+      },
+      {
+       "text": "Arguably not: it might appear simpler, yet it would leave the underlying problem largely untouched.",
+       "why": "Câu “Arguably not: it might appear simpler, yet it would…” tự nhiên và rõ ý trong ngữ cảnh sắp xếp chăm sóc cha mẹ già."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What evidence would persuade you to change your position?",
+     "options": [
+      {
+       "text": "Robust, independently evaluated evidence — particularly if it showed the benefits had been overstated.",
+       "why": "Chọn “Robust, independently evaluated evidence — particularly if it showed…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về sắp xếp chăm sóc cha mẹ già."
+      },
+      {
+       "text": "Robust evidence independently evaluated — particularly if it shows benefits overstated was.",
+       "why": "Câu “Robust evidence independently evaluated — particularly if it shows…” trật tự từ và thì trong câu điều kiện sai; nên tránh khi trao đổi sắp xếp chăm sóc cha mẹ già."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "How realistic is the proposed timescale, over the coming year?",
+     "options": [
+      {
+       "text": "It is ambitious but defensible, provided implementation phased and resourced proper.",
+       "why": "“It is ambitious but defensible, provided implementation phased and…” thiếu động từ be và sai dạng trạng từ, khiến câu về sắp xếp chăm sóc cha mẹ già nghe gượng."
+      },
+      {
+       "text": "It is ambitious but defensible, provided implementation is phased and properly resourced.",
+       "why": "“It is ambitious but defensible, provided implementation is phased…” dùng đúng collocation, nghe như người bản ngữ khi bàn sắp xếp chăm sóc cha mẹ già."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who should ultimately be accountable if the policy fails?",
+     "options": [
+      {
+       "text": "Accountability should rest with those who designed it, rather than being passed down to frontline staff.",
+       "why": "“Accountability should rest with those who designed it, rather…” lịch sự, đúng cấu trúc khi nói về sắp xếp chăm sóc cha mẹ già."
+      },
+      {
+       "text": "Accountability should rests with designers, rather than pass down to staffs frontline.",
+       "why": "Lỗi ở “Accountability should rests with designers, rather than pass down…”: sai hòa hợp, dạng động từ và danh từ staff trong ngữ cảnh sắp xếp chăm sóc cha mẹ già."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Is there room for compromise here?",
+     "options": [
+      {
+       "text": "Certainly — we must could respite care be built into the plan and ignore objections principal.",
+       "why": "“Certainly — we must could respite care be built…” chưa đạt vì giọng đối đầu và trật tự tính từ sai, dễ gây hiểu lầm về sắp xếp chăm sóc cha mẹ già."
+      },
+      {
+       "text": "Certainly — could respite care be built into the plan?",
+       "why": "Câu “Certainly — could respite care be built into the…” tự nhiên và rõ ý trong ngữ cảnh sắp xếp chăm sóc cha mẹ già."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you; this has been a constructive discussion.",
+     "options": [
+      {
+       "text": "I appreciate the opportunity to explore it properly, and I hope we can continue the conversation.",
+       "why": "Chọn “I appreciate the opportunity to explore it properly, and…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về sắp xếp chăm sóc cha mẹ già."
+      },
+      {
+       "text": "I appreciate opportunity explore it proper, and I hope continue conversation.",
+       "why": "Câu “I appreciate opportunity explore it proper, and I hope…” thiếu mạo từ, to và dạng trạng từ; nên tránh khi trao đổi sắp xếp chăm sóc cha mẹ già."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-055",
+   "level": "C1",
+   "theme": "service",
+   "title": "Challenging Algorithmic Pricing Practices",
+   "setting": "You are in a consumer rights meeting to discuss algorithmic pricing practices and reach a workable agreement.",
+   "settingVi": "Bạn đang trong cuộc họp quyền người tiêu dùng để trao đổi về thực hành định giá bằng thuật toán.",
+   "ai": {
+    "name": "Harper",
+    "role": "consumer rights advocate"
+   },
+   "turns": [
+    {
+     "ai": "Thank you for coming. Where do you stand on algorithmic pricing practices?",
+     "options": [
+      {
+       "text": "On balance, I favour transparent pricing with audit trails, although the trade-offs deserve careful scrutiny.",
+       "why": "“On balance, I favour transparent pricing with audit trails…” lịch sự, đúng cấu trúc khi nói về thực hành định giá bằng thuật toán."
+      },
+      {
+       "text": "On balance, I favour to transparent pricing with audit trails, although trade-offs deserve scrutiny careful.",
+       "why": "Lỗi ở “On balance, I favour to transparent pricing with audit…”: favour không đi với to và trật tự tính từ sai trong ngữ cảnh thực hành định giá bằng thuật toán."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Critics argue the costs would fall disproportionately on some groups. How do you respond?",
+     "options": [
+      {
+       "text": "That concern is legitimate, which is why safeguards should built in from outset.",
+       "why": "“That concern is legitimate, which is why safeguards should…” chưa đạt vì thiếu be trong bị động và thiếu mạo từ, dễ gây hiểu lầm về thực hành định giá bằng thuật toán."
+      },
+      {
+       "text": "That concern is legitimate, which is precisely why safeguards should be built in from the outset.",
+       "why": "Câu “That concern is legitimate, which is precisely why safeguards…” tự nhiên và rõ ý trong ngữ cảnh thực hành định giá bằng thuật toán."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Would banning personalised pricing outright not achieve much the same outcome with less disruption?",
+     "options": [
+      {
+       "text": "Arguably not: it might appear simpler, yet it would leave the underlying problem largely untouched.",
+       "why": "Chọn “Arguably not: it might appear simpler, yet it would…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về thực hành định giá bằng thuật toán."
+      },
+      {
+       "text": "Arguably not: it might appears simpler, yet it leaves problem underlying untouched largely.",
+       "why": "Câu “Arguably not: it might appears simpler, yet it leaves…” sai hòa hợp sau might và trật tự từ gượng; nên tránh khi trao đổi thực hành định giá bằng thuật toán."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What evidence would persuade you to change your position?",
+     "options": [
+      {
+       "text": "Robust evidence independently evaluated — particularly if it shows benefits overstated was.",
+       "why": "“Robust evidence independently evaluated — particularly if it shows…” trật tự từ và thì trong câu điều kiện sai, khiến câu về thực hành định giá bằng thuật toán nghe gượng."
+      },
+      {
+       "text": "Robust, independently evaluated evidence — particularly if it showed the benefits had been overstated.",
+       "why": "“Robust, independently evaluated evidence — particularly if it showed…” dùng đúng collocation, nghe như người bản ngữ khi bàn thực hành định giá bằng thuật toán."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "How realistic is the proposed timescale, with immediate effect?",
+     "options": [
+      {
+       "text": "It is ambitious but defensible, provided implementation is phased and properly resourced.",
+       "why": "“It is ambitious but defensible, provided implementation is phased…” lịch sự, đúng cấu trúc khi nói về thực hành định giá bằng thuật toán."
+      },
+      {
+       "text": "It is ambitious but defensible, provided implementation phased and resourced proper.",
+       "why": "Lỗi ở “It is ambitious but defensible, provided implementation phased and…”: thiếu động từ be và sai dạng trạng từ trong ngữ cảnh thực hành định giá bằng thuật toán."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Who should ultimately be accountable if the policy fails?",
+     "options": [
+      {
+       "text": "Accountability should rests with designers, rather than pass down to staffs frontline.",
+       "why": "“Accountability should rests with designers, rather than pass down…” chưa đạt vì sai hòa hợp, dạng động từ và danh từ staff, dễ gây hiểu lầm về thực hành định giá bằng thuật toán."
+      },
+      {
+       "text": "Accountability should rest with those who designed it, rather than being passed down to frontline staff.",
+       "why": "Câu “Accountability should rest with those who designed it, rather…” tự nhiên và rõ ý trong ngữ cảnh thực hành định giá bằng thuật toán."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Is there room for compromise here?",
+     "options": [
+      {
+       "text": "Certainly — might regulators require disclosure of key factors?",
+       "why": "Chọn “Certainly — might regulators require disclosure of key factors?…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về thực hành định giá bằng thuật toán."
+      },
+      {
+       "text": "Certainly — we must might regulators require disclosure of key factors and ignore objections principal.",
+       "why": "Câu “Certainly — we must might regulators require disclosure of…” giọng đối đầu và trật tự tính từ sai; nên tránh khi trao đổi thực hành định giá bằng thuật toán."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you; this has been a constructive discussion.",
+     "options": [
+      {
+       "text": "I appreciate opportunity explore it proper, and I hope continue conversation.",
+       "why": "“I appreciate opportunity explore it proper, and I hope…” thiếu mạo từ, to và dạng trạng từ, khiến câu về thực hành định giá bằng thuật toán nghe gượng."
+      },
+      {
+       "text": "I appreciate the opportunity to explore it properly, and I hope we can continue the conversation.",
+       "why": "“I appreciate the opportunity to explore it properly, and…” dùng đúng collocation, nghe như người bản ngữ khi bàn thực hành định giá bằng thuật toán."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-056",
+   "level": "C1",
+   "theme": "work",
+   "title": "Planning a Just Transition for Workers",
+   "setting": "You are in a union-management meeting to discuss a just transition for workers and reach a workable agreement.",
+   "settingVi": "Bạn đang trong cuộc họp công đoàn và quản lý để trao đổi về chuyển đổi công bằng cho người lao động.",
+   "ai": {
+    "name": "Henry",
+    "role": "union representative"
+   },
+   "turns": [
+    {
+     "ai": "Thank you for coming. Where do you stand on a just transition for workers?",
+     "options": [
+      {
+       "text": "On balance, I favour to retraining guarantees with income protection, although trade-offs deserve scrutiny careful.",
+       "why": "“On balance, I favour to retraining guarantees with income…” chưa đạt vì favour không đi với to và trật tự tính từ sai, dễ gây hiểu lầm về chuyển đổi công bằng cho người lao động."
+      },
+      {
+       "text": "On balance, I favour retraining guarantees with income protection, although the trade-offs deserve careful scrutiny.",
+       "why": "Câu “On balance, I favour retraining guarantees with income protection…” tự nhiên và rõ ý trong ngữ cảnh chuyển đổi công bằng cho người lao động."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Critics argue the costs would fall disproportionately on some groups. How do you respond?",
+     "options": [
+      {
+       "text": "That concern is legitimate, which is precisely why safeguards should be built in from the outset.",
+       "why": "Chọn “That concern is legitimate, which is precisely why safeguards…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về chuyển đổi công bằng cho người lao động."
+      },
+      {
+       "text": "That concern is legitimate, which is why safeguards should built in from outset.",
+       "why": "Câu “That concern is legitimate, which is why safeguards should…” thiếu be trong bị động và thiếu mạo từ; nên tránh khi trao đổi chuyển đổi công bằng cho người lao động."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Would early retirement options for older workers not achieve much the same outcome with less disruption?",
+     "options": [
+      {
+       "text": "Arguably not: it might appears simpler, yet it leaves problem underlying untouched largely.",
+       "why": "“Arguably not: it might appears simpler, yet it leaves…” sai hòa hợp sau might và trật tự từ gượng, khiến câu về chuyển đổi công bằng cho người lao động nghe gượng."
+      },
+      {
+       "text": "Arguably not: it might appear simpler, yet it would leave the underlying problem largely untouched.",
+       "why": "“Arguably not: it might appear simpler, yet it would…” dùng đúng collocation, nghe như người bản ngữ khi bàn chuyển đổi công bằng cho người lao động."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What evidence would persuade you to change your position?",
+     "options": [
+      {
+       "text": "Robust, independently evaluated evidence — particularly if it showed the benefits had been overstated.",
+       "why": "“Robust, independently evaluated evidence — particularly if it showed…” lịch sự, đúng cấu trúc khi nói về chuyển đổi công bằng cho người lao động."
+      },
+      {
+       "text": "Robust evidence independently evaluated — particularly if it shows benefits overstated was.",
+       "why": "Lỗi ở “Robust evidence independently evaluated — particularly if it shows…”: trật tự từ và thì trong câu điều kiện sai trong ngữ cảnh chuyển đổi công bằng cho người lao động."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "How realistic is the proposed timescale, over five years?",
+     "options": [
+      {
+       "text": "It is ambitious but defensible, provided implementation phased and resourced proper.",
+       "why": "“It is ambitious but defensible, provided implementation phased and…” chưa đạt vì thiếu động từ be và sai dạng trạng từ, dễ gây hiểu lầm về chuyển đổi công bằng cho người lao động."
+      },
+      {
+       "text": "It is ambitious but defensible, provided implementation is phased and properly resourced.",
+       "why": "Câu “It is ambitious but defensible, provided implementation is phased…” tự nhiên và rõ ý trong ngữ cảnh chuyển đổi công bằng cho người lao động."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who should ultimately be accountable if the policy fails?",
+     "options": [
+      {
+       "text": "Accountability should rest with those who designed it, rather than being passed down to frontline staff.",
+       "why": "Chọn “Accountability should rest with those who designed it, rather…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về chuyển đổi công bằng cho người lao động."
+      },
+      {
+       "text": "Accountability should rests with designers, rather than pass down to staffs frontline.",
+       "why": "Câu “Accountability should rests with designers, rather than pass down…” sai hòa hợp, dạng động từ và danh từ staff; nên tránh khi trao đổi chuyển đổi công bằng cho người lao động."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Is there room for compromise here?",
+     "options": [
+      {
+       "text": "Certainly — we must could affected workers co-design the programme and ignore objections principal.",
+       "why": "“Certainly — we must could affected workers co-design the…” giọng đối đầu và trật tự tính từ sai, khiến câu về chuyển đổi công bằng cho người lao động nghe gượng."
+      },
+      {
+       "text": "Certainly — could affected workers co-design the programme?",
+       "why": "“Certainly — could affected workers co-design the programme?…” dùng đúng collocation, nghe như người bản ngữ khi bàn chuyển đổi công bằng cho người lao động."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you; this has been a constructive discussion.",
+     "options": [
+      {
+       "text": "I appreciate the opportunity to explore it properly, and I hope we can continue the conversation.",
+       "why": "“I appreciate the opportunity to explore it properly, and…” lịch sự, đúng cấu trúc khi nói về chuyển đổi công bằng cho người lao động."
+      },
+      {
+       "text": "I appreciate opportunity explore it proper, and I hope continue conversation.",
+       "why": "Lỗi ở “I appreciate opportunity explore it proper, and I hope…”: thiếu mạo từ, to và dạng trạng từ trong ngữ cảnh chuyển đổi công bằng cho người lao động."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-057",
+   "level": "C1",
+   "theme": "study",
+   "title": "Debating the Future of Peer Review",
+   "setting": "You are at an academic publishing conference to discuss the future of peer review and reach a workable agreement.",
+   "settingVi": "Bạn đang ở hội nghị xuất bản học thuật để trao đổi về tương lai bình duyệt học thuật.",
+   "ai": {
+    "name": "Ella",
+    "role": "journal editor"
+   },
+   "turns": [
+    {
+     "ai": "Thank you for coming. Where do you stand on the future of peer review?",
+     "options": [
+      {
+       "text": "On balance, I favour open peer review with signed reports, although the trade-offs deserve careful scrutiny.",
+       "why": "Chọn “On balance, I favour open peer review with signed…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về tương lai bình duyệt học thuật."
+      },
+      {
+       "text": "On balance, I favour to open peer review with signed reports, although trade-offs deserve scrutiny careful.",
+       "why": "Câu “On balance, I favour to open peer review with…” favour không đi với to và trật tự tính từ sai; nên tránh khi trao đổi tương lai bình duyệt học thuật."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Critics argue the costs would fall disproportionately on some groups. How do you respond?",
+     "options": [
+      {
+       "text": "That concern is legitimate, which is why safeguards should built in from outset.",
+       "why": "“That concern is legitimate, which is why safeguards should…” thiếu be trong bị động và thiếu mạo từ, khiến câu về tương lai bình duyệt học thuật nghe gượng."
+      },
+      {
+       "text": "That concern is legitimate, which is precisely why safeguards should be built in from the outset.",
+       "why": "“That concern is legitimate, which is precisely why safeguards…” dùng đúng collocation, nghe như người bản ngữ khi bàn tương lai bình duyệt học thuật."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Would double-anonymous review with faster timelines not achieve much the same outcome with less disruption?",
+     "options": [
+      {
+       "text": "Arguably not: it might appear simpler, yet it would leave the underlying problem largely untouched.",
+       "why": "“Arguably not: it might appear simpler, yet it would…” lịch sự, đúng cấu trúc khi nói về tương lai bình duyệt học thuật."
+      },
+      {
+       "text": "Arguably not: it might appears simpler, yet it leaves problem underlying untouched largely.",
+       "why": "Lỗi ở “Arguably not: it might appears simpler, yet it leaves…”: sai hòa hợp sau might và trật tự từ gượng trong ngữ cảnh tương lai bình duyệt học thuật."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What evidence would persuade you to change your position?",
+     "options": [
+      {
+       "text": "Robust evidence independently evaluated — particularly if it shows benefits overstated was.",
+       "why": "“Robust evidence independently evaluated — particularly if it shows…” chưa đạt vì trật tự từ và thì trong câu điều kiện sai, dễ gây hiểu lầm về tương lai bình duyệt học thuật."
+      },
+      {
+       "text": "Robust, independently evaluated evidence — particularly if it showed the benefits had been overstated.",
+       "why": "Câu “Robust, independently evaluated evidence — particularly if it showed…” tự nhiên và rõ ý trong ngữ cảnh tương lai bình duyệt học thuật."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "How realistic is the proposed timescale, from the next volume?",
+     "options": [
+      {
+       "text": "It is ambitious but defensible, provided implementation is phased and properly resourced.",
+       "why": "Chọn “It is ambitious but defensible, provided implementation is phased…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về tương lai bình duyệt học thuật."
+      },
+      {
+       "text": "It is ambitious but defensible, provided implementation phased and resourced proper.",
+       "why": "Câu “It is ambitious but defensible, provided implementation phased and…” thiếu động từ be và sai dạng trạng từ; nên tránh khi trao đổi tương lai bình duyệt học thuật."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Who should ultimately be accountable if the policy fails?",
+     "options": [
+      {
+       "text": "Accountability should rests with designers, rather than pass down to staffs frontline.",
+       "why": "“Accountability should rests with designers, rather than pass down…” sai hòa hợp, dạng động từ và danh từ staff, khiến câu về tương lai bình duyệt học thuật nghe gượng."
+      },
+      {
+       "text": "Accountability should rest with those who designed it, rather than being passed down to frontline staff.",
+       "why": "“Accountability should rest with those who designed it, rather…” dùng đúng collocation, nghe như người bản ngữ khi bàn tương lai bình duyệt học thuật."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Is there room for compromise here?",
+     "options": [
+      {
+       "text": "Certainly — might reviewers be formally recognised?",
+       "why": "“Certainly — might reviewers be formally recognised?…” lịch sự, đúng cấu trúc khi nói về tương lai bình duyệt học thuật."
+      },
+      {
+       "text": "Certainly — we must might reviewers be formally recognised and ignore objections principal.",
+       "why": "Lỗi ở “Certainly — we must might reviewers be formally recognised…”: giọng đối đầu và trật tự tính từ sai trong ngữ cảnh tương lai bình duyệt học thuật."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you; this has been a constructive discussion.",
+     "options": [
+      {
+       "text": "I appreciate opportunity explore it proper, and I hope continue conversation.",
+       "why": "“I appreciate opportunity explore it proper, and I hope…” chưa đạt vì thiếu mạo từ, to và dạng trạng từ, dễ gây hiểu lầm về tương lai bình duyệt học thuật."
+      },
+      {
+       "text": "I appreciate the opportunity to explore it properly, and I hope we can continue the conversation.",
+       "why": "Câu “I appreciate the opportunity to explore it properly, and…” tự nhiên và rõ ý trong ngữ cảnh tương lai bình duyệt học thuật."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-058",
+   "level": "C1",
+   "theme": "social",
+   "title": "Allocating Housing in a Housing Crisis",
+   "setting": "You are at a housing policy meeting to discuss allocating housing during a crisis and reach a workable agreement.",
+   "settingVi": "Bạn đang ở cuộc họp chính sách nhà ở để trao đổi về phân bổ nhà ở trong khủng hoảng.",
+   "ai": {
+    "name": "Leo",
+    "role": "housing officer"
+   },
+   "turns": [
+    {
+     "ai": "Thank you for coming. Where do you stand on allocating housing during a crisis?",
+     "options": [
+      {
+       "text": "On balance, I favour to priority based on need with transparent criteria, although trade-offs deserve scrutiny careful.",
+       "why": "“On balance, I favour to priority based on need…” favour không đi với to và trật tự tính từ sai, khiến câu về phân bổ nhà ở trong khủng hoảng nghe gượng."
+      },
+      {
+       "text": "On balance, I favour priority based on need with transparent criteria, although the trade-offs deserve careful scrutiny.",
+       "why": "“On balance, I favour priority based on need with…” dùng đúng collocation, nghe như người bản ngữ khi bàn phân bổ nhà ở trong khủng hoảng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Critics argue the costs would fall disproportionately on some groups. How do you respond?",
+     "options": [
+      {
+       "text": "That concern is legitimate, which is precisely why safeguards should be built in from the outset.",
+       "why": "“That concern is legitimate, which is precisely why safeguards…” lịch sự, đúng cấu trúc khi nói về phân bổ nhà ở trong khủng hoảng."
+      },
+      {
+       "text": "That concern is legitimate, which is why safeguards should built in from outset.",
+       "why": "Lỗi ở “That concern is legitimate, which is why safeguards should…”: thiếu be trong bị động và thiếu mạo từ trong ngữ cảnh phân bổ nhà ở trong khủng hoảng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Would mixed communities with key-worker housing not achieve much the same outcome with less disruption?",
+     "options": [
+      {
+       "text": "Arguably not: it might appears simpler, yet it leaves problem underlying untouched largely.",
+       "why": "“Arguably not: it might appears simpler, yet it leaves…” chưa đạt vì sai hòa hợp sau might và trật tự từ gượng, dễ gây hiểu lầm về phân bổ nhà ở trong khủng hoảng."
+      },
+      {
+       "text": "Arguably not: it might appear simpler, yet it would leave the underlying problem largely untouched.",
+       "why": "Câu “Arguably not: it might appear simpler, yet it would…” tự nhiên và rõ ý trong ngữ cảnh phân bổ nhà ở trong khủng hoảng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What evidence would persuade you to change your position?",
+     "options": [
+      {
+       "text": "Robust, independently evaluated evidence — particularly if it showed the benefits had been overstated.",
+       "why": "Chọn “Robust, independently evaluated evidence — particularly if it showed…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về phân bổ nhà ở trong khủng hoảng."
+      },
+      {
+       "text": "Robust evidence independently evaluated — particularly if it shows benefits overstated was.",
+       "why": "Câu “Robust evidence independently evaluated — particularly if it shows…” trật tự từ và thì trong câu điều kiện sai; nên tránh khi trao đổi phân bổ nhà ở trong khủng hoảng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "How realistic is the proposed timescale, over the next two years?",
+     "options": [
+      {
+       "text": "It is ambitious but defensible, provided implementation phased and resourced proper.",
+       "why": "“It is ambitious but defensible, provided implementation phased and…” thiếu động từ be và sai dạng trạng từ, khiến câu về phân bổ nhà ở trong khủng hoảng nghe gượng."
+      },
+      {
+       "text": "It is ambitious but defensible, provided implementation is phased and properly resourced.",
+       "why": "“It is ambitious but defensible, provided implementation is phased…” dùng đúng collocation, nghe như người bản ngữ khi bàn phân bổ nhà ở trong khủng hoảng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who should ultimately be accountable if the policy fails?",
+     "options": [
+      {
+       "text": "Accountability should rest with those who designed it, rather than being passed down to frontline staff.",
+       "why": "“Accountability should rest with those who designed it, rather…” lịch sự, đúng cấu trúc khi nói về phân bổ nhà ở trong khủng hoảng."
+      },
+      {
+       "text": "Accountability should rests with designers, rather than pass down to staffs frontline.",
+       "why": "Lỗi ở “Accountability should rests with designers, rather than pass down…”: sai hòa hợp, dạng động từ và danh từ staff trong ngữ cảnh phân bổ nhà ở trong khủng hoảng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Is there room for compromise here?",
+     "options": [
+      {
+       "text": "Certainly — we must could empty properties be brought back into use and ignore objections principal.",
+       "why": "“Certainly — we must could empty properties be brought…” chưa đạt vì giọng đối đầu và trật tự tính từ sai, dễ gây hiểu lầm về phân bổ nhà ở trong khủng hoảng."
+      },
+      {
+       "text": "Certainly — could empty properties be brought back into use?",
+       "why": "Câu “Certainly — could empty properties be brought back into…” tự nhiên và rõ ý trong ngữ cảnh phân bổ nhà ở trong khủng hoảng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you; this has been a constructive discussion.",
+     "options": [
+      {
+       "text": "I appreciate the opportunity to explore it properly, and I hope we can continue the conversation.",
+       "why": "Chọn “I appreciate the opportunity to explore it properly, and…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về phân bổ nhà ở trong khủng hoảng."
+      },
+      {
+       "text": "I appreciate opportunity explore it proper, and I hope continue conversation.",
+       "why": "Câu “I appreciate opportunity explore it proper, and I hope…” thiếu mạo từ, to và dạng trạng từ; nên tránh khi trao đổi phân bổ nhà ở trong khủng hoảng."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-059",
+   "level": "C1",
+   "theme": "travel",
+   "title": "Negotiating Heritage Site Visitor Management",
+   "setting": "You are at a heritage site office to discuss visitor management at a heritage site and reach a workable agreement.",
+   "settingVi": "Bạn đang ở văn phòng di sản để trao đổi về quản lý khách tại di sản.",
+   "ai": {
+    "name": "Lily",
+    "role": "heritage site manager"
+   },
+   "turns": [
+    {
+     "ai": "Thank you for coming. Where do you stand on visitor management at a heritage site?",
+     "options": [
+      {
+       "text": "On balance, I favour timed entry with daily caps, although the trade-offs deserve careful scrutiny.",
+       "why": "“On balance, I favour timed entry with daily caps…” lịch sự, đúng cấu trúc khi nói về quản lý khách tại di sản."
+      },
+      {
+       "text": "On balance, I favour to timed entry with daily caps, although trade-offs deserve scrutiny careful.",
+       "why": "Lỗi ở “On balance, I favour to timed entry with daily…”: favour không đi với to và trật tự tính từ sai trong ngữ cảnh quản lý khách tại di sản."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Critics argue the costs would fall disproportionately on some groups. How do you respond?",
+     "options": [
+      {
+       "text": "That concern is legitimate, which is why safeguards should built in from outset.",
+       "why": "“That concern is legitimate, which is why safeguards should…” chưa đạt vì thiếu be trong bị động và thiếu mạo từ, dễ gây hiểu lầm về quản lý khách tại di sản."
+      },
+      {
+       "text": "That concern is legitimate, which is precisely why safeguards should be built in from the outset.",
+       "why": "Câu “That concern is legitimate, which is precisely why safeguards…” tự nhiên và rõ ý trong ngữ cảnh quản lý khách tại di sản."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Would higher prices funding conservation not achieve much the same outcome with less disruption?",
+     "options": [
+      {
+       "text": "Arguably not: it might appear simpler, yet it would leave the underlying problem largely untouched.",
+       "why": "Chọn “Arguably not: it might appear simpler, yet it would…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về quản lý khách tại di sản."
+      },
+      {
+       "text": "Arguably not: it might appears simpler, yet it leaves problem underlying untouched largely.",
+       "why": "Câu “Arguably not: it might appears simpler, yet it leaves…” sai hòa hợp sau might và trật tự từ gượng; nên tránh khi trao đổi quản lý khách tại di sản."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What evidence would persuade you to change your position?",
+     "options": [
+      {
+       "text": "Robust evidence independently evaluated — particularly if it shows benefits overstated was.",
+       "why": "“Robust evidence independently evaluated — particularly if it shows…” trật tự từ và thì trong câu điều kiện sai, khiến câu về quản lý khách tại di sản nghe gượng."
+      },
+      {
+       "text": "Robust, independently evaluated evidence — particularly if it showed the benefits had been overstated.",
+       "why": "“Robust, independently evaluated evidence — particularly if it showed…” dùng đúng collocation, nghe như người bản ngữ khi bàn quản lý khách tại di sản."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "How realistic is the proposed timescale, from peak season?",
+     "options": [
+      {
+       "text": "It is ambitious but defensible, provided implementation is phased and properly resourced.",
+       "why": "“It is ambitious but defensible, provided implementation is phased…” lịch sự, đúng cấu trúc khi nói về quản lý khách tại di sản."
+      },
+      {
+       "text": "It is ambitious but defensible, provided implementation phased and resourced proper.",
+       "why": "Lỗi ở “It is ambitious but defensible, provided implementation phased and…”: thiếu động từ be và sai dạng trạng từ trong ngữ cảnh quản lý khách tại di sản."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Who should ultimately be accountable if the policy fails?",
+     "options": [
+      {
+       "text": "Accountability should rests with designers, rather than pass down to staffs frontline.",
+       "why": "“Accountability should rests with designers, rather than pass down…” chưa đạt vì sai hòa hợp, dạng động từ và danh từ staff, dễ gây hiểu lầm về quản lý khách tại di sản."
+      },
+      {
+       "text": "Accountability should rest with those who designed it, rather than being passed down to frontline staff.",
+       "why": "Câu “Accountability should rest with those who designed it, rather…” tự nhiên và rõ ý trong ngữ cảnh quản lý khách tại di sản."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Is there room for compromise here?",
+     "options": [
+      {
+       "text": "Certainly — could local residents retain free access?",
+       "why": "Chọn “Certainly — could local residents retain free access?…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về quản lý khách tại di sản."
+      },
+      {
+       "text": "Certainly — we must could local residents retain free access and ignore objections principal.",
+       "why": "Câu “Certainly — we must could local residents retain free…” giọng đối đầu và trật tự tính từ sai; nên tránh khi trao đổi quản lý khách tại di sản."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you; this has been a constructive discussion.",
+     "options": [
+      {
+       "text": "I appreciate opportunity explore it proper, and I hope continue conversation.",
+       "why": "“I appreciate opportunity explore it proper, and I hope…” thiếu mạo từ, to và dạng trạng từ, khiến câu về quản lý khách tại di sản nghe gượng."
+      },
+      {
+       "text": "I appreciate the opportunity to explore it properly, and I hope we can continue the conversation.",
+       "why": "“I appreciate the opportunity to explore it properly, and…” dùng đúng collocation, nghe như người bản ngữ khi bàn quản lý khách tại di sản."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-C1-060",
+   "level": "C1",
+   "theme": "work",
+   "title": "Evaluating a Four-Day Week Trial Results",
+   "setting": "You are in a board meeting to discuss the results of a four-day week trial and reach a workable agreement.",
+   "settingVi": "Bạn đang trong cuộc họp hội đồng để trao đổi về kết quả thí điểm tuần bốn ngày.",
+   "ai": {
+    "name": "Sam",
+    "role": "board member"
+   },
+   "turns": [
+    {
+     "ai": "Thank you for coming. Where do you stand on the results of a four-day week trial?",
+     "options": [
+      {
+       "text": "On balance, I favour to making the arrangement permanent with safeguards, although trade-offs deserve scrutiny careful.",
+       "why": "“On balance, I favour to making the arrangement permanent…” chưa đạt vì favour không đi với to và trật tự tính từ sai, dễ gây hiểu lầm về kết quả thí điểm tuần bốn ngày."
+      },
+      {
+       "text": "On balance, I favour making the arrangement permanent with safeguards, although the trade-offs deserve careful scrutiny.",
+       "why": "Câu “On balance, I favour making the arrangement permanent with…” tự nhiên và rõ ý trong ngữ cảnh kết quả thí điểm tuần bốn ngày."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Critics argue the costs would fall disproportionately on some groups. How do you respond?",
+     "options": [
+      {
+       "text": "That concern is legitimate, which is precisely why safeguards should be built in from the outset.",
+       "why": "Chọn “That concern is legitimate, which is precisely why safeguards…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về kết quả thí điểm tuần bốn ngày."
+      },
+      {
+       "text": "That concern is legitimate, which is why safeguards should built in from outset.",
+       "why": "Câu “That concern is legitimate, which is why safeguards should…” thiếu be trong bị động và thiếu mạo từ; nên tránh khi trao đổi kết quả thí điểm tuần bốn ngày."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Would extending the trial for another year not achieve much the same outcome with less disruption?",
+     "options": [
+      {
+       "text": "Arguably not: it might appears simpler, yet it leaves problem underlying untouched largely.",
+       "why": "“Arguably not: it might appears simpler, yet it leaves…” sai hòa hợp sau might và trật tự từ gượng, khiến câu về kết quả thí điểm tuần bốn ngày nghe gượng."
+      },
+      {
+       "text": "Arguably not: it might appear simpler, yet it would leave the underlying problem largely untouched.",
+       "why": "“Arguably not: it might appear simpler, yet it would…” dùng đúng collocation, nghe như người bản ngữ khi bàn kết quả thí điểm tuần bốn ngày."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What evidence would persuade you to change your position?",
+     "options": [
+      {
+       "text": "Robust, independently evaluated evidence — particularly if it showed the benefits had been overstated.",
+       "why": "“Robust, independently evaluated evidence — particularly if it showed…” lịch sự, đúng cấu trúc khi nói về kết quả thí điểm tuần bốn ngày."
+      },
+      {
+       "text": "Robust evidence independently evaluated — particularly if it shows benefits overstated was.",
+       "why": "Lỗi ở “Robust evidence independently evaluated — particularly if it shows…”: trật tự từ và thì trong câu điều kiện sai trong ngữ cảnh kết quả thí điểm tuần bốn ngày."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "How realistic is the proposed timescale, from next quarter?",
+     "options": [
+      {
+       "text": "It is ambitious but defensible, provided implementation phased and resourced proper.",
+       "why": "“It is ambitious but defensible, provided implementation phased and…” chưa đạt vì thiếu động từ be và sai dạng trạng từ, dễ gây hiểu lầm về kết quả thí điểm tuần bốn ngày."
+      },
+      {
+       "text": "It is ambitious but defensible, provided implementation is phased and properly resourced.",
+       "why": "Câu “It is ambitious but defensible, provided implementation is phased…” tự nhiên và rõ ý trong ngữ cảnh kết quả thí điểm tuần bốn ngày."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who should ultimately be accountable if the policy fails?",
+     "options": [
+      {
+       "text": "Accountability should rest with those who designed it, rather than being passed down to frontline staff.",
+       "why": "Chọn “Accountability should rest with those who designed it, rather…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về kết quả thí điểm tuần bốn ngày."
+      },
+      {
+       "text": "Accountability should rests with designers, rather than pass down to staffs frontline.",
+       "why": "Câu “Accountability should rests with designers, rather than pass down…” sai hòa hợp, dạng động từ và danh từ staff; nên tránh khi trao đổi kết quả thí điểm tuần bốn ngày."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Is there room for compromise here?",
+     "options": [
+      {
+       "text": "Certainly — we must might productivity data be independently audited and ignore objections principal.",
+       "why": "“Certainly — we must might productivity data be independently…” giọng đối đầu và trật tự tính từ sai, khiến câu về kết quả thí điểm tuần bốn ngày nghe gượng."
+      },
+      {
+       "text": "Certainly — might productivity data be independently audited?",
+       "why": "“Certainly — might productivity data be independently audited?…” dùng đúng collocation, nghe như người bản ngữ khi bàn kết quả thí điểm tuần bốn ngày."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you; this has been a constructive discussion.",
+     "options": [
+      {
+       "text": "I appreciate the opportunity to explore it properly, and I hope we can continue the conversation.",
+       "why": "“I appreciate the opportunity to explore it properly, and…” lịch sự, đúng cấu trúc khi nói về kết quả thí điểm tuần bốn ngày."
+      },
+      {
+       "text": "I appreciate opportunity explore it proper, and I hope continue conversation.",
+       "why": "Lỗi ở “I appreciate opportunity explore it proper, and I hope…”: thiếu mạo từ, to và dạng trạng từ trong ngữ cảnh kết quả thí điểm tuần bốn ngày."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  }
+ ]
+}
