@@ -1,62 +1,87 @@
 {
  "READINGS": {
-  "items": 272,
+  "items": 676,
   "levels": {
-   "B1": 30,
-   "B2": 30,
-   "C1": 32,
+   "B1": 190,
+   "B2": 202,
+   "C1": 104,
    "A2": 32,
    "A1": 64,
    "C2": 84
   },
   "kinds": {
-   "mcq": 272
+   "mcq": 676
   },
   "answerPos": [
-   25,
-   25,
-   25,
-   25
+   24.6,
+   26,
+   24.6,
+   24.9
   ],
-  "posSkew": 0,
+  "posSkew": 1.5,
   "noExplainPct": 0,
   "shortExplainPct": 0,
-  "explainNotMentionAnsPct": 29.4,
+  "explainNotMentionAnsPct": 51.5,
   "templatedExplainPct": 0,
   "duplicateExplainPct": 0,
   "duplicateQuestionPct": 0,
-  "longestIsAnswerPct": 7,
+  "longestIsAnswerPct": 13.6,
   "dupOptionPct": 0,
   "allAbovePct": 0
  },
  "GRAMMAR": {
-  "items": 1320,
+  "items": 3043,
   "levels": {
-   "A2": 168,
-   "B1": 360,
-   "B2": 324,
-   "C1": 168,
-   "A1": 180,
-   "C2": 120
+   "A2": 558,
+   "B1": 841,
+   "B2": 720,
+   "C1": 481,
+   "A1": 237,
+   "C2": 206
   },
   "kinds": {
-   "—": 1320
+   "—": 3043
   },
   "answerPos": [
-   24.7,
-   25.2,
-   24.8,
-   25.3
+   25.1,
+   25.1,
+   25,
+   24.8
   ],
-  "posSkew": 0.6,
+  "posSkew": 0.4,
   "noExplainPct": 0,
-  "shortExplainPct": 0.2,
-  "explainNotMentionAnsPct": 37.7,
+  "shortExplainPct": 0.3,
+  "explainNotMentionAnsPct": 27.3,
   "templatedExplainPct": 0,
   "duplicateExplainPct": 0,
   "duplicateQuestionPct": 0,
-  "longestIsAnswerPct": 2.4,
-  "dupOptionPct": 2,
+  "longestIsAnswerPct": 3.6,
+  "dupOptionPct": 1.2,
+  "allAbovePct": 0
+ },
+ "TOEIC_HOWTO.p5": {
+  "items": 135,
+  "levels": {
+   "—": 135
+  },
+  "kinds": {
+   "—": 135
+  },
+  "answerPos": [
+   25.2,
+   24.4,
+   25.2,
+   25.2
+  ],
+  "posSkew": 0.7,
+  "noExplainPct": 0,
+  "shortExplainPct": 0,
+  "explainNotMentionAnsPct": 0,
+  "templatedExplainPct": 0,
+  "duplicateExplainPct": 0,
+  "duplicateQuestionPct": 0,
+  "longestIsAnswerPct": 3.7,
+  "dupOptionPct": 0,
   "allAbovePct": 0
  },
  "TOEIC.reading": {
@@ -69,11 +94,11 @@
   },
   "answerPos": [
    24.9,
-   25.2,
+   25.1,
    24.9,
-   25
+   25.1
   ],
-  "posSkew": 0.3,
+  "posSkew": 0.2,
   "noExplainPct": 0,
   "shortExplainPct": 0,
   "explainNotMentionAnsPct": 42.5,
@@ -170,29 +195,29 @@
   "allAbovePct": 0
  },
  "READTESTS": {
-  "items": 84,
+  "items": 151,
   "levels": {
    "B1": 17,
-   "B2": 33,
-   "C1": 34
+   "B2": 69,
+   "C1": 65
   },
   "kinds": {
-   "—": 84
+   "—": 151
   },
   "answerPos": [
-   25,
-   25,
-   25,
-   25
+   25.2,
+   25.2,
+   25.2,
+   24.5
   ],
-  "posSkew": 0,
+  "posSkew": 0.7,
   "noExplainPct": 0,
-  "shortExplainPct": 0,
-  "explainNotMentionAnsPct": 96.4,
+  "shortExplainPct": 0.7,
+  "explainNotMentionAnsPct": 98,
   "templatedExplainPct": 0,
   "duplicateExplainPct": 0,
   "duplicateQuestionPct": 0,
-  "longestIsAnswerPct": 6,
+  "longestIsAnswerPct": 23.2,
   "dupOptionPct": 0,
   "allAbovePct": 0
  },
@@ -225,36 +250,36 @@
   "allAbovePct": 0
  },
  "CAMBRIDGE": {
-  "items": 398,
+  "items": 1059,
   "levels": {
-   "A2": 96,
-   "B1": 105,
-   "B2": 87,
-   "C1": 60,
-   "C2": 50
+   "A2": 192,
+   "B1": 245,
+   "B2": 232,
+   "C1": 240,
+   "C2": 150
   },
   "kinds": {
-   "notice": 9,
-   "message": 9,
-   "sign": 6,
-   "email": 6,
-   "—": 365,
-   "note": 3
+   "notice": 19,
+   "message": 21,
+   "sign": 13,
+   "email": 13,
+   "—": 988,
+   "note": 5
   },
   "answerPos": [
-   29.9,
-   30.7,
-   30.2,
-   9.3
+   29.6,
+   30,
+   29.5,
+   11
   ],
-  "posSkew": 0.8,
+  "posSkew": 1.5,
   "noExplainPct": 0,
-  "shortExplainPct": 0,
-  "explainNotMentionAnsPct": 66.6,
+  "shortExplainPct": 0.1,
+  "explainNotMentionAnsPct": 70.9,
   "templatedExplainPct": 0,
   "duplicateExplainPct": 0,
   "duplicateQuestionPct": 0,
-  "longestIsAnswerPct": 3.3,
+  "longestIsAnswerPct": 15,
   "dupOptionPct": 0,
   "allAbovePct": 0
  }
