@@ -182,7 +182,7 @@ public enum Mediate {
     }
 
     // MARK: voices
-    private static let pool: [String: [String]] = ["f": ["bf_isabella", "bf_lily", "bf_alice"], "m": ["bm_lewis", "bm_daniel", "bm_fable"]]
+    private static let pool: [String: [String]] = ["f": ["bf_isabella", "bf_lily", "bf_alice"], "m": ["bm_lewis", "bm_daniel", "bm_fable", "bm_george"]]
     public static let narrator = "bf_emma"
     private static func rx(_ p: String, _ o: NSRegularExpression.Options = []) -> NSRegularExpression { try! NSRegularExpression(pattern: p, options: o) }
     private static let reFem = rx("^(Ms|Mrs|Miss)\\b"), reMr = rx("^Mr\\b"), reNeutral = rx("^(Dr|Professor|Prof)\\b|^(Customer|Shop|Speaker)"), reName = rx("(a|ei|ie)$", .caseInsensitive)

@@ -68,7 +68,7 @@ object Mediate {
             item.points.map { MPointRes(it.id, it.idea, hit(text, it.checks)) }, item.leaveOut.filter { hit(text, it.checks) }.map { it.idea }, copied(text, sourceText(item.source)))
     }
 
-    private val POOL = mapOf('f' to listOf("bf_isabella", "bf_lily", "bf_alice"), 'm' to listOf("bm_lewis", "bm_daniel", "bm_fable"))
+    private val POOL = mapOf('f' to listOf("bf_isabella", "bf_lily", "bf_alice"), 'm' to listOf("bm_lewis", "bm_daniel", "bm_fable", "bm_george"))
     const val NARRATOR = "bf_emma"
     private val FEM = Regex("^(Ms|Mrs|Miss)\\b"); private val MAS = Regex("^Mr\\b"); private val NEUTRAL = Regex("^(Dr|Professor|Prof)\\b|^(Customer|Shop|Speaker)"); private val FEM_END = Regex("(a|ei|ie)$", RegexOption.IGNORE_CASE)
     /** Fixed Kokoro (UK) voice per speaker: `_narrator` + one voice for each name of a dialogue (same rule as the web / the mediation-source corpus). */
