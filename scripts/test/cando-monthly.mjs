@@ -72,6 +72,14 @@ const own = Object.keys(dict('web/js/i18n/en/cando.js').en), langs = R('scripts/
 for (const l of langs) { const d = dict(`i18n/ui/${l}/cando.js`)[l]; ok(own.every(k => d[k] && d[k] !== k), `${l}: đủ ${own.length} chuỗi cando`); }
 ok(langs.length === 13, '13 ngôn ngữ + vi + en = 15');
 
+// 8b. Chứng nhận chia sẻ (PR-C): thẻ có sẵn (share-card.js), chỉ khi ≥ 8/10, loại 'cando' để đếm share_*_cando + utm_campaign
+{ const sc = { console, navigator: {}, document: { documentElement: {} }, localStorage: { getItem: () => null, setItem() {} }, t: k => k }; sc.self = sc; vm.createContext(sc);
+  vm.runInContext(R('web/js/share-card.js'), sc); const S = sc.ShareCard; let opened = 0; S.open = () => { opened++; };
+  ok(typeof S.cando === 'function' && S.kindOf({ cd: { score: 9 }, streak: 5 }) === 'cando' && S.kindOf({ streak: 5 }) === 'streak', 'ShareCard.cando + kindOf cando');
+  ok(/utm_campaign=cando/.test(S.link('cando', 'link')), 'link chiến dịch cando');
+  const SC = R('web/js/share-card.js');
+  ok(/\+r\.score >= 8/.test(SC) && /T\('Tự đánh giá theo khung Can-do của Lexkite, không phải chứng chỉ\.'\)/.test(SC), 'chứng nhận chỉ từ 8/10 + ghi rõ tự đánh giá');
+  ok(!/\.(png|jpe?g|webp)['"]/.test(SC), 'không ảnh mới: thẻ vẽ bằng canvas + Kit + QR sẵn có'); void opened; }
 // 8c. Cổng nội dung build-cando.check (content/qa/sources.json › cando): đề hợp lệ đạt; mỗi lỗi lược đồ/cấp/kỹ năng/dịch đều bị bắt
 { const { check } = await import('../build-cando.mjs');
   const L15 = s => Object.fromEntries(['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'].map(l => [l, s + ' ' + l]));
