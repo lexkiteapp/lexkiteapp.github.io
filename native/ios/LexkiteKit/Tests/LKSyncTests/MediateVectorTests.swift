@@ -4,7 +4,7 @@ import XCTest
 @testable import LKStore
 
 /// M4 P13 – Mediation (LKStore/Mediate) against vectors/mediate.json, produced by running the REAL web core (scripts/native/gen-mediate.mjs):
-/// words, hit, copied, sourceText, check (n / inRange / points / extra / copied) and the Kokoro voices over the 30 bundled lessons. Every case is checked; nothing is skipped.
+/// words, hit, copied, sourceText, check (n / inRange / points / extra / copied) and the Kokoro voices over the 95 bundled lessons. Every case is checked; nothing is skipped.
 final class MediateVectorTests: XCTestCase {
     func fail(_ f: inout [String], _ s: @autoclosure () -> String) { if f.count < 25 { f.append(s()) } }
 
@@ -59,7 +59,7 @@ final class MediateVectorTests: XCTestCase {
         XCTAssertTrue(failures.isEmpty, "\(failures.count) of \(checked) failed:\n" + failures.joined(separator: "\n"))
 
         // bundled lessons
-        XCTAssertEqual(M.items.count, 30)
+        XCTAssertEqual(M.items.count, 95)
         XCTAssertEqual(M.levels, ["A2", "B1", "B2", "C1", "C2"])
         XCTAssertEqual(M.listenFirst, ["B2", "C1", "C2"])
         XCTAssertEqual(M.copyRun, Mediate.copyRun)
