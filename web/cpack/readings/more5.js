@@ -262,24 +262,14 @@
         {
           "type": "mcq",
           "q": "What promotion do participants receive?",
-          "options": [
-            "Free rent for a year in every case.",
-            "Television advertising at all times.",
-            "New shop signs for everyone involved.",
-            "Programme, website, and stage announcements."
-          ],
+          "options": ["Free rent for a whole year at the festival site.", "Television advertising across the whole country.", "New shop signs for everyone involved.", "Programme, website, and stage announcements."],
           "answer": 3,
           "explain": "Mốc chính: \"promote participating businesses\" — quảng bá trong chương trình, trang web và thông báo sân khấu. Phương án (A) sai vì miễn thuê không được hứa; phương án (B) cũng không khớp vì quảng cáo truyền hình không được nhắc."
         },
         {
           "type": "mcq",
           "q": "What disruption does the organiser recognise?",
-          "options": [
-            "Roads closed for a month in every case.",
-            "Deliveries rescheduled and regular shoppers staying away.",
-            "Shops forced to close at all times.",
-            "Noise all night every night for everyone involved."
-          ],
+          "options": ["Roads closed for a whole month before and after the festival.", "Deliveries rescheduled and regular shoppers staying away.", "Shops forced to close during the entire festival weekend.", "Noise all night every night for everyone involved."],
           "answer": 1,
           "explain": "Liên quan: \"deliveries must be rescheduled\" — giao hàng phải đổi lịch và khách quen có thể tránh đi. Phương án (A) sai vì đường chỉ dùng cuối tuần lễ hội; phương án (C) cũng không khớp vì cửa hàng được mời mở rộng."
         }
@@ -368,12 +358,7 @@
         {
           "type": "mcq",
           "q": "What should a good map reader ask?",
-          "options": [
-            "Who made it, for what purpose, and what is omitted?",
-            "How much does it cost?",
-            "Is it colourful enough?",
-            "Does it zoom smoothly?"
-          ],
+          "options": ["Who made it, for what purpose, and what is omitted?", "How much does it cost compared with other good maps?", "Is it colourful enough to attract many young readers?", "Does it zoom smoothly on a phone or a tablet?"],
           "answer": 0,
           "explain": "Liên quan: \"who made this, for what purpose\" — hỏi người làm, mục đích và điều bị bỏ ngoài khung. Phương án (B) sai vì giá không được nhắc; phương án (C) cũng không khớp vì phóng mượt giấu lựa chọn."
         }
@@ -524,12 +509,7 @@
         {
           "type": "mcq",
           "q": "Why choose a film you have already seen?",
-          "options": [
-            "The plot is familiar, so attention goes to language.",
-            "It is always cheaper in every case.",
-            "Subtitles are unavailable at all times.",
-            "Actors speak more slowly for everyone involved."
-          ],
+          "options": ["The plot is familiar, so attention goes to language.", "It is always cheaper than watching a brand new film.", "Subtitles are unavailable for films you have seen before.", "Actors speak more slowly for those who know the plot."],
           "answer": 0,
           "explain": "Bằng chứng: \"the plot is familiar\" — cốt truyện quen giúp tập trung vào ngôn ngữ. Phương án (B) sai vì giá phim không được nhắc; phương án (C) cũng không khớp vì phụ đề tiếng Anh được khuyên dùng."
         },
@@ -631,12 +611,7 @@
         {
           "type": "mcq",
           "q": "What does a learning culture review?",
-          "options": [
-            "What the system allowed and which assumptions failed.",
-            "Who to punish first in every case.",
-            "Only successes at all times.",
-            "Competitors' mistakes for everyone involved."
-          ],
+          "options": ["What the system allowed and which assumptions failed.", "Who to punish first for each of the mistakes that were made.", "Only successes and the rewards that they bring staff.", "Competitors' mistakes and the lessons they ignored."],
           "answer": 0,
           "explain": "Dấu hiệu: \"what the system allowed\" — xem xét hệ thống, phản hồi muộn và giả định sai. Phương án (B) sai vì phạt trước là văn hóa đổ lỗi; phương án (C) cũng không khớp vì thành công không phải trọng tâm."
         },
@@ -1025,24 +1000,14 @@
         {
           "type": "mcq",
           "q": "Why is rescue not a perfect answer?",
-          "options": [
-            "Shelters have no animals in every case.",
-            "Some animals need experienced owners or special care.",
-            "Rescue animals cannot bond at all times.",
-            "Guilt always helps for everyone involved."
-          ],
+          "options": ["Shelters have no animals that are waiting for new homes.", "Some animals need experienced owners or special care.", "Rescue animals can never form a bond with new owners.", "Guilt always helps for everyone involved."],
           "answer": 1,
           "explain": "Mốc chính: \"need experienced owners\" — một số vật cứu hộ cần chủ kinh nghiệm hoặc chăm sóc đặc biệt. Phương án (A) sai vì trại có nhiều vật chờ nhà; phương án (C) cũng không khớp vì tội lỗi không giúp lựa chọn đúng."
         },
         {
           "type": "mcq",
           "q": "What questions should come first?",
-          "options": [
-            "Will it photograph well?",
-            "Is the breed fashionable?",
-            "Can I afford and care for it for life?",
-            "Can I return it easily?"
-          ],
+          "options": ["Will it photograph well for my social media?", "Is the breed fashionable among my friends?", "Can I afford and care for it for life?", "Can I return it easily if I change my mind?"],
           "answer": 2,
           "explain": "Liên quan: \"afford this animal for its whole life\" — câu hỏi không thời thượng về chi phí và chăm sóc trọn đời. Phương án (A) sai vì chụp ảnh đẹp là động cơ bị phê phán; phương án (B) cũng không khớp vì giống thời thượng gây hại."
         }
@@ -1109,12 +1074,7 @@
         {
           "type": "mcq",
           "q": "What did the writer borrow besides novels?",
-          "options": [
-            "A language course and a cookbook.",
-            "A bicycle in every case.",
-            "A laptop at all times.",
-            "A coat for everyone involved."
-          ],
+          "options": ["A language course and a cookbook.", "A bicycle and a pair of old skis.", "A laptop and a portable printer.", "A coat and a warm winter hat."],
           "answer": 0,
           "explain": "Dấu hiệu: \"a language course\" — thẻ mở ra khóa ngôn ngữ, sách sửa xe, sách nấu ăn. Phương án (B) sai vì xe đạp không được mượn; phương án (C) cũng không khớp vì máy tính dùng tại chỗ khi laptop hỏng."
         },
@@ -1418,12 +1378,7 @@
         {
           "type": "mcq",
           "q": "What mixture does the writer support?",
-          "options": [
-            "Recordings only in every case.",
-            "Live discussion, feedback, and occasional meetings.",
-            "No technology at all at all times.",
-            "Exams every week for everyone involved."
-          ],
+          "options": ["Recordings only, with no live teacher contact at all.", "Live discussion, feedback, and occasional meetings.", "No technology at all in any part of the course itself.", "Exams every week for everyone involved."],
           "answer": 1,
           "explain": "Liên quan: \"part of a mixture\" — kết hợp thảo luận trực tiếp, phản hồi nhanh, gặp mặt thỉnh thoảng. Phương án (A) sai vì chỉ ghi hình thiếu cấu trúc con người; phương án (C) cũng không khớp vì công nghệ vẫn có vai trò."
         }
@@ -1571,12 +1526,7 @@
         {
           "type": "mcq",
           "q": "What decides daily quality of urban planning?",
-          "options": [
-            "Grand projects only in every case.",
-            "Fast traffic at all times.",
-            "Tall buildings for everyone involved.",
-            "Small details like pavements and crossings."
-          ],
+          "options": ["Grand projects such as stadiums and airports.", "Fast traffic on wide roads through the city.", "Tall buildings in the middle of the town.", "Small details like pavements and crossings."],
           "answer": 3,
           "explain": "Bằng chứng: \"decided by these small details\" — chất lượng hằng ngày nằm ở vỉa hè, lối qua đường, ghế nghỉ. Phương án (A) sai vì dự án lớn không phải tất cả; phương án (B) cũng không khớp vì giao thông nhanh làm đi bộ khó."
         },

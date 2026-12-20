@@ -63,12 +63,7 @@
         {
           "type": "mcq",
           "q": "Who needs good buses on such a day?",
-          "options": [
-            "Only tourists in every case.",
-            "Cafe owners at all times.",
-            "Older residents and people with heavy shopping.",
-            "Children only for everyone involved."
-          ],
+          "options": ["Only tourists and visitors staying in hotels.", "Cafe owners hoping to attract more customers.", "Older residents and people with heavy shopping.", "Children travelling to school every morning."],
           "answer": 2,
           "explain": "Dấu hiệu: \"Older residents and people with heavy shopping\" — người cao tuổi và người mang đồ nặng cần xe buýt tốt. Phương án (A) sai vì khách du lịch không phải nhóm được nêu; phương án (B) cũng không khớp vì chủ quán cà phê hưởng lợi từ vỉa hè."
         },
@@ -624,12 +619,7 @@
         {
           "type": "mcq",
           "q": "What money costs does the writer mention?",
-          "options": [
-            "Only the price of food in every case.",
-            "Rent and heating at all times.",
-            "Travel tickets for everyone involved.",
-            "Delivery fees, service charges, and higher prices."
-          ],
+          "options": ["Only the basic price of the food on the menu itself.", "Rent, heating, and electricity bills at home each month.", "Travel tickets for everyone involved.", "Delivery fees, service charges, and higher prices."],
           "answer": 3,
           "explain": "Bằng chứng: \"Delivery fees, service charges, and higher prices\" — phí giao hàng, phí dịch vụ và giá cao hơn cộng dồn. Phương án (A) sai vì giá món ăn chỉ là một phần; phương án (B) cũng không khớp vì tiền thuê không thuộc bài này."
         },
@@ -850,12 +840,7 @@
         {
           "type": "mcq",
           "q": "What is a limit of learning by ear?",
-          "options": [
-            "It never works for singers in every case.",
-            "Complex pieces are hard to copy from sound alone.",
-            "It makes memory weaker at all times.",
-            "It needs a large room for everyone involved."
-          ],
+          "options": ["It never works for singers learning new songs quickly.", "Complex pieces are hard to copy from sound alone.", "It makes memory weaker for people who practise often.", "It needs a large room for everyone involved."],
           "answer": 1,
           "explain": "Liên quan: \"A long and complex piece is hard to copy\" — bài dài và phức tạp khó sao chép chỉ bằng âm thanh. Phương án (A) sai vì ca sĩ vẫn dùng cách này; phương án (C) cũng không khớp vì bài nói bài hát nhớ được nhiều năm."
         }
@@ -1219,12 +1204,7 @@
         {
           "type": "mcq",
           "q": "What does the writer blame most?",
-          "options": [
-            "The lack of clear parking places and fines.",
-            "The bikes themselves in every case.",
-            "The bus company at all times.",
-            "Shop owners for everyone involved."
-          ],
+          "options": ["The lack of clear parking places and fines.", "The bikes themselves, which are badly designed.", "The bus company, which runs too few routes.", "Shop owners for everyone involved."],
           "answer": 0,
           "explain": "Mốc chính: \"the lack of clear parking places\" — thiếu chỗ đậu rõ ràng và thiếu phạt mới là lỗi chính. Phương án (B) sai vì tác giả nói rõ lỗi không nằm ở chiếc xe; phương án (C) cũng không khớp vì công ty xe buýt không bị trách."
         },
@@ -1315,24 +1295,14 @@
         {
           "type": "mcq",
           "q": "What should employers provide?",
-          "options": [
-            "Heroic stories in every case.",
-            "Unlimited consecutive nights at all times.",
-            "No information for everyone involved.",
-            "Predictable rotas, breaks, and safe transport."
-          ],
+          "options": ["Heroic stories about people who never need sleep.", "Unlimited consecutive nights for every worker.", "No information for everyone involved.", "Predictable rotas, breaks, and safe transport."],
           "answer": 3,
           "explain": "Mốc chính: \"limits on consecutive nights\" — giới hạn đêm liên tiếp, nghỉ giải lao, đi lại an toàn là điều kiện cần. Phương án (A) sai vì câu chuyện anh hùng là điều cần tránh; phương án (B) cũng không khớp vì đêm liên tiếp không giới hạn gây hại."
         },
         {
           "type": "mcq",
           "q": "What is the realistic aim, according to the writer?",
-          "options": [
-            "Abolish all night work in every case.",
-            "Share costs fairly and treat fatigue as safety.",
-            "Make everyone work nights at all times.",
-            "Rely on coffee for everyone involved."
-          ],
+          "options": ["Abolish all night work in every industry worldwide.", "Share costs fairly and treat fatigue as safety.", "Make everyone work nights for a few years each.", "Rely on coffee and willpower to stay awake at night."],
           "answer": 1,
           "explain": "Liên quan: \"share its costs fairly\" — chia sẻ chi phí công bằng và coi mệt mỏi là vấn đề an toàn. Phương án (A) sai vì xã hội vẫn cần ca đêm; phương án (C) cũng không khớp vì cà phê và ý chí không đủ."
         }
@@ -1397,12 +1367,7 @@
         {
           "type": "mcq",
           "q": "What can bring regular footfall to the centre?",
-          "options": [
-            "Empty units in every case.",
-            "Cafes, clinics, libraries, and workshops.",
-            "Higher rents at all times.",
-            "Fewer buses for everyone involved."
-          ],
+          "options": ["Empty units kept free for luxury shops later.", "Cafes, clinics, libraries, and workshops.", "Higher rents for every shop in the centre.", "Fewer buses running through the town centre."],
           "answer": 1,
           "explain": "Dấu hiệu: \"Cafes, clinics, libraries, and small workshops\" — dịch vụ và nơi gặp gỡ kéo người đến trung tâm đều đặn. Phương án (A) sai vì mặt bằng trống đuổi khách; phương án (C) cũng không khớp vì tiền thuê cao gây khó khăn."
         },
@@ -1669,12 +1634,7 @@
         {
           "type": "mcq",
           "q": "Why do puns collapse in translation?",
-          "options": [
-            "They are too long in every case.",
-            "The target language may use different words for the two meanings.",
-            "Audiences dislike jokes at all times.",
-            "Translators are lazy for everyone involved."
-          ],
+          "options": ["They are always too long to fit into the subtitles on the screen.", "The target language may use different words for the two meanings.", "Audiences always dislike jokes that come from another language.", "Translators are often too lazy to look for a good solution."],
           "answer": 1,
           "explain": "Bằng chứng: \"uses two different words\" — hai nghĩa của một từ tiếng Anh tách thành hai từ khác nhau. Phương án (A) sai vì độ dài không phải vấn đề; phương án (C) cũng không khớp vì khán giả vẫn thích cười."
         },

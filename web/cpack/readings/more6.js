@@ -62,12 +62,7 @@
         {
           "type": "mcq",
           "q": "What happens if the balance is not paid on time?",
-          "options": [
-            "The booking may be cancelled and deposit kept.",
-            "The stay becomes free in every case.",
-            "Guests pay double at all times.",
-            "Nothing at all for everyone involved."
-          ],
+          "options": ["The booking may be cancelled and deposit kept.", "The stay becomes free for the guests concerned.", "Guests pay double the original price of the stay.", "Nothing happens and the booking stays as it is."],
           "answer": 0,
           "explain": "Dấu hiệu: \"may cancel the booking and keep the deposit\" — không trả số dư đúng hạn có thể bị hủy và mất đặt cọc. Phương án (B) sai vì kỳ nghỉ không miễn phí; phương án (C) cũng không khớp vì trả gấp đôi không được nêu."
         },
@@ -336,12 +331,7 @@
         {
           "type": "mcq",
           "q": "What was the aim of the trial?",
-          "options": [
-            "To make buses faster in every case.",
-            "To test full-day service, quiet, and cleanliness.",
-            "To close bus routes at all times.",
-            "To sell diesel buses for everyone involved."
-          ],
+          "options": ["To make buses much faster than the old diesel ones.", "To test full-day service, quiet, and cleanliness.", "To close the bus routes that carry few passengers.", "To sell diesel buses for everyone involved."],
           "answer": 1,
           "explain": "Bằng chứng: \"handle a full day of service\" — thử xem xe điện chạy cả ngày và làm phố yên, sạch hơn. Phương án (A) sai vì tốc độ không phải mục tiêu; phương án (C) cũng không khớp vì tuyến xe được giữ và có thể mở rộng."
         },
@@ -360,12 +350,7 @@
         {
           "type": "mcq",
           "q": "What figures is the trial collecting?",
-          "options": [
-            "Electricity use, repairs, and passenger numbers.",
-            "Driver ages in every case.",
-            "Weather records only at all times.",
-            "Ticket colours for everyone involved."
-          ],
+          "options": ["Electricity use, repairs, and passenger numbers.", "Driver ages and the number of hours they work daily.", "Weather records for every day of the trial period.", "Ticket colours for everyone involved."],
           "answer": 0,
           "explain": "Mốc chính: \"electricity use, repairs, and passenger numbers\" — số liệu điện, sửa chữa, hành khách làm cơ sở quyết định. Phương án (B) sai vì tuổi tài xế không được thu thập; phương án (C) cũng không khớp vì màu vé không liên quan."
         },
@@ -443,36 +428,21 @@
         {
           "type": "mcq",
           "q": "What benefits does urban wildlife bring?",
-          "options": [
-            "Pollination, pest control, and wellbeing.",
-            "More rubbish in every case.",
-            "Delayed construction at all times.",
-            "Rat dependence for everyone involved."
-          ],
+          "options": ["Pollination, pest control, and wellbeing.", "More rubbish left across streets and gardens.", "Delayed construction of new homes and roads.", "Rat dependence among people who live nearby."],
           "answer": 0,
           "explain": "Dấu hiệu: \"pollinate plants and control pests\" — thụ phấn, kiểm soát sâu hại và cảm giác hạnh phúc. Phương án (B) sai vì rác bừa là xung đột; phương án (C) cũng không khớp vì chậm xây dựng là mặt trái."
         },
         {
           "type": "mcq",
           "q": "Why does exclusion fail?",
-          "options": [
-            "Fences are too beautiful in every case.",
-            "Residents feed every animal at all times.",
-            "Planners love foxes for everyone involved.",
-            "Animals learn deterrents and replacements arrive."
-          ],
+          "options": ["Fences are too expensive to build in most large towns.", "Residents feed every animal that comes near the houses.", "Planners love foxes for everyone involved.", "Animals learn deterrents and replacements arrive."],
           "answer": 3,
           "explain": "Mốc chính: \"deterrents are learned\" — hàng rào bị leo, biện pháp xua bị học, con khác thay thế. Phương án (A) sai vì cho ăn cẩu thả gây phụ thuộc; phương án (B) cũng không khớp vì nhà quy hoạch không phải nguyên nhân."
         },
         {
           "type": "mcq",
           "q": "What choice does the writer present?",
-          "options": [
-            "Remove all parks in every case.",
-            "Manage the relationship thoughtfully or pretend nature is abolished.",
-            "Feed wildlife daily at all times.",
-            "Ban children from gardens for everyone involved."
-          ],
+          "options": ["Remove all parks and green spaces from the city to keep animals away.", "Manage the relationship thoughtfully or pretend nature is abolished.", "Feed wildlife every day so that animals learn to trust all people.", "Ban children from all gardens and parks so animals are not disturbed."],
           "answer": 1,
           "explain": "Liên quan: \"manage the relationship thoughtfully\" — quản lý quan hệ chu đáo thay vì giả vờ bê tông xóa thiên nhiên. Phương án (A) sai vì công viên là hành lang xanh; phương án (C) cũng không khớp vì cho ăn cần hướng dẫn trung thực."
         }
@@ -824,12 +794,7 @@
         {
           "type": "mcq",
           "q": "How does technology affect borrowing?",
-          "options": [
-            "It slows it down in every case.",
-            "New terms spread faster than dictionaries record.",
-            "It removes prestige at all times.",
-            "It stops trade for everyone involved."
-          ],
+          "options": ["It slows it down because people read more printed books.", "New terms spread faster than dictionaries record.", "It removes prestige from foreign words and phrases.", "It stops trade between countries that speak different languages."],
           "answer": 1,
           "explain": "Dấu hiệu: \"spread faster than dictionaries can record\" — thiết bị và thói quen trực tuyến lan nhanh hơn từ điển. Phương án (A) sai vì công nghệ tăng tốc vay mượn; phương án (C) cũng không khớp vì uy tín vẫn đóng vai trò."
         },
@@ -1000,12 +965,7 @@
         {
           "type": "mcq",
           "q": "What advantage do adults bring to learning?",
-          "options": [
-            "Endless free time in every case.",
-            "They choose the instrument and understand practice.",
-            "Flexible young fingers at all times.",
-            "No need for a teacher for everyone involved."
-          ],
+          "options": ["Endless free time to practise for hours every day.", "They choose the instrument and understand practice.", "Flexible young fingers that learn new skills quickly.", "No need for a teacher because books are enough."],
           "answer": 1,
           "explain": "Bằng chứng: \"They choose the instrument themselves\" — người lớn tự chọn nhạc cụ và hiểu vì sao luyện tập quan trọng. Phương án (A) sai vì thời gian là khó khăn thật; phương án (C) cũng không khớp vì giáo viên giỏi vẫn giúp ích."
         },
@@ -1096,12 +1056,7 @@
         {
           "type": "mcq",
           "q": "Why do smell memories feel emotional?",
-          "options": [
-            "Smells are always pleasant in every case.",
-            "Sight takes no route to the brain at all times.",
-            "Childhood has no smells for everyone involved.",
-            "Smell connects closely with emotion and memory areas."
-          ],
+          "options": ["Smells are always pleasant, so people remember them well.", "Sight takes no route to the brain, so it is ignored.", "Childhood has no smells that people can recall later.", "Smell connects closely with emotion and memory areas."],
           "answer": 3,
           "explain": "Bằng chứng: \"closely connected with emotion and memory\" — tín hiệu mùi đi tới vùng gần cảm xúc và ký ức. Phương án (A) sai vì mùi bệnh viện gây lo âu; phương án (B) cũng không khớp vì thị giác đi đường gián tiếp hơn."
         },
@@ -1574,24 +1529,14 @@
         {
           "type": "mcq",
           "q": "Why does disagreement persist?",
-          "options": [
-            "Each side talks about a different kind of year.",
-            "Nobody has taken a gap year in every case.",
-            "Teachers and parents agree at all times.",
-            "Cost never matters for everyone involved."
-          ],
+          "options": ["Each side talks about a different kind of year.", "Nobody has ever taken a gap year to report on it.", "Teachers and parents agree on almost every point.", "Cost never matters to any of the families involved."],
           "answer": 0,
           "explain": "Bằng chứng: \"talking about a different kind of year\" — mỗi phía nói về loại năm nghỉ khác nhau. Phương án (B) sai vì học sinh báo cáo trải nghiệm đa dạng; phương án (C) cũng không khớp vì chi phí là lo lắng của phụ huynh."
         },
         {
           "type": "mcq",
           "q": "What do worried parents fear?",
-          "options": [
-            "Too much maturity in every case.",
-            "Clear purpose at all times.",
-            "Volunteering for everyone involved.",
-            "Cost, safety, and not returning to study."
-          ],
+          "options": ["Too much maturity in their children afterwards.", "Clear purpose in the plans their children make.", "Volunteering at home and abroad for charities.", "Cost, safety, and not returning to study."],
           "answer": 3,
           "explain": "Dấu hiệu: \"cost, safety, and the risk\" — chi phí, an toàn và nguy cơ không quay lại học. Phương án (A) sai vì trưởng thành là lợi ích; phương án (B) cũng không khớp vì mục đích rõ giúp năm nghỉ giá trị."
         },

@@ -9863,7 +9863,7 @@
    "id": "read:decision-fatigue",
    "title": "Too Many Choices?",
    "level": "C1",
-   "score": 93.5,
+   "score": 91.1,
    "crit": {
     "a": 1,
     "b": null,
@@ -9871,7 +9871,7 @@
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.88,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -9879,6 +9879,7 @@
     "l": 1
    },
    "fix": [
+    "phản hồi: giải thích chưa cụ thể",
     "đầu ra: chưa có nhiệm vụ tóm tắt/nói lại"
    ]
   },
@@ -10535,7 +10536,7 @@
    "id": "read:c2-tragedy-commons",
    "title": "The Commons Revisited",
    "level": "C2",
-   "score": 93.5,
+   "score": 92.3,
    "crit": {
     "a": 1,
     "b": null,
@@ -10543,7 +10544,7 @@
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10559,7 +10560,7 @@
    "id": "read:c2-neuroplasticity",
    "title": "The Brain That Rewires Itself",
    "level": "C2",
-   "score": 93.5,
+   "score": 92.3,
    "crit": {
     "a": 1,
     "b": null,
@@ -10567,7 +10568,7 @@
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
@@ -10583,7 +10584,7 @@
    "id": "read:c2-translation-untranslatable",
    "title": "The Myth of the Untranslatable Word",
    "level": "C2",
-   "score": 93.5,
+   "score": 92.3,
    "crit": {
     "a": 1,
     "b": null,
@@ -10591,7 +10592,7 @@
     "d": 1,
     "e": null,
     "f": 1,
-    "g": 1,
+    "g": 0.94,
     "h": null,
     "i": 1,
     "j": 0.5,
