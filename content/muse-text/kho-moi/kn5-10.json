@@ -1,0 +1,954 @@
+{
+ "items": [
+  {
+   "k": "reunite#v",
+   "level": "B1",
+   "vi": "đoàn tụ, hợp lại",
+   "def": "to bring people together again after separation",
+   "ex": [
+    "The festival helped reunite families from distant towns.",
+    "Rescue workers worked to reunite children with parents."
+   ],
+   "col": [
+    "reunite families",
+    "reunite with",
+    "reunite old friends"
+   ],
+   "syn": [
+    "bring together",
+    "reunify"
+   ]
+  },
+  {
+   "k": "sprain#v",
+   "level": "B1",
+   "vi": "bong gân",
+   "def": "to injure a joint by twisting it suddenly and painfully",
+   "ex": [
+    "He might sprain his ankle if he lands badly.",
+    "Be careful not to sprain your wrist during training."
+   ],
+   "col": [
+    "sprain an ankle",
+    "sprain a wrist",
+    "badly sprain"
+   ],
+   "syn": [
+    "twist",
+    "strain"
+   ]
+  },
+  {
+   "k": "unfold#v",
+   "level": "B1",
+   "vi": "mở ra, diễn biến",
+   "def": "to open out or develop gradually over time",
+   "ex": [
+    "We watched events unfold on the evening news.",
+    "Please unfold the map on the table carefully."
+   ],
+   "col": [
+    "unfold the map",
+    "events unfold",
+    "story unfold"
+   ],
+   "syn": [
+    "open out",
+    "develop"
+   ]
+  },
+  {
+   "k": "overdo#v",
+   "level": "B1",
+   "vi": "làm quá mức",
+   "def": "to do something too much or too strongly",
+   "ex": [
+    "Do not overdo exercise during your first week training.",
+    "She tends to overdo apologies when she feels nervous."
+   ],
+   "col": [
+    "overdo it",
+    "overdo exercise",
+    "overdo the praise"
+   ],
+   "syn": [
+    "exaggerate",
+    "overuse"
+   ]
+  },
+  {
+   "k": "frown#v",
+   "level": "B1",
+   "vi": "nhíu mày",
+   "def": "to move your eyebrows together to show worry or disapproval",
+   "ex": [
+    "Teachers frown when students arrive late without an excuse.",
+    "Why do you frown whenever I mention the test?"
+   ],
+   "col": [
+    "frown at",
+    "frown with worry",
+    "begin to frown"
+   ],
+   "syn": [
+    "scowl",
+    "glower"
+   ]
+  },
+  {
+   "k": "prioritize#v",
+   "level": "B2",
+   "vi": "ưu tiên",
+   "def": "to treat something as more important than others",
+   "ex": [
+    "The city must prioritize safe streets for pedestrians.",
+    "Students should prioritize understanding over memorizing every detail."
+   ],
+   "col": [
+    "prioritize safety",
+    "prioritize tasks",
+    "prioritize quality"
+   ],
+   "syn": [
+    "emphasize",
+    "put first"
+   ]
+  },
+  {
+   "k": "urbanize#v",
+   "level": "B2",
+   "vi": "đô thị hóa",
+   "def": "to make an area more like a city",
+   "ex": [
+    "Roads and factories quickly urbanize rural farming regions.",
+    "As villages urbanize, public services must expand accordingly."
+   ],
+   "col": [
+    "urbanize rapidly",
+    "urbanize rural areas",
+    "continue to urbanize"
+   ],
+   "syn": [
+    "develop",
+    "modernize"
+   ]
+  },
+  {
+   "k": "globalize#v",
+   "level": "B2",
+   "vi": "toàn cầu hóa",
+   "def": "to make something operate across the whole world",
+   "ex": [
+    "Technology continues to globalize education and news media.",
+    "Companies globalize supply chains to reduce production costs."
+   ],
+   "col": [
+    "globalize trade",
+    "globalize markets",
+    "globalize education"
+   ],
+   "syn": [
+    "internationalize",
+    "expand globally"
+   ]
+  },
+  {
+   "k": "localize#v",
+   "level": "B2",
+   "vi": "địa phương hóa, bản địa hóa",
+   "def": "to adapt something for a particular place or language",
+   "ex": [
+    "Publishers localize textbooks for students in different regions.",
+    "We should localize the app before launching it abroad."
+   ],
+   "col": [
+    "localize content",
+    "localize a product",
+    "localize services"
+   ],
+   "syn": [
+    "adapt",
+    "customize"
+   ]
+  },
+  {
+   "k": "foresee#v",
+   "level": "B2",
+   "vi": "dự đoán trước",
+   "def": "to know or guess that something will happen in future",
+   "ex": [
+    "Nobody could foresee how quickly the small company would grow.",
+    "Experts foresee higher prices if the drought continues."
+   ],
+   "col": [
+    "foresee problems",
+    "hard to foresee",
+    "foresee the future"
+   ],
+   "syn": [
+    "predict",
+    "anticipate"
+   ]
+  },
+  {
+   "k": "magnify#v",
+   "level": "B2",
+   "vi": "phóng đại, làm lớn hơn",
+   "def": "to make something appear larger or more important",
+   "ex": [
+    "Social media can magnify small disagreements very quickly.",
+    "This lens will magnify tiny print for older readers."
+   ],
+   "col": [
+    "magnify the image",
+    "magnify problems",
+    "magnify differences"
+   ],
+   "syn": [
+    "enlarge",
+    "amplify"
+   ]
+  },
+  {
+   "k": "vaccinate#v",
+   "level": "B2",
+   "vi": "tiêm chủng, tiêm vắc xin",
+   "def": "to give a vaccine to protect against disease",
+   "ex": [
+    "Clinics vaccinate children against several serious diseases yearly.",
+    "The city plans to vaccinate elderly residents this winter."
+   ],
+   "col": [
+    "vaccinate children",
+    "vaccinate against",
+    "vaccinate residents"
+   ],
+   "syn": [
+    "immunize",
+    "inoculate"
+   ]
+  },
+  {
+   "k": "overturn#v",
+   "level": "B2",
+   "vi": "lật đổ, hủy bỏ, lật ngược",
+   "def": "to reverse a decision or turn something over",
+   "ex": [
+    "The court may overturn the earlier ruling next week.",
+    "Waves could overturn a small boat in rough weather."
+   ],
+   "col": [
+    "overturn a decision",
+    "overturn the ruling",
+    "overturn a boat"
+   ],
+   "syn": [
+    "reverse",
+    "upset"
+   ]
+  },
+  {
+   "k": "distrust#v",
+   "level": "B2",
+   "vi": "không tin tưởng",
+   "def": "to not believe that someone is honest or reliable",
+   "ex": [
+    "Many voters distrust promises that sound too good.",
+    "She began to distrust him after he lied twice."
+   ],
+   "col": [
+    "distrust promises",
+    "deeply distrust",
+    "distrust strangers"
+   ],
+   "syn": [
+    "mistrust",
+    "doubt"
+   ]
+  },
+  {
+   "k": "rationalize#v",
+   "level": "C1",
+   "vi": "hợp lý hóa, biện minh",
+   "def": "to explain behavior with logical but false reasons",
+   "ex": [
+    "People often rationalize choices they already regret deeply.",
+    "He tried to rationalize the delay to angry passengers."
+   ],
+   "col": [
+    "rationalize behavior",
+    "rationalize decisions",
+    "rationalize away"
+   ],
+   "syn": [
+    "justify",
+    "explain away"
+   ]
+  },
+  {
+   "k": "hypothesize#v",
+   "level": "C1",
+   "vi": "đưa ra giả thuyết",
+   "def": "to suggest an explanation based on limited evidence",
+   "ex": [
+    "Scientists hypothesize that sleep improves memory consolidation significantly.",
+    "We can hypothesize about causes before collecting more data."
+   ],
+   "col": [
+    "hypothesize that",
+    "hypothesize about",
+    "researchers hypothesize"
+   ],
+   "syn": [
+    "theorize",
+    "speculate"
+   ]
+  },
+  {
+   "k": "theorize#v",
+   "level": "C1",
+   "vi": "lý thuyết hóa, suy luận lý thuyết",
+   "def": "to develop ideas to explain facts or events",
+   "ex": [
+    "Scholars theorize about how cities shape human behavior.",
+    "It is risky to theorize without reliable evidence available."
+   ],
+   "col": [
+    "theorize about",
+    "theorize that",
+    "scholars theorize"
+   ],
+   "syn": [
+    "hypothesize",
+    "speculate"
+   ]
+  },
+  {
+   "k": "arbitrate#v",
+   "level": "C1",
+   "vi": "phân xử, trọng tài",
+   "def": "to settle a dispute by listening to both sides",
+   "ex": [
+    "An independent panel will arbitrate the labor dispute tomorrow.",
+    "They asked a retired judge to arbitrate fairly."
+   ],
+   "col": [
+    "arbitrate a dispute",
+    "arbitrate between",
+    "arbitrate fairly"
+   ],
+   "syn": [
+    "mediate",
+    "adjudicate"
+   ]
+  },
+  {
+   "k": "demote#v",
+   "level": "C1",
+   "vi": "giáng chức",
+   "def": "to move someone to a lower rank or less important job",
+   "ex": [
+    "The company may demote managers who repeatedly miss targets.",
+    "They decided to demote him after the serious mistake."
+   ],
+   "col": [
+    "demote an employee",
+    "demote a manager",
+    "threaten to demote"
+   ],
+   "syn": [
+    "downgrade",
+    "reduce in rank"
+   ]
+  },
+  {
+   "k": "withstand#v",
+   "level": "C1",
+   "vi": "chịu đựng, chống chịu",
+   "def": "to remain strong against force, pressure, or damage",
+   "ex": [
+    "The bridge can withstand strong winds and heavy traffic.",
+    "Few buildings withstand earthquakes without special design features."
+   ],
+   "col": [
+    "withstand pressure",
+    "withstand damage",
+    "withstand criticism"
+   ],
+   "syn": [
+    "resist",
+    "endure"
+   ]
+  },
+  {
+   "k": "peaceful#adj",
+   "level": "A2",
+   "vi": "yên bình, hòa bình",
+   "def": "quiet and calm, without violence or disturbance",
+   "ex": [
+    "We spent a peaceful afternoon in the city park.",
+    "The village is peaceful despite being near the highway."
+   ],
+   "col": [
+    "peaceful place",
+    "peaceful protest",
+    "peaceful afternoon"
+   ],
+   "syn": [
+    "calm",
+    "quiet"
+   ]
+  },
+  {
+   "k": "dim#adj",
+   "level": "A2",
+   "vi": "mờ, tối mờ",
+   "def": "not bright or not clearly seen",
+   "ex": [
+    "The street looked dim after the lamps failed.",
+    "A dim light glowed in the library window."
+   ],
+   "col": [
+    "dim light",
+    "dim room",
+    "grow dim"
+   ],
+   "syn": [
+    "faint",
+    "dark"
+   ]
+  },
+  {
+   "k": "thoughtful#adj",
+   "level": "B1",
+   "vi": "chu đáo, trầm tư",
+   "def": "careful about others or thinking deeply",
+   "ex": [
+    "Her thoughtful gift showed she knew him well.",
+    "The article offered a thoughtful analysis of city life."
+   ],
+   "col": [
+    "thoughtful gift",
+    "thoughtful analysis",
+    "thoughtful person"
+   ],
+   "syn": [
+    "considerate",
+    "reflective"
+   ]
+  },
+  {
+   "k": "helpless#adj",
+   "level": "B1",
+   "vi": "bất lực, không tự giúp được",
+   "def": "unable to help yourself or control a situation",
+   "ex": [
+    "The baby looked helpless in the large hospital bed.",
+    "Residents felt helpless as floodwater entered their homes."
+   ],
+   "col": [
+    "feel helpless",
+    "helpless victim",
+    "completely helpless"
+   ],
+   "syn": [
+    "powerless",
+    "defenseless"
+   ]
+  },
+  {
+   "k": "joyful#adj",
+   "level": "B1",
+   "vi": "vui mừng, hân hoan",
+   "def": "very happy and full of joy",
+   "ex": [
+    "Children gave a joyful shout when school ended.",
+    "The festival created a joyful mood across the town."
+   ],
+   "col": [
+    "joyful celebration",
+    "joyful mood",
+    "joyful children"
+   ],
+   "syn": [
+    "happy",
+    "delighted"
+   ]
+  },
+  {
+   "k": "fearful#adj",
+   "level": "B1",
+   "vi": "sợ hãi, lo sợ",
+   "def": "afraid or causing fear in others",
+   "ex": [
+    "Residents were fearful after hearing loud explosions nearby.",
+    "A fearful silence filled the station platform that night."
+   ],
+   "col": [
+    "fearful of",
+    "fearful residents",
+    "fearful silence"
+   ],
+   "syn": [
+    "afraid",
+    "scared"
+   ]
+  },
+  {
+   "k": "restless#adj",
+   "level": "B1",
+   "vi": "bồn chồn, không yên",
+   "def": "unable to stay still or relax because of worry",
+   "ex": [
+    "Passengers grew restless during the long train delay.",
+    "The restless crowd waited outside the stadium gates."
+   ],
+   "col": [
+    "restless crowd",
+    "feel restless",
+    "restless night"
+   ],
+   "syn": [
+    "uneasy",
+    "agitated"
+   ]
+  },
+  {
+   "k": "fizzy#adj",
+   "level": "B1",
+   "vi": "có ga, sủi bọt",
+   "def": "full of small bubbles of gas in a drink",
+   "ex": [
+    "Children often enjoy fizzy drinks at birthday parties.",
+    "This lemonade is sweet, cold, and pleasantly fizzy."
+   ],
+   "col": [
+    "fizzy drink",
+    "fizzy lemonade",
+    "very fizzy"
+   ],
+   "syn": [
+    "sparkling",
+    "bubbly"
+   ]
+  },
+  {
+   "k": "hectic#adj",
+   "level": "B2",
+   "vi": "bận rộn, hối hả",
+   "def": "very busy and full of hurried activity and pressure",
+   "ex": [
+    "December is always a hectic month for delivery drivers.",
+    "After a hectic morning, she finally sat down quietly."
+   ],
+   "col": [
+    "hectic schedule",
+    "hectic day",
+    "hectic pace"
+   ],
+   "syn": [
+    "frantic",
+    "busy"
+   ]
+  },
+  {
+   "k": "cluttered#adj",
+   "level": "B2",
+   "vi": "bừa bộn, đầy đồ đạc",
+   "def": "filled with too many things in an untidy way",
+   "ex": [
+    "His cluttered desk made important papers hard to find.",
+    "A cluttered room can make studying feel more stressful."
+   ],
+   "col": [
+    "cluttered desk",
+    "cluttered room",
+    "badly cluttered"
+   ],
+   "syn": [
+    "messy",
+    "untidy"
+   ]
+  },
+  {
+   "k": "unofficial#adj",
+   "level": "B2",
+   "vi": "không chính thức",
+   "def": "not formally approved or recognized by authority",
+   "ex": [
+    "Unofficial reports suggested the bridge would reopen soon.",
+    "He made an unofficial visit to the new hospital."
+   ],
+   "col": [
+    "unofficial report",
+    "unofficial visit",
+    "unofficial results"
+   ],
+   "syn": [
+    "informal",
+    "unconfirmed"
+   ]
+  },
+  {
+   "k": "mindful#adj",
+   "level": "B2",
+   "vi": "chú tâm, lưu tâm",
+   "def": "careful to remember or consider something important",
+   "ex": [
+    "Be mindful of pedestrians when cycling through crowded streets.",
+    "Teachers are mindful of different learning needs daily."
+   ],
+   "col": [
+    "mindful of",
+    "be mindful",
+    "mindful approach"
+   ],
+   "syn": [
+    "aware",
+    "attentive"
+   ]
+  },
+  {
+   "k": "watchful#adj",
+   "level": "B2",
+   "vi": "cảnh giác, chăm chú quan sát",
+   "def": "watching carefully for danger or change",
+   "ex": [
+    "Guards kept a watchful eye on the museum entrance.",
+    "Parents remain watchful when children cross busy roads."
+   ],
+   "col": [
+    "watchful eye",
+    "watchful guard",
+    "remain watchful"
+   ],
+   "syn": [
+    "alert",
+    "vigilant"
+   ]
+  },
+  {
+   "k": "wakeful#adj",
+   "level": "B2",
+   "vi": "tỉnh táo, không ngủ được",
+   "def": "unable to sleep or staying awake",
+   "ex": [
+    "Noise from traffic kept her wakeful all night.",
+    "The wakeful baby cried whenever the room darkened."
+   ],
+   "col": [
+    "wakeful night",
+    "lie wakeful",
+    "wakeful hours"
+   ],
+   "syn": [
+    "sleepless",
+    "awake"
+   ]
+  },
+  {
+   "k": "tasteful#adj",
+   "level": "B2",
+   "vi": "có gu, trang nhã",
+   "def": "showing good judgment about style and appearance",
+   "ex": [
+    "The hotel lobby had tasteful furniture and soft lighting.",
+    "She chose a tasteful design for the public library."
+   ],
+   "col": [
+    "tasteful design",
+    "tasteful furniture",
+    "tasteful decoration"
+   ],
+   "syn": [
+    "elegant",
+    "refined"
+   ]
+  },
+  {
+   "k": "flawless#adj",
+   "level": "B2",
+   "vi": "hoàn hảo, không tì vết",
+   "def": "without any mistakes, faults, or imperfections",
+   "ex": [
+    "She gave a flawless performance at the city concert.",
+    "The report was flawless in both detail and presentation."
+   ],
+   "col": [
+    "flawless performance",
+    "flawless record",
+    "flawless design"
+   ],
+   "syn": [
+    "perfect",
+    "faultless"
+   ]
+  },
+  {
+   "k": "inconspicuous#adj",
+   "level": "C1",
+   "vi": "không gây chú ý, kín đáo",
+   "def": "not easily noticed or attracting attention",
+   "ex": [
+    "He wore inconspicuous clothes to blend into the crowd.",
+    "A small inconspicuous sign marked the museum entrance."
+   ],
+   "col": [
+    "inconspicuous sign",
+    "remain inconspicuous",
+    "inconspicuous clothes"
+   ],
+   "syn": [
+    "unnoticeable",
+    "discreet"
+   ]
+  },
+  {
+   "k": "oblivious#adj",
+   "level": "C1",
+   "vi": "không nhận biết, thờ ơ không để ý",
+   "def": "not aware of what is happening around you",
+   "ex": [
+    "She was oblivious to the noise outside her office.",
+    "Many drivers seem oblivious to cyclists beside them."
+   ],
+   "col": [
+    "oblivious to",
+    "completely oblivious",
+    "oblivious residents"
+   ],
+   "syn": [
+    "unaware",
+    "heedless"
+   ]
+  },
+  {
+   "k": "conscientious#adj",
+   "level": "C1",
+   "vi": "tận tâm, chu đáo cẩn trọng",
+   "def": "careful and thorough in doing work well",
+   "ex": [
+    "A conscientious editor checks every fact before publication.",
+    "She is conscientious about returning library books on time."
+   ],
+   "col": [
+    "conscientious worker",
+    "conscientious editor",
+    "conscientious approach"
+   ],
+   "syn": [
+    "diligent",
+    "thorough"
+   ]
+  },
+  {
+   "k": "pretentious#adj",
+   "level": "C1",
+   "vi": "khoe khoang, làm bộ",
+   "def": "trying to appear more important or cultured than real",
+   "ex": [
+    "His pretentious language confused ordinary readers of the article.",
+    "The restaurant felt pretentious despite its simple food."
+   ],
+   "col": [
+    "pretentious language",
+    "pretentious restaurant",
+    "sound pretentious"
+   ],
+   "syn": [
+    "affected",
+    "showy"
+   ]
+  },
+  {
+   "k": "superstitious#adj",
+   "level": "C1",
+   "vi": "mê tín",
+   "def": "believing in luck, omens, or supernatural signs",
+   "ex": [
+    "Superstitious players avoided changing their routines before matches.",
+    "She is superstitious about walking under ladders downtown."
+   ],
+   "col": [
+    "superstitious belief",
+    "superstitious person",
+    "superstitious about"
+   ],
+   "syn": [
+    "credulous",
+    "irrational"
+   ]
+  },
+  {
+   "k": "auspicious#adj",
+   "level": "C1",
+   "vi": "thuận lợi, tốt lành",
+   "def": "suggesting future success or good fortune",
+   "ex": [
+    "The sunny morning was an auspicious start to the festival.",
+    "Investors saw the report as an auspicious sign."
+   ],
+   "col": [
+    "auspicious start",
+    "auspicious sign",
+    "auspicious occasion"
+   ],
+   "syn": [
+    "promising",
+    "favorable"
+   ]
+  },
+  {
+   "k": "upside#adv",
+   "level": "A2",
+   "vi": "lộn ngược (upside down)",
+   "def": "with the top turned toward the bottom in position",
+   "ex": [
+    "Turn the box upside down to empty it completely.",
+    "The picture hung upside down on the classroom wall."
+   ],
+   "col": [
+    "upside down",
+    "turn upside down",
+    "hang upside down"
+   ],
+   "syn": [
+    "inverted",
+    "overturned"
+   ]
+  },
+  {
+   "k": "unluckily#adv",
+   "level": "B1",
+   "vi": "không may, xui xẻo",
+   "def": "in an unlucky way or unfortunately",
+   "ex": [
+    "Unluckily, the last bus left before we arrived.",
+    "The match was cancelled, unluckily, because of heavy rain."
+   ],
+   "col": [
+    "unluckily for",
+    "unluckily cancelled",
+    "unluckily delayed"
+   ],
+   "syn": [
+    "unfortunately",
+    "sadly"
+   ]
+  },
+  {
+   "k": "angrily#adv",
+   "level": "B1",
+   "vi": "một cách giận dữ",
+   "def": "in a way that shows strong displeasure or rage",
+   "ex": [
+    "She angrily slammed the door after the long argument.",
+    "The driver angrily shouted at the careless cyclist."
+   ],
+   "col": [
+    "angrily shout",
+    "angrily slam",
+    "speak angrily"
+   ],
+   "syn": [
+    "furiously",
+    "crossly"
+   ]
+  },
+  {
+   "k": "sensibly#adv",
+   "level": "B2",
+   "vi": "một cách hợp lý, khôn ngoan",
+   "def": "in a reasonable and practical way",
+   "ex": [
+    "Spend money sensibly when planning a city trip.",
+    "She sensibly checked the weather before leaving home."
+   ],
+   "col": [
+    "spend sensibly",
+    "act sensibly",
+    "sensibly dressed"
+   ],
+   "syn": [
+    "reasonably",
+    "wisely"
+   ]
+  },
+  {
+   "k": "recklessly#adv",
+   "level": "B2",
+   "vi": "một cách liều lĩnh",
+   "def": "without thinking about danger or consequences",
+   "ex": [
+    "He drove recklessly through crowded streets at night.",
+    "Do not recklessly share unverified news on social media."
+   ],
+   "col": [
+    "drive recklessly",
+    "recklessly share",
+    "act recklessly"
+   ],
+   "syn": [
+    "carelessly",
+    "rashly"
+   ]
+  },
+  {
+   "k": "unofficially#adv",
+   "level": "B2",
+   "vi": "một cách không chính thức",
+   "def": "without formal approval or official confirmation",
+   "ex": [
+    "Officials unofficially confirmed the bridge would reopen tomorrow.",
+    "The results were unofficially announced before the formal ceremony."
+   ],
+   "col": [
+    "unofficially confirmed",
+    "unofficially announced",
+    "unofficially reported"
+   ],
+   "syn": [
+    "informally",
+    "off record"
+   ]
+  },
+  {
+   "k": "interestingly#adv",
+   "level": "C1",
+   "vi": "điều thú vị là",
+   "def": "used to introduce a fact that is interesting",
+   "ex": [
+    "Interestingly, coastal cities are growing faster than inland towns.",
+    "The survey, interestingly, showed younger residents cycling more often."
+   ],
+   "col": [
+    "interestingly enough",
+    "interestingly shows",
+    "interestingly reported"
+   ],
+   "syn": [
+    "curiously",
+    "notably"
+   ]
+  },
+  {
+   "k": "foolishly#adv",
+   "level": "C1",
+   "vi": "một cách dại dột",
+   "def": "in a silly way that shows poor judgment",
+   "ex": [
+    "He foolishly ignored warnings about the flooded underpass.",
+    "She foolishly believed every rumor shared on social media."
+   ],
+   "col": [
+    "foolishly ignore",
+    "foolishly believe",
+    "act foolishly"
+   ],
+   "syn": [
+    "stupidly",
+    "unwisely"
+   ]
+  }
+ ]
+}

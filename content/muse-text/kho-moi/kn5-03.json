@@ -1,0 +1,944 @@
+{
+ "items": [
+  {
+   "k": "emoji#n",
+   "level": "A2",
+   "vi": "biểu tượng cảm xúc",
+   "def": "a small digital picture used to show a feeling in messages",
+   "ex": [
+    "She sent a smiling emoji after hearing the good news.",
+    "One emoji can change the tone of a short message."
+   ],
+   "col": [
+    "send an emoji",
+    "a smiling emoji",
+    "emoji keyboard"
+   ],
+   "syn": [
+    "emoticon",
+    "icon"
+   ]
+  },
+  {
+   "k": "selfie#n",
+   "level": "A2",
+   "vi": "ảnh tự chụp",
+   "def": "a photo that you take of yourself with a phone",
+   "ex": [
+    "We took a selfie in front of the old bridge.",
+    "Her selfie got many likes from her friends online."
+   ],
+   "col": [
+    "take a selfie",
+    "post a selfie",
+    "a group selfie"
+   ],
+   "syn": [
+    "self portrait",
+    "photo"
+   ]
+  },
+  {
+   "k": "inbox#n",
+   "level": "A2",
+   "vi": "hộp thư đến",
+   "def": "the place where new emails arrive on a computer",
+   "ex": [
+    "Please check your inbox for the meeting invitation today.",
+    "My inbox is full of messages from customers this week."
+   ],
+   "col": [
+    "check your inbox",
+    "empty inbox",
+    "inbox messages"
+   ],
+   "syn": [
+    "mailbox"
+   ]
+  },
+  {
+   "k": "username#n",
+   "level": "A2",
+   "vi": "tên người dùng",
+   "def": "the name you use to sign in to a website",
+   "ex": [
+    "Choose a username that is easy for you to remember.",
+    "I forgot my username and could not sign in."
+   ],
+   "col": [
+    "choose a username",
+    "forgot username",
+    "username and password"
+   ],
+   "syn": [
+    "user name",
+    "login name"
+   ]
+  },
+  {
+   "k": "homepage#n",
+   "level": "A2",
+   "vi": "trang chủ",
+   "def": "the main page of a website that opens first",
+   "ex": [
+    "The homepage shows our newest products and special offers.",
+    "Click the logo to return to the homepage quickly."
+   ],
+   "col": [
+    "visit the homepage",
+    "homepage banner",
+    "set as homepage"
+   ],
+   "syn": [
+    "home page",
+    "main page"
+   ]
+  },
+  {
+   "k": "earbuds#n",
+   "level": "A2",
+   "vi": "tai nghe nhét tai",
+   "def": "small earphones that fit inside your ears for listening",
+   "ex": [
+    "He put in his earbuds and started the podcast episode.",
+    "These earbuds connect to my phone without any wires."
+   ],
+   "col": [
+    "wireless earbuds",
+    "wear earbuds",
+    "charge the earbuds"
+   ],
+   "syn": [
+    "earphones",
+    "headphones"
+   ]
+  },
+  {
+   "k": "smartwatch#n",
+   "level": "A2",
+   "vi": "đồng hồ thông minh",
+   "def": "a watch that connects to a phone and shows messages",
+   "ex": [
+    "Her smartwatch counts steps and reminds her to move.",
+    "I read your message quickly on my smartwatch screen."
+   ],
+   "col": [
+    "wear a smartwatch",
+    "smartwatch screen",
+    "charge a smartwatch"
+   ],
+   "syn": [
+    "watch",
+    "wearable"
+   ]
+  },
+  {
+   "k": "hotspot#n",
+   "level": "A2",
+   "vi": "điểm phát wifi",
+   "def": "a place or device that gives wireless internet access",
+   "ex": [
+    "The cafe hotspot is free for all paying customers.",
+    "Turn on your phone hotspot so my laptop can connect."
+   ],
+   "col": [
+    "wifi hotspot",
+    "turn on hotspot",
+    "free hotspot"
+   ],
+   "syn": [
+    "access point"
+   ]
+  },
+  {
+   "k": "gadget#n",
+   "level": "B1",
+   "vi": "thiết bị tiện ích nhỏ",
+   "def": "a small useful device, often electronic, with a special purpose",
+   "ex": [
+    "This kitchen gadget makes cutting vegetables much faster and easier.",
+    "He loves buying every new gadget for his desk."
+   ],
+   "col": [
+    "a useful gadget",
+    "electronic gadget",
+    "kitchen gadget"
+   ],
+   "syn": [
+    "device",
+    "tool"
+   ]
+  },
+  {
+   "k": "touchscreen#n",
+   "level": "B1",
+   "vi": "màn hình cảm ứng",
+   "def": "a screen you control by touching it with your fingers",
+   "ex": [
+    "The touchscreen stopped working after I dropped the phone.",
+    "You can draw directly on the touchscreen with a stylus."
+   ],
+   "col": [
+    "touchscreen phone",
+    "touchscreen display",
+    "use the touchscreen"
+   ],
+   "syn": [
+    "touch screen",
+    "display"
+   ]
+  },
+  {
+   "k": "webcam#n",
+   "level": "B1",
+   "vi": "camera máy tính",
+   "def": "a small camera connected to a computer for video calls",
+   "ex": [
+    "Turn on your webcam so the team can see you.",
+    "The laptop webcam makes my face look very dark."
+   ],
+   "col": [
+    "turn on webcam",
+    "webcam camera",
+    "built-in webcam"
+   ],
+   "syn": [
+    "camera"
+   ]
+  },
+  {
+   "k": "headset#n",
+   "level": "B1",
+   "vi": "tai nghe kèm micrô",
+   "def": "headphones with a microphone used for talking and listening",
+   "ex": [
+    "Customer service staff wear a headset all day at work.",
+    "This headset is comfortable even during long online meetings."
+   ],
+   "col": [
+    "wear a headset",
+    "wireless headset",
+    "headset microphone"
+   ],
+   "syn": [
+    "headphones",
+    "earphones"
+   ]
+  },
+  {
+   "k": "passcode#n",
+   "level": "B1",
+   "vi": "mã mở khóa",
+   "def": "a secret number or word used to unlock a device",
+   "ex": [
+    "Enter your passcode to unlock the phone screen safely.",
+    "Never share your passcode with strangers on the internet."
+   ],
+   "col": [
+    "enter passcode",
+    "forgot passcode",
+    "change passcode"
+   ],
+   "syn": [
+    "password",
+    "pin code"
+   ]
+  },
+  {
+   "k": "livestream#n",
+   "level": "B1",
+   "vi": "buổi phát trực tiếp",
+   "def": "a video broadcast shown live over the internet",
+   "ex": [
+    "Thousands of fans watched the livestream last night together.",
+    "The shop will host a livestream to launch new products."
+   ],
+   "col": [
+    "watch a livestream",
+    "host a livestream",
+    "livestream event"
+   ],
+   "syn": [
+    "live broadcast",
+    "stream"
+   ]
+  },
+  {
+   "k": "screenshot#n",
+   "level": "B1",
+   "vi": "ảnh chụp màn hình",
+   "def": "a picture taken of what is shown on a screen",
+   "ex": [
+    "Send me a screenshot of the error message please.",
+    "I saved a screenshot of the receipt for my records."
+   ],
+   "col": [
+    "take a screenshot",
+    "send a screenshot",
+    "screenshot image"
+   ],
+   "syn": [
+    "screen capture",
+    "image"
+   ]
+  },
+  {
+   "k": "hyperlink#n",
+   "level": "B1",
+   "vi": "siêu liên kết",
+   "def": "a word or picture you click to open another page",
+   "ex": [
+    "Click the hyperlink to read the full report online.",
+    "Every hyperlink in the document opens in a new tab."
+   ],
+   "col": [
+    "click a hyperlink",
+    "insert hyperlink",
+    "hyperlink text"
+   ],
+   "syn": [
+    "link",
+    "web link"
+   ]
+  },
+  {
+   "k": "vlog#n",
+   "level": "B1",
+   "vi": "nhật ký video",
+   "def": "a video diary that someone posts regularly online",
+   "ex": [
+    "She films a travel vlog every week for her channel.",
+    "His daily vlog shows life in a small office."
+   ],
+   "col": [
+    "watch a vlog",
+    "daily vlog",
+    "film a vlog"
+   ],
+   "syn": [
+    "video blog",
+    "video diary"
+   ]
+  },
+  {
+   "k": "teamwork#n",
+   "level": "B1",
+   "vi": "làm việc nhóm",
+   "def": "working together with others to achieve a shared goal",
+   "ex": [
+    "Good teamwork helped us finish the project before the deadline.",
+    "The manager praised the team for their excellent teamwork."
+   ],
+   "col": [
+    "good teamwork",
+    "teamwork skills",
+    "strong teamwork"
+   ],
+   "syn": [
+    "collaboration",
+    "cooperation"
+   ]
+  },
+  {
+   "k": "savings#n",
+   "level": "B1",
+   "vi": "tiền tiết kiệm",
+   "def": "money that you keep instead of spending it now",
+   "ex": [
+    "She used her savings to buy a small apartment.",
+    "Keeping savings in the bank earns a little interest."
+   ],
+   "col": [
+    "life savings",
+    "savings account",
+    "spend your savings"
+   ],
+   "syn": [
+    "nest egg",
+    "reserves"
+   ]
+  },
+  {
+   "k": "whiteboard#n",
+   "level": "B1",
+   "vi": "bảng trắng",
+   "def": "a smooth white board you write on with special pens",
+   "ex": [
+    "The teacher wrote the plan on the whiteboard for everyone.",
+    "We brainstormed ideas together around the whiteboard this morning."
+   ],
+   "col": [
+    "write on whiteboard",
+    "whiteboard marker",
+    "whiteboard meeting"
+   ],
+   "syn": [
+    "board"
+   ]
+  },
+  {
+   "k": "slideshow#n",
+   "level": "B1",
+   "vi": "trình chiếu ảnh",
+   "def": "a presentation showing a series of pictures or slides",
+   "ex": [
+    "The slideshow showed photos from our company trip last summer.",
+    "Please prepare a short slideshow for tomorrow morning meeting."
+   ],
+   "col": [
+    "watch a slideshow",
+    "slideshow presentation",
+    "photo slideshow"
+   ],
+   "syn": [
+    "presentation",
+    "slide show"
+   ]
+  },
+  {
+   "k": "earphones#n",
+   "level": "B1",
+   "vi": "tai nghe đeo tai",
+   "def": "small speakers worn in or over the ears for listening",
+   "ex": [
+    "I cannot hear you because my earphones are broken.",
+    "She bought new earphones for her long train journey."
+   ],
+   "col": [
+    "wear earphones",
+    "wireless earphones",
+    "pair of earphones"
+   ],
+   "syn": [
+    "headphones",
+    "earbuds"
+   ]
+  },
+  {
+   "k": "paystub#n",
+   "level": "B2",
+   "vi": "phiếu lương",
+   "def": "a document showing how much an employee was paid",
+   "ex": [
+    "Check your paystub to see how much tax was taken.",
+    "The bank asked for my latest paystub before approving."
+   ],
+   "col": [
+    "latest paystub",
+    "paystub details",
+    "check your paystub"
+   ],
+   "syn": [
+    "payslip",
+    "pay slip"
+   ]
+  },
+  {
+   "k": "headcount#n",
+   "level": "B2",
+   "vi": "số nhân sự",
+   "def": "the total number of people working in an organisation",
+   "ex": [
+    "The company plans to increase its headcount next year.",
+    "Our department headcount stayed the same despite the growth."
+   ],
+   "col": [
+    "increase headcount",
+    "total headcount",
+    "headcount budget"
+   ],
+   "syn": [
+    "staff numbers",
+    "workforce"
+   ]
+  },
+  {
+   "k": "burnout#n",
+   "level": "B2",
+   "vi": "kiệt sức vì công việc",
+   "def": "extreme tiredness caused by working too hard for long",
+   "ex": [
+    "Working every weekend eventually led to serious burnout for her.",
+    "Managers should watch for signs of burnout in their teams."
+   ],
+   "col": [
+    "suffer burnout",
+    "burnout symptoms",
+    "avoid burnout"
+   ],
+   "syn": [
+    "exhaustion",
+    "fatigue"
+   ]
+  },
+  {
+   "k": "workaholic#n",
+   "level": "B2",
+   "vi": "người nghiện công việc",
+   "def": "a person who works too much and cannot relax",
+   "ex": [
+    "He is a workaholic who answers emails at midnight.",
+    "Being a workaholic can harm your health and family."
+   ],
+   "col": [
+    "a real workaholic",
+    "workaholic habits",
+    "recovering workaholic"
+   ],
+   "syn": [
+    "hard worker"
+   ]
+  },
+  {
+   "k": "mentee#n",
+   "level": "B2",
+   "vi": "người được hướng dẫn",
+   "def": "a person who receives guidance from an experienced adviser",
+   "ex": [
+    "Each mentee meets their mentor once a month for advice.",
+    "As a mentee, she learned how to lead meetings."
+   ],
+   "col": [
+    "mentor and mentee",
+    "support a mentee",
+    "mentee programme"
+   ],
+   "syn": [
+    "trainee",
+    "protege"
+   ]
+  },
+  {
+   "k": "skillset#n",
+   "level": "B2",
+   "vi": "bộ kỹ năng",
+   "def": "the range of abilities that a person has for work",
+   "ex": [
+    "A broad skillset makes you attractive to many employers.",
+    "This job requires a skillset in design and marketing."
+   ],
+   "col": [
+    "broad skillset",
+    "technical skillset",
+    "build your skillset"
+   ],
+   "syn": [
+    "skills",
+    "abilities"
+   ]
+  },
+  {
+   "k": "keynote#n",
+   "level": "B2",
+   "vi": "bài phát biểu chính",
+   "def": "the main speech at a conference that sets the theme",
+   "ex": [
+    "She gave the keynote at the technology conference yesterday.",
+    "The keynote speaker talked about the future of remote work."
+   ],
+   "col": [
+    "keynote speech",
+    "keynote speaker",
+    "give a keynote"
+   ],
+   "syn": [
+    "main speech",
+    "address"
+   ]
+  },
+  {
+   "k": "panelist#n",
+   "level": "B2",
+   "vi": "diễn giả tọa đàm",
+   "def": "a person who takes part in a group discussion publicly",
+   "ex": [
+    "Each panelist shared a different view on online education.",
+    "The panelist answered questions from the audience after speaking."
+   ],
+   "col": [
+    "panelist discussion",
+    "invited panelist",
+    "panelist questions"
+   ],
+   "syn": [
+    "speaker",
+    "participant"
+   ]
+  },
+  {
+   "k": "moderator#n",
+   "level": "B2",
+   "vi": "người điều phối thảo luận",
+   "def": "a person who leads a discussion and keeps it fair",
+   "ex": [
+    "The moderator asked each speaker to keep answers short.",
+    "A good moderator makes sure everyone can speak equally."
+   ],
+   "col": [
+    "discussion moderator",
+    "moderator role",
+    "online moderator"
+   ],
+   "syn": [
+    "host",
+    "chairperson"
+   ]
+  },
+  {
+   "k": "saleswoman#n",
+   "level": "B2",
+   "vi": "nữ nhân viên bán hàng",
+   "def": "a woman whose job is selling products or services",
+   "ex": [
+    "The saleswoman explained the warranty in a friendly way.",
+    "Our best saleswoman closed the deal within one week."
+   ],
+   "col": [
+    "experienced saleswoman",
+    "saleswoman job",
+    "top saleswoman"
+   ],
+   "syn": [
+    "salesperson",
+    "sales rep"
+   ]
+  },
+  {
+   "k": "bookkeeper#n",
+   "level": "B2",
+   "vi": "kế toán viên ghi sổ",
+   "def": "a person who records the money a business receives",
+   "ex": [
+    "Our bookkeeper checks every invoice before the end of month.",
+    "A careful bookkeeper keeps the company accounts accurate and tidy."
+   ],
+   "col": [
+    "hire a bookkeeper",
+    "bookkeeper services",
+    "part-time bookkeeper"
+   ],
+   "syn": [
+    "accountant",
+    "clerk"
+   ]
+  },
+  {
+   "k": "storefront#n",
+   "level": "B2",
+   "vi": "mặt tiền cửa hàng",
+   "def": "the front of a shop facing the street or online",
+   "ex": [
+    "The bright storefront attracts many people walking past daily.",
+    "Their online storefront makes ordering very simple for customers."
+   ],
+   "col": [
+    "shop storefront",
+    "online storefront",
+    "storefront window"
+   ],
+   "syn": [
+    "shopfront",
+    "frontage"
+   ]
+  },
+  {
+   "k": "clearance#n",
+   "level": "B2",
+   "vi": "xả hàng giảm giá",
+   "def": "a sale where goods are sold cheaply to remove stock",
+   "ex": [
+    "The clearance sale starts tomorrow with huge discounts everywhere.",
+    "She bought winter coats during the clearance last January."
+   ],
+   "col": [
+    "clearance sale",
+    "clearance prices",
+    "clearance items"
+   ],
+   "syn": [
+    "sale",
+    "discount sale"
+   ]
+  },
+  {
+   "k": "wishlist#n",
+   "level": "B2",
+   "vi": "danh sách mong muốn",
+   "def": "a list of things you want to buy or receive",
+   "ex": [
+    "Add the book to your wishlist for later purchase.",
+    "Her birthday wishlist includes a camera and new headphones."
+   ],
+   "col": [
+    "add to wishlist",
+    "wishlist items",
+    "share your wishlist"
+   ],
+   "syn": [
+    "wish list"
+   ]
+  },
+  {
+   "k": "severance#n",
+   "level": "C1",
+   "vi": "trợ cấp thôi việc",
+   "def": "money paid to an employee when their job ends",
+   "ex": [
+    "The company offered generous severance to workers who left.",
+    "His severance package included three months of salary payments."
+   ],
+   "col": [
+    "severance package",
+    "severance pay",
+    "offer severance"
+   ],
+   "syn": [
+    "compensation",
+    "payoff"
+   ]
+  },
+  {
+   "k": "sabbatical#n",
+   "level": "C1",
+   "vi": "kỳ nghỉ dài có lương",
+   "def": "a long period away from work for rest or study",
+   "ex": [
+    "She took a sabbatical to write a book abroad.",
+    "After ten years, professors may apply for a sabbatical."
+   ],
+   "col": [
+    "take a sabbatical",
+    "sabbatical leave",
+    "sabbatical year"
+   ],
+   "syn": [
+    "leave",
+    "break"
+   ]
+  },
+  {
+   "k": "clientele#n",
+   "level": "C1",
+   "vi": "tệp khách hàng",
+   "def": "the group of customers who regularly use a business",
+   "ex": [
+    "The restaurant attracts a wealthy clientele from nearby offices.",
+    "Building a loyal clientele takes patience and excellent service."
+   ],
+   "col": [
+    "loyal clientele",
+    "wealthy clientele",
+    "build clientele"
+   ],
+   "syn": [
+    "customers",
+    "clients"
+   ]
+  },
+  {
+   "k": "footfall#n",
+   "level": "C1",
+   "vi": "lượng khách ghé qua",
+   "def": "the number of people who visit a shop or place",
+   "ex": [
+    "Weekend footfall in the mall rose sharply this month.",
+    "High footfall makes this location valuable for retailers everywhere."
+   ],
+   "col": [
+    "high footfall",
+    "footfall data",
+    "increase footfall"
+   ],
+   "syn": [
+    "visitor numbers",
+    "traffic"
+   ]
+  },
+  {
+   "k": "foreclosure#n",
+   "level": "C1",
+   "vi": "tịch thu nhà do nợ",
+   "def": "the process of taking a home when loans remain unpaid",
+   "ex": [
+    "The family faced foreclosure after losing their main income.",
+    "Banks try to avoid foreclosure by restructuring home loans."
+   ],
+   "col": [
+    "face foreclosure",
+    "foreclosure process",
+    "avoid foreclosure"
+   ],
+   "syn": [
+    "repossession"
+   ]
+  },
+  {
+   "k": "bailout#n",
+   "level": "C1",
+   "vi": "gói cứu trợ tài chính",
+   "def": "financial help given to save a failing company",
+   "ex": [
+    "The government approved a bailout for the struggling airline.",
+    "Taxpayers questioned whether the bank bailout was really necessary."
+   ],
+   "col": [
+    "bank bailout",
+    "government bailout",
+    "bailout package"
+   ],
+   "syn": [
+    "rescue package",
+    "aid"
+   ]
+  },
+  {
+   "k": "crowdfunding#n",
+   "level": "C1",
+   "vi": "gây quỹ cộng đồng",
+   "def": "raising money from many people, usually through the internet",
+   "ex": [
+    "Crowdfunding helped the small bakery buy new ovens quickly.",
+    "Their crowdfunding campaign reached its goal within two days."
+   ],
+   "col": [
+    "crowdfunding campaign",
+    "crowdfunding platform",
+    "through crowdfunding"
+   ],
+   "syn": [
+    "fundraising"
+   ]
+  },
+  {
+   "k": "disinformation#n",
+   "level": "C1",
+   "vi": "thông tin sai lệch có chủ ý",
+   "def": "false information spread deliberately to mislead people online",
+   "ex": [
+    "Disinformation spreads quickly during elections and major public crises.",
+    "Journalists work hard to identify disinformation before publishing stories."
+   ],
+   "col": [
+    "spread disinformation",
+    "disinformation campaign",
+    "fight disinformation"
+   ],
+   "syn": [
+    "misinformation",
+    "propaganda"
+   ]
+  },
+  {
+   "k": "clickbait#n",
+   "level": "C1",
+   "vi": "tiêu đề câu lượt nhấp",
+   "def": "online content designed mainly to attract clicks and views",
+   "ex": [
+    "That headline is pure clickbait with almost no real news.",
+    "Readers are tired of clickbait and want honest reporting."
+   ],
+   "col": [
+    "clickbait headline",
+    "clickbait article",
+    "avoid clickbait"
+   ],
+   "syn": [
+    "sensationalism"
+   ]
+  },
+  {
+   "k": "swipe#v",
+   "level": "A2",
+   "vi": "vuốt (màn hình)",
+   "def": "to move your finger across a screen to control it",
+   "ex": [
+    "Swipe left to see the next photo in the album.",
+    "You can swipe down to refresh the news page."
+   ],
+   "col": [
+    "swipe left",
+    "swipe right",
+    "swipe down"
+   ],
+   "syn": [
+    "slide",
+    "drag"
+   ]
+  },
+  {
+   "k": "zoom#v",
+   "level": "A2",
+   "vi": "phóng to",
+   "def": "to make an image appear larger on a screen",
+   "ex": [
+    "Pinch the screen to zoom in on the map.",
+    "The camera can zoom closer without losing picture quality."
+   ],
+   "col": [
+    "zoom in",
+    "zoom out",
+    "zoom closer"
+   ],
+   "syn": [
+    "magnify",
+    "enlarge"
+   ]
+  },
+  {
+   "k": "multitask#v",
+   "level": "B1",
+   "vi": "làm nhiều việc cùng lúc",
+   "def": "to do several things at the same time efficiently",
+   "ex": [
+    "It is hard to multitask during an important phone call.",
+    "She can multitask by cooking while listening to lessons."
+   ],
+   "col": [
+    "multitask effectively",
+    "learn to multitask",
+    "multitask at work"
+   ],
+   "syn": [
+    "juggle tasks"
+   ]
+  },
+  {
+   "k": "hustle#v",
+   "level": "B1",
+   "vi": "cày cuốc kiếm tiền",
+   "def": "to work hard and energetically to earn money or succeed",
+   "ex": [
+    "Young sellers hustle online every evening to grow their shops.",
+    "You need to hustle if you want more clients."
+   ],
+   "col": [
+    "hustle hard",
+    "hustle for clients",
+    "hustle every day"
+   ],
+   "syn": [
+    "work hard",
+    "grind"
+   ]
+  },
+  {
+   "k": "restock#v",
+   "level": "B1",
+   "vi": "bổ sung hàng tồn kho",
+   "def": "to fill shelves or stores with goods again",
+   "ex": [
+    "Staff restock the shelves every morning before opening time.",
+    "We need to restock popular sizes before the weekend sale."
+   ],
+   "col": [
+    "restock shelves",
+    "restock inventory",
+    "restock quickly"
+   ],
+   "syn": [
+    "replenish",
+    "refill"
+   ]
+  }
+ ]
+}

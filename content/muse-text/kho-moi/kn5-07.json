@@ -1,0 +1,954 @@
+{
+ "items": [
+  {
+   "k": "sunset#n",
+   "level": "A2",
+   "vi": "hoàng hôn",
+   "def": "the time in the evening when the sun goes down",
+   "ex": [
+    "We watched the sunset from the beach last night.",
+    "The sky turned orange and pink at sunset yesterday."
+   ],
+   "col": [
+    "watch the sunset",
+    "beautiful sunset",
+    "at sunset"
+   ],
+   "syn": [
+    "dusk",
+    "evening"
+   ]
+  },
+  {
+   "k": "medal#n",
+   "level": "A2",
+   "vi": "huy chương",
+   "def": "a round metal prize given for winning a competition",
+   "ex": [
+    "She won a gold medal at the school games.",
+    "He proudly showed his medal to his family."
+   ],
+   "col": [
+    "gold medal",
+    "win a medal",
+    "silver medal"
+   ],
+   "syn": [
+    "prize",
+    "award"
+   ]
+  },
+  {
+   "k": "mud#n",
+   "level": "A2",
+   "vi": "bùn",
+   "def": "wet soft earth that is dirty and sticky",
+   "ex": [
+    "The children played in the mud after the rain.",
+    "His shoes were covered with mud from the field."
+   ],
+   "col": [
+    "covered in mud",
+    "thick mud",
+    "mud on shoes"
+   ],
+   "syn": [
+    "dirt",
+    "sludge"
+   ]
+  },
+  {
+   "k": "dew#n",
+   "level": "A2",
+   "vi": "sương mai",
+   "def": "small drops of water that form on grass at night",
+   "ex": [
+    "The grass was wet with dew this morning.",
+    "Dew sparkled on the leaves in the early sunlight."
+   ],
+   "col": [
+    "morning dew",
+    "drops of dew",
+    "wet with dew"
+   ],
+   "syn": [
+    "moisture",
+    "condensation"
+   ]
+  },
+  {
+   "k": "snowflake#n",
+   "level": "B1",
+   "vi": "bông tuyết",
+   "def": "a small soft piece of frozen water that falls as snow",
+   "ex": [
+    "A snowflake landed gently on her warm glove.",
+    "Each snowflake has a different beautiful shape."
+   ],
+   "col": [
+    "falling snowflake",
+    "tiny snowflake",
+    "snowflake shape"
+   ],
+   "syn": [
+    "flake",
+    "ice crystal"
+   ]
+  },
+  {
+   "k": "raindrop#n",
+   "level": "B1",
+   "vi": "giọt mưa",
+   "def": "a single small drop of water falling as rain",
+   "ex": [
+    "A raindrop fell on my nose just now.",
+    "Raindrops tapped softly against the bedroom window all night."
+   ],
+   "col": [
+    "single raindrop",
+    "falling raindrop",
+    "raindrop on glass"
+   ],
+   "syn": [
+    "drop",
+    "droplet"
+   ]
+  },
+  {
+   "k": "sailboat#n",
+   "level": "B1",
+   "vi": "thuyền buồm",
+   "def": "a boat that moves using large cloth sails and wind",
+   "ex": [
+    "The white sailboat moved slowly across the calm lake.",
+    "They rented a sailboat for the sunny afternoon trip."
+   ],
+   "col": [
+    "white sailboat",
+    "sailboat trip",
+    "rent a sailboat"
+   ],
+   "syn": [
+    "yacht",
+    "sailing boat"
+   ]
+  },
+  {
+   "k": "kayak#n",
+   "level": "B1",
+   "vi": "thuyền kayak",
+   "def": "a narrow boat for one person moved with a double paddle",
+   "ex": [
+    "He paddled his kayak down the quiet river.",
+    "We carried the kayak to the edge of the lake."
+   ],
+   "col": [
+    "paddle a kayak",
+    "red kayak",
+    "kayak trip"
+   ],
+   "syn": [
+    "canoe",
+    "boat"
+   ]
+  },
+  {
+   "k": "dragonfly#n",
+   "level": "B1",
+   "vi": "chuồn chuồn",
+   "def": "an insect with a long body and two pairs of wings",
+   "ex": [
+    "A blue dragonfly rested on a leaf near the pond.",
+    "The dragonfly flew quickly over the water surface."
+   ],
+   "col": [
+    "blue dragonfly",
+    "dragonfly wings",
+    "dragonfly near pond"
+   ],
+   "syn": [
+    "insect",
+    "bug"
+   ]
+  },
+  {
+   "k": "firefly#n",
+   "level": "B1",
+   "vi": "đom đóm",
+   "def": "a small insect that produces light from its body at night",
+   "ex": [
+    "A firefly glowed softly in the dark garden.",
+    "Children watched each firefly blink among the trees."
+   ],
+   "col": [
+    "glowing firefly",
+    "firefly light",
+    "catch a firefly"
+   ],
+   "syn": [
+    "lightning bug",
+    "glowworm"
+   ]
+  },
+  {
+   "k": "ladybug#n",
+   "level": "B1",
+   "vi": "bọ rùa",
+   "def": "a small round red insect with black spots",
+   "ex": [
+    "A ladybug walked slowly across the green leaf.",
+    "The ladybug opened its wings and flew away."
+   ],
+   "col": [
+    "red ladybug",
+    "ladybug spots",
+    "ladybug on leaf"
+   ],
+   "syn": [
+    "ladybird",
+    "beetle"
+   ]
+  },
+  {
+   "k": "grasshopper#n",
+   "level": "B1",
+   "vi": "châu chấu",
+   "def": "an insect with long back legs that jumps and makes sounds",
+   "ex": [
+    "A grasshopper jumped suddenly from the tall grass.",
+    "The grasshopper made a loud sound in the field."
+   ],
+   "col": [
+    "green grasshopper",
+    "grasshopper jumps",
+    "grasshopper in grass"
+   ],
+   "syn": [
+    "locust",
+    "insect"
+   ]
+  },
+  {
+   "k": "jellyfish#n",
+   "level": "B1",
+   "vi": "sứa",
+   "def": "a sea animal with a soft clear body and long tentacles",
+   "ex": [
+    "A jellyfish drifted slowly near the sandy shore.",
+    "Do not touch a jellyfish because it can sting."
+   ],
+   "col": [
+    "clear jellyfish",
+    "jellyfish sting",
+    "jellyfish in sea"
+   ],
+   "syn": [
+    "sea jelly",
+    "medusa"
+   ]
+  },
+  {
+   "k": "seahorse#n",
+   "level": "B1",
+   "vi": "cá ngựa",
+   "def": "a small sea fish with a head shaped like a horse",
+   "ex": [
+    "The tiny seahorse held onto the seaweed tightly.",
+    "A seahorse swam upright through the clear water."
+   ],
+   "col": [
+    "tiny seahorse",
+    "seahorse tail",
+    "seahorse in aquarium"
+   ],
+   "syn": [
+    "fish",
+    "sea creature"
+   ]
+  },
+  {
+   "k": "theatre#n",
+   "level": "B1",
+   "vi": "nhà hát",
+   "def": "a building where people watch plays and live performances",
+   "ex": [
+    "We bought tickets for the theatre on Saturday evening.",
+    "The theatre was full for the opening night performance."
+   ],
+   "col": [
+    "local theatre",
+    "theatre tickets",
+    "go to theatre"
+   ],
+   "syn": [
+    "playhouse",
+    "stage"
+   ]
+  },
+  {
+   "k": "carnival#n",
+   "level": "B1",
+   "vi": "lễ hội hóa trang",
+   "def": "a public festival with music costumes dancing and street celebrations",
+   "ex": [
+    "The carnival filled the streets with music and colour.",
+    "She wore a bright costume for the carnival parade."
+   ],
+   "col": [
+    "street carnival",
+    "carnival parade",
+    "carnival costume"
+   ],
+   "syn": [
+    "festival",
+    "fair"
+   ]
+  },
+  {
+   "k": "iceberg#n",
+   "level": "B2",
+   "vi": "tảng băng trôi",
+   "def": "a very large piece of ice floating in the sea",
+   "ex": [
+    "The ship changed direction to avoid the huge iceberg.",
+    "Most of an iceberg lies hidden below the water."
+   ],
+   "col": [
+    "huge iceberg",
+    "iceberg in sea",
+    "avoid an iceberg"
+   ],
+   "syn": [
+    "ice floe",
+    "glacier piece"
+   ]
+  },
+  {
+   "k": "avalanche#n",
+   "level": "B2",
+   "vi": "tuyết lở",
+   "def": "a large amount of snow suddenly falling down a mountain",
+   "ex": [
+    "The avalanche buried the road under deep snow.",
+    "Skiers were warned about avalanche danger after heavy snowfall."
+   ],
+   "col": [
+    "dangerous avalanche",
+    "avalanche warning",
+    "avalanche on mountain"
+   ],
+   "syn": [
+    "snow slide",
+    "landslide"
+   ]
+  },
+  {
+   "k": "blizzard#n",
+   "level": "B2",
+   "vi": "bão tuyết",
+   "def": "a severe snowstorm with strong winds and poor visibility",
+   "ex": [
+    "A blizzard closed the airport for two days.",
+    "They stayed indoors during the fierce blizzard outside."
+   ],
+   "col": [
+    "fierce blizzard",
+    "blizzard warning",
+    "during a blizzard"
+   ],
+   "syn": [
+    "snowstorm",
+    "storm"
+   ]
+  },
+  {
+   "k": "shoreline#n",
+   "level": "B2",
+   "vi": "đường bờ biển",
+   "def": "the edge of land where it meets the sea or lake",
+   "ex": [
+    "Waves washed shells along the quiet shoreline at dawn.",
+    "They walked along the shoreline collecting smooth stones."
+   ],
+   "col": [
+    "rocky shoreline",
+    "along the shoreline",
+    "shoreline walk"
+   ],
+   "syn": [
+    "coastline",
+    "shore"
+   ]
+  },
+  {
+   "k": "oasis#n",
+   "level": "B2",
+   "vi": "ốc đảo",
+   "def": "a place in a desert with water and green plants",
+   "ex": [
+    "Travellers rested at an oasis beside the palm trees.",
+    "The oasis provided fresh water in the hot desert."
+   ],
+   "col": [
+    "desert oasis",
+    "green oasis",
+    "oasis with palms"
+   ],
+   "syn": [
+    "spring",
+    "refuge"
+   ]
+  },
+  {
+   "k": "anchor#n",
+   "level": "B2",
+   "vi": "mỏ neo",
+   "def": "a heavy metal object dropped from a boat to stop it moving",
+   "ex": [
+    "The captain dropped the anchor near the small island.",
+    "The anchor held the boat safely in the bay."
+   ],
+   "col": [
+    "drop anchor",
+    "heavy anchor",
+    "anchor chain"
+   ],
+   "syn": [
+    "mooring",
+    "weight"
+   ]
+  },
+  {
+   "k": "mindfulness#n",
+   "level": "B2",
+   "vi": "chánh niệm, sự chú tâm hiện tại",
+   "def": "the practice of paying calm attention to the present moment",
+   "ex": [
+    "Mindfulness exercises helped her feel calmer during stressful workdays.",
+    "Many schools teach mindfulness to improve focus and patience."
+   ],
+   "col": [
+    "practice mindfulness",
+    "mindfulness exercises",
+    "mindfulness meditation"
+   ],
+   "syn": [
+    "awareness",
+    "attentiveness"
+   ]
+  },
+  {
+   "k": "flowchart#n",
+   "level": "B2",
+   "vi": "sơ đồ quy trình",
+   "def": "a diagram that shows the steps of a process in order",
+   "ex": [
+    "The flowchart explains how applications move through each department.",
+    "Draw a flowchart before writing the computer program."
+   ],
+   "col": [
+    "draw a flowchart",
+    "a simple flowchart",
+    "flowchart diagram"
+   ],
+   "syn": [
+    "diagram",
+    "process chart"
+   ]
+  },
+  {
+   "k": "caterpillar#n",
+   "level": "B2",
+   "vi": "sâu bướm",
+   "def": "the young form of a butterfly that eats leaves",
+   "ex": [
+    "A green caterpillar ate holes in the cabbage leaves.",
+    "The caterpillar will become a butterfly one day."
+   ],
+   "col": [
+    "green caterpillar",
+    "caterpillar on leaf",
+    "caterpillar eats leaves"
+   ],
+   "syn": [
+    "larva",
+    "grub"
+   ]
+  },
+  {
+   "k": "alligator#n",
+   "level": "B2",
+   "vi": "cá sấu Mỹ",
+   "def": "a large reptile with a broad snout living in rivers and swamps",
+   "ex": [
+    "An alligator lay motionless beside the muddy river bank.",
+    "Visitors watched the alligator from a safe distance."
+   ],
+   "col": [
+    "large alligator",
+    "alligator in swamp",
+    "alligator teeth"
+   ],
+   "syn": [
+    "crocodile",
+    "reptile"
+   ]
+  },
+  {
+   "k": "treadmill#n",
+   "level": "B2",
+   "vi": "máy chạy bộ",
+   "def": "an exercise machine with a moving belt for walking or running",
+   "ex": [
+    "She runs on the treadmill every morning before work.",
+    "The treadmill shows your speed and distance clearly."
+   ],
+   "col": [
+    "run on treadmill",
+    "treadmill workout",
+    "electric treadmill"
+   ],
+   "syn": [
+    "running machine",
+    "exercise machine"
+   ]
+  },
+  {
+   "k": "workout#n",
+   "level": "B2",
+   "vi": "buổi tập luyện",
+   "def": "a period of physical exercise to improve health and fitness",
+   "ex": [
+    "His morning workout includes running and lifting weights.",
+    "A short workout can improve your mood greatly."
+   ],
+   "col": [
+    "morning workout",
+    "hard workout",
+    "workout routine"
+   ],
+   "syn": [
+    "exercise",
+    "training"
+   ]
+  },
+  {
+   "k": "playlist#n",
+   "level": "B2",
+   "vi": "danh sách phát nhạc",
+   "def": "a list of songs chosen to be played in order",
+   "ex": [
+    "She made a playlist for the long road trip.",
+    "His playlist includes songs from many different countries."
+   ],
+   "col": [
+    "make a playlist",
+    "music playlist",
+    "playlist of songs"
+   ],
+   "syn": [
+    "song list",
+    "collection"
+   ]
+  },
+  {
+   "k": "podcast#n",
+   "level": "B2",
+   "vi": "chương trình âm thanh trực tuyến",
+   "def": "an audio programme available online that people can download and listen to",
+   "ex": [
+    "I listen to a history podcast while cooking dinner.",
+    "Her podcast interviews athletes about their training routines."
+   ],
+   "col": [
+    "listen to podcast",
+    "weekly podcast",
+    "podcast episode"
+   ],
+   "syn": [
+    "audio show",
+    "programme"
+   ]
+  },
+  {
+   "k": "soundtrack#n",
+   "level": "B2",
+   "vi": "nhạc phim",
+   "def": "the music recorded for a film or television programme",
+   "ex": [
+    "The film soundtrack became popular with young listeners worldwide.",
+    "She bought the soundtrack after watching the movie twice."
+   ],
+   "col": [
+    "film soundtrack",
+    "soundtrack album",
+    "soundtrack music"
+   ],
+   "syn": [
+    "film music",
+    "score"
+   ]
+  },
+  {
+   "k": "hailstone#n",
+   "level": "C1",
+   "vi": "hạt mưa đá",
+   "def": "a small ball of ice that falls from clouds during a storm",
+   "ex": [
+    "A hailstone cracked the car window during the storm.",
+    "Hailstones covered the garden like white marbles afterwards."
+   ],
+   "col": [
+    "large hailstone",
+    "hailstone damage",
+    "falling hailstone"
+   ],
+   "syn": [
+    "ice ball",
+    "hail"
+   ]
+  },
+  {
+   "k": "cliffside#n",
+   "level": "C1",
+   "vi": "sườn vách đá",
+   "def": "the steep side of a cliff facing the sea or valley",
+   "ex": [
+    "Birds nested on the cliffside above the crashing waves.",
+    "A narrow path followed the cliffside towards the lighthouse."
+   ],
+   "col": [
+    "steep cliffside",
+    "cliffside path",
+    "cliffside nests"
+   ],
+   "syn": [
+    "cliff face",
+    "precipice"
+   ]
+  },
+  {
+   "k": "trailhead#n",
+   "level": "C1",
+   "vi": "điểm đầu đường mòn",
+   "def": "the place where a walking path begins in nature",
+   "ex": [
+    "We parked near the trailhead and checked the map.",
+    "The trailhead sign showed distances to three waterfalls."
+   ],
+   "col": [
+    "trailhead sign",
+    "near the trailhead",
+    "trailhead parking"
+   ],
+   "syn": [
+    "path entrance",
+    "starting point"
+   ]
+  },
+  {
+   "k": "midfielder#n",
+   "level": "C1",
+   "vi": "tiền vệ",
+   "def": "a football player who plays mainly in the middle of the field",
+   "ex": [
+    "The midfielder controlled the game with accurate passing throughout.",
+    "A good midfielder must defend and attack equally well."
+   ],
+   "col": [
+    "central midfielder",
+    "midfielder passes",
+    "defensive midfielder"
+   ],
+   "syn": [
+    "playmaker",
+    "player"
+   ]
+  },
+  {
+   "k": "gymnastics#n",
+   "level": "C1",
+   "vi": "thể dục dụng cụ",
+   "def": "a sport involving exercises that require strength balance and flexibility",
+   "ex": [
+    "She practises gymnastics three times a week after school.",
+    "Gymnastics demands balance strength and great flexibility daily."
+   ],
+   "col": [
+    "practise gymnastics",
+    "gymnastics competition",
+    "gymnastics coach"
+   ],
+   "syn": [
+    "exercise",
+    "sport"
+   ]
+  },
+  {
+   "k": "archery#n",
+   "level": "C1",
+   "vi": "bắn cung",
+   "def": "the sport of shooting arrows at a target with a bow",
+   "ex": [
+    "He won the archery competition with a perfect final shot.",
+    "Archery requires steady hands and deep concentration always."
+   ],
+   "col": [
+    "archery competition",
+    "archery target",
+    "practise archery"
+   ],
+   "syn": [
+    "bow shooting",
+    "sport"
+   ]
+  },
+  {
+   "k": "embroidery#n",
+   "level": "C1",
+   "vi": "thêu thùa",
+   "def": "decorative needlework using coloured threads sewn onto cloth",
+   "ex": [
+    "Her embroidery showed flowers birds and winding green vines.",
+    "Traditional embroidery takes patience skill and careful planning."
+   ],
+   "col": [
+    "traditional embroidery",
+    "embroidery pattern",
+    "hand embroidery"
+   ],
+   "syn": [
+    "needlework",
+    "stitching"
+   ]
+  },
+  {
+   "k": "dugout#n",
+   "level": "C1",
+   "vi": "khu vực ghế dự bị bóng chày",
+   "def": "a shelter beside a baseball field where players sit during games",
+   "ex": [
+    "The players celebrated loudly in the dugout after scoring.",
+    "Coaches watched the game carefully from the dugout."
+   ],
+   "col": [
+    "baseball dugout",
+    "in the dugout",
+    "dugout bench"
+   ],
+   "syn": [
+    "bench",
+    "shelter"
+   ]
+  },
+  {
+   "k": "pundit#n",
+   "level": "C1",
+   "vi": "chuyên gia bình luận",
+   "def": "an expert who gives opinions about sport or politics in media",
+   "ex": [
+    "The football pundit predicted a narrow victory for the visitors.",
+    "Viewers trust this pundit because she explains tactics clearly."
+   ],
+   "col": [
+    "football pundit",
+    "sports pundit",
+    "pundit opinion"
+   ],
+   "syn": [
+    "expert",
+    "commentator"
+   ]
+  },
+  {
+   "k": "cartoonist#n",
+   "level": "C1",
+   "vi": "họa sĩ truyện tranh",
+   "def": "an artist who draws cartoons or comic strips for publication",
+   "ex": [
+    "The cartoonist drew a funny strip about a lazy cat.",
+    "A talented cartoonist can tell stories with few words."
+   ],
+   "col": [
+    "talented cartoonist",
+    "cartoonist draws",
+    "newspaper cartoonist"
+   ],
+   "syn": [
+    "illustrator",
+    "artist"
+   ]
+  },
+  {
+   "k": "prequel#n",
+   "level": "C1",
+   "vi": "phần tiền truyện",
+   "def": "a film or book about events before an earlier story",
+   "ex": [
+    "The prequel explains how the hero became a detective.",
+    "Fans enjoyed the prequel more than the original film."
+   ],
+   "col": [
+    "film prequel",
+    "prequel story",
+    "watch the prequel"
+   ],
+   "syn": [
+    "forerunner",
+    "earlier story"
+   ]
+  },
+  {
+   "k": "voiceover#n",
+   "level": "C1",
+   "vi": "lời thuyết minh, giọng đọc ngoài hình",
+   "def": "spoken words in a film or programme by someone not seen on screen",
+   "ex": [
+    "The voiceover explained the history of the ancient castle.",
+    "A calm voiceover guided viewers through the nature documentary."
+   ],
+   "col": [
+    "calm voiceover",
+    "voiceover narration",
+    "record a voiceover"
+   ],
+   "syn": [
+    "narration",
+    "commentary"
+   ]
+  },
+  {
+   "k": "soliloquy#n",
+   "level": "C1",
+   "vi": "độc thoại sân khấu",
+   "def": "a speech in a play where a character speaks thoughts aloud alone",
+   "ex": [
+    "The actor delivered the soliloquy with quiet emotional intensity.",
+    "Hamlet is famous for a long soliloquy about life."
+   ],
+   "col": [
+    "famous soliloquy",
+    "deliver a soliloquy",
+    "soliloquy scene"
+   ],
+   "syn": [
+    "monologue",
+    "speech"
+   ]
+  },
+  {
+   "k": "improvisation#n",
+   "level": "C1",
+   "vi": "ứng tác, diễn ngẫu hứng",
+   "def": "creating music or drama spontaneously without preparation or a script",
+   "ex": [
+    "Improvisation helps actors respond naturally to unexpected stage moments.",
+    "The band ended with a joyful improvisation on piano."
+   ],
+   "col": [
+    "jazz improvisation",
+    "improvisation class",
+    "stage improvisation"
+   ],
+   "syn": [
+    "spontaneity",
+    "invention"
+   ]
+  },
+  {
+   "k": "crawl#v",
+   "level": "A2",
+   "vi": "bò, trườn",
+   "def": "to move slowly on hands and knees or close to ground",
+   "ex": [
+    "The baby learned to crawl across the living room floor.",
+    "A spider crawled slowly up the bathroom wall."
+   ],
+   "col": [
+    "crawl across floor",
+    "crawl slowly",
+    "crawl on knees"
+   ],
+   "syn": [
+    "creep",
+    "move slowly"
+   ]
+  },
+  {
+   "k": "splash#v",
+   "level": "A2",
+   "vi": "văng nước, té nước",
+   "def": "to make water fly in drops by hitting or moving in it",
+   "ex": [
+    "Children splash happily in the shallow swimming pool together.",
+    "Waves splash against the rocks during the storm."
+   ],
+   "col": [
+    "splash in pool",
+    "splash water",
+    "splash against rocks"
+   ],
+   "syn": [
+    "spray",
+    "splatter"
+   ]
+  },
+  {
+   "k": "flap#v",
+   "level": "A2",
+   "vi": "vỗ cánh, phấp phới",
+   "def": "to move wings up and down or wave in the wind",
+   "ex": [
+    "The bird began to flap its wings before flying away.",
+    "Flags flap noisily in the strong coastal wind."
+   ],
+   "col": [
+    "flap wings",
+    "flap in wind",
+    "flap noisily"
+   ],
+   "syn": [
+    "wave",
+    "flutter"
+   ]
+  },
+  {
+   "k": "roar#v",
+   "level": "B1",
+   "vi": "gầm, gào",
+   "def": "to make a loud deep sound like a lion",
+   "ex": [
+    "The lion began to roar behind the tall fence.",
+    "Crowds roar with excitement when the home team scores."
+   ],
+   "col": [
+    "roar loudly",
+    "lion roars",
+    "roar with excitement"
+   ],
+   "syn": [
+    "bellow",
+    "shout"
+   ]
+  },
+  {
+   "k": "chirp#v",
+   "level": "B1",
+   "vi": "hót líu lo, kêu chíp",
+   "def": "to make short high sounds like a small bird",
+   "ex": [
+    "Birds chirp cheerfully outside my window every spring morning.",
+    "The baby chicks chirp softly under their mother."
+   ],
+   "col": [
+    "birds chirp",
+    "chirp cheerfully",
+    "chirp softly"
+   ],
+   "syn": [
+    "tweet",
+    "cheep"
+   ]
+  }
+ ]
+}

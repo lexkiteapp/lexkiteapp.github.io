@@ -1,0 +1,949 @@
+{
+ "items": [
+  {
+   "k": "schoolbag#n",
+   "level": "A2",
+   "vi": "cặp sách",
+   "def": "a bag that a student carries to school each day",
+   "ex": [
+    "My schoolbag is heavy with books today.",
+    "She put her lunch inside her schoolbag."
+   ],
+   "col": [
+    "pack a schoolbag",
+    "carry a schoolbag",
+    "a heavy schoolbag"
+   ],
+   "syn": [
+    "backpack",
+    "satchel"
+   ]
+  },
+  {
+   "k": "comic#n",
+   "level": "A2",
+   "vi": "truyện tranh",
+   "def": "a magazine or book that tells a story with pictures",
+   "ex": [
+    "My brother reads a comic before going to bed.",
+    "This comic has funny pictures and very simple words."
+   ],
+   "col": [
+    "read a comic",
+    "a funny comic",
+    "comic book"
+   ],
+   "syn": [
+    "comic book",
+    "cartoon"
+   ]
+  },
+  {
+   "k": "knob#n",
+   "level": "A2",
+   "vi": "núm vặn, tay nắm tròn",
+   "def": "a round handle that you turn or pull to open something",
+   "ex": [
+    "Turn the knob slowly to open the old wooden door.",
+    "The knob on this drawer is loose and wobbly."
+   ],
+   "col": [
+    "turn the knob",
+    "door knob",
+    "a loose knob"
+   ],
+   "syn": [
+    "handle",
+    "dial"
+   ]
+  },
+  {
+   "k": "crayon#n",
+   "level": "A2",
+   "vi": "bút màu sáp",
+   "def": "a colored stick used for drawing pictures",
+   "ex": [
+    "The child drew a house with a crayon.",
+    "Please put every crayon back in the box."
+   ],
+   "col": [
+    "a red crayon",
+    "draw with a crayon",
+    "a box of crayons"
+   ],
+   "syn": [
+    "colored pencil"
+   ]
+  },
+  {
+   "k": "motel#n",
+   "level": "A2",
+   "vi": "nhà nghỉ ven đường",
+   "def": "a small hotel where drivers can park near their rooms",
+   "ex": [
+    "We stopped at a motel beside the highway last night.",
+    "The motel had clean rooms and a small parking area."
+   ],
+   "col": [
+    "stay at a motel",
+    "a roadside motel",
+    "motel room"
+   ],
+   "syn": [
+    "inn",
+    "lodge"
+   ]
+  },
+  {
+   "k": "tote#n",
+   "level": "A2",
+   "vi": "túi xách lớn",
+   "def": "a large open bag with handles for carrying things",
+   "ex": [
+    "She carries her books in a canvas tote every day.",
+    "Put the vegetables in this tote before we leave."
+   ],
+   "col": [
+    "canvas tote",
+    "carry a tote",
+    "tote bag"
+   ],
+   "syn": [
+    "bag",
+    "carryall"
+   ]
+  },
+  {
+   "k": "bedtime#n",
+   "level": "A2",
+   "vi": "giờ đi ngủ",
+   "def": "the time when someone usually goes to bed",
+   "ex": [
+    "Bedtime is early on school nights for children.",
+    "She reads a story before bedtime every night."
+   ],
+   "col": [
+    "before bedtime",
+    "at bedtime",
+    "a regular bedtime"
+   ],
+   "syn": [
+    "sleep time"
+   ]
+  },
+  {
+   "k": "playtime#n",
+   "level": "A2",
+   "vi": "giờ chơi",
+   "def": "a period when children can play freely together",
+   "ex": [
+    "Children run outside happily during playtime at school.",
+    "Playtime gives young students a welcome break."
+   ],
+   "col": [
+    "during playtime",
+    "playtime at school",
+    "a short playtime"
+   ],
+   "syn": [
+    "break time",
+    "recess"
+   ]
+  },
+  {
+   "k": "schoolyard#n",
+   "level": "B1",
+   "vi": "sân trường",
+   "def": "an outdoor area beside a school for students",
+   "ex": [
+    "Students were playing football in the schoolyard.",
+    "The schoolyard was quiet after the bell rang."
+   ],
+   "col": [
+    "in the schoolyard",
+    "a large schoolyard",
+    "schoolyard games"
+   ],
+   "syn": [
+    "playground",
+    "school grounds"
+   ]
+  },
+  {
+   "k": "schoolteacher#n",
+   "level": "B1",
+   "vi": "giáo viên trường học",
+   "def": "a person who teaches students at a school",
+   "ex": [
+    "Our schoolteacher explains every lesson very clearly.",
+    "She became a schoolteacher after finishing university."
+   ],
+   "col": [
+    "a primary schoolteacher",
+    "work as a schoolteacher",
+    "a kind schoolteacher"
+   ],
+   "syn": [
+    "teacher",
+    "educator"
+   ]
+  },
+  {
+   "k": "worksheet#n",
+   "level": "B1",
+   "vi": "phiếu bài tập",
+   "def": "a printed sheet with questions or tasks for students",
+   "ex": [
+    "Complete the worksheet before you leave class today.",
+    "The teacher gave everyone a new worksheet."
+   ],
+   "col": [
+    "complete a worksheet",
+    "a math worksheet",
+    "print a worksheet"
+   ],
+   "syn": [
+    "exercise sheet",
+    "handout"
+   ]
+  },
+  {
+   "k": "ringtone#n",
+   "level": "B1",
+   "vi": "nhạc chuông điện thoại",
+   "def": "the sound a phone makes when someone calls it",
+   "ex": [
+    "I changed my ringtone to a cheerful song yesterday.",
+    "Her loud ringtone interrupted the quiet meeting this morning."
+   ],
+   "col": [
+    "change a ringtone",
+    "a loud ringtone",
+    "phone ringtone"
+   ],
+   "syn": [
+    "alert tone",
+    "chime"
+   ]
+  },
+  {
+   "k": "stomachache#n",
+   "level": "B1",
+   "vi": "đau bụng",
+   "def": "a pain that you feel inside your stomach",
+   "ex": [
+    "He stayed home because of a bad stomachache.",
+    "Drinking warm water helped her stomachache a little."
+   ],
+   "col": [
+    "have a stomachache",
+    "a bad stomachache",
+    "suffer from a stomachache"
+   ],
+   "syn": [
+    "stomach pain",
+    "bellyache"
+   ]
+  },
+  {
+   "k": "preschool#n",
+   "level": "B1",
+   "vi": "trường mầm non",
+   "def": "a school for children before they start primary school",
+   "ex": [
+    "Her daughter attends preschool near their home.",
+    "Preschool helps young children learn through play."
+   ],
+   "col": [
+    "attend preschool",
+    "a local preschool",
+    "preschool children"
+   ],
+   "syn": [
+    "nursery school",
+    "kindergarten"
+   ]
+  },
+  {
+   "k": "hairstyle#n",
+   "level": "B1",
+   "vi": "kiểu tóc",
+   "def": "the way in which someone cuts or arranges hair",
+   "ex": [
+    "She chose a short hairstyle for the summer.",
+    "His new hairstyle makes him look younger."
+   ],
+   "col": [
+    "a new hairstyle",
+    "change your hairstyle",
+    "a short hairstyle"
+   ],
+   "syn": [
+    "haircut",
+    "style"
+   ]
+  },
+  {
+   "k": "schoolboy#n",
+   "level": "B1",
+   "vi": "học sinh nam",
+   "def": "a boy who goes to school",
+   "ex": [
+    "The schoolboy carried his books across the yard.",
+    "Every schoolboy wore the same dark uniform."
+   ],
+   "col": [
+    "a young schoolboy",
+    "a schoolboy uniform",
+    "every schoolboy"
+   ],
+   "syn": [
+    "pupil",
+    "student"
+   ]
+  },
+  {
+   "k": "girlfriend#n",
+   "level": "B1",
+   "vi": "bạn gái",
+   "def": "a woman or girl in a romantic relationship",
+   "ex": [
+    "He bought flowers for his girlfriend yesterday.",
+    "My girlfriend and I study together on Sundays."
+   ],
+   "col": [
+    "his girlfriend",
+    "my girlfriend",
+    "meet your girlfriend"
+   ],
+   "syn": [
+    "partner"
+   ]
+  },
+  {
+   "k": "barber#n",
+   "level": "B1",
+   "vi": "thợ cắt tóc nam",
+   "def": "a person whose job is cutting men's hair",
+   "ex": [
+    "The barber cut my hair very carefully.",
+    "Our local barber opens early on Saturdays."
+   ],
+   "col": [
+    "visit a barber",
+    "a local barber",
+    "barber shop"
+   ],
+   "syn": [
+    "hairdresser"
+   ]
+  },
+  {
+   "k": "makeup#n",
+   "level": "B1",
+   "vi": "đồ trang điểm",
+   "def": "colored products that people put on their faces",
+   "ex": [
+    "She wears very little makeup at work.",
+    "Please remove your makeup before going to bed."
+   ],
+   "col": [
+    "wear makeup",
+    "put on makeup",
+    "remove makeup"
+   ],
+   "syn": [
+    "cosmetics"
+   ]
+  },
+  {
+   "k": "suncream#n",
+   "level": "B1",
+   "vi": "kem chống nắng",
+   "def": "a cream that protects your skin from the sun",
+   "ex": [
+    "Put suncream on your arms before swimming.",
+    "This suncream is suitable for sensitive skin."
+   ],
+   "col": [
+    "apply suncream",
+    "use suncream",
+    "a bottle of suncream"
+   ],
+   "syn": [
+    "sunscreen",
+    "sun lotion"
+   ]
+  },
+  {
+   "k": "sadness#n",
+   "level": "B1",
+   "vi": "nỗi buồn",
+   "def": "the feeling of being unhappy about something",
+   "ex": [
+    "Her sadness was clear from her quiet voice.",
+    "Music sometimes helps people express their sadness."
+   ],
+   "col": [
+    "feel sadness",
+    "deep sadness",
+    "a sense of sadness"
+   ],
+   "syn": [
+    "sorrow",
+    "unhappiness",
+    "grief"
+   ]
+  },
+  {
+   "k": "teammate#n",
+   "level": "B1",
+   "vi": "đồng đội",
+   "def": "a person who plays on the same team",
+   "ex": [
+    "My teammate passed the ball to me quickly.",
+    "A good teammate always supports other players."
+   ],
+   "col": [
+    "a good teammate",
+    "my teammate",
+    "support a teammate"
+   ],
+   "syn": [
+    "team member",
+    "partner"
+   ]
+  },
+  {
+   "k": "headteacher#n",
+   "level": "B2",
+   "vi": "hiệu trưởng",
+   "def": "the teacher who is in charge of a school",
+   "ex": [
+    "The headteacher welcomed parents at the school gate.",
+    "Our headteacher announced a new reading program."
+   ],
+   "col": [
+    "the headteacher",
+    "a new headteacher",
+    "headteacher of the school"
+   ],
+   "syn": [
+    "principal"
+   ]
+  },
+  {
+   "k": "flashcard#n",
+   "level": "B2",
+   "vi": "thẻ ghi nhớ",
+   "def": "a small card with information used for studying",
+   "ex": [
+    "She reviews every flashcard before the vocabulary test.",
+    "A flashcard can help you remember new words."
+   ],
+   "col": [
+    "use a flashcard",
+    "a vocabulary flashcard",
+    "review flashcards"
+   ],
+   "syn": [
+    "study card",
+    "cue card"
+   ]
+  },
+  {
+   "k": "guidebook#n",
+   "level": "B2",
+   "vi": "sách hướng dẫn",
+   "def": "a book that gives information about a place",
+   "ex": [
+    "This guidebook describes the city and its history.",
+    "Travelers often carry a guidebook in unfamiliar places."
+   ],
+   "col": [
+    "a travel guidebook",
+    "read a guidebook",
+    "a useful guidebook"
+   ],
+   "syn": [
+    "guide",
+    "handbook"
+   ]
+  },
+  {
+   "k": "phrasebook#n",
+   "level": "B2",
+   "vi": "sách cụm từ",
+   "def": "a book containing useful phrases in another language",
+   "ex": [
+    "He checked the phrasebook before ordering food abroad.",
+    "A phrasebook is helpful during short trips overseas."
+   ],
+   "col": [
+    "use a phrasebook",
+    "a travel phrasebook",
+    "check the phrasebook"
+   ],
+   "syn": [
+    "phrase guide"
+   ]
+  },
+  {
+   "k": "earache#n",
+   "level": "B2",
+   "vi": "đau tai",
+   "def": "a pain that you feel inside your ear",
+   "ex": [
+    "The child cried because of a painful earache.",
+    "An earache kept her awake all night long."
+   ],
+   "col": [
+    "have an earache",
+    "a painful earache",
+    "suffer from an earache"
+   ],
+   "syn": [
+    "ear pain"
+   ]
+  },
+  {
+   "k": "heartbeat#n",
+   "level": "B2",
+   "vi": "nhịp tim",
+   "def": "the regular movement or sound of your heart",
+   "ex": [
+    "The doctor listened carefully to her heartbeat.",
+    "His heartbeat became faster during the race."
+   ],
+   "col": [
+    "a fast heartbeat",
+    "listen to a heartbeat",
+    "a regular heartbeat"
+   ],
+   "syn": [
+    "pulse",
+    "heart rate"
+   ]
+  },
+  {
+   "k": "bruise#n",
+   "level": "B2",
+   "vi": "vết bầm",
+   "def": "a dark mark on skin after an injury",
+   "ex": [
+    "She got a bruise when she fell downstairs.",
+    "The bruise on his arm slowly turned yellow."
+   ],
+   "col": [
+    "get a bruise",
+    "a dark bruise",
+    "a bruise on your arm"
+   ],
+   "syn": [
+    "mark"
+   ]
+  },
+  {
+   "k": "rash#n",
+   "level": "B2",
+   "vi": "phát ban",
+   "def": "an area of red spots on the skin",
+   "ex": [
+    "A rash appeared on his neck after lunch.",
+    "The cream helped the rash disappear within days."
+   ],
+   "col": [
+    "get a rash",
+    "a skin rash",
+    "a red rash"
+   ],
+   "syn": [
+    "spots"
+   ]
+  },
+  {
+   "k": "plaster#n",
+   "level": "B2",
+   "vi": "băng cá nhân",
+   "def": "a small sticky cover placed over a cut",
+   "ex": [
+    "Put a plaster over the small cut please.",
+    "She kept a plaster inside her school bag."
+   ],
+   "col": [
+    "put on a plaster",
+    "a small plaster",
+    "cover with a plaster"
+   ],
+   "syn": [
+    "bandage",
+    "adhesive bandage"
+   ]
+  },
+  {
+   "k": "shyness#n",
+   "level": "B2",
+   "vi": "sự nhút nhát",
+   "def": "the feeling of being nervous with other people",
+   "ex": [
+    "His shyness made speaking in class difficult.",
+    "She slowly overcame her shyness at university."
+   ],
+   "col": [
+    "overcome shyness",
+    "feel shyness",
+    "because of shyness"
+   ],
+   "syn": [
+    "bashfulness",
+    "timidity"
+   ]
+  },
+  {
+   "k": "calmness#n",
+   "level": "B2",
+   "vi": "sự bình tĩnh",
+   "def": "a peaceful state without worry or excitement",
+   "ex": [
+    "Her calmness helped everyone during the difficult exam.",
+    "Deep breathing can bring calmness to your mind."
+   ],
+   "col": [
+    "a sense of calmness",
+    "inner calmness",
+    "with great calmness"
+   ],
+   "syn": [
+    "peace",
+    "tranquility",
+    "serenity"
+   ]
+  },
+  {
+   "k": "warmth#n",
+   "level": "B2",
+   "vi": "sự ấm áp",
+   "def": "a feeling of friendliness kindness and care",
+   "ex": [
+    "Everyone appreciated the warmth of her welcome.",
+    "His voice was full of warmth and kindness."
+   ],
+   "col": [
+    "warmth of her welcome",
+    "show warmth",
+    "full of warmth"
+   ],
+   "syn": [
+    "kindness",
+    "friendliness",
+    "affection"
+   ]
+  },
+  {
+   "k": "amusement#n",
+   "level": "B2",
+   "vi": "sự thích thú",
+   "def": "a feeling of pleasure when something seems funny",
+   "ex": [
+    "The children watched the clown with great amusement.",
+    "Her story caused amusement among all her friends."
+   ],
+   "col": [
+    "with amusement",
+    "a source of amusement",
+    "cause amusement"
+   ],
+   "syn": [
+    "enjoyment",
+    "fun",
+    "pleasure"
+   ]
+  },
+  {
+   "k": "temper#n",
+   "level": "B2",
+   "vi": "tính nóng nảy",
+   "def": "a tendency to become angry very easily",
+   "ex": [
+    "He lost his temper during the noisy meeting.",
+    "Try to control your temper when you disagree."
+   ],
+   "col": [
+    "lose your temper",
+    "control your temper",
+    "a bad temper"
+   ],
+   "syn": [
+    "anger",
+    "mood"
+   ]
+  },
+  {
+   "k": "jealousy#n",
+   "level": "C1",
+   "vi": "sự ghen tị",
+   "def": "an unhappy feeling of wanting what others have",
+   "ex": [
+    "Jealousy can damage even a strong friendship.",
+    "She tried to hide her jealousy from everyone."
+   ],
+   "col": [
+    "feel jealousy",
+    "hide your jealousy",
+    "jealousy between friends"
+   ],
+   "syn": [
+    "envy",
+    "resentment"
+   ]
+  },
+  {
+   "k": "loneliness#n",
+   "level": "C1",
+   "vi": "sự cô đơn",
+   "def": "sadness because you have no company",
+   "ex": [
+    "Loneliness can affect people of every age.",
+    "Regular phone calls reduced his loneliness considerably."
+   ],
+   "col": [
+    "feel loneliness",
+    "suffer from loneliness",
+    "a sense of loneliness"
+   ],
+   "syn": [
+    "isolation",
+    "aloneness"
+   ]
+  },
+  {
+   "k": "empathy#n",
+   "level": "C1",
+   "vi": "sự đồng cảm",
+   "def": "the ability to understand another person's feelings",
+   "ex": [
+    "Empathy helps teachers support anxious students effectively.",
+    "She listened with empathy and genuine concern."
+   ],
+   "col": [
+    "show empathy",
+    "with empathy",
+    "a lack of empathy"
+   ],
+   "syn": [
+    "understanding",
+    "compassion",
+    "sympathy"
+   ]
+  },
+  {
+   "k": "embarrassment#n",
+   "level": "C1",
+   "vi": "sự ngượng ngùng",
+   "def": "a feeling of shame or awkwardness in public",
+   "ex": [
+    "His embarrassment was obvious when he forgot lines.",
+    "She laughed to hide her embarrassment from classmates."
+   ],
+   "col": [
+    "feel embarrassment",
+    "hide your embarrassment",
+    "a moment of embarrassment"
+   ],
+   "syn": [
+    "shame",
+    "awkwardness"
+   ]
+  },
+  {
+   "k": "compassion#n",
+   "level": "C1",
+   "vi": "lòng trắc ẩn",
+   "def": "kind concern for people who are suffering",
+   "ex": [
+    "Compassion moved volunteers to help flooded villages.",
+    "Nurses should treat every patient with compassion."
+   ],
+   "col": [
+    "show compassion",
+    "with compassion",
+    "full of compassion"
+   ],
+   "syn": [
+    "kindness",
+    "pity",
+    "sympathy"
+   ]
+  },
+  {
+   "k": "affection#n",
+   "level": "C1",
+   "vi": "tình cảm trìu mến",
+   "def": "a gentle feeling of love or liking",
+   "ex": [
+    "Children need affection from their parents every day.",
+    "She spoke about her grandmother with great affection."
+   ],
+   "col": [
+    "show affection",
+    "with affection",
+    "deep affection"
+   ],
+   "syn": [
+    "love",
+    "fondness",
+    "warmth"
+   ]
+  },
+  {
+   "k": "backbone#n",
+   "level": "C1",
+   "vi": "xương sống",
+   "def": "the row of bones down the middle of your back",
+   "ex": [
+    "Good posture protects your backbone during long lessons.",
+    "The backbone supports the upper body and head."
+   ],
+   "col": [
+    "protect your backbone",
+    "a strong backbone",
+    "backbone and ribs"
+   ],
+   "syn": [
+    "spine",
+    "spinal column"
+   ]
+  },
+  {
+   "k": "frostbite#n",
+   "level": "C1",
+   "vi": "bỏng lạnh",
+   "def": "damage to skin caused by extreme cold",
+   "ex": [
+    "Frostbite can happen during long exposure to snow.",
+    "Warm gloves help prevent frostbite in winter."
+   ],
+   "col": [
+    "prevent frostbite",
+    "suffer frostbite",
+    "a risk of frostbite"
+   ],
+   "syn": [
+    "cold injury"
+   ]
+  },
+  {
+   "k": "politeness#n",
+   "level": "C1",
+   "vi": "sự lịch sự",
+   "def": "behavior that shows respect and good manners",
+   "ex": [
+    "Politeness makes difficult conversations much easier for everyone.",
+    "She thanked the driver with great politeness."
+   ],
+   "col": [
+    "with politeness",
+    "show politeness",
+    "a matter of politeness"
+   ],
+   "syn": [
+    "courtesy",
+    "good manners"
+   ]
+  },
+  {
+   "k": "forgive#v",
+   "level": "B1",
+   "vi": "tha thứ",
+   "def": "to stop feeling angry with someone who hurt you",
+   "ex": [
+    "Please forgive me for arriving so late today.",
+    "She decided to forgive her friend after arguing."
+   ],
+   "col": [
+    "forgive someone",
+    "forgive a mistake",
+    "forgive and forget"
+   ],
+   "syn": [
+    "pardon",
+    "excuse"
+   ]
+  },
+  {
+   "k": "babysit#v",
+   "level": "B1",
+   "vi": "trông trẻ",
+   "def": "to look after children while parents are away",
+   "ex": [
+    "I babysit my younger cousins on Friday evenings.",
+    "Can you babysit for us this weekend please?"
+   ],
+   "col": [
+    "babysit children",
+    "babysit for someone",
+    "babysit on weekends"
+   ],
+   "syn": [
+    "childmind",
+    "care for children"
+   ]
+  },
+  {
+   "k": "meditate#v",
+   "level": "B1",
+   "vi": "ngồi thiền",
+   "def": "to sit quietly and focus your mind peacefully",
+   "ex": [
+    "She likes to meditate before starting work.",
+    "We meditate together in the garden every morning."
+   ],
+   "col": [
+    "meditate every day",
+    "meditate in silence",
+    "learn to meditate"
+   ],
+   "syn": [
+    "reflect",
+    "contemplate"
+   ]
+  },
+  {
+   "k": "oversleep#v",
+   "level": "B1",
+   "vi": "ngủ quên",
+   "def": "to sleep longer than you intended to sleep",
+   "ex": [
+    "I might oversleep if my alarm fails tomorrow.",
+    "He did not oversleep despite going to bed late."
+   ],
+   "col": [
+    "oversleep in the morning",
+    "tend to oversleep",
+    "oversleep and miss class"
+   ],
+   "syn": [
+    "sleep late",
+    "sleep in"
+   ]
+  },
+  {
+   "k": "reread#v",
+   "level": "B1",
+   "vi": "đọc lại",
+   "def": "to read something again for a second time",
+   "ex": [
+    "Please reread the instructions before answering the questions.",
+    "I often reread my favorite stories at night."
+   ],
+   "col": [
+    "reread a book",
+    "reread the instructions",
+    "reread a chapter"
+   ],
+   "syn": [
+    "read again"
+   ]
+  }
+ ]
+}
