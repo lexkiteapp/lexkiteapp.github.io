@@ -20,7 +20,7 @@
         "boots",
         "quiet",
         "family"
-      ],
+      , "buckets", "charm", "scattered"],
       "questions": [
         {
           "type": "tfng",
@@ -114,7 +114,7 @@
         "borrow",
         "satisfaction",
         "recommend"
-      ],
+      , "faded", "swapping"],
       "questions": [
         {
           "type": "tfng",
@@ -399,7 +399,7 @@
         "cancel",
         "clinic",
         "patient"
-      ],
+      , "exaggerate"],
       "questions": [
         {
           "type": "tfng",
@@ -686,7 +686,7 @@
         "yeast",
         "acid",
         "tradition"
-      ],
+      , "preservative"],
       "questions": [
         {
           "type": "tfng",
@@ -1068,7 +1068,7 @@
         "treasure",
         "return",
         "assumed"
-      ],
+      , "productive"],
       "questions": [
         {
           "type": "tfng",
@@ -1259,7 +1259,7 @@
         "kitchen",
         "vegetarian",
         "weekly"
-      ],
+      , "appetite"],
       "questions": [
         {
           "type": "tfng",

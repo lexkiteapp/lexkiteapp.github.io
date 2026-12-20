@@ -21,7 +21,7 @@
         "guests",
         "arrival",
         "balance"
-      ],
+      , "cancellations", "reminder"],
       "questions": [
         {
           "type": "tfng",
@@ -877,7 +877,7 @@
         "fairness",
         "mental load",
         "stance"
-      ],
+      , "invisibility"],
       "questions": [
         {
           "type": "tfng",
@@ -971,7 +971,7 @@
         "enjoyment",
         "realistic",
         "teacher"
-      ],
+      , "awkward", "endless"],
       "questions": [
         {
           "type": "tfng",
@@ -1355,7 +1355,7 @@
         "sponsorship",
         "membership",
         "risks"
-      ],
+      , "nostalgia"],
       "questions": [
         {
           "type": "tfng",
@@ -1833,7 +1833,7 @@
         "writing",
         "effect",
         "messages"
-      ],
+      , "charm"],
       "questions": [
         {
           "type": "tfng",
