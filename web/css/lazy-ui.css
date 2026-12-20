@@ -479,13 +479,13 @@ html.native #view .sticky.bottom-3 { bottom: calc(var(--sp-3) + env(safe-area-in
 @media (max-width: 560px) { .hub-hero > .btn { flex: 1 1 100%; justify-content: center; text-align: center; }
 }
 /* 🏅 #/cando – bài Can-do hằng tháng (cpack/cando-app/cando.js) */
-.cd-wrap { max-width: 720px; margin: 0 auto; display: grid; gap: .8rem; }
-.cd-score { font-size: 1.6rem; margin: .3rem 0; } .cd-score b { font-size: inherit; }
-.cd-list, .cd-hist { margin: .4rem 0; padding: 0; list-style: none; display: grid; gap: .35rem; }
-.cd-hist li { display: flex; justify-content: space-between; gap: .5rem; min-height: 44px; align-items: center; border-bottom: 1px solid var(--line); }
-.cd-text { margin: .6rem 0; padding: .7rem .9rem; border-inline-start: 3px solid var(--primary); background: var(--surface-2); border-radius: 10px; }
-.cd-opts { display: grid; gap: .5rem; margin: .7rem 0; } .cd-opts .btn { min-height: 44px; text-align: start; white-space: normal; justify-content: flex-start; }
+.cd-wrap { max-width: 720px; margin: 0 auto; display: grid; gap: var(--sp-3); }
+.cd-score { font-size: var(--fs-xl); margin: var(--sp-1) 0; } .cd-score b { font-size: inherit; }
+.cd-list, .cd-hist { margin: var(--sp-2) 0; padding: 0; list-style: none; display: grid; gap: var(--sp-1); }
+.cd-hist li { display: flex; justify-content: space-between; gap: var(--sp-2); min-height: 44px; align-items: center; border-bottom: 1px solid var(--line); }
+.cd-text { margin: var(--sp-2) 0; padding: var(--sp-3) var(--sp-4); border-inline-start: 3px solid var(--primary); background: var(--surface-2); border-radius: var(--r-sm); }
+.cd-opts { display: grid; gap: var(--sp-2); margin: var(--sp-3) 0; } .cd-opts .btn { min-height: 44px; text-align: start; white-space: normal; justify-content: flex-start; }
 .cd-opts .btn.good { border-color: var(--good-text); color: var(--good-text); } .cd-opts .btn.bad { border-color: var(--again-text); color: var(--again-text); }
-.cd-chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0; } .cd-chips .chip { min-height: 44px; min-width: 44px; cursor: pointer; }
-.cd-built { min-height: 48px; padding: .6rem; border: 2px dashed var(--line); border-radius: 10px; margin-top: .6rem; }
+.cd-chips { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: var(--sp-2) 0; } .cd-chips .chip { min-height: 44px; min-width: 44px; cursor: pointer; }
+.cd-built { min-height: 48px; padding: var(--sp-2); border: 2px dashed var(--line); border-radius: var(--r-sm); margin-top: var(--sp-2); }
 .cd-run .progress { height: 6px; }
