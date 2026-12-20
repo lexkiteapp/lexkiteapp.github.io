@@ -1,7 +1,6 @@
 /* UI ko – ux1b (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ko"] = Object.assign(D["ko"] || {}, {
 "Bộ từ":"세트",
-"Can-do tháng này":"이번 달 Can-do",
 "Chia sẻ":"공유",
 "Chưa mở khóa":"잠김",
 "Còn {n} XP":"{n} XP 남음",
@@ -11,7 +10,6 @@
 "Làm mới lúc 0 giờ · {a}/{b}":"자정에 초기화 · {a}/{b}",
 "Mẹo:":"팁:",
 "Nguồn":"출처",
-"Ngày học (30 ngày)":"학습일 (30일)",
 "Sắp xếp: dễ quên trước":"정렬: 기억 유지율",
 "Sắp xếp: mới thêm":"정렬: 최신순",
 "Thu gọn":"접기",
@@ -20,7 +18,6 @@
 "Tăng {n} so với tuần trước":"지난주보다 {n} 증가",
 "Tổng +{n} XP":"총 +{n} XP",
 "Từ đã lưu ({n} đang hiện)":"저장한 단어 ({n}개 표시)",
-"Từ đã nói":"말한 단어",
 "XP tới cấp {n}":"레벨 {n}까지 XP",
 "Xem cả {n} huy hiệu":"배지 {n}개 모두 보기",
 "Xem cả {n} từ":"단어 {n}개 모두 보기",

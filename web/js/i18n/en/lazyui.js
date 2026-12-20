@@ -802,10 +802,6 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
   'Quen (4–20 ngày)': 'Familiar (4–20 days)',
   'Đã thuộc (≥ 21 ngày)': 'Mastered (≥ 21 days)',
   'Tuần này của bạn': 'Your week',
-  'Tuần này bạn đã nói {n} từ': 'You\'ve spoken {n} words this week',
-  'Tuần này chưa có lượt nói – thử nói to 1 câu nhé': 'No speaking yet this week – try saying one sentence out loud',
-  '30 ngày qua: {d} ngày học · {w} từ mới · {s} từ đã nói': 'Last 30 days: {d} study days · {w} new words · {s} words spoken',
-  'Can-do tháng này: {x}/10 · {lv}': 'This month\'s Can-do: {x}/10 · {lv}',
   'so với cả tuần trước': 'vs. all of last week',
   // ← en/streak.js
   'Ngày đóng băng (chuỗi được bảo toàn)': 'Streak freeze day (streak preserved)',

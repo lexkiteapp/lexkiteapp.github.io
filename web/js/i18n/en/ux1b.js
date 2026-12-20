@@ -40,7 +40,4 @@
 'Đến hạn': 'Due',
 'Tăng {n} so với tuần trước': 'Up {n} from last week',
 'Giảm {n} so với tuần trước': 'Down {n} from last week',
-'Từ đã nói': 'Words spoken',
-'Can-do tháng này': 'This month\'s Can-do',
-'Ngày học (30 ngày)': 'Study days (30 days)',
 }); })(typeof self !== 'undefined' ? self : this);

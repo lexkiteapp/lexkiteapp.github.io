@@ -31,21 +31,13 @@
       bodyH: `${esc(t('Học từ mới đầu tiên – Lexkite sẽ tự tính “thời điểm vàng” để nhắc bạn ôn đúng lúc sắp quên.'))} <a class="${B_LINK}" href="#/method">${esc(t('Thời điểm vàng là gì?'))}</a><br>${esc(t('Đường cong quên lãng: sau 1 ngày bạn quên ~50% từ mới học – ôn đúng lúc giúp nhớ gần như mãi mãi.'))}` };
   };
 
-  // Đầu ra (docs/specs/cando-monthly.md PR-A): từ đã NÓI tuần này (so tuần trước) + Can-do tháng này (có lượt đo) hoặc số ngày học 30 ngày. Kill switch lk.cfg.v.wkout = '0' · máy: vb.flag.wkout = '0'
-  const wkOut = () => { try { const f = localStorage.getItem('vb.flag.wkout'); if (f === '0' || f === '1') return f === '1'; const v = (JSON.parse(localStorage.getItem('lk.cfg') || '{}') || {}).v || {}; return !(v.wkout === 0 || v.wkout === '0' || v.wkout === false); } catch (e) { return true; } };
-  const out = (cell, cur, prev, m) => {
-    const now = new Date(), mon = x => { const d0 = new Date(x && x.at); return d0.getFullYear() === now.getFullYear() && d0.getMonth() === now.getMonth(); };
-    const cd = ((state.settings && state.settings.cando) || []).filter(mon).pop();
-    return [cell('spoken', t('Từ đã nói'), cur.spoken, prev.spoken), cd ? { k: 'cando', l: t('Can-do tháng này'), a: `${cd.score}/10 · ${cd.lv}`, up: true, dl: '', dA: '' } : { k: 'days30', l: t('Ngày học (30 ngày)'), a: num(m.active), up: true, dl: '', dA: '' }];
-  };
-
   // Tuần này so với cả tuần trước – cùng phép tính với weekSummary() cũ
   const week = () => {
-    const D = state.game.days || {}, sum = (from, n) => { const o = { newWords: 0, reviews: 0, quizzes: 0, xp: 0, active: 0, spoken: 0 }; for (let i = 0; i < n; i++) { const d = new Date(from); d.setDate(d.getDate() - i); const x = D[todayKey(d)]; if (x) { o.newWords += x.newWords || 0; o.reviews += x.reviews || 0; o.quizzes += x.quizzes || 0; o.xp += x.xp || 0; o.spoken += x.spoken || 0; if (x.xp || x.reviews) o.active++; } } return o; };
+    const D = state.game.days || {}, sum = (from, n) => { const o = { newWords: 0, reviews: 0, quizzes: 0, xp: 0, active: 0 }; for (let i = 0; i < n; i++) { const d = new Date(from); d.setDate(d.getDate() - i); const x = D[todayKey(d)]; if (x) { o.newWords += x.newWords || 0; o.reviews += x.reviews || 0; o.quizzes += x.quizzes || 0; o.xp += x.xp || 0; if (x.xp || x.reviews) o.active++; } } return o; };
     const now = new Date(), dow = (now.getDay() + 6) % 7, cur = sum(now, dow + 1), lastEnd = new Date(now); lastEnd.setDate(now.getDate() - dow - 1); const prev = sum(lastEnd, 7);
     if (!prev.xp && !cur.xp) return null;
     const cell = (k, l, a, b) => { const df = a - b, show = !!(b || a); return { k, l, a: num(a), up: df >= 0, dl: show ? `${df >= 0 ? '▲' : '▼'} ${Math.abs(df)}` : '', dA: show ? t(df >= 0 ? 'Tăng {n} so với tuần trước' : 'Giảm {n} so với tuần trước', { n: Math.abs(df) }) : '' }; };
-    return { cells: [cell('newWords', t('Từ mới'), cur.newWords, prev.newWords), cell('reviews', t('Lượt ôn'), cur.reviews, prev.reviews), cell('quizzes', t('Bài luyện'), cur.quizzes, prev.quizzes), cell('active', t('Ngày học'), cur.active, prev.active)].concat(wkOut() ? out(cell, cur, prev, sum(now, 30)) : []) };
+    return { cells: [cell('newWords', t('Từ mới'), cur.newWords, prev.newWords), cell('reviews', t('Lượt ôn'), cur.reviews, prev.reviews), cell('quizzes', t('Bài luyện'), cur.quizzes, prev.quizzes), cell('active', t('Ngày học'), cur.active, prev.active)] };
   };
 
   const build = (allBadges) => {

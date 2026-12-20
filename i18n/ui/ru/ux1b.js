@@ -1,7 +1,6 @@
 /* UI ru – ux1b (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ru"] = Object.assign(D["ru"] || {}, {
 "Bộ từ":"Набор",
-"Can-do tháng này":"Can-do месяца",
 "Chia sẻ":"Поделиться",
 "Chưa mở khóa":"Не открыт",
 "Còn {n} XP":"Осталось {n} XP",
@@ -11,7 +10,6 @@
 "Làm mới lúc 0 giờ · {a}/{b}":"Сброс в полночь · {a}/{b}",
 "Mẹo:":"Совет:",
 "Nguồn":"Источник",
-"Ngày học (30 ngày)":"Дни занятий (30 дней)",
 "Sắp xếp: dễ quên trước":"Сортировка: запоминание",
 "Sắp xếp: mới thêm":"Сортировка: новые",
 "Thu gọn":"Свернуть",
@@ -20,7 +18,6 @@
 "Tăng {n} so với tuần trước":"На {n} больше, чем на прошлой неделе",
 "Tổng +{n} XP":"Всего +{n} XP",
 "Từ đã lưu ({n} đang hiện)":"Сохранённые слова (показано: {n})",
-"Từ đã nói":"Произнесено слов",
 "XP tới cấp {n}":"XP до уровня {n}",
 "Xem cả {n} huy hiệu":"Все значки ({n})",
 "Xem cả {n} từ":"Показать все слова ({n})",
