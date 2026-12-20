@@ -72,14 +72,14 @@ export function collect() {
     const sp = fs.readFileSync('web/js/speaking.js', 'utf8'), i0 = sp.indexOf('const BANK = [') + 13;
     const BANK = vm.runInNewContext(sp.slice(i0, sp.indexOf('\n  ];', i0) + 4), { t: x => x });
     vm.runInContext(fs.readFileSync('web/js/speak/more.js', 'utf8'), c);
-    for (const f of ['more2', 'more3']) { const p = [`web/cpack/speak/${f}.js`, `web/js/speak/${f}.js`].find(x => fs.existsSync(x)); if (p) vm.runInContext(fs.readFileSync(p, 'utf8'), c); }
+    for (const f of ['more2', 'more3', 'more4', 'more5']) { const p = [`web/cpack/speak/${f}.js`, `web/js/speak/${f}.js`].find(x => fs.existsSync(x)); if (p) vm.runInContext(fs.readFileSync(p, 'utf8'), c); }
     for (const x of c.SPEAK_MORE || []) if (!BANK.some(b => b.title === x.title)) BANK.push(x);
     for (const b of BANK) for (const v of Object.values(GEN)) { for (const q of [...b.p1, ...b.p3]) addOne(v, q, 'speaking-questions'); addOne(v, `${b.p2.q} You should say: ${b.p2.points.join(', ')}.`, 'speaking-questions'); }
   }
   // Đọc dài theo từng câu (UI.tts tách câu): câu trả lời mẫu Speaking + 30 bài đọc – theo accent người học (cả 2 giọng)
   {
     for (const f of ['web/js/readings.js', 'web/cpack/readings/more.js', 'web/cpack/readings/more2.js', 'web/cpack/readings/more3.js']) vm.runInContext(fs.readFileSync(f, 'utf8'), c);
-    vm.runInContext(fs.readFileSync('web/cpack/speak/samples.js', 'utf8'), c);
+    for (const f of ['samples', 'samples2', 'samples3']) vm.runInContext(fs.readFileSync('web/cpack/speak/' + f + '.js', 'utf8'), c);
     for (const r of c.READINGS || []) for (const sen of c.KVoice.split(r.text)) both(sen, 'readings');
     for (const x of Object.values(c.SPEAK_SAMPLES || {})) for (const sen of c.KVoice.split(x.a)) both(sen, 'speaking-samples');
   }
