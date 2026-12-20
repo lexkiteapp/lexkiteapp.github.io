@@ -66,9 +66,20 @@ try {
   for (let i = 0; i < 30 && !(await keys()).some(k => /-pwa-test-v2$/.test(k)); i++) await page.waitForTimeout(500);
   // cache mới xuất hiện ngay lúc install (caches.open) – SAU đó mới tới skipWaiting → activate → xóa cache cũ: chờ tới khi cache cũ biến mất (tối đa 15 s) rồi mới kết luận
   for (let i = 0; i < 30 && (await keys()).includes(C1); i++) await page.waitForTimeout(500);
+  let diag = '';
+  if ((await keys()).includes(C1)) { // cache cũ còn sau 15 s → tự mô tả: trạng thái đăng ký sw, đoạn activate/skipWaiting thật của sw.js đang phục vụ, số khoá còn trong cache cũ; rồi thử như người dùng thật (đóng/mở lại tab)
+    diag = await page.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration('/app/'), f = w => (w ? `${w.state} ${new URL(w.scriptURL).pathname}` : '–'); return r ? `installing=${f(r.installing)} waiting=${f(r.waiting)} active=${f(r.active)} controller=${f(navigator.serviceWorker.controller)}` : 'không có đăng ký /app/'; });
+    const swT = await (await fetch(`${ORIGIN}/sw.js`)).text(), around = re => { const i = swT.search(re); return i < 0 ? `(không thấy ${re})` : swT.slice(Math.max(0, i - 150), i + 350).replace(/\s+/g, ' '); };
+    console.log(`  ℹ cache cũ ${C1} còn ${(await keysOf(C1)).length} khoá · registration: ${diag}`);
+    console.log('  ℹ sw.js quanh activate: ' + around(/['"]activate['"]/)); console.log('  ℹ sw.js quanh skipWaiting: ' + around(/skipWaiting/));
+    await page.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration('/app/'); if (r && r.waiting) r.waiting.postMessage({ type: 'SKIP_WAITING' }); });
+    await page.goto('about:blank'); await page.waitForTimeout(800); await page.goto(`${ORIGIN}/app/?sandbox=1#/home`, { waitUntil: 'load' });
+    for (let i = 0; i < 20 && (await keys()).includes(C1); i++) await page.waitForTimeout(500);
+    const still = (await keys()).includes(C1); console.log(`  ℹ sau SKIP_WAITING + đóng/mở lại tab: cache cũ ${still ? 'VẪN CÒN (→ lỗi sản phẩm: rò cache khung mỗi lần cập nhật)' : 'đã xóa (→ chỉ chậm kích hoạt, không rò)'}`);
+  }
   await page.waitForTimeout(500); ks = await keys(); const C2 = ks.find(k => /-pwa-test-v2$/.test(k));
   ok(!!C2, `sw mới cài, tạo cache khung mới (${C2}; mọi cache: ${ks.join(', ')})`);
-  ok(!ks.includes(C1), `cache khung cũ bị xóa khi sw mới kích hoạt (còn: ${ks.join(', ')})`);
+  ok(!ks.includes(C1), `cache khung cũ bị xóa khi sw mới kích hoạt (còn: ${ks.join(', ')}${diag ? ' · ' + diag : ''})`);
   const K2 = C2 ? await keysOf(C2) : []; await dump('sau cập nhật sw');
   ok(hasShell(K2) && K2.some(k => /\.js$/.test(k)), `cache khung mới có /app/ + ≥1 .js (${K2.length} khoá)`);
   ok(await cacheHas('lk-meta', '/__probe') && await cacheHas('lk-audio', '/__probe.mp3'), 'lk-meta và lk-audio (dữ liệu người dùng) còn nguyên sau cập nhật');
