@@ -32,5 +32,8 @@
 "{n} đã thuộc":"{n} dikuasai",
 "Đã mở {a}/{b} huy hiệu":"{a} / {b} lencana terbuka",
 "Đến hạn":"Jatuh tempo",
+"Từ đã nói":"Kata diucapkan",
+"Can-do tháng này":"Can-do bulan ini",
+"Ngày học (30 ngày)":"Hari belajar (30 hari)"
 });
 })(typeof self !== 'undefined' ? self : this);

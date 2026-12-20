@@ -32,5 +32,8 @@
 "{n} đã thuộc":"{n} maîtrisés",
 "Đã mở {a}/{b} huy hiệu":"{a} / {b} badges débloqués",
 "Đến hạn":"À réviser",
+"Từ đã nói":"Mots prononcés",
+"Can-do tháng này":"Can-do du mois",
+"Ngày học (30 ngày)":"Jours d'étude (30 jours)"
 });
 })(typeof self !== 'undefined' ? self : this);

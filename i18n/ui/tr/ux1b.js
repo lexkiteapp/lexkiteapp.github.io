@@ -32,5 +32,8 @@
 "{n} đã thuộc":"{n} öğrenildi",
 "Đã mở {a}/{b} huy hiệu":"{a} / {b} rozet açıldı",
 "Đến hạn":"Vadesi gelen",
+"Từ đã nói":"Söylenen kelimeler",
+"Can-do tháng này":"Bu ayın Can-do sonucu",
+"Ngày học (30 ngày)":"Çalışma günleri (30 gün)"
 });
 })(typeof self !== 'undefined' ? self : this);

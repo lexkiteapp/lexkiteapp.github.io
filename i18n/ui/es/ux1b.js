@@ -32,5 +32,8 @@
 "{n} đã thuộc":"{n} dominadas",
 "Đã mở {a}/{b} huy hiệu":"Desbloqueadas {a} / {b} insignias",
 "Đến hạn":"Pendientes",
+"Từ đã nói":"Palabras dichas",
+"Can-do tháng này":"Can-do del mes",
+"Ngày học (30 ngày)":"Días de estudio (30 días)"
 });
 })(typeof self !== 'undefined' ? self : this);

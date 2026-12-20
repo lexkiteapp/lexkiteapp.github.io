@@ -32,5 +32,8 @@
 "{n} đã thuộc":"習得済み {n}",
 "Đã mở {a}/{b} huy hiệu":"{a} / {b} 個のバッジを獲得",
 "Đến hạn":"期限",
+"Từ đã nói":"話した単語",
+"Can-do tháng này":"今月の Can-do",
+"Ngày học (30 ngày)":"学習日数（30 日）"
 });
 })(typeof self !== 'undefined' ? self : this);

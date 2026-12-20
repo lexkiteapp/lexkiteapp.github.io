@@ -32,5 +32,8 @@
 "{n} đã thuộc":"{n} متقنة",
 "Đã mở {a}/{b} huy hiệu":"تم فتح {a} / {b} شارة",
 "Đến hạn":"مستحقة",
+"Từ đã nói":"كلمات منطوقة",
+"Can-do tháng này":"Can-do هذا الشهر",
+"Ngày học (30 ngày)":"أيام الدراسة (30 يومًا)"
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -32,5 +32,8 @@
 "{n} đã thuộc":"{n} beherrscht",
 "Đã mở {a}/{b} huy hiệu":"{a} / {b} Abzeichen freigeschaltet",
 "Đến hạn":"Fällig",
+"Từ đã nói":"Gesprochene Wörter",
+"Can-do tháng này":"Can-do des Monats",
+"Ngày học (30 ngày)":"Lerntage (30 Tage)"
 });
 })(typeof self !== 'undefined' ? self : this);

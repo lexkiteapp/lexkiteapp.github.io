@@ -32,5 +32,8 @@
 "{n} đã thuộc":"{n}개 암기 완료",
 "Đã mở {a}/{b} huy hiệu":"배지 {a} / {b}개 획득",
 "Đến hạn":"복습 예정",
+"Từ đã nói":"말한 단어",
+"Can-do tháng này":"이번 달 Can-do",
+"Ngày học (30 ngày)":"학습일 (30일)"
 });
 })(typeof self !== 'undefined' ? self : this);

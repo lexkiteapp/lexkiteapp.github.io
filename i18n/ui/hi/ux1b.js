@@ -32,5 +32,8 @@
 "{n} đã thuộc":"{n} याद हो गए",
 "Đã mở {a}/{b} huy hiệu":"{a} / {b} बैज अनलॉक",
 "Đến hạn":"देय",
+"Từ đã nói":"बोले गए शब्द",
+"Can-do tháng này":"इस महीने का Can-do",
+"Ngày học (30 ngày)":"पढ़ाई के दिन (30 दिन)"
 });
 })(typeof self !== 'undefined' ? self : this);

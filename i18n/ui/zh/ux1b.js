@@ -32,5 +32,8 @@
 "{n} đã thuộc":"已掌握 {n}",
 "Đã mở {a}/{b} huy hiệu":"已解锁 {a} / {b} 枚徽章",
 "Đến hạn":"待复习",
+"Từ đã nói":"已说出的词",
+"Can-do tháng này":"本月 Can-do",
+"Ngày học (30 ngày)":"学习天数（30 天）"
 });
 })(typeof self !== 'undefined' ? self : this);
