@@ -1,0 +1,954 @@
+{
+ "items": [
+  {
+   "k": "boulevard#n",
+   "level": "A2",
+   "vi": "đại lộ",
+   "def": "a wide street in a city, often with trees",
+   "ex": [
+    "We walked along the boulevard toward the old market.",
+    "The boulevard is busy with buses every morning."
+   ],
+   "col": [
+    "wide boulevard",
+    "tree-lined boulevard",
+    "along the boulevard"
+   ],
+   "syn": [
+    "avenue",
+    "main street"
+   ]
+  },
+  {
+   "k": "arena#n",
+   "level": "A2",
+   "vi": "đấu trường, nhà thi đấu",
+   "def": "a large building or area for sports and shows",
+   "ex": [
+    "Thousands of fans filled the arena for the concert.",
+    "The new arena can hold many people for games."
+   ],
+   "col": [
+    "sports arena",
+    "indoor arena",
+    "fill the arena"
+   ],
+   "syn": [
+    "stadium",
+    "venue"
+   ]
+  },
+  {
+   "k": "pavement#n",
+   "level": "A2",
+   "vi": "vỉa hè, mặt đường",
+   "def": "the hard surface beside a road for walking",
+   "ex": [
+    "Please stay on the pavement when cars pass by.",
+    "The pavement outside our school is very wide."
+   ],
+   "col": [
+    "on the pavement",
+    "pavement cafe",
+    "wet pavement"
+   ],
+   "syn": [
+    "sidewalk",
+    "footpath"
+   ]
+  },
+  {
+   "k": "alley#n",
+   "level": "A2",
+   "vi": "ngõ nhỏ, hẻm",
+   "def": "a narrow street between buildings in a town",
+   "ex": [
+    "A cat ran down the alley behind the shops.",
+    "This alley leads to a small quiet courtyard."
+   ],
+   "col": [
+    "narrow alley",
+    "dark alley",
+    "down the alley"
+   ],
+   "syn": [
+    "lane",
+    "passage"
+   ]
+  },
+  {
+   "k": "rooftop#n",
+   "level": "A2",
+   "vi": "mái nhà, sân thượng",
+   "def": "the top surface of a building",
+   "ex": [
+    "We watched the sunset from the rooftop together.",
+    "Workers repaired the rooftop after the heavy rain."
+   ],
+   "col": [
+    "rooftop garden",
+    "rooftop terrace",
+    "on the rooftop"
+   ],
+   "syn": [
+    "roof",
+    "terrace"
+   ]
+  },
+  {
+   "k": "newsroom#n",
+   "level": "B1",
+   "vi": "phòng tin tức, tòa soạn",
+   "def": "the office where journalists prepare news stories",
+   "ex": [
+    "The newsroom was busy before the evening broadcast.",
+    "She works in a newsroom for a local newspaper."
+   ],
+   "col": [
+    "busy newsroom",
+    "newsroom editor",
+    "local newsroom"
+   ],
+   "syn": [
+    "editorial office",
+    "press room"
+   ]
+  },
+  {
+   "k": "newsflash#n",
+   "level": "B1",
+   "vi": "tin nóng, tin chớp nhoáng",
+   "def": "a short important news report broadcast immediately",
+   "ex": [
+    "A newsflash interrupted the program with news of the storm.",
+    "The newsflash warned drivers about flooding downtown tonight."
+   ],
+   "col": [
+    "newsflash report",
+    "breaking newsflash",
+    "newsflash update"
+   ],
+   "syn": [
+    "bulletin",
+    "flash"
+   ]
+  },
+  {
+   "k": "townhouse#n",
+   "level": "B1",
+   "vi": "nhà phố liền kề",
+   "def": "a house in a row, usually in a town",
+   "ex": [
+    "They bought a townhouse near the central station.",
+    "Each townhouse has a small garden at the back."
+   ],
+   "col": [
+    "brick townhouse",
+    "modern townhouse",
+    "townhouse garden"
+   ],
+   "syn": [
+    "terraced house",
+    "row house"
+   ]
+  },
+  {
+   "k": "waterfront#n",
+   "level": "B1",
+   "vi": "khu ven sông, ven biển",
+   "def": "the part of a town beside a river or sea",
+   "ex": [
+    "Tourists enjoy cafes along the waterfront at sunset.",
+    "The waterfront was rebuilt with parks and paths."
+   ],
+   "col": [
+    "waterfront park",
+    "along the waterfront",
+    "waterfront cafe"
+   ],
+   "syn": [
+    "seafront",
+    "harborfront"
+   ]
+  },
+  {
+   "k": "boardwalk#n",
+   "level": "B1",
+   "vi": "lối đi ván ven biển",
+   "def": "a wooden path beside the sea for walking",
+   "ex": [
+    "We strolled along the boardwalk after dinner together.",
+    "Shops line both sides of the busy boardwalk."
+   ],
+   "col": [
+    "along the boardwalk",
+    "wooden boardwalk",
+    "boardwalk shops"
+   ],
+   "syn": [
+    "promenade",
+    "walkway"
+   ]
+  },
+  {
+   "k": "promenade#n",
+   "level": "B1",
+   "vi": "đường dạo bộ ven biển",
+   "def": "a wide path for walking, especially beside the sea",
+   "ex": [
+    "Families walk on the promenade in the cool evening.",
+    "The promenade offers lovely views of the harbor."
+   ],
+   "col": [
+    "seaside promenade",
+    "along the promenade",
+    "wide promenade"
+   ],
+   "syn": [
+    "boardwalk",
+    "walkway"
+   ]
+  },
+  {
+   "k": "freeway#n",
+   "level": "B1",
+   "vi": "đường cao tốc",
+   "def": "a wide fast road for cars with few stops",
+   "ex": [
+    "Traffic on the freeway slowed during the evening rush.",
+    "Take the freeway to reach the airport faster."
+   ],
+   "col": [
+    "busy freeway",
+    "freeway exit",
+    "on the freeway"
+   ],
+   "syn": [
+    "motorway",
+    "expressway"
+   ]
+  },
+  {
+   "k": "doorway#n",
+   "level": "B1",
+   "vi": "ô cửa, lối vào cửa",
+   "def": "the opening where a door is or was",
+   "ex": [
+    "She stood in the doorway and waved goodbye.",
+    "A tall plant blocked part of the doorway."
+   ],
+   "col": [
+    "in the doorway",
+    "narrow doorway",
+    "doorway entrance"
+   ],
+   "syn": [
+    "entrance",
+    "doorframe"
+   ]
+  },
+  {
+   "k": "gateway#n",
+   "level": "B1",
+   "vi": "cổng vào, cửa ngõ",
+   "def": "an entrance that can be closed with a gate",
+   "ex": [
+    "Visitors entered the garden through a stone gateway.",
+    "The city is a gateway to the northern region."
+   ],
+   "col": [
+    "stone gateway",
+    "gateway to",
+    "main gateway"
+   ],
+   "syn": [
+    "entrance",
+    "portal"
+   ]
+  },
+  {
+   "k": "stairway#n",
+   "level": "B1",
+   "vi": "cầu thang, lối cầu thang",
+   "def": "a set of steps inside or outside a building",
+   "ex": [
+    "The stairway leads to the library on the second floor.",
+    "Please hold the rail on the steep stairway."
+   ],
+   "col": [
+    "steep stairway",
+    "up the stairway",
+    "stairway entrance"
+   ],
+   "syn": [
+    "staircase",
+    "stairs"
+   ]
+  },
+  {
+   "k": "campground#n",
+   "level": "B1",
+   "vi": "khu cắm trại",
+   "def": "an outdoor area where people can sleep in tents",
+   "ex": [
+    "The campground near the lake has showers and picnic tables.",
+    "We booked a quiet campground for the holiday weekend."
+   ],
+   "col": [
+    "at the campground",
+    "a lakeside campground",
+    "campground site"
+   ],
+   "syn": [
+    "campsite",
+    "camp"
+   ]
+  },
+  {
+   "k": "bungalow#n",
+   "level": "B1",
+   "vi": "nhà một tầng",
+   "def": "a house with only one main floor",
+   "ex": [
+    "My grandparents live in a bungalow near the park.",
+    "The bungalow has a wide porch and garden."
+   ],
+   "col": [
+    "single-storey bungalow",
+    "modern bungalow",
+    "bungalow porch"
+   ],
+   "syn": [
+    "one-storey house",
+    "cottage"
+   ]
+  },
+  {
+   "k": "streetlight#n",
+   "level": "B1",
+   "vi": "đèn đường",
+   "def": "a lamp beside a street that lights the road",
+   "ex": [
+    "A broken streetlight left the corner completely dark tonight.",
+    "Workers replaced every streetlight along the main avenue."
+   ],
+   "col": [
+    "broken streetlight",
+    "streetlight pole",
+    "under a streetlight"
+   ],
+   "syn": [
+    "street lamp",
+    "lamp post"
+   ]
+  },
+  {
+   "k": "bazaar#n",
+   "level": "B1",
+   "vi": "chợ phiên, khu chợ",
+   "def": "a market with many small shops and stalls",
+   "ex": [
+    "The bazaar sells spices, carpets, and handmade gifts.",
+    "We bargained for fruit at the morning bazaar."
+   ],
+   "col": [
+    "busy bazaar",
+    "street bazaar",
+    "bazaar stalls"
+   ],
+   "syn": [
+    "market",
+    "marketplace"
+   ]
+  },
+  {
+   "k": "mindset#n",
+   "level": "B2",
+   "vi": "tư duy, cách nghĩ",
+   "def": "a fixed way of thinking about things",
+   "ex": [
+    "A positive mindset helps students face difficult exams.",
+    "Changing your mindset can improve how you learn."
+   ],
+   "col": [
+    "positive mindset",
+    "growth mindset",
+    "change your mindset"
+   ],
+   "syn": [
+    "outlook",
+    "attitude"
+   ]
+  },
+  {
+   "k": "worldview#n",
+   "level": "B2",
+   "vi": "thế giới quan",
+   "def": "the way a person understands the world and life",
+   "ex": [
+    "Travel can broaden your worldview in surprising ways.",
+    "Her worldview was shaped by books and experience."
+   ],
+   "col": [
+    "broaden your worldview",
+    "different worldview",
+    "shape a worldview"
+   ],
+   "syn": [
+    "outlook",
+    "perspective"
+   ]
+  },
+  {
+   "k": "columnist#n",
+   "level": "B2",
+   "vi": "người viết chuyên mục",
+   "def": "a journalist who writes regular articles giving opinions",
+   "ex": [
+    "The columnist criticized the new transport plan sharply.",
+    "Readers trust this columnist for honest city news."
+   ],
+   "col": [
+    "newspaper columnist",
+    "political columnist",
+    "popular columnist"
+   ],
+   "syn": [
+    "commentator",
+    "writer"
+   ]
+  },
+  {
+   "k": "correspondent#n",
+   "level": "B2",
+   "vi": "phóng viên thường trú",
+   "def": "a journalist who reports from a particular place",
+   "ex": [
+    "Our correspondent in the capital sent the latest report.",
+    "The foreign correspondent interviewed local residents yesterday."
+   ],
+   "col": [
+    "foreign correspondent",
+    "news correspondent",
+    "special correspondent"
+   ],
+   "syn": [
+    "reporter",
+    "journalist"
+   ]
+  },
+  {
+   "k": "whistleblower#n",
+   "level": "B2",
+   "vi": "người tố giác nội bộ",
+   "def": "a person who reports wrongdoing inside an organization",
+   "ex": [
+    "The whistleblower revealed unsafe practices at the factory.",
+    "Laws should protect a whistleblower from unfair punishment."
+   ],
+   "col": [
+    "protect the whistleblower",
+    "whistleblower report",
+    "brave whistleblower"
+   ],
+   "syn": [
+    "informant",
+    "insider"
+   ]
+  },
+  {
+   "k": "bystander#n",
+   "level": "B2",
+   "vi": "người đứng xem, người qua đường",
+   "def": "a person who sees an event but is not involved",
+   "ex": [
+    "A bystander called an ambulance after the accident.",
+    "Police asked each bystander what they had seen."
+   ],
+   "col": [
+    "innocent bystander",
+    "bystander effect",
+    "helpful bystander"
+   ],
+   "syn": [
+    "onlooker",
+    "witness"
+   ]
+  },
+  {
+   "k": "fatality#n",
+   "level": "B2",
+   "vi": "trường hợp tử vong",
+   "def": "a death caused by an accident or disaster",
+   "ex": [
+    "Officials confirmed one fatality after the train crash.",
+    "The report listed every fatality from the storm."
+   ],
+   "col": [
+    "single fatality",
+    "fatality rate",
+    "traffic fatality"
+   ],
+   "syn": [
+    "death",
+    "casualty"
+   ]
+  },
+  {
+   "k": "memorial#n",
+   "level": "B2",
+   "vi": "đài tưởng niệm",
+   "def": "something built to remind people of an event or person",
+   "ex": [
+    "Visitors left flowers at the war memorial quietly.",
+    "The city built a memorial for the flood victims."
+   ],
+   "col": [
+    "war memorial",
+    "memorial service",
+    "visit the memorial"
+   ],
+   "syn": [
+    "monument",
+    "tribute"
+   ]
+  },
+  {
+   "k": "shutdown#n",
+   "level": "B2",
+   "vi": "sự đóng cửa, ngừng hoạt động",
+   "def": "the closing of a business, service, or system",
+   "ex": [
+    "The shutdown left many passengers waiting at stations.",
+    "A power shutdown closed offices across the district."
+   ],
+   "col": [
+    "government shutdown",
+    "temporary shutdown",
+    "complete shutdown"
+   ],
+   "syn": [
+    "closure",
+    "stoppage"
+   ]
+  },
+  {
+   "k": "precinct#n",
+   "level": "B2",
+   "vi": "khu vực cảnh sát, phân khu",
+   "def": "an area of a city with its own police station",
+   "ex": [
+    "Officers from the local precinct patrolled the market.",
+    "She reported the theft at the nearest precinct."
+   ],
+   "col": [
+    "police precinct",
+    "local precinct",
+    "precinct captain"
+   ],
+   "syn": [
+    "district",
+    "division"
+   ]
+  },
+  {
+   "k": "consulate#n",
+   "level": "B2",
+   "vi": "lãnh sự quán",
+   "def": "the office of a country official in a foreign city",
+   "ex": [
+    "He renewed his passport at the consulate downtown.",
+    "The consulate helps citizens who lose their documents."
+   ],
+   "col": [
+    "foreign consulate",
+    "consulate office",
+    "visit the consulate"
+   ],
+   "syn": [
+    "embassy",
+    "mission"
+   ]
+  },
+  {
+   "k": "bureau#n",
+   "level": "B2",
+   "vi": "cục, văn phòng cơ quan",
+   "def": "an office or department that provides a service",
+   "ex": [
+    "The travel bureau gave us maps of the city.",
+    "She works for a bureau that studies weather patterns."
+   ],
+   "col": [
+    "travel bureau",
+    "news bureau",
+    "bureau chief"
+   ],
+   "syn": [
+    "office",
+    "agency"
+   ]
+  },
+  {
+   "k": "outskirts#n",
+   "level": "B2",
+   "vi": "vùng ngoại ô, ven đô",
+   "def": "the outer areas of a town or city",
+   "ex": [
+    "They live on the outskirts of the capital city.",
+    "New factories were built on the city outskirts."
+   ],
+   "col": [
+    "city outskirts",
+    "on the outskirts",
+    "outskirts of town"
+   ],
+   "syn": [
+    "suburbs",
+    "edge"
+   ]
+  },
+  {
+   "k": "overpass#n",
+   "level": "B2",
+   "vi": "cầu vượt",
+   "def": "a bridge that carries a road over another road",
+   "ex": [
+    "Cars crossed the river using a concrete overpass.",
+    "The overpass helps pedestrians cross the busy highway."
+   ],
+   "col": [
+    "concrete overpass",
+    "pedestrian overpass",
+    "under the overpass"
+   ],
+   "syn": [
+    "flyover",
+    "bridge"
+   ]
+  },
+  {
+   "k": "underpass#n",
+   "level": "B2",
+   "vi": "hầm chui, đường hầm qua đường",
+   "def": "a passage under a road or railway for people or cars",
+   "ex": [
+    "Use the underpass to cross the busy avenue safely.",
+    "The underpass flooded after hours of heavy rain."
+   ],
+   "col": [
+    "pedestrian underpass",
+    "through the underpass",
+    "dark underpass"
+   ],
+   "syn": [
+    "subway",
+    "tunnel"
+   ]
+  },
+  {
+   "k": "presumption#n",
+   "level": "C1",
+   "vi": "sự giả định, suy đoán",
+   "def": "a belief that something is true until proved otherwise",
+   "ex": [
+    "The presumption of innocence protects every accused person.",
+    "His presumption about her motives proved completely wrong."
+   ],
+   "col": [
+    "presumption of innocence",
+    "false presumption",
+    "legal presumption"
+   ],
+   "syn": [
+    "assumption",
+    "supposition"
+   ]
+  },
+  {
+   "k": "antithesis#n",
+   "level": "C1",
+   "vi": "đối đề, mặt đối lập",
+   "def": "the exact opposite of something",
+   "ex": [
+    "Chaos is the antithesis of order in this theory.",
+    "Her calm manner was the antithesis of his anger."
+   ],
+   "col": [
+    "exact antithesis",
+    "antithesis of",
+    "complete antithesis"
+   ],
+   "syn": [
+    "opposite",
+    "reverse"
+   ]
+  },
+  {
+   "k": "symposium#n",
+   "level": "C1",
+   "vi": "hội thảo chuyên đề",
+   "def": "a meeting where experts discuss a particular subject",
+   "ex": [
+    "Scholars presented papers at the annual symposium yesterday.",
+    "The symposium focused on cities and public health."
+   ],
+   "col": [
+    "annual symposium",
+    "international symposium",
+    "symposium on"
+   ],
+   "syn": [
+    "conference",
+    "seminar"
+   ]
+  },
+  {
+   "k": "colloquium#n",
+   "level": "C1",
+   "vi": "hội thảo học thuật",
+   "def": "an academic meeting for discussion and presentations",
+   "ex": [
+    "Graduate students attended a colloquium on language research.",
+    "The colloquium brought together historians from several universities."
+   ],
+   "col": [
+    "academic colloquium",
+    "research colloquium",
+    "attend a colloquium"
+   ],
+   "syn": [
+    "seminar",
+    "symposium"
+   ]
+  },
+  {
+   "k": "discourse#n",
+   "level": "C1",
+   "vi": "diễn ngôn, bài luận đàm",
+   "def": "serious discussion or writing about a subject",
+   "ex": [
+    "Public discourse shapes how cities plan their future.",
+    "The professor analyzed political discourse in newspapers."
+   ],
+   "col": [
+    "public discourse",
+    "academic discourse",
+    "discourse analysis"
+   ],
+   "syn": [
+    "discussion",
+    "dialogue"
+   ]
+  },
+  {
+   "k": "exposition#n",
+   "level": "C1",
+   "vi": "sự trình bày, triển lãm",
+   "def": "a clear explanation or a large public exhibition",
+   "ex": [
+    "The exposition displayed new designs for public transport.",
+    "Her exposition of the theory was clear and detailed."
+   ],
+   "col": [
+    "clear exposition",
+    "international exposition",
+    "exposition hall"
+   ],
+   "syn": [
+    "explanation",
+    "exhibition"
+   ]
+  },
+  {
+   "k": "categorization#n",
+   "level": "C1",
+   "vi": "sự phân loại",
+   "def": "the process of putting things into groups by type",
+   "ex": [
+    "Categorization helps librarians organize thousands of books efficiently.",
+    "The categorization of species remains a scientific challenge."
+   ],
+   "col": [
+    "system of categorization",
+    "categorization scheme",
+    "clear categorization"
+   ],
+   "syn": [
+    "classification",
+    "grouping"
+   ]
+  },
+  {
+   "k": "abstraction#n",
+   "level": "C1",
+   "vi": "sự trừu tượng hóa, khái niệm trừu tượng",
+   "def": "an idea that is general rather than concrete",
+   "ex": [
+    "Justice is an abstraction that societies interpret differently.",
+    "The painting moved from realism toward pure abstraction."
+   ],
+   "col": [
+    "pure abstraction",
+    "level of abstraction",
+    "theoretical abstraction"
+   ],
+   "syn": [
+    "concept",
+    "generalization"
+   ]
+  },
+  {
+   "k": "entailment#n",
+   "level": "C1",
+   "vi": "hệ quả logic tất yếu",
+   "def": "a logical result that necessarily follows from something",
+   "ex": [
+    "The entailment of his argument was never clearly stated.",
+    "Linguists study entailment between related sentences carefully."
+   ],
+   "col": [
+    "logical entailment",
+    "entailment relation",
+    "semantic entailment"
+   ],
+   "syn": [
+    "implication",
+    "consequence"
+   ]
+  },
+  {
+   "k": "demeanor#n",
+   "level": "C1",
+   "vi": "phong thái, cách cư xử",
+   "def": "the way a person behaves and appears to others",
+   "ex": [
+    "Her calm demeanor reassured passengers during the delay.",
+    "His friendly demeanor made visitors feel welcome immediately."
+   ],
+   "col": [
+    "calm demeanor",
+    "friendly demeanor",
+    "professional demeanor"
+   ],
+   "syn": [
+    "manner",
+    "bearing"
+   ]
+  },
+  {
+   "k": "etiquette#n",
+   "level": "C1",
+   "vi": "phép lịch sự, nghi thức xã giao",
+   "def": "rules for polite behavior in society",
+   "ex": [
+    "Business etiquette differs greatly between cultures and countries.",
+    "Good etiquette means listening without interrupting other speakers."
+   ],
+   "col": [
+    "business etiquette",
+    "social etiquette",
+    "rules of etiquette"
+   ],
+   "syn": [
+    "manners",
+    "protocol"
+   ]
+  },
+  {
+   "k": "redo#v",
+   "level": "A2",
+   "vi": "làm lại",
+   "def": "to do something again because it was wrong",
+   "ex": [
+    "Please redo this exercise and check your answers.",
+    "We had to redo the poster after a spelling mistake."
+   ],
+   "col": [
+    "redo the work",
+    "redo an exercise",
+    "have to redo"
+   ],
+   "syn": [
+    "repeat",
+    "do again"
+   ]
+  },
+  {
+   "k": "unzip#v",
+   "level": "A2",
+   "vi": "kéo khóa mở ra",
+   "def": "to open something by pulling its fastener apart",
+   "ex": [
+    "Please unzip your jacket because the room is warm.",
+    "She had to unzip the bag to find her keys."
+   ],
+   "col": [
+    "unzip a jacket",
+    "unzip the bag",
+    "unzip slowly"
+   ],
+   "syn": [
+    "open",
+    "undo"
+   ]
+  },
+  {
+   "k": "replay#v",
+   "level": "B1",
+   "vi": "phát lại, chơi lại",
+   "def": "to play a recording or game again",
+   "ex": [
+    "The channel will replay the match later tonight.",
+    "Can you replay that scene so we understand it?"
+   ],
+   "col": [
+    "replay the match",
+    "replay a recording",
+    "instant replay"
+   ],
+   "syn": [
+    "repeat",
+    "play again"
+   ]
+  },
+  {
+   "k": "rerun#v",
+   "level": "B1",
+   "vi": "chạy lại, phát lại",
+   "def": "to show or do something again",
+   "ex": [
+    "They decided to rerun the survey with more residents.",
+    "The station will rerun the documentary on Sunday evening."
+   ],
+   "col": [
+    "rerun the test",
+    "rerun a program",
+    "rerun the election"
+   ],
+   "syn": [
+    "repeat",
+    "run again"
+   ]
+  },
+  {
+   "k": "rejoin#v",
+   "level": "B1",
+   "vi": "quay lại tham gia",
+   "def": "to join a group or place again",
+   "ex": [
+    "After lunch, we will rejoin the tour group outside.",
+    "She hopes to rejoin her team next month."
+   ],
+   "col": [
+    "rejoin the group",
+    "rejoin the team",
+    "rejoin society"
+   ],
+   "syn": [
+    "return to",
+    "join again"
+   ]
+  }
+ ]
+}
