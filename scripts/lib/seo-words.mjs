@@ -176,7 +176,7 @@ function coreOf(l, e) {
     const meanHtml = senses.length === 1 ? `<p class="mean"${l === 'en' ? ' lang="en"' : ''}>${esc(m)}${g && g[1] === 0 ? ` <span class="mt">(${esc(t.mt)})</span>` : ''}</p>${l !== 'en' ? `<p><b>${esc(t.def)}:</b> ${en(e.def)}</p>` : ''}`
       : `<ol class="senses">${senses.map(s => `<li><span class="chip">${esc(s.pos)}</span>${s.ipa ? ` <span class="ipa" dir="ltr">${esc(s.ipa)}</span>` : ''} <span class="mean">${sm(s)}</span>${l !== 'en' && s.m ? `<br><b>${esc(t.def)}:</b> ${en(s.def)}` : ''}${s.ex ? `<br><i lang="en" dir="ltr">${hiW(s.ex, k)}</i>` : ''}</li>`).join('')}</ol>`;
     const exRe = new RegExp(`\\b${k.replace(/[^a-z' -]/g, '')}`, 'i'), moreEx = [k, k + 's', k + 'es', k + 'ed', k + 'd', k + 'ing'].flatMap(f => MORE_EX.get(f) || []).filter(s => exRe.test(s));
-    const exs = [...new Set([e.ex, e.ex2, ...dx.examples, ...moreEx].filter(s => okL('en', s)))].slice(0, 5);
+    const exs = [...new Set([e.ex, e.ex2, ...dx.examples, ...moreEx].filter(s => okL('en', s)))].slice(0, 6);
     const ph = phrasesOf.get(e), phSet = new Set(ph.map(x => x.word.toLowerCase()));
     const col = dx.col.filter(c => okL('en', c) && !phSet.has(c.toLowerCase())), pats = dx.patterns.filter(x => okL('en', x.h));
     const syn = dx.syn.filter(x => x.toLowerCase() !== k), ant = dx.ant.filter(x => x.toLowerCase() !== k), fam0 = dx.fam.filter(x => x.toLowerCase() !== k);
@@ -192,7 +192,7 @@ function coreOf(l, e) {
     if (e.ipa) faq.push([fill(t.fqP, { w }), `${t.uk} ${e.ipa}${ipaUS ? ` · ${t.us} ${ipaUS}` : ''}`]);
     if (syn.length) faq.push([fill(t.fqS, { w }), syn.join(', ')]);
     const c0 = conf.find(c => okL(l, c.tip)); if (c0) faq.push([fill(t.fqD, { a: c0.items[0].h.split(/\s*\(/)[0], b: c0.items[1].h.split(/\s*\(/)[0] }), c0.tip]);
-    const fam = [...famN, ...fam0.filter(x => !famN.some(([y]) => y.toLowerCase() === x.toLowerCase())).map(x => [x, ''])].slice(0, 10);
+    const fam = [...famN, ...fam0.filter(x => !famN.some(([y]) => y.toLowerCase() === x.toLowerCase())).map(x => [x, ''])].slice(0, 14);
     const ts = toolStrings(l), lvU = String(e.level || '').toUpperCase();
     const tools = ts ? [ts.levels && ts.levels[lvU] && [toolPath(l, 'test', lvU), fill(ts.level.h1, { lv: lvU, name: ts.levels[lvU].name })], [toolPath(l, 'test'), ts.nav.levelTest], [toolPath(l, 'toeic'), ts.nav.toeic]].filter(Boolean) : [];
     const body = `<article class="page wd">
