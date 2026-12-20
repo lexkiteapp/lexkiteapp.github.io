@@ -1,0 +1,31 @@
+# Chỉ tay: chỉ workflow_dispatch (không lịch, không PR/push); script tự thoát 75 khi web/free-tier-state.json đang "shed" → chỉ chạy khi hết shed.
+# exTr (câu ví dụ dịch 15 ngôn ngữ) bằng ai-pool: dịch (cf2) → 2 giám khảo khác họ ≥ 4 → dịch ngược → validate. ROADMAP-17-12 #16; docs/TARGET-PARITY.md §6c.
+# Kết quả: artifact target-extr-<tl> (extr-out.json); nạp: node scripts/target/extr.mjs --apply extr-out.json rồi commit (không bot commit vào nhánh PR).
+name: target-extr
+run-name: "target-extr ${{ github.event.inputs.tl }} n=${{ github.event.inputs.n }}"
+on:
+  workflow_dispatch:
+    inputs:
+      tl: { description: 'Ngôn ngữ đích (es fr pt ja ko de zh fi)', default: 'ja' }
+      n: { description: 'Số câu mỗi lượt', default: '60' }
+permissions: { contents: read, id-token: write }
+concurrency: { group: 'target-extr-${{ github.event.inputs.tl }}', cancel-in-progress: false }
+jobs:
+  extr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Dịch + 2 giám khảo + dịch ngược + cổng (thoát 75 nếu free-tier đang shed)
+        env:
+          TL: ${{ github.event.inputs.tl }}
+          N: ${{ github.event.inputs.n }}
+          CF_POOL: ${{ secrets.CF_POOL }}
+          GRABCAST_AI_KEY: ${{ secrets.GRABCAST_AI_KEY }}
+          AI_POOL_CF2_NEURONS: '60000'
+          CF_ACCOUNT_1: ${{ secrets.CF_ACCOUNT_ID }}
+        run: node scripts/target/extr.mjs --tl "$TL" --n "$N" --out "extr-out-$TL.json"
+      - uses: actions/upload-artifact@v4
+        with: { name: 'target-extr-${{ github.event.inputs.tl }}', path: 'extr-out-*.json', retention-days: 30 }
