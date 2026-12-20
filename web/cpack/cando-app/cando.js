@@ -14,7 +14,8 @@
   const tr = o => (o && (o[ul()] || o.en)) || '';
   const fmtDate = ts => new Date(ts).toLocaleDateString(ul(), { day: 'numeric', month: 'long', year: 'numeric' });
   const KIND = { read: 'reading', mediate: 'reading', reply: 'reading', listen: 'listening', order: 'grammar' };
-  const load = lv => (g.CANDO_FORMS && g.CANDO_FORMS[lv] ? Promise.resolve(g.CANDO_FORMS[lv]) : App.loadScript(`cpack/cando/${lv}.js`).then(() => g.CANDO_FORMS && g.CANDO_FORMS[lv]));
+  const FILES = { A1: "cpack/cando/A1.js", A2: "cpack/cando/A2.js", B1: "cpack/cando/B1.js", B2: "cpack/cando/B2.js", C1: "cpack/cando/C1.js" }; // đường dẫn viết rõ: gói không mồ côi (scripts/test/cpack.mjs), build-cpack băm đúng tệp
+  const load = lv => (g.CANDO_FORMS && g.CANDO_FORMS[lv] ? Promise.resolve(g.CANDO_FORMS[lv]) : App.loadScript(FILES[lv]).then(() => g.CANDO_FORMS && g.CANDO_FORMS[lv]));
   const hist = () => C.hist(state.settings);
   async function save(entry) {
     state.settings.cando = C.merge(hist(), [entry]);
