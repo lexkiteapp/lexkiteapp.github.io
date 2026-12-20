@@ -1,0 +1,27 @@
+/* UI zh – cando (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["zh"] = Object.assign(D["zh"] || {}, {
+"10 câu ngắn mỗi tháng · nhận chứng nhận khi đạt 8/10":"每月 10 道短题 · 达到 8/10 即获证书",
+"Bài Can-do hằng tháng đang được chuẩn bị. Trong lúc chờ, hãy đo nói + viết.":"每月 Can-do 测评正在准备中。在此期间，先测一测口语和写作吧。",
+"Bài tiếp theo: còn {n} ngày":"下次测评：{n} 天后",
+"Bạn đã làm được:":"你现在能够：",
+"Can-do hằng tháng":"每月 Can-do",
+"Chia sẻ chứng nhận":"分享证书",
+"Chưa mở được, thử lại sau nhé":"暂时无法打开，请稍后再试",
+"Chưa tải được đề, kiểm tra mạng rồi thử lại.":"测评加载失败，请检查网络后重试。",
+"Các tháng trước":"往月记录",
+"Kết quả Can-do tháng này":"本月 Can-do 结果",
+"Làm bài Can-do tháng này":"参加本月 Can-do 测评",
+"Làm lại ngay":"现在重测",
+"Lần gần nhất: {date}":"上次测评：{date}",
+"Mỗi tháng 10 câu ngắn: xem bạn đã làm được những gì bằng tiếng Anh.":"每月 10 道短题：看看你用英语真正能做到什么。",
+"Tự đánh giá theo khung Can-do của Lexkite, không phải chứng chỉ.":"依据 Lexkite Can-do 框架的自我评估，并非正式资格证书。",
+"Xem kết quả tháng này":"查看本月结果",
+"Xóa từ cuối":"删除最后一个词",
+"{n} câu sai đã vào sổ lỗi để ôn lại.":"{n} 道错题已加入错题本，方便复习。",
+"Ôn câu sai":"复习错题",
+"Đo nói + viết":"测口语 + 写作",
+"Đáp án: {a}":"答案：{a}",
+"Đề tháng này · cấp {lv} · 10 câu ≈ 6 phút":"本月测评 · 等级 {lv} · 10 题 ≈ 6 分钟",
+"điều bạn làm được":"项你能做到的事",
+});
+})(typeof self !== 'undefined' ? self : this);
