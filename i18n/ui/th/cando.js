@@ -1,0 +1,27 @@
+/* UI th – cando (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["th"] = Object.assign(D["th"] || {}, {
+"10 câu ngắn mỗi tháng · nhận chứng nhận khi đạt 8/10":"10 ข้อสั้น ๆ ทุกเดือน · ได้ใบรับรองเมื่อได้ 8/10",
+"Bài Can-do hằng tháng đang được chuẩn bị. Trong lúc chờ, hãy đo nói + viết.":"กำลังเตรียมแบบทดสอบ Can-do ประจำเดือน ระหว่างนี้ลองวัดการพูดและการเขียนก่อนนะ",
+"Bài tiếp theo: còn {n} ngày":"แบบทดสอบครั้งถัดไป: อีก {n} วัน",
+"Bạn đã làm được:":"ตอนนี้คุณทำได้:",
+"Can-do hằng tháng":"Can-do ประจำเดือน",
+"Chia sẻ chứng nhận":"แชร์ใบรับรอง",
+"Chưa mở được, thử lại sau nhé":"ยังเปิดไม่ได้ ลองใหม่ภายหลังนะ",
+"Chưa tải được đề, kiểm tra mạng rồi thử lại.":"โหลดแบบทดสอบไม่สำเร็จ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
+"Các tháng trước":"เดือนก่อน ๆ",
+"Kết quả Can-do tháng này":"ผล Can-do เดือนนี้",
+"Làm bài Can-do tháng này":"ทำแบบทดสอบ Can-do เดือนนี้",
+"Làm lại ngay":"ทำอีกครั้งตอนนี้",
+"Lần gần nhất: {date}":"ครั้งล่าสุด: {date}",
+"Mỗi tháng 10 câu ngắn: xem bạn đã làm được những gì bằng tiếng Anh.":"ทุกเดือน 10 ข้อสั้น ๆ: ดูว่าคุณใช้ภาษาอังกฤษทำอะไรได้จริงบ้าง",
+"Tự đánh giá theo khung Can-do của Lexkite, không phải chứng chỉ.":"ประเมินตนเองตามกรอบ Can-do ของ Lexkite ไม่ใช่ใบรับรองวุฒิ",
+"Xem kết quả tháng này":"ดูผลของเดือนนี้",
+"Xóa từ cuối":"ลบคำสุดท้าย",
+"{n} câu sai đã vào sổ lỗi để ôn lại.":"คำตอบผิด {n} ข้อถูกเพิ่มลงสมุดจดข้อผิดพลาดเพื่อทบทวนแล้ว",
+"Ôn câu sai":"ทบทวนข้อที่ผิด",
+"Đo nói + viết":"วัดการพูด + การเขียน",
+"Đáp án: {a}":"คำตอบ: {a}",
+"Đề tháng này · cấp {lv} · 10 câu ≈ 6 phút":"แบบทดสอบเดือนนี้ · ระดับ {lv} · 10 ข้อ ≈ 6 นาที",
+"điều bạn làm được":"สิ่งที่คุณทำได้",
+});
+})(typeof self !== 'undefined' ? self : this);
