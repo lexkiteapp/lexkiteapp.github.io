@@ -55,4 +55,16 @@ ok(!D.gradeWrite('', 'a', null).ok && !D.gradeWrite(null, null, undefined).ok, '
 ok(D.gradeWrite('My salary is very good this year.', 'salary', [{ s: 3, e: 9, type: 'upgrade', reps: ['pay'] }]).ok, 'gradeWrite: gợi ý nâng cấp từ không chặn');
 ok(/wrSteps\(d, sk, X\)/.test(pd) && /'#\/dwrite\/' \+ d\.n, 'writes'/.test(pd) && /s\.ext === 'writes'/.test(pd) && /dswOn\(\) \|\| d\.n < 2/.test(pd), 'path-day: bước viết cùng cờ dsw, xong khi bộ đếm writes tăng, bỏ khi bước gói đã là viết');
 ok(/dwrite: \['words', 'dsw'\]/.test(appSrc()) && /js\/writecheck-rules\.js/.test(fs.readFileSync('web/js/bundles.js', 'utf8').match(/dsw: \[[^\]]*\]/)[0]), 'app.js + bundles.js: route dwrite, gói dsw có bộ luật soát lỗi');
+
+// 🔁 câu viết sai → thẻ SRS của từ (câu đã sửa làm ngữ cảnh + đến hạn ôn ngay)
+let fx = D.fixedText('She go to school every day.', LW.check('She go to school every day.'));
+ok(fx === 'She goes to school every day.', 'fixedText: áp đúng phần sửa → ' + fx);
+ok(D.fixedText('My salary is very good this year.', LW.check('My salary is very good this year.')) === null && D.fixedText('', []) === null, 'fixedText: câu đúng/rỗng → null (không tạo hàng ôn)');
+ok(D.fixedText('abcdef', [{ s: 0, e: 4, type: 'grammar', reps: ['X'] }, { s: 2, e: 6, type: 'spelling', reps: ['Y'] }]) === 'abY' || D.fixedText('abcdef', [{ s: 0, e: 4, type: 'grammar', reps: ['X'] }, { s: 2, e: 6, type: 'spelling', reps: ['Y'] }]) === 'Xef', 'fixedText: lỗi chồng nhau không phá câu');
+const card = { word: 'school', contexts: [], srs: { due: 9e12, interval: 6 } };
+ok(D.mistakeRow(card, fx, 1000) && card.srs.due === 1000 && card.contexts[0].text === fx && card.srs.interval === 6, 'mistakeRow: thêm câu đã sửa + đến hạn ôn ngay, giữ phần còn lại của thẻ');
+D.mistakeRow(card, fx, 2000);
+ok(card.contexts.length === 1 && card.srs.due === 1000, 'mistakeRow: gọi lại không nhân đôi, không đẩy hạn lùi');
+ok(!D.mistakeRow(null, fx, 1) && !D.mistakeRow(card, null, 1), 'mistakeRow: không có thẻ/không có câu sửa → không làm gì');
+ok(/Cards\.patch\(|C\.patch\(pick\.word/.test(fs.readFileSync('web/js/day-sw.js', 'utf8')) && /tries >= 2 && fixedText/.test(fs.readFileSync('web/js/day-sw.js', 'utf8')), 'day-sw: chỉ ghi vào thẻ khi hết lượt mà câu vẫn còn lỗi');
 console.log(`✓ day-sw: ${n} kiểm`);
