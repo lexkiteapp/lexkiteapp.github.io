@@ -52,7 +52,7 @@ has(passage('RD', { ...P(), questions: [Q(0), Q(0)] }), /câu hỏi trùng/, 'c�
 assert.deepEqual(passage('T6', { id: 'T6', text: S.join(' '), questions: [{ blank: 1, options: ['on', 'at', 'by', 'in'] }, { blank: 2, options: ['on', 'at', 'by', 'in'] }] }), [], 'Part 6: câu không có q không tính trùng');
 
 // 4) hội thoại
-const T = (i, best = i % 2) => { const good = `I would like to book a table for ${i + 2}, please.`, bad = `I want book a table for ${i + 2} people right now.`; return { ai: `Good evening, how can I help you with request ${i + 1}?`, best, options: best ? [{ text: bad, why: 'Thiếu to sau want và nghe khá cộc lốc.' }, { text: good, why: 'Lịch sự, đúng cấu trúc would like to.' }] : [{ text: good, why: 'Lịch sự, đúng cấu trúc would like to.' }, { text: bad, why: 'Thiếu to sau want và nghe khá cộc lốc.' }] }; };
+const T = (i, best = i % 2) => { const good = `I would like to book a table for ${i + 2}, please.`, bad = `I want book a table for ${i + 2} people right now.`; return { ai: `Good evening, how can I help you with request ${i + 1}?`, best, options: best ? [{ text: bad, why: `${i + 2} người – thiếu to sau want và nghe khá cộc lốc.` }, { text: good, why: `${i + 2} chỗ – lịch sự, đúng cấu trúc would like to.` }] : [{ text: good, why: `${i + 2} chỗ – lịch sự, đúng cấu trúc would like to.` }, { text: bad, why: `${i + 2} người – thiếu to sau want và nghe khá cộc lốc.` }] }; };
 const Dg = f => { const d = { id: 'RP-A2-001', turns: Array.from({ length: 8 }, (_, i) => T(i)) }; f && d.turns.forEach(f); return d; };
 assert.deepEqual([...dialogue(Dg()), ...dialogueSet('f', [Dg(), Dg(), Dg()])], [], 'đối chứng hội thoại sạch');
 for (const [name, f, re] of [
@@ -67,8 +67,13 @@ const longer = DS(i => i % 2).map(d => ({ ...d, turns: d.turns.map(u => { const 
 has(dialogueSet('f', longer), /dài hơn hẳn 100 % > 60 %/, 'lựa chọn đúng luôn dài hơn'); assert.deepEqual(dialogueSet('f', longer, { bestLonger: { f: 1 } }), [], 'bằng baseline → qua');
 has(dialogueSet('f', DS(i => i % 2), { bestLonger: { f: 0.9 } }), /xoá khỏi/, 'đã về dưới trần → phải xoá khỏi baseline');
 
+const tpl = DS(i => i % 2).map((d, j) => ({ ...d, turns: d.turns.map((u, i) => ({ ...u, options: u.options.map((o, k) => ({ ...o, why: `${['Cách diễn đạt về', 'Giọng điệu khi nói'][k]} chủ đề số ${j * 8 + i} ${k ? 'quá thẳng nên dễ gây cảm giác đối đầu' : 'tự nhiên và đúng mức trang trọng'}.` })) })) }));
+has(dialogueSet('f', tpl), /rập khuôn .*100 % > 20 %/, 'lời giải xoay vòng 2 câu mẫu, chỉ đổi chủ đề'); assert.deepEqual(dialogueSet('f', tpl, { whyTpl: { f: 1 } }), [], 'rập khuôn bằng baseline → qua');
+has(dialogueSet('f', DS(i => i % 2), { whyTpl: { f: 1 } }), /rập khuôn .*xoá khỏi/, 'lời giải đã riêng từng câu → phải xoá khỏi baseline');
+
 // 5) baseline thật chỉ giảm: không thêm dòng, không nâng số so với lúc đo (21/12: 5 tệp long, 5 tệp bestLonger, 14 bài vượt cấp)
 const B = readBase(), n = k => Object.keys(B[k] || {}).length, mx = k => Math.max(0, ...Object.values(B[k] || {}));
 assert.ok(n('long') <= 5 && n('bestLonger') <= 5 && n('level') <= 14, `muse-lint.baseline.json chỉ giảm (đang ${n('long')}/${n('bestLonger')}/${n('level')}, trần 5/5/14)`);
 assert.ok(mx('long') <= 0.433 && mx('bestLonger') <= 0.875, 'muse-lint.baseline.json: không nâng số đã ghi');
-console.log('✓ muse-lint: mẫu tốt sạch · 19 đột biến câu + 9 tệp/trần + 5 bài đọc + 11 hội thoại bị bắt · baseline chỉ giảm');
+assert.ok(n('whyTpl') <= 2 && Object.keys(B.whyTpl || {}).every(k => /hoithoai-C1-[23]\.json$/.test(k)), 'muse-lint.baseline.json: whyTpl chỉ còn C1-2, C1-3 (đo 22/12) – không thêm tệp');
+console.log('✓ muse-lint: mẫu tốt sạch · 19 đột biến câu + 9 tệp/trần + 5 bài đọc + 13 hội thoại bị bắt · baseline chỉ giảm');

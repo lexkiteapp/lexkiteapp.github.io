@@ -1,5 +1,5 @@
 {
- "_note": "Điểm yếu CÓ SẴN của dữ liệu chữ Muse theo scripts/content-qa/muse-lint.mjs (đo 21/12). CHỈ GIẢM: sửa nội dung rồi hạ số/xoá dòng; không thêm dòng, không nâng số. long = tỉ lệ đáp án đúng dài nhất (trần 0.3) · bestLonger = lựa chọn đúng dài hơn hẳn (trần 0.6) · level = bài đọc vượt cấp (luật level-fit).",
+ "_note": "Điểm yếu CÓ SẴN của dữ liệu chữ Muse theo scripts/content-qa/muse-lint.mjs (đo 21/12). CHỈ GIẢM: sửa nội dung rồi hạ số/xoá dòng; không thêm dòng, không nâng số. long = tỉ lệ đáp án đúng dài nhất (trần 0.3) · bestLonger = lựa chọn đúng dài hơn hẳn (trần 0.6) · whyTpl = lời giải hội thoại rập khuôn, cùng 3 từ mở đầu lặp ≥ 5 lần (trần 0.2) · level = bài đọc vượt cấp (luật level-fit).",
  "long": {
   "bai-doc/doc-B1-2.json": 0.42,
   "bai-doc/doc-B2-2.json": 0.4,
@@ -8,6 +8,10 @@
   "toeic-reading/part7/t7-4.json": 0.333
  },
  "bestLonger": {},
+ "whyTpl": {
+  "hoi-thoai/hoithoai-C1-2.json": 1,
+  "hoi-thoai/hoithoai-C1-3.json": 1
+ },
  "level": {
   "RD-B1-003": {
    "pct": 0.9433,

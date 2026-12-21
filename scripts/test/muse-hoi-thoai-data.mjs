@@ -21,7 +21,7 @@ for (const f of fs.readdirSync(D).filter(f => /^hoithoai-.*\.json$/.test(f)).sor
   seenF.add(`hoi-thoai/${f}`); for (const d of L) errs.push(...dialogue(d)); errs.push(...dialogueSet(`hoi-thoai/${f}`, L, BASE));
   const u = new Set(whys).size; if (whys.length && u / whys.length < 0.96) errs.push(`${f}: chỉ ${u}/${whys.length} lời giải khác nhau`); }
 for (const [w, n] of Object.entries(all)) if (n > 6) errs.push(`lời giải lặp ${n} lần: ${w}`);
-errs.push(...stale(BASE.bestLonger, seenF, 'hoi-thoai/'));
+errs.push(...stale(BASE.bestLonger, seenF, 'hoi-thoai/')); errs.push(...stale(BASE.whyTpl, seenF, 'hoi-thoai/'));
 for (const l of ['A2', 'B1', 'B2', 'C1']) if (cnt[l] !== 30) errs.push(`cấp ${l}: ${cnt[l]} hội thoại ≠ 30`);
 if (errs.length) { console.error(`✗ muse-hoi-thoai-data: ${errs.length} lỗi\n` + errs.slice(0, 20).join('\n')); process.exit(1); }
 console.log(`✓ muse-hoi-thoai-data: ${ids.size} hội thoại A2–C1 (30/cấp), 8 lượt × 2 lựa chọn, lời giải không lặp mẫu`);

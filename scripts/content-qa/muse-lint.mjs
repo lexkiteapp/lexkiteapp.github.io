@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-const POS_MAX = 0.4, LONG_MAX = 0.3, BEST_LONG_MAX = 0.6, UNIQ_MIN = 0.96, SET_MIN = 20;
+const POS_MAX = 0.4, LONG_MAX = 0.3, BEST_LONG_MAX = 0.6, UNIQ_MIN = 0.96, SET_MIN = 20, WHY_TPL_MAX = 0.2, WHY_TPL_N = 5;
 const VI = /[ăâđêôơưàáạảãèéẹẻẽìíịỉĩòóọỏõùúụủũỳýỵỷỹẠ-ỹ]/i;
 const HOLD = /\b(?:TODO|TBD|FIXME)\b|\bNaN\b|[Ll]orem ipsum|\[object Object\]|\bundefined\b|\{\{?[a-z_]\w*\}?\}/; // phân biệt hoa-thường: "nan giải" (vi), "todo" (es/pt) là chữ thật
 const words = s => String(s ?? '').match(/[\p{L}\p{N}]+/gu) || [], key = s => String(s ?? '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -75,6 +75,9 @@ export function dialogueSet(tag, L, base = {}) {
   const b0 = T.filter(u => !u.best).length / T.length, e = [];
   if (b0 > 0.6 || b0 < 0.4) e.push(`${tag}: ${Math.round(Math.max(b0, 1 - b0) * 100)} % đáp án hay nhất dồn một ô (cần 40–60 %)`);
   e.push(...capped(tag, 'lựa chọn đúng dài hơn hẳn', +(T.filter(u => String(u.options[u.best].text).length > String(u.options[1 - u.best].text).length + 3).length / T.length).toFixed(3), BEST_LONG_MAX, (base.bestLonger || {})[tag]));
+  // Lời giải rập khuôn (22/12): bộ ~16 câu mẫu xoay vòng, chỉ đổi chủ đề, vẫn "khác nhau 100 %" nên lọt luật trùng – đo theo 3 từ mở đầu lặp ≥ 5 lần trong tệp
+  const W = T.flatMap(u => u.options.map(o => String(o.why || '').toLowerCase().split(/\s+/).slice(0, 3).join(' '))), c = {}; for (const k of W) c[k] = (c[k] || 0) + 1;
+  e.push(...capped(tag, 'lời giải rập khuôn (cùng 3 từ mở đầu)', +(W.filter(k => c[k] >= WHY_TPL_N).length / W.length).toFixed(3), WHY_TPL_MAX, (base.whyTpl || {})[tag]));
   return e;
 }
 // Mục baseline trỏ tệp không còn (hoặc không thuộc cổng đang chạy: lọc theo tiền tố) → phải xoá
