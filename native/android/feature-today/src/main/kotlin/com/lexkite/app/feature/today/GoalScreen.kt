@@ -81,11 +81,11 @@ fun GoalScreen(r: GoalPlan.Readiness, weekly: GoalPlan.Weekly, week: GoalPlan.We
                 Text(t(L10nKey.goalWeekTargets), style = LKType.titlePill.toCompose(), color = c.onSurface, modifier = Modifier.semantics { heading() })
                 Text(t(L10nKey.goalDayOfWeek, mapOf("d" to (week.dow + 1).toString())) + " · " + t(L10nKey.goalHrsWeek, mapOf("hrs" to hrsText(weekly.hrs))), style = LKType.bodySm.toCompose(), color = c.onSurfaceVariant, modifier = Modifier.testTag("goal-week"))
                 for ((k, name) in unitName) {
-                    val need = weekly.t[k] ?: 0; val done = (week.out[k] ?: 0.0).toInt()
+                    val need = weekly.t[k] ?: 0; val done = (week.out[k] ?: 0.0).toInt(); val frac = done.toString() + " / " + need
                     if (need > 0) Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(LKSpacing.spaceXs)) {
                         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                             Text(t(name), style = LKType.bodyMd.toCompose(), color = c.onSurface, modifier = Modifier.weight(1f))
-                            Text("$done / $need", style = LKType.bodyMd.toCompose(), color = c.onSurfaceVariant, modifier = Modifier.testTag("goal-w-$k"))
+                            Text(frac, style = LKType.bodyMd.toCompose(), color = c.onSurfaceVariant, modifier = Modifier.testTag("goal-w-$k"))
                         }
                         LKProgress(done.toFloat() / need, Modifier.fillMaxWidth(), c.primary)
                     }
