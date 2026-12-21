@@ -1,0 +1,2054 @@
+[
+ {
+  "id": "fi-kahvila-tilaus",
+  "em": "☕",
+  "lv": "A2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Kahvilassa tilaaminen",
+  "tr": "Ordering at a café",
+  "role": "a café waiter",
+  "words": [
+   "kahvi",
+   "tee",
+   "korvapuusti",
+   "maito",
+   "sokeri",
+   "lasku",
+   "pöytä",
+   "mukaan"
+  ],
+  "phrases": [
+   [
+    "Ottaisin kahvin, kiitos.",
+    "I would like a coffee, please."
+   ],
+   [
+    "Juon sen täällä.",
+    "I will drink it here."
+   ],
+   [
+    "Vähän maitoa, ei sokeria.",
+    "A little milk, no sugar."
+   ],
+   [
+    "Maksan kortilla.",
+    "I will pay by card."
+   ],
+   [
+    "Se näyttää hyvältä.",
+    "That looks good."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hyvää päivää ja tervetuloa! Mitä saisi olla?",
+    "o": [
+     "Ottaisin ison kahvin, kiitos.",
+     "Haluaisin teetä ja korvapuustin.",
+     "Saisinko latten kauramaidolla, kiitos."
+    ],
+    "min": 3,
+    "kw": [
+     "kahvi",
+     "tee"
+    ],
+    "br": [
+     [
+      "kahv|tee|latte",
+      "Selvä. Juotteko sen täällä vai otatteko mukaan?"
+     ],
+     [
+      "korvapuusti",
+      "Korvapuusti on tuore. Juotteko kahvin täällä vai otatteko sen mukaan?"
+     ]
+    ],
+    "re": "Voitte sanoa esimerkiksi: Ottaisin kahvin, kiitos.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Juotteko täällä vai otatteko mukaan?",
+    "o": [
+     "Juon kahvin täällä, kiitos.",
+     "Otan sen mukaan, kiitos.",
+     "Istun pöytään ikkunan viereen."
+    ],
+    "min": 3,
+    "kw": [
+     "täällä",
+     "mukaan"
+    ],
+    "br": [
+     [
+      "täällä|pöyt|ikkun",
+      "Hyvä, ikkunapöytä on vapaa. Haluaisitteko maitoa tai sokeria?"
+     ],
+     [
+      "mukaan",
+      "Selvä, laitan sen mukaan. Haluaisitteko maitoa tai sokeria?"
+     ]
+    ],
+    "re": "Vastatkaa lyhyesti: Juon täällä. Tai: Otan mukaan.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Haluaisitteko maitoa tai sokeria?",
+    "o": [
+     "Vähän maitoa, mutta ei sokeria.",
+     "Mustana, kiitos. Ei maitoa.",
+     "Maitoa ja yksi sokeri, kiitos."
+    ],
+    "min": 3,
+    "kw": [
+     "maito",
+     "sokeri"
+    ],
+    "br": [
+     [
+      "maito",
+      "Selvä. Haluaisitteko vielä jotain syötävää?"
+     ],
+     [
+      "mustana|sokeri",
+      "Hyvä. Haluaisitteko vielä jotain syötävää?"
+     ]
+    ],
+    "re": "Voitte sanoa: Vähän maitoa, kiitos.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Haluaisitteko vielä jotain syötävää?",
+    "o": [
+     "Korvapuustin, kiitos. Se näyttää hyvältä.",
+     "Ei kiitos, kahvi riittää.",
+     "Ottaisin juustosämpylän, kiitos."
+    ],
+    "min": 3,
+    "kw": [
+     "korvapuusti",
+     "sämpylä"
+    ],
+    "br": [
+     [
+      "korvapuusti|sämpylä",
+      "Hyvä valinta. Se tekee yhteensä kahdeksan euroa."
+     ],
+     [
+      "riittää|ei kiitos",
+      "Selvä. Se tekee yhteensä viisi euroa."
+     ]
+    ],
+    "re": "Vastatkaa esimerkiksi: Ei kiitos, kahvi riittää.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Maksatteko kortilla vai käteisellä?",
+    "o": [
+     "Maksan kortilla, kiitos.",
+     "Käteisellä, olkaa hyvä.",
+     "Voinko maksaa puhelimella?"
+    ],
+    "min": 2,
+    "kw": [
+     "kortilla",
+     "käteisellä"
+    ],
+    "br": [
+     [
+      "kortilla|puhelimella",
+      "Kiitos, maksu onnistui. Nauttikaa kahvista!"
+     ],
+     [
+      "käteisellä",
+      "Kiitos, tässä on vaihtorahat. Nauttikaa kahvista!"
+     ]
+    ],
+    "re": "Voitte sanoa: Maksan kortilla, kiitos.",
+    "next": null
+   }
+  },
+  "end": "Kiitos paljon! Nauttikaa kahvista ja mukavaa päivänjatkoa!"
+ },
+ {
+  "id": "fi-laakari-aika",
+  "em": "🩺",
+  "lv": "A2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Lääkäriajan varaaminen",
+  "tr": "Booking a doctor's appointment",
+  "role": "a health centre receptionist",
+  "words": [
+   "lääkäri",
+   "aika",
+   "kuume",
+   "kurkku",
+   "oire",
+   "varata",
+   "henkilökortti",
+   "paraneminen"
+  ],
+  "phrases": [
+   [
+    "Haluaisin varata ajan lääkärille.",
+    "I would like to book an appointment with a doctor."
+   ],
+   [
+    "Minulla on kuumetta.",
+    "I have a fever."
+   ],
+   [
+    "Kurkkuni on kipeä.",
+    "My throat is sore."
+   ],
+   [
+    "Sopii hyvin, kiitos.",
+    "That suits me well, thank you."
+   ],
+   [
+    "Pikaista paranemista!",
+    "Get well soon!"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Terveyskeskus, hyvää huomenta. Kuinka voin auttaa?",
+    "o": [
+     "Haluaisin varata ajan lääkärille.",
+     "Tarvitsen ajan hammaslääkärille.",
+     "Minulla on kuumetta ja kurkku kipeä."
+    ],
+    "min": 3,
+    "kw": [
+     "varata",
+     "aika"
+    ],
+    "br": [
+     [
+      "lääkärille|hammaslääkärille",
+      "Selvä. Mikä teitä vaivaa?"
+     ],
+     [
+      "kuumetta|kipeä",
+      "Kuulostaa ikävältä. Mikä teitä vaivaa tarkemmin?"
+     ]
+    ],
+    "re": "Voitte sanoa: Haluaisin varata ajan lääkärille.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Mikä teitä vaivaa ja kuinka kauan oireet ovat kestäneet?",
+    "o": [
+     "Kurkkuni on kipeä jo kolme päivää.",
+     "Minulla on yskää ja kuumetta.",
+     "Selkäni on kipeä eilisestä lähtien."
+    ],
+    "min": 3,
+    "kw": [
+     "kipeä",
+     "kuume"
+    ],
+    "br": [
+     [
+      "kurkkuni|yskää|kuumetta",
+      "Selvä. Sopiiko teille huomenna kello kymmenen?"
+     ],
+     [
+      "selkäni",
+      "Ymmärrän. Sopiiko teille huomenna kello kymmenen?"
+     ]
+    ],
+    "re": "Kertokaa lyhyesti oireista ja kestosta.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Sopiiko teille huomenna kello kymmenen?",
+    "o": [
+     "Sopii hyvin, kiitos.",
+     "Huomenna ei sovi, käykö perjantai?",
+     "Onko teillä aikaa iltapäivällä?"
+    ],
+    "min": 2,
+    "kw": [
+     "sopii",
+     "perjantai"
+    ],
+    "br": [
+     [
+      "sopii hyvin",
+      "Hienoa. Muistatteko ottaa henkilökortin mukaan?"
+     ],
+     [
+      "perjantai|iltapäivällä",
+      "Perjantaina kello kaksi on vapaa aika. Sopiiko se?"
+     ]
+    ],
+    "re": "Vastatkaa esimerkiksi: Sopii hyvin, kiitos.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Sopiiko perjantaina kello kaksi iltapäivällä?",
+    "o": [
+     "Kyllä, se sopii minulle hyvin.",
+     "Perjantai kello kaksi käy.",
+     "Sopii, tulen silloin."
+    ],
+    "min": 2,
+    "kw": [
+     "perjantai",
+     "sopii"
+    ],
+    "br": [
+     [
+      "sopii|käy",
+      "Hyvä, varaan ajan perjantaiksi. Muistatteko ottaa henkilökortin mukaan?"
+     ],
+     [
+      "kyllä",
+      "Hyvä. Muistatteko ottaa henkilökortin mukaan?"
+     ]
+    ],
+    "re": "Voitte sanoa: Kyllä, se sopii minulle.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Muistatteko ottaa henkilökortin mukaan?",
+    "o": [
+     "Kyllä, otan sen mukaan.",
+     "Muistan, kiitos muistutuksesta.",
+     "Otan henkilökortin ja Kela-kortin mukaan."
+    ],
+    "min": 3,
+    "kw": [
+     "henkilökortti",
+     "mukaan"
+    ],
+    "br": [
+     [
+      "mukaan|muistan",
+      "Hyvä. Nähdään perjantaina, pikaista paranemista!"
+     ],
+     [
+      "kyllä",
+      "Hyvä. Nähdään perjantaina!"
+     ]
+    ],
+    "re": "Vastatkaa: Kyllä, otan sen mukaan.",
+    "next": null
+   }
+  },
+  "end": "Aika on varattu. Pikaista paranemista ja nähdään pian!"
+ },
+ {
+  "id": "fi-asunto-naytto",
+  "em": "🏠",
+  "lv": "B1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Asuntonäyttö",
+  "tr": "Viewing a rental flat",
+  "role": "a rental agent",
+  "words": [
+   "asunto",
+   "vuokra",
+   "keittiö",
+   "parveke",
+   "hakemus",
+   "muuttaa",
+   "lämmitys",
+   "pohjaratkaisu"
+  ],
+  "phrases": [
+   [
+    "Etsin rauhallista asuntoa.",
+    "I am looking for a quiet flat."
+   ],
+   [
+    "Sisältyykö vuokraan vesi?",
+    "Is water included in the rent?"
+   ],
+   [
+    "Voisin muuttaa ensi kuussa.",
+    "I could move in next month."
+   ],
+   [
+    "Täytän hakemuksen tänään.",
+    "I will fill in the application today."
+   ],
+   [
+    "Pidän suurista ikkunoista.",
+    "I like the large windows."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Tervetuloa katsomaan asuntoa. Etsittekö asuntoa vain itsellenne vai myös perheelle?",
+    "o": [
+     "Etsin asuntoa itselleni, mutta työhuone olisi hyvä.",
+     "Asunto tulisi minulle ja puolisolleni.",
+     "Tarvitsen rauhallisen asunnon kahdelle."
+    ],
+    "min": 4,
+    "kw": [
+     "asunto",
+     "rauhallinen"
+    ],
+    "br": [
+     [
+      "itselleni|työhuone",
+      "Työhuone sopii hyvin makuuhuoneen viereen. Mitä pidätte pohjaratkaisusta?"
+     ],
+     [
+      "puolisolleni|kahdelle",
+      "Asunto sopii hyvin kahdelle. Mitä pidätte pohjaratkaisusta?"
+     ]
+    ],
+    "re": "Kertokaa, kenelle asunto tulisi.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Tässä on olohuone ja keittiö. Mitä pidätte pohjaratkaisusta?",
+    "o": [
+     "Pohjaratkaisu on käytännöllinen ja valoisa.",
+     "Keittiö on pieni, mutta se riittää minulle.",
+     "Pidän suurista ikkunoista ja parvekkeesta."
+    ],
+    "min": 4,
+    "kw": [
+     "keittiö",
+     "parveke"
+    ],
+    "br": [
+     [
+      "valoisa|ikkunoista|parvekkeesta",
+      "Valo on tämän asunnon parhaita puolia. Mitä haluaisitte tietää kustannuksista?"
+     ],
+     [
+      "keittiö|riittää",
+      "Keittiö on kompakti mutta toimiva. Mitä haluaisitte tietää kustannuksista?"
+     ]
+    ],
+    "re": "Kertokaa mielipiteenne pohjaratkaisusta.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Vuokra on yhdeksänsataa euroa kuukaudessa. Mitä haluaisitte tietää kustannuksista?",
+    "o": [
+     "Sisältyykö vuokraan vesi ja lämmitys?",
+     "Kuinka paljon sähkö maksaa yleensä?",
+     "Onko autopaikka maksullinen?"
+    ],
+    "min": 3,
+    "kw": [
+     "vuokra",
+     "vesi"
+    ],
+    "br": [
+     [
+      "vesi|lämmitys",
+      "Vesi sisältyy vuokraan, mutta sähkö maksetaan erikseen. Milloin voisitte muuttaa?"
+     ],
+     [
+      "sähkö|autopaikka",
+      "Sähkö ja autopaikka maksetaan erikseen. Milloin voisitte muuttaa?"
+     ]
+    ],
+    "re": "Kysykää esimerkiksi vuokraan sisältyvistä kuluista.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Milloin voisitte muuttaa asuntoon?",
+    "o": [
+     "Voisin muuttaa ensi kuun alussa.",
+     "Muutto sopisi minulle kahden viikon päästä.",
+     "Nykyinen sopimukseni päättyy ensi kuussa."
+    ],
+    "min": 4,
+    "kw": [
+     "muuttaa",
+     "sopimus"
+    ],
+    "br": [
+     [
+      "ensi kuun|ensi kuussa",
+      "Aikataulu sopii meille hyvin. Haluaisitteko jättää hakemuksen jo tänään?"
+     ],
+     [
+      "kahden viikon",
+      "Se on mahdollista. Haluaisitteko jättää hakemuksen jo tänään?"
+     ]
+    ],
+    "re": "Kertokaa, milloin muutto sopisi teille.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Haluaisitteko jättää hakemuksen jo tänään?",
+    "o": [
+     "Kyllä, asunto vaikuttaa sopivalta. Täytän hakemuksen.",
+     "Haluan vielä miettiä yön yli.",
+     "Lähetän hakemuksen illalla sähköpostilla."
+    ],
+    "min": 4,
+    "kw": [
+     "hakemus",
+     "miettiä"
+    ],
+    "br": [
+     [
+      "hakemuksen|täytän|lähetän",
+      "Hienoa, käsittelemme hakemukset viikon sisällä."
+     ],
+     [
+      "miettiä",
+      "Totta kai, ottakaa rauhassa aikaa päätökseen."
+     ]
+    ],
+    "re": "Vastatkaa, jätättekö hakemuksen tänään.",
+    "next": null
+   }
+  },
+  "end": "Kiitos käynnistä! Olemme yhteydessä hakemuksen käsittelyn jälkeen."
+ },
+ {
+  "id": "fi-tyohaastattelu",
+  "em": "💼",
+  "lv": "B1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Työhaastattelu",
+  "tr": "A job interview",
+  "role": "a hiring manager",
+  "words": [
+   "haastattelu",
+   "kokemus",
+   "vahvuus",
+   "tiimi",
+   "perehdytys",
+   "asiakaspalvelu",
+   "osaaminen",
+   "päätös"
+  ],
+  "phrases": [
+   [
+    "Minulla on kokemusta asiakaspalvelusta.",
+    "I have experience in customer service."
+   ],
+   [
+    "Opin uudet järjestelmät nopeasti.",
+    "I learn new systems quickly."
+   ],
+   [
+    "Millainen perehdytys järjestetään?",
+    "What kind of induction is provided?"
+   ],
+   [
+    "Milloin teette päätöksen?",
+    "When will you make the decision?"
+   ],
+   [
+    "Kiitos haastattelusta.",
+    "Thank you for the interview."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Kiitos, että tulitte haastatteluun. Kertoisitteko ensin itsestänne lyhyesti?",
+    "o": [
+     "Olen työskennellyt asiakaspalvelussa kolme vuotta.",
+     "Opiskelin markkinointia ja valmistuin viime vuonna.",
+     "Minulla on kokemusta myynnistä ja tiimityöstä."
+    ],
+    "min": 4,
+    "kw": [
+     "kokemus",
+     "työskennellyt"
+    ],
+    "br": [
+     [
+      "asiakaspalvelussa|myynnistä",
+      "Kokemuksenne sopii hyvin tähän tehtävään. Miksi haette juuri tätä työtä?"
+     ],
+     [
+      "opiskelin|valmistuin",
+      "Hyvä. Miksi haette juuri tätä työtä?"
+     ]
+    ],
+    "re": "Kertokaa lyhyesti taustastanne.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Miksi haette juuri tätä työtä?",
+    "o": [
+     "Työ vastaa osaamistani ja kiinnostuksen kohteitani.",
+     "Haluan kehittyä alalla ja oppia uutta.",
+     "Yrityksenne arvot ovat minulle tärkeitä."
+    ],
+    "min": 4,
+    "kw": [
+     "osaaminen",
+     "kehittyä"
+    ],
+    "br": [
+     [
+      "osaamistani|kiinnostuksen",
+      "Se kuulostaa hyvältä. Mitkä ovat vahvuutenne työssä?"
+     ],
+     [
+      "kehittyä|arvot",
+      "Arvostamme sitä. Mitkä ovat vahvuutenne työssä?"
+     ]
+    ],
+    "re": "Kertokaa, miksi työ kiinnostaa teitä.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Mitkä ovat vahvuutenne työssä?",
+    "o": [
+     "Olen huolellinen ja pysyn rauhallisena kiireessä.",
+     "Opin uudet järjestelmät nopeasti.",
+     "Tulen hyvin toimeen erilaisten ihmisten kanssa."
+    ],
+    "min": 4,
+    "kw": [
+     "huolellinen",
+     "rauhallinen"
+    ],
+    "br": [
+     [
+      "huolellinen|rauhallisena",
+      "Rauhallisuus on tärkeää kiireessä. Kuinka toimitte, jos aikataulu muuttuu?"
+     ],
+     [
+      "opin|toimeen",
+      "Hyvä. Kuinka toimitte, jos aikataulu muuttuu yllättäen?"
+     ]
+    ],
+    "re": "Kertokaa vahvuuksistanne esimerkin avulla.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Kuinka toimitte, jos aikataulu muuttuu yllättäen?",
+    "o": [
+     "Priorisoin tärkeimmät tehtävät ja kysyn tarvittaessa apua.",
+     "Kerron tiimille muutoksesta heti.",
+     "Teen uuden suunnitelman ja jatkan rauhallisesti."
+    ],
+    "min": 4,
+    "kw": [
+     "priorisoin",
+     "tiimi"
+    ],
+    "br": [
+     [
+      "priorisoin|suunnitelman",
+      "Järjestelmällinen lähestymistapa. Onko teillä kysyttävää työstä?"
+     ],
+     [
+      "tiimille|kerron",
+      "Viestintä on tärkeää. Onko teillä kysyttävää työstä tai tiimistä?"
+     ]
+    ],
+    "re": "Kertokaa, miten toimisitte muutostilanteessa.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Onko teillä kysyttävää työstä tai tiimistä?",
+    "o": [
+     "Millainen perehdytys uudelle työntekijälle järjestetään?",
+     "Kuinka suuri tiimi on?",
+     "Milloin teette päätöksen valinnasta?"
+    ],
+    "min": 3,
+    "kw": [
+     "perehdytys",
+     "tiimi"
+    ],
+    "br": [
+     [
+      "perehdytys",
+      "Perehdytys kestää kaksi viikkoa ja saatte oman ohjaajan."
+     ],
+     [
+      "tiimi|päätöksen",
+      "Tiimissä on kahdeksan henkilöä ja päätös tehdään ensi viikolla."
+     ]
+    ],
+    "re": "Kysykää esimerkiksi perehdytyksestä.",
+    "next": null
+   }
+  },
+  "end": "Kiitos haastattelusta. Ilmoitamme päätöksestä ensi viikolla."
+ },
+ {
+  "id": "fi-matka-lappiin",
+  "em": "🌌",
+  "lv": "B1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Matka Lappiin",
+  "tr": "A trip to Lapland",
+  "role": "a friend",
+  "words": [
+   "revontulet",
+   "yöjuna",
+   "mökki",
+   "hiihtää",
+   "poro",
+   "sauna",
+   "majoitus",
+   "pakata"
+  ],
+  "phrases": [
+   [
+    "Haluan nähdä revontulet.",
+    "I want to see the northern lights."
+   ],
+   [
+    "Menen yöjunalla Rovaniemelle.",
+    "I will take the night train to Rovaniemi."
+   ],
+   [
+    "Varasin mökin järven rannalta.",
+    "I booked a cabin by a lake."
+   ],
+   [
+    "Muista pakata lämpimät vaatteet.",
+    "Remember to pack warm clothes."
+   ],
+   [
+    "Lähetä minulle kuvia!",
+    "Send me photos!"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Kuulin, että suunnittelet matkaa Lappiin. Milloin aiot lähteä?",
+    "o": [
+     "Lähden helmikuussa, koska haluan nähdä revontulet.",
+     "Matkustan joulukuussa viikoksi.",
+     "Ajattelin lähteä maaliskuussa ystäväni kanssa."
+    ],
+    "min": 3,
+    "kw": [
+     "helmikuussa",
+     "revontulet"
+    ],
+    "br": [
+     [
+      "helmikuussa|revontulet",
+      "Helmikuussa revontulien mahdollisuus on hyvä. Miten matkustat sinne?"
+     ],
+     [
+      "joulukuussa|maaliskuussa",
+      "Hyvä ajankohta. Miten matkustat sinne, junalla vai lentokoneella?"
+     ]
+    ],
+    "re": "Kertokaa, milloin lähdette matkalle.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Miten matkustat sinne, junalla vai lentokoneella?",
+    "o": [
+     "Menen yöjunalla Rovaniemelle, se on kätevää.",
+     "Lennän Kittilään ja vuokraan auton.",
+     "Matkustan junalla, koska maisemat ovat kauniita."
+    ],
+    "min": 4,
+    "kw": [
+     "yöjuna",
+     "lennän"
+    ],
+    "br": [
+     [
+      "yöjunalla|junalla",
+      "Yöjuna on mukava tapa matkustaa. Mitä haluat tehdä Lapissa?"
+     ],
+     [
+      "lennän|auton",
+      "Auto antaa vapautta liikkua. Mitä haluat tehdä Lapissa?"
+     ]
+    ],
+    "re": "Kertokaa kulkuvälineestänne.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Mitä haluat tehdä Lapissa?",
+    "o": [
+     "Haluan hiihtää ja käydä huskyretkellä.",
+     "Aion vaeltaa ja saunoa joka ilta.",
+     "Haluan nähdä poroja ja revontulia."
+    ],
+    "min": 4,
+    "kw": [
+     "hiihtää",
+     "revontulia"
+    ],
+    "br": [
+     [
+      "hiihtää|huskyretkellä",
+      "Huskyretki on unohtumaton kokemus. Oletko varannut majoituksen jo?"
+     ],
+     [
+      "vaeltaa|poroja|revontulia",
+      "Kuulostaa ihanalta. Oletko varannut majoituksen jo?"
+     ]
+    ],
+    "re": "Kertokaa suunnitelmistasi Lapissa.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Oletko varannut majoituksen jo?",
+    "o": [
+     "Varasin mökin järven rannalta.",
+     "En vielä, etsin hotellia keskustasta.",
+     "Yövyn ystäväni luona ensimmäiset päivät."
+    ],
+    "min": 4,
+    "kw": [
+     "mökin",
+     "hotellia"
+    ],
+    "br": [
+     [
+      "mökin",
+      "Mökki järven rannalla kuulostaa rauhalliselta. Tarvitsetko apua pakkaamisessa?"
+     ],
+     [
+      "hotellia|ystäväni",
+      "Selvä. Muista pakata lämpimät vaatteet. Tarvitsetko apua?"
+     ]
+    ],
+    "re": "Kertokaa majoituksestasi.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Muista pakata lämpimät vaatteet. Tarvitsetko apua pakkaamisessa?",
+    "o": [
+     "Kiitos, lainaan lämpimän takin siskoltani.",
+     "En tarvitse, mutta kiitos tarjouksesta.",
+     "Voisitko lainata minulle villasukat?"
+    ],
+    "min": 4,
+    "kw": [
+     "lainaan",
+     "villasukat"
+    ],
+    "br": [
+     [
+      "lainaan|villasukat",
+      "Totta kai, tuon villasukat sinulle huomenna."
+     ],
+     [
+      "en tarvitse|kiitos",
+      "Selvä, hyvää matkaa sitten!"
+     ]
+    ],
+    "re": "Vastatkaa, tarvitsetko apua pakkaamisessa.",
+    "next": null
+   }
+  },
+  "end": "Kuulostaa hienolta matkalta. Lähetä minulle kuvia revontulista!"
+ },
+ {
+  "id": "fi-pyoran-korjaus",
+  "em": "🚲",
+  "lv": "B1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Pyörän korjaus",
+  "tr": "Bicycle repair",
+  "role": "a bicycle mechanic",
+  "words": [
+   "rengas",
+   "ketjut",
+   "jarrut",
+   "vaihteet",
+   "korjaus",
+   "hinta",
+   "noudettavissa",
+   "osa"
+  ],
+  "phrases": [
+   [
+    "Takarengas on tyhjä.",
+    "The rear tyre is flat."
+   ],
+   [
+    "Jarrut eivät toimi kunnolla.",
+    "The brakes do not work properly."
+   ],
+   [
+    "Kuinka kauan korjaus kestää?",
+    "How long will the repair take?"
+   ],
+   [
+    "Hinta kuulostaa kohtuulliselta.",
+    "The price sounds reasonable."
+   ],
+   [
+    "Tulen hakemaan sen huomenna.",
+    "I will pick it up tomorrow."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hyvää päivää! Mikä pyörässänne on vikana?",
+    "o": [
+     "Takarengas on tyhjä ja ketjut pitävät ääntä.",
+     "Jarrut eivät toimi kunnolla.",
+     "Vaihteet vaihtuvat huonosti ylämäessä."
+    ],
+    "min": 4,
+    "kw": [
+     "rengas",
+     "jarrut"
+    ],
+    "br": [
+     [
+      "rengas|ketjut",
+      "Tutkin renkaan ja ketjut. Milloin huomasitte vian?"
+     ],
+     [
+      "jarrut|vaihteet",
+      "Jarrut on tärkeää korjata heti. Milloin huomasitte vian?"
+     ]
+    ],
+    "re": "Kertokaa, mikä pyörässä on vikana.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Milloin huomasitte vian ensimmäisen kerran?",
+    "o": [
+     "Huomasin sen eilen työmatkalla.",
+     "Rengas tyhjeni viime viikolla.",
+     "Ongelma alkoi sateen jälkeen."
+    ],
+    "min": 3,
+    "kw": [
+     "eilen",
+     "viime viikolla"
+    ],
+    "br": [
+     [
+      "eilen|työmatkalla",
+      "Selvä. Voin korjata renkaan tänään, sopiiko se?"
+     ],
+     [
+      "viime viikolla|sateen",
+      "Ymmärrän. Korjaus vaatii uuden osan, sopiiko se?"
+     ]
+    ],
+    "re": "Kertokaa, milloin vika ilmeni.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Voin korjata renkaan tänään, mutta vaihteet vaativat uuden osan. Sopiiko se?",
+    "o": [
+     "Sopii, kunhan pyörä on valmis perjantaiksi.",
+     "Kuinka kauan osan tilaaminen kestää?",
+     "Korjatkaa ensin rengas, katsotaan vaihteita myöhemmin."
+    ],
+    "min": 4,
+    "kw": [
+     "sopii",
+     "tilata"
+    ],
+    "br": [
+     [
+      "sopii|perjantaiksi",
+      "Pyrimme siihen. Korjaus maksaa noin kuusikymmentä euroa, hyväksyttekö hinnan?"
+     ],
+     [
+      "kuinka kauan|ensin",
+      "Osa saapuu kahdessa päivässä. Hyväksyttekö hinta-arvion?"
+     ]
+    ],
+    "re": "Vastatkaa korjausehdotukseen.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Korjaus maksaa noin kuusikymmentä euroa. Hyväksyttekö hinnan?",
+    "o": [
+     "Hyväksyn, jos työ tehdään huolellisesti.",
+     "Hinta kuulostaa kohtuulliselta.",
+     "Voitteko antaa tarkan arvion ensin?"
+    ],
+    "min": 3,
+    "kw": [
+     "hyväksyn",
+     "kohtuullinen"
+    ],
+    "br": [
+     [
+      "hyväksyn|kohtuulliselta",
+      "Hyvä. Pyörä on valmis huomenna iltapäivällä. Soitanko teille silloin?"
+     ],
+     [
+      "tarkan arvion",
+      "Annan tarkan arvion ennen työn aloittamista. Soitanko teille, kun pyörä on valmis?"
+     ]
+    ],
+    "re": "Vastatkaa hinta-arvioon.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Pyörä on valmis huomenna iltapäivällä. Soitanko teille, kun se on noudettavissa?",
+    "o": [
+     "Kyllä, soittakaa tähän numeroon.",
+     "Lähettäkää tekstiviesti, kiitos.",
+     "Tulen hakemaan sen huomenna kello neljä."
+    ],
+    "min": 3,
+    "kw": [
+     "soittakaa",
+     "tekstiviesti"
+    ],
+    "br": [
+     [
+      "soittakaa|tekstiviesti",
+      "Selvä, ilmoitan heti kun pyörä on valmis."
+     ],
+     [
+      "tulen hakemaan",
+      "Hyvä, nähdään huomenna kello neljä."
+     ]
+    ],
+    "re": "Vastatkaa, miten teihin otetaan yhteyttä.",
+    "next": null
+   }
+  },
+  "end": "Selvä, korjaamme pyörän huolellisesti. Nähdään huomenna!"
+ },
+ {
+  "id": "fi-tyoprojekti-kokous",
+  "em": "📋",
+  "lv": "B2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Projektikokous",
+  "tr": "A project meeting",
+  "role": "a project colleague",
+  "words": [
+   "aikataulu",
+   "vastuualue",
+   "riski",
+   "resurssi",
+   "määräaika",
+   "vaatimus",
+   "testaus",
+   "viestintä"
+  ],
+  "phrases": [
+   [
+    "Aloittaisin määrittelemällä tavoitteet selkeästi.",
+    "I would start by defining the goals clearly."
+   ],
+   [
+    "Aikataulu on tiukka mutta saavutettavissa.",
+    "The schedule is tight but achievable."
+   ],
+   [
+    "Jokaiselle tehtävälle nimetään vastuuhenkilö.",
+    "A person in charge is named for each task."
+   ],
+   [
+    "Muutokset hyväksytetään ennen toteutusta.",
+    "Changes are approved before implementation."
+   ],
+   [
+    "Suurin riski on epäselvä viestintä.",
+    "The biggest risk is unclear communication."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Projektin aikataulu on tiukka. Mistä mielestäsi pitäisi aloittaa?",
+    "o": [
+     "Aloittaisin määrittelemällä tavoitteet ja vastuualueet selkeästi.",
+     "Ensin pitäisi kartoittaa riskit ja resurssit.",
+     "Ehdotan, että jaamme työn pienempiin vaiheisiin."
+    ],
+    "min": 5,
+    "kw": [
+     "tavoitteet",
+     "riskit"
+    ],
+    "br": [
+     [
+      "tavoitteet|vastuualueet",
+      "Selkeät tavoitteet auttavat kaikkia. Asiakas haluaa ensimmäisen version kahden viikon päästä, onko se realistista?"
+     ],
+     [
+      "riskit|vaiheisiin",
+      "Riskien kartoitus on viisasta. Onko kahden viikon aikataulu realistista?"
+     ]
+    ],
+    "re": "Ehdottakaa, mistä projekti aloitetaan.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Asiakas haluaa ensimmäisen version jo kahden viikon päästä. Onko se realistista?",
+    "o": [
+     "Se on mahdollista, jos rajaamme ominaisuuksia aluksi.",
+     "Aikataulu on tiukka, mutta saavutettavissa hyvällä suunnittelulla.",
+     "Tarvitsemme lisää työvoimaa, muuten laatu kärsii."
+    ],
+    "min": 6,
+    "kw": [
+     "realistista",
+     "rajaamme"
+    ],
+    "br": [
+     [
+      "mahdollista|rajaamme",
+      "Ominaisuuksien rajaaminen on järkevää. Miten varmistamme, että kaikki tietävät tehtävänsä?"
+     ],
+     [
+      "työvoimaa|laatu",
+      "Laadusta ei kannata tinkiä. Miten varmistamme tehtävien selkeyden?"
+     ]
+    ],
+    "re": "Arvioikaa aikataulun realistisuutta.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Miten varmistamme, että kaikki tietävät tehtävänsä?",
+    "o": [
+     "Pidetään lyhyt palaveri joka aamu ja päivitetään tehtävälistaa.",
+     "Jokaiselle tehtävälle nimetään vastuuhenkilö ja määräaika.",
+     "Käytämme yhteistä työkalua, jossa edistyminen näkyy kaikille."
+    ],
+    "min": 6,
+    "kw": [
+     "palaveri",
+     "vastuuhenkilö"
+    ],
+    "br": [
+     [
+      "palaveri|tehtävälistaa",
+      "Päivittäinen palaveri pitää kaikki ajan tasalla. Entä jos asiakas muuttaa vaatimuksia?"
+     ],
+     [
+      "vastuuhenkilö|työkalua",
+      "Selkeät vastuut ovat avain. Entä jos vaatimukset muuttuvat kesken projektin?"
+     ]
+    ],
+    "re": "Ehdottakaa keinoa tehtävien selkeyttämiseen.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Entä jos asiakas muuttaa vaatimuksia kesken projektin?",
+    "o": [
+     "Silloin arvioimme vaikutukset aikatauluun ja neuvottelemme uudelleen.",
+     "Muutokset kirjataan ja hyväksytetään ennen toteutusta.",
+     "Joustavuus on tärkeää, mutta rajat on sovittava selkeästi."
+    ],
+    "min": 6,
+    "kw": [
+     "vaikutukset",
+     "hyväksytetään"
+    ],
+    "br": [
+     [
+      "arvioimme|neuvottelemme",
+      "Neuvottelu on oikea lähestymistapa. Mitä pidät projektin suurimpana riskinä?"
+     ],
+     [
+      "kirjataan|joustavuus",
+      "Kirjaaminen suojaa molempia osapuolia. Mikä on mielestäsi suurin riski?"
+     ]
+    ],
+    "re": "Kertokaa, miten muutoksiin reagoidaan.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Mitä pidät projektin suurimpana riskinä?",
+    "o": [
+     "Suurin riski on epäselvä viestintä eri tiimien välillä.",
+     "Pelkään, että testaus jää liian vähälle ajalle.",
+     "Resurssien riittävyys huolestuttaa minua eniten."
+    ],
+    "min": 5,
+    "kw": [
+     "riski",
+     "testaus"
+    ],
+    "br": [
+     [
+      "viestintä|testaus",
+      "Nostan asian esiin seuraavassa palaverissa."
+     ],
+     [
+      "resurssien|huolestuttaa",
+      "Se on aiheellinen huoli, keskustellaan siitä johdon kanssa."
+     ]
+    ],
+    "re": "Nimetkää projektin suurin riski.",
+    "next": null
+   }
+  },
+  "end": "Hyviä näkemyksiä. Kirjaan päätökset muistioon ja lähetän sen kaikille."
+ },
+ {
+  "id": "fi-ymparisto-keskustelu",
+  "em": "🌍",
+  "lv": "B2",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Ympäristökeskustelu",
+  "tr": "Talking about the environment",
+  "role": "a friend",
+  "words": [
+   "ruokahävikki",
+   "kierrätys",
+   "päästö",
+   "julkinen liikenne",
+   "kulutus",
+   "resurssi",
+   "muovi",
+   "normi"
+  ],
+  "phrases": [
+   [
+    "Ruokahävikki on huolestuttavaa.",
+    "Food waste is worrying."
+   ],
+   [
+    "Käytän kestokassia ja juomapulloa.",
+    "I use a reusable bag and a water bottle."
+   ],
+   [
+    "Julkista liikennettä tulisi tukea.",
+    "Public transport should be supported."
+   ],
+   [
+    "Yksittäiset teot vaikuttavat normeihin.",
+    "Individual actions influence norms."
+   ],
+   [
+    "Aion suosia junaa lentämisen sijaan.",
+    "I intend to prefer the train over flying."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Oletko huomannut, miten paljon ruokaa heitetään pois? Mitä ajattelet siitä?",
+    "o": [
+     "Se on huolestuttavaa, koska ruoan tuottaminen kuluttaa paljon resursseja.",
+     "Yritän suunnitella ostokset tarkasti, jotta hävikki vähenee.",
+     "Mielestäni kauppojen pitäisi myydä ylijäämäruokaa halvemmalla."
+    ],
+    "min": 6,
+    "kw": [
+     "hävikki",
+     "resurssit"
+    ],
+    "br": [
+     [
+      "huolestuttavaa|resursseja",
+      "Niin on. Miten voisimme vähentää muovin käyttöä arjessa?"
+     ],
+     [
+      "suunnitella|halvemmalla",
+      "Suunnittelu auttaa paljon. Entä muovin vähentäminen?"
+     ]
+    ],
+    "re": "Kertokaa mielipiteenne ruokahävikistä.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Miten voisimme vähentää muovin käyttöä arjessa?",
+    "o": [
+     "Käyttämällä kestokasseja ja juomapulloja pääsee jo pitkälle.",
+     "Pakkausten pitäisi olla helpommin kierrätettäviä.",
+     "Kuluttajien valinnoilla on merkitystä, mutta yritysten vastuu on suurempi."
+    ],
+    "min": 5,
+    "kw": [
+     "kestokasseja",
+     "kierrätettäviä"
+    ],
+    "br": [
+     [
+      "kestokasseja|juomapulloja",
+      "Pienet valinnat kertyvät. Pitäisikö julkista liikennettä tukea enemmän?"
+     ],
+     [
+      "kierrätettäviä|vastuu",
+      "Yritysten vastuu on todella suuri. Entä julkisen liikenteen tukeminen?"
+     ]
+    ],
+    "re": "Ehdottakaa keinoja muovin vähentämiseen.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Pitäisikö julkista liikennettä tukea enemmän verovaroilla?",
+    "o": [
+     "Kyllä, koska se vähentää päästöjä ja ruuhkia kaupungeissa.",
+     "Tuki on perusteltua, jos palvelu on luotettavaa.",
+     "Maaseudulla auto on usein välttämätön, joten ratkaisujen on oltava erilaisia."
+    ],
+    "min": 6,
+    "kw": [
+     "päästöjä",
+     "luotettavaa"
+    ],
+    "br": [
+     [
+      "päästöjä|ruuhkia",
+      "Kaupungeissa vaikutus on selvä. Uskotko yksittäisen ihmisen tekojen vaikutukseen?"
+     ],
+     [
+      "perusteltua|maaseudulla",
+      "Alueelliset erot on huomioitava. Onko yksilön teoilla todella vaikutusta?"
+     ]
+    ],
+    "re": "Ottakaa kantaa julkisen liikenteen tukemiseen.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Uskotko, että yksittäisen ihmisen teoilla on todella vaikutusta?",
+    "o": [
+     "Yksittäiset teot eivät riitä, mutta ne vaikuttavat normeihin.",
+     "Vaikutus syntyy, kun monet muuttavat tapojaan samanaikaisesti.",
+     "Äänestäminen ja kulutusvalinnat ovat molemmat tärkeitä."
+    ],
+    "min": 6,
+    "kw": [
+     "normeihin",
+     "kulutusvalinnat"
+    ],
+    "br": [
+     [
+      "normeihin|samanaikaisesti",
+      "Normien muutos on hidasta mutta tehokasta. Minkä ympäristöteon aiot tehdä seuraavaksi?"
+     ],
+     [
+      "äänestäminen|kulutusvalinnat",
+      "Molemmat vaikuttavat. Minkä teon aiot itse tehdä seuraavaksi?"
+     ]
+    ],
+    "re": "Arvioikaa yksilön tekojen vaikutusta.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Minkä ympäristöteon aiot tehdä seuraavaksi?",
+    "o": [
+     "Aion vähentää lentämistä ja suosia junaa Euroopassa.",
+     "Ryhdyn lajittelemaan biojätteet huolellisemmin.",
+     "Korjaan vanhat vaatteeni sen sijaan, että ostaisin uusia."
+    ],
+    "min": 4,
+    "kw": [
+     "lentämistä",
+     "lajittelemaan"
+    ],
+    "br": [
+     [
+      "lentämistä|junaa",
+      "Juna on mukava tapa matkustaa Euroopassa."
+     ],
+     [
+      "lajittelemaan|korjaan",
+      "Hyviä päätöksiä molemmat."
+     ]
+    ],
+    "re": "Kertokaa seuraavasta ympäristöteostanne.",
+    "next": null
+   }
+  },
+  "end": "Kiitos hyvästä keskustelusta. Pienistä teoista syntyy suuri muutos."
+ },
+ {
+  "id": "fi-kirja-arvostelu",
+  "em": "📚",
+  "lv": "B2",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Kirjoista keskusteleminen",
+  "tr": "Talking about books",
+  "role": "a fellow reader",
+  "words": [
+   "romaani",
+   "henkilöhahmo",
+   "juoni",
+   "tietokirja",
+   "suositella",
+   "tunnelma",
+   "klassikko",
+   "elämäkerta"
+  ],
+  "phrases": [
+   [
+    "Pidän historiallisista romaaneista.",
+    "I like historical novels."
+   ],
+   [
+    "Hyvä kirja herättää ajatuksia.",
+    "A good book provokes thoughts."
+   ],
+   [
+    "Suosittelisin sitä lämpimästi.",
+    "I would warmly recommend it."
+   ],
+   [
+    "Kirjassa pääsee hahmojen ajatuksiin.",
+    "In a book you get inside the characters' thoughts."
+   ],
+   [
+    "Aion lukea klassikon seuraavaksi.",
+    "I intend to read a classic next."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Luin juuri romaanin, joka jäi mieleeni pitkäksi aikaa. Millaisia kirjoja sinä luet?",
+    "o": [
+     "Pidän historiallisista romaaneista, joissa on vahvat henkilöhahmot.",
+     "Luen enimmäkseen tietokirjoja ja elämäkertoja.",
+     "Dekkarit ovat suosikkejani, koska juoni pitää otteessaan."
+    ],
+    "min": 5,
+    "kw": [
+     "romaaneista",
+     "tietokirjoja"
+    ],
+    "br": [
+     [
+      "romaaneista|henkilöhahmot",
+      "Vahvat hahmot tekevät romaanin. Mikä tekee kirjasta mielestäsi erityisen hyvän?"
+     ],
+     [
+      "tietokirjoja|dekkarit",
+      "Mielenkiintoista. Mikä tekee kirjasta erityisen hyvän?"
+     ]
+    ],
+    "re": "Kertokaa lukutottumuksistanne.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Mikä tekee kirjasta mielestäsi erityisen hyvän?",
+    "o": [
+     "Hyvä kirja herättää ajatuksia vielä lukemisen jälkeenkin.",
+     "Kieli on kaunista ja tarina etenee luontevasti.",
+     "Henkilöhahmojen kehitys tekee kirjasta uskottavan."
+    ],
+    "min": 5,
+    "kw": [
+     "ajatuksia",
+     "uskottavan"
+    ],
+    "br": [
+     [
+      "ajatuksia|kaunista",
+      "Sellaiset kirjat jäävät mieleen. Suosittelisitko viimeksi lukemaasi kirjaa minulle?"
+     ],
+     [
+      "kehitys|uskottavan",
+      "Hahmojen kehitys on tärkeää. Suosittelisitko viimeisintä kirjaasi?"
+     ]
+    ],
+    "re": "Kertokaa hyvän kirjan ominaisuuksista.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Suosittelisitko viimeksi lukemaasi kirjaa minulle?",
+    "o": [
+     "Suosittelisin, jos pidät hitaasti rakentuvasta tunnelmasta.",
+     "En välttämättä, koska loppu oli mielestäni ennalta arvattava.",
+     "Kyllä, se käsittelee ystävyyttä koskettavasti."
+    ],
+    "min": 5,
+    "kw": [
+     "suosittelisin",
+     "tunnelmasta"
+    ],
+    "br": [
+     [
+      "suosittelisin|tunnelmasta",
+      "Tunnelma on minulle tärkeää, lainaan sen. Miten elokuva eroaa kirjasta?"
+     ],
+     [
+      "arvattava|ystävyyttä",
+      "Ystävyys on ajaton aihe. Miten elokuva yleensä eroaa kirjasta?"
+     ]
+    ],
+    "re": "Suositelkaa tai olkaa suosittelematta kirjaa perusteluineen.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Miten elokuva yleensä eroaa kirjasta, johon se perustuu?",
+    "o": [
+     "Elokuvassa monia yksityiskohtia joudutaan tiivistämään.",
+     "Kirjassa pääsee syvemmälle hahmojen ajatuksiin.",
+     "Joskus elokuva toimii paremmin, jos ohjaaja tulkitsee tarinaa rohkeasti."
+    ],
+    "min": 5,
+    "kw": [
+     "tiivistämään",
+     "ajatuksiin"
+    ],
+    "br": [
+     [
+      "tiivistämään|syvemmälle",
+      "Niin, sisäinen maailma on vaikea kuvata. Minkä kirjan aiot lukea seuraavaksi?"
+     ],
+     [
+      "rohkeasti|ohjaaja",
+      "Rohkea tulkinta voi onnistua. Minkä kirjan luet seuraavaksi?"
+     ]
+    ],
+    "re": "Vertailkaa kirjaa ja elokuvaa.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Minkä kirjan aiot lukea seuraavaksi?",
+    "o": [
+     "Aion lukea klassikon, jonka olen ohittanut monta kertaa.",
+     "Valitsen kirjan, jota ystäväni suositteli lämpimästi.",
+     "Etsin kevyttä kesälukemista lomamatkalle."
+    ],
+    "min": 4,
+    "kw": [
+     "klassikon",
+     "suositteli"
+    ],
+    "br": [
+     [
+      "klassikon",
+      "Klassikot palkitsevat lukijansa. Kerro sitten mielipiteesi."
+     ],
+     [
+      "suositteli|kesälukemista",
+      "Hyvä valinta. Vaihdetaan suosituksia taas pian."
+     ]
+    ],
+    "re": "Kertokaa seuraavasta kirjastanne.",
+    "next": null
+   }
+  },
+  "end": "Vaihdetaan suosituksia taas pian. Hyviä lukuhetkiä!"
+ },
+ {
+  "id": "fi-etatyo-keskustelu",
+  "em": "💻",
+  "lv": "B2",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Etätyöstä keskusteleminen",
+  "tr": "Talking about remote work",
+  "role": "a colleague",
+  "words": [
+   "etätyö",
+   "toimisto",
+   "hybridimalli",
+   "keskittyä",
+   "työmatka",
+   "yhteistyö",
+   "joustavuus",
+   "kohtaamispaikka"
+  ],
+  "phrases": [
+   [
+    "Työskentelen pääasiassa kotoa käsin.",
+    "I mainly work from home."
+   ],
+   [
+    "Säästän aikaa työmatkoissa.",
+    "I save time on commuting."
+   ],
+   [
+    "Työpäivän rajat hämärtyvät helposti.",
+    "The boundaries of the working day blur easily."
+   ],
+   [
+    "Pidämme videopalavereita säännöllisesti.",
+    "We hold video meetings regularly."
+   ],
+   [
+    "Joustavuudesta on tullut pysyvä odotus.",
+    "Flexibility has become a permanent expectation."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Teetkö työtä kotoa käsin vai toimistolla?",
+    "o": [
+     "Työskentelen pääasiassa kotoa, mutta käyn toimistolla tiimipäivinä.",
+     "Viihdyn toimistolla, koska kaipaan ihmisten seuraa.",
+     "Hybridimalli sopii minulle parhaiten."
+    ],
+    "min": 4,
+    "kw": [
+     "kotoa",
+     "toimistolla"
+    ],
+    "br": [
+     [
+      "kotoa|hybridimalli",
+      "Hybridimalli on monelle ihanteellinen. Mikä on etätyön suurin etu?"
+     ],
+     [
+      "toimistolla|seuraa",
+      "Sosiaalisuus on tärkeää. Mikä on mielestäsi etätyön suurin etu?"
+     ]
+    ],
+    "re": "Kertokaa työskentelytavastanne.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Mikä on etätyön suurin etu mielestäsi?",
+    "o": [
+     "Säästän aikaa, kun työmatkoihin ei kulu tunteja.",
+     "Pystyn keskittymään paremmin ilman toimiston hälinää.",
+     "Työn ja vapaa-ajan yhteensovittaminen on helpompaa."
+    ],
+    "min": 6,
+    "kw": [
+     "työmatkoihin",
+     "keskittymään"
+    ],
+    "br": [
+     [
+      "aikaa|työmatkoihin",
+      "Ajan säästö on merkittävä. Entä mikä etätyössä on haastavinta?"
+     ],
+     [
+      "keskittymään|yhteensovittaminen",
+      "Keskittyminen paranee kotona. Mikä siinä on haastavinta?"
+     ]
+    ],
+    "re": "Nimetkää etätyön suurin etu.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Entä mikä etätyössä on haastavinta?",
+    "o": [
+     "Työpäivän rajat hämärtyvät helposti kotona.",
+     "Yhteistyö on hitaampaa, kun ei voi kysyä vieruskaverilta.",
+     "Yksinäisyys yllätti minut aluksi."
+    ],
+    "min": 4,
+    "kw": [
+     "rajat",
+     "yhteistyö"
+    ],
+    "br": [
+     [
+      "rajat|hämärtyvät",
+      "Rajoista on pidettävä tietoisesti kiinni. Miten pidät yhteyttä kollegoihin?"
+     ],
+     [
+      "yhteistyö|yksinäisyys",
+      "Yksinäisyys on yleinen kokemus. Miten pidät yhteyttä kollegoihin etänä?"
+     ]
+    ],
+    "re": "Kertokaa etätyön haasteista.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Miten pidät yhteyttä kollegoihin etänä?",
+    "o": [
+     "Pidämme videopalavereita ja epävirallisia kahvihetkiä verkossa.",
+     "Kirjoitamme kuulumisia yhteiseen kanavaan päivittäin.",
+     "Tapaamme kasvokkain kerran kuukaudessa."
+    ],
+    "min": 4,
+    "kw": [
+     "videopalavereita",
+     "kasvokkain"
+    ],
+    "br": [
+     [
+      "videopalavereita|kahvihetkiä",
+      "Epäviralliset hetket rakentavat yhteishenkeä. Uskotko etätyön jäävän pysyväksi?"
+     ],
+     [
+      "kanavaan|kasvokkain",
+      "Säännöllinen yhteys on tärkeää. Jääkö etätyö mielestäsi pysyväksi?"
+     ]
+    ],
+    "re": "Kertokaa yhteydenpidosta kollegoihin.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Uskotko, että etätyö jää pysyväksi käytännöksi?",
+    "o": [
+     "Uskon, että joustavuudesta on tullut pysyvä odotus.",
+     "Alat eroavat toisistaan, joten yhtä mallia ei ole.",
+     "Toimistojen rooli muuttuu kohtaamispaikoiksi."
+    ],
+    "min": 4,
+    "kw": [
+     "joustavuudesta",
+     "kohtaamispaikoiksi"
+    ],
+    "br": [
+     [
+      "joustavuudesta|odotus",
+      "Joustavuus on kilpailuetu työnantajille."
+     ],
+     [
+      "eroavat|kohtaamispaikoiksi",
+      "Toimiston uusi rooli on kiinnostava ajatus."
+     ]
+    ],
+    "re": "Arvioikaa etätyön tulevaisuutta.",
+    "next": null
+   }
+  },
+  "end": "Mielenkiintoisia näkemyksiä. Jatketaan keskustelua kahvitauolla!"
+ },
+ {
+  "id": "fi-tekoaly-tyoelama",
+  "em": "🤖",
+  "lv": "C1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Tekoäly ja työelämä",
+  "tr": "AI and working life",
+  "role": "a discussion partner",
+  "words": [
+   "tekoäly",
+   "rutiinitehtävä",
+   "osaamisvaatimus",
+   "sääntely",
+   "läpinäkyvyys",
+   "tuottavuus",
+   "eettinen",
+   "sopeutuminen"
+  ],
+  "phrases": [
+   [
+    "Vaikutukset kohdistuvat ennen kaikkea rutiinitehtäviin.",
+    "The effects mainly concern routine tasks."
+   ],
+   [
+    "Ratkaisevaa on, miten hyödyt jaetaan.",
+    "What matters is how the benefits are shared."
+   ],
+   [
+    "Kriittinen ajattelu korostuu entisestään.",
+    "Critical thinking becomes even more important."
+   ],
+   [
+    "Sääntely on välttämätöntä ihmisten oikeuksien turvaamiseksi.",
+    "Regulation is essential to safeguard people's rights."
+   ],
+   [
+    "Jatkuva oppiminen on paras turva.",
+    "Continuous learning is the best safeguard."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Tekoäly muuttaa työelämää nopeasti. Miten arvioit sen vaikutuksia omaan alaasi?",
+    "o": [
+     "Vaikutukset ovat merkittäviä, mutta ne kohdistuvat ennen kaikkea rutiinitehtäviin.",
+     "Tekoäly tehostaa työtä, vaikka samalla osaamisvaatimukset muuttuvat perusteellisesti.",
+     "Suhtaudun kehitykseen varauksella, koska muutoksen nopeus ylittää koulutuksen kyvyn pysyä mukana."
+    ],
+    "min": 7,
+    "kw": [
+     "rutiinitehtäviin",
+     "osaamisvaatimukset"
+    ],
+    "br": [
+     [
+      "rutiinitehtäviin|tehostaa",
+      "Rutiinien automatisointi vapauttaa aikaa vaativampaan työhön. Onko työpaikkojen katoamisen huoli perusteltu?"
+     ],
+     [
+      "varauksella|nopeus",
+      "Muutoksen nopeus on todellinen haaste. Onko huoli työpaikoista mielestäsi perusteltu?"
+     ]
+    ],
+    "re": "Arvioikaa tekoälyn vaikutuksia alaasi.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Väitetään usein, että tekoäly vie työpaikat. Onko huoli mielestäsi perusteltu?",
+    "o": [
+     "Huoli on osittain perusteltu, vaikka historia osoittaa työn muuntuvan eikä katoavan kokonaan.",
+     "Ratkaisevaa on, miten tuottavuuden hyödyt jaetaan yhteiskunnassa.",
+     "Siirtymävaihe voi olla kivulias niille, joiden osaaminen vanhenee nopeasti."
+    ],
+    "min": 7,
+    "kw": [
+     "perusteltu",
+     "tuottavuuden"
+    ],
+    "br": [
+     [
+      "osittain|muuntuvan",
+      "Työn muuntuminen on historiallinen tosiasia. Millainen osaaminen korostuu tulevaisuudessa?"
+     ],
+     [
+      "jaetaan|kivulias",
+      "Hyötyjen jakautuminen on keskeinen kysymys. Millainen osaaminen korostuu?"
+     ]
+    ],
+    "re": "Ottakaa kantaa työpaikkahuoleen.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Millainen osaaminen korostuu, kun koneet hoitavat yhä enemmän tehtäviä?",
+    "o": [
+     "Kriittinen ajattelu ja kyky arvioida tiedon luotettavuutta korostuvat entisestään.",
+     "Ihmisten välinen vuorovaikutus ja eettinen harkinta säilyvät keskeisinä.",
+     "Luovuus yhdistettynä tekniseen ymmärrykseen on vahva yhdistelmä."
+    ],
+    "min": 7,
+    "kw": [
+     "kriittinen ajattelu",
+     "eettinen"
+    ],
+    "br": [
+     [
+      "kriittinen|luotettavuutta",
+      "Tiedon arviointi on entistä tärkeämpää. Pitäisikö tekoälyä säännellä tiukemmin?"
+     ],
+     [
+      "vuorovaikutus|luovuus",
+      "Inhimilliset taidot säilyvät arvokkaina. Entä sääntelyn tarve?"
+     ]
+    ],
+    "re": "Kertokaa tulevaisuuden osaamisesta.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Pitäisikö tekoälyn käyttöä säännellä nykyistä tiukemmin?",
+    "o": [
+     "Sääntely on välttämätöntä erityisesti silloin, kun päätökset vaikuttavat ihmisten oikeuksiin.",
+     "Liian tiukka sääntely voi kuitenkin hidastaa hyödyllistä innovaatiota.",
+     "Läpinäkyvyys ja vastuun selkeä määrittely ovat tärkeämpiä kuin yksityiskohtaiset kiellot."
+    ],
+    "min": 7,
+    "kw": [
+     "sääntely",
+     "läpinäkyvyys"
+    ],
+    "br": [
+     [
+      "välttämätöntä|oikeuksiin",
+      "Oikeuksien turvaaminen on ensisijaista. Miten yksilö voi valmistautua muutokseen?"
+     ],
+     [
+      "hidastaa|läpinäkyvyys",
+      "Tasapainon löytäminen on vaikeaa. Miten yksilö voi valmistautua?"
+     ]
+    ],
+    "re": "Ottakaa kantaa sääntelyyn.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Miten yksilö voi valmistautua tähän muutokseen?",
+    "o": [
+     "Jatkuva oppiminen ja oman osaamisen päivittäminen ovat paras turva.",
+     "Kannattaa opetella käyttämään uusia työkaluja sen sijaan, että pelkäisi niitä.",
+     "Verkostot ja monipuolinen kokemus auttavat sopeutumaan."
+    ],
+    "min": 6,
+    "kw": [
+     "jatkuva oppiminen",
+     "sopeutumaan"
+    ],
+    "br": [
+     [
+      "oppiminen|päivittäminen",
+      "Oppimisen jatkuvuus on avainasemassa."
+     ],
+     [
+      "työkaluja|verkostot",
+      "Käytännönläheinen asenne auttaa pitkälle."
+     ]
+    ],
+    "re": "Kertokaa valmistautumisesta muutokseen.",
+    "next": null
+   }
+  },
+  "end": "Kiitos syvällisestä keskustelusta. Aihe ansaitsee jatkoa myöhemmin."
+ },
+ {
+  "id": "fi-koulutus-uudistus",
+  "em": "🎓",
+  "lv": "C1",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Koulutuksen tulevaisuus",
+  "tr": "The future of education",
+  "role": "a discussion partner",
+  "words": [
+   "koulutus",
+   "perustaito",
+   "kriittinen lukutaito",
+   "elinikäinen oppiminen",
+   "arviointi",
+   "keskittyminen",
+   "ohjaaja",
+   "vastuullinen"
+  ],
+  "phrases": [
+   [
+    "Koulun tehtävä on kasvattaa itsenäisesti ajattelevia kansalaisia.",
+    "The school's task is to educate independently thinking citizens."
+   ],
+   [
+    "Teoria ja käytäntö tukevat toisiaan.",
+    "Theory and practice support each other."
+   ],
+   [
+    "Teknologia mahdollistaa yksilöllisen etenemisen.",
+    "Technology enables individual progress."
+   ],
+   [
+    "Oppiminen ei pääty tutkintoon.",
+    "Learning does not end with a degree."
+   ],
+   [
+    "Arvioinnin tulisi tukea oppimista.",
+    "Assessment should support learning."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Koulutuksesta keskustellaan paljon. Mikä on mielestäsi koulun tärkein tehtävä nykyään?",
+    "o": [
+     "Koulun tehtävä on kasvattaa itsenäisesti ajattelevia ja vastuullisia kansalaisia.",
+     "Tiedon lisäksi koulun tulisi opettaa yhteistyötä ja kriittistä lukutaitoa.",
+     "Perustaitojen hallinta luo pohjan kaikelle myöhemmälle oppimiselle."
+    ],
+    "min": 7,
+    "kw": [
+     "itsenäisesti",
+     "perustaitojen"
+    ],
+    "br": [
+     [
+      "itsenäisesti|vastuullisia",
+      "Kansalaisuuteen kasvattaminen on keskeistä. Pitäisikö opetuksen painottua käytännön taitoihin?"
+     ],
+     [
+      "yhteistyötä|perustaitojen",
+      "Perustaidot ja yhteistyö kulkevat käsi kädessä. Entä teorian ja käytännön suhde?"
+     ]
+    ],
+    "re": "Kertokaa koulun tärkeimmästä tehtävästä.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Pitäisikö opetuksen painottua enemmän käytännön taitoihin kuin teoriaan?",
+    "o": [
+     "Vastakkainasettelu on keinotekoinen, koska teoria ja käytäntö tukevat toisiaan.",
+     "Käytännön taidot korostuvat, mutta ilman käsitteellistä ymmärrystä ne jäävät pinnallisiksi.",
+     "Painotuksen tulisi riippua oppilaan iästä ja tavoitteista."
+    ],
+    "min": 7,
+    "kw": [
+     "keinotekoinen",
+     "käsitteellistä"
+    ],
+    "br": [
+     [
+      "keinotekoinen|tukevat",
+      "Tasapaino on olennainen. Miten digitaaliset välineet ovat muuttaneet oppimista?"
+     ],
+     [
+      "pinnallisiksi|riippua",
+      "Ikä ja tavoitteet vaikuttavat todella. Entä teknologian vaikutus oppimiseen?"
+     ]
+    ],
+    "re": "Ottakaa kantaa teorian ja käytännön painotukseen.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Miten digitaaliset välineet ovat muuttaneet oppimista?",
+    "o": [
+     "Ne ovat avanneet pääsyn tietoon, mutta samalla keskittyminen on vaikeutunut.",
+     "Hyvin käytettynä teknologia mahdollistaa yksilöllisen etenemisen.",
+     "Opettajan rooli ohjaajana on korostunut tiedon jakamisen sijaan."
+    ],
+    "min": 6,
+    "kw": [
+     "keskittyminen",
+     "ohjaajana"
+    ],
+    "br": [
+     [
+      "pääsyn|keskittyminen",
+      "Keskittymisen vaikeutuminen on todellinen ongelma. Kuinka tärkeää elinikäinen oppiminen on?"
+     ],
+     [
+      "yksilöllisen|ohjaajana",
+      "Ohjaajan rooli korostuu. Entä elinikäisen oppimisen merkitys?"
+     ]
+    ],
+    "re": "Arvioikaa teknologian vaikutusta oppimiseen.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Kuinka tärkeää elinikäinen oppiminen on työuran kannalta?",
+    "o": [
+     "Se on välttämätöntä, koska ammatit muuttuvat yhden työuran aikana useasti.",
+     "Oppimisen ei pitäisi päättyä tutkintoon, vaan jatkua läpi elämän.",
+     "Työnantajien tulisi tukea kouluttautumista nykyistä järjestelmällisemmin."
+    ],
+    "min": 6,
+    "kw": [
+     "välttämätöntä",
+     "tutkintoon"
+    ],
+    "br": [
+     [
+      "välttämätöntä|muuttuvat",
+      "Ammattien muutos pakottaa oppimaan jatkuvasti. Jos saisit muuttaa yhden asian järjestelmässä, mikä se olisi?"
+     ],
+     [
+      "tutkintoon|järjestelmällisemmin",
+      "Työnantajien tuki on tärkeää. Minkä yhden asian muuttaisit järjestelmässä?"
+     ]
+    ],
+    "re": "Arvioikaa elinikäisen oppimisen merkitystä.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Jos saisit muuttaa yhden asian koulutusjärjestelmässä, mikä se olisi?",
+    "o": [
+     "Vähentäisin kiirettä ja lisäisin aikaa syvälliseen pohdintaan.",
+     "Varmistaisin, että jokainen lapsi saa tukea ajoissa.",
+     "Arviointia kehitettäisiin niin, että se tukee oppimista eikä vain mittaa sitä."
+    ],
+    "min": 7,
+    "kw": [
+     "kiirettä",
+     "arviointia"
+    ],
+    "br": [
+     [
+      "kiirettä|pohdintaan",
+      "Syvällinen pohdinta vaatii aikaa ja rauhaa."
+     ],
+     [
+      "tukea ajoissa|arviointia",
+      "Varhainen tuki on vaikuttavinta."
+     ]
+    ],
+    "re": "Kertokaa, mitä muuttaisitte järjestelmässä.",
+    "next": null
+   }
+  },
+  "end": "Kiitos ajatuksia herättävästä keskustelusta. Jatketaan aiheesta toisen kerran."
+ }
+]
