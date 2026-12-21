@@ -48,7 +48,7 @@ var nb = d.getElementById('qz-next'); nb.onclick = function () { if (last) done(
 }
 function done() {
 box.innerHTML = '<h2 id="qz-r" tabindex="-1">' + esc(fill(U.score, { r: right, n: set.length })) + '</h2><div class="bar" aria-hidden="true"><i style="width:' + Math.round(right / set.length * 100) + '%"></i></div>' +
-'<p>' + esc(U.full) + '</p><div class="row"><a class="btn" href="' + U.app + '" data-hit="' + esc(U.hit || 'tool_toeic_app') + '">' + esc(U.openApp) + ' →</a><button type="button" class="idk" id="qz-again">' + esc(U.again) + '</button></div>';
+'<p>' + esc(U.full) + '</p><div class="row"><a class="btn" href="' + esc(U.app) + '" data-hit="' + esc(U.hit || 'tool_toeic_app') + '">' + esc(U.openApp) + ' →</a><button type="button" class="idk" id="qz-again">' + esc(U.again) + '</button></div>';
 d.getElementById('qz-again').onclick = begin; d.getElementById('qz-r').focus();
 }
 // Phím tắt (máy tính): 1–4 / A–D chọn đáp án; Enter sang câu tiếp khi đã có giải thích; bỏ qua khi đang gõ hoặc giữ phím bổ trợ
