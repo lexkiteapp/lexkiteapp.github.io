@@ -49,7 +49,7 @@ fun GoalScreen(r: GoalPlan.Readiness, weekly: GoalPlan.Weekly, week: GoalPlan.We
                     LKProgress(r.pct / 100f, Modifier.fillMaxWidth(), c.secondary)
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                         Text(t(L10nKey.goalEstimate), style = LKType.bodyMd.toCompose(), color = c.onSurfaceVariant)
-                        Text(if (r.ofLabel.isEmpty()) r.curLabel else r.curLabel + " / " + r.ofLabel, style = LKType.bodyMd.toCompose(), color = c.onSurface, modifier = Modifier.testTag("goal-cur"))
+                        Text(if (r.ofLabel.isEmpty()) r.curLabel else ltr(r.curLabel + " / " + r.ofLabel), style = LKType.bodyMd.toCompose(), color = c.onSurface, modifier = Modifier.testTag("goal-cur"))
                     }
                     r.days?.let { Text(t.line(it), style = LKType.bodySm.toCompose(), color = c.onSurfaceVariant) }
                     Text(t.line(r.hours), style = LKType.bodySm.toCompose(), color = c.onSurfaceVariant)
@@ -81,7 +81,7 @@ fun GoalScreen(r: GoalPlan.Readiness, weekly: GoalPlan.Weekly, week: GoalPlan.We
                 Text(t(L10nKey.goalWeekTargets), style = LKType.titlePill.toCompose(), color = c.onSurface, modifier = Modifier.semantics { heading() })
                 Text(t(L10nKey.goalDayOfWeek, mapOf("d" to (week.dow + 1).toString())) + " · " + t(L10nKey.goalHrsWeek, mapOf("hrs" to hrsText(weekly.hrs))), style = LKType.bodySm.toCompose(), color = c.onSurfaceVariant, modifier = Modifier.testTag("goal-week"))
                 for ((k, name) in unitName) {
-                    val need = weekly.t[k] ?: 0; val done = (week.out[k] ?: 0.0).toInt(); val frac = done.toString() + " / " + need
+                    val need = weekly.t[k] ?: 0; val done = (week.out[k] ?: 0.0).toInt(); val frac = ltr(done.toString() + " / " + need)
                     if (need > 0) Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(LKSpacing.spaceXs)) {
                         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                             Text(t(name), style = LKType.bodyMd.toCompose(), color = c.onSurface, modifier = Modifier.weight(1f))
@@ -98,6 +98,9 @@ fun GoalScreen(r: GoalPlan.Readiness, weekly: GoalPlan.Weekly, week: GoalPlan.We
         }
     }
 }
+
+/** "a / b" keeps its order in right-to-left text (LRI … PDI). */
+private fun ltr(s: String): String = "\u2066" + s + "\u2069"
 
 /** One decimal at most, no trailing ".0" (web String(number)). */
 private fun hrsText(h: Double): String = if (h == Math.floor(h)) h.toLong().toString() else h.toString()
