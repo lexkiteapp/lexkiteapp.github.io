@@ -45,7 +45,7 @@ mk('abstract-articles-c1', 'academic', 19, 'C1', 'Mạo từ với danh từ tr�
 { type: 'formula', rows: [
 { label: 'Nghĩa chung: không mạo từ', parts: [ { t: 'N trừu tượng', c: 'subj' }, { t: 'V', c: 'verb' } ], ex: '[[Education]] shapes [[society]]. [[Nature]] has inspired artists for centuries.' },
 { label: 'The + N + of-phrase / mệnh đề: nghĩa đã giới hạn', parts: [ { t: 'the', c: 'adv' }, { t: 'N', c: 'subj' }, { t: 'of N / that…', c: 'obj' } ], ex: '[[The history of]] science is [[the story of]] curiosity.' },
-{ label: 'Thể chế = hoạt động: không mạo từ', parts: [ { t: 'in / at / to', c: 'adv' }, { t: 'prison / hospital / university', c: 'obj' } ], ex: 'He spent three years [[in prison]] and now works [[at university]].' },
+{ label: 'Thể chế = hoạt động: không mạo từ', parts: [ { t: 'in / at / to', c: 'adv' }, { t: 'prison / hospital / university', c: 'obj' } ], ex: 'He spent three years [[in prison]] and now studies [[at university]].' },
 { label: 'Thể chế = tòa nhà, nơi chốn: dùng the', parts: [ { t: 'the', c: 'adv' }, { t: 'prison / hospital / school', c: 'obj' } ], ex: 'I visited my aunt at [[the hospital]]. The bus stops outside [[the school]].' }
 ] },
 { type: 'uses', items: [
@@ -69,7 +69,7 @@ mk('abstract-articles-c1', 'academic', 19, 'C1', 'Mạo từ với danh từ tr�
 ['___ shapes society more than any other institution.', 'Education', ['The education', 'An education', 'Educations'], 'Nói chung về giáo dục, không giới hạn → không dùng mạo từ. The education cần giới hạn cụ thể; An education chỉ một nền giáo dục cụ thể; Educations sai số nhiều.'],
 ['___ of science is the story of curiosity.', 'The history', ['History', 'A history', 'Histories'], 'Danh từ history bị giới hạn bởi of science → the history of science. Dạng không mạo từ chỉ đúng khi nói chung (History repeats itself).'],
 ['He spent three years ___ for fraud.', 'in prison', ['in the prison', 'in a prison', 'to prison'], 'Nói về việc bị giam (hoạt động của thể chế) → in prison, không mạo từ. in the prison chỉ tòa nhà; in a prison không tự nhiên; to prison chỉ hướng đi, không hợp với spent … in.'],
-['The company has opened a new branch outside ___.', 'the hospital', ['hospital', 'a hospital', 'hospitals'], 'Nói về tòa nhà cụ thể → the hospital. Không mạo từ chỉ dùng khi nói đến hoạt động (in hospital = nằm viện).'],
+['The company has opened a new branch outside ___.', 'the hospital', ['hospital', 'an hospital', 'hospitals'], 'Nói về tòa nhà cụ thể → the hospital. Không mạo từ chỉ dùng khi nói đến hoạt động (in hospital = nằm viện).'],
 ['She received ___ and a deep understanding of the law.', 'a thorough education', ['thorough education', 'the thorough educations', 'an thorough education'], 'Danh từ trừu tượng không đếm được, khi có tính từ chỉ loại thì dùng a: a thorough education. Thiếu mạo từ, sai số nhiều hoặc sai an đều không đúng.'],
 ['___ we live in has changed beyond recognition.', 'The society', ['Society', 'A society', 'Societies'], 'Danh từ bị giới hạn bằng mệnh đề quan hệ (we live in) → the society. Society không mạo từ chỉ khi nói chung.'],
 ['He is studying economics ___.', 'at university', ['at the university', 'in university', 'to university'], 'At university nói về hoạt động học; at the university chỉ tòa nhà hoặc một trường cụ thể. in university và to university không đúng giới từ ở đây.'],
@@ -85,7 +85,7 @@ mk('abstract-articles-c1', 'academic', 19, 'C1', 'Mạo từ với danh từ tr�
 { t: 'fill', q: "He spent two years ___ prison for tax fraud. (in / in the)", a: ['in'], ex: 'Hoạt động của thể chế: in prison, không mạo từ.' },
 { t: 'fill', q: "I left my umbrella in the car outside ___ hospital. (a / the / –)", a: ['the'], ex: 'Tòa nhà cụ thể → the hospital.' },
 { t: 'rewrite', q: "A society should protect the children.", start: 'Society', a: ['Society should protect children.'], ex: 'Nói chung → danh từ trần.' },
-{ t: 'rewrite', q: "She received very thorough education.", start: 'She received', a: ['She received a thorough education.'], ex: 'Danh từ trừu tượng + tính từ chỉ loại → a.' },
+{ t: 'rewrite', q: "She received very thorough education.", start: 'She received', a: ['She received a thorough education.', 'She received a very thorough education.'], ex: 'Danh từ trừu tượng + tính từ chỉ loại → a.' },
 { t: 'combine', q: "Poverty limits access to education. This is true in many countries.", hint: 'Danh từ trần, which', a: ['Poverty limits access to education, which is true in many countries.', 'Poverty limits access to education, and this is true in many countries.'], ex: 'Nói chung → không mạo từ.' },
 { t: 'error', parts: ['The history', 'repeats itself', 'in many', 'ways.'], w: 0, fix: 'History', ex: 'History nói chung không mạo từ.' },
 { t: 'error', parts: ['He was sent', 'to the prison', 'for five', 'years.'], w: 1, fix: 'to prison', ex: 'Bị giam = hoạt động → không mạo từ.' },
@@ -195,8 +195,8 @@ mk('participle-absolute-c1', 'academic', 21, 'C1', 'Phân từ hoàn thành, b�
 { t: 'rewrite', q: "If the weather permits, we will sail tomorrow.", start: 'Weather', a: ['Weather permitting, we will sail tomorrow.'], ex: 'Cấu trúc tuyệt đối Weather permitting.' },
 { t: 'rewrite', q: "When the work was done, they went home.", start: 'The work', a: ['The work done, they went home.', 'The work completed, they went home.', 'The work finished, they went home.'], ex: 'Cấu trúc tuyệt đối: chủ ngữ riêng + V3.' },
 { t: 'combine', q: "Prices are rising. Few people can afford a home.", hint: 'With', a: ['With prices rising, few people can afford a home.'], ex: 'Mẫu with + danh từ + V-ing diễn tả hoàn cảnh.' },
-{ t: 'error', parts: ['Having finished', 'the report,', 'the computer', 'was switched off.'], w: 2, fix: 'she', ex: 'Phân từ treo: chủ ngữ phải là người hoàn thành báo cáo.' },
-{ t: 'error', parts: ['Having', 'not studied,', 'she failed', 'the test.'], w: 0, fix: 'Not having', ex: 'Phủ định: Not having + V3.' }
+{ t: 'error', parts: ['Having finished', 'the report,', 'the computer was switched', 'off.'], w: 2, fix: 'she switched the computer', ex: 'Phân từ treo: chủ ngữ phải là người hoàn thành báo cáo.' },
+{ t: 'error', parts: ['Having not', 'studied,', 'she failed', 'the test.'], w: 0, fix: 'Not having', ex: 'Phủ định: Not having + V3.' }
 ]);
 
 /* C1-9. Liên từ trang trọng */
