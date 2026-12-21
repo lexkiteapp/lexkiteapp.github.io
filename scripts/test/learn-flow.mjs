@@ -227,6 +227,7 @@ ok((await w.App.todayPlan()).some(x => x.href === '#/placement') && w.App.pathCu
     const a = v.querySelector('.path-reward a.btn.primary');
     ok(a && a.getAttribute('href') === '#/day/go' && /Bài tiếp theo|Next lesson/.test(a.textContent), 'màn kết: nút chính "Bài tiếp theo" → #/day/go: ' + (a && a.textContent)); }
   await go('#/path', 400);
+  for (let i = 0; i < 160 && $$('.node[data-day]').length <= 20; i++) await tick(50); // bản đồ vẽ dần 8 ngày/khung hình (path-day.js): máy CI bận thì 400 ms chưa đủ → chờ tới khi đủ nút (tối đa 8 s) thay vì đoán giờ
   ok($$('.node[data-day]').length > 20 && $('.node.current[aria-current=step]') && /Ngày 1|Day 1/.test($('.path-cta').textContent), 'bản đồ: nút Ngày + Ngày hiện tại + CTA: ' + $$('.node[data-day]').length + ' ' + !!$('.node.current') + ' ' + (($('.path-cta') || {}).textContent || ''));
 }
 
