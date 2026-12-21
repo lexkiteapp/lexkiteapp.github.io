@@ -11,9 +11,12 @@ import { fileURLToPath } from 'node:url';
 import { loadContent, ROOT } from '../lib/content-load.mjs';
 
 export const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], MIN_PCT = 0.95, OVER_GAP = 1;
+// Luật CỨNG (kiểm đột biến 21/12 – các kiểu này từng lọt cổng; không vào baseline): nhãn cấp phải hợp lệ, khoảng cấp ≤ 1 bậc, bài đủ dài,
+// từ ngoài kho ≤ 30 % (nhồi từ lạ/sai chính tả làm mẫu số rỗng), từ khó được miễn nhờ danh sách từ của bài ≤ 12 % số từ đã biết.
+const MIN_WORDS = 40, MAX_UNKNOWN = 0.3, MAX_TAUGHT = 0.12, MAX_SPAN = 1;
 const rank = l => LV.indexOf(String(l || '').slice(0, 2).toUpperCase()) + 1;
 export function topLevel(label) {
-  const s = String(label || ''), m = s.match(/[ABC][12]/g) || []; if (!m.length) return 0;
+  const s = String(label || '').toUpperCase(), m = s.match(/[ABC][12]/g) || []; if (!m.length) return 0;
   return Math.min(6, rank(m[m.length - 1]) + (/\+\s*$/.test(s) ? 1 : 0));
 }
 export const tokens = t => (String(t || '').replace(/<[^>]+>/g, ' ').match(/[A-Za-z][A-Za-z'’]*/g) || []).map(w => w.toLowerCase().replace(/’/g, "'"));
@@ -31,13 +34,23 @@ export function forms(w) { // dạng gốc có thể (không cần từ điển 
 }
 export const rankOf = (lex, w) => { for (const c of forms(w)) if (lex.has(c)) return lex.get(c); return 0; };
 export function analyze(text, level, lex, taught = new Set()) {
-  const L = topLevel(level); let known = 0, inLevel = 0, unknown = 0, total = 0; const over = new Map();
+  const L = topLevel(level); let known = 0, inLevel = 0, unknown = 0, total = 0, excused = 0; const over = new Map();
   for (const w of tokens(text)) {
     total++; const r = rankOf(lex, w); if (!r) { unknown++; continue; }
-    known++; if (r <= L || taught.has(w)) { inLevel++; continue; }
+    known++; if (r <= L || taught.has(w)) { inLevel++; if (r > L) excused++; continue; }
     if (r > L + OVER_GAP) over.set(w, r);
   }
-  return { L, total, known, unknown, pct: known ? inLevel / known : 1, over: [...over.keys()].sort() };
+  return { L, total, known, unknown, excused, pct: known ? inLevel / known : 1, over: [...over.keys()].sort() };
+}
+// Lỗi khuôn của một bài (không phụ thuộc baseline): trả về mảng lý do, rỗng = hợp lệ
+export function shape(level, a) {
+  const e = [], m = String(level || '').toUpperCase().match(/[ABC][12]/g) || [];
+  if (!a.L) e.push(`nhãn cấp "${level ?? ''}" không hợp lệ (cần A1…C2)`);
+  else if (rank(m[m.length - 1]) - rank(m[0]) > MAX_SPAN || rank(m[0]) > rank(m[m.length - 1])) e.push(`khoảng cấp "${level}" rộng hơn ${MAX_SPAN} bậc`);
+  if (a.total < MIN_WORDS) e.push(`bài chỉ ${a.total} từ < ${MIN_WORDS}`);
+  else if (a.unknown / a.total > MAX_UNKNOWN) e.push(`${Math.round(a.unknown / a.total * 100)} % từ ngoài kho > ${MAX_UNKNOWN * 100} % (từ lạ/sai chính tả không được đo cấp)`);
+  if (a.known && a.excused / a.known > MAX_TAUGHT) e.push(`${Math.round(a.excused / a.known * 100)} % từ vượt cấp được miễn nhờ danh sách từ của bài > ${MAX_TAUGHT * 100} %`);
+  return e;
 }
 export const bad = a => a.L > 0 && (a.pct < MIN_PCT || a.over.length > 0);
 const taughtOf = list => new Set((list || []).flatMap(x => tokens(typeof x === 'string' ? x : x?.w)));
@@ -52,6 +65,7 @@ export function check(units, lex, baseline = {}) {
   const errs = [], rows = [];
   for (const u of units) {
     const a = analyze(u.text, u.level, lex, u.taught), b = baseline[u.id]; rows.push({ id: u.id, level: u.level, ...a });
+    for (const m of shape(u.level, a)) errs.push(`${u.id}: ${m}`);
     if (!bad(a)) { if (b) errs.push(`${u.id}: đã đạt cấp ${u.level} – xoá khỏi level-fit.baseline.json (baseline chỉ giảm)`); continue; }
     if (!b) { errs.push(`${u.id} (${u.level}): ${(a.pct * 100).toFixed(1)} % từ trong cấp${a.pct < MIN_PCT ? ` < ${MIN_PCT * 100} %` : ''}${a.over.length ? `, từ vượt cấp: ${a.over.slice(0, 8).join(', ')}` : ''}`); continue; }
     const fresh = a.over.filter(w => !(b.over || []).includes(w));
