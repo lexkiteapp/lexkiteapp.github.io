@@ -184,7 +184,8 @@ class MainActivity : ComponentActivity() {
 
     private fun slots(lang: String, onLanguage: () -> Unit) = ShellSlots(
         today = { open -> TodayRoute(lang, open, onLanguage) },
-        me = { open -> MeRoute { open("settings") } },
+        me = { open -> MeRoute({ open("settings") }, { open("stats") }) },
+        stats = { onExit -> StatsRoute(onExit) },
         settings = { sec, onExit, open -> SettingsRoute(sec, lang, onExit, open, onLanguage) },
         lesson = { story, onExit ->
             val dark = com.lexkite.app.design.LocalLKColors.current.dark
@@ -288,7 +289,7 @@ class MainActivity : ComponentActivity() {
     private fun blocksOf(cfg: JsonObject?): List<String>? = (cfg?.get("blocks") as? JsonArray)?.mapNotNull { ((it as? JsonObject)?.get("type") as? JsonPrimitive)?.content }?.takeIf { it.isNotEmpty() }
 
     @Composable
-    private fun MeRoute(onSettings: () -> Unit) {
+    private fun MeRoute(onSettings: () -> Unit, onStats: () -> Unit) {
         val user by app.auth.user.collectAsState()
         val sync by app.syncEngine.status.collectAsState()
         var busy by remember { mutableStateOf(false) }
@@ -307,7 +308,15 @@ class MainActivity : ComponentActivity() {
             override fun signOut() { scope.launch { app.syncEngine.sync("signout"); app.auth.signOut(); app.syncEngine.reset(); notice = true } }
             override fun syncNow() { scope.launch { app.syncEngine.sync("manual") } }
             override fun chooseAccount(merge: Boolean) { scope.launch { app.syncEngine.chooseAccount(merge); app.syncEngine.sync("account") } }
-        }, onSettings = onSettings)
+        }, onSettings = onSettings, onStats = onStats)
+    }
+
+    @Composable
+    private fun StatsRoute(onExit: () -> Unit) {
+        val version by app.store.version.collectAsState()
+        var st by remember { mutableStateOf<com.lexkite.app.core.stats.StatsState?>(null) }
+        LaunchedEffect(version) { st = com.lexkite.app.core.stats.StatsModel.compute(app.store.doc(), System.currentTimeMillis()) }
+        st?.let { com.lexkite.app.feature.me.StatsScreen(it, onExit) }
     }
 
     /** P11 settings: synced values in the shared `settings` document (web keys), theme / language / haptics on this device (AppPrefs). */
