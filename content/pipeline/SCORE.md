@@ -2,16 +2,16 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 94.3 / 100**
+**Tổng: 84.5 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
-| Kho từ | **87.6** | 86.2 | 87.6% | 100% | 0 |
+| Kho từ | **0** | 86.2 | 87.6% | 0% | 0 |
 | Ngữ pháp | **100** | 100 | 100% | 100% | 0 |
 | Giao tiếp | **100** | 100 | 100% | 100% | 0 |
 | 4 kỹ năng | **100** | 100 | 100% | 100% | 0 |
 | Đề thi | **100** | 100 | 100% | 100% | 0 |
-| Chất lượng đề | **97.1** | 97 | 97.1% | 100% | 0 |
+| Chất lượng đề | **97.1** | 97.1 | 97.1% | 100% | 0 |
 | Khung Can-do | **85.2** | 85.2 | 85.2% | 100% | 0 |
 | Dễ học – dễ nhớ | **95** | 95 | 95% | 100% | 0 |
 | i18n | **83.5** | 83.5 | 83.5% | 100% | 0 |
@@ -25,11 +25,11 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Đích pt | **100** | 100 | 100% | 100% | 0 |
 | Ngang EN es | **87.5** | 87.5 | 87.5% | 100% | 0 |
 | Ngang EN fr | **83.7** | 83.7 | 83.7% | 100% | 0 |
-| Ngang EN ja | **70.4** | 67 | 70.4% | 100% | 0 |
-| Ngang EN ko | **67.8** | 64.6 | 67.8% | 100% | 0 |
+| Ngang EN ja | **70.4** | 70.4 | 70.4% | 100% | 0 |
+| Ngang EN ko | **67.8** | 67.8 | 67.8% | 100% | 0 |
 | Ngang EN pt | **82.6** | 82.6 | 82.6% | 100% | 0 |
 | Ngôn ngữ đích | **99.8** | 99.8 | 0% | 100% | 0 |
-| Đích ngang tiếng Anh | **78.4** | 77.1 | 0% | 100% | 0 |
+| Đích ngang tiếng Anh | **78.4** | 78.4 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -105,8 +105,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | JLPT 読解 | 163 / 150 | 100% | 0 |
 | TOPIK II 읽기 | 60 / 60 | 100% | 0 |
 | Cambridge A2 (chưa làm) | 6 / 6 | 100% | 8 |
-| Cambridge B1 (chưa làm) | 6 / 6 | 100% | 8 |
-| Cambridge B2 (chưa làm) | 6 / 6 | 100% | 8 |
+| Cambridge B1 (chưa làm) | 7 / 6 | 100% | 8 |
+| Cambridge B2 (chưa làm) | 8 / 6 | 100% | 8 |
 | Cambridge C1 (chưa làm) | 8 / 6 | 100% | 8 |
 | Cambridge C2 (chưa làm) | 6 / 6 | 100% | 8 |
 
@@ -116,8 +116,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | đáp án cân bằng vị trí (lệch ≤ 3 %) | 100 / 100 | 100% | 15 |
 | đáp án đúng không lộ qua độ dài (≤ 10 %) | 100 / 100 | 100% | 20 |
-| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 98.3 / 100 | 98% | 15 |
-| không trùng câu / đáp án nhiễu trùng | 95.2 / 100 | 95% | 15 |
+| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 98.4 / 100 | 98% | 15 |
+| không trùng câu / đáp án nhiễu trùng | 95.3 / 100 | 95% | 15 |
 | qua giám khảo LLM (mẫu ≥ 1.500) (chưa làm) | 94.4 / 100 | 94% | 35 |
 
 ## Khung Can-do

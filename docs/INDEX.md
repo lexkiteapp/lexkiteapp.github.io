@@ -52,8 +52,11 @@
 - [welcome](specs/welcome.md) — màn chào + thiết lập lần đầu: ai thấy gì, đi đâu; đọc khi sửa welcome.js, onboard.js, gen-hero
 - [first-lesson-3min](specs/first-lesson-3min.md) — bài đầu 3 phút cho người mới: 4 từ nội dung, ≤15 bước; đọc khi sửa firstlesson.js, path-day.js go, study.js runLearn
 - [kokoro-on-device](specs/kokoro-on-device.md) — Kokoro chạy trên máy (kokoro-js, Web Worker) cho chữ chưa có file dựng sẵn: cấp máy, tải lười, R2, cờ kl/kl_pct, lùi giọng máy; đọc khi: sửa web/js/klocal*.js, bật/tắt từ xa
+- [community](specs/community.md) — Spec Cộng đồng người học 3/11: phòng học, chat, phòng nói WebRTC, mời bạn/bạn học, học chung, an toàn + tuổi, $0 (DO/D1/TURN), 7 đợt sau cờ `community`; đọc khi: làm bất kỳ phần nào của #/community
+- [play-learn](specs/play-learn.md) — Spec vừa chơi vừa học 3/11: benchmark 6 app, lớp phản hồi (âm −16 LUFS, rung, reduced-motion), Thử thách 60 giây trên SRS thật + thách đấu bạn, mốc M1–M3, gate CI; đọc khi: thêm mini-game/âm thanh/hiệu ứng phản hồi
 - [game-system](specs/game-system.md) — Hệ thống game hoá chung 22/11: kiểm kê XP/chuỗi/giải/mini-game/âm, một luật thưởng Game.xpFor, 5 phần PR; đọc khi: sửa XP/chuỗi/giải/huy hiệu/combo/màn hoàn thành
 - [outcomes-3-6m](specs/outcomes-3-6m.md) — Đầu ra 3–6 tháng: vòng ngày nói + viết, lộ trình 12/24 tuần, lỗi → SRS, bài đo 4 tuần/lần #/outcome (mốc 1); đọc khi: làm lộ trình/nhiệm vụ nói-viết/đo tiến bộ/phần thưởng
+- [cando-monthly](specs/cando-monthly.md) — Báo cáo tiến độ có đầu ra + bài Can-do hằng tháng #/cando + chứng nhận chia sẻ (ROADMAP #14); đọc khi: sửa #/stats tuần, #/cando, thẻ chia sẻ cando
 - [CAPACITY.md](CAPACITY.md) — Chi phí Cloudflare theo người dùng (đo bằng Miniflare, không dội production), kiến trúc mở rộng; đọc khi: lập kế hoạch tải/chi phí hoặc thêm endpoint đọc/ghi D1
 - [CODEMAP.md](CODEMAP.md) — Bản đồ mã nguồn tự sinh (khu vực, god node, route, workflow, test, sửa-ở-đâu; json đầy đủ docs/codemap.json); đọc khi: ĐẦU MỖI PHIÊN, trước khi tìm code
 - [CI-RUNNERS.md](CI-RUNNERS.md) — Ngân sách 40 runner GitHub Pro (repo giữ công khai): việc nền ≤ ~20 (max-parallel), concurrency PR hủy lượt cũ, prod-release 1 lượt chờ, lượt ma queued; đọc khi: thêm workflow ma trận/nền hoặc check PR phải xếp hàng
@@ -100,12 +103,12 @@
 - [JOBS.md](JOBS.md) — Sổ việc nền & điều phối, SINH TỰ ĐỘNG từ infra/jobs.json (không sửa tay): luật, tài nguyên, lịch UTC, đồ thị kho từ; đọc khi: thêm cron/CI nền
 - [LESSON-ENGINE.md](LESSON-ENGINE.md) — Bài học trộn bài tập nhỏ #/lesson (nghe chọn từ, xếp câu, nói theo, ảnh→nói, dịch ô chữ): cá nhân hóa từ FSRS + add-on, lỗi cũ, COMBO, Giải thích 0 AI, Ama/Carlos sprite, cờ…; đọc khi: sửa/mở rộng màn bài học
 - [LESSON-UX-V2.md](LESSON-UX-V2.md) — Bài học v2 kiểu Duolingo: ma trận dạng bài, luật nội dung CI, bản dịch 15 ngôn ngữ; đọc khi: sửa đề/gợi ý/dạng bài
-- [NATIVE-PARITY.md](NATIVE-PARITY.md) — Bảng parity native iOS/Android thật (22/31 xong, 9 còn lại, mức khó, thứ tự làm); đọc khi chọn việc cho `native/`.
 - [SAY-NATIVE.md](SAY-NATIVE.md) — Say it like a native: thẻ 2 mặt #/say (Stitch v2 say-front/back, Ama/Carlos 2D, nghĩa 15 ngôn ngữ trên CI, chia sẻ 1:1/4:5) + video react
 - [CALL.md](CALL.md) — Cuộc gọi Ama/Carlos #/call (kịch bản IELTS/TOEIC rẽ nhánh, nhận dạng trên máy, tổng kết sửa lỗi, luyện lại câu yếu) + nhịp câu/shadowing phát âm; đọc khi: sửa call*.js, pron/coach.js, pron/rhythm.js
 - [call-realtime](specs/call-realtime.md) — Call thời gian thực (cờ lk.call_rt): Silero VAD trên máy, nói chen, câu đệm, phản hồi kiểu bản xứ, nói tự do có rào; đọc khi: sửa call/{endpoint,rt,fillers}.js, call-rt.yml
 - [LEARNING-PATH.md](LEARNING-PATH.md) — Lộ trình bản đồ chặng (cờ ux1): tâm lý người học → luật (SDT, flow, FSRS, i+1, chống nản), chặng theo mục tiêu thi + trình độ, nút kiểm tra kỹ năng thi; đọc khi: sửa thứ tự chặng/nút bản đồ hoặc 5 tab ux1
-- [TARGET-PARITY.md](TARGET-PARITY.md) — Kiểm kê es/fr/ja/ko/pt so với phần tiếng Anh + Duolingo, bảng thiếu P1–P9, chuẩn "Ngang EN"; đọc khi làm khóa ngôn ngữ đích.
+- [NATIVE-PARITY.md](NATIVE-PARITY.md) — Bảng parity native iOS/Android thật (22/31 xong, 9 còn lại, mức khó, thứ tự làm); đọc khi chọn việc cho `native/`.
+- [TARGET-PARITY.md](TARGET-PARITY.md) — Kiểm kê es/fr/ja/ko/pt so với phần tiếng Anh + ý tưởng Duolingo, bảng thiếu P1–P9 theo tác động, chuẩn score "Ngang EN"; đọc khi làm bất kỳ việc gì cho khóa ngôn ngữ đích.
 - [LEXICON.md](LEXICON.md) — Kho từ vựng một nguồn sự thật: quy tắc chuẩn hóa build-lexicon, CEFR, nghĩa 13 ngôn ngữ, giọng đọc, hiển thị, ảnh minh họa; đọc khi: sửa từ vựng/nghĩa/ảnh từ
 - [MEDIA-QA-RUBRIC.md](MEDIA-QA-RUBRIC.md) — Thang chấm 100 cho tài nguyên nhân vật & video: ảnh nhân vật, bối cảnh, video, Call Mia, vòng lặp sau đăng; chỉ dùng khi ≥ 90; đọc khi: chấm lô ảnh/video
 - [PERF-SCROLL.md](PERF-SCROLL.md) — Hiệu năng web: cuộn mượt (luật khung màn, content-visibility, cổng scroll-perf) + tải trang 6 route (LCP/TBT/CLS/INP/byte trên lexkite.com, danh sách việc theo lợi ích).
@@ -128,15 +131,15 @@
 - [referral](specs/referral.md) — Vòng giới thiệu: link mời, thưởng XP + đóng băng chuỗi hai phía, trần chống lạm dụng; đọc khi: sửa nút mời, api/ref.js.
 - [friends](specs/friends.md) — Spec bạn bè + streak đôi (chỉ spec, chưa code): kết bạn bằng link mời, trần 50, D1; đọc khi: định làm xã hội
 - [score-card](specs/score-card.md) — Thử thách nói 30 giây: thẻ điểm Canvas + link /c/<id> so điểm với bạn, chấm bằng Speak.score; đọc khi: sửa score30, api/challenge.js, functions/c, sự kiện sc_*.
-- [voice-diary](specs/voice-diary.md) — Nhật ký giọng nói: thu 1 câu ở mốc 7–90 ngày, video 9:16 trên máy; đọc khi: sửa cpack/diary-app, vd_*.
-- [voice-diary-video](specs/voice-diary-video.md) — Video Day 1 vs Day 30 (mẫu progress, 30 tập viết sẵn); đọc khi: sửa progress.json/T_progress.
+- [long-audio-ingest](specs/long-audio-ingest.md) — Nạp Muse lớp `long` (nghe thi + hội thoại 10–90 s, khóa = id) + màn #/longaudio; đọc khi: sửa plan.mjs/ingest.py/merge.mjs lớp G, cpack/longaudio.
 - [seo-topic-hubs](specs/seo-topic-hubs.md) — Spec trang chủ đề từ vựng /<lang>/words/topic/<id>: danh sách từ index được theo chủ đề, link ngược, thiết kế Stitch Kit; đọc khi: sửa khối chủ đề trong build-seo-pages.mjs
 - [ielts-band-calculator](specs/ielts-band-calculator.md) — Spec máy tính band IELTS 15 ngôn ngữ (điểm thô → band, làm tròn 0,5, JS lười, thêm vào build-tools); đọc khi: sửa ielts-band.json/lib/JS hoặc khối band trong content/tools/i18n
 - [words-off-pages](specs/words-off-pages.md) — Spec chuyển trang từ 13 ngôn ngữ sang R2 + Pages Function (giữ URL); đọc khi: làm SEO-ARCH § Ngân sách file
 - [words-noindex-dynamic](specs/words-noindex-dynamic.md) — Trang từ noindex R2 dựng từ shard; đọc khi: sửa noindex /words/
 - [words-noindex-en](specs/words-noindex-en.md) — noindex en từ shard; đọc khi: dist chạm 18.000 file
+- [notifications](specs/notifications.md) — Chuẩn mọi thông báo (push, nhắc học, toast, banner, báo lỗi): hỏi quyền sau giá trị, tắt dễ, ≤1/ngày, giọng không dọa, toast một-cái có nút sửa, 15 ngôn ngữ;…; đọc khi: thêm/sửa thông báo/toast
+- [exit-button](specs/exit-button.md) — Lối thoát mọi màn học: nút X/Quay lại ở top-bar, Esc, back hệ thống, vuốt iOS, hỏi nhẹ khi đang dở (module web/js/exit-guard.js); đọc khi: thêm màn học/route mới, sửa top-bar màn học, exit-sweep đỏ
 - [Khung học chung Next/Back + xếp câu, điền từ](specs/learn-flow-nav.md) — hiện trạng điều hướng ~30 màn học, Enter/thanh FOCUS, ChoiceKit tiles/accept, cổng nav-sweep; đọc khi thêm/sửa màn học hoặc nav-sweep đỏ
-- [target-language](specs/target-language.md) — Ngôn ngữ đích (pt-BR, thử): Target/tl khác ngôn ngữ nghĩa, khóa thẻ `pt:`, giọng theo bảng, Kokoro + espeak pt-br, 30 từ mẫu, cờ…; đọc khi: đụng thẻ/SRS, giọng, nội dung ngôn ngữ đích
 - [content-lots.md](content-lots.md) — Lô nội dung cho phiên Sonnet (lộ trình SCORE ≥ 95): file riêng, mẫu chuẩn, cổng, token, điểm/công; đọc khi mở/soát một lô nội dung
 - [sense-v2](specs/sense-v2.md) — Mô hình nghĩa từ v2 (P0.2): nhiều nghĩa/từ#loại, CEFR theo nghĩa, ví dụ theo độ dài cấp, collocation, pattern, register, họ từ; cổng sense-check; đọc khi sửa/sinh content/lexicon/senses.json
 - [mediation](specs/mediation.md) — Trung gian (O3): định dạng content/mediation/m<NN>.json gắn Can-do M.*, nguồn theo cấp, ý cần/ý bỏ, bài mẫu; cổng mediation-check; đọc khi viết/soát lô S-MED hoặc làm màn luyện trung gian
@@ -145,11 +148,13 @@
 - [portuguese-course](specs/portuguese-course.md) — Khóa tiếng Bồ Đào Nha Brazil (tl `pt`): cùng engine es/fr, đợt W0–W7; đọc khi đụng `content/target/pt/`.
 - [target-gap](specs/target-gap-es-fr-pt.md) — Còn thiếu es/fr/pt.
 - [tl-hubs](specs/tl-hubs.md) — Hub tab đích.
+- [japanese-course](specs/japanese-course.md) — Khóa tiếng Nhật (tl `ja`, JLPT N5→N1) cho 14 ngôn ngữ: cùng engine es/fr, đặc thù chữ viết ở `scripts/target/ja-kana.mjs` (kana → romaji/IPA, mora, furigana, chấm IME), 8 đợt W0–W7; đọc khi đụng `content/target/ja/`.
 - [japanese-exam-w5](specs/japanese-exam-w5.md) — W5 luyện theo định dạng JLPT N5→N1 (spec, chờ duyệt); đọc khi làm thi thử tiếng Nhật
 - [korean-course](specs/korean-course.md) — Khóa tiếng Hàn (tl `ko`, TOPIK 1→6): như es/fr/ja, đặc thù ở `ko-hangul.mjs`; đọc khi đụng `content/target/ko/`. 6 phần: [g6](specs/grammar-6part-tl.md).
 - [korean-hangul-screen](specs/korean-hangul-screen.md) — Spec màn bài Hangul ko (3 màn, dữ liệu, cổng, lô); đọc khi làm bài Hangul/W1a của khóa ko.
 - [german-course](specs/german-course.md) · [chinese](specs/chinese-course.md) · [finnish](specs/finnish-course.md) — khóa de/zh/fi; đọc khi đụng content/target/<tl>
 - [spanish-exam-w5](specs/spanish-exam-w5.md) — W5 luyện định dạng DELE/SIELE (spec + trạng thái đợt 1); đọc khi làm thi thử TBN
+- [content-private](specs/content-private.md) — Chuyển đề/lời giải/bài học/kho từ sang repo private lexkite-content ($0, runner public + deploy key, fixtures, cổng chống lộ); đọc khi: sửa dữ liệu nội dung, workflow sinh nội dung, build/deploy hoặc job đỏ content-leak
 - [REPORTS.md](REPORTS.md) — Báo lỗi người dùng (Report a problem): mã LX-xxxx, link #/report/<mã>, AI phân loại nền, ưu tiên và Claude Code xử lý; đọc khi: sửa luồng báo lỗi
 - [BACKUP.md](BACKUP.md) — Kiểm kê sao lưu theo loại dữ liệu: nguồn gốc, bản sao (ở đâu, bao lâu, diễn tập), RPO/RTO, lỗ hổng + kế hoạch đóng, bundle tăng dần + gương git ngoài GitHub; đọc khi: thêm loại dữ liệu mới hoặc khôi phục
 - [ROLLBACK.md](ROLLBACK.md) — Sao lưu & khôi phục nhanh: mục 0 làm đúng thứ tự khi có sự cố; rollback Pages, git, D1 Time Travel, app/add-on, kho âm thanh; đọc khi: CÓ SỰ CỐ hoặc cần khôi phục
@@ -190,6 +195,7 @@
 - [MUSE.md](MUSE.md) — Muse thu âm giáo viên Emma/James: CSV lô `docs/muse/`, nạp qua audio-v3.yml `muse_branch` thành `-s3`; đọc khi: gửi lô thu hoặc nạp zip Muse
 - [specs/muse-teacher-lines.md](specs/muse-teacher-lines.md) — Lời giáo viên cố định bằng bản thu Muse (`KVoice.teacherLine`, cờ `teacher_lines`); đọc khi: nối thêm màn
 - [muse/AUDIO-HOSTING.md](muse/AUDIO-HOSTING.md) — Lưu trữ + phát 46k bản thu Muse (kho Pages m2/m3/m5, rollback bằng chỉ mục); đọc khi: thêm lô Muse
+- [audio-quality](specs/audio-quality.md) — Chất lượng giọng đọc/phát âm/nghe: điểm hiện tại theo mảng (~64/100), 5 nâng cấp $0 lên 100, có nên dùng ElevenLabs (giá, điều khoản); đọc khi: sửa giọng đọc, chấm phát âm, nghe, TTS trả phí
 - [ci-fast-lane](specs/ci-fast-lane.md) — CI làn nhanh + nặng một lần: PR chỉ chạy làn nhanh (≤10 phút), việc nặng ở merge queue, không bỏ check nào; đọc khi: sửa merge-queue.yml, required-gate, heavy-gate, thêm workflow nặng
 - [media-one-source](specs/media-one-source.md) — Một kịch bản → 4 đầu ra (video nhúng, dọc, podcast MP3+RSS, truyện đọc): ánh xạ, QC, chỗ đặt trong app, thước đo; đọc khi thêm đầu ra
 - [lexkite-city](specs/lexkite-city.md) — truyện tranh `#/stories/city`
@@ -198,5 +204,5 @@
 - [YOUTUBE-AUDIT.md](YOUTUBE-AUDIT.md) — Hồ sơ soạn sẵn xin YouTube API audit + quota (câu trả lời form, phạm vi, lưu lượng, kịch bản video demo, việc sau khi duyệt); đọc khi: nộp form audit YouTube
 
 ## Phần còn lại của mục lục
-- [INDEX-ARCHIVE.md](INDEX-ARCHIVE.md) — Con trỏ tài liệu đã chuyển: thư mục con (agents/audits/legal/research/specs…) và docs/archive/ (tách từ INDEX khi chạm 45 KB); đọc khi: tìm hoặc thêm dòng mục lục của doc ở đó
+- [INDEX-ARCHIVE.md](INDEX-ARCHIVE.md) — Con trỏ tài liệu đã chuyển, thư mục con (agents/audits/legal/research/specs…), kho docs/archive/ (tách nguyên văn từ INDEX.md khi INDEX chạm 45 KB); đọc khi: tìm dòng mục lục của doc trong thư mục con hoặc archive, hoặc thêm doc mới ở đó
 - [learn-e2e](specs/learn-e2e.md) — E2E học thật web + mobile-web: bảng phủ luồng↔test, runner chỉ cho lỗ hổng, sweep lỗi S1–S3; đọc khi: sửa scripts/test/learn-e2e*, test học đỏ
