@@ -20,14 +20,15 @@ import { readIndex } from './sentence-audio/lib.mjs';
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf('--' + k); return i >= 0 ? args[i + 1] : d; };
-const keys = [...readIndex(path.join(root, 'web/cpack/audio/audio-index.js')).have]; // dạng nén Rice – chạy tệp (scripts/sentence-audio/keyset.mjs)
+const lr = (args.includes('--local') && process.env.LK_AUDIO_ROOT) || root; // gốc kiểm --local (mặc định: repo; scripts/test/audio-cdn-local.mjs dùng cây tạm)
+const keys = [...readIndex(path.join(lr, 'web/cpack/audio/audio-index.js')).have]; // dạng nén Rice – chạy tệp (scripts/sentence-audio/keyset.mjs)
 if (!keys.length) { console.error('audio-cdn-check: không đọc được LISTEN_AUDIO'); process.exit(1); }
 
 // --local (npm test, không mạng): chỉ mục đọc được + repo chính KHÔNG chứa mp3 (đã chuyển sang kho media – docs/STORAGE.md); đủ tệp trong kho: --media (pages.yml)
 if (args.includes('--local')) {
   const walk = d => fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]) : [];
-  const mp3 = walk(path.join(root, 'web/audio')).filter(f => f.endsWith('.mp3'));
-  const words = fs.existsSync(path.join(root, 'web/audio/w/index.txt')) ? fs.readFileSync(path.join(root, 'web/audio/w/index.txt'), 'utf8').split('\n').filter(Boolean).length : -1;
+  const mp3 = walk(path.join(lr, 'web/audio')).filter(f => f.endsWith('.mp3'));
+  const words = fs.existsSync(path.join(lr, 'web/audio/w/index.txt')) ? fs.readFileSync(path.join(lr, 'web/audio/w/index.txt'), 'utf8').split('\n').filter(Boolean).length : -1;
   console.log(`audio-cdn-check --local: ${keys.length} khóa câu · ${words} từ · mp3 trong repo chính: ${mp3.length}`);
   if (mp3.length || words < 0) { console.error('✗ mp3 phải nằm ở kho media (scripts/media/push.mjs), không ở web/audio/; web/audio/w/index.txt phải có'); process.exit(1); }
   process.exit(0);
