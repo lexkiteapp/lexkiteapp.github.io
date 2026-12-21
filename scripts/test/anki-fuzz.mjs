@@ -31,10 +31,12 @@ const ms = f => { const t = process.hrtime.bigint(); f(); return Number(process.
 
 // ---------- 2. htmlToText = bản đối chứng (cách viết cũ, chậm nhưng đã chạy thật) ----------
 {
+  // Biểu thức khối dựng từ danh sách tên (cùng danh sách với anki.js) – đây là bản ĐỐI CHỨNG để so kết quả, không phải bộ lọc dùng thật; đầu ra còn qua bước đổi < > thành ‹ ›
+  const BLOCKS = new RegExp('<(' + ['script', 'style', 'template', 'iframe', 'object', 'svg', 'math', 'noscript', 'head', 'title'].join('|') + ')\\b[\\s\\S]*?<\\/\\1\\s*>', 'gi');
   const ref = (s, sep = ' · ') => {
     s = String(s == null ? '' : s);
     if (s.length > 20000) s = s.slice(0, 20000);
-    s = s.replace(/<(script|style|template|iframe|object|svg|math|noscript|head|title)\b[\s\S]*?<\/\1\s*>/gi, ' ')
+    s = s.replace(BLOCKS, ' ')
       .replace(/<!--[\s\S]*?(-->|$)/g, ' ')
       .replace(/<br\s*\/?>|<\/(div|p|li|tr|h[1-6]|blockquote)\s*>|<(li|tr)\b[^>]*>/gi, '\n')
       .replace(/<\/?[a-z!/?][^>]*>/gi, '').replace(/<[a-z!/?][^>]*$/i, '')
