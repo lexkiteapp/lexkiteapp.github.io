@@ -1,14 +1,15 @@
 // 📏 Cổng "số đo không biến mất" (docs/RETENTION.md §10): phễu máy mới → câu đầu → xong bài 1 → D1 → D7 chỉ được thêm, không được mất.
 // (1) mọi mốc của phễu còn được phát ở máy khách + nhận ở máy chủ + đưa vào bảng digest; (2) tin hằng ngày mang bản gọn fdj, báo cáo tuần đọc lại đúng, không vid/PII;
 // (3) báo cáo tuần: điểm gãy, 3 ngưỡng chỉ nâng, thiếu ngày/thiếu mẫu không điền số giả; (4) workflow vẫn chạy hằng ngày + báo cáo tuần. Chạy trong npm test.
-import fs from 'node:fs'; import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { appSrc } from './lib/app-src.mjs';
 import { format, compact } from '../growth/funnel-digest.mjs';
 import { ALERT, MIN_N, parseDays, lastWeek, rollup, breakpoint, alerts, report } from '../growth/funnel-report.mjs';
 const rd = f => fs.readFileSync(f, 'utf8'), errs = []; let n = 0;
 const ok = (c, m) => { n++; if (!c) errs.push(m); };
 
 // 1) mốc đo còn nguyên cả 3 tầng: máy khách phát → máy chủ nhận → bảng digest
-const first = rd('web/js/firstlesson.js'), app = rd('web/js/app.js'), d0 = rd('web/js/d0.js'), hit = rd('functions/api/hit.js'), fun = rd('functions/api/_funnel.js'), dig = rd('scripts/growth/funnel-digest.mjs');
+const first = rd('web/js/firstlesson.js'), app = appSrc(), d0 = rd('web/js/d0.js'), hit = rd('functions/api/hit.js'), fun = rd('functions/api/_funnel.js'), dig = rd('scripts/growth/funnel-digest.mjs');
 ok(/habTrack\('onb_'\s*\+\s*name\)/.test(first) && /ev\('fl_done'\)|ev\('done'\)|onb_fl_done|'fl_done'/.test(first + app), 'firstlesson.js còn phát sự kiện onb_fl_* (xong bài 1)');
 ok(fs.existsSync('web/js/d0.js') && /sendBeacon|fetch/.test(d0) && /t:\s*'d0'/.test(d0), "web/js/d0.js còn gửi beacon t:'d0' (D1/D7 theo nhóm)");
 ok(/t:'d0'/.test(hit) && /d0Rows/.test(hit) && /attrStmts/.test(hit), 'hit.js còn nhận d0 + ghi vid_attr (attrStmts)');
