@@ -11,7 +11,7 @@
   // Tra bộ từ theo id bằng Map (bản đồ lộ trình gọi hàng nghìn… APP-NOTES §1
   let topIx = null;
   const topicOf = id => { if (!topIx || topIx.n !== TOPICS.length) { const m = new Map(); for (const t of TOPICS) if (!m.has(t.id)) m.set(t.id, t); topIx = { n: TOPICS.length, m }; } return topIx.m.get(id) || (App.subTopic && App.subTopic(id)); }; // + bài con lộ trình (path.js)
-  const inDeck = w => !!state.cards[Core.keyOf(w)]; // khoá kho thẻ (nháy cong, khoảng trắng) – không dùng toLowerCase (review-queue.mjs)
+  const inDeck = w => !!state.cards[Core.keyOf(w)]; // khóa kho thẻ (nháy cong, khoảng trắng) – không dùng toLowerCase (review-queue.mjs)
   const masteryDots = s => UI.masteryDots(s, SRS);
   // Nguồn gốc của từ → các bộ từ cá nhân tự động
   const ORIGINS = {
