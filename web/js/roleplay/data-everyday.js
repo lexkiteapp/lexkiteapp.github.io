@@ -16,7 +16,7 @@ vocab: [['next door', 'in the house or flat beside yours'], ['neighbour', 'a per
 turns: [
 { a: ['Hi! I\'m Emma. I live next door.', 'Hi there! I\'m Emma – I just moved in next door.', 'Hi! I\'m Emma – I\'ve just moved in next door, actually.'],
 h: ['Hi Emma! I\'m Sam. Nice to meet you.', 'Hi Emma, nice to meet you! I\'m Sam.', 'Oh hi, Emma! Lovely to meet you – I\'m Sam.'], tip: 'Chào lại và nói tên của bạn',
-br: [['nice to meet|meet you|hello|hi|i\'m|my name', 'Nice to meet you! Welcome to the building.'], ['pardon|sorry|again|repeat|what', 'I said hi, I\'m Emma from next door!']] },
+br: [['nice to meet|meet you|hello|hi|i\'m|my name', 'Nice to meet you! It\'s nice to know someone in the building.'], ['pardon|sorry|again|repeat|what', 'I said hi, I\'m Emma from next door!']] },
 { a: ['Nice to meet you too. Where are you from?', 'Nice to meet you too. So, where are you from?', 'Nice to meet you too! So where are you from originally?'],
 h: ['I\'m from Brazil.', 'I\'m from Brazil, from a city near Rio. How about you?', 'I\'m from Brazil originally, but I\'ve lived here for two years now. How about you?'], tip: 'Nói bạn đến từ đâu',
 br: [['from|brazil|vietnam|spain|japan|france|germany|city|country', 'Oh, very nice! I\'ve always wanted to visit.'], ['how about you|and you|what about you', 'I\'m from Bristol originally, but I\'ve lived here for five years.'], ['pardon|sorry|again|repeat|\\?', 'Which country or city are you from?']] },
@@ -48,7 +48,7 @@ h: ['Large, please.', 'Medium, please.', 'A medium, please – not too hot, if p
 br: [['small', 'Small – okay.'], ['medium', 'Medium – great.'], ['large|big', 'Large – okay.'], ['pardon|sorry|again|repeat|\\?', 'We have small, medium, or large. Which one?']] },
 { a: ['For here or to go?', 'Is that for here or to go?', 'Are you having that here or taking it away?'],
 h: ['For here, please.', 'For here, please. And can I have a croissant too?', 'I\'ll have it here, thanks. Could I also get a croissant?'], tip: 'Nói uống tại quán hay mang đi; có thể gọi thêm đồ ăn',
-br: [['croissant|cake|muffin|sandwich|cookie|pastry', 'Sure, no problem.'], ['go|take|away', 'Okay, I\'ll put a lid on it.'], ['here|stay|sit', 'Table service or sit anywhere you like.'], ['pardon|sorry|again|repeat|\\?', 'Are you drinking it here, or taking it away?']] },
+br: [['croissant|cake|muffin|sandwich|cookie|pastry', 'Sure, no problem.'], ['go|take|away', 'Okay, I\'ll put a lid on it.'], ['here|stay|sit', 'Great – sit anywhere you like.'], ['pardon|sorry|again|repeat|\\?', 'Are you drinking it here, or taking it away?']] },
 { a: ['That\'s five pounds fifty. Cash or card?', 'That comes to five fifty. Cash or card?', 'That\'ll be five pounds fifty altogether. Are you paying by card?'],
 h: ['Card, please.', 'Card, please. Here you are.', 'Yes, by card, please – can I just tap?'], tip: 'Chọn trả bằng tiền mặt hay thẻ',
 br: [['card|contactless|tap|apple|pay', 'Just tap on the machine, please.'], ['cash|notes|coins', 'Thank you, here is your change.'], ['pardon|sorry|again|repeat|how much|\\?', 'It\'s five pounds fifty. Would you like to pay with cash or card?']] },
