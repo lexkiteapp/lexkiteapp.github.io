@@ -247,7 +247,7 @@
   const fc = c => (stamped(c) ? c.fm : Math.max(cnum(c.srs && c.srs.last), cnum(c.added), cnum(c.mod))); // không dấu: đúng "hoạt động" của luật cũ
   const sc = c => (stamped(c) ? c.sm : cnum(c.srs && c.srs.last));
   const canon = v => JSON.stringify(v, (k, x) => (x && typeof x === 'object' && !Array.isArray(x) ? Object.fromEntries(Object.keys(x).sort().map(y => [y, x[y]])) : x)); // không phụ thuộc thứ tự khóa (thẻ trong bộ nhớ vs bản đã lưu)
-  const fieldsOf = c => { const { srs, rl, mod, fm, sm, ...rest } = c; return canon(rest); };
+  const fieldsOf = c => { const o = { ...c }; for (const k of ['srs', 'rl', 'mod', 'fm', 'sm']) delete o[k]; return canon(o); };
   // Ghi thẻ: so với bản đang lưu (old) để biết lần ghi này đổi trường, đổi srs hay cả hai; không đổi gì → giữ nguyên đồng hồ (không "sửa" giả)
   const stamp = (old, card, now) => {
     if (!old || typeof old !== 'object') { card.mod = now; return card; }

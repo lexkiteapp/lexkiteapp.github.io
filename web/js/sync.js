@@ -93,8 +93,8 @@
   const stamped = c => typeof c.fm === 'number' && typeof c.sm === 'number' && c.mod === Math.max(c.fm, c.sm);
   const fc = c => (stamped(c) ? c.fm : Math.max(cnum(c.srs && c.srs.last), cnum(c.added), cnum(c.mod))); // không dấu: đúng "hoạt động" của luật cũ
   const sc = c => (stamped(c) ? c.sm : cnum(c.srs && c.srs.last));
-  const fpart = c => { const { srs, rl, mod, fm, sm, ...rest } = c; return rest; };
-  const tkey = c => { const { contexts, ...rest } = fpart(c); return rest; }; // khóa phân xử khi hòa: bỏ contexts (đằng nào cũng hợp; bản qua mạng có thể thêm contexts: [])
+  const fpart = c => { const o = { ...c }; for (const k of ['srs', 'rl', 'mod', 'fm', 'sm']) delete o[k]; return o; };
+  const tkey = c => { const o = fpart(c); delete o.contexts; return o; }; // khóa phân xử khi hòa: bỏ contexts (đằng nào cũng hợp; bản qua mạng có thể thêm contexts: [])
   function mergeCards(a, b, deleted = {}) {
     const out = Object.assign(Object.create(null), a); // không kế thừa prototype (thẻ "constructor"…)
     for (const [k, c] of Object.entries(b)) {
