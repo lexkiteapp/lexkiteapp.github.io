@@ -562,5 +562,221 @@
   "over": [
    "unreliability"
   ]
+ },
+ "cam:a2-t1#rw": {
+  "pct": 0.9744,
+  "over": [
+   "grant",
+   "minutes",
+   "renew",
+   "stalls",
+   "strict"
+  ]
+ },
+ "cam:a2-t1#listen": {
+  "pct": 0.9856,
+  "over": [
+   "blanket",
+   "excuse",
+   "minutes"
+  ]
+ },
+ "cam:a2-t2#rw": {
+  "pct": 0.9831,
+  "over": [
+   "chases",
+   "minutes",
+   "ruby",
+   "shelter",
+   "slide"
+  ]
+ },
+ "cam:a2-t2#listen": {
+  "pct": 0.9877,
+  "over": [
+   "minutes",
+   "penguins"
+  ]
+ },
+ "cam:a2-t3#rw": {
+  "pct": 0.9814,
+  "over": [
+   "envelopes",
+   "minutes",
+   "stall"
+  ]
+ },
+ "cam:a2-t3#listen": {
+  "pct": 0.9704,
+  "over": [
+   "chess",
+   "excuse",
+   "helmet",
+   "lakeside",
+   "minutes",
+   "pharmacy",
+   "ruby",
+   "strike"
+  ]
+ },
+ "cam:a2-t4#rw": {
+  "pct": 0.9834,
+  "over": [
+   "council",
+   "float",
+   "helmet",
+   "sue"
+  ]
+ },
+ "cam:a2-t4#listen": {
+  "pct": 0.9722,
+  "over": [
+   "brakes",
+   "fee",
+   "found"
+  ]
+ },
+ "cam:a2-t5#rw": {
+  "pct": 0.9712,
+  "over": [
+   "backward",
+   "cancelled",
+   "chess",
+   "ruby",
+   "sensor"
+  ]
+ },
+ "cam:a2-t5#listen": {
+  "pct": 0.981,
+  "over": [
+   "kit",
+   "minutes",
+   "penguins",
+   "riding"
+  ]
+ },
+ "cam:a2-t6#rw": {
+  "pct": 0.9835,
+  "over": [
+   "found",
+   "minutes",
+   "patches"
+  ]
+ },
+ "cam:a2-t6#listen": {
+  "pct": 0.9685,
+  "over": [
+   "cardboard",
+   "delay",
+   "delayed",
+   "excuse",
+   "minutes"
+  ]
+ },
+ "cam:a2-t10#rw": {
+  "pct": 0.9853,
+  "over": [
+   "minutes",
+   "puzzles",
+   "roses"
+  ]
+ },
+ "cam:a2-t10#listen": {
+  "pct": 0.9754,
+  "over": [
+   "delayed",
+   "excuse",
+   "minutes",
+   "ruby",
+   "spare"
+  ]
+ },
+ "cam:b1-t1#listen": {
+  "pct": 0.9914,
+  "over": [
+   "lakeside",
+   "reminder"
+  ]
+ },
+ "cam:b1-t2#rw": {
+  "pct": 0.989,
+  "over": [
+   "landlord"
+  ]
+ },
+ "cam:b1-t2#listen": {
+  "pct": 0.9874,
+  "over": [
+   "alongside",
+   "barrels"
+  ]
+ },
+ "cam:b1-t3#rw": {
+  "pct": 0.9885,
+  "over": [
+   "halfway",
+   "noon"
+  ]
+ },
+ "cam:b1-t4#rw": {
+  "pct": 0.9841,
+  "over": [
+   "rental"
+  ]
+ },
+ "cam:b1-t4#listen": {
+  "pct": 0.989,
+  "over": [
+   "otters"
+  ]
+ },
+ "cam:b1-t5#rw": {
+  "pct": 0.9838,
+  "over": [
+   "notifications"
+  ]
+ },
+ "cam:b1-t5#listen": {
+  "pct": 0.9853,
+  "over": [
+   "chess",
+   "reminder"
+  ]
+ },
+ "cam:b1-t6#rw": {
+  "pct": 0.9751,
+  "over": [
+   "swap"
+  ]
+ },
+ "cam:b1-t6#listen": {
+  "pct": 0.9888,
+  "over": [
+   "halfway"
+  ]
+ },
+ "cam:b1-t7#listen": {
+  "pct": 0.9948,
+  "over": [
+   "worthwhile"
+  ]
+ },
+ "cam:b2-t2#rw": {
+  "pct": 0.9929,
+  "over": [
+   "faded"
+  ]
+ },
+ "cam:b2-t4#rw": {
+  "pct": 0.9956,
+  "over": [
+   "unfounded"
+  ]
+ },
+ "cam:b2-t6#listen": {
+  "pct": 0.9926,
+  "over": [
+   "rower"
+  ]
  }
 }

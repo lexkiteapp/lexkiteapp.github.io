@@ -1,5 +1,5 @@
 // Test cổng đúng cấp (level-fit): cấp khoảng/"+", biến cách, từ đã dạy, ngưỡng 95 %, từ vượt cấp > 1 bậc, baseline chỉ giảm. Kho từ giả, không mạng.
-import { topLevel, forms, analyze, check, bad, shape } from '../content-qa/level-fit.mjs';
+import { topLevel, forms, analyze, check, bad, shape, unitsOf } from '../content-qa/level-fit.mjs';
 let fails = 0; const ok = (c, m) => { console.log(`${c ? '✓' : '✗'} ${m}`); if (!c) fails++; };
 const lex = new Map([['the', 1], ['dog', 1], ['run', 1], ['big', 1], ['happy', 2], ['farm', 2], ['pollinator', 4], ['yield', 4], ['conditioning', 3]]);
 ok(topLevel('B1') === 3 && topLevel('B2–C1') === 5 && topLevel('B1+') === 4 && topLevel('B1-B2') === 4 && topLevel('x') === 0, 'topLevel: đơn, khoảng (đầu trên), "+" = cấp kế');
@@ -43,4 +43,13 @@ ok(one(U('m', HARD, 'A1', new Set(['pollinator', 'pollinators', 'yield', 'yields
 ok(!one(U('m', 'the pollinator and the yield', 'A2', new Set(['pollinator', 'yield']))).length, 'vài từ khoá thật của bài → vẫn qua');
 ok(one(U('m', HARD, ''), { m: { pct: 0, over: ['pollinator', 'pollinators', 'yield', 'yields'] } }).some(e => /nhãn cấp/.test(e)), 'lỗi khuôn là lỗi CỨNG: có trong baseline vẫn đỏ');
 ok(shape('A2', analyze(PAD, 'A2', lex)).length === 0 && shape('A2', analyze('the dog', 'A2', lex)).length === 1, 'shape(): mảng lý do, rỗng = hợp lệ');
+// ---- Đề Cambridge (22/12): trước đây unitsOf bỏ qua hẳn c.CAMBRIDGE → nhồi bài C1 vào đề A2 vẫn xanh ----
+const CAM = text => ({ CAMBRIDGE: [{ id: 'a2-tx', level: 'a2', rw: { parts: [{ text: [PAD, text] }, { texts: [{ text: 'the big dog' }], items: [{ text: 'the dog run' }] }, { type: 'email', model: HARD }] }, listening: { parts: [{ units: [{ script: [{ say: HARD }, { s: 'A', t: PAD + 'happy farm' }] }] }] } }] });
+let cu = unitsOf(CAM('happy farm'));
+ok(cu.length === 2 && cu[0].id === 'cam:a2-tx#rw' && cu[1].id === 'cam:a2-tx#listen' && cu.every(u => u.level === 'a2'), 'unitsOf: mỗi đề Cambridge → 2 bài đo (đọc, nghe) theo nhãn cấp của đề');
+ok(!check(cu, lex, {}).errs.length, 'đề A2 đúng cấp → sạch (bài mẫu viết, lời dẫn "say" không tính)');
+ok(check(unitsOf(CAM(HARD)), lex, {}).errs.some(e => /cam:a2-tx#rw/.test(e)), 'nhồi đoạn C1 vào bài đọc đề A2 → đỏ');
+cu = unitsOf(CAM('happy farm')); cu[1].text += ' ' + HARD;
+ok(check(cu, lex, {}).errs.some(e => /cam:a2-tx#listen/.test(e)), 'nhồi lời thoại C1 vào bài nghe đề A2 → đỏ');
+ok(check(unitsOf({ CAMBRIDGE: [{ id: 'x', rw: { parts: [{ text: PAD }] } }] }), lex, {}).errs.some(e => /nhãn cấp/.test(e)), 'đề Cambridge thiếu nhãn cấp → đỏ');
 process.exit(fails ? 1 : 0);

@@ -59,6 +59,14 @@ export function unitsOf(c) {
   for (const r of c.READINGS || []) U.push({ id: `read:${r.id}`, level: r.level, text: r.text, taught: taughtOf(r.keywords) });
   for (const t of c.READTESTS || []) for (const p of t.passages || []) U.push({ id: `readtest:${t.id}#${p.n}`, level: p.level, text: (p.paras || []).map(x => x.t).join(' '), taught: taughtOf(p.vocab) });
   for (const l of c.LISTENING || []) U.push({ id: `listen:${l.id}`, level: l.level, text: (l.script || []).filter(x => x.t).map(x => x.t).join(' '), taught: taughtOf(l.vocab) });
+  // Đề Cambridge (nhãn cấp của cả đề): văn bản đọc (text/texts/thông báo của từng câu) và lời thoại nghe – mỗi đề 2 bài đo
+  const flat = x => (Array.isArray(x) ? x.join(' ') : String(x || ''));
+  for (const t of c.CAMBRIDGE || []) {
+    const rw = (t.rw?.parts || []).flatMap(p => [flat(p.text), ...(p.texts || []).map(x => flat(x.text)), ...(p.items || []).map(i => flat(i.text))]).join(' ');
+    const ls = (t.listening?.parts || []).flatMap(p => (p.units || []).flatMap(u => (u.script || []).filter(x => x.t).map(x => x.t))).join(' ');
+    if (t.rw) U.push({ id: `cam:${t.id}#rw`, level: t.level, text: rw, taught: new Set() });
+    if (t.listening) U.push({ id: `cam:${t.id}#listen`, level: t.level, text: ls, taught: new Set() });
+  }
   return U;
 }
 export function check(units, lex, baseline = {}) {
