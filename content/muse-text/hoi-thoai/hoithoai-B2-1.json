@@ -72,7 +72,7 @@
      "ai": "Fair enough. Could you also send a revised schedule by tomorrow afternoon?",
      "options": [
       {
-       "text": "Yes, tomorrow I send paper with times and you look at it yourself.",
+       "text": "Yes, tomorrow I send paper with times and you look at it yourself at home.",
        "why": "Cách nói cộc và 'paper' không phù hợp cho lịch trình."
       },
       {
@@ -160,7 +160,7 @@
        "why": "'Pulling their weight' diễn tả đóng góp công bằng rất idiomatic."
       },
       {
-       "text": "Their personalities are bad, so they cannot be normal with each other.",
+       "text": "Their personalities are bad, so they cannot be normal with each other at work.",
        "why": "Chê tính cách chung chung, không giúp tìm nguyên nhân thật."
       }
      ],
@@ -282,7 +282,7 @@
      "ai": "That sounds appealing. Who would actually look after it on a regular basis?",
      "options": [
       {
-       "text": "Volunteers will do it sometimes, maybe when they remember or feel free.",
+       "text": "Volunteers will do it sometimes, maybe when they remember or feel free enough.",
        "why": "Mơ hồ về trách nhiệm khiến đề xuất kém thuyết phục."
       },
       {
@@ -412,7 +412,7 @@
        "why": "Đồng ý kèm điều kiện linh hoạt, thể hiện tinh thần hợp tác."
       },
       {
-       "text": "Two days is okay, but I prefer zero days because commuting wastes my life.",
+       "text": "Two days is okay, but I prefer zero days because commuting wastes my whole life.",
        "why": "Than phiền quá mức khiến ý kiến nghe thiếu xây dựng."
       }
      ],
@@ -464,7 +464,7 @@
      "ai": "We are considering that. Do you think the policy should differ by role or seniority?",
      "options": [
       {
-       "text": "Senior people stay home, junior people come office, that is normal hierarchy.",
+       "text": "Senior people stay home, junior people come office every day, that is normal hierarchy.",
        "why": "Phân biệt theo cấp bậc nghe bất công và cứng nhắc."
       },
       {
@@ -562,7 +562,7 @@
      "ai": "That happens. How much extra time do you think you realistically need?",
      "options": [
       {
-       "text": "Maybe one month or more, I cannot know, thesis always takes forever.",
+       "text": "Maybe one month or more, I cannot know, thesis always takes forever to finish.",
        "why": "Khoảng thời gian mơ hồ khiến giáo sư khó phê duyệt."
       },
       {
@@ -590,7 +590,7 @@
      "ai": "I would need to see that revised plan. Could you send it by Friday?",
      "options": [
       {
-       "text": "Yes, Friday I send plan, but targets maybe change every day anyway.",
+       "text": "Yes, Friday I send plan, but targets maybe change every single day anyway.",
        "why": "Nói mục tiêu thay đổi liên tục làm kế hoạch mất ý nghĩa."
       },
       {
@@ -660,7 +660,7 @@
      "ai": "Thanks for saying that. It is mainly the washing-up that gets left overnight.",
      "options": [
       {
-       "text": "Washing-up can wait, plates do not run away, we clean them someday.",
+       "text": "Washing-up can wait, plates do not run away, we clean them someday, maybe.",
        "why": "Trì hoãn vô hạn chính là điều gây khó chịu."
       },
       {
@@ -720,7 +720,7 @@
        "why": "Luân phiên mua và ghi lại giúp tránh cảm giác thiệt thòi."
       },
       {
-       "text": "You buy basics, I use them, later maybe I pay you something.",
+       "text": "You buy basics, I use them, later maybe I pay you something small.",
        "why": "Mơ hồ về tiền bạc dễ gây bực bội âm ỉ."
       }
      ],
@@ -730,7 +730,7 @@
      "ai": "That sounds fair. I do not want small things to spoil living together.",
      "options": [
       {
-       "text": "Small things are small, we ignore them until we have big fight.",
+       "text": "Small things are small, we ignore them until we have big fight later.",
        "why": "Né tránh vấn đề khiến mâu thuẫn tích tụ lớn hơn."
       },
       {
@@ -790,7 +790,7 @@
        "why": "'Support network' diễn tả mạng lưới thân quen rất tự nhiên."
       },
       {
-       "text": "I am scared of new city because nobody knows me and trains are confusing.",
+       "text": "I am scared of new city because nobody knows me there and trains are confusing.",
        "why": "Lý do vụn vặt, chưa chạm tới điều thật sự quan trọng."
       }
      ],
@@ -818,7 +818,7 @@
        "why": "So sánh cụ thể về trách nhiệm và lộ trình thăng tiến."
       },
       {
-       "text": "New boss promises everything, current job is boring and people are slow.",
+       "text": "New boss promises everything, current job is boring and people are very slow.",
        "why": "Chê chỗ cũ chung chung, tin lời hứa quá dễ dàng."
       }
      ],
@@ -870,7 +870,7 @@
      "ai": "Whatever you decide, I am in your corner. When do they need an answer?",
      "options": [
       {
-       "text": "Next week, but I decide alone tonight with coin toss, problem solved.",
+       "text": "Next week, but I decide alone tonight with coin toss, problem solved for me.",
        "why": "Quyết định lớn bằng tung đồng xu nghe thiếu nghiêm túc."
       },
       {
@@ -902,7 +902,7 @@
        "why": "'Draw a crowd' và chi phí thấp làm ý tưởng thuyết phục."
       },
       {
-       "text": "We do big gala with expensive food, rich people give money, easy.",
+       "text": "We do big gala with expensive food, rich people give money, very easy.",
        "why": "Sự kiện tốn kém đi ngược yêu cầu ngân sách vừa nêu."
       }
      ],
@@ -912,7 +912,7 @@
      "ai": "A quiz night could work well. How would we price tickets to maximise donations?",
      "options": [
       {
-       "text": "Tickets very expensive, then only rich come and charity gets more money.",
+       "text": "Tickets very expensive, then only rich come and charity gets more money, simple.",
        "why": "Giá cao làm giảm lượng người tham dự và tính cộng đồng."
       },
       {
@@ -926,7 +926,7 @@
      "ai": "Good thinking. What prizes could we offer without spending much of the budget?",
      "options": [
       {
-       "text": "Buy expensive prizes first, people only come if prizes are luxury things.",
+       "text": "Buy expensive prizes first, people only come if prizes are real luxury things.",
        "why": "Chi nhiều cho giải thưởng làm giảm số tiền quyên góp."
       },
       {
@@ -1038,7 +1038,7 @@
      "ai": "Routines are my worry too. How do you stop them becoming a distraction?",
      "options": [
       {
-       "text": "If students play games, I shout and take tablet, problem finished quickly.",
+       "text": "If students play games, I shout and take tablet away, problem finished quickly.",
        "why": "Chỉ dựa vào quát mắng, thiếu chiến lược phòng ngừa."
       },
       {
@@ -1126,7 +1126,7 @@
        "why": "'Compare notes' hẹn chia sẻ kinh nghiệm sau thử nghiệm."
       },
       {
-       "text": "Okay, tell headteacher my opinions, I am too busy to talk more.",
+       "text": "Okay, tell headteacher my opinions, I am too busy to talk more today.",
        "why": "Đẩy việc và kết thúc cộc, thiếu tinh thần đồng nghiệp."
       }
      ],
@@ -1178,7 +1178,7 @@
      "ai": "Larger orders would certainly help. Which items matter most to your budget?",
      "options": [
       {
-       "text": "Everything is expensive, reduce all prices half, then we are happy customers.",
+       "text": "Everything is expensive, reduce all prices by half, then we are very happy customers.",
        "why": "Đòi giảm một nửa mọi thứ nghe phi thực tế."
       },
       {
@@ -1210,7 +1210,7 @@
        "why": "Đề xuất thanh toán sớm hơn như một nhượng bộ có giá trị."
       },
       {
-       "text": "We pay when we remember, money is tight, you wait like everyone.",
+       "text": "We pay when we remember, money is tight, you wait like everyone else does.",
        "why": "Thái độ thanh toán tùy tiện làm giảm uy tín quán."
       }
      ],
@@ -1220,7 +1220,7 @@
      "ai": "That would help cash flow. What sort of discount were you hoping for, realistically?",
      "options": [
       {
-       "text": "Give me huge discount on everything, or I find another supplier tomorrow morning.",
+       "text": "Give me huge discount on everything, or I find another supplier tomorrow morning, okay?",
        "why": "Đe dọa đổi nhà cung cấp ngay khiến đàm phán căng thẳng."
       },
       {
@@ -1238,7 +1238,7 @@
        "why": "Nhấn mạnh lòng trung thành, tạo động lực cho nhà cung cấp."
       },
       {
-       "text": "Ask manager quickly and say yes, otherwise this call was waste time.",
+       "text": "Ask manager quickly and say yes, otherwise this call was waste time for us.",
        "why": "Giọng thúc ép và coi thường thời gian của đối tác."
       }
      ],
@@ -1248,7 +1248,7 @@
      "ai": "I will come back to you by Friday with a revised quote for the core items.",
      "options": [
       {
-       "text": "Friday quote okay, make numbers tiny, then maybe we continue buying things.",
+       "text": "Friday quote okay, make numbers tiny, then maybe we continue buying some things.",
        "why": "Chỉ ép giá thấp, chưa cam kết quan hệ lâu dài."
       },
       {
