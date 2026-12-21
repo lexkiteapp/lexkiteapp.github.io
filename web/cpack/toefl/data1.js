@@ -127,7 +127,7 @@ explain: 'Dạng INFERENCE (suy luận). Tác giả viết sự suy giảm "prev
 explain: 'Dạng VOCABULARY. "reaches a threshold – roughly twenty to thirty bees" = đạt tới một ngưỡng, tức mức tối thiểu cần có → "minimum level".' },
 { n: 9, q: 'According to paragraph 5, what is the function of the piping sound?', options: ['To announce that a scout has found a site', 'To guide the swarm to the new site', 'To prepare the swarm for flight', 'To stop scouts from dancing for rival sites'], a: 2, type: 'factual',
 explain: 'Dạng FACTUAL. Tiếng "piping" báo hiệu cả đàn "warm up their flight muscles" – làm nóng cơ bay, tức là chuẩn bị bay. Việc dẫn đường là do các ong trinh sát biết đường; ngăn đối thủ là "stop signals" ở đoạn 4.' },
-{ n: 10, q: 'What is the main purpose of paragraph 6?', options: ['To criticize the way committees make decisions, saying they are slower', 'They were more accurate than clocks, the dual hands were set to railway time', 'They were required by the companies, as law forced towns to show railway time', 'To relate the swarm\'s method to decision-making in human groups'], a: 3, type: 'purpose',
+{ n: 10, q: 'What is the main purpose of paragraph 6?', options: ['To criticize the way committees make decisions, saying they are slower', 'To explain why a honeybee swarm needs a single leader to choose its new home', 'To describe the tools biologists use to measure the quality of nest sites', 'To relate the swarm\'s method to decision-making in human groups'], a: 3, type: 'purpose',
 explain: 'Dạng RHETORICAL PURPOSE. Đoạn 6 so sánh cách đàn ong quyết định với việc ra quyết định hiệu quả của nhóm người ("resembles successful decision-making in human groups"). Đoạn văn nhấn mạnh KHÔNG có thủ lĩnh và không chê trách các ủy ban.' },
 ])],
 });
@@ -229,8 +229,8 @@ explain: 'Sinh viên phàn nàn xe giao hàng tới nhà ăn ngay dưới phòng
 explain: 'Yêu cầu được xử lý "first-come, first-served" (ai nộp trước xét trước) nên bà khuyên "submit yours early on Monday". Việc nộp làm qua cổng trực tuyến, không cần quay lại văn phòng, và phải chọn 3 tòa nhà.' },
 { n: 3, q: 'Under what condition will the fee not be charged?', options: ['If the move is for a health-related reason', 'If the student moves within the same building', 'If the request is made online', 'If the student pays before Monday'], a: 0, cue: 'waived if the reason is related to health',
 explain: '"it\'s waived if the reason is related to health" – phí 50 đô được miễn nếu lý do liên quan đến sức khỏe (cần giấy của trung tâm y tế).' },
-{ n: 4, q: 'What will the student probably do on Friday?', options: ['Pay the required room change processing fee', 'Ask the health center for a supporting note', 'Submit her room preferences on the online portal', 'Meet with the housing officer to review her request'], a: 1, cue: 'appointment there on Friday',
-explain: 'Sinh viên cho biết cô ấy đã có lịch hẹn ở trung tâm y tế vào thứ Sáu và sẽ hỏi xin giấy xác nhận sức khỏe để được miễn phí chuyển phòng. Đáp án A sai vì mục đích của cô là xin xác nhận để tránh phải nộp phí.' },
+{ n: 4, q: 'What will the student probably do on Friday?', options: ['Pay the required room change processing fee', 'Ask the health center for a supporting note', 'Submit his room preferences on the online portal', 'Meet with the housing officer to review his request'], a: 1, cue: 'appointment there on Friday',
+explain: 'Sinh viên cho biết anh ấy đã có lịch hẹn ở trung tâm y tế vào thứ Sáu và sẽ hỏi xin giấy xác nhận sức khỏe để được miễn phí chuyển phòng. Đáp án A sai vì mục đích của anh là xin xác nhận để tránh phải nộp phí.' },
 ])],
 });
 TF.listening.push({
@@ -276,7 +276,7 @@ script: [
 ],
 groups: [mcq('Answer the questions about the announcement.', [
 { n: 1, q: 'What is the main purpose of the announcement?', options: ['To explain the process of applying for a campus job', 'To describe the duties of a career center director', 'To remind students about an upcoming career event', 'To introduce several new engineering degree courses'], a: 2, cue: 'spring career fair',
-explain: 'Bài thông báo mở đầu bằng việc nhắc nhở sinh viên về hội chợ việc làm mùa xuân diễn ra vào thứ Tư ("This is a reminder that the spring career fair takes place..."). Đáp án A chỉ là một chi tiết phụ liên quan đến xin việc chứ không phải mục đích chính.' },
+explain: 'Bài thông báo mở đầu bằng việc nhắc nhở sinh viên về hội chợ việc làm mùa xuân diễn ra vào thứ Tư ("This is a reminder that the spring career fair takes place..."). Bài không hướng dẫn cách xin việc làm trong trường, nên phương án về quy trình xin việc là sai.' },
 { n: 2, q: 'What is different about the event this year?', options: ['Only engineering companies will participate.', 'The location has been moved to another hall.', 'Attendees are required to pay an entry fee.', 'Students must register online beforehand.'], a: 3, cue: 'one change from previous years',
 explain: 'Bài thông báo chỉ ra điểm thay đổi so với các năm trước: "one change from previous years: you\'ll need to register on the career center website before the event" – sinh viên phải đăng ký trên trang web trước khi tham dự.' },
 { n: 3, q: 'What can students do on Monday and Tuesday afternoons?', options: ['Get quick feedback on their résumés', 'Meet employers in the ballroom', 'Sign up for internship interviews', 'Book a long appointment with an advisor'], a: 0, cue: 'drop-in reviews',
