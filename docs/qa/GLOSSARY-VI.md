@@ -85,3 +85,6 @@ Chuỗi tiếng Việt thường là **khoá i18n** (`content/i18n/strings.json`
 - 153 chỗ dấu thanh đặt nhầm lên *o* trong vần *oa* + phụ âm cuối (đọan → đoạn 78, hòan → hoàn 28, họach, khỏang, tóan, sóat, thóat…) ở 18 tệp bài đọc/viết/nói. `vi-lint` nay bắt lớp lỗi này (luật MISTONE, `--fix` tự sửa).
 - Thêm cổng thuật ngữ: mệnh đề liên hệ, hợp lí, cuối kì, kì thi (max 0).
 - Rà máy 3.295 lời giải: không còn lời giải nhắc phương án không tồn tại.
+
+### Cụm 9 (21/12)
+Đọc 2.000 mục (giải thích đáp án ngữ pháp, giải thích cách dùng, mẹo nhớ, khoá es/fr/ja/ko/de/pt): 11 lỗi chắc chắn. «phân từ» trần khi nói quá khứ phân từ → ghi đủ «quá khứ phân từ»; «tính từ nguyên mẫu» → «tính từ ở dạng gốc» («nguyên mẫu» chỉ dùng cho động từ); «trợ từ» vẫn đúng cho tiểu từ tiếng Nhật/Hàn.

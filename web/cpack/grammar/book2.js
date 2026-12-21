@@ -284,7 +284,7 @@ blocks: [
 ['the second / third + so sánh nhất', 'đứng thứ hai / ba', 'the second largest category'],
 ['much / far / considerably + so sánh hơn', 'hơn nhiều', 'considerably lower than in March']
 ] },
-{ type: 'tip', text: 'Không dùng very trước so sánh hơn: very taller ✗ → much / far / a lot taller ✓. Very chỉ đi với tính từ nguyên mẫu (very tall).' },
+{ type: 'tip', text: 'Không dùng very trước so sánh hơn: very taller ✗ → much / far / a lot taller ✓. Very chỉ đi với tính từ ở dạng gốc (very tall).' },
 { type: 'tip', text: '"Three times higher than" và "three times as high as" thường được hiểu như nhau trong Task 1. Cách an toàn và rõ nghĩa nhất là as … as hoặc "three times the figure for …".' },
 { type: 'mistake', wrong: 'The figure for 2020 was very higher than in 2010.', right: 'The figure for 2020 was much higher than in 2010.', why: 'Nhấn mạnh so sánh hơn dùng much / far / considerably, không dùng very.' },
 { type: 'mistake', wrong: 'More you read, more you know.', right: 'The more you read, the more you know.', why: 'Cấu trúc càng…càng cần the ở cả hai vế.' },

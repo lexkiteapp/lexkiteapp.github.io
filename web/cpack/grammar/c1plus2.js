@@ -132,7 +132,7 @@ mk('verb-complementation-c1', 'academic', 20, 'C1', 'Bổ ngữ động từ nâ
 ['Staff ___ wear a uniform when the policy changed.', 'were made to', ['were let to', 'were had to', 'made to'], 'Bị động của make cần to: were made to wear. let và have không dùng ở bị động với to; made to thiếu were.'],
 ['We ___ the children stay up late for the party.', 'let', ['allowed to', 'made to', 'had to'], 'let + tân ngữ + V nguyên mẫu: let the children stay. allowed to / made to không tự đứng thay cho động từ chính ở dạng này; had to có nghĩa phải.'],
 ['Câu nào mang nghĩa “anh ta đang băng qua đường khi tôi thấy”?', 'I saw him crossing the road.', ['I saw him cross the road.', 'I saw him to cross the road.', 'I saw him crossed the road.'], 'V-ing nhấn mạnh hành động đang diễn ra; V nguyên mẫu nhấn mạnh trọn hành động. to cross và crossed sai mẫu sau see.'],
-['She had her car ___ last week.', 'repaired', ['repair', 'repairing', 'to repair'], 'have + vật + V3 = nhờ người khác làm: had her car repaired. repair, repairing, to repair sai dạng của phân từ bị động.'],
+['She had her car ___ last week.', 'repaired', ['repair', 'repairing', 'to repair'], 'have + vật + V3 = nhờ người khác làm: had her car repaired. repair, repairing, to repair sai dạng của quá khứ phân từ.'],
 ['Câu nào KHÔNG đúng?', 'She helped me finishing the report.', ['She helped me finish the report.', 'She helped me to finish the report.', 'She helped me with the report.'], 'help + tân ngữ + (to) V nguyên mẫu, không dùng V-ing. Ba câu còn lại đúng.']
 ],
 [
