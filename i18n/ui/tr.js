@@ -173,7 +173,7 @@
 "Câu song ngữ":"İki dilli cümleler",
 "Câu tiếp":"Sonraki cümle",
 "Câu trước":"Önceki",
-"Câu trả lời của bạn":"Cevabın",
+"Câu trả lời của bạn":"Cevabınız",
 "Câu ví dụ":"Örnek cümle",
 "Câu ví dụ / ngữ cảnh":"Örnek cümle / bağlam",
 "Câu ví dụ song ngữ":"İki dilli örnekler",

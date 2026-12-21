@@ -1,7 +1,7 @@
 /* UI ru – skills (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ru"] = Object.assign(D["ru"] || {}, {
 "1 phút chuẩn bị, nói 1–2 phút theo thẻ đề":"1 минута на подготовку, затем 1–2 минуты говорите по подсказке.",
-"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"12 гласных – долгие и короткие звуки (корабль – овца)",
+"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"12 гласных – долгие и короткие звуки (ship – sheep)",
 "12 thì từ cơ bản đến nâng cao và cách diễn đạt tương lai":"Все 12 времен, от базового до расширенного, а также способы говорить о будущем.",
 "24 phụ âm – vô thanh/hữu thanh, vị trí cấu âm":"24 согласных – звонкие и глухие, место артикуляции",
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"8 дифтонгов – плавное скольжение от одной гласной к другой.",

@@ -20,7 +20,7 @@
 "Chạm 3 lần!":"3 kez dokun!",
 "Chạm để mở":"Açmak için dokun",
 "Còn {n} ngày":"{n} gün kaldı",
-"Còn {n} {u} hôm nay":"{n} {u} bugün ayrıldı",
+"Còn {n} {u} hôm nay":"Bugün {n} {u} kaldı",
 "Có XP hoặc ôn thẻ trong ngày là giữ được chuỗi.":"Serinizi korumak için gün içinde XP kazanın veya kart tekrar edin.",
 "Cầu vồng":"Gökkuşağı",
 "Giữ chuỗi hôm nay nhé!":"Bugün serini koru!",

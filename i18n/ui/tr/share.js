@@ -1,7 +1,7 @@
 /* UI tr – share (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["tr"] = Object.assign(D["tr"] || {}, {
 "Bài đăng 1:1":"Gönderi 1:1",
-"Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Arkadaşın ilk dersini bitirince ikiniz de +{xp} XP ve 1 seri dondurma kazanırsınız",
+"Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Arkadaşınız ilk dersini bitirince ikiniz de +{xp} XP ve 1 seri dondurma kazanırsınız",
 "Can-do đạt":"Başarılan Can-do",
 "Chia sẻ":"Paylaş",
 "Chia sẻ chứng nhận Can-do":"Can-do sertifikasını paylaş",

@@ -55,7 +55,7 @@
 "Thừa ý":"حشو",
 "Tiếng Việt nói “Mặc dù… nhưng…”, còn tiếng Anh chỉ dùng MỘT liên từ: Although it rained, we went out (bỏ “but”).":"تقول العديد من اللغات \"على الرغم من...، ولكن...\"، لكن اللغة الإنجليزية تستخدم أداة ربط واحدة فقط: Although it rained, we went out (قم بإزالة \"but\").",
 "Tiếng Việt nói “Vì… nên…”, còn tiếng Anh chỉ dùng MỘT liên từ: Because it was late, we left (bỏ “so”).":"تقول العديد من اللغات \"لأن...، لذا...\"، لكن اللغة الإنجليزية تستخدم أداة ربط واحدة فقط: Because it was late, we left (قم بإزالة \"so\").",
-"Trang này không hỗ trợ soát lỗi viết":"الشيك الكتابي غير متوفر في هذه الصفحة",
+"Trang này không hỗ trợ soát lỗi viết":"تدقيق الكتابة غير متوفر في هذه الصفحة",
 "Trong mệnh đề if/when/unless nói về tương lai, dùng HIỆN TẠI ĐƠN, không dùng will: If it rains tomorrow, we will stay home.":"في جملة if/when/unless حول المستقبل، استخدم المضارع البسيط، وليس will: If it rains tomorrow, we will stay home.",
 "Trong “look forward to”, “to” là GIỚI TỪ nên theo sau là V-ING hoặc danh từ: I look forward to hearing from you.":"في \"look forward to\"، \"to\" عبارة عن حرف جر، لذا يتبعها شكل -ING أو اسم: I look forward to hearing from you.",
 "Trợ động từ do/does/did + V nguyên mẫu":"do/does/did + الفعل الأساسي",

@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ru"] = Object.assign(D["ru"] || {}, {
 "Bật âm":"Включить звук",
 "Bật/tắt âm":"Звук вкл/выкл",
-"CHẠM":"НАЖМИ",
+"CHẠM":"НАЖМИТЕ",
 "Chuẩn!":"Точно!",
 "Chuỗi thắng":"Серия побед",
 "Chưa có trong từ của bạn":"Пока нет в ваших словах",

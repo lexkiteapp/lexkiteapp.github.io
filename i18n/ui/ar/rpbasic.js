@@ -280,7 +280,7 @@
 "Đi khám bác sĩ":"عند الطبيب",
 "Đi xem căn hộ thuê: hỏi tiền thuê, tiền cọc và các chi phí kèm theo":"عاين شقة للإيجار: اسأل عن الإيجار والتأمين والتكاليف الإضافية",
 "Điền tờ khai và chọn cách trả tiền":"املأ النموذج واختر طريقة الدفع",
-"Đóng vai hội thoại với AI – từ tình huống hằng ngày (A1–A2) đến công sở: nói bằng micro hoặc gõ phím, nhận điểm và câu viết lại hay hơn.":"حادث الذكاء الاصطناعي في مواقف تمثيلية – من المواقف اليومية (A1–A2) إلى العمل: تحدّث عبر الميكروفون أو اكتب، ثم احصل على تقييم وصيغ أفضل.",
+"Đóng vai hội thoại với AI – từ tình huống hằng ngày (A1–A2) đến công sở: nói bằng micro hoặc gõ phím, nhận điểm và câu viết lại hay hơn.":"تدرّب على لعب الأدوار مع الذكاء الاصطناعي – من المواقف اليومية (A1–A2) إلى العمل: تحدّث عبر الميكروفون أو اكتب، ثم احصل على تقييم وطرق أفضل للتعبير.",
 "Đăng ký tập gym: hỏi giá, giờ mở cửa, chọn gói thành viên và hỏi cách bắt đầu":"اشترك في النادي الرياضي: اسأل عن الأسعار وساعات العمل، واختر اشتراكًا، واسأل كيف تبدأ",
 "Đưa giấy tờ và nói \"Here you are\"":"سلّم وثيقتك وقل \"Here you are\"",
 "Đưa hai lựa chọn thời gian":"اعرض خيارين للوقت",

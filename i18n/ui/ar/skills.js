@@ -1,7 +1,7 @@
 /* UI ar – skills (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ar"] = Object.assign(D["ar"] || {}, {
 "1 phút chuẩn bị, nói 1–2 phút theo thẻ đề":"دقيقة واحدة للتحضير، ثم تحدث لمدة 1-2 دقيقة على البطاقة الرئيسية",
-"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"12 حرفًا متحركًا - الأصوات الطويلة مقابل الأصوات القصيرة (السفينة - الأغنام)",
+"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"12 حرف علة – الأصوات الطويلة مقابل القصيرة (ship – sheep)",
 "12 thì từ cơ bản đến nâng cao và cách diễn đạt tương lai":"جميع الأزمنة الـ 12، من الأساسي إلى المتقدم، بالإضافة إلى طرق التحدث عن المستقبل",
 "24 phụ âm – vô thanh/hữu thanh, vị trí cấu âm":"24 حرفًا ساكنًا - معبرًا مقابل صامت، مكان النطق",
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"8 إدغامات - تنزلق من حرف متحرك إلى آخر",
@@ -36,8 +36,8 @@
 "Có thể nêu cả hai mặt rồi kết luận.":"يمكنك تقديم كلا الجانبين، ثم الختام.",
 "Cấu trúc: quan điểm → lý do → ví dụ → (so sánh/hệ quả).":"البنية: الرأي → السبب → المثال → (المقارنة/النتيجة).",
 "Cần cho phép dùng micro (biểu tượng 🎙️ trên thanh địa chỉ)":"يُرجى السماح بالوصول إلى الميكروفون (أيقونة 🎙️ في شريط العناوين)",
-"Cố nói đủ 2 phút – giám khảo sẽ ngắt khi hết giờ.":"حاول التحدث لمدة دقيقتين كاملتين - سيوقفك الفاحص عند انتهاء الوقت.",
-"Danh từ đếm được, lượng từ, từ hạn định, số liệu, hòa hợp chủ – vị":"الأسماء المعدودة، ومحددات الكمية، والمحددات، ولغة البيانات، واتفاق الفعل والموضوع",
+"Cố nói đủ 2 phút – giám khảo sẽ ngắt khi hết giờ.":"حاول التحدث لمدة دقيقتين كاملتين - سيوقفك الممتحن عند انتهاء الوقت.",
+"Danh từ đếm được, lượng từ, từ hạn định, số liệu, hòa hợp chủ – vị":"الأسماء المعدودة، ومحددات الكمية، والمحددات، ولغة البيانات، وتوافق الفعل مع الفاعل",
 "Danh từ, động từ, động từ khuyết thiếu, tính từ, trạng từ, đại từ, mạo từ, giới từ, liên từ":"الأسماء، الأفعال، الوسائط، الصفات، الأحوال، الضمائر، أدوات التعريف، حروف الجر و حروف العطف",
 "Diễn tả số lượng":"التعبير عن الكمية",
 "Diễn đạt một ý bằng nhiều cách – paraphrase, hedging, danh từ hóa, liên kết, dấu câu":"قل نفس الفكرة بطرق مختلفة - إعادة الصياغة، والتحوط، والتسمية، والتماسك، وعلامات الترقيم",
@@ -50,7 +50,7 @@
 "Dấu hiệu nhận biết":"الكلمات الدالة",
 "Ghi nhớ:":"تذكّر:",
 "Ghép công thức":"كوّن الصيغة",
-"Giám khảo đọc câu hỏi → bạn ghi âm câu trả lời → nghe lại, xem bản chữ và phân tích từ vựng. Ghi âm chỉ nằm trên máy bạn.":"يقرأ الفاحص السؤال ← تقوم بتسجيل إجابتك ← تشغيله مرة أخرى، والاطلاع على النص والحصول على تحليل للمفردات. تبقى التسجيلات على جهازك.",
+"Giám khảo đọc câu hỏi → bạn ghi âm câu trả lời → nghe lại, xem bản chữ và phân tích từ vựng. Ghi âm chỉ nằm trên máy bạn.":"يقرأ الممتحن السؤال ← تسجّل إجابتك ← تعيد تشغيلها وتطّلع على النص وتحصل على تحليل للمفردات. تبقى التسجيلات على جهازك.",
 "Giữ giọng thoải mái như trò chuyện.":"حافظ على نبرة محادثة مريحة.",
 "Hoàn thành chủ điểm":"أنهِ الموضوع",
 "Hoàn thành shadowing · trung bình {pct}% giống mẫu":"اكتمل التظليل · {pct}% متوسط التطابق",
@@ -157,7 +157,7 @@
 "thanh hầu":"حنجري",
 "vòm miệng":"غاري",
 "vô thanh (không rung)":"مهموس (بلا اهتزاز)",
-"xem sau khi đã tự trả lời":"مشاهدته بعد الإجابة على نفسك",
+"xem sau khi đã tự trả lời":"اطّلع عليها بعد أن تجيب بنفسك",
 "{done}/{n} bài đã đạt":"اجتزت {done}/{n} دروس",
 "{n} bài học trực quan":"{n} درسًا مرئيًا",
 "{n} bài học trực quan: dòng thời gian, công thức tô màu, sơ đồ biến đổi câu, lỗi người Việt hay mắc và bài tập chấm điểm ngay.":"{n} الدروس المرئية: الجداول الزمنية، والصيغ المرمزة بالألوان، ومخططات تحويل الجمل، والأخطاء الشائعة للمتعلمين، والتمارين ذات الدرجات الفورية.",
@@ -180,8 +180,8 @@
 "Đang nghe…":"جارٍ الاستماع…",
 "Đi lần lượt theo các gợi ý trên thẻ đề, ý cuối (“explain…”) là phần quan trọng nhất.":"اتبع مطالبات البطاقة الرئيسية بالترتيب - الأخيرة (\"explain…\") هي الأكثر أهمية.",
 "Đáp án: <i>{a}</i>":"الجواب: <i>{a}</i>",
-"Đảo ngữ, câu chẻ, nhấn mạnh với do/does/did (nhấn mạnh khi nói: xem Thư viện phát âm)":"الانقلاب والجمل المشقوقة والتأكيدية do/does/did (للاطلاع على التشديد المنطوق، راجع مكتبة النطق)",
-"Đề tổng hợp {n} câu":"{n}- سؤال الاختبار المختلط",
+"Đảo ngữ, câu chẻ, nhấn mạnh với do/does/did (nhấn mạnh khi nói: xem Thư viện phát âm)":"القلب (Inversion) والجمل المشقوقة والتوكيد بـ do/does/did (للنبر المنطوق راجع مكتبة النطق)",
+"Đề tổng hợp {n} câu":"اختبار مختلط من {n} سؤالًا",
 "Đọc câu sai, tự tìm lỗi trong đầu rồi bấm để kiểm tra – cách nhớ lâu nhất là tự phát hiện.":"اقرأ الجملة غير الصحيحة، واعثر على الخطأ بنفسك، ثم اضغط للتحقق - فاكتشافه بنفسك هو أفضل طريقة للتذكر.",
 });
 })(typeof self !== 'undefined' ? self : this);

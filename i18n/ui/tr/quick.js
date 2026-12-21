@@ -57,7 +57,7 @@
 "Phòng thi thử CBT có bấm giờ và phân tích điểm":"Süreli ve puan analizli CBT deneme sınavları",
 "Phản xạ thần tốc! Trí nhớ như máy quét ⚡":"Şimşek gibi! Tam puan ⚡",
 "Rất xuất sắc! Não bộ vừa được khởi động cực mượt 🚀":"Harika! Beynin ısındı 🚀",
-"Sổ lỗi sai để không vấp lại lỗi cũ":"Eski hataları tekrarlamaman için hata defteri",
+"Sổ lỗi sai để không vấp lại lỗi cũ":"Eski hataları tekrarlamamanız için hata günlüğü",
 "Tắt sạch phụ đề, nghe được chữ nào hay chữ đó, tận hưởng cảm xúc 🎬":"Altyazıyı kapatır, anladığım kadarını yakalar ve hikâyenin tadını çıkarırım 🎬",
 "Tự tin bật ra phản xạ tự nhiên, không còn sợ sai hay ngập ngừng 🚀":"Hata yapmaktan korkmadan doğal ve özgüvenle konuşmak 🚀",
 "Viết ra sổ, phân tích tiền tố, hậu tố và họ từ ✍️":"Yazmak ve önekleri, sonekleri ve kelime ailelerini incelemek ✍️",

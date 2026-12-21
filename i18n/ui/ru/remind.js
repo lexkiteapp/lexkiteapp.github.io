@@ -58,7 +58,7 @@
 "Thời gian học: {m}":"Время занятий: {m}",
 "Thử một bài tự tin 3 phút?":"Урок уверенности на 3 минуты?",
 "Tiến bộ tuần":"Прогресс за неделю",
-"Trên iPhone/iPad: thêm Lexkite vào Màn hình chính (Chia sẻ → Thêm vào MH chính) để nhận nhắc cả khi đóng app.":"На iPhone/iPad: добавь Lexkite на экран «Домой» (Поделиться → На экран «Домой»), чтобы получать напоминания, когда приложение закрыто.",
+"Trên iPhone/iPad: thêm Lexkite vào Màn hình chính (Chia sẻ → Thêm vào MH chính) để nhận nhắc cả khi đóng app.":"На iPhone/iPad: добавьте Lexkite на экран «Домой» (Поделиться → На экран «Домой»), чтобы получать напоминания, когда приложение закрыто.",
 "Trả lời đúng: {a}%":"Правильных ответов: {a}%",
 "Tuần này: {n} lượt ôn 🎉":"На этой неделе: повторений — {n} 🎉",
 "Tối đa 1 lần mỗi ngày":"Не чаще 1 раза в день",

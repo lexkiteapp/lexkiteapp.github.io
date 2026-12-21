@@ -1,7 +1,7 @@
 /* UI tr – skills (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["tr"] = Object.assign(D["tr"] || {}, {
-"1 phút chuẩn bị, nói 1–2 phút theo thẻ đề":"Hazırlanmak 1 dakika, ardından ipucu kartında 1-2 dakika konuşun",
-"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"12 sesli harf – uzun ve kısa sesler (gemi – koyun)",
+"1 phút chuẩn bị, nói 1–2 phút theo thẻ đề":"Hazırlanmak için 1 dakika, ardından konu kartı üzerine 1–2 dakika konuşun",
+"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"12 ünlü – uzun ve kısa sesler (ship – sheep)",
 "12 thì từ cơ bản đến nâng cao và cách diễn đạt tương lai":"Temelden ileri düzeye kadar 12 zamanın tamamı ve ayrıca gelecek hakkında konuşmanın yolları",
 "24 phụ âm – vô thanh/hữu thanh, vị trí cấu âm":"24 ünsüz – sesli ve sessiz, eklemlenme yeri",
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"8 ikili ünlü – bir sesli harften diğerine kayan",
@@ -38,7 +38,7 @@
 "Cần cho phép dùng micro (biểu tượng 🎙️ trên thanh địa chỉ)":"Lütfen mikrofon erişimine izin verin (adres çubuğundaki 🎙️ simgesi)",
 "Cố nói đủ 2 phút – giám khảo sẽ ngắt khi hết giờ.":"2 dakikanın tamamı boyunca konuşmaya çalışın; süre dolduğunda sınav görevlisi sizi durduracaktır.",
 "Danh từ đếm được, lượng từ, từ hạn định, số liệu, hòa hợp chủ – vị":"Sayılabilir isimler, niceleyiciler, belirleyiciler, veri dili ve özne-fiil uyumu",
-"Danh từ, động từ, động từ khuyết thiếu, tính từ, trạng từ, đại từ, mạo từ, giới từ, liên từ":"İsimler, fiiller, kipler, sıfatlar, zarflar, zamirler, makaleler, edatlar ve bağlaçlar",
+"Danh từ, động từ, động từ khuyết thiếu, tính từ, trạng từ, đại từ, mạo từ, giới từ, liên từ":"İsimler, fiiller, kip fiilleri (modal), sıfatlar, zarflar, zamirler, artikeller, edatlar ve bağlaçlar",
 "Diễn tả số lượng":"Miktar",
 "Diễn đạt một ý bằng nhiều cách – paraphrase, hedging, danh từ hóa, liên kết, dấu câu":"Aynı fikri farklı şekillerde söyleyin: Başka kelimelerle ifade etme, riskten korunma, isimlendirme, bağdaşıklık ve noktalama işaretleri",
 "Dùng 1 phút chuẩn bị để ghi 4–5 từ khóa, không viết câu dài.":"Tam cümleleri değil, 4-5 anahtar kelimeyi not etmek için 1 dakikalık hazırlığı kullanın.",

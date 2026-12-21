@@ -99,7 +99,7 @@
 "Đọc thông báo, email, tờ rơi, tin nhắn đời thường và trả lời câu hỏi trắc nghiệm.":"اقرأ الإشعارات اليومية ورسائل البريد الإلكتروني والنشرات الإعلانية والرسائل النصية، ثم أجب عن أسئلة الاختيار من متعدد.",
 "Đồng hồ ({m} phút) chạy khi bạn bắt đầu gõ. Bài nháp được lưu trên trình duyệt này.":"يبدأ المؤقت ({m} دقيقة) عندما تبدأ في الكتابة. يتم حفظ مسودتك في هذا المتصفح.",
 "Độ giống do máy nhận dạng giọng nói ước tính – chỉ để tham khảo.":"يتم تقدير نتائج المطابقة من خلال التعرف على الكلام – كمرجع فقط.",
-"Ước tính tham khảo trên đề tự biên soạn, không phải điểm chính thức của ETS.":"تقدير تقريبي يعتمد على محتوى التدريب الخاص بنا - وليس نتيجة رسمية لخدمات الاختبارات التربوية.",
+"Ước tính tham khảo trên đề tự biên soạn, không phải điểm chính thức của ETS.":"تقدير تقريبي يعتمد على محتوى التدريب الخاص بنا – وليس درجة رسمية من ETS.",
 "≈ {s}/120 (thang cũ, ước tính)":"≈ {s}/120 (المقياس القديم، تقدير)",
 });
 })(typeof self !== 'undefined' ? self : this);
