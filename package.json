@@ -8,6 +8,7 @@
     "prepush": "bash scripts/prepush.sh",
     "audio:coverage-s3": "node scripts/audio/coverage-s3.mjs",
     "preflight": "node scripts/preflight.mjs",
+    "muse:ingest-ex-tr": "node scripts/muse/ingest-ex-tr.mjs",
     "postinstall": "node scripts/ci/regen-generated.mjs --if-ci",
     "test": "node scripts/test/run-suite.mjs",
     "test:ai-pool": "node scripts/test/ai-pool.mjs",
