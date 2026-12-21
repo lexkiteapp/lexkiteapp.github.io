@@ -1,0 +1,57 @@
+# Dựng lại CSV id→chữ cho gói giọng ngôn ngữ đích của Muse (CSV gốc đã mất 21/12; scripts/muse/lang-recover.py, docs/MUSE.md §Dựng lại CSV).
+# Chỉ workflow_dispatch: ASR đa ngữ trên runner (KHÔNG chạy trên Mac) → khớp 1–1 với kho câu i18n → ghi csv/<lang>-recovered.csv vào CHÍNH nhánh trung chuyển
+# muse-in/… (nhánh chứa <lang>/<id>.mp3) rồi dispatch audio-v3 muse_branch=<nhánh> như thường (cổng nghe-kiểm giữ nguyên). Mơ hồ/không khớp → để ra ngoài, không đoán chữ.
+# Tỉ lệ khớp < 40 % → job đỏ (dừng ngôn ngữ đó, báo coordinator).
+name: Muse – dựng lại CSV giọng ngôn ngữ đích
+on:
+  workflow_dispatch:
+    inputs:
+      branch: { description: 'Nhánh trung chuyển muse-in/… chứa <lang>/<id>.mp3', required: true }
+      lang: { description: 'de|es|fr|pt|ja|ko|zh', required: true }
+concurrency: { group: muse-lang-recover, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-ffmpeg
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: audio-v3-hf-muse-v1 }
+      - name: Cài Whisper (CPU)
+        timeout-minutes: 10
+        run: pip install -q numpy 'faster-whisper==1.2.1' 'av==18.1.0' rapidfuzz opencc-python-reimplemented
+      - name: Kiểm máy khớp (không Whisper)
+        run: python3 scripts/test/muse-lang-recover.py
+      - name: Lấy nhánh trung chuyển
+        env: { BR: '${{ inputs.branch }}', L: '${{ inputs.lang }}' }
+        run: |
+          [[ "$BR" =~ ^muse-in/[A-Za-z0-9._-]+$ ]] && [[ "$L" =~ ^(de|es|fr|pt|ja|ko|zh)$ ]] || { echo "input không hợp lệ"; exit 1; }
+          git fetch -q --depth 1 origin "$BR" && mkdir .muse-in && git archive FETCH_HEAD | tar -x -C .muse-in && ls .muse-in "$L" 2>/dev/null | head -3; ls ".muse-in/$L" | wc -l
+      - name: ASR + khớp kho câu
+        id: rec
+        timeout-minutes: 75
+        env: { L: '${{ inputs.lang }}' }
+        run: python3 scripts/muse/lang-recover.py --in .muse-in --lang "$L" --out .lr 2>&1 | tee .lr-log.txt; exit "${PIPESTATUS[0]}"
+      - name: Tóm tắt
+        if: always()
+        run: |
+          { echo '### Dựng lại CSV ${{ inputs.lang }}'; tail -3 .lr-log.txt 2>/dev/null; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lang-recover-${{ inputs.lang }}
+          path: |
+            .lr/csv
+            .lr/report-*.json
+          if-no-files-found: ignore
+      - name: Ghi CSV vào nhánh trung chuyển
+        env: { BR: '${{ inputs.branch }}' }
+        run: |
+          git fetch -q --depth 1 origin "$BR" && git checkout -q -B recov FETCH_HEAD
+          mkdir -p csv && cp .lr/csv/*.csv csv/ && cp .lr/report-*.json csv/ 2>/dev/null || true
+          git -c user.name=muse-ingest -c user.email=muse@lexkite.invalid add csv && git -c user.name=muse-ingest -c user.email=muse@lexkite.invalid commit -qm "muse csv dựng lại [CF-Pages-Skip]"
+          git push -q origin "HEAD:refs/heads/$BR"; echo "đã ghi csv vào $BR"
