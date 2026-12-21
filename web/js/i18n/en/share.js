@@ -25,4 +25,8 @@
   "Mốc {n} ngày liên tục!": "Streak milestone: {n} days!",
   "Bạn kiên trì thật! Khoe cho bạn bè cùng học nhé?": "You are really persistent! Share it so friends can join you?",
   'Khoe thành tích': 'Share your progress',
+"Chứng nhận Can-do {lv}":"Can-do certificate {lv}",
+"Can-do đạt":"Can-dos achieved",
+"Chia sẻ chứng nhận Can-do":"Share Can-do certificate",
+"Mình vừa đạt {score}/10 bài Can-do {lv} trên Lexkite 🏅 Học miễn phí tại {url}":"I just scored {score}/10 on the Lexkite Can-do check {lv} 🏅 Learn for free at {url}"
 }); })(typeof self !== 'undefined' ? self : this);

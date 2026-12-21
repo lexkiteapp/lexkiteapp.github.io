@@ -1,0 +1,1160 @@
+{
+ "v": 1,
+ "tl": "zh",
+ "status": "cho-dich",
+ "note": "8 truyện B1/B2 Muse (17/12), đạt máy kiểm gói; chờ dịch tr 13 ngôn ngữ (titleTr, tr từng dòng, qTr) rồi chuyển vào stories.json (stories-check --tl zh). Không phải stories.json nên app/test chưa nạp.",
+ "items": [
+  {
+   "id": "zh-cancelled-flight",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "✈️",
+   "title": "航班取消了",
+   "titleEn": "The flight is cancelled",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "您好，我的航班刚刚被取消了，我今晚必须到上海参加会议。",
+     "en": "Hello, my flight has just been cancelled. I have to get to Shanghai tonight for a meeting."
+    },
+    {
+     "who": "carlos",
+     "t": "很抱歉，因为天气原因，今天去上海的航班都取消了。",
+     "en": "I'm very sorry. Because of the weather, all flights to Shanghai today have been cancelled."
+    },
+    {
+     "who": "ama",
+     "t": "可是会议明天上午九点开始，我不能迟到太久。",
+     "en": "But the meeting starts at nine tomorrow morning; I can't be very late."
+    },
+    {
+     "who": "carlos",
+     "t": "我帮您查一下，明天最早的航班是早上六点半。",
+     "en": "Let me check for you. The earliest flight tomorrow is at half past six in the morning."
+    },
+    {
+     "who": "ama",
+     "t": "六点半可以，不过我需要确认能不能赶上会议。",
+     "en": "Half past six could work, but I need to be sure I can make the meeting."
+    },
+    {
+     "who": "carlos",
+     "t": "到达时间是八点四十分，从机场到市中心大概四十分钟。",
+     "en": "It arrives at eight forty, and it's about forty minutes from the airport to the city centre."
+    },
+    {
+     "who": "ama",
+     "t": "那样太紧张了。有没有今晚去附近城市再转车的办法？",
+     "en": "That would be too tight. Is there a way to go to a nearby city tonight and change there?"
+    },
+    {
+     "who": "carlos",
+     "t": "有一班高铁今晚十点出发，明天早上七点到上海。",
+     "en": "There is a high-speed train leaving at ten tonight, arriving in Shanghai at seven tomorrow morning."
+    },
+    {
+     "who": "ama",
+     "t": "高铁听起来更可靠。机票的钱可以退给我吗？",
+     "en": "The train sounds more reliable. Can my air ticket be refunded?"
+    },
+    {
+     "who": "carlos",
+     "t": "可以全额退款，另外我们还会给您一张餐券作为补偿。",
+     "en": "You can get a full refund, and we will also give you a meal voucher as compensation."
+    },
+    {
+     "who": "ama",
+     "t": "谢谢。麻烦您帮我把机票退掉，并告诉我高铁站在哪里。",
+     "en": "Thank you. Please refund my ticket and tell me where the high-speed rail station is."
+    },
+    {
+     "who": "carlos",
+     "t": "高铁站就在机场旁边，坐免费巴士十分钟就到了。",
+     "en": "The station is right next to the airport; the free bus takes ten minutes."
+    },
+    {
+     "who": "ama",
+     "t": "太好了，我先给家人打电话，告诉他们我改坐高铁了。",
+     "en": "Great. I'll call my family first and tell them I've switched to the train."
+    },
+    {
+     "who": "carlos",
+     "t": "这是退款证明和餐券，请您收好，路上注意安全。",
+     "en": "Here are your refund proof and meal voucher. Please keep them safe and take care on the journey."
+    },
+    {
+     "who": "ama",
+     "t": "谢谢你的帮助，虽然计划变了，但问题总算解决了。",
+     "en": "Thank you for your help. Although the plan changed, the problem is finally solved."
+    },
+    {
+     "who": "carlos",
+     "t": "不客气，祝您会议顺利，明天一切都好。",
+     "en": "You're welcome. I hope your meeting goes well and everything is fine tomorrow."
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 3,
+     "q": "航班为什么被取消？",
+     "qEn": "Why was the flight cancelled?",
+     "options": [
+      "因为天气原因",
+      "因为飞机坏了",
+      "因为没有客人"
+     ],
+     "answer": 0,
+     "why": "Carlos: “因为天气原因” → because of the weather"
+    },
+    {
+     "type": "q",
+     "at": 4,
+     "q": "会议明天几点开始？",
+     "qEn": "What time does the meeting start tomorrow?",
+     "options": [
+      "早上六点半",
+      "上午九点",
+      "八点四十分"
+     ],
+     "answer": 1,
+     "why": "Ama: “会议明天上午九点开始” → the meeting starts at nine tomorrow morning"
+    },
+    {
+     "type": "q",
+     "at": 9,
+     "q": "高铁什么时候出发，什么时候到上海？",
+     "qEn": "When does the train leave and when does it arrive in Shanghai?",
+     "options": [
+      "今晚十点出发，明早七点到",
+      "明早六点半出发，八点四十到",
+      "今晚七点出发，明早十点到"
+     ],
+     "answer": 0,
+     "why": "Carlos: “今晚十点出发，明天早上七点到上海” → leaving at ten tonight, arriving in Shanghai at seven tomorrow morning"
+    },
+    {
+     "type": "q",
+     "at": 11,
+     "q": "航空公司给了阿玛什么补偿？",
+     "qEn": "What compensation did the airline give Ama?",
+     "options": [
+      "一张免费机票",
+      "一张餐券",
+      "一晚酒店"
+     ],
+     "answer": 1,
+     "why": "Carlos: “我们还会给您一张餐券作为补偿” → we will also give you a meal voucher as compensation"
+    }
+   ]
+  },
+  {
+   "id": "zh-housework",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "🧹",
+   "title": "分担家务",
+   "titleEn": "Sharing the housework",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "卡洛斯，我们得谈谈家里的卫生问题，最近厨房总是乱糟糟的。",
+     "en": "Carlos, we need to talk about the cleaning at home. The kitchen has been a mess lately."
+    },
+    {
+     "who": "carlos",
+     "t": "我知道你很生气，不过我这周工作太忙，回家以后只想休息。",
+     "en": "I know you're upset, but work has been so busy this week that I only want to rest when I get home."
+    },
+    {
+     "who": "ama",
+     "t": "我理解你忙，可是我每天做饭、洗碗，还要打扫卫生，实在太累了。",
+     "en": "I understand you're busy, but I cook, wash the dishes and clean every day. It's really exhausting."
+    },
+    {
+     "who": "carlos",
+     "t": "你说得对，以前我没有意识到你做了这么多事情。",
+     "en": "You're right. I hadn't realised how much you were doing before."
+    },
+    {
+     "who": "ama",
+     "t": "我不是想吵架，只是希望我们能把责任分得更公平一些。",
+     "en": "I don't want an argument; I just hope we can share the responsibilities more fairly."
+    },
+    {
+     "who": "carlos",
+     "t": "那我们做一个时间表吧，这样谁做什么就很清楚了。",
+     "en": "Then let's make a schedule, so it's clear who does what."
+    },
+    {
+     "who": "ama",
+     "t": "我建议周一、周三、周五我做饭，你负责洗碗和倒垃圾。",
+     "en": "I suggest I cook on Monday, Wednesday and Friday, and you wash the dishes and take out the rubbish."
+    },
+    {
+     "who": "carlos",
+     "t": "可以，周二和周四我做饭，不过我只会做简单的面条和沙拉。",
+     "en": "OK, I'll cook on Tuesday and Thursday, though I can only make simple noodles and salads."
+    },
+    {
+     "who": "ama",
+     "t": "没问题，简单的饭也可以。周末我们一起打扫客厅和卫生间。",
+     "en": "That's fine; simple meals are OK too. At weekends we'll clean the living room and bathroom together."
+    },
+    {
+     "who": "carlos",
+     "t": "卫生间我来打扫吧，因为你好像不太喜欢那个味道。",
+     "en": "Let me clean the bathroom, since you don't seem to like the smell."
+    },
+    {
+     "who": "ama",
+     "t": "谢谢你。还有，衣服最好不要放在沙发上，客人来了会觉得很乱。",
+     "en": "Thank you. Also, it's best not to leave clothes on the sofa; guests will think it's messy."
+    },
+    {
+     "who": "carlos",
+     "t": "好，我今晚就把衣服收进衣柜，以后也尽量注意。",
+     "en": "OK, I'll put the clothes away in the wardrobe tonight and try to be careful from now on."
+    },
+    {
+     "who": "ama",
+     "t": "如果哪一周你特别忙，你可以提前告诉我，我们再交换任务。",
+     "en": "If you're especially busy one week, tell me in advance and we can swap tasks."
+    },
+    {
+     "who": "carlos",
+     "t": "这样比较灵活，不会因为一次没做完就互相埋怨。",
+     "en": "That's more flexible, and we won't blame each other over one unfinished job."
+    },
+    {
+     "who": "ama",
+     "t": "那我们先试两个星期，然后再看看这个安排合不合适。",
+     "en": "Then let's try it for two weeks first and then see whether the arrangement works."
+    },
+    {
+     "who": "carlos",
+     "t": "同意。今晚的碗我来洗，你坐下来喝杯茶休息一下吧。",
+     "en": "Agreed. I'll wash tonight's dishes; you sit down, have a cup of tea and rest."
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 4,
+     "q": "阿玛为什么觉得太累？",
+     "qEn": "Why does Ama feel so exhausted?",
+     "options": [
+      "她每天做饭、洗碗和打扫卫生",
+      "她每天要加班到很晚",
+      "她生病了"
+     ],
+     "answer": 0,
+     "why": "Ama: “我每天做饭、洗碗，还要打扫卫生” → I cook, wash the dishes and clean every day"
+    },
+    {
+     "type": "q",
+     "at": 8,
+     "q": "周一、周三、周五谁洗碗？",
+     "qEn": "Who washes the dishes on Monday, Wednesday and Friday?",
+     "options": [
+      "阿玛",
+      "卡洛斯",
+      "两个人一起"
+     ],
+     "answer": 1,
+     "why": "Ama: “你负责洗碗和倒垃圾” → you wash the dishes and take out the rubbish"
+    },
+    {
+     "type": "q",
+     "at": 11,
+     "q": "卡洛斯为什么主动打扫卫生间？",
+     "qEn": "Why does Carlos volunteer to clean the bathroom?",
+     "options": [
+      "因为他喜欢打扫",
+      "因为卫生间很小",
+      "因为阿玛不太喜欢那个味道"
+     ],
+     "answer": 2,
+     "why": "Carlos: “因为你好像不太喜欢那个味道” → since you don't seem to like the smell"
+    },
+    {
+     "type": "q",
+     "at": 15,
+     "q": "他们打算先试这个安排多久？",
+     "qEn": "How long do they plan to try this arrangement first?",
+     "options": [
+      "两个星期",
+      "一个月",
+      "三天"
+     ],
+     "answer": 0,
+     "why": "Ama: “那我们先试两个星期” → let's try it for two weeks first"
+    }
+   ]
+  },
+  {
+   "id": "zh-job-interview",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "💼",
+   "title": "面试工作",
+   "titleEn": "A job interview",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "请坐，卡洛斯。你为什么想来我们公司工作？",
+     "en": "Please sit down, Carlos. Why do you want to work at our company?"
+    },
+    {
+     "who": "carlos",
+     "t": "谢谢。我喜欢和客人打交道，也想学习更多销售知识。",
+     "en": "Thank you. I enjoy dealing with customers and want to learn more about sales."
+    },
+    {
+     "who": "ama",
+     "t": "你以前做过类似的工作吗？",
+     "en": "Have you done similar work before?"
+    },
+    {
+     "who": "carlos",
+     "t": "做过。我在咖啡店工作了两年，经常帮助新同事。",
+     "en": "Yes. I worked in a coffee shop for two years and often helped new colleagues."
+    },
+    {
+     "who": "ama",
+     "t": "你觉得自己的优点是什么？",
+     "en": "What do you think your strength is?"
+    },
+    {
+     "who": "carlos",
+     "t": "我很有耐心，遇到忙的时候也不会着急。",
+     "en": "I am very patient and do not get flustered when things are busy."
+    },
+    {
+     "who": "ama",
+     "t": "如果客人很生气，你会怎么办？",
+     "en": "What would you do if a customer were very angry?"
+    },
+    {
+     "who": "carlos",
+     "t": "我会先听他说话，然后慢慢帮他解决问题。",
+     "en": "I would listen to him first, then calmly help him solve the problem."
+    },
+    {
+     "who": "ama",
+     "t": "你会用电脑做表格吗？",
+     "en": "Can you make spreadsheets on a computer?"
+    },
+    {
+     "who": "carlos",
+     "t": "会，我每天都用电脑写简单的报告。",
+     "en": "Yes, I use a computer every day to write simple reports."
+    },
+    {
+     "who": "ama",
+     "t": "这份工作有时候周末也要上班，你可以吗？",
+     "en": "This job sometimes requires working at weekends. Is that all right?"
+    },
+    {
+     "who": "carlos",
+     "t": "可以，但是我希望每个月至少休息两个周日。",
+     "en": "Yes, but I hope to have at least two Sundays off each month."
+    },
+    {
+     "who": "ama",
+     "t": "我们每个月给你五千元，另外还有交通补助。",
+     "en": "We would pay you five thousand yuan a month, plus a transport allowance."
+    },
+    {
+     "who": "carlos",
+     "t": "这个工资我可以接受。请问什么时候开始培训？",
+     "en": "I can accept that salary. When does the training start?"
+    },
+    {
+     "who": "ama",
+     "t": "如果你被录用，下周一就开始培训。我们周五下午通知你。",
+     "en": "If you are hired, training starts next Monday. We will let you know on Friday afternoon."
+    },
+    {
+     "who": "carlos",
+     "t": "好的，谢谢您。我等您的电话，再见！",
+     "en": "All right, thank you. I will wait for your call. Goodbye!"
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 3,
+     "q": "卡洛斯为什么想来这家公司工作？",
+     "qEn": "Why does Carlos want to work at this company?",
+     "options": [
+      "他喜欢和客人打交道",
+      "他想离家更近",
+      "他喜欢做饭"
+     ],
+     "answer": 0,
+     "why": "Carlos: “我喜欢和客人打交道” → he enjoys dealing with customers"
+    },
+    {
+     "type": "q",
+     "at": 7,
+     "q": "卡洛斯的优点是什么？",
+     "qEn": "What is Carlos's strength?",
+     "options": [
+      "他跑得很快",
+      "他很有耐心",
+      "他会说很多语言"
+     ],
+     "answer": 1,
+     "why": "Carlos: “我很有耐心” → he is very patient"
+    },
+    {
+     "type": "q",
+     "at": 13,
+     "q": "卡洛斯对周末工作有什么希望？",
+     "qEn": "What does Carlos hope for regarding weekend work?",
+     "options": [
+      "他不想周末上班",
+      "他想每个周末都上班",
+      "他希望每月至少休息两个周日"
+     ],
+     "answer": 2,
+     "why": "Carlos: “每个月至少休息两个周日” → at least two Sundays off each month"
+    },
+    {
+     "type": "q",
+     "at": 15,
+     "q": "公司每个月给多少钱？",
+     "qEn": "How much would the company pay each month?",
+     "options": [
+      "四千元",
+      "五千元",
+      "六千元"
+     ],
+     "answer": 1,
+     "why": "Ama: “我们每个月给你五千元” → five thousand yuan a month"
+    }
+   ]
+  },
+  {
+   "id": "zh-new-flat",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "📦",
+   "title": "搬新家",
+   "titleEn": "Moving into a new flat",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "卡洛斯，你的新房子怎么样？",
+     "en": "Carlos, how is your new flat?"
+    },
+    {
+     "who": "carlos",
+     "t": "很好，客厅很大，阳台可以看到公园，厨房早上也有阳光。",
+     "en": "It's great. The living room is big, you can see a park from the balcony, and the kitchen gets morning sun."
+    },
+    {
+     "who": "ama",
+     "t": "你什么时候搬进去？",
+     "en": "When are you moving in?"
+    },
+    {
+     "who": "carlos",
+     "t": "我打算星期六早上搬，因为那天朋友有时间帮忙。",
+     "en": "I plan to move on Saturday morning because my friends have time to help then."
+    },
+    {
+     "who": "ama",
+     "t": "需要我开车帮你搬书吗？",
+     "en": "Do you need me to drive and help you move your books?"
+    },
+    {
+     "who": "carlos",
+     "t": "太好了，我有三箱书，坐地铁搬有点儿麻烦。",
+     "en": "That would be great. I have three boxes of books, and moving them by metro is a bit troublesome."
+    },
+    {
+     "who": "ama",
+     "t": "邻居怎么样？晚上安静吗？",
+     "en": "How are the neighbours? Is it quiet at night?"
+    },
+    {
+     "who": "carlos",
+     "t": "楼上的邻居很友好，昨晚还送了我一些水果。",
+     "en": "The neighbour upstairs is very friendly and even gave me some fruit last night."
+    },
+    {
+     "who": "ama",
+     "t": "你买新家具了吗？",
+     "en": "Have you bought new furniture?"
+    },
+    {
+     "who": "carlos",
+     "t": "买了一张床和一张桌子，但是还没有买椅子。",
+     "en": "I bought a bed and a desk, but I haven't bought a chair yet."
+    },
+    {
+     "who": "ama",
+     "t": "附近有超市吗？",
+     "en": "Is there a supermarket nearby?"
+    },
+    {
+     "who": "carlos",
+     "t": "有，步行五分钟就到，早上七点开门。",
+     "en": "Yes, it's a five-minute walk away and opens at seven in the morning."
+    },
+    {
+     "who": "ama",
+     "t": "厨房里的灯修好了吗？",
+     "en": "Has the kitchen light been fixed?"
+    },
+    {
+     "who": "carlos",
+     "t": "还没有，工人说明天下午来安装新灯。",
+     "en": "Not yet. The worker said he would come tomorrow afternoon to install a new light."
+    },
+    {
+     "who": "ama",
+     "t": "星期六我九点到你旧房子楼下，怎么样？",
+     "en": "How about I arrive downstairs at your old flat at nine on Saturday?"
+    },
+    {
+     "who": "carlos",
+     "t": "没问题，我请你吃午饭，谢谢你的帮忙，晚上我们再一起整理书！",
+     "en": "No problem. I'll treat you to lunch. Thanks for your help; in the evening we can sort the books together!"
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 3,
+     "q": "从阳台可以看到什么？",
+     "qEn": "What can be seen from the balcony?",
+     "options": [
+      "一条河",
+      "一个公园",
+      "一座山"
+     ],
+     "answer": 1,
+     "why": "Carlos: “阳台可以看到公园” → you can see a park from the balcony"
+    },
+    {
+     "type": "q",
+     "at": 5,
+     "q": "卡洛斯打算什么时候搬家？",
+     "qEn": "When does Carlos plan to move?",
+     "options": [
+      "星期六早上",
+      "星期五晚上",
+      "星期天中午"
+     ],
+     "answer": 0,
+     "why": "Carlos: “我打算星期六早上搬” → he plans to move on Saturday morning"
+    },
+    {
+     "type": "q",
+     "at": 11,
+     "q": "卡洛斯还没有买什么家具？",
+     "qEn": "What furniture has Carlos not bought yet?",
+     "options": [
+      "床",
+      "桌子",
+      "椅子"
+     ],
+     "answer": 2,
+     "why": "Carlos: “但是还没有买椅子” → but he hasn't bought a chair yet"
+    },
+    {
+     "type": "q",
+     "at": 13,
+     "q": "超市离新房子多远？",
+     "qEn": "How far is the supermarket from the new flat?",
+     "options": [
+      "步行十分钟",
+      "步行五分钟",
+      "坐车二十分钟"
+     ],
+     "answer": 1,
+     "why": "Carlos: “步行五分钟就到” → a five-minute walk away"
+    }
+   ]
+  },
+  {
+   "id": "zh-rainy-trip",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "🌧️",
+   "title": "下雨的周末",
+   "titleEn": "A rainy weekend",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "明天我们还去湖边骑自行车吗？",
+     "en": "Are we still cycling by the lake tomorrow?"
+    },
+    {
+     "who": "carlos",
+     "t": "我刚看了天气预报，明天会下大雨。",
+     "en": "I just checked the weather forecast. It will rain heavily tomorrow."
+    },
+    {
+     "who": "ama",
+     "t": "真可惜，我已经准备了三明治和水果。",
+     "en": "What a pity. I have already prepared sandwiches and fruit."
+    },
+    {
+     "who": "carlos",
+     "t": "下雨天骑车不安全，我们换一个计划吧。",
+     "en": "Cycling on a rainy day isn't safe. Let's change the plan."
+    },
+    {
+     "who": "ama",
+     "t": "去博物馆怎么样？那里有一个新的照片展。",
+     "en": "How about going to the museum? There is a new photography exhibition there."
+    },
+    {
+     "who": "carlos",
+     "t": "好主意，博物馆离地铁站很近，不用走太远。",
+     "en": "Good idea. The museum is close to the metro station, so we won't have to walk far."
+    },
+    {
+     "who": "ama",
+     "t": "我们几点见面？",
+     "en": "What time shall we meet?"
+    },
+    {
+     "who": "carlos",
+     "t": "上午十点在博物馆门口见，怎么样？",
+     "en": "How about meeting at the museum entrance at ten in the morning?"
+    },
+    {
+     "who": "ama",
+     "t": "好。看完展览以后，我们可以去附近的面馆吃午饭。",
+     "en": "OK. After the exhibition, we can have lunch at a noodle restaurant nearby."
+    },
+    {
+     "who": "carlos",
+     "t": "我知道一家面馆，牛肉面特别好吃。",
+     "en": "I know a noodle place where the beef noodles are especially good."
+    },
+    {
+     "who": "ama",
+     "t": "下午如果雨停了，我们再去公园散步。",
+     "en": "If the rain stops in the afternoon, we can go for a walk in the park."
+    },
+    {
+     "who": "carlos",
+     "t": "可以，不过你要记得带雨伞和一件外套。",
+     "en": "Sure, but remember to bring an umbrella and a jacket."
+    },
+    {
+     "who": "ama",
+     "t": "我今晚把三明治放进冰箱，明天带去当小吃。",
+     "en": "Tonight I'll put the sandwiches in the fridge and bring them as a snack tomorrow."
+    },
+    {
+     "who": "carlos",
+     "t": "那我负责买票，今晚就在网上买好。",
+     "en": "Then I'll be in charge of buying the tickets online tonight."
+    },
+    {
+     "who": "ama",
+     "t": "太好了，虽然下雨，我们也能玩得很开心。",
+     "en": "Great. Even though it's raining, we can still have a good time."
+    },
+    {
+     "who": "carlos",
+     "t": "对，计划变了，快乐不变。明天见！",
+     "en": "Right — the plan changed, but the fun hasn't. See you tomorrow!"
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 3,
+     "q": "明天的天气怎么样？",
+     "qEn": "What will the weather be like tomorrow?",
+     "options": [
+      "会下大雨",
+      "会下雪",
+      "很晴朗"
+     ],
+     "answer": 0,
+     "why": "Carlos: “明天会下大雨” → it will rain heavily tomorrow"
+    },
+    {
+     "type": "q",
+     "at": 7,
+     "q": "他们的新计划是什么？",
+     "qEn": "What is their new plan?",
+     "options": [
+      "去湖边游泳",
+      "去博物馆看照片展",
+      "在家看电影"
+     ],
+     "answer": 1,
+     "why": "Ama: “那里有一个新的照片展” → there is a new photography exhibition there"
+    },
+    {
+     "type": "q",
+     "at": 9,
+     "q": "他们几点在哪里见面？",
+     "qEn": "When and where will they meet?",
+     "options": [
+      "九点在地铁站",
+      "十点在博物馆门口",
+      "十一点在公园"
+     ],
+     "answer": 1,
+     "why": "Carlos: “上午十点在博物馆门口见” → meet at the museum entrance at ten in the morning"
+    },
+    {
+     "type": "q",
+     "at": 15,
+     "q": "谁负责买票？",
+     "qEn": "Who is in charge of buying the tickets?",
+     "options": [
+      "阿玛",
+      "小林",
+      "卡洛斯"
+     ],
+     "answer": 2,
+     "why": "Carlos: “那我负责买票” → I'll be in charge of buying the tickets"
+    }
+   ]
+  },
+  {
+   "id": "zh-remote-work",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "🏠",
+   "title": "在家工作",
+   "titleEn": "Working from home",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "卡洛斯，公司说下个月开始我们可以每周在家工作两天。",
+     "en": "Carlos, the company says that from next month we can work from home two days a week."
+    },
+    {
+     "who": "carlos",
+     "t": "我听说了。说实话，我有点儿担心在家工作会影响合作。",
+     "en": "I heard. To be honest, I'm a bit worried that working from home will affect teamwork."
+    },
+    {
+     "who": "ama",
+     "t": "为什么？你以前不是说通勤太浪费时间吗？",
+     "en": "Why? Didn't you used to say commuting wastes too much time?"
+    },
+    {
+     "who": "carlos",
+     "t": "通勤确实很累，不过在办公室讨论问题比较方便。",
+     "en": "Commuting is indeed tiring, but discussing problems is easier in the office."
+    },
+    {
+     "who": "ama",
+     "t": "我同意，复杂的项目还是面对面谈更清楚。",
+     "en": "I agree; complicated projects are still clearer to discuss face to face."
+    },
+    {
+     "who": "carlos",
+     "t": "但是写报告的时候，我在家更容易集中注意力，安静多了。",
+     "en": "But when writing reports, I can concentrate more easily at home; it's much quieter."
+    },
+    {
+     "who": "ama",
+     "t": "我也是，而且不用早起赶地铁，早上还可以去公园跑步。",
+     "en": "Me too, and without getting up early for the metro, I can go running in the park in the morning."
+    },
+    {
+     "who": "carlos",
+     "t": "不过如果大家都在家，新同事有问题时可能找不到人帮忙。",
+     "en": "But if everyone is at home, new colleagues might not find anyone to help when they have questions."
+    },
+    {
+     "who": "ama",
+     "t": "所以我们需要规定好在线时间，比如上午十点到下午四点。",
+     "en": "So we need to set online hours, for example from ten in the morning to four in the afternoon."
+    },
+    {
+     "who": "carlos",
+     "t": "这个办法不错，重要会议也最好安排在大家都来办公室的日子。",
+     "en": "That's a good idea, and important meetings are best scheduled on days when everyone is in the office."
+    },
+    {
+     "who": "ama",
+     "t": "我建议周二和周四全组来办公室，其他日子自由选择。",
+     "en": "I suggest the whole team comes in on Tuesday and Thursday, and other days are free to choose."
+    },
+    {
+     "who": "carlos",
+     "t": "这样既能见面合作，也能保留一点儿灵活性，挺合理的。",
+     "en": "That way we can meet and collaborate while keeping some flexibility. It's quite reasonable."
+    },
+    {
+     "who": "ama",
+     "t": "公司还说会给我们买椅子和显示器，你申请了吗？",
+     "en": "The company also said it would buy us chairs and monitors. Have you applied?"
+    },
+    {
+     "who": "carlos",
+     "t": "还没有，我的椅子太旧了，在家坐久了腰很不舒服。",
+     "en": "Not yet. My chair is too old, and my back hurts if I sit at home for long."
+    },
+    {
+     "who": "ama",
+     "t": "那你今天就申请吧，身体健康比什么都重要，不能拖。",
+     "en": "Then apply today. Health matters more than anything; don't put it off."
+    },
+    {
+     "who": "carlos",
+     "t": "好，我一会儿就填表。希望新办法对大家都有好处。",
+     "en": "OK, I'll fill in the form in a moment. I hope the new arrangement benefits everyone."
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 2,
+     "q": "他们每周可以在家工作几天？",
+     "qEn": "How many days a week can they work from home?",
+     "options": [
+      "一天",
+      "两天",
+      "三天"
+     ],
+     "answer": 1,
+     "why": "Ama: “我们可以每周在家工作两天” → we can work from home two days a week"
+    },
+    {
+     "type": "q",
+     "at": 3,
+     "q": "卡洛斯担心在家工作会影响什么？",
+     "qEn": "What is Carlos worried working from home will affect?",
+     "options": [
+      "合作",
+      "工资",
+      "假期"
+     ],
+     "answer": 0,
+     "why": "Carlos: “我有点儿担心在家工作会影响合作” → I'm a bit worried that working from home will affect teamwork"
+    },
+    {
+     "type": "q",
+     "at": 7,
+     "q": "卡洛斯在家写报告有什么好处？",
+     "qEn": "What advantage does Carlos have writing reports at home?",
+     "options": [
+      "他可以听音乐",
+      "他更容易集中注意力",
+      "他写得更慢"
+     ],
+     "answer": 1,
+     "why": "Carlos: “我在家更容易集中注意力” → I can concentrate more easily at home"
+    },
+    {
+     "type": "q",
+     "at": 12,
+     "q": "阿玛建议全组哪两天来办公室？",
+     "qEn": "Which two days does Ama suggest the whole team comes to the office?",
+     "options": [
+      "周一和周三",
+      "周五和周六",
+      "周二和周四"
+     ],
+     "answer": 2,
+     "why": "Ama: “我建议周二和周四全组来办公室” → I suggest the whole team comes in on Tuesday and Thursday"
+    }
+   ]
+  },
+  {
+   "id": "zh-return-item",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "🛍️",
+   "title": "换水壶",
+   "titleEn": "Exchanging a kettle",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "您好，我上周在这里买了一个电水壶，但是它不能加热了。",
+     "en": "Hello, I bought an electric kettle here last week, but it no longer heats up."
+    },
+    {
+     "who": "carlos",
+     "t": "很抱歉，我先帮您检查一下。您带小票了吗？",
+     "en": "I'm very sorry. Let me check it for you first. Did you bring the receipt?"
+    },
+    {
+     "who": "ama",
+     "t": "带了，小票在我的包里。",
+     "en": "Yes, the receipt is in my bag."
+    },
+    {
+     "who": "carlos",
+     "t": "我看了，水壶的开关坏了，不是您使用的问题。",
+     "en": "I've checked: the kettle's switch is broken. It isn't a problem with how you used it."
+    },
+    {
+     "who": "ama",
+     "t": "我想换一个新的，可以吗？",
+     "en": "I'd like to exchange it for a new one. Is that possible?"
+    },
+    {
+     "who": "carlos",
+     "t": "当然可以，不过这个颜色今天没有货了。",
+     "en": "Of course, but this colour is out of stock today."
+    },
+    {
+     "who": "ama",
+     "t": "白色的还有吗？我比较喜欢白色。",
+     "en": "Do you still have white ones? I prefer white."
+    },
+    {
+     "who": "carlos",
+     "t": "白色还有两个，我现在去仓库拿一个。",
+     "en": "There are two white ones left. I'll go to the storeroom and get one now."
+    },
+    {
+     "who": "ama",
+     "t": "谢谢。另外，这个新水壶有保修吗？",
+     "en": "Thank you. Also, does this new kettle have a warranty?"
+    },
+    {
+     "who": "carlos",
+     "t": "有，一年之内有问题都可以免费修理。",
+     "en": "Yes, any problem within a year can be repaired free of charge."
+    },
+    {
+     "who": "ama",
+     "t": "太好了。如果回家以后还是不能用呢？",
+     "en": "Great. What if it still doesn't work after I get home?"
+    },
+    {
+     "who": "carlos",
+     "t": "您可以再来，我们会给您退钱。",
+     "en": "You can come back and we will give you a refund."
+    },
+    {
+     "who": "ama",
+     "t": "你们的服务真不错，我以后还会来这里买东西。",
+     "en": "Your service is really good. I'll come here to shop again."
+    },
+    {
+     "who": "carlos",
+     "t": "谢谢您的理解。这是新水壶，请您检查一下。",
+     "en": "Thank you for your understanding. Here is the new kettle; please check it."
+    },
+    {
+     "who": "ama",
+     "t": "没问题，开关和盖子都很好。",
+     "en": "No problem — the switch and the lid are both fine."
+    },
+    {
+     "who": "carlos",
+     "t": "好的，这是新的小票。祝您生活愉快！",
+     "en": "All right, here is the new receipt. Have a pleasant day!"
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 2,
+     "q": "电水壶出了什么问题？",
+     "qEn": "What is wrong with the kettle?",
+     "options": [
+      "它不能加热了",
+      "它的盖子丢了",
+      "它太小了"
+     ],
+     "answer": 0,
+     "why": "Ama: “但是它不能加热了” → but it no longer heats up"
+    },
+    {
+     "type": "q",
+     "at": 8,
+     "q": "阿玛最后换了什么颜色的水壶？",
+     "qEn": "What colour kettle does Ama exchange it for in the end?",
+     "options": [
+      "黑色",
+      "白色",
+      "蓝色"
+     ],
+     "answer": 1,
+     "why": "Ama: “我比较喜欢白色” → I prefer white"
+    },
+    {
+     "type": "q",
+     "at": 11,
+     "q": "新水壶的保修期是多久？",
+     "qEn": "How long is the new kettle's warranty?",
+     "options": [
+      "半年",
+      "两年",
+      "一年"
+     ],
+     "answer": 2,
+     "why": "Carlos: “一年之内有问题都可以免费修理” → any problem within a year can be repaired free"
+    },
+    {
+     "type": "q",
+     "at": 13,
+     "q": "如果新水壶还是不能用，商店会怎么办？",
+     "qEn": "If the new kettle still doesn't work, what will the shop do?",
+     "options": [
+      "只给一张优惠券",
+      "给她退钱",
+      "让她再买一个"
+     ],
+     "answer": 1,
+     "why": "Carlos: “我们会给您退钱” → we will give you a refund"
+    }
+   ]
+  },
+  {
+   "id": "zh-surprise-party",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "🎉",
+   "title": "惊喜派对",
+   "titleEn": "A surprise party",
+   "lines": [
+    {
+     "who": "ama",
+     "t": "卡洛斯，下个月是小林的生日，我想给他准备一个惊喜派对。",
+     "en": "Carlos, it's Xiaolin's birthday next month and I want to throw him a surprise party."
+    },
+    {
+     "who": "carlos",
+     "t": "这个想法不错，不过我们得小心，千万不能让他提前知道。",
+     "en": "That's a good idea, but we must be careful not to let him find out in advance."
+    },
+    {
+     "who": "ama",
+     "t": "我打算在他家附近租一个小活动室，那里可以坐二十个人。",
+     "en": "I plan to rent a small function room near his home; it can seat twenty people."
+    },
+    {
+     "who": "carlos",
+     "t": "活动室多少钱？如果太贵，我们可以去公园野餐。",
+     "en": "How much is the room? If it's too expensive, we could have a picnic in the park."
+    },
+    {
+     "who": "ama",
+     "t": "租一个晚上六百元，我们十个人分，每个人出六十元就够了。",
+     "en": "It's six hundred yuan for an evening. Split among ten of us, sixty yuan each is enough."
+    },
+    {
+     "who": "carlos",
+     "t": "那我负责订蛋糕，你负责通知朋友，怎么样？",
+     "en": "Then I'll order the cake and you invite the friends. How does that sound?"
+    },
+    {
+     "who": "ama",
+     "t": "好，但是通知的时候不要在群里说，小林也在那个群里。",
+     "en": "OK, but don't announce it in the group chat — Xiaolin is in that group too."
+    },
+    {
+     "who": "carlos",
+     "t": "明白，我会一个一个打电话。音乐和照片谁来准备？",
+     "en": "Understood, I'll call people one by one. Who will prepare the music and photos?"
+    },
+    {
+     "who": "ama",
+     "t": "我妹妹可以做一个短视频，把大家的老照片放进去。",
+     "en": "My younger sister can make a short video with everyone's old photos in it."
+    },
+    {
+     "who": "carlos",
+     "t": "听起来很感人。对了，小林不吃辣，菜单要特别注意。",
+     "en": "That sounds touching. Oh, Xiaolin doesn't eat spicy food, so we must be careful with the menu."
+    },
+    {
+     "who": "ama",
+     "t": "我已经记下来了，我们准备饺子、沙拉和水果，不放辣椒。",
+     "en": "I've noted that down. We'll prepare dumplings, salad and fruit, with no chilli."
+    },
+    {
+     "who": "carlos",
+     "t": "还有一个问题，派对那天他如果加班怎么办？",
+     "en": "Another question: what if he has to work late on the day of the party?"
+    },
+    {
+     "who": "ama",
+     "t": "我跟他同事说好了，那天下午六点会提醒他早点下班。",
+     "en": "I've arranged it with his colleague, who will remind him at six that afternoon to leave work early."
+    },
+    {
+     "who": "carlos",
+     "t": "太好了。我们提前一小时到活动室，把气球和礼物藏好。",
+     "en": "Great. We'll arrive at the room an hour early and hide the balloons and presents."
+    },
+    {
+     "who": "ama",
+     "t": "如果蛋糕迟到了，我们就先玩游戏，不用着急。",
+     "en": "If the cake is late, we'll play games first. There's no need to panic."
+    },
+    {
+     "who": "carlos",
+     "t": "没问题，这个惊喜一定会让他特别开心。",
+     "en": "No problem. This surprise is sure to make him especially happy."
+    }
+   ],
+   "checks": [
+    {
+     "type": "q",
+     "at": 6,
+     "q": "每个人需要出多少钱租活动室？",
+     "qEn": "How much does each person need to pay for the room?",
+     "options": [
+      "六十元",
+      "六百元",
+      "二十元"
+     ],
+     "answer": 0,
+     "why": "Ama: “每个人出六十元就够了” → sixty yuan each is enough"
+    },
+    {
+     "type": "q",
+     "at": 8,
+     "q": "为什么不能在群里通知朋友？",
+     "qEn": "Why can't they announce it in the group chat?",
+     "options": [
+      "群里人太多了",
+      "小林也在那个群里",
+      "朋友不看群消息"
+     ],
+     "answer": 1,
+     "why": "Ama: “小林也在那个群里” → Xiaolin is in that group too"
+    },
+    {
+     "type": "q",
+     "at": 12,
+     "q": "菜单为什么不放辣椒？",
+     "qEn": "Why will there be no chilli in the menu?",
+     "options": [
+      "辣椒太贵了",
+      "大家都不吃辣",
+      "小林不吃辣"
+     ],
+     "answer": 2,
+     "why": "Carlos: “小林不吃辣” → Xiaolin doesn't eat spicy food"
+    },
+    {
+     "type": "q",
+     "at": 14,
+     "q": "派对那天谁提醒小林早点下班？",
+     "qEn": "Who will remind Xiaolin to leave work early on the party day?",
+     "options": [
+      "他的同事",
+      "阿玛的妹妹",
+      "卡洛斯"
+     ],
+     "answer": 0,
+     "why": "Ama: “我跟他同事说好了” → I've arranged it with his colleague"
+    }
+   ]
+  }
+ ]
+}

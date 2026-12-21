@@ -11,7 +11,7 @@
   const ev = (a, k) => { try { if (a !== 'open') localStorage.setItem('lk.shr', '1'); navigator.sendBeacon('/api/hit', JSON.stringify({ t: 'q', ev: 'share_' + a + '_' + k })); } catch (e) { /* bỏ qua */ } }; // đếm ẩn danh: mở · gửi · tải · mời theo loại thẻ; gửi/tải/mời → lk.shr (app.js ax gửi cờ sh 1 lần → phễu theo nguồn)
   const XP_IN = 50, XP_OUT = 100; // thưởng: người được mời / người mời (mỗi bạn)
   // Liên kết đo được (docs/specs/funnel.md): trang đích /go/<ngôn ngữ>/ + UTM (nguồn share · phương tiện qr|link · chiến dịch = loại thẻ); không dữ liệu cá nhân
-  const MS = [7, 30, 100], kindOf = S => (MS.includes(S.streak) ? 'm' + S.streak : S.streak >= 3 ? 'streak' : S.acc ? 'result' : S.today >= S.goal ? 'goal' : 'day');
+  const MS = [7, 30, 100], kindOf = S => (S.cd ? 'cando' : MS.includes(S.streak) ? 'm' + S.streak : S.streak >= 3 ? 'streak' : S.acc ? 'result' : S.today >= S.goal ? 'goal' : 'day');
   // QR: bộ sinh qr.js chỉ chứa ≤ 62 byte → nguồn 'qr' + chiến dịch (không phương tiện/mã); liên kết chia sẻ: nguồn 'share' + phương tiện + mã giới thiệu tùy chọn
   const link = (kind, medium, code) => `${URL_}/go/${(g.I18N && I18N.lang && I18N.lang()) || 'en'}/?utm_source=${medium === 'qr' ? 'qr' : 'share&utm_medium=' + medium}&utm_campaign=${kind}${medium !== 'qr' && code && /^[\w.~-]{1,40}$/.test(code) ? '&c=' + code : ''}`;
   let dictP = null;
@@ -51,6 +51,8 @@
   function rr(ctx, x, y, w, h, r) { ctx.beginPath(); if (ctx.roundRect) { ctx.roundRect(x, y, w, h, r); return; } ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
   // Chữ dài (tiếng Đức, Nga…) tự thu nhỏ cho vừa khung, không tràn
   function fit(ctx, text, x, y, maxW, size, weight, F) { let s = size; do { ctx.font = `${weight} ${s}px ${F}`; } while (ctx.measureText(text).width > maxW && (s -= 2) > 14); ctx.fillText(text, x, y); }
+  // Dòng dài (câu Can-do) → tối đa 2 dòng, dòng 2 thu nhỏ/cắt bằng fit
+  function wrap(ctx, text, x, y, maxW, size, weight, F, lh) { ctx.font = `${weight} ${size}px ${F}`; const w = String(text).split(' '); let a = ''; let i = 0; for (; i < w.length; i++) { const n = a ? a + ' ' + w[i] : w[i]; if (a && ctx.measureText(n).width > maxW) break; a = n; } if (i >= w.length) { ctx.fillText(a, x, y); return 1; } ctx.fillText(a, x, y); fit(ctx, w.slice(i).join(' '), x, y + lh, maxW, size, weight, F); return 2; }
   const img = src => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = src; });
 
   async function render(cv, S, story) {
@@ -72,14 +74,14 @@
     // Kit trên đĩa kem (Kit màu teal đậm – cần nền sáng để nổi trên nền tối)
     const ks = story ? 360 : 230, ky = story ? 250 : 150, cx = W / 2;
     ctx.fillStyle = C.cream; ctx.beginPath(); ctx.arc(cx, ky + ks / 2, ks / 2 + (story ? 40 : 26), 0, Math.PI * 2); ctx.fill();
-    if (g.Kit) try { const sv = Kit.svg(S.acc || S.streak >= 3 ? 'win' : 'cheer', ks, false).replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '); ctx.drawImage(await img('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(sv)), cx - ks / 2, ky, ks, ks); } catch (e) { /* bỏ qua */ }
+    if (g.Kit) try { const sv = Kit.svg(S.cd || S.acc || S.streak >= 3 ? 'win' : 'cheer', ks, false).replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '); ctx.drawImage(await img('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(sv)), cx - ks / 2, ky, ks, ks); } catch (e) { /* bỏ qua */ }
     // Tiêu đề & lời chúc
-    const title = MS.includes(S.streak) ? '🏆 ' + T('Mốc {n} ngày liên tục!', { n: S.streak }) : S.streak >= 3 ? '🔥 ' + T('Chuỗi {n} ngày', { n: S.streak }) : S.acc ? T('Trí nhớ siêu đỉnh!') : S.today >= S.goal ? T('Xong mục tiêu hôm nay!') : T('Hôm nay mình đã học bài!');
+    const title = S.cd ? '🏅 ' + T('Chứng nhận Can-do {lv}', { lv: S.cd.lv }) : MS.includes(S.streak) ? '🏆 ' + T('Mốc {n} ngày liên tục!', { n: S.streak }) : S.streak >= 3 ? '🔥 ' + T('Chuỗi {n} ngày', { n: S.streak }) : S.acc ? T('Trí nhớ siêu đỉnh!') : S.today >= S.goal ? T('Xong mục tiêu hôm nay!') : T('Hôm nay mình đã học bài!');
     const ty = story ? 760 : 480; ctx.textAlign = 'center'; ctx.fillStyle = '#fff';
     fit(ctx, title, cx, ty, W - 2 * P, story ? 76 : 60, 800, F);
-    ctx.fillStyle = 'rgba(255,255,255,.78)'; fit(ctx, T('Từng bước nhỏ mỗi ngày, tiến bộ lớn mỗi tháng.'), cx, ty + (story ? 84 : 64), W - 2 * P, story ? 36 : 30, 500, F);
+    ctx.fillStyle = 'rgba(255,255,255,.78)'; fit(ctx, S.cd ? T('Tự đánh giá theo khung Can-do của Lexkite, không phải chứng chỉ.') : T('Từng bước nhỏ mỗi ngày, tiến bộ lớn mỗi tháng.'), cx, ty + (story ? 84 : 64), W - 2 * P, story ? 36 : 30, 500, F);
     // Ô số liệu: chỉ ô có giá trị (không bao giờ hiện số 0 hay % thấp)
-    const tiles = [
+    const tiles = S.cd ? [['🏅', S.cd.score + '/10', T('Can-do đạt'), C.gold], S.streak > 0 && ['🔥', String(S.streak), T('Chuỗi ngày'), C.orange]].filter(Boolean) : [
       S.streak > 0 && ['🔥', String(S.streak), T('Chuỗi ngày'), C.orange],
       S.today > 0 && ['📚', String(S.today), T('Thẻ ôn hôm nay'), '#9FE3D8'],
       S.acc && ['🎯', S.acc + '%', T('Nhớ ngay'), '#8EE6B0'],
@@ -95,6 +97,9 @@
       ctx.fillStyle = col; fit(ctx, `${ic} ${v}`, sx, y + th * 0.4, tw - 64, story ? 64 : 48, 800, F);
       ctx.fillStyle = 'rgba(255,255,255,.75)'; fit(ctx, lb, sx, y + th * 0.76, tw - 64, story ? 30 : 24, 600, F);
     });
+    // Thẻ Can-do: các điều người học làm được (story 3 câu, vuông 1 câu), mỗi câu ≤ 2 dòng
+    if (S.cd) { const can = (S.cd.can || []).filter(Boolean).slice(0, story ? 3 : 1), sz = story ? 36 : 28, lh = sz * 1.3, sx = rtl ? W - P : P; let y = gy + th + (story ? 80 : 48); ctx.textAlign = 'start';
+      for (const c of can) { ctx.fillStyle = '#8EE6B0'; ctx.font = `800 ${sz}px ${F}`; ctx.fillText('✓', sx, y); ctx.fillStyle = '#fff'; const ix = rtl ? sx - sz * 1.3 : sx + sz * 1.3; y += wrap(ctx, c, ix, y, W - 2 * P - sz * 1.3, sz, 600, F, lh) * lh + (story ? 28 : 0); } }
     // Chân thẻ: QR + lexkite.com
     const qs = story ? 170 : 130, qy = H - qs - (story ? 120 : 70), qx = rtl ? W - P - qs : P;
     ctx.fillStyle = '#fff'; rr(ctx, qx, qy, qs, qs, 18); ctx.fill();
@@ -105,16 +110,17 @@
   }
 
   const toBlob = cv => new Promise(r => { try { cv.toBlob(b => r(b), 'image/png'); } catch (e) { r(null); } });
-  const shareText = S => T('Mình đang học tiếng Anh mỗi ngày cùng Lexkite 🔥 Học miễn phí tại {url}', { url: link(kindOf(S), 'link', S.ref) });
+  const shareText = S => S.cd ? T('Mình vừa đạt {score}/10 bài Can-do {lv} trên Lexkite 🏅 Học miễn phí tại {url}', { score: S.cd.score, lv: S.cd.lv, url: link('cando', 'link', S.ref) }) : T('Mình đang học tiếng Anh mỗi ngày cùng Lexkite 🔥 Học miễn phí tại {url}', { url: link(kindOf(S), 'link', S.ref) });
 
-  async function open(acc) {
+  async function open(acc, cd) {
     await dict(); css();
     const S = stats(+acc || 0), { modal, toast, download } = g.UI;
-    if (!S.streak && !S.today) { // chưa có gì để khoe → động viên, không có thẻ
+    if (cd) S.cd = cd;
+    if (!S.cd && !S.streak && !S.today) { // chưa có gì để khoe → động viên, không có thẻ
       const box = modal(`<div class="sc">${g.Kit ? Kit.svg('sleep', 110) : '☕'}<h2>${T('Não bạn đang ở chế độ nghỉ dưỡng')}</h2><p class="muted">${T('Làm ly cà phê rồi ôn vài thẻ nhé ☕ – xong là có thành tích để khoe ngay.')}</p><div class="sc-act"><a class="btn primary" href="#/review" data-close>${T('Ôn ngay')}</a><button type="button" class="btn ghost" data-close>${T('Đóng')}</button></div></div>`);
       box.setAttribute('aria-label', T('Khoe thành tích')); return;
     }
-    const box = modal(`<div class="sc"><h2 id="scTitle">✨ ${T('Khoe thành tích')}</h2>
+    const box = modal(`<div class="sc"><h2 id="scTitle">${S.cd ? '🏅 ' + T('Chia sẻ chứng nhận Can-do') : '✨ ' + T('Khoe thành tích')}</h2>
       <div class="sc-tabs" role="tablist"><button type="button" role="tab" data-f="story" aria-selected="true">📱 ${T('Story 9:16')}</button><button type="button" role="tab" data-f="sq" aria-selected="false">🖼️ ${T('Bài đăng 1:1')}</button></div>
       <canvas id="scCv" width="1080" height="1920" role="img" aria-label="${T('Thẻ thành tích')}"></canvas>
       <div class="sc-act"><button type="button" class="btn primary" id="scShare">📤 ${T('Chia sẻ')}</button><button type="button" class="btn" id="scDl">⬇️ ${T('Tải ảnh')}</button><button type="button" class="btn ghost" data-close>${T('Đóng')}</button></div>
@@ -165,5 +171,7 @@
     } catch (e) { /* bỏ qua */ }
   }
 
-  g.ShareCard = { open, render, stats, link, kindOf, refSync, inviteLink };
+  // Chứng nhận Can-do hằng tháng (docs/specs/cando-monthly.md PR-C): chỉ khi đạt ≥ 8/10; r = { score, lv, can: [câu Can-do đã dịch] } từ #/cando
+  const cando = r => (r && +r.score >= 8 && r.lv ? open(0, { score: +r.score, lv: String(r.lv), can: (r.can || []).map(String) }) : Promise.resolve());
+  g.ShareCard = { open, cando, render, stats, link, kindOf, refSync, inviteLink };
 })(typeof self !== 'undefined' ? self : this);
