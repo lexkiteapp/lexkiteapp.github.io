@@ -6,7 +6,7 @@
 |---|---|---|---|
 | read | 146 | 19 | 99.3 % |
 | readtest | 90 | 36 | 97.5 % |
-| listen | 96 | 15 | 99.3 % |
+| listen | 100 | 15 | 99.3 % |
 
 ## Bài đỏ (xếp theo % trong cấp tăng dần)
 
