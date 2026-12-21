@@ -1,4 +1,4 @@
-/* 🗣️ Vòng ngày: 1 câu NÓI (+ sau này 1 câu VIẾT) có chấm điểm ngay, chèn vào kế hoạch ngày (path-day.js plan) – ROADMAP-17-12 #2.
+/* 🗣️ Vòng ngày: 1 câu NÓI + 1 câu VIẾT có chấm điểm ngay, chèn vào kế hoạch ngày (path-day.js plan) – ROADMAP-17-12 #2.
  * Tái dùng, không viết lại: Speak.score (js/speak/score.js → UI.recognize, chạy trên máy, không mạng khi có Web Speech/Whisper) cho đúng/sai TỪNG TỪ.
  * Bước nói xong khi bộ đếm 'spoken' của hôm nay tăng (cơ chế bước ngoài bộ luyện của path-day.js, dayExt) → trang này gọi App.reward({ spoken: 1 }).
  * Cờ: lk.cfg.v.dsw (kill switch từ xa, '0' = tắt) · vb.flag.dsw ('0' tắt / '1' bật trên máy này) – đọc ở path-day.js. Tắt mic 1 giờ: lk.lsn.off.speak (lesson/ui.js, dùng chung).
@@ -26,7 +26,27 @@
   /** sayOff(raw lk.lsn.off, now) → true khi người học đã tắt phần nói (nút "Tắt phần nói" ở bài học, 1 giờ) */
   function sayOff(raw, now) { try { const o = JSON.parse(raw || '{}'); return (o.speak || 0) > (now || Date.now()); } catch (e) { return false; } }
 
-  g.DaySW = { pickSay, gradeSay, sayOff, PASS };
+  /** pickWrite(words, n) → { word, ex } | null · từ khác từ của bước nói (xoay lệch 1) để mỗi ngày dùng 2 từ; chỉ lấy từ 1 chữ có nghĩa dùng được trong câu */
+  function pickWrite(words, n) {
+    const pool = (words || []).filter(w => w && /^[A-Za-z][A-Za-z'-]{2,}$/.test(String(w.word || '').trim()));
+    const w = pool.length ? pool[Math.abs(+n || 1) % pool.length] : null;
+    return w ? { word: String(w.word).trim(), ex: w.ex ? String(w.ex).trim() : '' } : null;
+  }
+
+  /** gradeWrite(text, word, findings) → { ok, usesWord, enough, n, items ≤ 3 } · findings = LK_WRITE.check(text).
+   *  Đạt khi: có dùng từ của ngày + ≥ 4 từ + không còn lỗi chính tả/ngữ pháp. Nâng cấp từ/văn phong/dấu câu chỉ là gợi ý, không chặn.
+   *  items: { k:'word' } | { k:'short', min } | { k:'fix', from, to, title, why } – cụ thể từng lỗi, không nhận xét chung chung */
+  const MINW = 4;
+  function gradeWrite(text, word, findings) {
+    text = String(text || ''); const n = toks(text).length, uses = has(text, word), items = [];
+    if (!uses) items.push({ k: 'word', w: String(word || '') });
+    if (n < MINW) items.push({ k: 'short', min: MINW });
+    const errs = (findings || []).filter(f => f && (f.type === 'spelling' || f.type === 'grammar')).sort((a, b) => a.s - b.s);
+    for (const f of errs) { if (items.length >= MAXI) break; items.push({ k: 'fix', from: text.slice(f.s, f.e), to: (f.reps || [])[0] || '', title: f.title || '', why: f.why || '' }); }
+    return { ok: uses && n >= MINW && !errs.length, usesWord: uses, enough: n >= MINW, n, errs: errs.length, items };
+  }
+
+  g.DaySW = { pickSay, gradeSay, sayOff, pickWrite, gradeWrite, PASS };
   if (!g.App || !g.App.routes) return;
 
   // ---------- Giao diện ----------
@@ -40,6 +60,7 @@
 .dsw-sent .ok{color:var(--good-text,var(--text));text-decoration:underline var(--good);text-decoration-thickness:2px;text-underline-offset:4px}
 .dsw-sent .bad{color:var(--again-text,var(--text));text-decoration:underline wavy var(--again);text-decoration-thickness:2px;text-underline-offset:4px}
 .dsw-fb{list-style:none;margin:.6rem 0;padding:0;display:grid;gap:.4rem}.dsw-fb li{border-left:4px solid var(--again);padding:.45rem .7rem;background:var(--surface-2);border-radius:8px}
+.dsw-ta{width:100%;min-height:6rem;font:inherit;font-size:1.1rem;padding:.6rem .7rem;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text)}.dsw-fb li.up{border-left-color:var(--good)}
 .dsw-acts{display:grid;gap:.5rem;margin-top:1rem}.dsw-acts .btn{min-height:44px}.dsw-rec{color:var(--again)}`;
     document.head.appendChild(s);
   }
@@ -80,5 +101,33 @@
     paint(null);
   }
 
+  async function write(n) {
+    const view = App.view, ds = await g.DayPath.days(), d = ds[(+n || 1) - 1];
+    if (!d) { location.hash = '#/path'; return; }
+    style();
+    const pick = pickWrite(d.topic.words, d.n), W = g.LK_WRITE;
+    if (!pick || !W) { back(d.n); return; }
+    let tries = 0, last = '';
+    const paint = r => {
+      const fin = r && (r.ok || tries >= 2);
+      const msg = it => it.k === 'word' ? t('Câu cần có từ “{w}”.', { w: esc(it.w) }) : it.k === 'short' ? t('Viết ít nhất {n} từ.', { n: it.min })
+        : `“${esc(it.from)}” → “${esc(it.to || '…')}” – ${esc(t(it.title))}`;
+      const fb = r ? `<p role="status"><b>${r.ok ? t('Tuyệt! Câu đúng và dùng đúng từ hôm nay.') : t('Còn {n} điểm cần sửa', { n: r.items.length })}</b></p>${r.items.length ? `<ul class="dsw-fb">${r.items.map(it => `<li>${msg(it)}</li>`).join('')}</ul>` : ''}` : '';
+      view.innerHTML = `<div class="page-head"><div><h1>${icon('pen-line')} ${t('Viết 1 câu hôm nay')}</h1><p class="muted">${t('Viết 1 câu tiếng Anh ngắn có từ “{w}” – chấm ngay, chỉ ra từng lỗi.', { w: esc(pick.word) })}</p></div></div>
+        <div class="card">${pick.ex ? `<p class="small muted" lang="en" translate="no">${esc(pick.ex)}</p>` : ''}
+          <textarea class="dsw-ta" id="dswT" lang="en" spellcheck="false" autocapitalize="sentences" maxlength="300" aria-label="${t('Câu của bạn')}">${esc(last)}</textarea>${fb}
+          <div class="dsw-acts">${fin ? `<button type="button" class="btn primary lg" id="dswDone">${t('Xong')} →</button>` : `<button type="button" class="btn primary lg" id="dswChk">${t('Chấm câu')}</button>`}</div></div>`;
+      const ta = view.querySelector('#dswT'), chk = view.querySelector('#dswChk');
+      if (chk) chk.onclick = () => {
+        last = ta.value.trim(); if (!last) return; tries++;
+        const res = gradeWrite(last, pick.word, W.check(last)); paint(res);
+        if (res.ok || tries >= 2) App.reward({ writes: 1, xp: res.ok ? 5 : 2 });
+      };
+      const dn = view.querySelector('#dswDone'); if (dn) dn.onclick = () => back(d.n);
+    };
+    paint(null);
+  }
+
+  routes.dwrite = App.guard(function (arg) { if (/^\d+$/.test(String(arg || ''))) return write(+arg); location.hash = '#/path'; });
   routes.dsay = App.guard(function (arg) { if (/^\d+$/.test(String(arg || ''))) return say(+arg); location.hash = '#/path'; });
 })(typeof self !== 'undefined' ? self : globalThis);

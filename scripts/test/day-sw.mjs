@@ -31,7 +31,28 @@ ok(/swSteps\(d, sk, X\)/.test(pd) && /'#\/dsay\/' \+ d\.n, 'spoken'/.test(pd), '
 ok(/d\.n < 2 \|\| speakOff\(\)/.test(pd) && /s\.ext === 'spoken'/.test(pd), 'path-day: ngày 1, tắt phần nói, bước gói đã là nói → không chèn');
 // đăng ký route/bundle/i18n/tts
 ok(/dsay: \['words', 'dsw'\]/.test(appSrc()), 'app.js: ROUTE_BUNDLE dsay');
-ok(/dsw: \['js\/i18n\/en\/dsw\.js', 'js\/speak\/score\.js', 'js\/day-sw\.js'\]/.test(fs.readFileSync('web/js/bundles.js', 'utf8')), 'bundles.js: dsw');
+ok(/dsw: \[[^\]]*'js\/speak\/score\.js', 'js\/day-sw\.js'\]/.test(fs.readFileSync('web/js/bundles.js', 'utf8')), 'bundles.js: dsw');
 ok(JSON.parse(fs.readFileSync('scripts/audio/tts-sites.json', 'utf8')).sites['web/js/day-sw.js'], 'tts-sites: day-sw.js đã khai');
 ok(/UI\.speak\(/.test(fs.readFileSync('web/js/day-sw.js', 'utf8')) && !/speechSynthesis/.test(fs.readFileSync('web/js/day-sw.js', 'utf8')), 'day-sw: mọi phát âm qua UI.speak');
+
+// ✍️ bước VIẾT: chọn từ, chấm cụ thể từng lỗi (dùng LK_WRITE thật – offline)
+const ctx2 = { self: {} }; ctx2.globalThis = ctx2.self; vm.createContext(ctx2);
+vm.runInContext(fs.readFileSync('web/js/writecheck-rules.js', 'utf8'), ctx2);
+const LW = ctx2.self.LK_WRITE, G = (t, w) => D.gradeWrite(t, w, LW.check(t));
+ok(D.pickWrite(W, 1).word !== D.pickSay(W, 1).word || W.length < 2, 'pickWrite: khác từ của bước nói');
+ok(D.pickWrite([], 1) === null && D.pickWrite([{ word: '12' }, { word: 'a b' }], 1) === null, 'pickWrite: rỗng/không phải từ viết được → null');
+let g1 = G('My salary is very good this year.', 'salary');
+ok(g1.ok && g1.usesWord && g1.enough && !g1.items.length, 'gradeWrite: câu đúng + có từ → đạt');
+g1 = G('She go to school every day.', 'school');
+ok(!g1.ok && g1.items.some(x => x.k === 'fix' && /go/.test(x.from) && /goes/.test(x.to)), 'gradeWrite: lỗi chia động từ → nêu đúng "go" → "goes"');
+g1 = G('I like my job very much.', 'salary');
+ok(!g1.ok && g1.items[0].k === 'word' && g1.items[0].w === 'salary', 'gradeWrite: thiếu từ của ngày → báo đúng từ');
+g1 = G('Salary good', 'salary');
+ok(!g1.ok && g1.items.some(x => x.k === 'short' && x.min === 4), 'gradeWrite: quá ngắn → báo số từ tối thiểu');
+ok(G('We are thinking about the salaries.', 'salary').usesWord, 'gradeWrite: chấp nhận dạng biến đổi (salaries)');
+ok(G('x y z w v u t s r q p', 'salary').items.length <= 3 && D.gradeWrite('a', 'b', Array.from({ length: 9 }, (_, i) => ({ s: i, e: i + 1, type: 'grammar', reps: ['z'] }))).items.length <= 3, 'gradeWrite: phản hồi ≤ 3 điểm');
+ok(!D.gradeWrite('', 'a', null).ok && !D.gradeWrite(null, null, undefined).ok, 'gradeWrite: rỗng không đạt');
+ok(D.gradeWrite('My salary is very good this year.', 'salary', [{ s: 3, e: 9, type: 'upgrade', reps: ['pay'] }]).ok, 'gradeWrite: gợi ý nâng cấp từ không chặn');
+ok(/wrSteps\(d, sk, X\)/.test(pd) && /'#\/dwrite\/' \+ d\.n, 'writes'/.test(pd) && /s\.ext === 'writes'/.test(pd) && /dswOn\(\) \|\| d\.n < 2/.test(pd), 'path-day: bước viết cùng cờ dsw, xong khi bộ đếm writes tăng, bỏ khi bước gói đã là viết');
+ok(/dwrite: \['words', 'dsw'\]/.test(appSrc()) && /js\/writecheck-rules\.js/.test(fs.readFileSync('web/js/bundles.js', 'utf8').match(/dsw: \[[^\]]*\]/)[0]), 'app.js + bundles.js: route dwrite, gói dsw có bộ luật soát lỗi');
 console.log(`✓ day-sw: ${n} kiểm`);
