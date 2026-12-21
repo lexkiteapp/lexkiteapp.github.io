@@ -32,13 +32,7 @@ object TodayModel {
     /** web todayKey(d): local YYYY-MM-DD. */
     fun dayKey(ms: Long, tz: TimeZone): String { val c = Calendar.getInstance(tz).apply { timeInMillis = ms }; return "%04d-%02d-%02d".format(c.get(Calendar.YEAR), c.get(Calendar.MONTH) + 1, c.get(Calendar.DAY_OF_MONTH)) }
 
-    fun activeDays(d: SyncDoc): Set<String> {
-        val s = HashSet<String>()
-        for ((k, v) in Js.entries(Js.prop(d.stats, "days"))) if (Js.num(v) > 0) s.add(k)
-        for ((k, v) in Js.entries(Js.prop(d.game, "days"))) if (Js.num(Js.prop(v, "xp")) > 0) s.add(k)
-        for (k in Js.entries(Js.prop(d.game, "frozen"))) s.add(k.key)
-        return s
-    }
+    fun activeDays(d: SyncDoc): Set<String> = com.lexkite.app.core.game.StreakRules.active(d.stats, d.game)
 
     fun streak(active: Set<String>, now: Long, tz: TimeZone): Int {
         val c = Calendar.getInstance(tz).apply { timeInMillis = now }
