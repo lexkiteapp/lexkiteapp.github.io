@@ -24,6 +24,10 @@
     { "bad": "lặp lại cách quãng", "good": "lặp lại ngắt quãng", "max": 0 },
     { "bad": "ôn cách quãng", "good": "ôn ngắt quãng", "max": 0 },
     { "bad": "mẫu chuẩn của đề", "good": "mẫu chuẩn ở đây", "max": 0 },
-    { "bad": "người bản xứ", "good": "người bản ngữ", "max": 48 }
+    { "bad": "người bản xứ", "good": "người bản ngữ", "max": 48 },
+    { "bad": "mệnh đề liên hệ", "good": "mệnh đề quan hệ", "max": 0 },
+    { "bad": "hợp lí", "good": "hợp lý", "max": 0 },
+    { "bad": "cuối kì", "good": "cuối kỳ", "max": 0 },
+    { "bad": "kì thi", "good": "kỳ thi", "max": 0 }
   ]
 }

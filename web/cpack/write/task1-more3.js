@@ -58,7 +58,7 @@
     { id: 't1-smartwatch', task: 1, ref: 'smartwatch', band: '8.0', words: 185,
       notes: {
           "TA": "Tổng quan nêu tăng ở mọi nhóm, nhóm trẻ dẫn đầu và nhóm lớn tuổi tăng nhanh nhất về tỉ lệ; số liệu các mốc 2015, 2019, 2021, 2025 được chọn chính xác, ghi nhận cả sự chậm lại ở nhóm trẻ.",
-          "CC": "Thân bài 1 nói về xuất phát điểm và hai nhóm đầu, thân bài 2 nhóm lớn tuổi rồi kết quả cuối kì; nối bằng By contrast, as against.",
+          "CC": "Thân bài 1 nói về xuất phát điểm và hai nhóm đầu, thân bài 2 nhóm lớn tuổi rồi kết quả cuối kỳ; nối bằng By contrast, as against.",
           "LR": "Từ vựng chính xác: wearable devices, climbed steeply, followed a similar pattern, in relative terms, slowed noticeably.",
           "GRA": "Mệnh đề so sánh (as against 36%), phân từ và nhượng bộ chính xác; câu dài vẫn mạch lạc."
       },
@@ -127,7 +127,7 @@
 <<Thân bài 2>> Spending on leisure [[rose from|tăng từ]] 10% to 15% over the period. {{By comparison}}, the proportion allocated to transport changed [[only slightly|chỉ một chút]], from 14% to 15%, {{and}} the share of other items [[dipped marginally|giảm nhẹ]] from 18% to 16%. {{In other words}}, families in 2024 devoted [[a far larger share|một tỷ lệ lớn hơn nhiều]] of their income to a place to live than to food, {{which was the reverse of}} the situation in 2000.` },
     { id: 't1-library', task: 1, ref: 'library', band: '8.0', words: 168,
       notes: {
-          "TA": "Overall nêu đúng thay đổi vai trò (sách nhường chỗ học tập, sự kiện tăng); số liệu hai năm của năm hạng mục rõ ràng, có kết luận suy luận hợp lí.",
+          "TA": "Overall nêu đúng thay đổi vai trò (sách nhường chỗ học tập, sự kiện tăng); số liệu hai năm của năm hạng mục rõ ràng, có kết luận suy luận hợp lý.",
           "CC": "Đoạn thân 1 mô tả 2010, đoạn thân 2 mô tả 2024 theo cùng thứ tự; liên kết bằng whereas, Taken together.",
           "LR": "Từ vựng chính xác: borrow, markedly, more than halved, more than tripled, a minor reason, valued more as a place to study.",
           "GRA": "Cấu trúc đa dạng, gồm mệnh đề nhượng bộ và hệ quả; thì chính xác."

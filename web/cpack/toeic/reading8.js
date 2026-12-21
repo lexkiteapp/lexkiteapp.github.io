@@ -31,7 +31,7 @@
         { n: 112, q: 'Ms. Okafor, ------- team launched the mobile app, will lead tomorrow\'s training session.', options: ['where', 'when', 'whom', 'whose'], a: 3, cue: '------- team launched the mobile app', lv: 'B2',
           explain: 'Đại từ quan hệ đứng trước danh từ "team" để chỉ sở hữu (đội của cô Okafor) → "whose". "who" và "whom" thay cho người nhưng không đứng trước danh từ chỉ sở hữu; "which" thay cho vật.' },
         { n: 113, q: 'The report, ------- was completed ahead of schedule, impressed the board.', options: ['which', 'when', 'that', 'who'], a: 0, cue: 'The report, -------', lv: 'B2',
-          explain: 'Đáp án đúng là “which” vì nó là đại từ quan hệ dùng cho vật ("The report"). “who” chỉ dùng cho người, “when” chỉ chỉ thời gian, còn “that” có thể dùng nhưng không tự nhiên sau dấu phẩy tách rời như trong câu.' },
+          explain: 'Đáp án đúng là “which” vì nó là đại từ quan hệ dùng cho vật ("The report"). “who” chỉ dùng cho người, “when” chỉ thời gian, còn “that” có thể dùng nhưng không tự nhiên sau dấu phẩy tách rời như trong câu.' },
         { n: 114, q: 'The Dunmore plant is now ------- of the three factories in the region.', options: ['more productive', 'most productive', 'the most efficient', 'productively'], a: 2, cue: 'of the three factories', lv: 'B1',
           explain: 'So sánh nhất trong nhóm ba nhà máy ("of the three") → "the most efficient" (hiệu quả nhất). "more efficient" là so sánh hơn (cần "than"); "most efficient" thiếu "the"; "efficiently" là trạng từ.' },
         { n: 115, q: 'If the supplier had delivered the parts on time, the production line ------- stopped.', options: ['would not', 'would not have', 'will not have', 'did not'], a: 1, cue: 'If the supplier had delivered the parts on time', lv: 'C1',

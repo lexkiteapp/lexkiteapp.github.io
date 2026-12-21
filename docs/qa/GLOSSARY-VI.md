@@ -80,3 +80,8 @@ Chuỗi tiếng Việt thường là **khoá i18n** (`content/i18n/strings.json`
 - Kho AWL/TSL/exam-vocab/NAWL/BSL/chuyên ngành (6.655 dòng): 82 nghĩa lặp/lệch + 138 nghĩa NAWL/BSL lệch câu ví dụ, sai từ loại → đã sửa.
 - Ghi chú từ: 35 mục gắn nhãn "Sai:" cho câu vẫn đúng → sửa theo loại. Chuỗi UI tiếng Việt (7.084): sạch, đổi 2 khoá.
 - Lời giải/ghi chú/mẹo (624): tốt; sửa 5 mục sai/khó hiểu; thuật ngữ lệch thiểu số đã chuẩn hoá về 0.
+
+### Cụm 7 (21/12)
+- 153 chỗ dấu thanh đặt nhầm lên *o* trong vần *oa* + phụ âm cuối (đọan → đoạn 78, hòan → hoàn 28, họach, khỏang, tóan, sóat, thóat…) ở 18 tệp bài đọc/viết/nói. `vi-lint` nay bắt lớp lỗi này (luật MISTONE, `--fix` tự sửa).
+- Thêm cổng thuật ngữ: mệnh đề liên hệ, hợp lí, cuối kì, kì thi (max 0).
+- Rà máy 3.295 lời giải: không còn lời giải nhắc phương án không tồn tại.
