@@ -239,6 +239,23 @@
   const curTl = () => (g.Target && g.Target.cur ? g.Target.cur() : 'en');
   const tlKey = (w, tl) => (tl && tl !== 'en' ? tl + ':' : '') + keyOf(w);
   const cardKey = c => tlKey(c && c.word, c && c.tl);
+  // Hai đồng hồ của thẻ để đồng bộ gộp THEO TRƯỜNG (sync.js mergeCards; iOS/Android SyncMerge): fm = lần cuối sửa trường (nghĩa, ghi chú, ngữ cảnh…),
+  // sm = lần cuối ghi srs (ôn, đặt lại, hoàn tác). Thẻ "có dấu" khi mod === max(fm, sm) – mọi lần ghi qua stamp() và mọi kết quả gộp giữ đúng bất biến này.
+  // Thẻ cũ / bản app cũ ghi (chỉ đổi mod) → không còn dấu → rơi về luật cũ: trường theo hoạt động max(srs.last, added, mod), srs theo srs.last.
+  const cnum = x => (typeof x === 'number' && isFinite(x) ? x : 0);
+  const stamped = c => typeof c.fm === 'number' && typeof c.sm === 'number' && c.mod === Math.max(c.fm, c.sm);
+  const fc = c => (stamped(c) ? c.fm : Math.max(cnum(c.srs && c.srs.last), cnum(c.added), cnum(c.mod))); // không dấu: đúng "hoạt động" của luật cũ
+  const sc = c => (stamped(c) ? c.sm : cnum(c.srs && c.srs.last));
+  const canon = v => JSON.stringify(v, (k, x) => (x && typeof x === 'object' && !Array.isArray(x) ? Object.fromEntries(Object.keys(x).sort().map(y => [y, x[y]])) : x)); // không phụ thuộc thứ tự khóa (thẻ trong bộ nhớ vs bản đã lưu)
+  const fieldsOf = c => { const o = { ...c }; for (const k of ['srs', 'rl', 'mod', 'fm', 'sm']) delete o[k]; return canon(o); };
+  // Ghi thẻ: so với bản đang lưu (old) để biết lần ghi này đổi trường, đổi srs hay cả hai; không đổi gì → giữ nguyên đồng hồ (không "sửa" giả)
+  const stamp = (old, card, now) => {
+    if (!old || typeof old !== 'object') { card.mod = now; return card; }
+    const f = fieldsOf(old) !== fieldsOf(card), s = canon(old.srs) !== canon(card.srs) || canon(old.rl) !== canon(card.rl);
+    if (!f && !s) { card.mod = old.mod; return card; }
+    card.fm = f ? now : fc(old); card.sm = s ? now : sc(old); card.mod = Math.max(card.fm, card.sm);
+    return card;
+  };
   const activityOf = c => Math.max((c.srs && c.srs.last) || 0, c.mod || 0, c.added || 0);
   function normalize(map) {
     map = Object.assign(Object.create(null), map || {}); // không kế thừa prototype: thẻ "constructor", "toString"… không bị nhầm
@@ -303,6 +320,7 @@
       const map = await Cards.all();
       const key = tlKey(entry.word, entry.tl);
       let card = map[key];
+      const old = card && JSON.parse(JSON.stringify(card));
       if (!card) card = Cards.make(entry);
       else {
         // bổ sung trường còn trống
@@ -318,7 +336,7 @@
         const X = g.Core.Ctx, cx = X && X.text(context.text), h = cx && X.host(context.source); // ctx.js: ctx/src nằm trong thẻ → xóa thẻ là mất theo
         if (cx) { card.ctx = cx; if (h) card.src = h; else delete card.src; }
       }
-      card.mod = Date.now();
+      stamp(old, card, Date.now());
       map[key] = card;
       ensurePersist();
       await Store.set('cards', map);
@@ -343,9 +361,9 @@
 
     update(card) {
       return serial(async () => {
-        const map = await Cards.all();
-        card.mod = Date.now();
-        map[cardKey(card)] = card;
+        const map = await Cards.all(), k = cardKey(card);
+        stamp(map[k], card, Date.now());
+        map[k] = card;
         await Store.set('cards', map);
       });
     },
@@ -355,7 +373,8 @@
         const map = await Cards.all();
         const c = map[tlKey(word, tl)];
         if (!c) return null;
-        fn(c); c.mod = Date.now();
+        const old = JSON.parse(JSON.stringify(c));
+        fn(c); stamp(old, c, Date.now());
         await Store.set('cards', map);
         return c;
       });
