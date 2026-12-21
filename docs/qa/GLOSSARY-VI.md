@@ -61,10 +61,22 @@ Chuỗi tiếng Việt thường là **khoá i18n** (`content/i18n/strings.json`
 | flashcard | thẻ từ / flashcard (giữ "flashcard" trong tên tính năng) |
 | streak | chuỗi ngày |
 | sign in / sign up | đăng nhập / đăng ký |
+| spaced repetition | (lặp lại / ôn) ngắt quãng – không "cách quãng" |
+| file | tệp (không "file" trong chuỗi người học thấy) |
 | test / exam | bài kiểm tra (trong app) / bài thi (kỳ thi thật) |
+
+## 5b. Quy tắc biên soạn rút ra từ kiểm toán
+
+- **Nghĩa từ phải giống hệt nhau ở mọi kho có cùng từ#loại.** `build-lexicon` gộp các nghĩa lệch bằng "; " → sinh nghĩa lặp ("giá vé (phương tiện); giá vé (xe, tàu)"). Khi sửa nghĩa: sửa mọi dòng cùng từ#loại (`web/cpack/lib/*.js`, `web/js/data.js`), thêm vào `content/wordlists/{nawl,bsl}.fix.json` nếu từ thuộc hai kho sinh tự động, rồi chạy `node scripts/build-lexicon.mjs --write` và `node scripts/gen-newtab.mjs`.
+- **Ghi chú lỗi (`e`)**: nhãn "Sai:" chỉ dành cho câu tiếng Anh thật sự sai. Câu vẫn dùng được viết "Dùng được: … nhưng phổ biến hơn: …"; không viết "Sai: … (được)" hay "Sai: … ✓".
+- **Lời giải**: không viết "đề chọn…", "mẫu của đề…"; nói thẳng quy tắc ("mẫu chuẩn ở đây là…").
+- **Mẹo nhớ**: phải khớp nghĩa `gl` của mục; không bịa cụm tiếng Anh sai nghĩa (vd. "capital idea" ≠ ý chính).
+- **Nguồn nén `.gz`** (`content/notes-src`, `content/target/<tl>/gx/vi.json.gz`): sửa ở nguồn rồi chạy bộ dựng (`build-notes`, `target/drill-pack --tl <tl>`), không sửa riêng tệp sinh.
 
 ## 6. Kiểm toán 21/12/2026 (mẫu 3.433 mục + heuristic 125.318 chuỗi)
 
 - Chính tả: sạch trong vùng quét; ngoài vùng quét còn 12 chỗ "thuỷ" ở `content/lexicon/expand`, `content/target` (việc nối tiếp).
 - Nghĩa từ NGSL (2.809): 26 nghĩa không khớp câu ví dụ/từ loại → đã sửa.
+- Kho AWL/TSL/exam-vocab/NAWL/BSL/chuyên ngành (6.655 dòng): 82 nghĩa lặp/lệch + 138 nghĩa NAWL/BSL lệch câu ví dụ, sai từ loại → đã sửa.
+- Ghi chú từ: 35 mục gắn nhãn "Sai:" cho câu vẫn đúng → sửa theo loại. Chuỗi UI tiếng Việt (7.084): sạch, đổi 2 khoá.
 - Lời giải/ghi chú/mẹo (624): tốt; sửa 5 mục sai/khó hiểu; thuật ngữ lệch thiểu số đã chuẩn hoá về 0.

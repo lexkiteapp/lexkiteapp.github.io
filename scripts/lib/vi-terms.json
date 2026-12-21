@@ -21,6 +21,9 @@
     { "bad": "tiếp đầu ngữ", "good": "tiền tố", "max": 0 },
     { "bad": "tiếp vĩ ngữ", "good": "hậu tố", "max": 0 },
     { "bad": "nhị trùng âm", "good": "nguyên âm đôi", "max": 0 },
+    { "bad": "lặp lại cách quãng", "good": "lặp lại ngắt quãng", "max": 0 },
+    { "bad": "ôn cách quãng", "good": "ôn ngắt quãng", "max": 0 },
+    { "bad": "mẫu chuẩn của đề", "good": "mẫu chuẩn ở đây", "max": 0 },
     { "bad": "người bản xứ", "good": "người bản ngữ", "max": 48 }
   ]
 }

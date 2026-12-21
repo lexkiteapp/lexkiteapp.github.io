@@ -4,7 +4,7 @@
 "Bảng tính Excel (.xlsx)":"Excel tablosu (.xlsx)",
 "Danh sách từ khổ A4 – trong hộp in chọn “Lưu thành PDF”":"A4 kelime listesi – yazdırma penceresinde “PDF olarak kaydet” seçin",
 "Dữ liệu của bạn":"Verilerin",
-"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị giam giữ.":"Verilerin sana ait – istediğin zaman dışa aktar, kilitlenme yok.",
+"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị ràng buộc.":"Verilerin sana ait – istediğin zaman dışa aktar, kilitlenme yok.",
 "Gói .apkg, văn bản Anki hoặc CSV":".apkg paketi, Anki metni veya CSV",
 "In / Lưu PDF":"Yazdır / PDF kaydet",
 "Lần ôn tới":"Sonraki tekrar",
