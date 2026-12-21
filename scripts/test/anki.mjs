@@ -200,6 +200,23 @@ for (const p of PAYLOADS) ok(!/[<>]/.test(K.htmlToText(p)), 'htmlToText không c
   const inp3 = d.querySelector('#akFile'); Object.defineProperty(inp3, 'files', { value: [new File([new Uint8Array([0x50, 0x4B, 3, 4, 1, 2, 3])], 'bad.apkg')] }); inp3.dispatchEvent(new w.Event('change'));
   for (let i = 0; i < 100 && !d.querySelector('.ak-err'); i++) await tick(10);
   ok(d.querySelector('.ak-err') && /damaged|not an Anki/.test(d.querySelector('.ak-err').textContent), 'file hỏng → thông báo rõ ràng');
+  // Đang học ngôn ngữ đích khác (Target.cur() = 'es', vào từ Cài đặt): thẻ nhập phải mang tl + khoá 'es:từ' – KHÔNG đè thẻ tiếng Anh cùng chữ (mất lịch ôn) và phải hiện trong sổ từ đang học.
+  // Lỗi cũ: "từ đã có" chỉ xét thẻ của ngôn ngữ đang học (App.state.cards = Cards.view) nhưng ghi map[keyOf(từ)] → thẻ tiếng Anh "hotel" đang ôn bị thay bằng thẻ mới.
+  w.Core.tlKey = (x, tl) => (tl && tl !== 'en' ? tl + ':' : '') + keyOf(x);
+  w.Core.Cards.make = (e, x) => ({ word: e.word, vi: e.vi || '', def: e.def || '', topic: e.topic || 'mine', contexts: [], srs: { reps: 0, due: 1 }, ...(e.tl && e.tl !== 'en' ? { tl: e.tl } : {}), ...x });
+  w.Target = { cur: () => 'es' };
+  w.IELTS_DATA = { INDEX: { hotel: { word: 'hotel', vi: 'khách sạn', pos: 'n' } } };
+  saved = { hotel: { word: 'hotel', vi: 'khách sạn', srs: { reps: 5, interval: 40, due: NOW + 40 * D, S: 40, D: 5 }, contexts: [{ text: 'We stayed at a hotel.' }] } };
+  w.App.state.cards = {}; w.App.load = async () => {};   // sổ tiếng Tây Ban Nha còn trống
+  w.AnkiUI.open('import', {}); await tick(0);
+  const inp4 = d.querySelector('#akFile'); Object.defineProperty(inp4, 'files', { value: [new File(['hotel\tkhách sạn (es)\ncasa\tnhà'], 'es.tsv')] }); inp4.dispatchEvent(new w.Event('change'));
+  for (let i = 0; i < 100 && !d.querySelector('#akRows tr'); i++) await tick(10);
+  d.querySelector('#akGo').click();
+  for (let i = 0; i < 300 && !d.querySelector('.ak-done'); i++) await tick(5);
+  ok(saved.hotel && saved.hotel.srs.reps === 5 && saved.hotel.srs.interval === 40 && (saved.hotel.contexts || []).length === 1 && !saved.hotel.tl, 'nhập khi học es: thẻ tiếng Anh "hotel" giữ nguyên lịch ôn + ngữ cảnh (không bị đè)');
+  ok(saved['es:hotel'] && saved['es:hotel'].tl === 'es' && saved['es:hotel'].srs.reps === 0 && saved['es:casa'] && saved['es:casa'].tl === 'es' && !saved.casa, 'nhập khi học es: thẻ mới mang tl=es, khoá es:từ → hiện trong sổ đang học');
+  delete w.Target;
+
 }
 
 console.log(fails ? `✗ anki: ${fails}/${n} kiểm tra lỗi` : `✓ anki: ${n} kiểm tra đạt (SQLite/ZIP, .apkg xuất–nhập, Anki thật .anki21/.anki21b, CSV, XSS, 10k thẻ, giao diện)`);
