@@ -1,0 +1,128 @@
+# Kiểm chứng sự thật & độ đúng nội dung – 21/12/2026
+
+> TL;DR: Soát ≈3.800 câu hỏi, ≈1.000 khối giải thích ngữ pháp và 166 bài đọc/passage: 24 lỗi chắc chắn đã sửa (1 khoá sai, 5 câu "Phần nào sai?" lệch phương án, 7 câu 2 đáp án đúng…), 39 mục cần kiểm ở §4; không có sai sự kiện hay nội dung nhạy cảm trong bài đọc.
+
+Gốc soát: `main` @ 551f799279. Nhật ký trước: `docs/audits/grammar-2026-10.md`, `docs/audits/exams-2026-11.md`.
+
+## 1. Phạm vi mẫu (≈ 3.800 câu hỏi · ≈ 1.000 khối giải thích · 166 bài đọc/passage)
+
+| Nhóm | File | Bài | Câu hỏi | Khối giải thích / đoạn |
+|---|---|---|---|---|
+| Ngữ pháp A1 | `web/cpack/grammar/starter.js`, `starter2.js` | 15 | 423 | 157 |
+| Ngữ pháp A2–B2 (học nhiều nhất) | `tenses.js`, `verbs.js`, `foundation.js`, `sentences.js` | 46 | 558 | 459 |
+| Tự luận | `drills-a.js` | 23 | 230 | – |
+| Ngữ pháp lô 3–4 (chưa từng soát) | `lessons-g3.js`, `lessons-g4.js` | 36 | 924 | 303 |
+| C2 + TOEIC Part 5 | `mastery.js`, `toeic-mc.js`, `toeic-mc2.js` | 31 | 397 | 100 |
+| Bài đọc A2–C2 | `web/cpack/readings/more.js`, `more2.js`, `more3.js` | 136 | 865 | 136 bài |
+| IELTS Reading | `web/cpack/readtest/test1…test10.js` | 30 passage | 400 | 206 đoạn |
+| Quét máy toàn bộ trắc nghiệm ngữ pháp | 21 file `web/cpack/grammar/*.js` | 154 | 2.062 | – |
+
+Cách làm: mỗi file một người soát đọc toàn bộ, tự giải từng câu trước khi so khoá, thử từng phương án nhiễu; coordinator kiểm lại từng phát hiện trên nguồn trước khi xếp loại. Quét máy: phương án trùng, lời giải "→ X" trỏ phương án khác khoá, dạng "Phần nào sai?" có phương án không nằm trong câu. Các câu có năm/số liệu/tên riêng trong bài đọc được trích riêng và đối chiếu.
+
+Giới hạn: bài đọc và đề IELTS mới qua **một lượt đọc** (chưa soát chéo lần hai); `xbank-g1/g2.js`, `drills-b/c/own.js`, `academic.js`, `chapters.js`, `book2.js`, `c1plus*.js`, TOEIC/TOEFL/Cambridge, hội thoại, từ điển **chưa** nằm trong mẫu này ngoài lượt quét máy.
+
+## 2. Kết quả
+
+| Loại | Đã sửa (chắc chắn) | Cần kiểm |
+|---|---|---|
+| (1) Sai sự kiện trong bài đọc / ví dụ | 1 | 1 |
+| (2) Giải thích ngữ pháp sai / gây hiểu nhầm | 4 | 15 |
+| (3) Khoá sai · 2 đáp án đúng · phương án/lời giải lệch đề | 18 | 21 |
+| (4) Tiếng Việt sai / lỗi hiển thị | 1 | 2 |
+| (5) Nội dung nhạy cảm | 0 | 0 |
+| **Tổng** | **24** | **39** |
+
+Không tìm thấy sai sự kiện nào trong 136 bài đọc và 30 passage IELTS: các mốc đã đối chiếu đều đúng (Goodhart 1975, Pauly 1995, Jacobs 1961, Hardin 1968, Fleming 1928, Ford 1926 tuần 5 ngày/40 giờ, Ordinance of Labourers 1349, Peasants' Revolt 1381, dịch hạch 1347–1351, Ideal X 1956 với 58 container, Public Libraries Act 1850, Mercator 1569, Benin 1897, ~7.000 ngôn ngữ, ~800 triệu người sống trong 100 km quanh núi lửa, nông nghiệp ~70 % nước ngọt khai thác). Không có nội dung nhạy cảm đáng báo.
+
+Mẫu lỗi đáng chú ý: **5 câu "Phần nào sai?" bị thay phương án bằng chữ không có trong câu** (tenses ×3, sentences ×1, mastery ×1) – giống hệ quả của một lượt viết lại phương án tự động; đã quét toàn bộ 219 câu dạng này, không còn câu nào khác.
+
+## 3. Đã sửa (PR sửa lỗi riêng; giữ nguyên id/khoá bài, vị trí đáp án)
+
+| # | File:dòng · khoá | Loại | Sai gì | Đúng là | Nguồn |
+|---|---|---|---|---|---|
+| 1 | `sentences.js:605` · inversion-cleft quiz#3 | 3 | Khoá `answer: 2` = **where** cho "It was the teachers ___ organized…"; lời giải nhắc what/whom không có trong phương án | `answer: 1` (**that**); lời giải viết lại theo đúng 4 phương án | Swan PEU, cleft sentences |
+| 2 | `sentences.js:108` · countable-uncountable quiz#9 | 3 | Phương án `(A) many / (C) regarding / (D) after` không có trong câu | `(A) more / (C) about the course / (D) before` | đối chiếu đề |
+| 3 | `tenses.js:228` · past-simple quiz#10 | 3 | Phương án `(B) had visited / (C) have stayed / (D) have lived` không có trong câu | `(B) and / (C) stayed / (D) in` | đối chiếu đề + lời giải |
+| 4 | `tenses.js:435` · future-continuous-perfect quiz#9 | 3 | `(A) this decade's timeline`, `(C) for the virus research` không khớp câu | `(A) this decade`, `(C) for the virus`; lời giải theo đó | đối chiếu đề |
+| 5 | `tenses.js:524` · stative-dynamic quiz#9 | 3 | `(A) am considering / (B) relocating / (D) to depart` không khớp câu | `(A) am thinking about / (B) moving abroad / (D) to leave` | đối chiếu đề |
+| 6 | `tenses.js:186` · present-perfect-continuous quiz#12 | 3 | Lời giải bàn về studied / "am study" / had studied – không có trong phương án | Lời giải bàn đúng had been studying / will be studying / have studied today | đối chiếu phương án |
+| 7 | `tenses.js:567` · tenses-ielts quiz#3 | 3 | "By 2050, the number … ___": **will double** cũng đúng → 2 đáp án; lời giải nhắc phương án không tồn tại | Nhiễu đổi thành has doubled / had doubled; lời giải ghi rõ will double đúng ngữ pháp | Swan PEU (by + future); Cambridge Dictionary "by" |
+| 8 | `tenses.js:575` · tenses-ielts quiz#11 | 3 | Như #7 (will double, would double) | Nhiễu has doubled / had doubled | như #7 |
+| 9 | `tenses.js:421` · future-continuous-perfect mistake#1 | 2 | Gắn nhãn "By next June, I will graduate" là sai hẳn | `why` nói rõ: không sai ngữ pháp, will have graduated nhấn mạnh đã hoàn tất | như #7 |
+| 10 | `verbs.js:102` · modals-obligation-advice quiz#10 | 3 | `(B) in public transport` chồng lên (C) | `(B) in` | đối chiếu đề |
+| 11 | `mastery.js:53` · inversion-range-c2 quiz#12 | 3 | Phương án arrived / noticed / laughed không có trong câu | `Rarely / did / she / complained` | đối chiếu đề |
+| 12 | `mastery.js:256` · conditionals-nuance-c2 drill | 3 | Gợi ý "(Should / If)" – If cũng đúng nhưng bị chấm sai | Gợi ý "(Should / Would)" | điều kiện loại 1 |
+| 13 | `mastery.js:633` · modal-aspect-c2 quiz#4 | 3 | "He ___ talk for hours if you let him": **can** cũng đúng | Nhiễu can → must | Swan PEU (can: đặc điểm điển hình) |
+| 14 | `mastery.js:648` · modal-aspect-c2 drill | 3 | Chỉ nhận would; **used to** cũng đúng | `a: ["would", "used to"]` | Swan PEU (used to / would) |
+| 15 | `mastery.js:507` · nominal-style-c2 quiz#8 | 3 | Lời giải chép cả câu hỏi tiếng Việt vào "câu đúng" | Chỉ còn câu tiếng Anh đúng | lỗi sinh tự động |
+| 16 | `mastery.js:112` · information-packaging-c2 quiz#6 | 3 | Lời giải nhắc whose (không có), bỏ sót where | "where và which không phù hợp" | đối chiếu phương án |
+| 17 | `mastery.js:245` · conditionals-nuance-c2 quiz#6 | 3 | Lời giải nhắc "are having" (không có) | "would be having sai cấu trúc" | đối chiếu phương án |
+| 18 | `toeic-mc.js:91` · participle-clauses | 2 | "Found là động từ khác nghĩa (tìm thấy)" – found chính là nguyên mẫu của founded | Giải thích found – founded – founded | Cambridge Dictionary "found" (v) |
+| 19 | `toeic-mc2.js:97` · verb-types | 3 | "The new manager **is seemingly** very friendly" cũng đúng | Nhiễu → seeming | Cambridge Dictionary "seemingly" |
+| 20 | `starter2.js:685` · the-some-any-a1 quiz#7 | 3 | "Would you like **a** coffee?" cũng đúng | Nhiễu a → many | Cambridge Dictionary "coffee" [C] |
+| 21 | `foundation.js:221` · determiners tip | 2 | "phải thêm of: all of the students" – mâu thuẫn quiz#9 cùng bài (All the students) | each/neither/either/none bắt buộc of; all/both tuỳ chọn | Swan PEU (all, both) |
+| 22 | `foundation.js:49` · parts-of-speech-patterns quiz#5 | 2 | "the greatest không hợp với danh từ số nhiều threats" (sai quy tắc) | Lý do đúng: lệch số với plastic waste | Swan PEU (superlatives) |
+| 23 | `lessons-g4.js:565` · articles-generic-names-c2 drill | 1 | "Whales are the largest animals on the planet" (chỉ đúng với cá voi xanh) | "Blue whales… / The blue whale is the largest animal…" | bách khoa phổ thông |
+| 24 | `readings/more3.js:1163` · three-reviews-one-restaurant summaryVi | 4 | "người đọcđánh giá" (dính chữ) | "người đọc đánh giá" | – |
+
+Kèm theo: đổi khoá dịch tương ứng trong `content/i18n/strings.json`, `content/i18n/en-src/grammar-*.json`, `content/seo-en/grammar.json` (15 chuỗi, có bản tiếng Anh mới); các ngôn ngữ khác do bot dịch đêm bù. Thẻ lời giải AI (`content/explain/grammar.json`) của các câu đổi phương án sẽ được job explain sinh lại vì `sig` đổi.
+
+## 4. Cần kiểm (chưa sửa – cần người quyết hoặc soát chéo)
+
+### 4.1 Câu có thể có 2 đáp án đúng
+| File:dòng · khoá | Vấn đề | Đề xuất |
+|---|---|---|
+| `tenses.js:259` · past-continuous quiz#2 | "While she studied, her brother was playing…" bị coi sai nhưng đúng ngữ pháp | Đổi nhiễu thành lỗi rõ |
+| `tenses.js:263` · past-continuous quiz#6 | "At this time last year, Minh worked…" cũng tự nhiên | Thêm ngữ cảnh buộc tiếp diễn |
+| `tenses.js:388` · future-forms quiz#2 | "He will fall off his bike" đúng ngữ pháp | Nhiễu will → would |
+| `tenses.js:390` · future-forms quiz#4 | have / will have dinner at 7 tonight đều được | Nhiễu have → having |
+| `tenses.js:427` · future-continuous-perfect quiz#1 | "At 9 a.m. tomorrow, I will take my speaking test" cũng đúng | Thêm ", so please don't call me" hoặc bỏ will take |
+| `tenses.js:430` · future-continuous-perfect quiz#4 | she will have / has lunch đều đúng | Đổi nhiễu |
+| `sentences.js:50` · articles quiz#2 | "A pie chart illustrates…" cũng đúng khi không có ngữ cảnh | Thêm "below" |
+| `sentences.js:277` · prepositions quiz#4; `foundation.js:561` mistake | "harmful for" bị coi sai; thực tế dùng phổ biến | Nhiễu for → of; lời giải "chuẩn nhất: harmful to" |
+| `verbs.js:365` · conditionals-2-3 quiz#4 | "If the doctors acted faster, the patient might have survived" (hỗn hợp) cũng hợp lệ | Dùng động từ có V2 ≠ V3 (taken) |
+| `foundation.js:240` · determiners quiz#12 | "Either of the two candidates are" – chấp nhận trong văn nói | Ghi "văn trang trọng" |
+| `foundation.js:464` · imperatives-suggestions quiz#8 | "recommend you to book" – OALD có ghi nhận (Anh–Anh) | Nhiễu → "recommend you booking" |
+| `foundation.js:355` · questions quiz#12 | Lỗi thiếu *do*: phần "sai" không xác định duy nhất | Đổi sang lỗi chọn được ("works") |
+| `foundation.js` · question-tags-short-answers quiz#10 | Hai phương án "This" và "this" chỉ khác hoa/thường | Viết rõ "This (đầu câu)" / "this (cuối câu)" |
+| `lessons-g3.js:327` · must-have-to-a2 quiz#1 | "He has work at night" (work danh từ) cũng đúng | Nhiễu has → having to |
+| `lessons-g3.js:300` · linking-events-a2 drill | *when* cũng đúng, chỉ nhận *before* | Thêm when hoặc sửa câu |
+| `mastery.js:113` · information-packaging-c2 quiz#7 | Phương án A (heavy-NP shift) cũng đúng end-weight | Đổi A thành câu đặt cụm nặng ở giữa |
+| `mastery.js:192` · subjunctive-formal-c2 drill | Thiếu "should submit" | Thêm biến thể |
+| `mastery.js:387` · hedging-distance-c2 drill | admitted / claimed đều hợp | Thêm ngữ cảnh |
+| `mastery.js:60` · inversion-range-c2 drill | is / was đều đúng (không có mốc thời gian) | Thêm was |
+| `toeic-mc2.js:82` · tenses-ielts | "Sales grew steadily over the past three years" được chấp nhận trong Anh–Mỹ | Nhiễu grew → is growing |
+| `readings/more.js:1072` · a-day-at-the-beach q4 | Khoá "A sand house" và nhiễu "A sandcastle" gần đồng nghĩa | Đổi nhiễu |
+| `readings/more.js:1460` · invention-of-progress q6 | Phương án 0 (khoá) và 1 diễn đạt gần cùng ý | Đổi phương án 1 |
+
+### 4.2 Quy tắc bị tuyệt đối hoá / gây hiểu nhầm
+| File:dòng · khoá | Vấn đề | Đề xuất |
+|---|---|---|
+| `tenses.js:420` · future-continuous-perfect tip | "Thấy by + mốc tương lai là nghĩ ngay tới will have + V3" | Thêm "(will + V cũng dùng được khi chỉ nói hạn chót)" |
+| `sentences.js:266` · prepositions tip | "Sau giới từ, động từ **luôn** ở dạng V-ing" (ngoại lệ but/except + V) | luôn → thường |
+| `foundation.js:38` · parts-of-speech-patterns tip | "Câu tiếng Anh luôn cần chủ ngữ" (câu mệnh lệnh) | "Câu trần thuật…" |
+| `starter2.js:228` · this-that-possessive-a1 mistake | "the phone of Tom" gắn nhãn sai; thực ra chỉ kém tự nhiên | Sửa `why` |
+| `lessons-g3.js:191` · compound-possessive-a2 mistake | "at the film's end" gắn nhãn sai nhưng đúng | Đổi ví dụ ("the page's top") |
+| `lessons-g3.js:143` · comparing-a2 tip | "So sánh nhất luôn nhớ the" (my best friend) | luôn → thường, thêm ngoại lệ |
+| `lessons-g3.js:55` · adjective-order-adverbs-b1 tip | "Người Việt hay đặt trạng từ sau động từ như 'tôi đi luôn luôn'" – tiếng Việt không nói vậy | Bỏ lý do chuyển di tiếng Việt |
+| `lessons-g4.js:126`, `:154` · deduction-present-b1; `mastery.js:624`, `:630`, `:641`, `:655` · modal-aspect-c2 | "mustn't/must not" suy đoán phủ định bị coi sai tuyệt đối; Anh–Mỹ dùng *must not have* | Ghi chú Anh–Anh/Anh–Mỹ |
+| `lessons-g4.js:98`, `:83` · past-perfect-continuous-b1 | "…since 2018 when it closed" mơ hồ (đóng cửa năm 2018?) | Đưa mệnh đề when lên đầu câu |
+| `lessons-g4.js:407` · quantity-adjective-comparison-c1 quiz#11 | "a handful of **luôn** đi với danh từ đếm được" (a handful of rice) | Giới hạn theo nghĩa "một ít người/vật" |
+| `lessons-g4.js:605` · literary-relative-comparison-c2 drill | Câu gốc "would prefer to cook than eat out" thiếu *rather* | Thêm rather than |
+| `lessons-g4.js:507` · narrative-voice-c2 mistake | "Was this really the end, she wondered." – quy ước chuẩn giữ dấu hỏi | Dấu hỏi trước she wondered |
+| `mastery.js:34` · inversion-range-c2 tip | "Chỉ đảo với chủ ngữ là danh từ" (chỉ đúng với đảo nơi chốn) | Nêu rõ phạm vi |
+| `mastery.js:333` · ellipsis-substitution-c2 drill | "chỉ giữ to sau want / like / love" | Mở rộng (need to, have to…) |
+
+### 4.3 Khác
+| File:dòng · khoá | Vấn đề |
+|---|---|
+| `readings/more3.js:433` · how-cities-forget-their-floods tfng#4 | Lời giải NOT GIVEN tự mâu thuẫn ("bài lập luận ngược lại" → nghe như FALSE) |
+| `readings/more.js` · c2-medieval-plague | "contemporary estimates suggest…" – nên là "modern estimates" (ước tính hiện nay) |
+| `foundation.js` (10 câu), `mastery.js:250–251`, `lessons-g3.js` (3 câu) dạng "Phần nào sai?" | Nhãn (A)–(D) trong câu không cùng thứ tự với phương án (do xoay vị trí đáp án). App không in chữ cái trên nút nên chưa gây chấm sai; nên bỏ nhãn trong câu hoặc xếp lại |
+
+## 5. Phát hiện đã loại (không phải lỗi)
+- `drills-a.js` – 10 báo "thiếu dạng viết tắt (doesn't, didn't, can't…)": bộ chấm `dnorm` trong `web/js/grammar.js` đã chuẩn hoá n't → not, can't → cannot, nên các đáp án này được chấm đúng.
+- Tên người hư cấu lặp giữa các đề IELTS (rt7/rt8): khác đề, không mâu thuẫn nội bộ.
+
+## 6. Cổng đã chạy trên bản sửa
+`content-check` ✓ (0 lỗi) · `content-qa/gate` ✓ · `level-fit` ✓ · `content-qa/bank-audit` ✓ · `vi-in-en` ✓ (0 chuỗi thiếu en) · `size-budget` ✓. `content-score` chưa chạy được đầy đủ ở máy soát (checkout thưa) – để CI xác nhận.
