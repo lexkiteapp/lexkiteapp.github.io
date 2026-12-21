@@ -40,11 +40,11 @@ function boot(seed = {}) {
 { // 1) SW
   const A = 'https://audio.lexkite.com/audio/w/abc.mp3', IMG = 'https://media.lexkite.com/vimg/0123456789abcdef.avif';
   const S = boot({ 'lexkite-0': ['/h/js/study.0123456789.js'] });
-  const r = await S.session([O + '/h/js/study.0123456789.js', O + '/js/tsl.js', O + '/css/lazy-ui.css', A, IMG, 'https://evil.example/x.js', O + '/data/lex/01.json', O + '/js/missing.js', 42]);
+  const r = await S.session([O + '/h/js/study.0123456789.js', O + '/js/tsl.js', O + '/css/lazy-ui.css', A, IMG, 'https://evil.example/x.js', O + '/data/lex/01.json', O + '/data/words.js', O + '/js/missing.js', 42]);
   ok(r && r.n === 5 && r.maxMb === 6, `op session trả kết quả (${r && r.n} file, trần ${r && r.maxMb} MB)`);
   ok(S.has('lk-sess', '/js/tsl.js') && S.has('lk-sess', '/css/lazy-ui.css') && S.has('lk-sess', A), 'JS/CSS màn ôn + audio từ vào lk-sess');
   ok(S.has('lk-vimg', IMG) && !S.has('lk-sess', IMG), 'ảnh từ vựng vào lk-vimg (nhánh ảnh chỉ đọc cache đó)');
-  ok(!S.net.urls.some(u => /evil|\/data\/lex\//.test(u)) && !S.has('lk-sess', 'https://evil.example/x.js'), 'không tải file khác nguồn lạ / mảnh kho từ (IndexedDB lo)');
+  ok(!S.net.urls.some(u => /evil|\/data\//.test(u)) && !S.has('lk-sess', '/data/words.js') && !S.has('lk-sess', 'https://evil.example/x.js'), 'không tải file khác nguồn lạ / mảnh kho từ (IndexedDB lo)');
   ok(!S.net.urls.includes(O + '/h/js/study.0123456789.js') && S.has('lk-sess', '/h/js/study.0123456789.js'), 'file đã có ở cache khung → chép sang, không gọi mạng');
   ok(!S.has('lk-sess', '/js/missing.js'), 'không cất phản hồi lỗi (404)');
   const r2 = await S.session([O + '/js/tsl.js', O + '/js/big1.js', O + '/js/big2.js', A]);
