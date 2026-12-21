@@ -1,5 +1,5 @@
 {
- "_doc": "Bìa Muse đợt 17: doc=bài đọc (id=READINGS[].id, 16:9), bt=bộ từ chủ đề (id=IELTS_DATA.add, 1:1), nph=chương ngữ pháp (id=GRAMMAR[].id, 1:1). URL: https://media.lexkite.com/blog/p/<h>-<w>.<avif|webp> (đẩy bằng blog-media-push).",
+ "_doc": "Bìa Muse đợt 17: doc=bài đọc (id=READINGS[].id, 16:9), bt=bộ từ chủ đề (id=IELTS_DATA.add, 1:1), nph=chương ngữ pháp (id=GRAMMAR[].id, 1:1). URL: https://media.lexkite.com/blog/p/<h>-<w>.<avif|webp> (đẩy bằng blog-media-push). | Muse đợt 23: +85 bìa bài đọc (doc:<id>, 16:9; nay đủ 146 bài) và +40 bìa hội thoại (ht:<id> = id tình huống content/situations, 16:9).",
  "base": "https://media.lexkite.com/blog/p/",
  "count": 184,
  "items": {
@@ -3128,6 +3128,2381 @@
     "480.avif": 14874,
     "960.webp": 45122,
     "960.avif": 28053
+   }
+  },
+  "doc:a-birthday-party": {
+   "h": "fd7b9af38cc4ef2d",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 25808,
+    "480.avif": 20789,
+    "960.webp": 62324,
+    "960.avif": 44287,
+    "1440.webp": 101028,
+    "1440.avif": 67356
+   }
+  },
+  "doc:a-day-at-the-beach": {
+   "h": "5907403567336987",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 13334,
+    "480.avif": 10156,
+    "960.webp": 33924,
+    "960.avif": 22990,
+    "1440.webp": 56034,
+    "1440.avif": 36010
+   }
+  },
+  "doc:a-farewell-to-the-team": {
+   "h": "00d38c65d6370d88",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19270,
+    "480.avif": 14836,
+    "960.webp": 47320,
+    "960.avif": 31768,
+    "1440.webp": 75482,
+    "1440.avif": 48083
+   }
+  },
+  "doc:a-proposal-for-the-school-canteen": {
+   "h": "82cc07db2e71277c",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 26982,
+    "480.avif": 22424,
+    "960.webp": 72672,
+    "960.avif": 56144,
+    "1440.webp": 100174,
+    "1440.avif": 91495
+   }
+  },
+  "doc:a-train-trip": {
+   "h": "08b60d6288ffe4ef",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 23272,
+    "480.avif": 16704,
+    "960.webp": 62092,
+    "960.avif": 39443,
+    "1440.webp": 83172,
+    "1440.avif": 62280
+   }
+  },
+  "doc:a2-lost-phone": {
+   "h": "1d35134ec1a84cc0",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19368,
+    "480.avif": 14398,
+    "960.webp": 47886,
+    "960.avif": 30035,
+    "1440.webp": 74940,
+    "1440.avif": 44787
+   }
+  },
+  "doc:a2-new-neighbours": {
+   "h": "fd531e80257619b3",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 20160,
+    "480.avif": 15597,
+    "960.webp": 52278,
+    "960.avif": 36346,
+    "1440.webp": 85712,
+    "1440.avif": 56873
+   }
+  },
+  "doc:a2-weekend-market": {
+   "h": "afbfb02b8d1b02ff",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 22786,
+    "480.avif": 18483,
+    "960.webp": 61566,
+    "960.avif": 45115,
+    "1440.webp": 84536,
+    "1440.avif": 73356
+   }
+  },
+  "doc:algorithmic-responsibility": {
+   "h": "2dbeb6f19610b21e",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 23936,
+    "480.avif": 17874,
+    "960.webp": 61044,
+    "960.avif": 39646,
+    "1440.webp": 98664,
+    "1440.avif": 58934
+   }
+  },
+  "doc:ancient-grains-revival": {
+   "h": "e6579ce602359dad",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 24970,
+    "480.avif": 20757,
+    "960.webp": 69212,
+    "960.avif": 53655,
+    "1440.webp": 95770,
+    "1440.avif": 89233
+   }
+  },
+  "doc:at-the-doctor": {
+   "h": "f234147f5cc4390d",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 16116,
+    "480.avif": 12619,
+    "960.webp": 39510,
+    "960.avif": 27149,
+    "1440.webp": 64072,
+    "1440.avif": 42296
+   }
+  },
+  "doc:at-the-market": {
+   "h": "cbcee432a3f5b538",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 24936,
+    "480.avif": 20961,
+    "960.webp": 66234,
+    "960.avif": 51785,
+    "1440.webp": 87472,
+    "1440.avif": 83624
+   }
+  },
+  "doc:aura-of-original": {
+   "h": "f9fe3e2996125702",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 10938,
+    "480.avif": 7496,
+    "960.webp": 27148,
+    "960.avif": 16232,
+    "1440.webp": 44466,
+    "1440.avif": 25167
+   }
+  },
+  "doc:c1-microplastics": {
+   "h": "34101f08f986841f",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 25888,
+    "480.avif": 21732,
+    "960.webp": 69386,
+    "960.avif": 50840,
+    "1440.webp": 89828,
+    "1440.avif": 75760
+   }
+  },
+  "doc:c1-remote-work": {
+   "h": "d4b709cf68ebea56",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 23696,
+    "480.avif": 18762,
+    "960.webp": 63612,
+    "960.avif": 44271,
+    "1440.webp": 85224,
+    "1440.avif": 68859
+   }
+  },
+  "doc:c2-antibiotic-resistance": {
+   "h": "11752d3711fdc959",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 20262,
+    "480.avif": 14946,
+    "960.webp": 49336,
+    "960.avif": 32223,
+    "1440.webp": 78478,
+    "1440.avif": 48930
+   }
+  },
+  "doc:c2-attention-economy": {
+   "h": "a2e7b274ce3788ea",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19686,
+    "480.avif": 13896,
+    "960.webp": 48142,
+    "960.avif": 30528,
+    "1440.webp": 76360,
+    "1440.avif": 45674
+   }
+  },
+  "doc:c2-dead-languages": {
+   "h": "6724c8c917c8a76c",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 26486,
+    "480.avif": 21387,
+    "960.webp": 67170,
+    "960.avif": 51565,
+    "1440.webp": 89392,
+    "1440.avif": 82913
+   }
+  },
+  "doc:c2-economic-growth": {
+   "h": "513edae88a4a73bd",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 14984,
+    "480.avif": 11681,
+    "960.webp": 35736,
+    "960.avif": 24473,
+    "1440.webp": 56042,
+    "1440.avif": 36342
+   }
+  },
+  "doc:c2-gig-economy": {
+   "h": "362eb7cb9d6d7d58",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 25934,
+    "480.avif": 19878,
+    "960.webp": 63292,
+    "960.avif": 43196,
+    "1440.webp": 82200,
+    "1440.avif": 66035
+   }
+  },
+  "doc:c2-linguistic-relativity": {
+   "h": "584c5ed759fbf6a0",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19972,
+    "480.avif": 14602,
+    "960.webp": 49498,
+    "960.avif": 30913,
+    "1440.webp": 79424,
+    "1440.avif": 46311
+   }
+  },
+  "doc:c2-medieval-plague": {
+   "h": "ab5313f076791c29",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 28512,
+    "480.avif": 24344,
+    "960.webp": 84986,
+    "960.avif": 66089,
+    "1440.webp": 97916,
+    "1440.avif": 79903
+   }
+  },
+  "doc:c2-memory-reliability": {
+   "h": "811e8437567c3416",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 16986,
+    "480.avif": 12192,
+    "960.webp": 41154,
+    "960.avif": 26766,
+    "1440.webp": 65620,
+    "1440.avif": 41689
+   }
+  },
+  "doc:c2-modern-architecture": {
+   "h": "7ef88c14deea4377",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 13956,
+    "480.avif": 9933,
+    "960.webp": 35936,
+    "960.avif": 22123,
+    "1440.webp": 60954,
+    "1440.avif": 35840
+   }
+  },
+  "doc:c2-moral-luck": {
+   "h": "941df4462094f11c",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17848,
+    "480.avif": 13467,
+    "960.webp": 44850,
+    "960.avif": 29248,
+    "1440.webp": 69154,
+    "1440.avif": 43066
+   }
+  },
+  "doc:c2-music-cognition": {
+   "h": "e15321bff7d5ef98",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21922,
+    "480.avif": 15833,
+    "960.webp": 51772,
+    "960.avif": 33051,
+    "1440.webp": 82408,
+    "1440.avif": 49227
+   }
+  },
+  "doc:c2-neuroplasticity": {
+   "h": "77f07850b1131b90",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 22918,
+    "480.avif": 18992,
+    "960.webp": 60606,
+    "960.avif": 44604,
+    "1440.webp": 98872,
+    "1440.avif": 67002
+   }
+  },
+  "doc:c2-novel-form": {
+   "h": "23ede31bd9d24e22",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 24802,
+    "480.avif": 19428,
+    "960.webp": 63180,
+    "960.avif": 42907,
+    "1440.webp": 101928,
+    "1440.avif": 65090
+   }
+  },
+  "doc:c2-scientific-method": {
+   "h": "5fa7c5df62162ff7",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21364,
+    "480.avif": 15374,
+    "960.webp": 49960,
+    "960.avif": 30926,
+    "1440.webp": 80678,
+    "1440.avif": 48363
+   }
+  },
+  "doc:c2-tragedy-commons": {
+   "h": "029cae0e3e8e185e",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19762,
+    "480.avif": 16658,
+    "960.webp": 55196,
+    "960.avif": 42703,
+    "1440.webp": 93996,
+    "1440.avif": 70712
+   }
+  },
+  "doc:c2-translation-untranslatable": {
+   "h": "220c1985a2dbe67a",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 24286,
+    "480.avif": 20685,
+    "960.webp": 63238,
+    "960.avif": 46563,
+    "1440.webp": 83868,
+    "1440.avif": 72230
+   }
+  },
+  "doc:c2-urban-heat": {
+   "h": "363f57b9d19f11ba",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17100,
+    "480.avif": 13598,
+    "960.webp": 42906,
+    "960.avif": 29239,
+    "1440.webp": 69396,
+    "1440.avif": 45297
+   }
+  },
+  "doc:city-trees-heat": {
+   "h": "29172bea4bbcf408",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21744,
+    "480.avif": 17656,
+    "960.webp": 57040,
+    "960.avif": 43633,
+    "1440.webp": 96270,
+    "1440.avif": 68925
+   }
+  },
+  "doc:community-choir": {
+   "h": "5ba212bdb67fbc5f",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21776,
+    "480.avif": 17906,
+    "960.webp": 52788,
+    "960.avif": 38361,
+    "1440.webp": 85256,
+    "1440.avif": 59409
+   }
+  },
+  "doc:cycling-to-work": {
+   "h": "604e544e5bee9e70",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 20254,
+    "480.avif": 15380,
+    "960.webp": 52748,
+    "960.avif": 35314,
+    "1440.webp": 87114,
+    "1440.avif": 55420
+   }
+  },
+  "doc:day-at-the-vet": {
+   "h": "eb2910b227963a2c",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 24928,
+    "480.avif": 20194,
+    "960.webp": 62610,
+    "960.avif": 45529,
+    "1440.webp": 81934,
+    "1440.avif": 71872
+   }
+  },
+  "doc:eyes-on-the-street": {
+   "h": "a5693324736552d6",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 25638,
+    "480.avif": 20493,
+    "960.webp": 63682,
+    "960.avif": 47837,
+    "1440.webp": 81642,
+    "1440.avif": 77303
+   }
+  },
+  "doc:falsification-limits": {
+   "h": "4ea2115ce1b76493",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19058,
+    "480.avif": 14219,
+    "960.webp": 46994,
+    "960.avif": 31465,
+    "1440.webp": 75142,
+    "1440.avif": 47938
+   }
+  },
+  "doc:fast-charging-batteries": {
+   "h": "1f7428f28925f75b",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17042,
+    "480.avif": 12191,
+    "960.webp": 39774,
+    "960.avif": 24411,
+    "1440.webp": 64242,
+    "1440.avif": 37236
+   }
+  },
+  "doc:fast-fashion-and-the-long-view": {
+   "h": "c944695af5cf9a19",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 18198,
+    "480.avif": 15688,
+    "960.webp": 49618,
+    "960.avif": 36783,
+    "1440.webp": 81946,
+    "1440.avif": 55800
+   }
+  },
+  "doc:free-public-transport": {
+   "h": "a1f5f5620280eb1a",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 20238,
+    "480.avif": 15106,
+    "960.webp": 53006,
+    "960.avif": 34926,
+    "1440.webp": 87982,
+    "1440.avif": 54814
+   }
+  },
+  "doc:goodhart-metrics": {
+   "h": "4802dc3460fbc5f3",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 16282,
+    "480.avif": 12223,
+    "960.webp": 40306,
+    "960.avif": 25536,
+    "1440.webp": 65966,
+    "1440.avif": 40239
+   }
+  },
+  "doc:how-bridges-carry-weight": {
+   "h": "0c4a28d2eb1bc520",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17680,
+    "480.avif": 13597,
+    "960.webp": 44630,
+    "960.avif": 28952,
+    "1440.webp": 71222,
+    "1440.avif": 44681
+   }
+  },
+  "doc:how-cities-forget-their-floods": {
+   "h": "b3bb1e723bbe080c",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21428,
+    "480.avif": 17536,
+    "960.webp": 61586,
+    "960.avif": 45296,
+    "1440.webp": 82548,
+    "1440.avif": 74959
+   }
+  },
+  "doc:in-the-kitchen": {
+   "h": "4f87fa042979c4c4",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21706,
+    "480.avif": 17589,
+    "960.webp": 55390,
+    "960.avif": 40211,
+    "1440.webp": 92520,
+    "1440.avif": 64110
+   }
+  },
+  "doc:installing-a-rainwater-system": {
+   "h": "0d6e40e0c300566d",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21580,
+    "480.avif": 18114,
+    "960.webp": 53922,
+    "960.avif": 42060,
+    "1440.webp": 84876,
+    "1440.avif": 63794
+   }
+  },
+  "doc:invention-of-progress": {
+   "h": "1a95e20806aa0a43",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 20924,
+    "480.avif": 17218,
+    "960.webp": 53496,
+    "960.avif": 39393,
+    "1440.webp": 87300,
+    "1440.avif": 60564
+   }
+  },
+  "doc:language-and-thought": {
+   "h": "22c945edb1679f22",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17484,
+    "480.avif": 12485,
+    "960.webp": 44110,
+    "960.avif": 26625,
+    "1440.webp": 70532,
+    "1440.avif": 39147
+   }
+  },
+  "doc:learning-to-drive": {
+   "h": "99fa9eafebeb40f2",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 22842,
+    "480.avif": 17393,
+    "960.webp": 54344,
+    "960.avif": 35734,
+    "1440.webp": 86938,
+    "1440.avif": 54519
+   }
+  },
+  "doc:loneliness-in-cities": {
+   "h": "e09ab7d9a5bd97e6",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 27010,
+    "480.avif": 21241,
+    "960.webp": 70522,
+    "960.avif": 54217,
+    "1440.webp": 93376,
+    "1440.avif": 87826
+   }
+  },
+  "doc:lost-luggage": {
+   "h": "723088b699b0c9d9",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 18458,
+    "480.avif": 12631,
+    "960.webp": 44462,
+    "960.avif": 27133,
+    "1440.webp": 70866,
+    "1440.avif": 40795
+   }
+  },
+  "doc:minutes-library-extension-meeting": {
+   "h": "e837dc3adc55f02a",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 23424,
+    "480.avif": 18361,
+    "960.webp": 61714,
+    "960.avif": 42688,
+    "1440.webp": 101036,
+    "1440.avif": 66431
+   }
+  },
+  "doc:museum-free-entry": {
+   "h": "11c8eb2a1e9284af",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21866,
+    "480.avif": 17145,
+    "960.webp": 57560,
+    "960.avif": 41086,
+    "1440.webp": 100302,
+    "1440.avif": 67329
+   }
+  },
+  "doc:my-bedroom": {
+   "h": "af5ae29fcfb8a8cc",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 22978,
+    "480.avif": 17076,
+    "960.webp": 56794,
+    "960.avif": 37528,
+    "1440.webp": 92084,
+    "1440.avif": 56066
+   }
+  },
+  "doc:my-best-friend": {
+   "h": "64a90fb1d521c269",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 20054,
+    "480.avif": 16230,
+    "960.webp": 50396,
+    "960.avif": 35987,
+    "1440.webp": 80268,
+    "1440.avif": 54943
+   }
+  },
+  "doc:my-family": {
+   "h": "b015e1c1efdb182a",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 22318,
+    "480.avif": 18040,
+    "960.webp": 55368,
+    "960.avif": 40685,
+    "1440.webp": 91670,
+    "1440.avif": 63897
+   }
+  },
+  "doc:my-favourite-food": {
+   "h": "5cdeb78ff43b9f30",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 28250,
+    "480.avif": 24164,
+    "960.webp": 78370,
+    "960.avif": 61547,
+    "1440.webp": 95534,
+    "1440.avif": 98414
+   }
+  },
+  "doc:my-morning": {
+   "h": "4e701b9fc3c6911c",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 23166,
+    "480.avif": 18497,
+    "960.webp": 58684,
+    "960.avif": 40942,
+    "1440.webp": 95406,
+    "1440.avif": 62156
+   }
+  },
+  "doc:my-pet-dog": {
+   "h": "a4b705a91aca401e",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 16052,
+    "480.avif": 12999,
+    "960.webp": 38908,
+    "960.avif": 27115,
+    "1440.webp": 62176,
+    "1440.avif": 41192
+   }
+  },
+  "doc:my-school-day": {
+   "h": "3d6433f2d21087b0",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21912,
+    "480.avif": 16638,
+    "960.webp": 54166,
+    "960.avif": 35986,
+    "1440.webp": 89096,
+    "1440.avif": 55300
+   }
+  },
+  "doc:my-town": {
+   "h": "e1df36b7c48e7757",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 23374,
+    "480.avif": 19856,
+    "960.webp": 61756,
+    "960.avif": 49732,
+    "1440.webp": 84522,
+    "1440.avif": 81228
+   }
+  },
+  "doc:my-weekend": {
+   "h": "e3adaed96e6b6486",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 24736,
+    "480.avif": 20198,
+    "960.webp": 62648,
+    "960.avif": 46452,
+    "1440.webp": 80986,
+    "1440.avif": 71647
+   }
+  },
+  "doc:online-returns": {
+   "h": "a49c85cde9e7af15",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19978,
+    "480.avif": 15907,
+    "960.webp": 51324,
+    "960.avif": 35795,
+    "1440.webp": 85314,
+    "1440.avif": 55617
+   }
+  },
+  "doc:phone-free-dinner": {
+   "h": "74d2429872541474",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 24220,
+    "480.avif": 19831,
+    "960.webp": 65104,
+    "960.avif": 48292,
+    "1440.webp": 88352,
+    "1440.avif": 76727
+   }
+  },
+  "doc:precedent-dead-hand": {
+   "h": "f0819f28226ef095",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 18314,
+    "480.avif": 13863,
+    "960.webp": 47268,
+    "960.avif": 31038,
+    "1440.webp": 76816,
+    "1440.avif": 47434
+   }
+  },
+  "doc:predictive-brain": {
+   "h": "22fbd5a3f5997cdf",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19012,
+    "480.avif": 12781,
+    "960.webp": 44096,
+    "960.avif": 26240,
+    "1440.webp": 67592,
+    "1440.avif": 39519
+   }
+  },
+  "doc:renting-first-flat": {
+   "h": "1864048059a9a35b",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 12254,
+    "480.avif": 8946,
+    "960.webp": 30412,
+    "960.avif": 19635,
+    "1440.webp": 50184,
+    "1440.avif": 31204
+   }
+  },
+  "doc:second-hand-economy": {
+   "h": "30fb16373e2afa57",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 25684,
+    "480.avif": 21618,
+    "960.webp": 66204,
+    "960.avif": 52080,
+    "1440.webp": 87274,
+    "1440.avif": 82248
+   }
+  },
+  "doc:shifting-baselines": {
+   "h": "2cb6e1f431fc7e05",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 20058,
+    "480.avif": 16208,
+    "960.webp": 58806,
+    "960.avif": 43216,
+    "1440.webp": 83780,
+    "1440.avif": 74287
+   }
+  },
+  "doc:sleep-tracking-gadgets": {
+   "h": "054a430c142c09aa",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19674,
+    "480.avif": 14820,
+    "960.webp": 46422,
+    "960.avif": 29992,
+    "1440.webp": 74360,
+    "1440.avif": 44962
+   }
+  },
+  "doc:sports-data-analysis": {
+   "h": "515d89d622352769",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 25892,
+    "480.avif": 20542,
+    "960.webp": 66520,
+    "960.avif": 45829,
+    "1440.webp": 86318,
+    "1440.avif": 70612
+   }
+  },
+  "doc:storms-seeds-and-spin": {
+   "h": "ad2adbbbd0a63571",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 18434,
+    "480.avif": 13295,
+    "960.webp": 46772,
+    "960.avif": 27939,
+    "1440.webp": 73224,
+    "1440.avif": 42051
+   }
+  },
+  "doc:tea-around-the-world": {
+   "h": "a48bbc3d4b57e0f1",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 25610,
+    "480.avif": 21504,
+    "960.webp": 73762,
+    "960.avif": 56751,
+    "1440.webp": 92778,
+    "1440.avif": 93030
+   }
+  },
+  "doc:the-case-for-boredom": {
+   "h": "d4a89e48ff36b35d",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 20028,
+    "480.avif": 15179,
+    "960.webp": 50744,
+    "960.avif": 34694,
+    "1440.webp": 81444,
+    "1440.avif": 52706
+   }
+  },
+  "doc:the-fine-print-of-free-trials": {
+   "h": "b6a2c420a776cef9",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 16456,
+    "480.avif": 11235,
+    "960.webp": 38194,
+    "960.avif": 21866,
+    "1440.webp": 60520,
+    "1440.avif": 33307
+   }
+  },
+  "doc:the-night-train-to-the-coast": {
+   "h": "2b39e9743637e27f",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19796,
+    "480.avif": 14433,
+    "960.webp": 52888,
+    "960.avif": 35480,
+    "1440.webp": 86358,
+    "1440.avif": 55539
+   }
+  },
+  "doc:the-quiet-power-of-hedging": {
+   "h": "d8734cc935dcbaea",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 15644,
+    "480.avif": 10736,
+    "960.webp": 36858,
+    "960.avif": 22222,
+    "1440.webp": 57928,
+    "1440.avif": 33261
+   }
+  },
+  "doc:three-reviews-one-restaurant": {
+   "h": "d395a1f01a3c97e1",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 26504,
+    "480.avif": 22399,
+    "960.webp": 73896,
+    "960.avif": 59389,
+    "1440.webp": 100040,
+    "1440.avif": 96608
+   }
+  },
+  "doc:travelling-through-a-lens": {
+   "h": "03b81b6f15e77cd7",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 24346,
+    "480.avif": 19951,
+    "960.webp": 72852,
+    "960.avif": 52677,
+    "1440.webp": 99384,
+    "1440.avif": 86295
+   }
+  },
+  "doc:trust-in-online-reviews": {
+   "h": "11a4fe7ff776e460",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21514,
+    "480.avif": 16230,
+    "960.webp": 50138,
+    "960.avif": 33863,
+    "1440.webp": 79658,
+    "1440.avif": 50812
+   }
+  },
+  "doc:urban-heat-and-the-politics-of-shade": {
+   "h": "97a3c12267ae89b7",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 15278,
+    "480.avif": 11944,
+    "960.webp": 37722,
+    "960.avif": 25723,
+    "1440.webp": 59946,
+    "1440.avif": 39483
+   }
+  },
+  "doc:weather-and-mood": {
+   "h": "f8ca3f8641dc83e4",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 18130,
+    "480.avif": 14257,
+    "960.webp": 43956,
+    "960.avif": 29913,
+    "1440.webp": 69496,
+    "1440.avif": 44356
+   }
+  },
+  "doc:weather-today": {
+   "h": "bc7899f301b8c0e2",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17358,
+    "480.avif": 14172,
+    "960.webp": 41114,
+    "960.avif": 28501,
+    "1440.webp": 66880,
+    "1440.avif": 43301
+   }
+  },
+  "doc:what-a-small-study-can-tell-us": {
+   "h": "3f8e8a6e78c8878d",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 23596,
+    "480.avif": 18659,
+    "960.webp": 57818,
+    "960.avif": 39025,
+    "1440.webp": 93060,
+    "1440.avif": 58249
+   }
+  },
+  "doc:what-translators-cannot-carry": {
+   "h": "c5a2bffc60795c6c",
+   "kind": "doc",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 24968,
+    "480.avif": 19483,
+    "960.webp": 63970,
+    "960.avif": 43632,
+    "1440.webp": 83450,
+    "1440.avif": 67625
+   }
+  },
+  "ht:airport-checkin": {
+   "h": "aae059e87d6ee2db",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 16698,
+    "480.avif": 11925,
+    "960.webp": 41958,
+    "960.avif": 26379,
+    "1440.webp": 68498,
+    "1440.avif": 40283
+   }
+  },
+  "ht:ask-directions": {
+   "h": "ca877e40b0ec0fc1",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 22462,
+    "480.avif": 18672,
+    "960.webp": 57626,
+    "960.avif": 40959,
+    "1440.webp": 93682,
+    "1440.avif": 62151
+   }
+  },
+  "ht:bank": {
+   "h": "ed363118b45333ca",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17066,
+    "480.avif": 12168,
+    "960.webp": 41412,
+    "960.avif": 25544,
+    "1440.webp": 68020,
+    "1440.avif": 40606
+   }
+  },
+  "ht:bus-ticket": {
+   "h": "ec7643f210dd34a1",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17170,
+    "480.avif": 12755,
+    "960.webp": 43324,
+    "960.avif": 28168,
+    "1440.webp": 70848,
+    "1440.avif": 44924
+   }
+  },
+  "ht:cafe": {
+   "h": "41338e1464e63520",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21180,
+    "480.avif": 16537,
+    "960.webp": 51650,
+    "960.avif": 36328,
+    "1440.webp": 82878,
+    "1440.avif": 56908
+   }
+  },
+  "ht:car-rental": {
+   "h": "ab599ed276cd3345",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 16456,
+    "480.avif": 12736,
+    "960.webp": 40482,
+    "960.avif": 27464,
+    "1440.webp": 64602,
+    "1440.avif": 42608
+   }
+  },
+  "ht:cinema-tickets": {
+   "h": "9141e566dbee4c42",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 18984,
+    "480.avif": 14185,
+    "960.webp": 45890,
+    "960.avif": 29724,
+    "1440.webp": 74652,
+    "1440.avif": 44607
+   }
+  },
+  "ht:client-complaint": {
+   "h": "9f7dc559c9fe2197",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 14730,
+    "480.avif": 10113,
+    "960.webp": 34866,
+    "960.avif": 19744,
+    "1440.webp": 55930,
+    "1440.avif": 29839
+   }
+  },
+  "ht:deadline-extension": {
+   "h": "376c82d5475215b5",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17420,
+    "480.avif": 13336,
+    "960.webp": 42018,
+    "960.avif": 28967,
+    "1440.webp": 68756,
+    "1440.avif": 44897
+   }
+  },
+  "ht:dentist": {
+   "h": "129e2a9c64857adc",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17990,
+    "480.avif": 13561,
+    "960.webp": 45180,
+    "960.avif": 30266,
+    "1440.webp": 71924,
+    "1440.avif": 46693
+   }
+  },
+  "ht:emergency-room": {
+   "h": "e92221c9f1b088bd",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 16210,
+    "480.avif": 12515,
+    "960.webp": 39792,
+    "960.avif": 26822,
+    "1440.webp": 64188,
+    "1440.avif": 41576
+   }
+  },
+  "ht:flat-viewing": {
+   "h": "dc7fbc012fc67650",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17738,
+    "480.avif": 12933,
+    "960.webp": 47152,
+    "960.avif": 30480,
+    "1440.webp": 78156,
+    "1440.avif": 48597
+   }
+  },
+  "ht:group-project": {
+   "h": "920c213d41ecf0d0",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 20750,
+    "480.avif": 17220,
+    "960.webp": 52248,
+    "960.avif": 38540,
+    "1440.webp": 87934,
+    "1440.avif": 61385
+   }
+  },
+  "ht:gym-signup": {
+   "h": "473077b854520d15",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19164,
+    "480.avif": 14353,
+    "960.webp": 48008,
+    "960.avif": 30681,
+    "1440.webp": 77096,
+    "1440.avif": 47079
+   }
+  },
+  "ht:hairdresser": {
+   "h": "c9969b499feba10c",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 22500,
+    "480.avif": 18642,
+    "960.webp": 60426,
+    "960.avif": 44903,
+    "1440.webp": 82014,
+    "1440.avif": 72696
+   }
+  },
+  "ht:it-helpdesk": {
+   "h": "e5b69b58f366cdc6",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21196,
+    "480.avif": 16235,
+    "960.webp": 52108,
+    "960.avif": 35744,
+    "1440.webp": 85828,
+    "1440.avif": 55783
+   }
+  },
+  "ht:job-interview": {
+   "h": "d59d76343f2aff8a",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19392,
+    "480.avif": 14311,
+    "960.webp": 48662,
+    "960.avif": 32015,
+    "1440.webp": 79164,
+    "1440.avif": 47824
+   }
+  },
+  "ht:landlord-repair": {
+   "h": "7d934a43e888484c",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17714,
+    "480.avif": 13877,
+    "960.webp": 44264,
+    "960.avif": 30695,
+    "1440.webp": 71738,
+    "1440.avif": 46700
+   }
+  },
+  "ht:laundry": {
+   "h": "46bdc734132edf65",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 22028,
+    "480.avif": 17329,
+    "960.webp": 54254,
+    "960.avif": 37835,
+    "1440.webp": 88642,
+    "1440.avif": 57483
+   }
+  },
+  "ht:library": {
+   "h": "bbdb4ba51a48b0b2",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 22330,
+    "480.avif": 17400,
+    "960.webp": 58024,
+    "960.avif": 39310,
+    "1440.webp": 96010,
+    "1440.avif": 62155
+   }
+  },
+  "ht:lost-luggage": {
+   "h": "5df8d8dec40b707e",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 18316,
+    "480.avif": 13739,
+    "960.webp": 44032,
+    "960.avif": 29557,
+    "1440.webp": 70662,
+    "1440.avif": 44992
+   }
+  },
+  "ht:noisy-neighbour": {
+   "h": "dae10f334c2c7625",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 15060,
+    "480.avif": 10792,
+    "960.webp": 37208,
+    "960.avif": 23226,
+    "1440.webp": 59904,
+    "1440.avif": 36258
+   }
+  },
+  "ht:office-hours": {
+   "h": "370a3e05504107b3",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19460,
+    "480.avif": 15617,
+    "960.webp": 48228,
+    "960.avif": 33915,
+    "1440.webp": 79370,
+    "1440.avif": 53271
+   }
+  },
+  "ht:office-intro": {
+   "h": "ac6d4a550679a3eb",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 20536,
+    "480.avif": 16872,
+    "960.webp": 53168,
+    "960.avif": 38660,
+    "1440.webp": 86538,
+    "1440.avif": 61367
+   }
+  },
+  "ht:party-invite": {
+   "h": "4c9bd2feb614fa72",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21216,
+    "480.avif": 17793,
+    "960.webp": 54662,
+    "960.avif": 41049,
+    "1440.webp": 91402,
+    "1440.avif": 64908
+   }
+  },
+  "ht:pharmacy": {
+   "h": "0bc0ab221381ceb5",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17786,
+    "480.avif": 13013,
+    "960.webp": 40414,
+    "960.avif": 25828,
+    "1440.webp": 63676,
+    "1440.avif": 38763
+   }
+  },
+  "ht:phone-plan": {
+   "h": "cee63d1b7e622635",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21126,
+    "480.avif": 16057,
+    "960.webp": 53334,
+    "960.avif": 37235,
+    "1440.webp": 88152,
+    "1440.avif": 57700
+   }
+  },
+  "ht:police-report": {
+   "h": "05ec51c2d627903c",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 16836,
+    "480.avif": 12264,
+    "960.webp": 42572,
+    "960.avif": 26502,
+    "1440.webp": 69614,
+    "1440.avif": 39825
+   }
+  },
+  "ht:post-office": {
+   "h": "99b94fc81bd9f370",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 16070,
+    "480.avif": 12297,
+    "960.webp": 39510,
+    "960.avif": 27101,
+    "1440.webp": 64354,
+    "1440.avif": 40998
+   }
+  },
+  "ht:presentation-qa": {
+   "h": "1c5d2822b3a54bd5",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 14356,
+    "480.avif": 10059,
+    "960.webp": 32872,
+    "960.avif": 20627,
+    "1440.webp": 54030,
+    "1440.avif": 33014
+   }
+  },
+  "ht:restaurant-order": {
+   "h": "375df799acc34704",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17018,
+    "480.avif": 13460,
+    "960.webp": 44838,
+    "960.avif": 31044,
+    "1440.webp": 73252,
+    "1440.avif": 46624
+   }
+  },
+  "ht:salary-talk": {
+   "h": "cceafb9436c3fd3c",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17660,
+    "480.avif": 12958,
+    "960.webp": 45066,
+    "960.avif": 29663,
+    "1440.webp": 73608,
+    "1440.avif": 45799
+   }
+  },
+  "ht:shop-return": {
+   "h": "f0f734978e2af365",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 22098,
+    "480.avif": 17052,
+    "960.webp": 58164,
+    "960.avif": 40949,
+    "1440.webp": 98094,
+    "1440.avif": 63634
+   }
+  },
+  "ht:supermarket": {
+   "h": "5920f5f3ddbbfcfc",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 23802,
+    "480.avif": 19655,
+    "960.webp": 63280,
+    "960.avif": 46406,
+    "1440.webp": 85554,
+    "1440.avif": 73939
+   }
+  },
+  "ht:taxi": {
+   "h": "b47699b22036df8d",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 17656,
+    "480.avif": 12972,
+    "960.webp": 40478,
+    "960.avif": 26082,
+    "1440.webp": 63706,
+    "1440.avif": 40169
+   }
+  },
+  "ht:team-meeting": {
+   "h": "016dfbb0d235e249",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19744,
+    "480.avif": 15102,
+    "960.webp": 46524,
+    "960.avif": 32343,
+    "1440.webp": 75372,
+    "1440.avif": 48794
+   }
+  },
+  "ht:tour-booking": {
+   "h": "b97978c34e63a1ab",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 25486,
+    "480.avif": 20767,
+    "960.webp": 65584,
+    "960.avif": 48092,
+    "1440.webp": 87026,
+    "1440.avif": 75962
+   }
+  },
+  "ht:train-station": {
+   "h": "022f4311330ec28e",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 20302,
+    "480.avif": 15349,
+    "960.webp": 50230,
+    "960.avif": 33330,
+    "1440.webp": 81702,
+    "1440.avif": 51082
+   }
+  },
+  "ht:university-enrol": {
+   "h": "459fbd572e5ec46e",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 21132,
+    "480.avif": 15684,
+    "960.webp": 51242,
+    "960.avif": 34362,
+    "1440.webp": 83228,
+    "1440.avif": 52799
+   }
+  },
+  "ht:video-call-tech": {
+   "h": "4a3c01ed6ccb7221",
+   "kind": "ht",
+   "w": 1440,
+   "h_px": 810,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "bytes": {
+    "480.webp": 19122,
+    "480.avif": 13722,
+    "960.webp": 46758,
+    "960.avif": 28292,
+    "1440.webp": 75100,
+    "1440.avif": 42509
    }
   }
  }
