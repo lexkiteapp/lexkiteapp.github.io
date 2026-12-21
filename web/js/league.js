@@ -3,7 +3,7 @@
  * Thi đua XP cùng 30 người học, 6 bậc thăng hạng: Đồng → Kim cương.
  */
 (function () {
-  // 🗓️ Nhóm vắng (< WK_SMALL người thật): bảng gần rỗng không động viên → hiện Thử thách tuần (ROADMAP-17-12 #23). Cùng trạng thái 'vb.wk' + tuần T2→CN với cpack/game/game-end.js (test weekly-league.mjs khoá hai bản khớp).
+  // 🗓️ Nhóm vắng (< WK_SMALL người thật): bảng gần rỗng không động viên → hiện Thử thách tuần (ROADMAP-17-12 #23). Cùng trạng thái 'vb.wk' + tuần T2→CN với cpack/game/game-end.js (test weekly-league.mjs khóa hai bản khớp).
   // Tắt khẩn: cfg từ xa `weekly_off` hoặc localStorage 'lk.noweekly' = '1'.
   const WK_SMALL = 5, WK_GOAL = 3;
   function wkView(board) {
