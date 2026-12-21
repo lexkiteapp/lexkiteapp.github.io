@@ -19,7 +19,7 @@
 "Cuộc gọi luyện nói":"Sprechübung am Telefon",
 "Các hoạt động của ngày":"Aktivitäten heute",
 "Câu hỏi kiểu đề thi, có giải thích ngay":"Prüfungsnahe Fragen mit sofortiger Erklärung",
-"Dùng từ trong câu":"Wörter in Sätzen verwenden",
+"Dùng từ trong câu":"Wörter im Satz verwenden",
 "Dùng từ vừa học trong tình huống thật":"Die neuen Wörter in einer echten Situation verwenden",
 "Dễ trước, khó sau: nhận diện → ghép → nghe → dùng trong câu → nói.":"Erst leicht, dann schwerer: erkennen → zuordnen → hören → im Satz verwenden → sprechen.",
 "Email & thư công việc":"Geschäfts-E-Mails & Briefe",

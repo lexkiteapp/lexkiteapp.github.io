@@ -3,7 +3,7 @@
 "Bắt đầu từ cấp {cefr}":"Auf Niveau {cefr} starten",
 "Chưa có bài cho mục này.":"Zu diesem Thema gibt es noch keine Übungen.",
 "Cấp {l}":"Stufe {l}",
-"Cẩn thận dấu (tilde): {a}":"Achten Sie auf das Akzentzeichen: {a}",
+"Cẩn thận dấu (tilde): {a}":"Achte auf den Akzent: {a}",
 "Cẩn thận dấu (ã, ç, é…): {a}":"Achten Sie auf die diakritischen Zeichen (ã, ç, é…): {a}",
 "Cẩn thận dấu (é, è, ç…): {a}":"Achten Sie auf die diakritischen Zeichen (é, è, ç…): {a}",
 "Không tải được bài. Kiểm tra mạng rồi thử lại.":"Lektion konnte nicht geladen werden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",

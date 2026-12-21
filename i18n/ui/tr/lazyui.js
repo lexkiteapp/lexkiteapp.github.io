@@ -103,7 +103,7 @@
 "Bạn có thể nói:":"Şöyle diyebilirsin:",
 "Bạn lần trước: {n}":"Geçen seferki sen: {n}",
 "Bạn lỡ quên 1 ngày?":"Bir günü mü kaçırdın?",
-"Bạn lỡ quên 2 ngày?":"Missed two days?",
+"Bạn lỡ quên 2 ngày?":"İki gün mü kaçırdınız?",
 "Bạn muốn học với cường độ nào?":"Ne kadar yoğun bir şekilde çalışmak istiyorsunuz?",
 "Bạn nói":"Söylediğiniz",
 "Bạn vừa tra vài từ. Với add-on Lexkite, bạn tra được ngay trên mọi trang web mình đọc – miễn phí.":"Birkaç kelimeye baktınız. Ücretsiz Lexkite eklentisiyle okuduğunuz her sitede kelimelere anında bakabilirsiniz.",

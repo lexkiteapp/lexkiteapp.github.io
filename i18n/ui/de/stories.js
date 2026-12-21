@@ -13,7 +13,7 @@
 "Khung trước":"Vorheriges Bild",
 "Khung {n}/{m}":"Bild {n}/{m}",
 "Làm bài kiểm tra":"Quiz starten",
-"Làm tốt lắm! Đọc lại chương để nắm chắc hơn.":"Gut gemacht! Lesen Sie das Kapitel noch einmal, um sich mehr einzuprägen.",
+"Làm tốt lắm! Đọc lại chương để nắm chắc hơn.":"Gut gemacht! Lesen Sie das Kapitel noch einmal, um mehr zu behalten.",
 "Một bí ẩn trong thành phố, kể qua {n} tập truyện tranh từ A1 đến B1.":"Ein Rätsel in der Stadt, erzählt in {n} Comic-Folgen von A1 bis B1.",
 "Nghe lại câu này":"Diesen Satz erneut anhören",
 "Podcast":"Podcast",
@@ -33,7 +33,7 @@
 "Đã lưu vào thẻ ôn":"In den Lernkarten gespeichert",
 "Đã trong sổ":"Bereits im Kartenset",
 "Đã đọc hết":"Abgeschlossen",
-"Đến lượt bạn nói":"Jetzt sprechen Sie",
+"Đến lượt bạn nói":"Jetzt sind Sie dran",
 "Đọc tiếp tập {n}":"Folge {n} weiterlesen",
 "Đọc và nghe truyện theo cấp độ; chạm từ mới để học.":"Lesen und hören Sie Geschichten auf Ihrem Niveau; tippen Sie neue Wörter an, um sie zu lernen.",
 });

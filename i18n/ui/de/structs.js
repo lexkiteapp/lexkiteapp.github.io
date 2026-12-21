@@ -29,7 +29,7 @@
 "Modal + have + V3":"Modal + have + past participle",
 "Mô tả biến động số liệu; đổi sang danh từ để đa dạng: “a sharp rise in…”.":"Beschreibt Veränderungen in Daten; verwenden Sie zur Abwechslung Substantive: „a sharp rise in…“.",
 "Mô tả số liệu không đổi: level off (chững lại), remain stable.":"Beschreibt Daten, die sich nicht ändern: level off, remain stable.",
-"Mệnh đề nhượng bộ / đối lập":"Konzessivsatz / Kontrastsatz",
+"Mệnh đề nhượng bộ / đối lập":"Konzessiv- / Gegensatzsatz",
 "Mệnh đề quan hệ":"Relativsatz",
 "Một số động từ luôn đi với V-ing (enjoy, avoid, consider, suggest…).":"Auf einige Verben folgt immer -ing (enjoy, avoid, consider, suggest…).",
 "Nghĩa “ngày càng nhiều / một số lượng lớn…”, động từ theo sau chia số nhiều. Cụm rất hay dùng trong Writing.":"Bedeutet „immer mehr / eine große Menge von…“; das folgende Verb steht im Plural. Sehr häufig im Writing.",

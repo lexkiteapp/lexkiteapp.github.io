@@ -23,7 +23,7 @@
 "Gửi kèm thông tin kỹ thuật: trang, ngôn ngữ, phiên bản, thiết bị và lỗi gần nhất. Không gửi dữ liệu học của bạn.":"Technische Angaben werden angehängt: Seite, Sprache, Version, Gerät und letzte Fehler. Ihre Lerndaten werden nicht gesendet.",
 "Gửi lúc {d}":"Gesendet {d}",
 "Hãy mô tả ít nhất 10 ký tự.":"Bitte beschreiben Sie das Problem mit mindestens 10 Zeichen.",
-"Không gửi được. Kiểm tra kết nối rồi thử lại.":"Senden fehlgeschlagen. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.",
+"Không gửi được. Kiểm tra kết nối rồi thử lại.":"Senden fehlgeschlagen. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
 "Không sửa":"Wird nicht behoben",
 "Không tìm thấy báo lỗi này.":"Diese Meldung wurde nicht gefunden.",
 "Loại vấn đề":"Art des Problems",

@@ -15,7 +15,7 @@
 "Sao lưu đầy đủ (.json)":"Vollständige Sicherung (.json)",
 "Số lần ôn":"Wiederholungen",
 "Toàn bộ sổ từ ({n})":"Alle meine Wörter ({n})",
-"Từ, phiên âm, nghĩa, ví dụ, ngữ cảnh, cấp CEFR, lịch ôn – mở bằng Excel, Google Sheets, Numbers":"Wort, IPA, Bedeutung, Beispiel, Kontext, GER-Niveau, Wiederholungsplan – lässt sich in Excel, Google Sheets und Numbers öffnen",
+"Từ, phiên âm, nghĩa, ví dụ, ngữ cảnh, cấp CEFR, lịch ôn – mở bằng Excel, Google Sheets, Numbers":"Wort, IPA, Bedeutung, Beispiel, Kontext, CEFR-Niveau, Wiederholungsplan – öffnet in Excel, Google Sheets, Numbers",
 "Đang lọc: {name} ({n})":"Gefiltert: {name} ({n})",
 "Đã tải bản sao lưu":"Sicherung heruntergeladen",
 "Đã xuất {n} từ":"{n} Wörter exportiert",

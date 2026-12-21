@@ -103,7 +103,7 @@
 "Bạn có thể nói:":"Vous pouvez dire :",
 "Bạn lần trước: {n}":"Votre dernier score : {n}",
 "Bạn lỡ quên 1 ngày?":"Vous avez manqué un jour ?",
-"Bạn lỡ quên 2 ngày?":"Missed two days?",
+"Bạn lỡ quên 2 ngày?":"Vous avez manqué deux jours ?",
 "Bạn muốn học với cường độ nào?":"Avec quelle intensité souhaitez-vous étudier ?",
 "Bạn nói":"Vous avez dit",
 "Bạn vừa tra vài từ. Với add-on Lexkite, bạn tra được ngay trên mọi trang web mình đọc – miễn phí.":"Vous avez cherché quelques mots. Avec l'extension gratuite Lexkite, cherchez-les directement sur n'importe quel site que vous lisez.",

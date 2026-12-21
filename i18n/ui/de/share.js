@@ -1,7 +1,7 @@
 /* UI de – share (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["de"] = Object.assign(D["de"] || {}, {
 "Bài đăng 1:1":"Beitrag 1:1",
-"Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Sie und die eingeladene Person erhalten je +{xp} XP und 1 Serienschutz, sobald die Person die erste Lektion abgeschlossen hat",
+"Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Sie und die eingeladene Person erhalten je +{xp} XP und 1 Serien-Schutz, sobald die Person die erste Lektion abgeschlossen hat",
 "Can-do đạt":"Erreichte Can-dos",
 "Chia sẻ":"Teilen",
 "Chia sẻ chứng nhận Can-do":"Can-do-Zertifikat teilen",
@@ -9,7 +9,7 @@
 "Hôm nay mình đã học bài!":"Heute gelernt!",
 "Học từ vựng & luyện thi miễn phí":"Kostenlos: Wortschatz & Prüfungsvorbereitung",
 "Link mời đã được chép – dán gửi bạn nhé":"Einladungslink kopiert – fügen Sie ihn in eine Nachricht an einen Freund ein",
-"Làm ly cà phê rồi ôn vài thẻ nhé ☕ – xong là có thành tích để khoe ngay.":"Holen Sie sich einen Kaffee und wiederholen Sie ein paar Karteikarten ☕ – dann haben Sie etwas, worauf Sie stolz sein können.",
+"Làm ly cà phê rồi ôn vài thẻ nhé ☕ – xong là có thành tích để khoe ngay.":"Holen Sie sich einen Kaffee und wiederholen Sie ein paar Karten ☕ – dann haben Sie etwas zum Zeigen.",
 "Mình vừa đạt {score}/10 bài Can-do {lv} trên Lexkite 🏅 Học miễn phí tại {url}":"Ich habe gerade {score}/10 im Lexkite-Can-do-Test {lv} erreicht 🏅 Kostenlos lernen auf {url}",
 "Mình đang học tiếng Anh miễn phí với Lexkite. Vào học thử 1 phút, hai đứa cùng nhận quà nhé! {url}":"Ich lerne kostenlos Englisch mit Lexkite. Eine 1-Minuten-Lektion ausprobieren – wir beide bekommen ein Geschenk! {url}",
 "Mình đang học tiếng Anh mỗi ngày cùng Lexkite 🔥 Học miễn phí tại {url}":"Ich lerne jeden Tag Englisch mit Lexkite 🔥 Kostenlos lernen auf {url}",
@@ -17,13 +17,13 @@
 "Não bạn đang ở chế độ nghỉ dưỡng":"Ihr Gehirn ist im Urlaubsmodus",
 "Story 9:16":"Story 9:16",
 "Thẻ thành tích":"Erfolgskarte",
-"Thẻ ôn hôm nay":"Heute wiederholte Karteikarten",
+"Thẻ ôn hôm nay":"Heute wiederholte Karten",
 "Trí nhớ siêu đỉnh!":"Starkes Gedächtnis!",
 "Tải ảnh":"Bild speichern",
 "Từng bước nhỏ mỗi ngày, tiến bộ lớn mỗi tháng.":"Jeden Tag kleine Schritte, jeden Monat große Fortschritte.",
 "Xong mục tiêu hôm nay!":"Tagesziel geschafft!",
 "Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé":"Bild gespeichert – Link kopiert, fügen Sie ihn in Ihren Beitrag ein",
-"🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 Ein Freund hat Sie eingeladen! Sie erhalten +{xp} XP und 1 Serienschutz",
-"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 {n} Ihrer eingeladenen Freunde haben die erste Lektion geschafft – Sie erhalten +{xp} XP und 1 Serienschutz",
+"🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 Ein Freund hat Sie eingeladen! Sie erhalten +{xp} XP und 1 Serien-Schutz",
+"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 {n} Ihrer eingeladenen Freunde haben die erste Lektion geschafft – Sie erhalten +{xp} XP und 1 Serien-Schutz",
 });
 })(typeof self !== 'undefined' ? self : this);
