@@ -228,7 +228,7 @@
     put(searchBox('')
       + `<h2 class="set-h hub-h">⭐ ${t('Hay tra nhất')}</h2><div class="us-chips">${'interested depend good arrive responsible stop remember suggest hard late affect despite'.split(' ').map(chip).join('')}</div>
       <h2 class="set-h hub-h">📚 ${t('Chuyên mục')}</h2><div class="us-cats">${CATS().map(([id, ic, n, d, k]) => `<a class="us-cat" href="#/usage?c=${id}"><span class="ic" aria-hidden="true">${ic}</span><b>${esc(n)}</b><small>${esc(d)}</small><span class="n">${t('{n} mục', { n: catCount(k) })} ›</span></a>`).join('')}</div>
-      <section class="card us-sec"><h2>💡 ${t('Học cách dùng thế nào cho nhớ?')}</h2><ul style="margin:.3rem 0 0;padding-left:1.1rem;display:grid;gap:.3rem">
+      <section class="card us-sec"><h2>💡 ${t('Học cách dùng thế nào cho nhớ?')}</h2><ul style="margin:.3rem 0 0;padding-inline-start:1.1rem;display:grid;gap:.3rem">
         <li>${t('Học cả cụm, không học từ lẻ: “interested in”, không chỉ “interested”.')}</li>
         <li>${t('Đọc to câu ví dụ – tai nhớ giới từ tốt hơn mắt.')}</li>
         <li>${t('Lưu cụm vào sổ để được nhắc ôn đúng lúc sắp quên.')}</li>

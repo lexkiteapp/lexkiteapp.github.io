@@ -708,7 +708,7 @@
                   const bNum = +b;
                   const bCol = bNum >= 8 ? 'var(--accent-text)' : bNum >= 6.5 ? 'var(--good-text)' : 'var(--gold-text)';
                   return `
-                  <div style="background:var(--surface-2);border-radius:10px;padding:.55rem .75rem;border-left:3px solid ${bCol}">
+                  <div style="background:var(--surface-2);border-radius:10px;padding:.55rem .75rem;border-inline-start:3px solid ${bCol}">
                     <div class="row between" style="margin-bottom:.25rem;align-items:center">
                       <b style="font-size:.88rem;color:${bCol}">Band ${b}</b>
                       <span class="tiny muted" style="font-weight:600">${esc(t(item.summary))}</span>
@@ -746,7 +746,7 @@
             </div>
           </div>
 
-          <p class="small" style="font-weight:600;font-size:1.02rem;background:var(--surface-2);padding:.85rem 1.1rem;border-radius:12px;border-left:4px solid var(--primary);margin:0 0 1.2rem;line-height:1.6">
+          <p class="small" style="font-weight:600;font-size:1.02rem;background:var(--surface-2);padding:.85rem 1.1rem;border-radius:12px;border-inline-start:4px solid var(--primary);margin:0 0 1.2rem;line-height:1.6">
             📌 ${esc(d.prompt.text)}
           </p>
 
@@ -783,7 +783,7 @@ ${esc(isW ? curModel.essay : curModel.transcript)}
                       <div class="sbar" style="background:var(--surface-3);height:10px;border-radius:5px;overflow:hidden">
                         <i style="display:block;height:100%;width:${(score / 9) * 100}%;background:${bCol};border-radius:5px;transition:width .25s ease"></i>
                       </div>
-                      <span class="tiny" style="font-weight:800;text-align:right;color:${bCol}">${score}</span>
+                      <span class="tiny" style="font-weight:800;text-align:end;color:${bCol}">${score}</span>
                     </div>
                     `;
                   }).join('')}
@@ -792,7 +792,7 @@ ${esc(isW ? curModel.essay : curModel.transcript)}
 
               <div class="stack" style="gap:.6rem">
                 ${curModel.critique.map(c => `
-                  <div style="background:var(--surface-2);border-radius:10px;padding:.75rem .95rem;border-left:3.5px solid var(--primary)">
+                  <div style="background:var(--surface-2);border-radius:10px;padding:.75rem .95rem;border-inline-start:3.5px solid var(--primary)">
                     <b class="small" style="color:var(--primary-text)">${esc(t(c.title))}</b>
                     <p class="tiny" style="margin:.3rem 0 0;line-height:1.55;color:var(--text)">${esc(t(c.text))}</p>
                   </div>
@@ -813,7 +813,7 @@ ${esc(isW ? curModel.essay : curModel.transcript)}
                   <span class="tiny muted" style="font-weight:600">${UI.icon('sparkles')} ${t('Bước nhảy vọt')}</span>
                 </div>
                 <h3 style="font-size:1.02rem;margin:0 0 .75rem;color:var(--text)">${esc(t(j.title))}</h3>
-                <ul class="small" style="padding-left:1.2rem;margin:0;line-height:1.7">
+                <ul class="small" style="padding-inline-start:1.2rem;margin:0;line-height:1.7">
                   ${j.steps.map(s => `<li style="margin-bottom:.45rem">${esc(t(s))}</li>`).join('')}
                 </ul>
               </div>

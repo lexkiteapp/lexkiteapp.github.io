@@ -113,7 +113,7 @@
         <div class="streak-explainer-dialog center" style="text-align:center;padding:.4rem 0">
           <div style="margin-bottom:.6rem">${kitSvg}</div>
           <h2 style="margin:0 0 .8rem;font-size:1.5rem">${t('Đóng băng chuỗi 🧊')}</h2>
-          <div class="streak-explainer-list card" style="text-align:left;line-height:1.6;margin-bottom:1.2rem;background:var(--surface-2);padding:1rem;border-radius:12px">
+          <div class="streak-explainer-list card" style="text-align:start;line-height:1.6;margin-bottom:1.2rem;background:var(--surface-2);padding:1rem;border-radius:12px">
             <div style="margin-bottom:.6rem">🛡️ <b>${t('Tự động bảo vệ:')}</b> ${t('Nếu bạn lỡ học 1–2 ngày, hệ thống sẽ tự động dùng lượt đóng băng (1 lượt mỗi ngày) để giữ chuỗi ngày liên tiếp.')}</div>
             <div style="margin-bottom:.6rem">🎁 <b>${t('Nhận thêm lượt:')}</b> ${t('Cứ 7 ngày học liên tiếp bạn được thêm 1 lượt (tối đa {max} lượt).', { max: fi.max })}</div>
             <div style="margin-bottom:.6rem">🧊 <b>${t('Hiện có:')}</b> <span class="chip ok" style="background:rgba(56,189,248,.18);color:#0284c7;font-weight:700">${t('{n}/{max} lượt khả dụng', { n: fi.left, max: fi.max })}</span></div>
@@ -145,7 +145,7 @@
           <h2 style="margin:.4rem 0 .6rem;font-size:1.6rem">${t('Chuỗi đã được cứu 🧊')}</h2>
           <p class="muted" style="line-height:1.55;max-width:360px;margin:0 auto 1.2rem">${curFi.savedN > 1 ? t('Bạn lỡ học {d} ngày, nhưng Lexkite đã tự động dùng {d} lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!', { d: curFi.savedN, n: streakN }) : t('Hôm qua bạn lỡ học, nhưng Lexkite đã tự động dùng 1 lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!', { n: streakN })}</p>
           
-          <div class="streak-saved-status card" style="background:var(--surface-2);border-radius:12px;padding:.8rem 1rem;margin-bottom:1.2rem;text-align:left">
+          <div class="streak-saved-status card" style="background:var(--surface-2);border-radius:12px;padding:.8rem 1rem;margin-bottom:1.2rem;text-align:start">
             <div class="row between" style="margin-bottom:.3rem">
               <span style="font-weight:600">🧊 ${t('Lượt đóng băng còn lại:')}</span>
               <b>${t('{n}/{max} lượt', { n: curFi.left, max: curFi.max })}</b>

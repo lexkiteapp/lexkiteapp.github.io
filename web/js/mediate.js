@@ -35,7 +35,7 @@
   }
 
   function sourceHtml(S) {
-    if (S.kind === 'chart') return `<p class="small muted" style="margin:.2rem 0 .5rem">${esc(S.caption || '')}</p><div style="overflow-x:auto"><table class="gtable"><thead><tr><th></th>${(S.cols || []).map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${(S.rows || []).map(r => `<tr><th scope="row" style="text-align:left">${esc(r[0])}</th>${r.slice(1).map(v => `<td>${esc(v)}${S.unit === '%' ? '%' : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${S.note ? `<p class="tiny muted">${esc(S.note)}</p>` : ''}`;
+    if (S.kind === 'chart') return `<p class="small muted" style="margin:.2rem 0 .5rem">${esc(S.caption || '')}</p><div style="overflow-x:auto"><table class="gtable"><thead><tr><th></th>${(S.cols || []).map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${(S.rows || []).map(r => `<tr><th scope="row" style="text-align:start">${esc(r[0])}</th>${r.slice(1).map(v => `<td>${esc(v)}${S.unit === '%' ? '%' : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${S.note ? `<p class="tiny muted">${esc(S.note)}</p>` : ''}`;
     if (S.kind === 'dialogue') return (S.lines || []).map(l => `<p style="margin:.35rem 0"><b>${esc(l.s)}:</b> ${esc(l.t)}</p>`).join('');
     return (Array.isArray(S.text) ? S.text : [S.text]).map(p => `<p style="margin:.35rem 0;line-height:1.55">${esc(p)}</p>`).join('');
   }
