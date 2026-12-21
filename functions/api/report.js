@@ -258,9 +258,16 @@ export function thanksMail(row, eta) {
   const L = [head, '', t('Cảm ơn bạn đã giúp Lexkite tốt hơn!'), ...(eta ? [etaText(eta, t)] : []), '', t('Lưu đường dẫn riêng này để theo dõi trạng thái:'), `${SITE}/app/#/report/${row.tok}`, '', '— Lexkite · ' + t('Bạn nhận thư này vì đã chọn nhận cập nhật khi gửi báo lỗi.')];
   return { to: row.email, subject: '[Lexkite] ' + head, text: L.join('\n') };
 }
-async function thank(env, db, q, id) {
-  const r = await db.prepare('SELECT id, tok, cat, sev, eta_x, lang, ulang, email, notify, spam, sandbox FROM reports WHERE id = ?').bind(id).first();
+export const THANKS_IP = 2;
+async function thank(env, db, q, id, own) {
+  const r = await db.prepare('SELECT id, tok, cat, sev, eta_x, lang, ulang, email, notify, spam, sandbox, who FROM reports WHERE id = ?').bind(id).first();
   if (!r || !r.notify || r.spam || r.sandbox || !EMAIL.test(r.email || '')) return false;
+  // Rà bảo mật 21/12: địa chỉ KHÔNG phải email đã xác minh của tài khoản đang đăng nhập (khách gõ tay) → tối đa THANKS_IP thư cảm ơn/IP/ngày và 1 thư/địa chỉ/ngày.
+  // Trước đây 1 IP không Origin gửi được 24 thư/ngày tới địa chỉ bất kỳ (thư rác mang tên Lexkite) và ~4 IP làm cạn cầu dao thư (80/ngày) của form liên hệ + thư trạng thái.
+  if (!own) {
+    const c = await db.prepare("SELECT COALESCE(SUM(r.who = ?1), 0) AS ip, COALESCE(SUM(r.email = ?2), 0) AS addr FROM report_events e JOIN reports r ON r.id = e.rid WHERE e.act = 'mailed' AND e.note = 'thanks' AND e.at > ?3 AND (r.who = ?1 OR r.email = ?2)").bind(r.who || '', r.email, Date.now() - DAY).first() || {};
+    if (c.ip >= THANKS_IP || c.addr >= 1) { await ev(db, id, 'system', 'mail-skipped', 'limit').run(); return false; }
+  }
   if (q.near('mail')) { await ev(db, id, 'system', 'mail-skipped', 'quota').run(); return false; }
   const ok = await mail(env, 'user', thanksMail(r, etaPub(r, await etaCfg(db))));
   await db.batch([ev(db, id, 'system', ok ? 'mailed' : 'mail-failed', ok ? 'thanks' : 'thanks · ' + MAIL_ST), ...(ok ? [q.use('mail')] : [])]).catch(() => {});
@@ -359,7 +366,7 @@ async function create(request, env, b, bg) {
   if (cat === 'content' && ctx.cid && !spam && !ctx.sandbox) await flagContent(db, env, ctx.cid, who, now).catch(() => {});
   // AI phân loại + gom trùng + thư quản trị + GitHub Issue: chạy nền (waitUntil) – người dùng nhận mã ngay
   // Thư cảm ơn chạy sau AI phân loại (mốc theo mức P0–P3 nếu kịp); AI lỗi vẫn gửi (mốc theo loại)
-  const p = after(env, db, q, { id, cat, area, msg, email, notify, shot, errs, ctx, spam }).catch(() => {}).then(() => notify && thank(env, db, q, id)).catch(() => {});
+  const p = after(env, db, q, { id, cat, area, msg, email, notify, shot, errs, ctx, spam }).catch(() => {}).then(() => notify && thank(env, db, q, id, !!(who0 && who0.email_verified && who0.email && String(who0.email).toLowerCase() === email))).catch(() => {});
   if (bg) bg(p); else await p;
   const { x: _x, ...e0 } = await smartEta(db, cat, null, await etaCfg(db), id).catch(() => etaOf(cat, null)); // trước AI: theo loại + hàng đợi
   return json(request, 200, { ok: true, id: tid(id), token: tok, eta: e0 });

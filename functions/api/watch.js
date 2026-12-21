@@ -68,6 +68,7 @@ async function feedOne(ch) {
   await edgePut(k, items, r.ok ? EDGE_S.feed : 600);
   return items;
 }
+export const SEARCH_IP_DAY = 20;
 export async function search(env, q, dur, cc) {
   const fb = { items: [], fallback: ytSearchUrl(q) }, cap = env.WATCH_SEARCH_UNITS == null || env.WATCH_SEARCH_UNITS === '' ? CAP : +env.WATCH_SEARCH_UNITS;
   if (!env.YOUTUBE_SEARCH_KEY || !(cap > 0) || !env.DB) return { ...fb, why: 'off' };
@@ -120,6 +121,8 @@ export async function onRequestGet({ request, env }) {
       if (q.length < 2) return json(request, 400, { error: 'q' });
       const k = 'search/' + (await sha([q, dur, cc].join('|'))), hit = await edgeGet(k); if (hit) return json(request, 200, hit, EDGE_S.search);
       { const w = await limit(`watch-search:${ip}`, 20, 600); if (w) return json(request, 200, { items: [], fallback: ytSearchUrl(q), why: 'rate', wait: w }); }
+      // Rà bảo mật 21/12: trần NGÀY theo IP cho lượt trượt đệm – trước đây 1 IP (20 lượt/10 phút) tự tiêu hết ~89 lượt tìm/ngày của cả site trong ~45 phút
+      { const w = await limit(`watch-search-day:${ip}`, SEARCH_IP_DAY, 86400); if (w) return json(request, 200, { items: [], fallback: ytSearchUrl(q), why: 'rate', wait: w }); }
       const out = await search(env, q, dur, cc);
       if (!out.fallback) await edgePut(k, out, EDGE_S.search);
       return json(request, 200, out, out.fallback ? 0 : EDGE_S.search);
