@@ -115,7 +115,7 @@
           } else {
             const tip = (P.TIPS[it.c] || (() => []))()[it.side] || '';
             state.innerHTML = `<b style="color:var(--again)">${ic('circle-x')} ${t('Máy nghe thành “{heard}” – từ còn lại trong cặp.', { heard: esc(it.other) })}</b>`;
-            out.innerHTML = `<div class="g-tip" style="text-align:left;margin-top:.5rem">${ic('lightbulb')} <b lang="en">${esc(it.target)} ${esc(ipa)}</b> – ${esc(tip)}</div>
+            out.innerHTML = `<div class="g-tip" style="text-align:start;margin-top:.5rem">${ic('lightbulb')} <b lang="en">${esc(it.target)} ${esc(ipa)}</b> – ${esc(tip)}</div>
               <div class="row center" style="margin-top:.5rem">${play}<button class="btn" id="sayModel2">${ic('audio-lines')} ${t('Nghe mẫu')}</button><button class="btn primary" id="sayNext">${t('Từ tiếp theo')}</button></div>`;
             $('#sayModel2').onclick = () => g.UI.speak(it.target, LANG);
           }

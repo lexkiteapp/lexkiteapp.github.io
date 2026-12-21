@@ -42,7 +42,7 @@
         <div class="row between"><span class="chip lv">${TONE()[x.tone] || ''}</span><span class="chip">IELTS General · Task 1</span></div>
         <p style="font-weight:600;margin:.8rem 0 .4rem">${esc(x.situation)}</p>
         <p class="small" style="margin:.2rem 0">Write a letter to ${esc(x.to || 'the person')}. In your letter:</p>
-        <ul style="margin:.2rem 0 .6rem;padding-left:1.2rem">${x.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>
+        <ul style="margin:.2rem 0 .6rem;padding-inline-start:1.2rem">${x.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>
         <p class="small muted" style="margin:0">Write at least 150 words. You do NOT need to write any addresses. Begin your letter as follows: <b>${esc(x.open)}</b></p>
         <details style="margin-top:.6rem"><summary class="small"><b>💡 ${t('Giọng văn & lời chào – kết thư')}</b></summary><p class="small" style="margin:.4rem 0 0">${TONE_TIP()[x.tone] || ''}</p></details>
       </div>

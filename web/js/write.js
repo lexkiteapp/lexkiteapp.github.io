@@ -75,7 +75,7 @@
               <button class="btn sm" id="rndP" title="${t('Đề ngẫu nhiên')}">🎲</button></div></div>
             <p style="font-size:1.08rem;font-weight:600;margin:.8rem 0 0">${esc(p.text)}</p>
             <a class="btn sm ghost" href="#/ideas/${esc(p.topic)}" style="margin-top:.5rem">💡 ${t('Bí ý? Mở ngân hàng ý tưởng chủ đề này')}</a>
-            <details style="margin-top:.6rem"><summary class="small"><b>🧭 ${t('Dàn ý gợi ý cho dạng {type}', { type: esc(p.type) })}</b></summary><ol class="small" style="margin:.4rem 0 0;padding-left:1.2rem">${(OUTLINE[p.type] || []).map(x => `<li style="margin:.25rem 0">${esc(t(x))}</li>`).join('')}</ol></details>
+            <details style="margin-top:.6rem"><summary class="small"><b>🧭 ${t('Dàn ý gợi ý cho dạng {type}', { type: esc(p.type) })}</b></summary><ol class="small" style="margin:.4rem 0 0;padding-inline-start:1.2rem">${(OUTLINE[p.type] || []).map(x => `<li style="margin:.25rem 0">${esc(t(x))}</li>`).join('')}</ol></details>
             <div class="row between" style="margin-top:.5rem"><p class="tiny muted" style="margin:0">${t('Viết ít nhất 250 từ · thời gian gợi ý 40 phút')}</p>${(window.MODELS || []).some(m => m.id === 't2-' + p.id) ? `<a class="btn sm" href="#/model/t2-${p.id}">📄 ${t('Bài mẫu band 8 có chú thích')}</a>` : ''}</div>
           </div>
           <div class="card">
@@ -161,7 +161,7 @@
           <div class="card stat" style="padding:.8rem"><div><b>${a.link.size}</b><span class="tiny muted">${t('Loại từ nối')}</span></div></div>
           <div class="card stat" style="padding:.8rem"><div><b>${Math.round(a.diversity * 100)}%</b><span class="tiny muted">${t('Độ đa dạng từ')}</span></div></div>
         </div>
-        <div><h3>📌 ${t('Nhận xét')}</h3><ul style="margin:.3rem 0;padding-left:1.2rem">${tips.map(tip => `<li style="margin:.3rem 0">${tip}</li>`).join('')}</ul></div>
+        <div><h3>📌 ${t('Nhận xét')}</h3><ul style="margin:.3rem 0;padding-inline-start:1.2rem">${tips.map(tip => `<li style="margin:.3rem 0">${tip}</li>`).join('')}</ul></div>
         ${a.overused.length ? `<div><h3>🔁 ${t('Từ bị lặp & gợi ý thay thế')}</h3><div id="overused">${a.overused.map(([w, n]) => `<div class="row" style="padding:.3rem 0"><b>${esc(w)}</b><span class="chip">×${n}</span><span class="small muted" data-alt="${esc(w)}">${t('đang tìm từ thay thế…')}</span></div>`).join('')}</div></div>` : ''}
         <div><h3>🎓 ${t('Từ học thuật (AWL) đã dùng')}</h3>${list(a.awl, 'lv')}</div>
         <div><h3>🧷 ${t('Từ nối & cụm từ')}</h3>${list(a.link)} ${[...a.phrases.keys()].filter(k => !a.link.has(k)).map(k => `<span class="chip ok">${esc(k)}</span>`).join(' ')}</div>

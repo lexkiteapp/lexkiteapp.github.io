@@ -29,7 +29,7 @@
     const t0 = Date.now();
     const qs = shuffle(ITEMS).slice(0, N).map((it, k) => ({ it, listen: k >= 3, opts: shuffle([it].concat(shuffle(ITEMS.filter(x => x !== it)).slice(0, CHOICES - 1))) }));
     const end = (how) => { if (finished) return; finished = true; if (!o.repair) { ls('firstLessonDone', '1'); if (how === 'skip') ev('fl_skip'); } done(how); };
-    const head = () => `<style>${css}</style><div class="row between"><div class="fl-bar" style="flex:1;margin-right:.8rem" role="progressbar" aria-valuemin="0" aria-valuemax="${N}" aria-valuenow="${i}"><i style="width:${i / N * 100}%"></i></div><button type="button" class="btn ghost sm" id="flSkip">${T('Bỏ qua')}</button></div>`;
+    const head = () => `<style>${css}</style><div class="row between"><div class="fl-bar" style="flex:1;margin-inline-end:.8rem" role="progressbar" aria-valuemin="0" aria-valuemax="${N}" aria-valuenow="${i}"><i style="width:${i / N * 100}%"></i></div><button type="button" class="btn ghost sm" id="flSkip">${T('Bỏ qua')}</button></div>`;
     const say = w => { try { g.UI && g.UI.speak && g.UI.speak(w, 'en'); } catch (e) { /* bỏ qua */ } };
     const draw = () => {
       if (i >= N) return fin();

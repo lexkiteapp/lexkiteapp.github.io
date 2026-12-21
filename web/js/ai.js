@@ -255,7 +255,7 @@ Criteria to use: ${kind === 'task1' ? 'Task Achievement, Coherence and Cohesion,
   function keyDialog(onSaved) {
     modal(`<h2 style="margin-top:0">🔑 ${t('Khóa Gemini riêng (không bắt buộc)')}</h2>
       <p class="small" style="background:var(--primary-soft);padding:.5rem .7rem;border-radius:10px">${UI.icon('lightbulb')} ${t('Không bắt buộc – Lexkite đã có AI miễn phí, không cần khóa. Thêm khóa Gemini miễn phí của riêng bạn nếu muốn dùng nhiều lượt hơn mức miễn phí mỗi ngày.')}</p>
-      <ol class="small" style="padding-left:1.1rem;line-height:1.8"><li>${t('Mở {link} và đăng nhập Google.', { link: '<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>' })}</li><li>${t('Bấm <b>Create API key</b> → sao chép khóa (bắt đầu bằng “AIza…”).')}</li><li>${t('Dán vào ô dưới đây.')}</li></ol>
+      <ol class="small" style="padding-inline-start:1.1rem;line-height:1.8"><li>${t('Mở {link} và đăng nhập Google.', { link: '<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>' })}</li><li>${t('Bấm <b>Create API key</b> → sao chép khóa (bắt đầu bằng “AIza…”).')}</li><li>${t('Dán vào ô dưới đây.')}</li></ol>
       <input class="input" id="aiK" placeholder="AIza… / AQ.…" autocomplete="off" spellcheck="false">
       <p class="tiny muted">${UI.icon('lock')} ${t('Khóa chỉ lưu trên trình duyệt này, không đồng bộ lên tài khoản và chỉ gửi tới Google khi bạn bấm chấm bài. Bài làm của bạn được gửi tới Google Gemini để chấm.')}</p>
       <div class="row" style="margin-top:.6rem"><button class="btn primary" id="aiSave">${t('Lưu & kiểm tra')}</button><button class="btn ghost" data-close>${t('Để sau')}</button></div><div id="aiMsg" class="small" style="margin-top:.5rem"></div>`);
@@ -273,7 +273,7 @@ Criteria to use: ${kind === 'task1' ? 'Task Achievement, Coherence and Cohesion,
   // ---------- Hiển thị kết quả ----------
   function render(r, kind) {
     const crit = (r.criteria || []).map(c => `<div class="ai-crit"><div class="row between nowrap"><b class="small">${esc(c.name)}</b><span class="ai-band">${esc(c.band)}</span></div><div class="small muted">${esc(c.comment || '')}</div></div>`).join('');
-    const list = (title, a) => a && a.length ? `<div><b class="small">${title}</b><ul class="small" style="margin:.3rem 0;padding-left:1.1rem">${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
+    const list = (title, a) => a && a.length ? `<div><b class="small">${title}</b><ul class="small" style="margin:.3rem 0;padding-inline-start:1.1rem">${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
     return `<div class="ai-res">
       <div class="row nowrap" style="gap:1rem"><div class="ai-score">${esc(r.overall)}</div><div><b>${t('Band ước tính bởi AI')}</b><div class="small">${esc(r.summary || '')}</div></div></div>
       <div class="ai-grid">${crit}</div>
