@@ -197,7 +197,7 @@
 "Part 2 nên nói đủ 1,5–2 phút: kể theo trình tự, thêm chi tiết & cảm xúc.":"第二部分，讲完整的1.5-2分钟：按顺序讲，并添加细节和感受。",
 "Phát âm không chấm được tự động – nghe lại bản ghi để tự đánh giá.":"发音无法自动评分 - 请听录音自行评估。",
 "Phân bổ ~20 phút cho mỗi passage; passage 3 thường khó nhất.":"每篇文章花费约20分钟；第三段通常是最难的。",
-"Phím tắt: <kbd>Space</kbd>/<kbd>Tab</kbd> sang ô sau · <kbd>Enter</kbd> kiểm tra / câu tiếp · <kbd>\\</kbd> nghe lại · <kbd>Shift</kbd>+<kbd>←</kbd>/<kbd>→</kbd> đổi câu · <kbd>Backspace</kbd> ở ô trống để về ô trước":"快捷键：<kbd>空格</kbd>/<kbd>Tab</kbd>下一个空白·<kbd>输入</kbd>检查/下一个句子·<kbd>\\</kbd>重播·<kbd>Shift</kbd>+<kbd>←</kbd>/<kbd>→</kbd>更改句子·<kbd>退格</kbd>在空白处返回",
+"Phím tắt: <kbd>Space</kbd>/<kbd>Tab</kbd> sang ô sau · <kbd>Enter</kbd> kiểm tra / câu tiếp · <kbd>\\</kbd> nghe lại · <kbd>Shift</kbd>+<kbd>←</kbd>/<kbd>→</kbd> đổi câu · <kbd>Backspace</kbd> ở ô trống để về ô trước":"快捷键：<kbd>空格</kbd>/<kbd>Tab</kbd>下一个空白·<kbd>回车</kbd>检查/下一个句子·<kbd>\\</kbd>重播·<kbd>Shift</kbd>+<kbd>←</kbd>/<kbd>→</kbd>更改句子·<kbd>退格</kbd>在空白处返回",
 "Phần nghe chưa phát xong. Vẫn chuyển tiếp?":"录音还没播完。仍要继续吗？",
 "Phần tiếp":"下一部分",
 "Quy đổi theo thang điểm Listening phổ biến của IELTS – chỉ mang tính tham khảo.":"使用普遍发布的雅思听力等级表进行转换 - 仅作为估计值。",

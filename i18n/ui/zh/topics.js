@@ -9,7 +9,7 @@
 "Cohesive devices cho Writing Task 2: bổ sung, đối lập, nguyên nhân – kết quả, ví dụ, kết luận":"写作任务 2 的衔接手段：加法、对比、因果、例子、结论",
 "Collocation band 7+":"7分+搭配",
 "Culture & Arts – bảo tàng, nghệ thuật, truyền thống":"博物馆、艺术和传统",
-"Cách nêu ý kiến, rào đón (hedging) và phản biện trong Writing Task 2 & Speaking Part 3":"在写作任务 2 和口语第 3 部分中提出意见、对冲和反驳",
+"Cách nêu ý kiến, rào đón (hedging) và phản biện trong Writing Task 2 & Speaking Part 3":"在写作任务 2 和口语第 3 部分中表达观点、缓和语气和反驳",
 "Công nghệ thông tin":"信息技术",
 "Cơ khí, điện, xây dựng, vật liệu, dây chuyền sản xuất, chất lượng…":"机械、电气、建筑、材料、生产线、质量……",
 "Cụm giới từ, tính từ + giới từ, collocation công sở, cụm cố định trong email – thông báo – hợp đồng":"介词短语、形容词+介词、商务搭配、电子邮件、通知和合同中的固定短语",

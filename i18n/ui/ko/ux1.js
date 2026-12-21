@@ -55,7 +55,7 @@
 "Kiểm tra trình độ nhanh":"빠른 레벨 테스트",
 "Luyện":"연습",
 "Luyện gần nhất {n} ngày trước":"마지막 연습 {n}일 전",
-"Luyện một kỹ năng thi để qua mốc kiểm tra.":"시험 기술 하나를 연습해 이 체크포인트를 통과하세요.",
+"Luyện một kỹ năng thi để qua mốc kiểm tra.":"시험 영역 하나를 연습해 이 체크포인트를 통과하세요.",
 "Luyện thi":"시험 대비",
 "Luyện thêm để giữ nhịp":"리듬을 유지하도록 조금 더 연습해요",
 "Lộ trình học của bạn":"나의 학습 경로",

@@ -1,7 +1,7 @@
 /* UI zh – league (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["zh"] = Object.assign(D["zh"] || {}, {
 "2–20 ký tự":"2–20 个字符",
-"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"排名最后 5 名的学习者向下移动一层（适用于银盟，当团体足够大时向上移动）。",
+"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"排名最后 5 名的学习者降一级（白银联赛及以上，且小组人数足够时适用）。",
 "An toàn":"安全",
 "Biệt danh hiển thị trên bảng 30 người tuần này (2–20 ký tự).":"本周 30 人板上显示的昵称（2-20 个字符）。",
 "Biệt danh phải từ 2–20 ký tự, không chứa ký tự lạ hoặc liên kết web.":"昵称必须为 2-20 个字符，不得有奇怪的符号或网络链接。",
@@ -61,7 +61,7 @@
 "Top {n} giữ hạng":"前{n}名留在",
 "Top {n} lên":"前{n}名晋级",
 "Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và chuyển xuống {tier}. Tuần mới, khởi đầu mới – học đều mỗi ngày là đủ.":"上周您以 {xp} XP 排名 #{rank}/{of}，进入了 {tier}。新的一周，新的开始——每天学一点就足够了。",
-"Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và tiếp tục giữ vững {tier}.":"上周，您以 {xp} XP 完成了 #{rank}/{of}，并保持了 {tier} 中的位置。",
+"Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và tiếp tục giữ vững {tier}.":"上周你以 {xp} XP 排名 #{rank}/{of}，并保住了 {tier} 的位置。",
 "Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và đã thăng hạng lên {tier}!":"上周您以 {xp} XP 完成了#{rank}/{of}，并晋升为 {tier}！",
 "Tích lũy XP":"赚取经验值",
 "Tích lũy XP qua mọi hoạt động: ôn thẻ từ vựng FSRS (+10–15 XP), đọc bài (+10–20 XP), làm trắc nghiệm, luyện thi.":"通过所有活动赚取 XP：复习 FSRS 词汇卡 (+10–15 XP)、阅读文章 (+10–20 XP)、做测验和参加模拟测试。",
