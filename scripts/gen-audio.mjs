@@ -3,7 +3,7 @@
 //   --shard i/N: chỉ câu thứ i, i+N… (khóa sắp xếp cố định) – audio.yml chạy ma trận song song · --index-only: chỉ gộp mp3 đã có trong AUDIO_OUT vào chỉ mục
 // Kết quả: .media-out/audio/l/<khóa>.mp3 (mono 64 kbps từ 31/10 – câu cũ 40 kbps; câu mới qua cổng ASR sentence-audio-asr.yml, AUDIO_OUT đổi được) → scripts/media/push.mjs đẩy lên kho media (infra/media-repos.json, KHÔNG vào repo chính)
 //   + web/cpack/audio/audio-index.js (khóa đã có = chỉ mục cũ ∪ file mới). Bỏ qua khóa đã có trong chỉ mục → chạy lại an toàn.
-import fs from 'node:fs'; import { spoken, squeeze } from './sentence-audio/speech.mjs'; import { collect } from './sentence-audio/corpus.mjs'; import { collectTl, TL_AUDIO } from './sentence-audio/corpus-tl.mjs'; import { renderTl } from './sentence-audio/render-tl.mjs'; import { sortedJobs, partitionJobs } from './sentence-audio/partition.mjs'; import { readIndex, writeIndex as writeIndex2 } from './sentence-audio/lib.mjs'; import { execFileSync } from 'node:child_process'; import { createRequire } from 'node:module';
+import fs from 'node:fs'; import { spoken, squeeze, generateLong } from './sentence-audio/speech.mjs'; import { collect } from './sentence-audio/corpus.mjs'; import { collectTl, TL_AUDIO } from './sentence-audio/corpus-tl.mjs'; import { renderTl } from './sentence-audio/render-tl.mjs'; import { sortedJobs, partitionJobs } from './sentence-audio/partition.mjs'; import { readIndex, writeIndex as writeIndex2 } from './sentence-audio/lib.mjs'; import { execFileSync } from 'node:child_process'; import { createRequire } from 'node:module';
 const require = createRequire(process.env.NODE_PATH ? process.env.NODE_PATH.split(':')[0] + '/' : import.meta.url);
 const OUT = process.env.AUDIO_OUT || '.media-out/audio/l', TMP = (process.env.TMPDIR || '/tmp') + '/vb-tts.wav';
 const A = process.argv, opt = (k, d) => { const i = A.indexOf('--' + k); return i > 0 ? A[i + 1] : d; };
@@ -29,7 +29,7 @@ else if (jobs.size && limit > 0) {
   for (const [key, { voice, text }] of jobs) {
     if (n >= limit || Date.now() > DEADLINE) break; // AUDIO_MIN: dừng đúng hạn để CI kịp lưu (quá giờ job bị hủy → mất hết)
     // Một câu hỏng KHÔNG được giết cả shard (12/12: câu 508 ký tự → ffmpeg ENOMEM ×2 → cả shard đỏ, cổng độ phủ đỏ): thử lại theo từng cụm câu rồi ghép; vẫn hỏng → bỏ qua câu đó (thiếu ≤ GRACE của cổng độ phủ)
-    const one = async (t, f) => { const a = await tts.generate(spoken(t), { voice, speed: 1 }); a.audio = squeeze(a.audio, a.sampling_rate); await a.save(f); };
+    const one = async (t, f) => { const a = await generateLong(tts, spoken(t), { voice, speed: 1 }); a.audio = squeeze(a.audio, a.sampling_rate); await a.save(f); };
     const enc = (f, o) => execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', f, '-ac', '1', '-ar', '24000', '-b:a', '64k', o]);
     try { await one(text, TMP); enc(TMP, `${OUT}/${key}.mp3`); } catch (e) {
       try {
