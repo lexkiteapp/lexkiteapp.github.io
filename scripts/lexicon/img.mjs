@@ -1,7 +1,8 @@
 // Kiểm content/lexicon/img.json (ảnh minh họa theo nghĩa; mục {h, url (= base+h+.webp, giữ tương thích), alt, sv, q, ph, at, fmt:[avif,webp], x2?, src?, photo?})
 // src = {tier: icon|photo|ai, lic: Apache-2.0|Pixabay|Pexels|own, by?, ref?}; h KHÔNG BAO GIỜ là ảnh chụp. photo = {h, fmt, src} riêng (chỉ trang tĩnh /words/ dùng). – dùng bởi build-lexicon (dict-consistency) và scripts/test/vocab-img.mjs.
+const CONF_MIN = 40, KINDS = ['scene', 'icon', 'photo', 'concept']; // conf: thấp nhất đang có trong kho là 40 (sàn chỉ tăng)
 export function checkImg(img, senses) {
-  const bad = [];
+  const bad = [], byH = new Map(), byPh = new Map(), today = new Date(Date.now() + 864e5).toISOString().slice(0, 10); // +1 ngày: lệch múi giờ CI
   if (!img.style || !/^s\d+$/.test(img.style.v || '')) bad.push('img.json: style.v thiếu/sai');
   if (!/^https:\/\/media\.lexkite\.com\/vimg\/$/.test(img.base || '')) bad.push('img.json: base phải là https://media.lexkite.com/vimg/ (không thêm file vào Pages)');
   for (const [k, e] of Object.entries(img.items || {})) {
@@ -25,6 +26,19 @@ export function checkImg(img, senses) {
       if (!p.src) bad.push(`img.json ${k}: photo thiếu src (nguồn + giấy phép)`); else bad.push(...checkSrc(p.src, `img.json ${k}: photo.src`, true));
     }
     if ((img.rejected || {})[k]) bad.push(`img.json ${k}: vừa có ảnh vừa bị gỡ (rejected)`);
+    // Kiểm đột biến 21/12 (các kiểu dưới từng lọt): một ảnh gắn cho hai nghĩa, ảnh chưa ai chấm, ảnh máy sinh tự nhận "chủ duyệt", số QC/ngày vô lý
+    if (e.h) { if (byH.has(e.h)) bad.push(`img.json ${k}: trùng ảnh (h) với ${byH.get(e.h)} – mỗi nghĩa một ảnh riêng`); else byH.set(e.h, k); }
+    if (e.ph) { const o = byPh.get(e.ph); if (o && o.split('#')[0] !== k.split('#')[0]) bad.push(`img.json ${k}: trùng dấu vân ảnh (ph) với ${o} – cùng một hình cho hai từ`); else if (!o) byPh.set(e.ph, k); }
+    if (!onlyPhoto && e.q) {
+      const owner = e.q.by === 'owner', auto = /^lexkite/i.test(String(e.src?.by || ''));
+      if (!(typeof e.q.vision === 'string' && e.q.vision) && !owner) bad.push(`img.json ${k}: ảnh chưa ai chấm (q cần vision = giám khảo, hoặc by = owner)`);
+      if (owner && auto) bad.push(`img.json ${k}: ảnh máy tự sinh (src.by ${e.src.by}) không được ghi q.by = owner – phải qua giám khảo`);
+      if (!(e.q.score >= 0 && e.q.score <= 1)) bad.push(`img.json ${k}: q.score ngoài 0…1`);
+      if ('conf' in e.q && !(typeof e.q.conf === 'number' && e.q.conf >= CONF_MIN && e.q.conf <= 100)) bad.push(`img.json ${k}: q.conf phải là số ${CONF_MIN}…100`);
+    }
+    if ('at' in e && (!/^\d{4}-\d\d-\d\d$/.test(e.at) || e.at > today)) bad.push(`img.json ${k}: at phải là ngày YYYY-MM-DD không ở tương lai`);
+    if ('kind' in e && !KINDS.includes(e.kind)) bad.push(`img.json ${k}: kind lạ "${e.kind}"`);
+    if (e.alt && !String(k).startsWith(e.alt + '#') && e.alt.toLowerCase() === k.split('#')[0].toLowerCase() && e.alt !== k.split('#')[0]) bad.push(`img.json ${k}: alt khác hoa-thường với từ`);
   }
   return bad;
 }
