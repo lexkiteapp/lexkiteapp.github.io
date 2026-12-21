@@ -1,6 +1,6 @@
 # Kiểm chứng sự thật & độ đúng nội dung – 21/12/2026
 
-> TL;DR: Soát ≈3.800 câu hỏi, ≈1.000 khối giải thích ngữ pháp và 166 bài đọc/passage: 24 lỗi chắc chắn đã sửa (1 khoá sai, 5 câu "Phần nào sai?" lệch phương án, 7 câu 2 đáp án đúng…), 39 mục cần kiểm ở §4; không có sai sự kiện hay nội dung nhạy cảm trong bài đọc. Vòng 2 (§7): 32/39 mục cần kiểm đã sửa; soát thêm ≈4.050 mục (vocab, nghe, Cambridge B1/B2, TOEFL) → 33 chỗ sửa ở 3 PR, vocab chỉ ghi nhận. Vòng 3 (§8): TOEIC 20 đề + Cambridge A2/B1 – 2.635 câu, 192 chỗ sửa ở 3 PR (1 khoá sai, 1 câu không có đáp án đúng). Vòng 4 (§9): IELTS Reading rt11–20 + GT, Cambridge B2/C1, TOEFL data8–11 – 2.644 câu, 200 chỗ sửa ở 3 PR.
+> TL;DR: Soát ≈3.800 câu hỏi, ≈1.000 khối giải thích ngữ pháp và 166 bài đọc/passage: 24 lỗi chắc chắn đã sửa (1 khoá sai, 5 câu "Phần nào sai?" lệch phương án, 7 câu 2 đáp án đúng…), 39 mục cần kiểm ở §4; không có sai sự kiện hay nội dung nhạy cảm trong bài đọc. Vòng 2 (§7): 32/39 mục cần kiểm đã sửa; soát thêm ≈4.050 mục (vocab, nghe, Cambridge B1/B2, TOEFL) → 33 chỗ sửa ở 3 PR, vocab chỉ ghi nhận. Vòng 3 (§8): TOEIC 20 đề + Cambridge A2/B1 – 2.635 câu, 192 chỗ sửa ở 3 PR (1 khoá sai, 1 câu không có đáp án đúng). Vòng 4 (§9): IELTS Reading rt11–20 + GT, Cambridge B2/C1, TOEFL data8–11 – 2.644 câu, 200 chỗ sửa ở 3 PR. Vòng 5 (§10): nghe IELTS 11–20, Cambridge C2, TOEFL data4–6, TOEIC S&W, hội thoại – ≈3.600 mục, 72 chỗ sửa ở 5 PR.
 
 Gốc soát: `main` @ 551f799279. Nhật ký trước: `docs/audits/grammar-2026-10.md`, `docs/audits/exams-2026-11.md`.
 
@@ -243,3 +243,38 @@ Mẫu: **2.644 câu hỏi + ≈1.900 đoạn văn/lời giải/transcript**; 67 
 | B2 `t6.js` bài mẫu Review | Tựa sách hư cấu "The Boy Who Built a Windmill" rất giống sách thật của W. Kamkwamba |
 
 **Lưu ý vận hành:** vòng 4 viết lại ≈110 lời giải nữa (52 chỗ chỉ sửa dấu thanh ở rt11 cũng làm đổi băm lời giải) → cần bot dịch đêm bù trước khi `explain-check` chạm ngưỡng 90%.
+
+## 10. Vòng 5 (22/12) – nghe IELTS 11–20, Cambridge C2, TOEFL data4–6, TOEIC S&W, hội thoại
+
+| Cụm | File | Đã soát | Sửa | Cần kiểm | PR |
+|---|---|---|---|---|---|
+| IELTS Listening 11–20 | `web/cpack/listen/test11.js` | 40 phần · 400 câu · ≈1.150 lượt thoại | 11 | 9 | #5010 |
+| Cambridge C2 | `cambridge/c2/t1…t6.js` | 6 đề · ≈608 câu | 31 | 10 | #5014 |
+| TOEFL | `toefl/data4.js`, `data5.js`, `data6.js` | 103 bài · 408 câu | 16 | 4 | #5011 |
+| TOEIC S&W + howto | `toeic/sw1…sw6.js`, `practice.js`, `howto*.js` | 190 đề · 531 câu/nhiệm vụ | 6 | 8 | #5017 |
+| Hội thoại | `web/js/call/calls*.js`, `web/js/roleplay/data-*.js`, `phrases.js` | 45 kịch bản · ≈300 lượt · 606 câu mẫu | 8 | 10 | #5007 |
+| Bài đọc + Speaking | `web/js/readings.js`, `web/js/speak/*.js` | 10 bài · 50 câu · 144 đề nói | 0 | 1 | – |
+
+Tổng ≈2.140 câu hỏi + ≈1.450 lượt thoại; 72 chỗ sửa, 42 mục cần kiểm. Không có sai sự kiện chắc chắn hay nội dung nhạy cảm.
+
+### 10.1 Loại lỗi đã sửa
+
+- **Đáp án điền từ / open cloze thiếu hoặc thừa** (14): C2 t5 q14 chỉ nhận "therefore…" trong khi văn cảnh cần "however"; t2 q9 thiếu nhóm chỉ lý do; nghe t20p4 q37 thiếu "ignorant"; t15p1 q6 có biến thể vượt giới hạn 2 từ; 5 đáp án C2 được chấp nhận nhưng sai ngữ pháp.
+- **Lời giải sai giới tính người nói** (8) ở C2 Listening Part 4.
+- **Lời giải bác bỏ phương án không có trong đề / lệch transcript** (12): nghe t11–t14, C2 t1, TOEFL tf6-lt2.
+- **Phương án nhiễu hỏng** (12, TOEFL data4/5): dính lời bình người soạn ("…, the passage does not state."), câu vô nghĩa, chép nhầm từ bài khác.
+- **Đề sai**: C2 t6 Part 1 "no two performances differed" (nghĩa ngược); t4 q35 trỏ sai đoạn.
+- **Tiếng Anh sai trong hội thoại TTS** (8): "Any plan", "any worry", "The money will return", "one whole bread"…
+- **Mẹo sai** (6, TOEIC S&W): trọng âm "orientation", gọi nhầm thì, đếm sai số mục.
+
+### 10.2 Cần kiểm (chưa sửa)
+
+- **Transcript có audio – cần thu lại nếu sửa**: nghe t16p2 (mốc "last year"/"two years ago" mâu thuẫn), t17p1 ("we take a discount"), t17p4 (đi về trong "a single season" trái với hai mùa gió; "đường biển ≈20% chi phí đường bộ" cao hơn ước tính phổ biến), t11–t13 vài lượt lệch mạch; C2 t6 Nghe P4 (ca đêm nhưng "trước bình minh/sau hoàng hôn"; "a father" giọng nữ), t6 Nghe P2 ("bluestem" là cỏ), t2 Nghe P2 (chì "extraordinarily expensive" ở Britain La Mã – đáng ngờ); TOEFL tf1-lc3; TOEIC tsw-in5 ("Yes, there is." cho câu hỏi số nhiều).
+- **Regex nhánh hội thoại** (lỗi code, không phải nội dung): `roleplay/data-a.js:148` viết `\d` trong chuỗi nháy đơn → khớp mọi câu có chữ "d"; `data-everyday.js:74` nhánh `s|m|l` khớp gần hết, nhánh "not sure" không bao giờ tới.
+- **Có thể 2 đáp án**: C2 t5 P7 q47 (Ingrid cũng hợp), t1 P1 q5 ("lapsed into disrepair" cũng dùng được); TOEIC `practice.js` 3 câu (lùi thì trong tường thuật; "rose" với "over the past decade").
+- **Dịch VI lệch nhẹ**: "first floor" = "tầng 1", "neighbourhood watch", "sonar", "media literacy", "Lúa mì và gạo".
+- **Khác**: TOEFL data4 nhiều phương án nhiễu bị độn chữ làm lộ đáp án (nên viết lại hàng loạt); tiêu đề lệch đề ở tsw-op14, tsw-rq23; số từ trong midNote sw6/sw1 lệch 10–20 từ; `phrases.js` "bear bore born" (phân từ chuẩn "borne"); C2 t6 P1 q8 lời giải nói "counter" không đi với "to".
+
+### 10.3 Cổng vòng 5
+
+Cục bộ trên từng nhánh: syntax-check, vi-lint, content-check xanh; cambridge xanh (#5014); explain-check ≥93% (≈19 lời giải đổi chữ, đều ngắn). content-score/level-fit chạy trên CI.
