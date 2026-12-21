@@ -1,0 +1,979 @@
+{
+ "items": [
+  {
+   "k": "tickle#v",
+   "level": "B1",
+   "vi": "cù lét, làm nhột",
+   "def": "to touch someone lightly in a way that makes them laugh",
+   "ex": [
+    "Please do not tickle the baby while she is sleeping.",
+    "His jokes tickle everyone at the office lunch table."
+   ],
+   "col": [
+    "tickle the baby",
+    "tickle your feet",
+    "tickle someone gently"
+   ],
+   "syn": [
+    "amuse",
+    "tease"
+   ]
+  },
+  {
+   "k": "timid#adj",
+   "level": "B1",
+   "vi": "rụt rè, nhút nhát",
+   "def": "shy and nervous about speaking or acting",
+   "ex": [
+    "The timid child hid behind his mother at the party.",
+    "She gave a timid smile when the teacher called her."
+   ],
+   "col": [
+    "a timid child",
+    "a timid smile",
+    "feel timid"
+   ],
+   "syn": [
+    "shy",
+    "nervous",
+    "fearful"
+   ]
+  },
+  {
+   "k": "timidly#adv",
+   "level": "B2",
+   "vi": "một cách rụt rè",
+   "def": "in a shy and nervous way",
+   "ex": [
+    "The child timidly asked the teacher for another pencil.",
+    "She timidly raised her hand during the large meeting."
+   ],
+   "col": [
+    "timidly asked",
+    "timidly raised",
+    "speak timidly"
+   ],
+   "syn": [
+    "shyly",
+    "nervously",
+    "hesitantly"
+   ]
+  },
+  {
+   "k": "tin#n",
+   "level": "A2",
+   "vi": "thiếc; hộp thiếc",
+   "def": "a soft metal, or a metal container for food",
+   "ex": [
+    "Open a tin of tomatoes for the pasta sauce.",
+    "This old tin contains buttons, needles, and colourful thread."
+   ],
+   "col": [
+    "a tin of tomatoes",
+    "a biscuit tin",
+    "made of tin"
+   ],
+   "syn": [
+    "can",
+    "container"
+   ]
+  },
+  {
+   "k": "tinker#v",
+   "level": "B2",
+   "vi": "mày mò sửa chữa",
+   "def": "to make small changes while trying to repair something",
+   "ex": [
+    "He likes to tinker with old radios in his garage.",
+    "Please do not tinker with the settings without asking first."
+   ],
+   "col": [
+    "tinker with radios",
+    "tinker with settings",
+    "tinker in the garage"
+   ],
+   "syn": [
+    "fiddle",
+    "adjust",
+    "repair"
+   ]
+  },
+  {
+   "k": "tinkle#v",
+   "level": "B2",
+   "vi": "kêu leng keng",
+   "def": "to make a light ringing sound like small bells",
+   "ex": [
+    "Small bells tinkle softly whenever the shop door opens.",
+    "Ice cubes tinkle in her glass of lemonade outside."
+   ],
+   "col": [
+    "bells tinkle",
+    "tinkle softly",
+    "tinkle in the glass"
+   ],
+   "syn": [
+    "ring",
+    "jingle",
+    "chime"
+   ]
+  },
+  {
+   "k": "tint#v",
+   "level": "B2",
+   "vi": "nhuộm màu nhẹ",
+   "def": "to give something a slight colour",
+   "ex": [
+    "Artists tint the sky pink in this peaceful painting.",
+    "You can tint the windows to reduce bright sunlight inside."
+   ],
+   "col": [
+    "tint the windows",
+    "tint the sky",
+    "tint your hair"
+   ],
+   "syn": [
+    "colour",
+    "dye",
+    "shade"
+   ]
+  },
+  {
+   "k": "tireless#adj",
+   "level": "B2",
+   "vi": "không mệt mỏi, bền bỉ",
+   "def": "working hard without becoming tired or giving up",
+   "ex": [
+    "Her tireless work helped the charity reach many families.",
+    "The tireless volunteers cleaned the beach throughout the hot morning."
+   ],
+   "col": [
+    "tireless work",
+    "tireless volunteers",
+    "tireless efforts"
+   ],
+   "syn": [
+    "untiring",
+    "persistent",
+    "energetic"
+   ]
+  },
+  {
+   "k": "tirelessly#adv",
+   "level": "C1",
+   "vi": "không mệt mỏi, bền bỉ",
+   "def": "with great effort and without giving up",
+   "ex": [
+    "Volunteers worked tirelessly to rebuild homes after the flood.",
+    "She campaigned tirelessly for better libraries in rural towns."
+   ],
+   "col": [
+    "worked tirelessly",
+    "campaigned tirelessly",
+    "tirelessly helped"
+   ],
+   "syn": [
+    "relentlessly",
+    "persistently",
+    "diligently"
+   ]
+  },
+  {
+   "k": "tiresome#adj",
+   "level": "B1",
+   "vi": "mệt mỏi, nhàm chán",
+   "def": "making you feel bored or annoyed because it continues too long",
+   "ex": [
+    "The long tiresome journey made everyone want to sleep.",
+    "He told the same tiresome story at every family dinner."
+   ],
+   "col": [
+    "a tiresome journey",
+    "a tiresome story",
+    "tiresome work"
+   ],
+   "syn": [
+    "boring",
+    "tedious",
+    "annoying"
+   ]
+  },
+  {
+   "k": "toddler#n",
+   "level": "B1",
+   "vi": "trẻ mới biết đi",
+   "def": "a young child who is learning to walk",
+   "ex": [
+    "The toddler held her mother's hand while crossing the quiet street.",
+    "Our toddler loves stacking wooden blocks on the living room floor."
+   ],
+   "col": [
+    "a happy toddler",
+    "toddler shoes",
+    "a toddler group"
+   ],
+   "syn": [
+    "young child",
+    "little child"
+   ]
+  },
+  {
+   "k": "toil#v",
+   "level": "C1",
+   "vi": "lao động vất vả",
+   "def": "to work very hard for a long time",
+   "ex": [
+    "Farmers toil in the fields from dawn until dusk.",
+    "They toil daily to provide food for their families."
+   ],
+   "col": [
+    "toil in the fields",
+    "toil all day",
+    "toil for years"
+   ],
+   "syn": [
+    "labour",
+    "work hard",
+    "strive"
+   ]
+  },
+  {
+   "k": "token#n",
+   "level": "B1",
+   "vi": "thẻ xu; dấu hiệu",
+   "def": "a small object or sign that represents something else",
+   "ex": [
+    "Please insert a token before you pass through the gate.",
+    "She gave him a small gift as a token of thanks."
+   ],
+   "col": [
+    "a token of thanks",
+    "insert a token",
+    "a game token"
+   ],
+   "syn": [
+    "symbol",
+    "sign",
+    "coin"
+   ]
+  },
+  {
+   "k": "tolerable#adj",
+   "level": "B1",
+   "vi": "chịu đựng được, tạm được",
+   "def": "acceptable enough to bear without great discomfort",
+   "ex": [
+    "The pain was tolerable after she took some rest.",
+    "Summer heat is tolerable near the sea with a breeze."
+   ],
+   "col": [
+    "tolerable pain",
+    "tolerable heat",
+    "a tolerable level"
+   ],
+   "syn": [
+    "bearable",
+    "acceptable",
+    "endurable"
+   ]
+  },
+  {
+   "k": "tombstone#n",
+   "level": "B2",
+   "vi": "bia mộ",
+   "def": "a stone placed over a grave with a name on it",
+   "ex": [
+    "The old tombstone was covered with moss and fallen leaves.",
+    "They placed fresh flowers beside the grey tombstone yesterday."
+   ],
+   "col": [
+    "an old tombstone",
+    "a marble tombstone",
+    "read the tombstone"
+   ],
+   "syn": [
+    "gravestone",
+    "headstone"
+   ]
+  },
+  {
+   "k": "tonal#adj",
+   "level": "C1",
+   "vi": "thuộc về âm sắc",
+   "def": "relating to the quality or pitch of musical sounds",
+   "ex": [
+    "The singer has a warm tonal quality in her voice.",
+    "Composers explore tonal contrasts in this modern piano piece."
+   ],
+   "col": [
+    "tonal quality",
+    "tonal contrast",
+    "tonal music"
+   ],
+   "syn": [
+    "melodic",
+    "harmonic"
+   ]
+  },
+  {
+   "k": "toolbox#n",
+   "level": "A2",
+   "vi": "hộp đựng dụng cụ",
+   "def": "a box used for carrying and storing tools",
+   "ex": [
+    "Dad keeps his hammer and nails in a red toolbox.",
+    "Please bring the toolbox from the garage before lunch."
+   ],
+   "col": [
+    "a red toolbox",
+    "open the toolbox",
+    "a metal toolbox"
+   ],
+   "syn": [
+    "tool kit",
+    "tool chest"
+   ]
+  },
+  {
+   "k": "tooltip#n",
+   "level": "B2",
+   "vi": "chú thích gợi ý",
+   "def": "a short message that appears when you point at something",
+   "ex": [
+    "Move your mouse over the icon to see the tooltip.",
+    "The tooltip explains what this button does in simple words."
+   ],
+   "col": [
+    "show a tooltip",
+    "a helpful tooltip",
+    "read the tooltip"
+   ],
+   "syn": [
+    "hint",
+    "tip",
+    "label"
+   ]
+  },
+  {
+   "k": "toothpick#n",
+   "level": "A2",
+   "vi": "tăm xỉa răng",
+   "def": "a small thin stick used for cleaning between teeth",
+   "ex": [
+    "He used a toothpick after eating corn at dinner.",
+    "Please put a clean toothpick beside each plate tonight."
+   ],
+   "col": [
+    "a wooden toothpick",
+    "use a toothpick",
+    "a box of toothpicks"
+   ],
+   "syn": [
+    "cocktail stick"
+   ]
+  },
+  {
+   "k": "topple#v",
+   "level": "B2",
+   "vi": "làm đổ, đổ nhào",
+   "def": "to fall down or make something fall down",
+   "ex": [
+    "Strong winds may topple weak trees during the storm tonight.",
+    "Be careful not to topple the tall stack of books."
+   ],
+   "col": [
+    "topple the tower",
+    "topple over",
+    "topple a statue"
+   ],
+   "syn": [
+    "fall",
+    "overturn",
+    "collapse"
+   ]
+  },
+  {
+   "k": "torment#v",
+   "level": "C1",
+   "vi": "hành hạ, làm khổ",
+   "def": "to cause someone great suffering or worry",
+   "ex": [
+    "Loud noises torment the elderly man living next door.",
+    "Do not torment your brother with endless silly questions."
+   ],
+   "col": [
+    "torment someone",
+    "torment your brother",
+    "torment the mind"
+   ],
+   "syn": [
+    "torture",
+    "plague",
+    "tease"
+   ]
+  },
+  {
+   "k": "tortoise#n",
+   "level": "B1",
+   "vi": "rùa cạn",
+   "def": "a slow animal with a hard shell that lives on land",
+   "ex": [
+    "The tortoise moved slowly across the warm garden path.",
+    "Children watched the tortoise eat lettuce leaves near the fence."
+   ],
+   "col": [
+    "a slow tortoise",
+    "a pet tortoise",
+    "the tortoise shell"
+   ],
+   "syn": [
+    "turtle"
+   ]
+  },
+  {
+   "k": "touchdown#n",
+   "level": "B2",
+   "vi": "bàn thắng chạm bóng; hạ cánh",
+   "def": "a score in American football or an aircraft landing",
+   "ex": [
+    "The crowd cheered loudly after the final touchdown last night.",
+    "The pilot announced a smooth touchdown at the airport."
+   ],
+   "col": [
+    "score a touchdown",
+    "a smooth touchdown",
+    "the winning touchdown"
+   ],
+   "syn": [
+    "landing",
+    "score"
+   ]
+  },
+  {
+   "k": "touchy#adj",
+   "level": "B1",
+   "vi": "dễ tự ái, nhạy cảm",
+   "def": "easily upset or offended by small remarks",
+   "ex": [
+    "He is touchy about comments on his cooking skills.",
+    "Please avoid that touchy subject during the family meeting tonight."
+   ],
+   "col": [
+    "a touchy subject",
+    "feel touchy",
+    "touchy about criticism"
+   ],
+   "syn": [
+    "sensitive",
+    "irritable",
+    "easily offended"
+   ]
+  },
+  {
+   "k": "toughen#v",
+   "level": "B2",
+   "vi": "làm cứng cáp hơn",
+   "def": "to make something stronger and less likely to break",
+   "ex": [
+    "Regular training will toughen your muscles over several months.",
+    "New laws toughen penalties for dangerous driving on highways."
+   ],
+   "col": [
+    "toughen your muscles",
+    "toughen the rules",
+    "toughen up"
+   ],
+   "syn": [
+    "strengthen",
+    "harden",
+    "fortify"
+   ]
+  },
+  {
+   "k": "tracksuit#n",
+   "level": "A2",
+   "vi": "bộ đồ thể thao",
+   "def": "a loose jacket and trousers worn for exercise",
+   "ex": [
+    "She wore a blue tracksuit for her morning run today.",
+    "His tracksuit was still wet after training in the rain."
+   ],
+   "col": [
+    "a blue tracksuit",
+    "wear a tracksuit",
+    "a tracksuit top"
+   ],
+   "syn": [
+    "sweatsuit",
+    "jogging suit"
+   ]
+  },
+  {
+   "k": "tractor#n",
+   "level": "B1",
+   "vi": "máy kéo nông nghiệp",
+   "def": "a powerful vehicle used for pulling farm equipment",
+   "ex": [
+    "The farmer drove his tractor across the wide green field.",
+    "A red tractor was parked beside the old barn."
+   ],
+   "col": [
+    "drive a tractor",
+    "a farm tractor",
+    "a tractor driver"
+   ],
+   "syn": [
+    "farm vehicle"
+   ]
+  },
+  {
+   "k": "tradeoff#n",
+   "level": "C1",
+   "vi": "sự đánh đổi",
+   "def": "a balance between two things that cannot both be perfect",
+   "ex": [
+    "Choosing speed involves a tradeoff with accuracy in this process.",
+    "Every design decision requires a careful tradeoff between cost and quality."
+   ],
+   "col": [
+    "a difficult tradeoff",
+    "a tradeoff between",
+    "make a tradeoff"
+   ],
+   "syn": [
+    "compromise",
+    "balance",
+    "exchange"
+   ]
+  },
+  {
+   "k": "tram#n",
+   "level": "A2",
+   "vi": "xe điện đường ray",
+   "def": "an electric vehicle that travels on rails in a city",
+   "ex": [
+    "We took a tram to the museum this morning.",
+    "The tram stopped near the market for new passengers."
+   ],
+   "col": [
+    "take a tram",
+    "a city tram",
+    "a tram stop"
+   ],
+   "syn": [
+    "streetcar",
+    "trolley car"
+   ]
+  },
+  {
+   "k": "trampoline#n",
+   "level": "B1",
+   "vi": "tấm bạt nhún",
+   "def": "a strong sheet stretched on a frame for jumping on",
+   "ex": [
+    "The children bounced happily on the trampoline all afternoon.",
+    "Please check the trampoline net before the children start jumping."
+   ],
+   "col": [
+    "jump on a trampoline",
+    "a garden trampoline",
+    "a trampoline park"
+   ],
+   "syn": [
+    "bouncer"
+   ]
+  },
+  {
+   "k": "tremor#n",
+   "level": "C1",
+   "vi": "cơn rung nhẹ",
+   "def": "a slight shaking movement in the ground or body",
+   "ex": [
+    "A small tremor shook the windows during the quiet night.",
+    "His hands showed a slight tremor after the long climb."
+   ],
+   "col": [
+    "a slight tremor",
+    "an earth tremor",
+    "feel a tremor"
+   ],
+   "syn": [
+    "shake",
+    "vibration",
+    "quiver"
+   ]
+  },
+  {
+   "k": "trench#n",
+   "level": "B1",
+   "vi": "rãnh, hào",
+   "def": "a long narrow hole dug in the ground",
+   "ex": [
+    "Workers dug a trench beside the road for new pipes.",
+    "Rainwater filled the deep trench behind the farm building."
+   ],
+   "col": [
+    "dig a trench",
+    "a deep trench",
+    "a trench coat"
+   ],
+   "syn": [
+    "ditch",
+    "channel",
+    "furrow"
+   ]
+  },
+  {
+   "k": "triangular#adj",
+   "level": "B1",
+   "vi": "có hình tam giác",
+   "def": "having three sides and three corners",
+   "ex": [
+    "The triangular sign warned drivers about the sharp bend.",
+    "She folded the napkin into a triangular shape for dinner."
+   ],
+   "col": [
+    "a triangular sign",
+    "a triangular shape",
+    "a triangular roof"
+   ],
+   "syn": [
+    "three-sided",
+    "three-cornered"
+   ]
+  },
+  {
+   "k": "tribute#n",
+   "level": "C1",
+   "vi": "lời tri ân, sự tôn vinh",
+   "def": "something said or done to show respect or admiration",
+   "ex": [
+    "The concert was a tribute to the beloved local teacher.",
+    "She paid tribute to her parents in her graduation speech."
+   ],
+   "col": [
+    "pay tribute to",
+    "a moving tribute",
+    "a tribute concert"
+   ],
+   "syn": [
+    "homage",
+    "honour",
+    "praise"
+   ]
+  },
+  {
+   "k": "trickle#v",
+   "level": "B2",
+   "vi": "chảy nhỏ giọt, rỉ ra",
+   "def": "to flow slowly in a thin stream",
+   "ex": [
+    "Water will trickle through the cracks after heavy rain.",
+    "Visitors trickle into the museum throughout the quiet morning."
+   ],
+   "col": [
+    "trickle through cracks",
+    "trickle down",
+    "trickle into"
+   ],
+   "syn": [
+    "drip",
+    "seep",
+    "flow slowly"
+   ]
+  },
+  {
+   "k": "trilogy#n",
+   "level": "B2",
+   "vi": "bộ ba tác phẩm",
+   "def": "a set of three related books, films, or plays",
+   "ex": [
+    "The final novel completes the popular trilogy about the island.",
+    "We watched the whole trilogy during the long winter weekend."
+   ],
+   "col": [
+    "a film trilogy",
+    "the final trilogy",
+    "read a trilogy"
+   ],
+   "syn": [
+    "series of three",
+    "triple series"
+   ]
+  },
+  {
+   "k": "trio#n",
+   "level": "B1",
+   "vi": "bộ ba, nhóm ba người",
+   "def": "a group of three people or things",
+   "ex": [
+    "The musical trio performed folk songs at the village fair.",
+    "A trio of friends shared a taxi to the station."
+   ],
+   "col": [
+    "a musical trio",
+    "a trio of friends",
+    "a jazz trio"
+   ],
+   "syn": [
+    "threesome",
+    "group of three"
+   ]
+  },
+  {
+   "k": "tripod#n",
+   "level": "B1",
+   "vi": "chân máy ba chân",
+   "def": "a three-legged stand used for holding a camera",
+   "ex": [
+    "She placed her camera on a tripod beside the lake.",
+    "A sturdy tripod helps keep night photos clear and sharp."
+   ],
+   "col": [
+    "a camera tripod",
+    "use a tripod",
+    "a sturdy tripod"
+   ],
+   "syn": [
+    "stand",
+    "support"
+   ]
+  },
+  {
+   "k": "triumphant#adj",
+   "level": "C1",
+   "vi": "chiến thắng, hân hoan",
+   "def": "feeling great joy after a success or victory",
+   "ex": [
+    "The triumphant team lifted the trophy before cheering fans.",
+    "She returned home with a triumphant smile after the exam."
+   ],
+   "col": [
+    "a triumphant team",
+    "a triumphant smile",
+    "triumphant return"
+   ],
+   "syn": [
+    "victorious",
+    "successful",
+    "jubilant"
+   ]
+  },
+  {
+   "k": "trivia#n",
+   "level": "B1",
+   "vi": "kiến thức vặt",
+   "def": "small facts that are interesting but not very important",
+   "ex": [
+    "He knows lots of trivia about old movies and music.",
+    "Our team won the trivia quiz at the community centre."
+   ],
+   "col": [
+    "a trivia quiz",
+    "movie trivia",
+    "know trivia"
+   ],
+   "syn": [
+    "general knowledge",
+    "facts"
+   ]
+  },
+  {
+   "k": "trolley#n",
+   "level": "A2",
+   "vi": "xe đẩy hàng",
+   "def": "a cart with wheels used for carrying goods",
+   "ex": [
+    "Please return the trolley after loading your shopping bags.",
+    "She pushed a trolley full of vegetables through the market."
+   ],
+   "col": [
+    "a shopping trolley",
+    "push a trolley",
+    "a trolley park"
+   ],
+   "syn": [
+    "cart",
+    "shopping cart"
+   ]
+  },
+  {
+   "k": "troublesome#adj",
+   "level": "B2",
+   "vi": "gây rắc rối, phiền phức",
+   "def": "causing problems or difficulty for other people",
+   "ex": [
+    "The troublesome software keeps closing during important online meetings.",
+    "A troublesome cough kept him awake throughout the night."
+   ],
+   "col": [
+    "troublesome software",
+    "a troublesome cough",
+    "troublesome behaviour"
+   ],
+   "syn": [
+    "difficult",
+    "problematic",
+    "annoying"
+   ]
+  },
+  {
+   "k": "truckload#n",
+   "level": "B2",
+   "vi": "một xe tải đầy",
+   "def": "the amount of something that fills a truck",
+   "ex": [
+    "A truckload of sand arrived at the building site today.",
+    "They delivered a truckload of fresh fruit to the market."
+   ],
+   "col": [
+    "a truckload of sand",
+    "a full truckload",
+    "deliver a truckload"
+   ],
+   "syn": [
+    "load",
+    "shipment"
+   ]
+  },
+  {
+   "k": "trudge#v",
+   "level": "C1",
+   "vi": "lê bước nặng nhọc",
+   "def": "to walk slowly with heavy steps because you are tired",
+   "ex": [
+    "We had to trudge through deep snow to reach home.",
+    "Workers trudge home after a long day in the fields."
+   ],
+   "col": [
+    "trudge through snow",
+    "trudge home",
+    "trudge uphill"
+   ],
+   "syn": [
+    "plod",
+    "march",
+    "walk heavily"
+   ]
+  },
+  {
+   "k": "trunk#n",
+   "level": "B1",
+   "vi": "thân cây; rương; vòi voi",
+   "def": "the main stem of a tree, a large box, or an elephant nose",
+   "ex": [
+    "The elephant lifted water with its long trunk slowly.",
+    "We stored old photographs in a wooden trunk upstairs."
+   ],
+   "col": [
+    "a tree trunk",
+    "an elephant trunk",
+    "a wooden trunk"
+   ],
+   "syn": [
+    "stem",
+    "chest"
+   ]
+  },
+  {
+   "k": "truthful#adj",
+   "level": "B2",
+   "vi": "trung thực, đúng sự thật",
+   "def": "telling the truth and not lying to people",
+   "ex": [
+    "Please give a truthful answer about what happened yesterday afternoon.",
+    "Children learn to be truthful with parents and teachers."
+   ],
+   "col": [
+    "a truthful answer",
+    "be truthful",
+    "truthful reporting"
+   ],
+   "syn": [
+    "honest",
+    "sincere",
+    "accurate"
+   ]
+  },
+  {
+   "k": "tryout#n",
+   "level": "B1",
+   "vi": "buổi thử tuyển",
+   "def": "a test to see if someone is good enough for a team",
+   "ex": [
+    "She attended a tryout for the school basketball team yesterday.",
+    "The coach announced the tryout results on Friday afternoon."
+   ],
+   "col": [
+    "a team tryout",
+    "attend a tryout",
+    "tryout results"
+   ],
+   "syn": [
+    "audition",
+    "trial",
+    "test"
+   ]
+  },
+  {
+   "k": "tub#n",
+   "level": "A2",
+   "vi": "chậu, bồn tắm",
+   "def": "a large open container used for washing or holding water",
+   "ex": [
+    "The baby splashed happily in a small plastic tub.",
+    "Fill the tub with warm water before washing the dog."
+   ],
+   "col": [
+    "a plastic tub",
+    "a hot tub",
+    "fill the tub"
+   ],
+   "syn": [
+    "basin",
+    "vat",
+    "bath"
+   ]
+  },
+  {
+   "k": "tubular#adj",
+   "level": "C1",
+   "vi": "có hình ống",
+   "def": "shaped like a long hollow tube",
+   "ex": [
+    "The tubular frame makes the bicycle light and strong.",
+    "Workers joined tubular sections to build the greenhouse roof."
+   ],
+   "col": [
+    "a tubular frame",
+    "tubular sections",
+    "a tubular structure"
+   ],
+   "syn": [
+    "tube-shaped",
+    "cylindrical",
+    "hollow"
+   ]
+  },
+  {
+   "k": "tuck#v",
+   "level": "A2",
+   "vi": "nhét, giắt vào",
+   "def": "to push the edge of something into a small space",
+   "ex": [
+    "Please tuck your shirt into your trousers before school.",
+    "She will tuck the blanket around the sleeping child tonight."
+   ],
+   "col": [
+    "tuck your shirt in",
+    "tuck in the blanket",
+    "tuck away"
+   ],
+   "syn": [
+    "fold",
+    "insert",
+    "push in"
+   ]
+  }
+ ]
+}

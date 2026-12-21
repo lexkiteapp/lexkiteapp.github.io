@@ -1,0 +1,953 @@
+{
+ "items": [
+  {
+   "k": "moisturize#v",
+   "level": "B1",
+   "vi": "dưỡng ẩm",
+   "def": "to apply cream to make skin less dry",
+   "ex": [
+    "Moisturize your hands after washing them with soap.",
+    "She moisturizes her face before going to bed."
+   ],
+   "col": [
+    "moisturize your skin",
+    "moisturize daily",
+    "moisturize dry hands"
+   ],
+   "syn": [
+    "hydrate",
+    "nourish"
+   ]
+  },
+  {
+   "k": "moisturizer#n",
+   "level": "B1",
+   "vi": "kem dưỡng ẩm",
+   "def": "a cream that makes skin softer and less dry",
+   "ex": [
+    "She applies moisturizer to her face every night.",
+    "This moisturizer is suitable for sensitive skin."
+   ],
+   "col": [
+    "apply moisturizer",
+    "a face moisturizer",
+    "moisturizer for dry skin"
+   ],
+   "syn": [
+    "cream",
+    "lotion"
+   ]
+  },
+  {
+   "k": "moldy#adj",
+   "level": "B2",
+   "vi": "bị mốc",
+   "def": "covered with soft growth caused by damp conditions",
+   "ex": [
+    "Throw away that moldy bread before someone eats it.",
+    "The moldy walls smelled unpleasant in the basement."
+   ],
+   "col": [
+    "moldy bread",
+    "moldy walls",
+    "moldy cheese"
+   ],
+   "syn": [
+    "musty",
+    "spoiled"
+   ]
+  },
+  {
+   "k": "momentarily#adv",
+   "level": "B2",
+   "vi": "trong chốc lát; sắp",
+   "def": "for a very short time or very soon",
+   "ex": [
+    "The lights flickered momentarily during the heavy storm.",
+    "Please wait here, the doctor will return momentarily."
+   ],
+   "col": [
+    "pause momentarily",
+    "momentarily unavailable",
+    "return momentarily"
+   ],
+   "syn": [
+    "briefly",
+    "shortly",
+    "temporarily"
+   ]
+  },
+  {
+   "k": "momentary#adj",
+   "level": "B2",
+   "vi": "thoáng qua; chốc lát",
+   "def": "lasting for a very short time only",
+   "ex": [
+    "She felt momentary panic when the lights went out.",
+    "A momentary pause followed his surprising announcement yesterday."
+   ],
+   "col": [
+    "momentary panic",
+    "momentary pause",
+    "momentary silence"
+   ],
+   "syn": [
+    "brief",
+    "fleeting",
+    "temporary"
+   ]
+  },
+  {
+   "k": "momentous#adj",
+   "level": "C1",
+   "vi": "quan trọng; trọng đại",
+   "def": "very important because of future effects or significance",
+   "ex": [
+    "Signing the treaty was a momentous occasion for both countries.",
+    "She made a momentous decision to move abroad alone."
+   ],
+   "col": [
+    "momentous decision",
+    "momentous occasion",
+    "momentous change"
+   ],
+   "syn": [
+    "significant",
+    "historic",
+    "important"
+   ]
+  },
+  {
+   "k": "monologue#n",
+   "level": "B2",
+   "vi": "độc thoại",
+   "def": "a long speech by one person in a play",
+   "ex": [
+    "The actor delivered a moving monologue at the end.",
+    "Her monologue lasted nearly ten minutes on stage."
+   ],
+   "col": [
+    "deliver a monologue",
+    "a long monologue",
+    "opening monologue"
+   ],
+   "syn": [
+    "speech",
+    "soliloquy"
+   ]
+  },
+  {
+   "k": "monopolize#v",
+   "level": "C1",
+   "vi": "độc chiếm; chiếm hết",
+   "def": "to control something completely and prevent others using it",
+   "ex": [
+    "One company monopolized the market for many years.",
+    "He monopolized the conversation during dinner last night."
+   ],
+   "col": [
+    "monopolize the market",
+    "monopolize the conversation",
+    "monopolize resources"
+   ],
+   "syn": [
+    "dominate",
+    "control"
+   ]
+  },
+  {
+   "k": "monotonous#adj",
+   "level": "B2",
+   "vi": "đơn điệu; đều đều",
+   "def": "boring because it never changes or varies",
+   "ex": [
+    "His monotonous voice made students feel sleepy quickly.",
+    "The monotonous work required repeating identical tasks daily."
+   ],
+   "col": [
+    "monotonous voice",
+    "monotonous work",
+    "monotonous routine"
+   ],
+   "syn": [
+    "dull",
+    "tedious",
+    "repetitive"
+   ]
+  },
+  {
+   "k": "monotonously#adv",
+   "level": "C1",
+   "vi": "một cách đơn điệu",
+   "def": "in a boring way without change or variation",
+   "ex": [
+    "He read the list monotonously for twenty long minutes.",
+    "Rain fell monotonously against the window all afternoon."
+   ],
+   "col": [
+    "read monotonously",
+    "monotonously repetitive",
+    "speak monotonously"
+   ],
+   "syn": [
+    "dully",
+    "tediously"
+   ]
+  },
+  {
+   "k": "monsoon#n",
+   "level": "B1",
+   "vi": "gió mùa; mùa mưa",
+   "def": "a season of heavy rain in some hot countries",
+   "ex": [
+    "The monsoon brings heavy rain to the region yearly.",
+    "Farmers wait for the monsoon before planting rice."
+   ],
+   "col": [
+    "monsoon season",
+    "heavy monsoon rain",
+    "during the monsoon"
+   ],
+   "syn": [
+    "rainy season"
+   ]
+  },
+  {
+   "k": "monster#n",
+   "level": "A2",
+   "vi": "quái vật",
+   "def": "an imaginary frightening creature in stories or films",
+   "ex": [
+    "The children drew a friendly monster with big eyes.",
+    "In the story, a monster lived under the old bridge."
+   ],
+   "col": [
+    "a scary monster",
+    "a friendly monster",
+    "monster in the story"
+   ],
+   "syn": [
+    "creature",
+    "beast"
+   ]
+  },
+  {
+   "k": "monstrous#adj",
+   "level": "C1",
+   "vi": "khổng lồ; ghê gớm",
+   "def": "extremely large or shockingly cruel and evil",
+   "ex": [
+    "A monstrous wave crashed against the harbour wall.",
+    "His monstrous behaviour shocked the entire village community."
+   ],
+   "col": [
+    "monstrous wave",
+    "monstrous behaviour",
+    "monstrous size"
+   ],
+   "syn": [
+    "huge",
+    "atrocious",
+    "terrible"
+   ]
+  },
+  {
+   "k": "monumental#adj",
+   "level": "C1",
+   "vi": "vĩ đại; đồ sộ",
+   "def": "extremely important or large in scale and effect",
+   "ex": [
+    "Building the bridge was a monumental engineering achievement.",
+    "She faced a monumental task organizing the festival alone."
+   ],
+   "col": [
+    "monumental task",
+    "monumental achievement",
+    "monumental effort"
+   ],
+   "syn": [
+    "huge",
+    "massive",
+    "historic"
+   ]
+  },
+  {
+   "k": "moodily#adv",
+   "level": "C1",
+   "vi": "một cách ủ rũ cáu kỉnh",
+   "def": "in a gloomy or bad tempered manner",
+   "ex": [
+    "She stared moodily out of the train window.",
+    "He moodily refused to join the family dinner."
+   ],
+   "col": [
+    "stare moodily",
+    "moodily silent",
+    "moodily refuse"
+   ],
+   "syn": [
+    "gloomily",
+    "sulkily"
+   ]
+  },
+  {
+   "k": "moody#adj",
+   "level": "B1",
+   "vi": "thất thường; hay cáu",
+   "def": "often changing mood and becoming angry easily",
+   "ex": [
+    "Teenagers can be moody during stressful school periods.",
+    "Her moody silence worried everyone at dinner."
+   ],
+   "col": [
+    "moody teenager",
+    "moody silence",
+    "feel moody"
+   ],
+   "syn": [
+    "temperamental",
+    "gloomy"
+   ]
+  },
+  {
+   "k": "moonlit#adj",
+   "level": "B2",
+   "vi": "có ánh trăng chiếu",
+   "def": "lit by light from the moon at night",
+   "ex": [
+    "They walked along the moonlit beach after dinner.",
+    "The moonlit garden looked peaceful and silver tonight."
+   ],
+   "col": [
+    "moonlit beach",
+    "moonlit night",
+    "moonlit garden"
+   ],
+   "syn": [
+    "bright with moonlight"
+   ]
+  },
+  {
+   "k": "moose#n",
+   "level": "A2",
+   "vi": "nai sừng tấm",
+   "def": "a large wild animal with wide flat horns",
+   "ex": [
+    "We saw a moose standing near the quiet lake.",
+    "A moose can swim across a cold river easily."
+   ],
+   "col": [
+    "a wild moose",
+    "see a moose",
+    "moose antlers"
+   ],
+   "syn": [
+    "elk"
+   ]
+  },
+  {
+   "k": "moratorium#n",
+   "level": "C1",
+   "vi": "lệnh tạm hoãn; đình chỉ",
+   "def": "an official temporary stop to an activity",
+   "ex": [
+    "The government announced a moratorium on new building permits.",
+    "A moratorium on fishing helped stocks recover slowly."
+   ],
+   "col": [
+    "a moratorium on",
+    "announce a moratorium",
+    "lift the moratorium"
+   ],
+   "syn": [
+    "suspension",
+    "halt",
+    "freeze"
+   ]
+  },
+  {
+   "k": "morbid#adj",
+   "level": "C1",
+   "vi": "ám ảnh bệnh hoạn; u ám",
+   "def": "having an unhealthy interest in death or disease",
+   "ex": [
+    "His morbid fascination with disasters worried his friends greatly.",
+    "She avoided morbid stories before going to sleep."
+   ],
+   "col": [
+    "morbid fascination",
+    "morbid curiosity",
+    "morbid thoughts"
+   ],
+   "syn": [
+    "ghoulish",
+    "macabre",
+    "gloomy"
+   ]
+  },
+  {
+   "k": "morgue#n",
+   "level": "C1",
+   "vi": "nhà xác",
+   "def": "a room where dead bodies are kept before burial",
+   "ex": [
+    "The body was taken to the hospital morgue overnight.",
+    "Officials identified the victim at the city morgue."
+   ],
+   "col": [
+    "hospital morgue",
+    "at the morgue",
+    "morgue attendant"
+   ],
+   "syn": [
+    "mortuary"
+   ]
+  },
+  {
+   "k": "moth#n",
+   "level": "A2",
+   "vi": "bướm đêm; ngài",
+   "def": "an insect similar to a butterfly that flies at night",
+   "ex": [
+    "A moth flew around the lamp all evening.",
+    "The moth rested quietly on the window screen."
+   ],
+   "col": [
+    "a small moth",
+    "moth wings",
+    "a moth at night"
+   ],
+   "syn": [
+    "insect"
+   ]
+  },
+  {
+   "k": "motherhood#n",
+   "level": "B2",
+   "vi": "thiên chức làm mẹ",
+   "def": "the state of being a mother",
+   "ex": [
+    "Motherhood changed her daily routines completely.",
+    "She wrote honestly about the joys of motherhood."
+   ],
+   "col": [
+    "joys of motherhood",
+    "early motherhood",
+    "experience motherhood"
+   ],
+   "syn": [
+    "parenthood"
+   ]
+  },
+  {
+   "k": "motorbike#n",
+   "level": "A2",
+   "vi": "xe máy",
+   "def": "a vehicle with two wheels and an engine",
+   "ex": [
+    "He rides his motorbike to work every morning.",
+    "Please wear a helmet whenever you ride a motorbike."
+   ],
+   "col": [
+    "ride a motorbike",
+    "a fast motorbike",
+    "park the motorbike"
+   ],
+   "syn": [
+    "motorcycle"
+   ]
+  },
+  {
+   "k": "motto#n",
+   "level": "A2",
+   "vi": "khẩu hiệu; phương châm",
+   "def": "a short phrase that expresses a belief or aim",
+   "ex": [
+    "Our school motto encourages students to work hard.",
+    "She lives by the motto that honesty matters most."
+   ],
+   "col": [
+    "a school motto",
+    "live by a motto",
+    "a family motto"
+   ],
+   "syn": [
+    "slogan",
+    "saying"
+   ]
+  },
+  {
+   "k": "mourn#v",
+   "level": "B2",
+   "vi": "thương tiếc; để tang",
+   "def": "to feel great sadness after someone dies",
+   "ex": [
+    "The family mourned their grandfather for many months.",
+    "Fans mourned the singer after his sudden death."
+   ],
+   "col": [
+    "mourn a loss",
+    "mourn someone",
+    "deeply mourn"
+   ],
+   "syn": [
+    "grieve",
+    "lament"
+   ]
+  },
+  {
+   "k": "mournfully#adv",
+   "level": "C1",
+   "vi": "một cách buồn thương",
+   "def": "in a sad way expressing grief or sorrow",
+   "ex": [
+    "The dog howled mournfully outside the empty house.",
+    "She spoke mournfully about her late husband yesterday."
+   ],
+   "col": [
+    "howl mournfully",
+    "speak mournfully",
+    "mournfully sad"
+   ],
+   "syn": [
+    "sadly",
+    "sorrowfully"
+   ]
+  },
+  {
+   "k": "mousetrap#n",
+   "level": "B1",
+   "vi": "bẫy chuột",
+   "def": "a device for catching mice",
+   "ex": [
+    "They set a mousetrap behind the kitchen cupboard.",
+    "The mousetrap snapped shut during the quiet night."
+   ],
+   "col": [
+    "set a mousetrap",
+    "a mousetrap snapped",
+    "an old mousetrap"
+   ],
+   "syn": [
+    "trap"
+   ]
+  },
+  {
+   "k": "mouthful#n",
+   "level": "B1",
+   "vi": "một miếng đầy miệng",
+   "def": "an amount of food or drink filling the mouth",
+   "ex": [
+    "He took a mouthful of soup and smiled happily.",
+    "She swallowed a mouthful of water after running."
+   ],
+   "col": [
+    "a mouthful of water",
+    "take a mouthful",
+    "a big mouthful"
+   ],
+   "syn": [
+    "bite",
+    "sip"
+   ]
+  },
+  {
+   "k": "mouthwash#n",
+   "level": "B1",
+   "vi": "nước súc miệng",
+   "def": "a liquid used to clean the mouth and freshen breath",
+   "ex": [
+    "He uses mouthwash after brushing his teeth nightly.",
+    "This mouthwash has a strong mint flavour."
+   ],
+   "col": [
+    "use mouthwash",
+    "mint mouthwash",
+    "a bottle of mouthwash"
+   ],
+   "syn": [
+    "rinse"
+   ]
+  },
+  {
+   "k": "muddle#v",
+   "level": "B2",
+   "vi": "làm rối; lẫn lộn",
+   "def": "to confuse things or arrange them badly",
+   "ex": [
+    "He muddled the dates and arrived a week early.",
+    "Do not muddle the papers on my desk."
+   ],
+   "col": [
+    "muddle the dates",
+    "muddle things up",
+    "muddle through"
+   ],
+   "syn": [
+    "confuse",
+    "mix up"
+   ]
+  },
+  {
+   "k": "muffle#v",
+   "level": "B2",
+   "vi": "làm nghẹt tiếng; bọc kín",
+   "def": "to make a sound quieter by covering its source",
+   "ex": [
+    "Snow muffled the sounds of traffic outside our house.",
+    "She muffled her cough with a thick scarf."
+   ],
+   "col": [
+    "muffle a sound",
+    "muffle your voice",
+    "muffled by snow"
+   ],
+   "syn": [
+    "soften",
+    "dampen",
+    "stifle"
+   ]
+  },
+  {
+   "k": "mule#n",
+   "level": "B1",
+   "vi": "con la, lai giữa ngựa và lừa",
+   "def": "an animal that is a cross between a horse and donkey",
+   "ex": [
+    "A mule carried supplies up the narrow mountain path.",
+    "The farmer fed his mule before starting work."
+   ],
+   "col": [
+    "ride a mule",
+    "a stubborn mule",
+    "mule and cart"
+   ],
+   "syn": [
+    "donkey"
+   ]
+  },
+  {
+   "k": "multitude#n",
+   "level": "C1",
+   "vi": "số lượng lớn; đám đông",
+   "def": "a very large number of people or things",
+   "ex": [
+    "A multitude of stars filled the clear night sky.",
+    "The report raised a multitude of difficult questions."
+   ],
+   "col": [
+    "a multitude of",
+    "multitude of people",
+    "a great multitude"
+   ],
+   "syn": [
+    "host",
+    "mass",
+    "crowd"
+   ]
+  },
+  {
+   "k": "mumble#v",
+   "level": "B2",
+   "vi": "lẩm bẩm khó nghe",
+   "def": "to speak quietly and unclearly so others cannot hear",
+   "ex": [
+    "He mumbled an apology and left the room quickly.",
+    "Stop mumbling and speak clearly to the class."
+   ],
+   "col": [
+    "mumble an apology",
+    "mumble quietly",
+    "mumble to yourself"
+   ],
+   "syn": [
+    "mutter",
+    "murmur"
+   ]
+  },
+  {
+   "k": "munch#v",
+   "level": "B1",
+   "vi": "nhai rôm rốp",
+   "def": "to eat something noisily and steadily",
+   "ex": [
+    "Children munched apples during the school break outside.",
+    "She munched popcorn while watching the film."
+   ],
+   "col": [
+    "munch popcorn",
+    "munch on apples",
+    "munch happily"
+   ],
+   "syn": [
+    "chew",
+    "crunch"
+   ]
+  },
+  {
+   "k": "mundane#adj",
+   "level": "C1",
+   "vi": "tầm thường; hằng ngày",
+   "def": "ordinary and not interesting or exciting at all",
+   "ex": [
+    "She handled mundane tasks like filing and answering emails.",
+    "His mundane routine rarely changed from day to day."
+   ],
+   "col": [
+    "mundane tasks",
+    "mundane routine",
+    "mundane life"
+   ],
+   "syn": [
+    "ordinary",
+    "routine",
+    "dull"
+   ]
+  },
+  {
+   "k": "mundanely#adv",
+   "level": "C1",
+   "vi": "một cách tầm thường",
+   "def": "in an ordinary and uninteresting manner daily",
+   "ex": [
+    "The report mundanely listed routine expenses and dates.",
+    "He mundanely described his journey without any excitement."
+   ],
+   "col": [
+    "mundanely ordinary",
+    "mundanely describe something",
+    "mundanely routine"
+   ],
+   "syn": [
+    "ordinarily",
+    "dully"
+   ]
+  },
+  {
+   "k": "municipality#n",
+   "level": "C1",
+   "vi": "chính quyền đô thị; đô thị",
+   "def": "a town or city with its own local government",
+   "ex": [
+    "The municipality repaired roads after the winter storms.",
+    "Each municipality collects taxes for local services."
+   ],
+   "col": [
+    "local municipality",
+    "municipality council",
+    "a small municipality"
+   ],
+   "syn": [
+    "city",
+    "town",
+    "district"
+   ]
+  },
+  {
+   "k": "murmur#n",
+   "level": "B2",
+   "vi": "tiếng thì thầm; tiếng rì rầm",
+   "def": "a soft low sound made by voices or water",
+   "ex": [
+    "A murmur spread through the audience before the announcement.",
+    "We heard the gentle murmur of the stream nearby."
+   ],
+   "col": [
+    "a soft murmur",
+    "murmur of voices",
+    "a low murmur"
+   ],
+   "syn": [
+    "whisper",
+    "hum"
+   ]
+  },
+  {
+   "k": "muscular#adj",
+   "level": "B2",
+   "vi": "cơ bắp; khỏe mạnh",
+   "def": "having strong well developed muscles in the body",
+   "ex": [
+    "The muscular athlete lifted heavy weights with ease.",
+    "Regular exercise keeps your body muscular and healthy."
+   ],
+   "col": [
+    "muscular athlete",
+    "muscular body",
+    "muscular arms"
+   ],
+   "syn": [
+    "strong",
+    "brawny",
+    "athletic"
+   ]
+  },
+  {
+   "k": "mussel#n",
+   "level": "B1",
+   "vi": "con trai; vẹm",
+   "def": "a small sea animal with a dark shell",
+   "ex": [
+    "He cooked mussels in garlic and white wine sauce.",
+    "Fresh mussel shells opened during cooking."
+   ],
+   "col": [
+    "fresh mussels",
+    "mussel shells",
+    "cook mussels"
+   ],
+   "syn": [
+    "shellfish"
+   ]
+  },
+  {
+   "k": "mustard#n",
+   "level": "A2",
+   "vi": "mù tạt",
+   "def": "a yellow sauce with a strong hot taste",
+   "ex": [
+    "He put a little mustard on his hot dog.",
+    "This mustard is too spicy for the children."
+   ],
+   "col": [
+    "spicy mustard",
+    "mustard sauce",
+    "a spoon of mustard"
+   ],
+   "syn": [
+    "hot yellow sauce"
+   ]
+  },
+  {
+   "k": "musty#adj",
+   "level": "B2",
+   "vi": "ẩm mốc; có mùi cũ",
+   "def": "smelling damp and old from lack of fresh air",
+   "ex": [
+    "The musty room had not been opened for years.",
+    "Old books gave the library a musty smell."
+   ],
+   "col": [
+    "musty smell",
+    "musty room",
+    "musty air"
+   ],
+   "syn": [
+    "stale",
+    "damp",
+    "moldy"
+   ]
+  },
+  {
+   "k": "mutant#n",
+   "level": "B1",
+   "vi": "sinh vật đột biến",
+   "def": "a living thing with changed genes or unusual features",
+   "ex": [
+    "The film features a mutant with extraordinary powers.",
+    "Scientists studied a mutant plant in the laboratory."
+   ],
+   "col": [
+    "a mutant plant",
+    "mutant genes",
+    "a strange mutant"
+   ],
+   "syn": [
+    "mutation"
+   ]
+  },
+  {
+   "k": "mutter#v",
+   "level": "B2",
+   "vi": "lẩm bẩm; lầm bầm",
+   "def": "to speak quietly in a low unclear voice",
+   "ex": [
+    "He muttered complaints under his breath all day.",
+    "She muttered something I could not hear clearly."
+   ],
+   "col": [
+    "mutter under your breath",
+    "mutter complaints",
+    "mutter quietly"
+   ],
+   "syn": [
+    "mumble",
+    "murmur"
+   ]
+  },
+  {
+   "k": "mutton#n",
+   "level": "B1",
+   "vi": "thịt cừu già",
+   "def": "meat from an adult sheep used as food",
+   "ex": [
+    "They served mutton stew with potatoes and carrots.",
+    "Mutton has a stronger flavour than young lamb."
+   ],
+   "col": [
+    "mutton stew",
+    "roast mutton",
+    "cooked mutton"
+   ],
+   "syn": [
+    "sheep meat"
+   ]
+  },
+  {
+   "k": "muzzle#n",
+   "level": "B2",
+   "vi": "rọ mõm; mõm thú",
+   "def": "a covering placed over an animal mouth to prevent biting",
+   "ex": [
+    "The dog wore a muzzle during the vet visit.",
+    "Owners must use a muzzle for aggressive dogs outside."
+   ],
+   "col": [
+    "wear a muzzle",
+    "a dog muzzle",
+    "remove the muzzle"
+   ],
+   "syn": [
+    "mouth guard"
+   ]
+  },
+  {
+   "k": "mysterious#adj",
+   "level": "B1",
+   "vi": "bí ẩn",
+   "def": "strange and difficult to explain or understand",
+   "ex": [
+    "A mysterious noise came from the empty house upstairs.",
+    "She gave him a mysterious smile and left."
+   ],
+   "col": [
+    "mysterious noise",
+    "mysterious smile",
+    "mysterious stranger"
+   ],
+   "syn": [
+    "puzzling",
+    "enigmatic"
+   ]
+  },
+  {
+   "k": "mysteriously#adv",
+   "level": "B2",
+   "vi": "một cách bí ẩn",
+   "def": "in a strange way that is hard to explain",
+   "ex": [
+    "The keys mysteriously disappeared from the kitchen table overnight.",
+    "She smiled mysteriously and refused to explain anything."
+   ],
+   "col": [
+    "mysteriously disappear",
+    "smile mysteriously",
+    "mysteriously silent"
+   ],
+   "syn": [
+    "strangely",
+    "puzzlingly"
+   ]
+  }
+ ]
+}

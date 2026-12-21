@@ -1,0 +1,974 @@
+{
+ "items": [
+  {
+   "col": [
+    "eat ice-cream",
+    "ice-cream shop",
+    "vanilla ice-cream"
+   ],
+   "def": "a sweet frozen food made from milk, cream, and sugar",
+   "ex": [
+    "The children ate ice-cream after lunch in the park.",
+    "Would you like some ice-cream with your cake tonight?"
+   ],
+   "k": "ice-cream#n",
+   "level": "A2",
+   "syn": [
+    "gelato"
+   ],
+   "vi": "món kem lạnh"
+  },
+  {
+   "col": [
+    "ice-skate together",
+    "learn to ice-skate",
+    "ice-skate on a lake"
+   ],
+   "def": "to move on ice wearing special boots with blades",
+   "ex": [
+    "Children ice-skate on the frozen lake every winter.",
+    "She learned to ice-skate when she was young."
+   ],
+   "k": "ice-skate#v",
+   "level": "B1",
+   "syn": [
+    "skate",
+    "glide"
+   ],
+   "vi": "trượt băng"
+  },
+  {
+   "col": [
+    "polar icebreaker",
+    "icebreaker ship",
+    "powerful icebreaker"
+   ],
+   "def": "a ship built to break ice on frozen seas",
+   "ex": [
+    "The icebreaker cleared a path through the frozen sea.",
+    "An icebreaker helped smaller ships reach the harbour."
+   ],
+   "k": "icebreaker#n",
+   "level": "B2",
+   "syn": [
+    "ice ship"
+   ],
+   "vi": "tàu phá băng"
+  },
+  {
+   "col": [
+    "hanging icicle",
+    "sharp icicle",
+    "melted icicle"
+   ],
+   "def": "a long pointed piece of ice hanging from something",
+   "ex": [
+    "An icicle fell from the roof this morning.",
+    "Children watched icicles shining in the winter sun."
+   ],
+   "k": "icicle#n",
+   "level": "B1",
+   "syn": [
+    "frozen spike"
+   ],
+   "vi": "cột băng nhọn"
+  },
+  {
+   "col": [
+    "cake icing",
+    "sugar icing",
+    "spread the icing"
+   ],
+   "def": "a sweet mixture spread on top of cakes",
+   "ex": [
+    "She spread pink icing over the birthday cake.",
+    "The icing on these biscuits tastes very sweet."
+   ],
+   "k": "icing#n",
+   "level": "B1",
+   "syn": [
+    "frosting",
+    "glaze"
+   ],
+   "vi": "kem phủ bánh"
+  },
+  {
+   "col": [
+    "idolize a singer",
+    "idolize celebrities",
+    "fans idolize"
+   ],
+   "def": "to admire someone greatly, almost like a god",
+   "ex": [
+    "Young fans idolize singers they see online daily.",
+    "He idolized his older brother throughout his childhood."
+   ],
+   "k": "idolize#v",
+   "level": "B2",
+   "syn": [
+    "adore",
+    "worship",
+    "admire"
+   ],
+   "vi": "thần tượng hóa"
+  },
+  {
+   "col": [
+    "build an igloo",
+    "inside the igloo",
+    "snow igloo"
+   ],
+   "def": "a round house built from blocks of hard snow",
+   "ex": [
+    "The hunters built an igloo beside the frozen lake.",
+    "An igloo can stay warm inside during cold nights."
+   ],
+   "k": "igloo#n",
+   "level": "A2",
+   "syn": [
+    "snow house",
+    "ice house"
+   ],
+   "vi": "nhà tuyết"
+  },
+  {
+   "col": [
+    "turn the ignition",
+    "ignition key",
+    "ignition switch"
+   ],
+   "def": "the system that starts an engine in a vehicle",
+   "ex": [
+    "Turn the key in the ignition to start.",
+    "The car ignition failed on a cold morning."
+   ],
+   "k": "ignition#n",
+   "level": "B2",
+   "syn": [
+    "starter"
+   ],
+   "vi": "hệ thống đánh lửa"
+  },
+  {
+   "col": [
+    "green iguana",
+    "pet iguana",
+    "wild iguana"
+   ],
+   "def": "a large tropical lizard that lives in trees",
+   "ex": [
+    "An iguana rested on a warm rock near the river.",
+    "The iguana eats leaves, fruit, and small flowers."
+   ],
+   "k": "iguana#n",
+   "level": "B1",
+   "syn": [
+    "lizard"
+   ],
+   "vi": "kỳ nhông"
+  },
+  {
+   "col": [
+    "illegible handwriting",
+    "illegible signature",
+    "almost illegible"
+   ],
+   "def": "difficult or impossible to read because unclear",
+   "ex": [
+    "His illegible handwriting confused everyone in the office.",
+    "The old sign was almost illegible after rain."
+   ],
+   "k": "illegible#adj",
+   "level": "B2",
+   "syn": [
+    "unreadable",
+    "unclear"
+   ],
+   "vi": "không đọc được"
+  },
+  {
+   "col": [
+    "illiterate adults",
+    "completely illiterate",
+    "illiterate population"
+   ],
+   "def": "unable to read or write at all",
+   "ex": [
+    "Many illiterate adults attend evening classes to learn.",
+    "He felt ashamed of being illiterate as a teenager."
+   ],
+   "k": "illiterate#adj",
+   "level": "B2",
+   "syn": [
+    "uneducated",
+    "unschooled"
+   ],
+   "vi": "mù chữ"
+  },
+  {
+   "col": [
+    "illuminate the road",
+    "illuminate the issue",
+    "brightly illuminate"
+   ],
+   "def": "to light something up or make it clear",
+   "ex": [
+    "Street lamps illuminate the road through the village.",
+    "Her research illuminates how children learn languages naturally."
+   ],
+   "k": "illuminate#v",
+   "level": "C1",
+   "syn": [
+    "light up",
+    "clarify",
+    "brighten"
+   ],
+   "vi": "chiếu sáng, làm sáng tỏ"
+  },
+  {
+   "col": [
+    "cheap imitation",
+    "imitation leather",
+    "poor imitation"
+   ],
+   "def": "a copy of something, often not as good",
+   "ex": [
+    "This bag is an imitation of a famous design.",
+    "Children learn speech partly through imitation of adults."
+   ],
+   "k": "imitation#n",
+   "level": "B2",
+   "syn": [
+    "copy",
+    "fake",
+    "replica"
+   ],
+   "vi": "bản sao, sự bắt chước"
+  },
+  {
+   "col": [
+    "immature behaviour",
+    "immature fruit",
+    "emotionally immature"
+   ],
+   "def": "not fully developed or behaving like a child",
+   "ex": [
+    "His immature jokes annoyed his older colleagues greatly.",
+    "Young fruit tastes sour because it is immature."
+   ],
+   "k": "immature#adj",
+   "level": "B2",
+   "syn": [
+    "childish",
+    "undeveloped",
+    "young"
+   ],
+   "vi": "chưa trưởng thành"
+  },
+  {
+   "col": [
+    "immense pressure",
+    "immense desert",
+    "immense talent"
+   ],
+   "def": "extremely large in size, amount, or degree",
+   "ex": [
+    "They crossed an immense desert under the hot sun.",
+    "Her immense talent impressed judges at the competition."
+   ],
+   "k": "immense#adj",
+   "level": "B2",
+   "syn": [
+    "enormous",
+    "huge",
+    "vast"
+   ],
+   "vi": "bao la, to lớn"
+  },
+  {
+   "col": [
+    "lie immobile",
+    "remain immobile",
+    "completely immobile"
+   ],
+   "def": "not moving or unable to move at all",
+   "ex": [
+    "The injured player lay immobile on the field.",
+    "Traffic remained immobile for hours after the accident."
+   ],
+   "k": "immobile#adj",
+   "level": "B2",
+   "syn": [
+    "still",
+    "motionless",
+    "fixed"
+   ],
+   "vi": "bất động"
+  },
+  {
+   "col": [
+    "immunize children",
+    "immunize against disease",
+    "immunize babies"
+   ],
+   "def": "to protect a person against a disease with medicine",
+   "ex": [
+    "Doctors immunize babies against several serious diseases.",
+    "Travellers should immunize themselves before visiting tropical countries."
+   ],
+   "k": "immunize#v",
+   "level": "B2",
+   "syn": [
+    "vaccinate",
+    "inoculate"
+   ],
+   "vi": "tiêm chủng, gây miễn dịch"
+  },
+  {
+   "col": [
+    "impart knowledge",
+    "impart information",
+    "impart wisdom"
+   ],
+   "def": "to give knowledge or information to other people",
+   "ex": [
+    "Good teachers impart knowledge with patience and humour.",
+    "She imparted the news quietly to her family."
+   ],
+   "k": "impart#v",
+   "level": "C1",
+   "syn": [
+    "convey",
+    "communicate",
+    "pass on"
+   ],
+   "vi": "truyền đạt"
+  },
+  {
+   "col": [
+    "show impatience",
+    "growing impatience",
+    "with impatience"
+   ],
+   "def": "annoyance because something is taking too long",
+   "ex": [
+    "His impatience showed while he waited in line.",
+    "She tapped her foot with impatience during delays."
+   ],
+   "k": "impatience#n",
+   "level": "B2",
+   "syn": [
+    "restlessness",
+    "irritation"
+   ],
+   "vi": "sự thiếu kiên nhẫn"
+  },
+  {
+   "col": [
+    "imperfect system",
+    "imperfect copy",
+    "imperfect world"
+   ],
+   "def": "having faults or not completely correct",
+   "ex": [
+    "Our imperfect system still helps many poor families.",
+    "The imperfect copy had several missing pages inside."
+   ],
+   "k": "imperfect#adj",
+   "level": "B2",
+   "syn": [
+    "flawed",
+    "faulty",
+    "incomplete"
+   ],
+   "vi": "không hoàn hảo"
+  },
+  {
+   "col": [
+    "implore someone",
+    "implore officials",
+    "implore for help"
+   ],
+   "def": "to ask someone desperately and emotionally for something",
+   "ex": [
+    "She implored him not to leave the country.",
+    "Residents implore officials to repair the dangerous bridge."
+   ],
+   "k": "implore#v",
+   "level": "C1",
+   "syn": [
+    "beg",
+    "plead",
+    "urge"
+   ],
+   "vi": "van nài, khẩn cầu"
+  },
+  {
+   "col": [
+    "imprint a mark",
+    "imprint on memory",
+    "deeply imprint"
+   ],
+   "def": "to press a mark or idea deeply into something",
+   "ex": [
+    "The machine imprints a logo on each box.",
+    "Her words imprinted themselves deeply on his memory."
+   ],
+   "k": "imprint#v",
+   "level": "B2",
+   "syn": [
+    "stamp",
+    "engrave",
+    "mark"
+   ],
+   "vi": "in dấu, khắc sâu"
+  },
+  {
+   "col": [
+    "life imprisonment",
+    "face imprisonment",
+    "years of imprisonment"
+   ],
+   "def": "the state of being kept in prison",
+   "ex": [
+    "He faced imprisonment for stealing money from clients.",
+    "Life imprisonment means staying in prison until death."
+   ],
+   "k": "imprisonment#n",
+   "level": "C1",
+   "syn": [
+    "confinement",
+    "incarceration"
+   ],
+   "vi": "sự giam cầm, án tù"
+  },
+  {
+   "col": [
+    "inaccessible village",
+    "inaccessible area",
+    "remain inaccessible"
+   ],
+   "def": "difficult or impossible to reach or enter",
+   "ex": [
+    "The village becomes inaccessible during heavy winter snow.",
+    "Some websites remain inaccessible to blind users today."
+   ],
+   "k": "inaccessible#adj",
+   "level": "B2",
+   "syn": [
+    "unreachable",
+    "remote",
+    "closed"
+   ],
+   "vi": "khó tiếp cận"
+  },
+  {
+   "col": [
+    "inaccurate information",
+    "inaccurate figures",
+    "highly inaccurate"
+   ],
+   "def": "not correct or exact in details",
+   "ex": [
+    "The report contained inaccurate figures about school spending.",
+    "Weather forecasts are sometimes inaccurate in mountain areas."
+   ],
+   "k": "inaccurate#adj",
+   "level": "B2",
+   "syn": [
+    "incorrect",
+    "wrong",
+    "imprecise"
+   ],
+   "vi": "không chính xác"
+  },
+  {
+   "col": [
+    "inactive volcano",
+    "inactive account",
+    "physically inactive"
+   ],
+   "def": "not active, moving, or doing anything",
+   "ex": [
+    "Inactive volcanoes may erupt again after many years.",
+    "Sitting inactive all day harms your health badly."
+   ],
+   "k": "inactive#adj",
+   "level": "B2",
+   "syn": [
+    "idle",
+    "dormant",
+    "still"
+   ],
+   "vi": "không hoạt động"
+  },
+  {
+   "col": [
+    "inaugurate a building",
+    "inaugurate the president",
+    "officially inaugurate"
+   ],
+   "def": "to officially open something or introduce a leader",
+   "ex": [
+    "The mayor will inaugurate the new library tomorrow.",
+    "They inaugurated the president in a formal ceremony."
+   ],
+   "k": "inaugurate#v",
+   "level": "C1",
+   "syn": [
+    "open",
+    "launch",
+    "install"
+   ],
+   "vi": "khánh thành, nhậm chức"
+  },
+  {
+   "col": [
+    "incapable of lying",
+    "incapable of walking",
+    "completely incapable"
+   ],
+   "def": "not able to do something at all",
+   "ex": [
+    "He seems incapable of telling the truth sometimes.",
+    "The baby is incapable of walking without help."
+   ],
+   "k": "incapable#adj",
+   "level": "B2",
+   "syn": [
+    "unable",
+    "powerless"
+   ],
+   "vi": "không có khả năng"
+  },
+  {
+   "col": [
+    "mention incidentally",
+    "incidentally noted",
+    "say incidentally"
+   ],
+   "def": "used when adding something less important to conversation",
+   "ex": [
+    "Incidentally, I met your sister at the market yesterday.",
+    "He mentioned, incidentally, that the office closes early Fridays."
+   ],
+   "k": "incidentally#adv",
+   "level": "B2",
+   "syn": [
+    "by the way",
+    "in passing"
+   ],
+   "vi": "nhân tiện, tình cờ"
+  },
+  {
+   "col": [
+    "incite violence",
+    "incite hatred",
+    "incite a riot"
+   ],
+   "def": "to encourage people to do something violent or illegal",
+   "ex": [
+    "His speech incited crowds to attack public buildings.",
+    "Leaders must not incite hatred against minority groups."
+   ],
+   "k": "incite#v",
+   "level": "C1",
+   "syn": [
+    "provoke",
+    "stir up",
+    "encourage"
+   ],
+   "vi": "kích động"
+  },
+  {
+   "col": [
+    "gross incompetence",
+    "managerial incompetence",
+    "incompetence and dishonesty"
+   ],
+   "def": "lack of skill or ability to do something well",
+   "ex": [
+    "The manager was fired for incompetence and dishonesty.",
+    "Voters blamed incompetence for delays in hospital building."
+   ],
+   "k": "incompetence#n",
+   "level": "C1",
+   "syn": [
+    "ineptitude",
+    "inability"
+   ],
+   "vi": "sự kém năng lực"
+  },
+  {
+   "col": [
+    "answer indecisively",
+    "act indecisively",
+    "stand indecisively"
+   ],
+   "def": "in a way showing difficulty making decisions",
+   "ex": [
+    "He answered indecisively when asked about his future plans.",
+    "She stood indecisively at the door, unsure about entering."
+   ],
+   "k": "indecisively#adv",
+   "level": "B2",
+   "syn": [
+    "hesitantly",
+    "uncertainly"
+   ],
+   "vi": "do dự, thiếu quyết đoán"
+  },
+  {
+   "col": [
+    "indict for fraud",
+    "indict officials",
+    "formally indict"
+   ],
+   "def": "to officially accuse someone of a serious crime",
+   "ex": [
+    "Prosecutors indicted the businessman for fraud last year.",
+    "The court may indict officials involved in corruption."
+   ],
+   "k": "indict#v",
+   "level": "C1",
+   "syn": [
+    "charge",
+    "accuse",
+    "prosecute"
+   ],
+   "vi": "truy tố"
+  },
+  {
+   "col": [
+    "indispensable member",
+    "indispensable tool",
+    "absolutely indispensable"
+   ],
+   "def": "absolutely necessary and impossible to do without",
+   "ex": [
+    "Clean water is indispensable for healthy human life.",
+    "She became an indispensable member of the research team."
+   ],
+   "k": "indispensable#adj",
+   "level": "C1",
+   "syn": [
+    "essential",
+    "vital",
+    "crucial"
+   ],
+   "vi": "không thể thiếu"
+  },
+  {
+   "col": [
+    "almost indistinguishable",
+    "indistinguishable from others",
+    "indistinguishable twins"
+   ],
+   "def": "impossible to tell apart from something else",
+   "ex": [
+    "The twins look almost indistinguishable in old photographs.",
+    "His copy was indistinguishable from the original painting."
+   ],
+   "k": "indistinguishable#adj",
+   "level": "C1",
+   "syn": [
+    "identical",
+    "inseparable"
+   ],
+   "vi": "không phân biệt được"
+  },
+  {
+   "col": [
+    "indulge in cake",
+    "indulge children",
+    "indulge yourself"
+   ],
+   "def": "to allow yourself or others to enjoy something",
+   "ex": [
+    "They indulge in chocolate cake on special occasions.",
+    "Parents should not indulge every wish of their children."
+   ],
+   "k": "indulge#v",
+   "level": "B2",
+   "syn": [
+    "pamper",
+    "spoil",
+    "treat"
+   ],
+   "vi": "nuông chiều, thỏa thích"
+  },
+  {
+   "col": [
+    "completely inexcusable",
+    "inexcusable behaviour",
+    "inexcusable mistake"
+   ],
+   "def": "too bad to be forgiven or explained away",
+   "ex": [
+    "His rude behaviour towards guests was completely inexcusable.",
+    "Such careless mistakes are inexcusable in a hospital."
+   ],
+   "k": "inexcusable#adj",
+   "level": "C1",
+   "syn": [
+    "unforgivable",
+    "unacceptable"
+   ],
+   "vi": "không thể tha thứ"
+  },
+  {
+   "col": [
+    "inflict damage",
+    "inflict pain",
+    "inflict suffering"
+   ],
+   "def": "to cause pain, damage, or suffering to someone",
+   "ex": [
+    "The storm inflicted heavy damage on coastal homes.",
+    "Cruel words can inflict lasting pain on children."
+   ],
+   "k": "inflict#v",
+   "level": "B2",
+   "syn": [
+    "cause",
+    "impose",
+    "deal"
+   ],
+   "vi": "gây đau đớn, thiệt hại"
+  },
+  {
+   "col": [
+    "ingenious idea",
+    "ingenious device",
+    "ingenious solution"
+   ],
+   "def": "very clever and inventive in solving problems",
+   "ex": [
+    "She found an ingenious way to save water.",
+    "The ingenious device folds flat for easy storage."
+   ],
+   "k": "ingenious#adj",
+   "level": "C1",
+   "syn": [
+    "clever",
+    "inventive",
+    "resourceful"
+   ],
+   "vi": "khéo léo, tài tình"
+  },
+  {
+   "col": [
+    "inhabit an island",
+    "inhabit the valley",
+    "species inhabit"
+   ],
+   "def": "to live in a place as your home",
+   "ex": [
+    "Rare birds inhabit the wetlands near the river.",
+    "People have inhabited this valley for many centuries."
+   ],
+   "k": "inhabit#v",
+   "level": "B2",
+   "syn": [
+    "live in",
+    "occupy",
+    "dwell in"
+   ],
+   "vi": "sinh sống ở"
+  },
+  {
+   "col": [
+    "inhale deeply",
+    "inhale fresh air",
+    "inhale smoke"
+   ],
+   "def": "to breathe air or smoke into your lungs",
+   "ex": [
+    "Inhale slowly and relax your shoulders completely now.",
+    "He inhaled the fresh smell of pine trees."
+   ],
+   "k": "inhale#v",
+   "level": "B2",
+   "syn": [
+    "breathe in",
+    "draw in"
+   ],
+   "vi": "hít vào"
+  },
+  {
+   "col": [
+    "social injustice",
+    "fight injustice",
+    "great injustice"
+   ],
+   "def": "unfair treatment of people or an unfair situation",
+   "ex": [
+    "Workers protested against injustice in the factory rules.",
+    "He spoke bravely about injustice in his country."
+   ],
+   "k": "injustice#n",
+   "level": "B2",
+   "syn": [
+    "unfairness",
+    "inequality"
+   ],
+   "vi": "sự bất công"
+  },
+  {
+   "col": [
+    "inkjet printer",
+    "office inkjet",
+    "inkjet cartridge"
+   ],
+   "def": "a printer that sprays tiny drops of ink",
+   "ex": [
+    "Our inkjet prints photos quickly and quietly at home.",
+    "The office inkjet needs new ink cartridges today."
+   ],
+   "k": "inkjet#n",
+   "level": "B1",
+   "syn": [
+    "printer"
+   ],
+   "vi": "máy in phun"
+  },
+  {
+   "col": [
+    "quiet inlet",
+    "narrow inlet",
+    "coastal inlet"
+   ],
+   "def": "a narrow area of water reaching into land",
+   "ex": [
+    "Boats rested safely in a quiet inlet nearby.",
+    "The inlet fills with water at high tide."
+   ],
+   "k": "inlet#n",
+   "level": "B2",
+   "syn": [
+    "bay",
+    "cove",
+    "channel"
+   ],
+   "vi": "vịnh nhỏ, lạch"
+  },
+  {
+   "col": [
+    "prison inmate",
+    "former inmate",
+    "inmate rights"
+   ],
+   "def": "a person kept in a prison or institution",
+   "ex": [
+    "Each inmate receives meals and daily exercise time.",
+    "The inmate wrote letters to his family weekly."
+   ],
+   "k": "inmate#n",
+   "level": "B2",
+   "syn": [
+    "prisoner",
+    "convict"
+   ],
+   "vi": "tù nhân"
+  },
+  {
+   "col": [
+    "inscribe a name",
+    "inscribe on stone",
+    "inscribe a message"
+   ],
+   "def": "to write or cut words onto a surface",
+   "ex": [
+    "They inscribed his name on the stone memorial.",
+    "She inscribed a message inside the book cover."
+   ],
+   "k": "inscribe#v",
+   "level": "C1",
+   "syn": [
+    "engrave",
+    "carve",
+    "write"
+   ],
+   "vi": "khắc, ghi"
+  },
+  {
+   "col": [
+    "spray insecticide",
+    "insecticide spray",
+    "use insecticide"
+   ],
+   "def": "a chemical substance used for killing insects",
+   "ex": [
+    "Farmers spray insecticide to protect their young crops.",
+    "Keep insecticide away from children and pets always."
+   ],
+   "k": "insecticide#n",
+   "level": "B2",
+   "syn": [
+    "pesticide",
+    "bug spray"
+   ],
+   "vi": "thuốc diệt côn trùng"
+  },
+  {
+   "col": [
+    "feel insecure",
+    "insecure password",
+    "emotionally insecure"
+   ],
+   "def": "not confident or not safely protected",
+   "ex": [
+    "Teenagers often feel insecure about their appearance online.",
+    "The old lock makes the house insecure tonight."
+   ],
+   "k": "insecure#adj",
+   "level": "B2",
+   "syn": [
+    "anxious",
+    "unsafe",
+    "uncertain"
+   ],
+   "vi": "bất an, thiếu tự tin"
+  },
+  {
+   "col": [
+    "instigate a fight",
+    "instigate changes",
+    "instigate violence"
+   ],
+   "def": "to cause something to begin, often something bad",
+   "ex": [
+    "Police believe he instigated the fight outside the stadium.",
+    "She instigated changes that improved safety at work."
+   ],
+   "k": "instigate#v",
+   "level": "C1",
+   "syn": [
+    "provoke",
+    "initiate",
+    "trigger"
+   ],
+   "vi": "xúi giục, khởi xướng"
+  },
+  {
+   "col": [
+    "insulate the house",
+    "insulate pipes",
+    "insulate walls"
+   ],
+   "def": "to protect something from heat, cold, or electricity",
+   "ex": [
+    "Thick walls insulate the house against winter cold.",
+    "Workers insulate pipes to prevent them freezing outside."
+   ],
+   "k": "insulate#v",
+   "level": "B2",
+   "syn": [
+    "protect",
+    "shield",
+    "cover"
+   ],
+   "vi": "cách nhiệt, cách điện"
+  }
+ ]
+}
