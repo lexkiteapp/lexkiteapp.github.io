@@ -89,7 +89,7 @@
     return {
       backL: t('Trở về trang trước'), title: t('Tiến độ & huy hiệu'), shareL: t('Khoe thành tích'),
       ini: String(name)[0].toUpperCase(), photo: u && u.photoURL ? u.photoURL : '',
-      photoH: u && u.photoURL ? `<img class="absolute inset-0 w-full h-full object-cover rounded-2xl" src="${esc(u.photoURL)}" alt="" referrerpolicy="no-referrer">` : '',
+      photoH: u && u.photoURL ? `<img decoding="async" class="absolute inset-0 w-full h-full object-cover rounded-2xl" src="${esc(u.photoURL)}" alt="" referrerpolicy="no-referrer">` : '',
       levelL: t('Cấp {n}', { n: L.level }), ltitle: L.title, streak: String(st), streakL: t('{n} ngày', { n: st }), streakA: t('Chuỗi {n} ngày', { n: st }),
       frz: fi ? { on: true, left: fi.left, a: t('{n} lượt đóng băng chuỗi', { n: fi.left }), tip: t('Đóng băng chuỗi: còn {n}/{max} lượt. Bấm để xem chi tiết.', { n: fi.left, max: fi.max }) } : { on: false, left: 0, a: '', tip: '' },
       toL: t('XP tới cấp {n}', { n: L.level + 1 }), into: L.into, need: L.need, intoL: num(L.into), needL: num(L.need), lvPct: Math.min(100, Math.round(L.into / L.need * 100)),

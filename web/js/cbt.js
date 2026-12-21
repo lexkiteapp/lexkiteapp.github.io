@@ -163,7 +163,7 @@ mark.cbt-hl { background: #fde047; color: #111; cursor: pointer; border-radius: 
     view.innerHTML = `
       <div class="cbt">
         <header class="cbt-top" style="position:relative">
-          <div class="row nowrap"><img src="icons/icon.svg" alt="" style="width:28px;height:28px;border-radius:8px"><b>Lexkite</b><span class="tiny muted">IELTS Reading · ${t('Mô phỏng thi trên máy')}</span></div>
+          <div class="row nowrap"><img decoding="async" src="icons/icon.svg" alt="" style="width:28px;height:28px;border-radius:8px"><b>Lexkite</b><span class="tiny muted">IELTS Reading · ${t('Mô phỏng thi trên máy')}</span></div>
           <div class="row nowrap">
             <button class="cbt-pacing-chip on-track" id="pacingChip" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="pacingPop" title="${t('Ước tính nhịp độ làm bài (bấm để xem chi tiết)')}">${UI.icon('zap')} <span>${t('Đúng tiến độ (ước tính)')}</span></button>
             ${window.ExamClock ? '<span id="xClock"></span>' : `<span class="cbt-clock" id="clock"></span>

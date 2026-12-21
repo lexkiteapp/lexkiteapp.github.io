@@ -106,7 +106,7 @@
     quiz(after, it, () => next(slot, it, ctx));
   }
   function playYT(slot, it, ctx) {
-    slot.innerHTML = `<div class="lv-pl lv-yt"><img src="${esc(it.poster)}" alt="" width="360" height="640"><span class="lv-spin" aria-hidden="true"></span><div id="lvyt-${esc(it.id)}"></div></div>
+    slot.innerHTML = `<div class="lv-pl lv-yt"><img decoding="async" src="${esc(it.poster)}" alt="" width="360" height="640"><span class="lv-spin" aria-hidden="true"></span><div id="lvyt-${esc(it.id)}"></div></div>
       <div class="lv-bar"><button type="button" class="btn sm lv-x" data-lv-close>${esc(T('Đóng video'))}</button></div><div class="lv-after" aria-live="polite"></div>`;
     const after = slot.querySelector('.lv-after'), host = slot.querySelector('.lv-yt'); let player = null, ready = false, fell = false;
     const fallback = why => { if (fell || !slot.isConnected) return; fell = true; try { if (player && player.destroy) player.destroy(); } catch (e) { /* bỏ qua */ } hit('yt_fallback', it.id); LV.lastFallback = why; mark('fallback'); yieldMain().then(() => { if (slot.isConnected) playSelf(slot, it, ctx); }); };

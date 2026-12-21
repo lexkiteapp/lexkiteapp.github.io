@@ -203,7 +203,7 @@
       const kIcon = n.kind === 'important' ? '⚠️' : n.kind === 'event' ? '🎉' : 'ℹ️';
       const img = safeUrl(n.img), cta = safeUrl(n.cta_url);
       return `<div class="notif-item ${isUnread ? 'unread' : ''}" data-nid="${esc(n.id)}" role="button" tabindex="0" aria-label="${esc(n.title)}">
-        ${img && /^https:/.test(img) ? `<img class="notif-item-img" src="${esc(img)}" alt="" loading="lazy">` : ''}
+        ${img && /^https:/.test(img) ? `<img decoding="async" class="notif-item-img" src="${esc(img)}" alt="" loading="lazy">` : ''}
         <div class="row between" style="gap:.4rem;margin-bottom:.2rem">
           <span class="small font-mono" aria-hidden="true">${kIcon}</span>
           <span class="small muted">${timeAgo(n.at)}</span>
@@ -247,7 +247,7 @@
         <div style="font-size:2.4rem;margin-bottom:.5rem">⚠️</div>
         <span class="chip" style="background:#fee2e2;color:#991b1b;font-weight:700;margin-bottom:.6rem">${window.t ? t('Thông báo quan trọng') : 'Thông báo quan trọng'}</span>
         <h3 style="margin:.4rem 0 .8rem;font-size:1.25rem">${esc(imp.title)}</h3>
-        ${img && /^https:/.test(img) ? `<img src="${esc(img)}" style="width:100%;max-height:180px;object-fit:cover;border-radius:12px;margin-bottom:.8rem" alt="">` : ''}
+        ${img && /^https:/.test(img) ? `<img decoding="async" src="${esc(img)}" style="width:100%;max-height:180px;object-fit:cover;border-radius:12px;margin-bottom:.8rem" alt="">` : ''}
         <div style="text-align:left;line-height:1.6;font-size:.95rem;margin-bottom:1.4rem">${renderMarkdown(imp.body)}</div>
         <div class="row center" style="gap:.8rem">
           ${imp.cta_label && cta ? `<a href="${esc(cta)}"${ext(cta)} class="btn primary lg" data-close id="impCta">${esc(imp.cta_label)}</a>` : ''}
