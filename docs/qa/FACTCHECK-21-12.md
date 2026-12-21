@@ -1,6 +1,6 @@
 # Kiểm chứng sự thật & độ đúng nội dung – 21/12/2026
 
-> TL;DR: Soát ≈3.800 câu hỏi, ≈1.000 khối giải thích ngữ pháp và 166 bài đọc/passage: 24 lỗi chắc chắn đã sửa (1 khoá sai, 5 câu "Phần nào sai?" lệch phương án, 7 câu 2 đáp án đúng…), 39 mục cần kiểm ở §4; không có sai sự kiện hay nội dung nhạy cảm trong bài đọc. Vòng 2 (§7): 32/39 mục cần kiểm đã sửa; soát thêm ≈4.050 mục (vocab, nghe, Cambridge B1/B2, TOEFL) → 33 chỗ sửa ở 3 PR, vocab chỉ ghi nhận. Vòng 3 (§8): TOEIC 20 đề + Cambridge A2/B1 – 2.635 câu, 192 chỗ sửa ở 3 PR (1 khoá sai, 1 câu không có đáp án đúng).
+> TL;DR: Soát ≈3.800 câu hỏi, ≈1.000 khối giải thích ngữ pháp và 166 bài đọc/passage: 24 lỗi chắc chắn đã sửa (1 khoá sai, 5 câu "Phần nào sai?" lệch phương án, 7 câu 2 đáp án đúng…), 39 mục cần kiểm ở §4; không có sai sự kiện hay nội dung nhạy cảm trong bài đọc. Vòng 2 (§7): 32/39 mục cần kiểm đã sửa; soát thêm ≈4.050 mục (vocab, nghe, Cambridge B1/B2, TOEFL) → 33 chỗ sửa ở 3 PR, vocab chỉ ghi nhận. Vòng 3 (§8): TOEIC 20 đề + Cambridge A2/B1 – 2.635 câu, 192 chỗ sửa ở 3 PR (1 khoá sai, 1 câu không có đáp án đúng). Vòng 4 (§9): IELTS Reading rt11–20 + GT, Cambridge B2/C1, TOEFL data8–11 – 2.644 câu, 200 chỗ sửa ở 3 PR.
 
 Gốc soát: `main` @ 551f799279. Nhật ký trước: `docs/audits/grammar-2026-10.md`, `docs/audits/exams-2026-11.md`.
 
@@ -207,3 +207,39 @@ Mẫu: **2.635 câu hỏi + ≈1.900 lời giải/văn bản/transcript** (10 re
 **Đã loại:** lời giải TOEIC gọi phương án bằng chữ (A)–(D) – gói TOEIC không xoay phương án lúc tải nên không lệch. Nhóm "mustn't suy đoán" của §7.1 (6 chỗ): Swan *PEU* – dạng rút gọn *mustn't* không dùng để suy đoán ở cả BrE lẫn AmE (AmE chỉ dùng *must not* không rút gọn) → nội dung đúng, đóng.
 
 **Lưu ý vận hành:** ~170 lời giải viết lại ở vòng 3 làm `explain-check` giảm tạm (ước ~90% nếu merge hết trước khi bot dịch đêm chạy; ngưỡng chặn 90%). Nên merge #4967 sau một lượt bot dịch, hoặc chạy bot dịch ngay sau khi merge.
+
+## 9. Vòng 4 (22/12) – IELTS Reading rt11–20 + GT, Cambridge B2/C1, TOEFL data8–11
+
+Mẫu: **2.644 câu hỏi + ≈1.900 đoạn văn/lời giải/transcript**; 67 lỗi chắc chắn, 78 mục cần kiểm; 200 chỗ sửa ở 3 PR.
+
+| Cụm | Đã soát | Chắc chắn | Cần kiểm | Xử lý |
+|---|---|---|---|---|
+| IELTS Academic Reading rt11–rt20 | 400 câu, 206 đoạn | 4 | 6 | PR #4982 |
+| IELTS General Training GT1–GT10 | 400 câu, 202 đoạn | 2 | 1 | PR #4982 (59 chỗ, gồm 52 lỗi dấu thanh rt11) |
+| Cambridge B2 t3–t6, t15, t16 (+3 lỗi t1–t2 của §7.2) | 528 câu | 32 | 20 | PR #4978 |
+| Cambridge C1 t1–t8 | 824 câu | 25 | 40 | PR #4978 (130 chỗ cả B2 + C1) |
+| TOEFL data8–data11 | 492 câu, 102 bài | 4 | 11 | PR #4974 (11 chỗ) |
+
+**Kiểu lỗi chính**
+- *IELTS Reading:* cả 800 khoá đúng. Lỗi nằm ở lời giải (dấu thanh sai hệ thống ở rt11; 4 lời giải lệch phương án) và 1 sự kiện (Braille: bản 1829 đã có ký âm nhạc).
+- *Cambridge B2 Part 1 (t4):* 5/8 câu có hai đáp án đúng. *Part 3 (t6):* 2 câu có đáp án là chính từ gợi ý không biến đổi; khoá nhận từ không cùng gốc ("hygiene" cho HEALTHY, "inevitable" cho AVOID ở C1 t3).
+- *Key word transformation (B2/C1):* khoá nhận đáp án sai ngữ pháp hoặc sai số từ ("is believed to be written", "was only until", "is said that it will be", "at the end"), đồng thời thiếu biến thể đúng chuẩn.
+- *C1 bài đọc:* t8 "The oldest board game yet discovered" (Senet cổ hơn) → "One of the oldest"; t6 Harrison "được trao giải" kinh độ (Board of Longitude không trao giải chính thức; Nghị viện trả tiền 1773); t4 P8 mâu thuẫn "the second night".
+- *TOEFL:* 3 nhiễu chép nhầm từ bài khác (data8), nhiễu cũng đúng (data11), 3 mẹo trọng âm sai.
+
+**Còn "cần kiểm" (không sửa)**
+
+| File · khoá | Vấn đề |
+|---|---|
+| `readtest/rt11.js` | Tên "Anselm Droux" thay cho Hilaire de Chardonnet (tơ nhân tạo); Galton "khoảng 600 người" (thực tế 787 phiếu, *Nature* 1907); "inner crowd" lợi ích 1/10 (Vul & Pashler 2008 ≈ 1/3) |
+| `readtest/rt12.js` đoạn A/E; `rt20.js` P1 đoạn A | Mâu thuẫn nhẹ về khoảng nhiệt của nấm; "carries water to the Pont du Gard" (cầu đã ngừng dẫn nước) |
+| `toefl/data11.js` tf10-lt3 (transcript) | Beauvais "collapsed in the thirteen hundreds" – vòm sập năm 1284 |
+| `toefl/data10.js` tf9-ap1 đoạn 2 | Chữ rời Đông Á bỏ qua chữ kim loại Triều Tiên (Jikji 1377) |
+| `toefl/data8.js` tf7-iv1 | "rest room" (AmE = nhà vệ sinh) trong bài mẫu Speaking |
+| C1 `t2.js` P7 | Lập luận sinh học về gốc ghép sai; cần viết lại đoạn |
+| C1 `t3.js` P7 q43; `t1.js` L P3 q15; `t7.js` L P4 Speaker 5; `t4.js` L P2 | Hai cách xếp đoạn; nhiễu vô lý; transcript lệch chủ đề/tự mâu thuẫn (có audio) |
+| C1 `t8.js` P1 | Royal Game of Ur dùng xúc xắc tứ diện, bài viết "knucklebones"; nhiễu "robust" còn bàn cãi |
+| B2 `t6.js` P2 q13, L q2; `t4.js` q36; B2 `t1.js` Speaking P2 (hai bài mẫu chọn ngược nhau); `t5.js` open cloze "when/where" | Khoá 2 từ cho đề 1 từ; nhiễu có căn cứ trong bài nghe; bài mẫu có audio |
+| B2 `t6.js` bài mẫu Review | Tựa sách hư cấu "The Boy Who Built a Windmill" rất giống sách thật của W. Kamkwamba |
+
+**Lưu ý vận hành:** vòng 4 viết lại ≈110 lời giải nữa (52 chỗ chỉ sửa dấu thanh ở rt11 cũng làm đổi băm lời giải) → cần bot dịch đêm bù trước khi `explain-check` chạm ngưỡng 90%.
