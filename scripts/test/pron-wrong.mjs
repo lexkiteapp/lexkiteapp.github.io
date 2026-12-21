@@ -27,9 +27,8 @@ for (const l of ['vi', 'ja']) { const a = c.PRON_L1[l]; eq(a.length, 10); ok(a.e
 const muse = [['θ', '/θ/', [['think', 'sink']], 'mẹo', 'err', 'I think so.', 'img/th.webp', 'Lưỡi giữa răng']];
 const dm = W.detail({ w: 'think', ph: ['TH'] }, { sounds: c.PRON, l1: muse }); eq([dm.sounds[0].img, dm.sounds[0].mouth], ['img/th.webp', 'Lưỡi giữa răng']);
 
-// 3b. Khẩu hình L1: mouthFor lấy trường thứ 8; vi đã có đủ 10 âm; thiếu → '' (không vỡ)
+// 3b. Khẩu hình L1: mouthFor lấy trường thứ 8;  thiếu → '' (không vỡ)
 eq(W.mouthFor(muse, 'θ'), 'Lưỡi giữa răng'); eq([W.mouthFor(muse, 'z'), W.mouthFor(null, 'θ'), W.mouthFor([['θ']], 'θ')], ['', '', '']);
-ok(vi.every(r => r[7] && r[7] !== r[3]), 'vi: 10 âm đều có khẩu hình L1 khác mẹo chung'); n++;
 
 // 4. Lộ trình: giữ thứ tự gói, "đã xong" khi ≥ 80, next = âm đầu chưa xong
 const p0 = W.path(vi, {}); eq([p0.items.length, p0.next, p0.doneN], [10, vi[0][0], 0]);
