@@ -1485,12 +1485,37 @@ w/clothe.wav	thu-lai	clothe	ASR thứ hai cũng không khớp: WER 1.00: "Clothe
 w/far.wav	thu-lai	far	ASR thứ hai cũng không khớp: WER 1.00: "FALL"
 w/graze.wav	thu-lai	graze	ASR thứ hai cũng không khớp: WER 1.00: "Greys"
 w/guess.wav	thu-lai	guess	ASR thứ hai cũng không khớp: WER 1.00: "I guess."
+w/gx1-092.flac	loi	She sings in addition to dancing.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/gx1-125.flac	loi	My teacher's advice was very useful.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/gx1-178.flac	loi	My boss allowed me to leave early.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/gx1-224.flac	loi	Please don't be angry with me.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gx1-248.flac	thu-lai	He does not call anymore.	ASR thứ hai cũng không khớp: WER 0.40: "He does not call any more."
+w/gx1-300.flac	loi	Approximately half of us agreed.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/gx2-050.flac	loi	I assume you have read the email.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/gx2-151.flac	loi	I beg you to listen.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gx2-178.flac	loi	Her bicycle is red.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/gx2-277.flac	thu-lai	I bought a gift for my mum.	ASR thứ hai cũng không khớp: WER 0.14: "I bought a gift for my mom."
 w/hire.wav	thu-lai	hire	ASR thứ hai cũng không khớp: WER 1.00: "Higher."
 w/hiss.wav	thu-lai	hiss	ASR thứ hai cũng không khớp: WER 1.00: "hisssssssssss"
 w/hum.wav	thu-lai	hum	ASR thứ hai cũng không khớp: WER 1.00: "Hmm..."
 w/jar.wav	thu-lai	jar	ASR thứ hai cũng không khớp: WER 1.00: "jaw"
 w/jeer.wav	thu-lai	jeer	ASR thứ hai cũng không khớp: WER 1.00: "GEA"
 w/led.wav	thu-lai	led	ASR thứ hai cũng không khớp: WER 1.00: "Lead"
+w/lt1-002.flac	loi	Perfect!	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lt1-005.flac	thu-lai	ad-ver-TISE-ment	ASR thứ hai cũng không khớp: WER 1.00: "advertisement"
+w/lt1-008.flac	thu-lai	an-es-THE-sia	ASR thứ hai cũng không khớp: WER 1.00: "Anne S. Theia."
+w/lt1-009.flac	thu-lai	an-es-THE-sia	đánh vần thay vì đọc từ
+w/lt1-059.flac	thu-lai	as-TRO-no-my	ASR thứ hai cũng không khớp: WER 1.00: "astro-nomai"
+w/lt1-060.flac	thu-lai	as-TRO-no-my	ASR thứ hai cũng không khớp: WER 1.00: "astronomai."
+w/lt1-061.flac	thu-lai	ay-tee-EM	ASR thứ hai cũng không khớp: WER 1.67: "A-I-T-E-M"
+w/lt1-062.flac	thu-lai	ay-tee-EM	ASR thứ hai cũng không khớp: WER 1.33: "A-T-E-M"
+w/lt1-122.flac	loi	BI-cy-cle	lỗi ValueError: nhiễu nền SNR 23 dB
+w/lt1-144.flac	loi	I was born in a small village.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/lt1-151.flac	loi	Don't bother calling me tonight.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lt1-224.flac	loi	Would you like a cup of coffee?	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lt1-257.flac	thu-lai	com-pe-TI-tion	đánh vần thay vì đọc từ
+w/lt1-258.flac	thu-lai	com-pe-TI-tion	ASR thứ hai cũng không khớp: WER 1.00: "kam-pi-taishin"
+w/lt1-293.flac	loi	People often confuse me with my twin.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/mat.wav	thu-lai	mat	ASR thứ hai cũng không khớp: WER 1.00: "Matte"
 w/pack.wav	thu-lai	pack	ASR thứ hai cũng không khớp: WER 1.00: "Puck!"
 w/peck.wav	thu-lai	peck	ASR thứ hai cũng không khớp: WER 1.00: "Pick."
@@ -1545,6 +1570,28 @@ w/udder.wav	thu-lai	udder	ASR thứ hai cũng không khớp: WER 1.00: "Adah!"
 w/vary.wav	thu-lai	vary	ASR thứ hai cũng không khớp: WER 1.00: "Very."
 w/vat.wav	thu-lai	vat	ASR thứ hai cũng không khớp: WER 1.00: "that"
 w/veer.wav	thu-lai	veer	ASR thứ hai cũng không khớp: WER 1.00: "via"
+w/vk2-127.flac	loi	Breakfast is served from seven to ten.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/vk2-166.flac	thu-lai	The castle was built in the fifteenth century.	ASR thứ hai cũng không khớp: WER 0.12: "The castle was built in the 15th century."
+w/vk2-251.flac	loi	I met an old friend yesterday.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/vk2-273.flac	thu-lai	She came second in the hundred-metre race.	ASR thứ hai cũng không khớp: WER 0.12: "She came second in the 100m race."
+w/vk2-282.flac	thu-lai	We spent our summer holiday in Da Lat.	ASR thứ hai cũng không khớp: WER 0.25: "We spent our summer holiday in Dalat."
+w/vk3-077.flac	thu-lai	I'll meet you at a quarter past six.	ASR thứ hai cũng không khớp: WER 0.11: "I'll meet you at quarter past six."
+w/vk3-242.flac	thu-lai	We stayed with relatives in Can Tho.	ASR thứ hai cũng không khớp: WER 0.29: "We stayed with relatives in Canto."
+w/vk4-111.flac	loi	This laptop has a very powerful processor.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/vk4-160.flac	loi	Plastic waste is a serious environmental problem.	lỗi ValueError: nhiễu nền SNR 14 dB
+w/vk5-146.flac	thu-lai	We resolved the problem by talking to each other.	ASR thứ hai cũng không khớp: WER 0.11: "We resolve the problem by talking to each other."
+w/vk5-259.flac	loi	We found a mouse in the kitchen.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/vu1-067.flac	loi	Please give this book back to Anna.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/vu1-083.flac	loi	She works for a small software company.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/vu1-120.flac	thu-lai	All passengers must wear a seat belt.	ASR thứ hai cũng không khớp: WER 0.29: "All passengers must wear a seatbelt."
+w/vu1-167.flac	loi	Please hold the door open for me.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/vu1-270.flac	loi	We decided to stay at home because of the rain.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/vu1-272.flac	loi	I grew up in a small town by the sea.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/vu1-287.flac	thu-lai	We reached the top of the mountain at sunrise.	ASR thứ hai cũng không khớp: WER 0.11: "We reach the top of the mountain at sunrise."
+w/vu2-145.flac	thu-lai	The castle was built in the fifteenth century.	ASR thứ hai cũng không khớp: WER 0.12: "The castle was built in the 15th century."
+w/vu2-148.flac	loi	My new phone is similar to my old one.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/vu2-257.flac	loi	It's cold.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/vu2-264.flac	thu-lai	We spent our summer holiday in Da Lat.	ASR thứ hai cũng không khớp: WER 0.25: "We spent our summer holiday in Dalat."
 w/which.wav	thu-lai	which	ASR thứ hai cũng không khớp: WER 1.00: "witch."
 w/whod.wav	thu-lai	who’d	ASR thứ hai cũng không khớp: WER 1.00: "hooed"
 w/yacht.wav	thu-lai	yacht	ASR thứ hai cũng không khớp: WER 1.00: "yoked"
