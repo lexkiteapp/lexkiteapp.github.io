@@ -198,7 +198,7 @@
     }
     return [a0, b0, c0, d0].map(v => [0, 8, 16, 24].map(s2 => ((v >>> s2) & 255).toString(16).padStart(2, '0')).join('')).join('');
   };
-  const commonsURL = f => { const n = f.trim().replace(/ /g, '_'), name = n[0].toUpperCase() + n.slice(1), h = md5(name); return `https://upload.wikimedia.org/wikipedia/commons/${h[0]}/${h.slice(0, 2)}/${encodeURIComponent(name)}`; };
+  const commonsURL = f => { /* web-only */ const n = f.trim().replace(/ /g, '_'), name = n[0].toUpperCase() + n.slice(1), h = md5(name); return `https://upload.wikimedia.org/wikipedia/commons/${h[0]}/${h.slice(0, 2)}/${encodeURIComponent(name)}`; };
   async function wiktIPA(word) {
     if (!(await wikiHas(word))) return null;
     const d = await fetchJSON(`https://en.wiktionary.org/w/api.php?action=parse&page=${encodeURIComponent(word)}&prop=wikitext&format=json&formatversion=2&origin=*`, 6000);
@@ -239,7 +239,7 @@
     for (const m of en.matchAll(/\{\{audio\|en\|([^|}]+\.(?:ogg|oga|mp3|wav|opus))([^}]*)\}\}/gi)) {
       const f = m[1].trim(), a = (m[2].match(/a=([^|}]*)/) || [, ''])[1] + ' ' + f;
       const acc = /\b(UK|RP|British|England|London)\b|en-uk|\(eng\)/i.test(a) ? 'UK' : /\b(US|GA|General American|America)\b|en-us/i.test(a) ? 'US' : '';
-      if (acc && !aud[acc]) aud[acc] = commonsURL(f); // đường dẫn trực tiếp (có CORS) → lưu được vào bộ nhớ đệm để nghe offline
+      if (acc && !aud[acc] && !EXT) aud[acc] = commonsURL(f); // web-only: đường dẫn trực tiếp (có CORS) → nghe offline; add-on KHÔNG gọi upload.wikimedia.org (giữ danh sách máy chủ ngoài tối thiểu, dùng dictionaryapi/Kokoro/giọng máy)
     }
     if (!entries.length) return null;
     const pick = acc => (entries.find(e => e.acc.split(',').includes(acc) && !e.pos.includes('other')) || entries.find(e => !e.acc && !e.pos.includes('other')) || entries[0]).ipa;

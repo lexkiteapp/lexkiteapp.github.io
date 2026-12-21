@@ -11,7 +11,8 @@ const LINKS = /^(www\.)?lexkite\.com$|^audio\.lexkite\.com$|^lexkite\.pages\.dev
 const files = fs.readdirSync(new URL('../../extension/', import.meta.url)).filter(f => /\.js$/.test(f)).map(f => 'extension/' + f);
 for (const h of ['popup.html', 'newtab.html']) for (const m of rd('extension/' + h).matchAll(/src="app\/js\/([\w.-]+\.js)"/g)) { const p = 'web/js/' + m[1]; if (fs.existsSync(new URL('../../' + p, import.meta.url))) files.push(p); }
 const seen = new Map();
-for (const f of [...new Set(files)]) for (const m of rd(f).matchAll(/https?:\/\/([a-z0-9][a-z0-9.-]*\.[a-z]{2,})/gi)) { const h = m[1].toLowerCase(); if (!seen.has(h)) seen.set(h, f); }
+// Dòng có nhãn `web-only` (chỉ chạy ngoài add-on, vd. !EXT) không tính
+for (const f of [...new Set(files)]) for (const line of rd(f).split('\n')) { if (/web-only/.test(line)) continue; for (const m of line.matchAll(/https?:\/\/([a-z0-9][a-z0-9.-]*\.[a-z]{2,})/gi)) { const h = m[1].toLowerCase(); if (!seen.has(h)) seen.set(h, f); } }
 for (const [h, f] of seen) ok(declared.has(h) || [...declared].some(d => h.endsWith('.' + d)) || LINKS.test(h), `${f}: máy chủ ${h} chưa khai trong permissions.lock.json › remote_hosts_fetched`);
 for (const d of declared) ok(/^[a-z0-9.-]+\.[a-z]{2,}$/.test(d), `remote_hosts_fetched: "${d}" không phải tên miền`);
 console.log(`${fails ? '✗' : '✓'} ext-hosts: ${n - fails}/${n} (${seen.size} tên miền trong mã)`);
