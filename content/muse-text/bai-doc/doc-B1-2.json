@@ -12,7 +12,7 @@
      "type": "detail",
      "q": "Where did the student leave her umbrella in the morning?",
      "options": [
-      "Under her desk near the window",
+      "Under her own desk near the big window",
       "Beside the classroom door on the floor",
       "Inside her school bag by mistake",
       "Next to her friend in the hall"
@@ -32,7 +32,7 @@
      "q": "Why did she forget the umbrella after school?",
      "options": [
       "Her teacher asked her to leave quickly",
-      "She lent it to a classmate at lunch",
+      "She lent it to a classmate during lunch",
       "The rain had stopped and the sky was clear",
       "She was carrying too many heavy books"
      ],
@@ -117,7 +117,7 @@
      "type": "detail",
      "q": "What does the baker do soon after arriving at work?",
      "options": [
-      "He opens the shop for early customers",
+      "He opens the shop for the early customers",
       "He delivers bread to nearby houses",
       "He turns on the ovens and washes his hands",
       "He writes prices on the shop window"
@@ -175,7 +175,7 @@
      "q": "What can we infer about the baker's customers?",
      "options": [
       "Many of them visit the bakery regularly",
-      "They all buy exactly the same bread",
+      "They all buy exactly the same bread daily",
       "They dislike talking in the morning",
       "They only come late in the evening"
      ],
@@ -367,7 +367,7 @@
      "options": [
       "It keeps water colder than a fridge",
       "It replaces the need for meals",
-      "It stops people feeling thirsty at all",
+      "It stops people from feeling thirsty at all",
       "It makes regular drinking easier to remember"
      ],
      "answer": 3,
@@ -492,7 +492,7 @@
       "Old songs connect generations and preserve memories",
       "Children should learn music only at home",
       "Grandparents sing better than young parents",
-      "Screens have completely replaced family singing"
+      "Screens have now completely replaced family singing"
      ],
      "answer": 0,
      "explain": {
@@ -874,7 +874,7 @@
       "Meals bought by the guests",
       "Food grown inside the hall",
       "Donations from local shops and farmers",
-      "Packages sent from other countries"
+      "Packages sent here from other countries"
      ],
      "answer": 2,
      "explain": {
@@ -891,7 +891,7 @@
      "q": "Why does the menu change each week?",
      "options": [
       "Guests vote for new dishes daily",
-      "Cooks dislike repeating any recipe",
+      "Cooks really dislike repeating any recipe",
       "The hall has no storage space",
       "It depends on donated food that arrives"
      ],
