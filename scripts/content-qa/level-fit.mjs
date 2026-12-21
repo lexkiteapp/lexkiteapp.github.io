@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { IRR } from '../lib/irregular.mjs';
 import { loadContent, ROOT } from '../lib/content-load.mjs';
 
 export const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], MIN_PCT = 0.95, OVER_GAP = 1;
@@ -32,12 +33,21 @@ export function forms(w) { // dạng gốc có thể (không cần từ điển 
   if (w.endsWith('ly')) { add(w.slice(0, -2)); if (w.endsWith('ily')) add(w.slice(0, -3) + 'y'); }
   return o;
 }
-export const rankOf = (lex, w) => { for (const c of forms(w)) if (lex.has(c)) return lex.get(c); return 0; };
+// Cấp của một dạng chữ đã có trong kho = cấp THẤP NHẤT giữa chính nó và từ gốc chắc chắn (số nhiều -s/-es/-ies, dạng bất quy tắc):
+// "minutes" (biên bản, C1) trong bài A2 là "minute"; "found" (sáng lập, B2) là quá khứ của "find". Không đổi tập từ đã biết/ngoài kho.
+const IRR_BASE = Object.fromEntries(Object.entries(IRR).flatMap(([b, fs]) => fs.split('|').map(f => [f, b])));
+export const rankOf = (lex, w) => {
+  let r = 0; for (const c of forms(w)) if (lex.has(c)) { r = lex.get(c); break; } if (!r) return 0;
+  const base = [IRR_BASE[w], /[^s]s$/.test(w) && w.slice(0, -1), w.endsWith('es') && w.slice(0, -2), w.endsWith('ies') && w.slice(0, -3) + 'y'];
+  for (const c of base) if (c && c.length >= 3 && lex.has(c)) r = Math.min(r, lex.get(c));
+  return r;
+};
 export function analyze(text, level, lex, taught = new Set()) {
   const L = topLevel(level); let known = 0, inLevel = 0, unknown = 0, total = 0, excused = 0; const over = new Map();
+  // từ đã dạy tính cả biến cách: bài dạy "stall" thì "stalls" cũng là đã dạy
   for (const w of tokens(text)) {
     total++; const r = rankOf(lex, w); if (!r) { unknown++; continue; }
-    known++; if (r <= L || taught.has(w)) { inLevel++; if (r > L) excused++; continue; }
+    known++; if (r <= L || forms(w).some(f => taught.has(f))) { inLevel++; if (r > L) excused++; continue; }
     if (r > L + OVER_GAP) over.set(w, r);
   }
   return { L, total, known, unknown, excused, pct: known ? inLevel / known : 1, over: [...over.keys()].sort() };
