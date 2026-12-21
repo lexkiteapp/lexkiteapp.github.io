@@ -33,7 +33,7 @@ import com.lexkite.app.ui.TopBarVariant
 /** A [GoalPlan] line (Vietnamese source key + variables) in the UI language. */
 private fun L10n.line(l: Essay.Line): String = l.vars.entries.fold(src(l.key)) { s, e -> s.replace("{${e.key}}", e.value) }
 
-/** P10 `#/goal` (web goal.js): exam readiness, per-skill diagnosis, the focused drill, this week's targets and the next mock test. Editing the goal (exam, target, date) follows in a later slice. [onOpen] receives the web route of the tapped item. */
+/** P10 `#/goal` (web goal.js; scores are decimals in plain Latin digits, so every number on this screen is – one screen never mixes two digit styles): exam readiness, per-skill diagnosis, the focused drill, this week's targets and the next mock test. Editing the goal (exam, target, date) follows in a later slice. [onOpen] receives the web route of the tapped item. */
 @Composable
 fun GoalScreen(r: GoalPlan.Readiness, weekly: GoalPlan.Weekly, week: GoalPlan.Week, onOpen: (String) -> Unit, onExit: () -> Unit) {
     val t = LocalL10n.current; val c = LocalLKColors.current
@@ -79,13 +79,13 @@ fun GoalScreen(r: GoalPlan.Readiness, weekly: GoalPlan.Weekly, week: GoalPlan.We
             }
             LKCard {
                 Text(t(L10nKey.goalWeekTargets), style = LKType.titlePill.toCompose(), color = c.onSurface, modifier = Modifier.semantics { heading() })
-                Text(t(L10nKey.goalDayOfWeek, mapOf("d" to week.dow + 1)) + " · " + t(L10nKey.goalHrsWeek, mapOf("hrs" to hrsText(weekly.hrs))), style = LKType.bodySm.toCompose(), color = c.onSurfaceVariant, modifier = Modifier.testTag("goal-week"))
+                Text(t(L10nKey.goalDayOfWeek, mapOf("d" to (week.dow + 1).toString())) + " · " + t(L10nKey.goalHrsWeek, mapOf("hrs" to hrsText(weekly.hrs))), style = LKType.bodySm.toCompose(), color = c.onSurfaceVariant, modifier = Modifier.testTag("goal-week"))
                 for ((k, name) in unitName) {
                     val need = weekly.t[k] ?: 0; val done = (week.out[k] ?: 0.0).toInt()
                     if (need > 0) Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(LKSpacing.spaceXs)) {
                         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                             Text(t(name), style = LKType.bodyMd.toCompose(), color = c.onSurface, modifier = Modifier.weight(1f))
-                            Text(t.num(done) + " / " + t.num(need), style = LKType.bodyMd.toCompose(), color = c.onSurfaceVariant, modifier = Modifier.testTag("goal-w-$k"))
+                            Text("$done / $need", style = LKType.bodyMd.toCompose(), color = c.onSurfaceVariant, modifier = Modifier.testTag("goal-w-$k"))
                         }
                         LKProgress(done.toFloat() / need, Modifier.fillMaxWidth(), c.primary)
                     }
