@@ -83,7 +83,7 @@ await w.PlayWordle.run(H, 'deck'); assert.ok(!$('.wg'), 'vb.flag.wordle=0 → kh
 w.localStorage.clear(); w.localStorage.setItem('lk.cfg', '{"v":{"wordle":"0"}}'); assert.equal(w.PlayWordle.on(), false, 'kill switch lk.cfg.v.wordle=0');
 w.localStorage.clear(); assert.equal(w.PlayWordle.on(), true, 'mặc định bật');
 // nối dây
-const bu = read('web/js/bundles.js'), sg = read('web/js/study-games.js'), sd = read('web/js/study.js'), ap = read('web/js/app.js');
+const bu = read('web/js/bundles.js'), sg = read('web/js/study-games.js'), sd = read('web/js/study.js'), ap = read('web/js/app.js') + '\n' + sd; // ô chế độ (modeTiles) nằm ở study.js
 assert.ok(/pwd: \[[^\]]*'cpack\/play-app\/play-wordle\.js'\]/.test(bu), 'gói lười pwd');
 assert.ok(/runWordle: src => App\.need\('pwd'\)/.test(sg) && /wordle: \{ em: '🔤'/.test(sd) && /\['wordle', '🔤'/.test(ap), 'có trong Luyện tập (MODES + ô chế độ)');
 assert.ok(!/[:\s(]#[0-9a-f]{3,8}\b/i.test(SRC.slice(SRC.indexOf('const CSS'), SRC.indexOf('const css ='))), 'CSS chỉ dùng token app (không mã màu cứng)');

@@ -1,10 +1,24 @@
 {
  "_note": "Tự sinh mỗi thứ Hai bởi scripts/seo/gsc.mjs (workflow seo-gsc.yml) từ Google Search Console 28 ngày. Lượt viết hằng tuần đọc file này TRƯỚC 2027-01-cpm-clusters.json, 2026-11-seo-program.json, briefs.json. type: write-brief = brief có sẵn chưa viết · new-brief = soạn brief mới (1 từ khoá chính/bài) · enrich = làm giàu bài đã có (không viết bài thứ 2) · refresh-title = sửa title/description theo truy vấn (không đổi slug) · cannibal = gộp/phân vai 2 URL · decline = điều tra trang tụt. gain = ước tính thêm lượt bấm/28 ngày · cpmShare = tỉ lệ hiển thị từ nhóm CPM cao (functions/api/_cpm.js) · score = gain × (1 + CPM_W × cpmShare), là khoá xếp hạng. Không tự sửa lịch đăng.",
- "generated": "2026-12-14",
- "source": "reports/seo/gsc-2026-12-14.json",
+ "generated": "2026-12-21",
+ "source": "reports/seo/gsc-2026-12-21.json",
  "range": {
-  "startDate": "2026-11-14",
-  "endDate": "2026-12-11"
+  "startDate": "2026-11-21",
+  "endDate": "2026-12-18"
  },
- "items": []
+ "items": [
+  {
+   "rank": 1,
+   "type": "decline",
+   "lang": "en",
+   "slug": null,
+   "page": "https://lexkite.com/",
+   "gain": 52,
+   "impressions": 38,
+   "position": 4.6,
+   "reason": "Hạng giữ nguyên mà hiển thị giảm: nhu cầu theo mùa hoặc mất truy vấn phụ – xem lại truy vấn trong GSC",
+   "cpmShare": 0,
+   "score": 52
+  }
+ ]
 }
