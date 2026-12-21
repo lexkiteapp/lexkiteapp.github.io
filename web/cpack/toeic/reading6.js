@@ -6,8 +6,8 @@
     /* ================= PART 5 ================= */
     { part: 5, title: 'Incomplete Sentences', instr: g.TQR[2],
       groups: [ { type: 'mcq', instr: '', items: [
-        { n: 101, q: 'The front desk staff at the Marbleton Suites responded ------- to the guest\'s complaint about the noise.', options: ['promptly', 'slowly', 'speedily', 'hurriedly'], a: 0, cue: 'responded -------',
-          explain: 'Cần trạng từ bổ nghĩa cho động từ "responded" → "promptly" (nhanh chóng, kịp thời). "prompt" là tính từ/động từ; "promptness" là danh từ (sự nhanh chóng); "prompting" là V-ing, không bổ nghĩa cho động từ.' },
+        { n: 101, q: 'The front desk staff at the Marbleton Suites responded ------- to the guest\'s complaint about the noise.', options: ['promptly', 'slowly', 'reluctantly', 'hurriedly'], a: 0, cue: 'responded -------',
+          explain: 'Cần trạng từ bổ nghĩa cho động từ "responded" → "promptly" (nhanh chóng, kịp thời). "slowly" (chậm chạp) và "reluctantly" (miễn cưỡng) trái với ý phục vụ tốt; "hurriedly" (vội vàng, hấp tấp) mang nghĩa tiêu cực.' },
         { n: 102, q: 'Mr. Velasco asked ------- assistant to review the loan documents before the meeting.', options: ['him', 'he', 'his', 'himself'], a: 2, cue: '------- assistant',
           explain: 'Trước danh từ "assistant" cần tính từ sở hữu → "his" (trợ lý của ông ấy). "he" là đại từ chủ ngữ; "him" là đại từ tân ngữ, không đứng trước danh từ; "himself" là đại từ phản thân.' },
         { n: 103, q: 'The new assembly line ------- operating next month, once the safety inspection is complete.', options: ['began', 'has begun', 'beginning', 'will begin'], a: 3, cue: 'next month',
@@ -28,7 +28,7 @@
           explain: 'Cụm "By the time + hiện tại đơn" chỉ mốc hoàn tất trong tương lai nên động từ cần chia ở thì tương lai hoàn thành "will have reviewed". Các phương án như "is going to review" hay "would have reviewed" không diễn tả hành động hoàn tất trước một thời điểm tương lai.' },
         { n: 111, q: 'Guests who wish to ------- their stay should inform the front desk by 10:00 A.M.', options: ['exceed', 'increase', 'extend', 'widen'], a: 2, cue: '------- their stay',
           explain: '"extend one\'s stay" = ở thêm, kéo dài thời gian lưu trú – cụm kết hợp rất hay gặp trong khách sạn. "increase" (tăng số lượng), "widen" (mở rộng chiều ngang), "exceed" (vượt quá) không đi với "stay".' },
-        { n: 112, q: 'The supervisor ------- team achieved the highest output this quarter will receive an award.', options: ['who', 'which', 'whom', 'where'], a: 2, cue: 'The supervisor ------- team',
+        { n: 112, q: 'The supervisor ------- team achieved the highest output this quarter will receive an award.', options: ['who', 'which', 'whose', 'where'], a: 2, cue: 'The supervisor ------- team',
           explain: 'Giữa danh từ "The supervisor" và danh từ "team" cần đại từ quan hệ chỉ sở hữu → "whose" (người giám sát mà đội của họ…). "who/whom" không đứng trước danh từ; "which" dùng cho vật.' },
         { n: 113, q: 'The new store layout is both attractive ------- easy for shoppers to navigate.', options: ['and', 'nor', 'or', 'but'], a: 0, cue: 'both attractive',
           explain: 'Cặp liên từ cố định "both … and …" (vừa … vừa …) → "and". "either" đi với "or"; "neither" đi với "nor"; "not only" đi với "but (also)".' },
@@ -152,8 +152,8 @@ We have chosen these early-morning hours to keep the -----(146)----- to our cust
             { n: 143, q: '(143)', options: ['performed', 'performing', 'perform', 'performance'], a: 1, cue: 'we will be -------',
               explain: 'Thì tương lai tiếp diễn "will be + V-ing" diễn tả việc đang diễn ra trong một khoảng thời gian ở tương lai → "will be performing" (sẽ đang tiến hành bảo trì). "performed" tạo bị động – sai vì có tân ngữ "maintenance"; "perform" sai dạng sau "be"; "performance" là danh từ.' },
             { n: 144, q: '(144)', options: ['rarely', 'usually', 'frequently', 'normally'], a: 3, cue: 'will continue to work',
-              explain: 'Trong câu "Debit and credit cards will continue to work ____ at stores and cash machines" cần một trạng từ chỉ tần suất bình thường, vì vậy "normally" là đáp án đúng. Các đáp án sai như "rarely", "frequently" hay "usually" không phản ánh ý nghĩa "theo cách thông thường" và làm câu trở nên không hợp lý.' },
-            { n: 145, q: '(145)', options: ['Online statements will become available on our portal within two weeks.', 'Account holders can still update their personal details at local branches.', 'Cardholders will receive alerts whenever unusual activity is detected.', 'Customers may also call our 24-hour phone line to check their balances.'], a: 3, cue: 'Debit and credit cards will continue to work',
+              explain: 'Trong câu "Debit and credit cards will continue to work ____ at stores and cash machines" cần trạng từ chỉ cách thức: "continue to work normally" = tiếp tục hoạt động bình thường → "normally". "rarely", "frequently", "usually" là trạng từ chỉ tần suất, làm câu không hợp lý.' },
+            { n: 145, q: '(145)', options: ['Online statements will become available on our portal within two weeks.', 'Account holders can update their personal details online at any time.', 'Cardholders will receive alerts whenever unusual activity is detected.', 'Customers may also call our 24-hour phone line to check their balances.'], a: 3, cue: 'Debit and credit cards will continue to work',
               explain: 'Đoạn văn liệt kê các phương thức khách hàng vẫn có thể sử dụng trong thời gian bảo trì dịch vụ trực tuyến, nên câu tiếp theo hợp lý nhất là bổ sung phương thức kiểm tra số dư qua điện thoại với liên từ nối "also". Các phương án khác lạc đề hoặc đề cập đến dịch vụ trực tuyến vốn đang tạm ngưng.' },
             { n: 146, q: '(146)', options: ['inconvenience', 'inconveniently', 'inconvenient', 'inconvenienced'], a: 0, cue: 'to keep the -------',
               explain: 'Sau mạo từ "the" cần danh từ → "inconvenience" (sự bất tiện); "keep the inconvenience as small as possible" = giảm thiểu bất tiện. "inconvenient" là tính từ; "inconveniently" là trạng từ; "inconvenienced" là phân từ.' }
@@ -377,7 +377,7 @@ Henrietta Vos`,
             { n: 179, q: 'In the e-mail, the phrase "adding up" in paragraph 1 is closest in meaning to', options: ['joining', 'being calculated', 'agreeing', 'increasing'], a: 3, cue: 'the fees are really adding up',
               explain: '"the fees are really adding up" = các khoản phí cộng dồn lại thành nhiều ≈ "increasing" (tăng lên). "being calculated" (được tính toán) là nghĩa đen của "add up" nhưng không hợp ngữ cảnh than phiền; "agreeing" (hợp lý, khớp – nghĩa của "add up" trong "it doesn\'t add up") và "joining" sai nghĩa.' },
             { n: 180, q: "What is most likely true about Ms. Vos's monthly fee?", options: ['The fee will rise to $50 next month.', 'The fee has already been waived.', 'It may not have to be paid.', 'The fee will be added to the September bill.'], a: 2, cue: "The monthly fee is waived for any month in which the account's average balance is above $20,000.",
-              explain: 'Kết hợp hai văn bản: phí hằng tháng được miễn ("waived") khi số dư trung bình trên $20,000, mà số dư của công ty bà luôn trên $25,000 → có thể không phải trả phí. $45 là phí gói Premier mà bà không cần; không có thông tin hoàn phí hay thu phí hai lần.' }
+              explain: 'Kết hợp hai văn bản: phí hằng tháng được miễn ("waived") khi số dư trung bình trên $20,000, mà số dư của công ty bà ở trên $25,000 trong phần lớn năm nay → có thể không phải trả phí. Không có thông tin phí tăng lên $50, phí đã được miễn sẵn hay bị cộng vào hóa đơn tháng Chín.' }
           ] } ] },
         { title: 'Invoice and E-mail', text:
 `Verdigris Interior Plants

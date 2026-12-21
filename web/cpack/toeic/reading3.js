@@ -7,7 +7,7 @@
     { part: 5, title: 'Incomplete Sentences', instr: g.TQR[2],
       groups: [ { type: 'mcq', instr: '', items: [
         { n: 101, q: 'The new accounting software will help the finance team process invoices more -------.', options: ['productive', 'productivity', 'efficacy', 'efficiently'], a: 3, cue: 'process invoices more',
-          explain: 'Cần trạng từ bổ nghĩa cho động từ "process" (dạng so sánh hơn "more + trạng từ") → "efficiently" (một cách hiệu quả). "efficient" là tính từ; "efficiency/efficiencies" là danh từ.' },
+          explain: 'Cần trạng từ bổ nghĩa cho động từ "process" (dạng so sánh hơn "more + trạng từ") → "efficiently" (một cách hiệu quả). "productive" là tính từ; "productivity" và "efficacy" là danh từ – không bổ nghĩa cho động từ.' },
         { n: 102, q: 'Ms. Okafor ------- the regional sales conference in Lisbon next month.', options: ['attended', 'has attended', 'was attending', 'will attend'], a: 3, cue: 'next month',
           explain: '"next month" (tháng sau) chỉ tương lai → "will attend". Các phương án còn lại là quá khứ đơn, hiện tại hoàn thành và quá khứ tiếp diễn – không đi với mốc thời gian tương lai.' },
         { n: 103, q: 'All visitors must sign in at the security desk ------- entering the building.', options: ['before', 'during', 'until', 'among'], a: 0, cue: 'sign in at the security desk',
@@ -20,10 +20,10 @@
           explain: 'Sau động từ liên kết "has been" cần tính từ làm bổ ngữ; "overwhelmingly" là trạng từ bổ nghĩa cho tính từ đó → "positive" (tích cực). "positively" là trạng từ; "positivity/positiveness" là danh từ.' },
         { n: 107, q: 'Harlow Electronics is ------- a new line of energy-saving refrigerators this spring.', options: ['including', 'involving', 'introducing', 'inquiring'], a: 2, cue: 'a new line of energy-saving refrigerators',
           explain: '"introduce a new line of products" = giới thiệu/ra mắt dòng sản phẩm mới → "introducing". "including" (bao gồm), "involving" (liên quan) không hợp nghĩa; "inquire" (hỏi) là nội động từ, cần "about".' },
-        { n: 108, q: 'Employees ------- wish to attend the leadership workshop should register by Friday.', options: ['that', 'who', 'where', 'when'], a: 1, cue: 'Employees ------- wish',
-          explain: 'Đại từ quan hệ thay cho người ("Employees") và làm chủ ngữ của "wish" → "who". "which" dùng cho vật; "whom" làm tân ngữ; "whose" cần danh từ theo sau.' },
+        { n: 108, q: 'Employees ------- wish to attend the leadership workshop should register by Friday.', options: ['which', 'who', 'where', 'when'], a: 1, cue: 'Employees ------- wish',
+          explain: 'Đại từ quan hệ thay cho người ("Employees") và làm chủ ngữ của "wish" → "who". "which" dùng cho vật; "where" chỉ nơi chốn, "when" chỉ thời gian.' },
         { n: 109, q: 'The renovation project was postponed ------- a shortage of construction materials.', options: ['as such', 'even though', 'due to', 'unless'], a: 2, cue: 'a shortage of construction materials',
-          explain: '‘due to’ là giới từ đi kèm danh từ chỉ nguyên nhân (a shortage of construction materials). Các lựa chọn còn lại là liên từ phải đi với mệnh đề, nên không phù hợp.' },
+          explain: '‘due to’ là giới từ đi kèm danh từ chỉ nguyên nhân (a shortage of construction materials). "even though" và "unless" là liên từ, phải đi với mệnh đề; "as such" (do đó) là cụm trạng từ, không đứng trước cụm danh từ.' },
         { n: 110, q: 'Ms. Lindqvist is responsible for ------- the company\'s social media accounts.', options: ['managing', 'manage', 'managed', 'manages'], a: 0, cue: 'is responsible for',
           explain: 'Sau giới từ "for" (be responsible for) động từ phải ở dạng V-ing → "managing". Các dạng nguyên mẫu, quá khứ, chia ngôi thứ ba không đứng sau giới từ.' },
         { n: 111, q: 'The hotel offers a free airport shuttle service for all ------- guests.', options: ['registers', 'registering', 'registration', 'registered'], a: 3, cue: 'guests',
@@ -37,7 +37,7 @@
         { n: 115, q: 'If the shipment ------- by Thursday, we will contact the supplier to request a refund.', options: ['will not arrive', 'does not arrive', 'did not arrive', 'not arriving'], a: 1, cue: 'we will contact',
           explain: 'Câu điều kiện loại 1: mệnh đề "If" dùng hiện tại đơn, mệnh đề chính dùng "will" → "does not arrive". Không dùng "will" trong mệnh đề If; "did not arrive" là loại 2; "not arriving" thiếu động từ chia.' },
         { n: 116, q: 'The guided factory tour lasts ------- ninety minutes and includes a product demonstration.', options: ['approximately', 'estimatedly', 'practically', 'calculatively'], a: 0, cue: 'ninety minutes',
-          explain: 'Cần trạng từ bổ nghĩa cho số lượng "ninety minutes" → "approximately" (khoảng, xấp xỉ). "approximate" là tính từ/động từ; "approximation" là danh từ.' },
+          explain: 'Cần trạng từ bổ nghĩa cho số lượng "ninety minutes" → "approximately" (khoảng, xấp xỉ). "estimatedly" và "calculatively" không phải từ chuẩn; "practically" (gần như) không dùng để ước lượng thời lượng kiểu này.' },
         { n: 117, q: 'Ms. Ferraro was promoted to senior editor in ------- of her outstanding work on the annual report.', options: ['regard', 'response', 'reference', 'recognition'], a: 3, cue: 'was promoted … outstanding work',
           explain: '"in recognition of" = để ghi nhận (thành tích) → hợp nghĩa thăng chức vì làm việc xuất sắc. "in regard to / in reference to / in response to" đều đi với "to", không đi với "of", và nghĩa cũng không phù hợp.' },
         { n: 118, q: 'The conference room on the fifth floor is too small to ------- more than twelve people.', options: ['participate', 'accommodate', 'consist', 'proceed'], a: 1, cue: 'more than twelve people',
@@ -55,7 +55,7 @@
         { n: 124, q: 'Ms. Nakamura has worked at Ostrander Bank ------- she graduated from university in 2015.', options: ['for', 'since', 'during', 'when'], a: 1, cue: 'has worked',
           explain: 'Thì hiện tại hoàn thành + "since + mệnh đề quá khứ" (kể từ khi) → "since she graduated". "for" đi với khoảng thời gian; "during" đi với danh từ; "when" không dùng với hiện tại hoàn thành để chỉ mốc bắt đầu.' },
         { n: 125, q: 'Before signing the lease, tenants should read the terms and conditions -------.', options: ['thoroughly', 'completeness', 'complete', 'more complete'], a: 0, cue: 'read the terms and conditions',
-          explain: 'Cần trạng từ bổ nghĩa cho động từ "read" (đứng sau tân ngữ) → "thoroughly" (kỹ lưỡng). "thorough/more thorough" là tính từ; "thoroughness" là danh từ.' },
+          explain: 'Cần trạng từ bổ nghĩa cho động từ "read" (đứng sau tân ngữ) → "thoroughly" (kỹ lưỡng). "complete/more complete" là tính từ; "completeness" là danh từ.' },
         { n: 126, q: 'The CEO\'s speech at the annual meeting was so ------- that many shareholders asked for a copy.', options: ['inspired', 'inspiration', 'inspiring', 'inspire'], a: 2, cue: 'speech … was so',
           explain: 'Tính từ đuôi -ing mô tả tính chất của vật gây ra cảm xúc: bài phát biểu "truyền cảm hứng" → "inspiring". "inspired" (đuôi -ed) mô tả cảm xúc của người; "inspiration" là danh từ; "inspire" là động từ.' },
         { n: 127, q: 'The software update is expected to be ------- to all users by the end of the month.', options: ['avail', 'availably', 'availability', 'available'], a: 3, cue: 'to be ------- to all users',
@@ -65,7 +65,7 @@
         { n: 129, q: 'It is essential that every employee ------- the updated safety guidelines before the inspection.', options: ['reviewed', 'reviews', 'review', 'is reviewing'], a: 2, cue: 'It is essential that',
           explain: 'Cấu trúc giả định "It is essential that + S + V nguyên mẫu" (không chia theo ngôi) → "review". Các phương án chia theo ngôi hoặc theo thì đều sai trong cấu trúc này.' },
         { n: 130, q: 'By the time the auditors arrive next week, the accounting department ------- all the necessary documents.', options: ['will have prepared', 'has been prepared', 'creates', 'had been prepared'], a: 0, cue: 'By the time the auditors arrive next week',
-          explain: '"By the time + hiện tại đơn" với mốc tương lai ("next week") → mệnh đề chính dùng tương lai hoàn thành "will have prepared" (sẽ đã chuẩn bị xong trước thời điểm đó). "had prepared" là quá khứ hoàn thành, dùng cho mốc quá khứ.' }
+          explain: '"By the time + hiện tại đơn" với mốc tương lai ("next week") → mệnh đề chính dùng tương lai hoàn thành "will have prepared" (sẽ đã chuẩn bị xong trước thời điểm đó). "has been prepared/had been prepared" là bị động, sai nghĩa và sai mốc thời gian; "creates" là hiện tại đơn, không diễn tả việc hoàn tất trước mốc tương lai.' }
       ] } ] },
 
     /* ================= PART 6 ================= */
@@ -240,8 +240,8 @@ Sincerely,
 Anneliese Brandt`,
           groups: [ { type: 'mcq', instr: 'Questions 154-157 refer to the following e-mail.', items: [
             { n: 154, q: 'Why did Ms. Brandt write the e-mail?', options: ['To confirm your seat reservation', 'To respond to a customer complaint', 'To provide travel insurance options', 'To update your frequent flyer status'], a: 1, cue: 'Thank you for contacting us about your flight',
-              explain: 'Email bắt đầu bằng lời cảm ơn và lời xin lỗi, cho thấy đây là phản hồi khiếu nại; các lựa chọn khác nói về việc thông báo, yêu cầu biên lai hoặc quảng cáo chương trình, không phù hợp với nội dung.' },
-            { n: 155, q: 'What happened to Mr. Moto\'s suitcase?', options: ['It was misplaced during transit.', 'It was delayed in Frankfurt.', 'It was never recovered.', 'It was sent to the wrong city.'], a: 3, cue: 'it was mistakenly loaded onto a flight to Seoul',
+              explain: 'Email bắt đầu bằng lời cảm ơn và lời xin lỗi, cho thấy đây là phản hồi khiếu nại; các lựa chọn khác nói về xác nhận đặt chỗ, bảo hiểm du lịch hoặc hạng khách hàng thường xuyên, không phù hợp với nội dung.' },
+            { n: 155, q: 'What happened to Mr. Moto\'s suitcase?', options: ['It was damaged during transit.', 'It was delayed in Frankfurt.', 'It was never recovered.', 'It was sent to the wrong city.'], a: 3, cue: 'it was mistakenly loaded onto a flight to Seoul',
               explain: 'Vali bị chất nhầm lên chuyến bay đi Seoul → bị gửi đến sai thành phố (D). Vali sau đó đã được giao đến khách sạn ở Osaka nên không mất hẳn (C); không có thông tin hư hỏng (A).' },
             { n: 156, q: 'What will Mr. Moto receive within ten business days?', options: ['A reimbursement', 'His suitcase', 'A free ticket', 'A new rewards card'], a: 0, cue: 'A payment of €185 has been approved and will be transferred to your bank account within ten business days',
               explain: 'Khoản €185 bồi hoàn chi phí mua quần áo, đồ dùng cá nhân sẽ được chuyển trong 10 ngày làm việc → reimbursement (khoản hoàn tiền) (A). Vali đã được giao ngày 30/8 (B sai).' },
@@ -256,7 +256,7 @@ One of the city's largest providers, WorkNest, opened its fourth location last m
 However, not everyone is convinced. Some business owners say that shared offices can be noisy and lack privacy. In response, WorkNest has installed soundproof phone booths at all of its locations.`,
           groups: [ { type: 'mcq', instr: g.TQR[8], items: [
             { n: 158, q: g.TQR[3], options: ['The demolition of an old warehouse', 'The growing use of shared workspaces', 'The renovation of a historic library', 'A report on regional manufacturing trends'], a: 1, cue: 'Shared office spaces are becoming increasingly popular',
-              explain: 'Câu chủ đề: văn phòng dùng chung ngày càng phổ biến với doanh nghiệp nhỏ → B. Nhà máy dệt cũ chỉ là địa điểm của WorkNest; quán café là một tiện ích; khảo sát là của Phòng Thương mại về các công ty, không riêng kế toán.' },
+              explain: 'Câu chủ đề: văn phòng dùng chung ngày càng phổ biến với doanh nghiệp nhỏ → B. Bài không nói về phá dỡ nhà kho hay cải tạo thư viện; nhà máy dệt cũ chỉ là địa điểm của WorkNest, không phải báo cáo về ngành sản xuất.' },
             { n: 159, q: 'According to Mr. Reyes, why do members like WorkNest?', options: ['It is located near public transportation.', 'It does not require long-term commitments.', 'It offers free meals.', 'It provides business training.'], a: 1, cue: 'They can rent a desk one month at a time instead of signing a long-term lease',
               explain: 'Ưu điểm lớn nhất là sự linh hoạt: thuê theo từng tháng thay vì ký hợp đồng dài hạn → "does not require long-term commitments" (B). Các lựa chọn khác không được nhắc đến.' },
             { n: 160, q: 'What has WorkNest done to address a concern?', options: ['It has introduced a loyalty rewards program.', 'It has added a rooftop café for members.', 'It has installed quiet spaces for phone calls.', 'It has upgraded its internet bandwidth throughout the building.'], a: 2, cue: 'WorkNest has installed soundproof phone booths',
@@ -327,7 +327,7 @@ Merchandise may be returned within 30 days with this receipt. Service fees are n
             { n: 167, q: 'What is indicated about Ms. Vasquez?', options: ['She paid in cash.', 'She is a member of a store program.', 'She bought a new piano.', 'She works at Halloran Music Supply.'], a: 1, cue: 'Member discount (10% on merchandise only)',
               explain: 'Hóa đơn có dòng "Member discount" (giảm giá cho hội viên) → cô Vasquez là hội viên của cửa hàng. Cô trả bằng thẻ tín dụng ("credit card"), không phải tiền mặt; cô mua giá đỡ đàn và bàn đạp, không mua đàn mới.' },
             { n: 168, q: 'What will most likely happen on August 14?', options: ['A new instrument will be showcased tomorrow.', 'Ms. Vasquez will schedule a lesson.', 'A piano bench will be shipped next week.', "A technician will visit Ms. Vasquez's home."], a: 3, cue: 'Home visit scheduled: Thursday, August 14',
-              explain: '"Piano tuning service (home visit)" và "Home visit scheduled: Thursday, August 14" → ngày 14/8 sẽ có thợ đến nhà lên dây đàn. Không có thông tin về đợt giảm giá, việc trả lại bàn đạp hay giao giá đỡ đàn.' }
+              explain: '"Piano tuning service (home visit)" và "Home visit scheduled: Thursday, August 14" → ngày 14/8 sẽ có thợ đến nhà lên dây đàn. Không có thông tin về việc trưng bày nhạc cụ mới, đặt lịch học hay giao ghế đàn.' }
           ] } ] },
         { title: 'Online chat discussion', text:
 `Folasade Adeyemi [10:02 A.M.]: Good morning. Harbison Pharmaceuticals has asked us to translate its product safety manual into Spanish and Portuguese by Friday instead of next Wednesday.
@@ -344,9 +344,9 @@ Folasade Adeyemi [10:18 A.M.]: Great. I'll let Harbison know we can meet the new
             { n: 169, q: g.TQR[18], options: ['Completing a project sooner than planned', 'Discussing a change in project scope', 'Assigning tasks for a new client', 'Evaluating a software translation tool'], a: 0, cue: 'by Friday instead of next Wednesday',
               explain: 'Khách hàng muốn bản dịch xong "by Friday instead of next Wednesday" (thứ Sáu thay vì thứ Tư tuần sau) và cả nhóm phân công để kịp → hoàn thành dự án sớm hơn dự kiến. Phí làm gấp do khách tự đề nghị, không có thương lượng giá; tờ quảng cáo chỉ là việc phụ được chuyển cho người khác.' },
             { n: 170, q: 'What will Ms. Lambert most likely do this week?', options: ['Proofread a contract for Acme Corp', 'Schedule a meeting with the client', 'Work on a document for Delmont Tours', 'Compile a list of references'], a: 2, cue: 'I can finish the brochure.',
-              explain: 'Yvette nói “I can finish the brochure”, vì cô chỉ có hợp đồng chỉnh sửa nên sẽ làm tài liệu cho Delmont Tours. Việc liên hệ quản lý dự án là nhiệm vụ của Adeyemi, nên lựa chọn “Contact a project manager” không đúng.' },
+              explain: 'Yvette nói “I can finish the brochure”, vì cô chỉ có hợp đồng chỉnh sửa nên sẽ làm tài liệu cho Delmont Tours. Cô có hợp đồng cần đọc soát nhưng không có thông tin đó là của Acme Corp; việc liên hệ khách hàng là của Adeyemi.' },
             { n: 171, q: 'At 10:15 A.M., what does Ms. Adeyemi most likely mean when she writes, "Not that I know of"?', options: ['She is not aware of an existing list of terms.', "She is unsure whether the project budget has been approved.", 'She has not yet received the client\'s final specifications.', 'She cannot confirm the availability of a native‑language editor.'], a: 0, cue: 'Not that I know of.',
-              explain: 'Cô trả lời “Not that I know of” khi được hỏi về bảng thuật ngữ, nghĩa là cô không biết có bảng nào tồn tại; các đáp án còn lại đề cập đến thời hạn, tài liệu hoặc khả năng giới thiệu dịch giả, không phù hợp với ngữ cảnh.' }
+              explain: 'Cô trả lời “Not that I know of” khi được hỏi về bảng thuật ngữ, nghĩa là cô không biết có bảng nào tồn tại; các đáp án còn lại đề cập đến ngân sách, yêu cầu kỹ thuật của khách hoặc biên tập viên bản ngữ, không phù hợp với ngữ cảnh.' }
           ] } ] },
         { title: 'Article', text:
 `Ferry Operator to Go Electric
@@ -440,9 +440,9 @@ Our company needed temporary workspace for ten new data analysts while our main 
 My only complaint concerns billing. The first invoice did not include the discount we were promised for a long-term rental, and it took several phone calls to have it corrected. Still, I would recommend Larkspur to any business that needs furniture in a hurry.`,
           groups: [ { type: 'mcq', instr: 'Questions 181-185 refer to the following advertisement and online review.', items: [
             { n: 181, q: 'What is indicated about Larkspur Office Rentals?', options: ['It sells brand‑new furniture for permanent office use.', 'It operates multiple showrooms across the metropolitan area.', 'It provides interior design consulting for all customers.', 'It sets up furniture at no extra cost within the city.'], a: 3, cue: 'with free delivery and setup anywhere within the city limits',
-              explain: 'Quảng cáo nêu "free delivery and setup anywhere within the city limits" → giao và lắp đặt miễn phí trong thành phố. Công ty cho thuê chứ không bán đồ cũ; chỉ có một phòng trưng bày ở 90 Fenwick Road; không nhắc đến tư vấn thiết kế.' },
+              explain: 'Quảng cáo nêu "free delivery and setup anywhere within the city limits" → giao và lắp đặt miễn phí trong thành phố. Công ty cho thuê chứ không bán đồ nội thất mới; chỉ có một phòng trưng bày ở 90 Fenwick Road; không nhắc đến tư vấn thiết kế.' },
             { n: 182, q: 'Which package did Quillon Analytics most likely rent?', options: ['The Basic package', 'The Advanced package', 'The Premium package', 'The Studio package'], a: 3, cue: 'We rented the package with standing desks',
-              explain: 'Quả đánh giá cho biết họ đã thuê gói có bàn đứng điều chỉnh và tủ lưu trữ, chỉ gói Studio có những yếu tố này. Các gói Basic, Advanced và Premium không có bàn đứng điều chỉnh hay tủ lưu trữ, vì vậy không phù hợp.' },
+              explain: 'Bài đánh giá cho biết họ đã thuê gói có bàn đứng điều chỉnh và tủ lưu trữ, chỉ gói Studio có những yếu tố này. Bảng giá không có gói Basic, Advanced hay Premium, vì vậy các lựa chọn đó sai.' },
             { n: 183, q: 'How much should Quillon Analytics have been charged per month?', options: ['$756.50', '$720.00', '$845.00', '$1,015.00'], a: 0, cue: 'The first invoice did not include the discount we were promised for a long-term rental',
               explain: 'Giá gói Studio là 890 $, và vì thuê 4 tháng (≥3 tháng) được giảm 15 %, nên mức phí thực tế là 890 × 0,85 = 756,50 $. Các mức giá khác không tính giảm giá thời gian thuê.' },
             { n: 184, q: 'What is suggested about the repair mentioned in the review?', options: ['It was charged to Quillon Analytics.', 'It required a replacement cabinet.', 'It was completed within the time stated in the advertisement.', 'It took place during the first month of the rental.'], a: 2, cue: 'a technician fixed it the next day',
@@ -594,11 +594,11 @@ Best regards,
 Lucinda Aurelio`,
           groups: [ { type: 'mcq', instr: 'Questions 196-200 refer to the following price list, booking form, and e-mail.', items: [
             { n: 196, q: 'Why did Ms. Aurelio add a charge of $200?', options: ['The session will provide video clips together with the photographs.', 'More people will be photographed than the session normally covers.', 'The final images will be supplied in a password‑protected online gallery.', 'All portraits will be taken using studio flash lighting.'], a: 1, cue: 'Because you would like 20 people photographed rather than 15',
-              explain: 'Kết hợp ba văn bản: bảng giá ghi buổi chụp chân dung "up to 15 people"; phiếu đặt yêu cầu "at least 20 staff members"; e-mail giải thích phụ phí $200 vì "20 people… rather than 15" → số người vượt mức gói. Sự kiện chỉ nửa ngày và khách chưa yêu cầu chỉnh ảnh gấp.' },
+              explain: 'Kết hợp ba văn bản: bảng giá ghi buổi chụp chân dung "up to 15 people"; phiếu đặt yêu cầu "at least 20 staff members"; e-mail giải thích phụ phí $200 vì "20 people… rather than 15" → số người vượt mức gói. Không có thông tin về video, thư viện ảnh có mật khẩu hay đèn flash studio.' },
             { n: 197, q: "Why was $100 deducted from Mr. Hauer's total?", options: ['He provided a credit card guarantee.', 'He referred another company to the studio.', 'He requested black‑and‑white photos only.', 'He booked two services for the same date.'], a: 3, cue: 'Clients who book two or more services for the same date receive $100 off the total.',
-              explain: 'Khách hàng đặt hai dịch vụ vào cùng ngày nên được giảm 100 $, vì vậy tổng cộng là 1 650 $. Các lý do khác như đặt cọc sớm, là khách hàng cũ hay từ chối dịch vụ nhanh không được đề cập trong bảng giá.' },
+              explain: 'Khách hàng đặt hai dịch vụ vào cùng ngày nên được giảm 100 $, vì vậy tổng cộng là 1 650 $. Các lý do khác (bảo lãnh bằng thẻ tín dụng, giới thiệu khách hàng khác, chỉ chụp ảnh đen trắng) không được đề cập.' },
             { n: 198, q: 'How much will Mr. Hauer most likely have to pay to confirm the booking?', options: ['$495', '$450', '$525', '$330'], a: 0, cue: 'A 30% deposit is required to confirm any booking.',
-              explain: 'Kết hợp bảng giá và e-mail: cần đặt cọc 30% để xác nhận; tổng tiền là $1,650 → 1,650 × 30% = $495. $450 là 30% của $1,500 (chưa tính phụ phí và giảm giá) – bẫy tính sai.' },
+              explain: 'Kết hợp bảng giá và e-mail: cần đặt cọc 30% để xác nhận; tổng tiền là $1,650 → 1,650 × 30% = $495. $450 không ứng với cách tính đúng nào (30% của giá gốc $1,550 là $465).' },
             { n: 199, q: 'In the e-mail, the word "arrange" in paragraph 2 is closest in meaning to', options: ['adapt', 'put in order', 'organize', 'settle'], a: 2, cue: 'I can arrange it for an extra fee',
               explain: '"I can arrange it for an extra fee" = tôi có thể sắp xếp/tổ chức việc gửi ảnh sớm hơn với phụ phí → "arrange" nghĩa là tổ chức, lo liệu (organize). Nghĩa "xếp theo thứ tự" (như sắp xếp đồ vật) hay "chuyển thể" không hợp ngữ cảnh.' },
             { n: 200, q: 'What is suggested about Tidewell Renewable Energy?', options: ['It has used Aurelio Studios before.', 'It is launching a product on June 12.', 'It has fewer than 15 employees.', 'It recently moved its headquarters.'], a: 1, cue: 'Event coverage, half day (afternoon product launch)',
