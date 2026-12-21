@@ -59,7 +59,7 @@
   const isFunc = w => !!(window.Distract && Distract.isFunc(w));
   function learnedPct(t) {
     const ws = t.words.filter(w => !isFunc(w)); // and/of/the không có thẻ
-    return ws.length ? ws.filter(w => { const c = state.cards[w.word.toLowerCase()]; return c && c.srs.last; }).length / ws.length : 0;
+    return ws.length ? ws.filter(w => { const c = state.cards[Core.keyOf(w.word)]; return c && c.srs.last; }).length / ws.length : 0;
   }
   function unitState(S, stg) { // S/stg: chặng + chặng bắt đầu của gói học khác (tracks.js); mặc định lộ trình IELTS gốc
     const list = S ? S.flatMap(s => s.units.map(u => ({ stage: s, topic: App.topicOf(u) })).filter(x => x.topic)) : unitsFlat();

@@ -144,7 +144,7 @@
 
   // Từ khó nhất phiên [U2d]: trong các từ bấm "Quên", chọn từ có số lần quên (lapses) cao nhất
   function hardestOf(missed) {
-    const list = [...new Set(missed || [])], card = w => state.cards[String(w).toLowerCase()] || state.cards[w] || null;
+    const list = [...new Set(missed || [])], card = w => state.cards[Core.keyOf(w)] || null;
     if (!list.length) return null;
     let w = list[0], c = card(w);
     list.slice(1).forEach(x => { const cx = card(x); if (((cx && cx.srs.lapses) || 0) > ((c && c.srs.lapses) || 0)) { w = x; c = cx; } });
@@ -704,7 +704,7 @@
   function runLearn(src) {
     const fl = window.FirstLesson && FirstLesson.plan(src, pool(src, 1), state, picOk, shuffle), list = fl ? fl.items : pool(src, 1);
     // Ưu tiên từ chưa thuộc
-    const rank = w => { const c = state.cards[w.word.toLowerCase()]; return c ? SRS.mastery(c.srs) : -1; };
+    const rank = w => { const c = state.cards[Core.keyOf(w.word)]; return c ? SRS.mastery(c.srs) : -1; };
     const items = fl ? list : shuffle(list).sort((a, b) => rank(a) - rank(b)).slice(0, Math.min(8, list.length));
     if (!items.length) return emptySource(src);
     const stage = new Map(items.map(w => [w.word, 0])); // 0: chọn nghĩa, 1: chọn từ, 2: gõ từ, 3: xong

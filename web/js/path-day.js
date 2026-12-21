@@ -11,7 +11,7 @@
   let REC = null; // { [dayId]: { s: ['learn', …], done: ts } }
   const load = () => REC ? Promise.resolve(REC) : Core.Store.get('pathDays', {}).then(v => (REC = v || {})).catch(() => (REC = {}));
   const save = () => Core.Store.set('pathDays', REC).catch(() => {});
-  const learned = w => { const c = state.cards[w.word.toLowerCase()]; return !!(c && c.srs && c.srs.last); };
+  const learned = w => { const c = state.cards[Core.keyOf(w.word)]; return !!(c && c.srs && c.srs.last); };
   const allLearned = ws => { const c = g.Distract ? ws.filter(w => !Distract.isFunc(w)) : ws; return (c.length ? c : ws).every(learned); }; // từ ngữ pháp thuần không có thẻ
   const today = () => (state.game.days || {})[Core.todayKey()] || {};
 

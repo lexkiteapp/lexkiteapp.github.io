@@ -89,7 +89,7 @@
   };
 
   function editCard(word, after) {
-    const c = state.cards[word.toLowerCase()];
+    const c = state.cards[Core.keyOf(word)];
     if (!c) return;
     modal(`<h2>${t('Sửa “{w}”', { w: esc(c.word) })}</h2>
       <div class="stack">
@@ -110,7 +110,7 @@
     $('#eReset').onclick = async () => { c.srs = SRS.newState(); await Cards.update(c); closeModal(); updateChrome(); toast(t('Thẻ sẽ được học lại như từ mới')); after && after(); };
     $('#eDel').onclick = async () => {
       if (!await LXDialog.confirm(t('Xóa “{w}” khỏi sổ từ?', { w: c.word }))) return;
-      await Cards.remove(c.word); delete state.cards[c.word.toLowerCase()]; closeModal(); updateChrome(); if (window.Sync) Sync.schedule(); routes.deck(new URLSearchParams());
+      await Cards.remove(c.word); delete state.cards[Core.keyOf(c.word)]; closeModal(); updateChrome(); if (window.Sync) Sync.schedule(); routes.deck(new URLSearchParams());
     };
   }
   App.shareDeck = shareDeck; App.editCard = editCard;
