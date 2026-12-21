@@ -1,5 +1,5 @@
 // Test cổng đúng cấp (level-fit): cấp khoảng/"+", biến cách, từ đã dạy, ngưỡng 95 %, từ vượt cấp > 1 bậc, baseline chỉ giảm. Kho từ giả, không mạng.
-import { topLevel, forms, analyze, check, bad, shape, unitsOf } from '../content-qa/level-fit.mjs';
+import { topLevel, forms, analyze, check, bad, shape, unitsOf, rankOf } from '../content-qa/level-fit.mjs';
 let fails = 0; const ok = (c, m) => { console.log(`${c ? '✓' : '✗'} ${m}`); if (!c) fails++; };
 const lex = new Map([['the', 1], ['dog', 1], ['run', 1], ['big', 1], ['happy', 2], ['farm', 2], ['pollinator', 4], ['yield', 4], ['conditioning', 3]]);
 ok(topLevel('B1') === 3 && topLevel('B2–C1') === 5 && topLevel('B1+') === 4 && topLevel('B1-B2') === 4 && topLevel('x') === 0, 'topLevel: đơn, khoảng (đầu trên), "+" = cấp kế');
@@ -52,4 +52,11 @@ ok(check(unitsOf(CAM(HARD)), lex, {}).errs.some(e => /cam:a2-tx#rw/.test(e)), 'n
 cu = unitsOf(CAM('happy farm')); cu[1].text += ' ' + HARD;
 ok(check(cu, lex, {}).errs.some(e => /cam:a2-tx#listen/.test(e)), 'nhồi lời thoại C1 vào bài nghe đề A2 → đỏ');
 ok(check(unitsOf({ CAMBRIDGE: [{ id: 'x', rw: { parts: [{ text: PAD }] } }] }), lex, {}).errs.some(e => /nhãn cấp/.test(e)), 'đề Cambridge thiếu nhãn cấp → đỏ');
+// ---- Đo đúng hơn, không nới (22/12): dạng số nhiều/bất quy tắc lấy cấp của từ gốc; từ đã dạy tính cả biến cách ----
+const lx = new Map([...lex, ['minutes', 4], ['minute', 1], ['found', 4], ['find', 1], ['hiss', 5], ['his', 1], ['stall', 4], ['weed', 4], ['we', 1]]);
+ok(rankOf(lx, 'minutes') === 1 && rankOf(lx, 'found') === 1, '"minutes" = minute (A1), "found" = find (A1) – không còn dương tính giả');
+ok(rankOf(lx, 'hiss') === 5 && rankOf(lx, 'weed') === 4 && rankOf(lx, 'pollinators') === 4 && rankOf(lx, 'zorblax') === 0, 'không hạ cấp nhầm: hiss ≠ his, weed ≠ we; từ khó vẫn khó; từ ngoài kho vẫn ngoài kho');
+a = analyze(PAD + 'the stalls', 'A1', lx, new Set(['stall'])); ok(!a.over.length && !bad(a), 'bài dạy "stall" → "stalls" là từ đã dạy');
+a = analyze(PAD + 'the stalls', 'A1', lx); ok(a.over.join() === 'stalls' && bad(a), 'không có trong danh sách từ của bài → vẫn đỏ');
+ok(one(U('m', HARD, 'A1', new Set(['pollinator', 'yield']))).some(e => /được miễn/.test(e)), 'nhồi từ khó (kể cả dạng số nhiều) qua danh sách từ → vẫn bị trần 12 % chặn');
 process.exit(fails ? 1 : 0);
