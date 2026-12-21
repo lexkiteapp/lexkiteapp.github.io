@@ -1,6 +1,6 @@
 # Kiểm chứng sự thật & độ đúng nội dung – 21/12/2026
 
-> TL;DR: Soát ≈3.800 câu hỏi, ≈1.000 khối giải thích ngữ pháp và 166 bài đọc/passage: 24 lỗi chắc chắn đã sửa (1 khoá sai, 5 câu "Phần nào sai?" lệch phương án, 7 câu 2 đáp án đúng…), 39 mục cần kiểm ở §4; không có sai sự kiện hay nội dung nhạy cảm trong bài đọc.
+> TL;DR: Soát ≈3.800 câu hỏi, ≈1.000 khối giải thích ngữ pháp và 166 bài đọc/passage: 24 lỗi chắc chắn đã sửa (1 khoá sai, 5 câu "Phần nào sai?" lệch phương án, 7 câu 2 đáp án đúng…), 39 mục cần kiểm ở §4; không có sai sự kiện hay nội dung nhạy cảm trong bài đọc. Vòng 2 (§7): 32/39 mục cần kiểm đã sửa; soát thêm ≈4.050 mục (vocab, nghe, Cambridge B1/B2, TOEFL) → 33 chỗ sửa ở 3 PR, vocab chỉ ghi nhận.
 
 Gốc soát: `main` @ 551f799279. Nhật ký trước: `docs/audits/grammar-2026-10.md`, `docs/audits/exams-2026-11.md`.
 
@@ -126,3 +126,49 @@ Kèm theo: đổi khoá dịch tương ứng trong `content/i18n/strings.json`, 
 
 ## 6. Cổng đã chạy trên bản sửa
 `content-check` ✓ (0 lỗi) · `content-qa/gate` ✓ · `level-fit` ✓ · `content-qa/bank-audit` ✓ · `vi-in-en` ✓ (0 chuỗi thiếu en) · `size-budget` ✓. `content-score` chưa chạy được đầy đủ ở máy soát (checkout thưa) – để CI xác nhận.
+
+## 7. Vòng 2 (21/12, sau khi coordinator ghi nhận #4908/#4909)
+
+### 7.1 Xử lý 39 mục "cần kiểm" của §4 – PR #4939
+Đối chiếu Swan *Practical English Usage*, Cambridge Dictionary/Grammar, Oxford Learner's: **32 mục đã sửa** (42 chỗ sửa + 21 khoá en), **7 mục giữ "cần kiểm"**:
+
+| Mục còn mở | Lý do chưa sửa |
+|---|---|
+| `lessons-g4.js:126/154`, `mastery.js:624/630/641/655` – "must not" suy đoán | AmE chấp nhận "must not have" suy đoán, BrE dùng "can't have"; cần owner chốt chuẩn BrE hay AmE |
+| `foundation.js` questions quiz#12 | Hai cách đọc đều có căn cứ; cần viết lại câu, không chỉ sửa khoá |
+| Phương án trùng "This/this" | Đổi phương án làm lệch `sig` thẻ AI; để lượt viết lại bank |
+| `lessons-g4.js:83` ví dụ công thức, `:507` dấu câu | Vấn đề trình bày, không sai nghĩa |
+| Nhãn (A)–(D) lệch thứ tự phương án (16 câu) | App không in chữ cái trên nút nên chưa chấm sai; sửa cần đổi cách xoay đáp án |
+
+### 7.2 Mẫu mở rộng ≈ 4.050 mục
+
+| Cụm | Đã soát | Chắc chắn | Cần kiểm | Xử lý |
+|---|---|---|---|---|
+| Vocab ví dụ `web/cpack/lib/ngsl.js`, `awl.js` | 2.818 mục từ (ví dụ + nghĩa + VI + IPA) | 4 | 14 | Chỉ ghi nhận (xem dưới) |
+| Bài nghe IELTS test 1–10 | 400 câu, 428 đoạn | 11 | 12 | PR #4942 (14 chỗ sửa) |
+| Cambridge B1 t1–t3 | 177 câu, 340 đoạn | 5 | 5 | PR #4945 (9 chỗ sửa) |
+| Cambridge B2 t1–t2 | 164 câu, 63 đoạn | 4 | 9 | Chuyển phiên cam-b2c1 (file thuộc phiên đó) |
+| TOEFL data1–7 | 489 mục, ≈355 đoạn | 3 | 10 | PR #4944 (10 chỗ sửa) |
+
+**Vocab – không sửa trong đợt này.** Câu ví dụ là nguồn của `web/packs/sent/<lang>`, `content/lexicon/vimg-scenes.json` (ảnh từ vựng), gói extension và gói nói; đổi một câu phải dịch lại 14 ngôn ngữ và có thể lệch ảnh. Cần một lượt riêng:
+
+| Dòng `ngsl.js`/`awl.js` | Vấn đề | Đề xuất · nguồn |
+|---|---|---|
+| ngsl:922 encourage | IPA /ɪnˈkʊrɪdʒ/ sai nguyên âm | /ɪnˈkʌrɪdʒ/ (Cambridge Dictionary) – sửa ở `content/lexicon/ipa-review.json` |
+| ngsl:1082 straight *adj* | Ví dụ "Go straight on" là trạng từ | "We drew a straight line across the page." |
+| ngsl:1100 alternative *n* | Ví dụ "an alternative route" là tính từ | "Is there an alternative to this medicine?" |
+| ngsl:1385 opposite *adj* | Ví dụ "opposite the post office" là giới từ | "…on the opposite side of the street." |
+| ngsl:92 most, :257 less, :406 further, :1171 south, :1810 online | Từ loại ghi không khớp cách dùng trong ví dụ | Cần kiểm từng mục |
+| ngsl:625 store, :815 shall, :1079 collect, :1991 premise | VI chưa sát nghĩa của ví dụ | Cần kiểm |
+| ngsl:2199 album, :2248 substance ("Water is the most common substance…") | Ví dụ khẳng định quá mức | Cần kiểm |
+| awl:436 "Few small businesses survive…", awl:422 "Rail is the most energy-efficient mode…" | Số liệu/so sánh tuyệt đối không nguồn | Nên giảm mức khẳng định |
+| awl:317 whereas ("Men tend to overestimate…") | Khái quát theo giới – nhạy cảm | Nên đổi ví dụ trung tính |
+
+**Bài nghe – còn "cần kiểm" (không sửa vì transcript đã có audio):** thứ tự thông tin so với thứ tự câu hỏi ở t2 P3, t3 P3, t4 P3; t1 P1 ngày 13th/15th; t3 P4 "Since the 1950s" (kính nổi – Pilkington công bố 1959, đúng nhưng mơ hồ); t9 P4 hải đăng Pharos "tallest"; đề ghi "ONE WORD ONLY" nhưng đáp án là số (t1 q35, t2 q36/q38, t5 q35); t1 q21 "main", t3 q13 "your own", t2 q23 lời giải ghi "bài viết".
+
+**Cambridge B1 – còn "cần kiểm":** t3 L P1 q6 (đáp án "classroom" suy từ "Room Nine", transcript có audio).
+
+**TOEFL – còn "cần kiểm":** data1 bài ong mật (kích thước cửa tổ, "roughly half"), data7 q35 cách diễn đạt, "were for all persons", IPA paths /pɑːðz/, thuật ngữ "mệnh đề quan hệ rút gọn".
+
+### 7.3 Cổng vòng 2
+Mỗi PR: `content-check` 0 lỗi · `syntax-check` · `vi-lint` · `size-budget`; #4939 thêm `vi-in-en` 0 thiếu, `level-fit`, `bank-audit`; #4945 thêm `cambridge.mjs`. `explain-check` 93% (cảnh báo có sẵn, bot dịch đêm bù). `content-score` do CI xác nhận.
