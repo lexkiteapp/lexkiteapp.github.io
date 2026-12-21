@@ -6,9 +6,9 @@ const ROOT = 'web/js', SKIP = /\/(i18n\/(?!en)|notes\/)|vi-check\.js$|dictionary
 const dict = fs.readFileSync(path.join(ROOT, 'dictionary.js'), 'utf8');
 const TYPO = JSON.parse(dict.match(/const VI_TYPO = (\{[^}]*\})/)[1]);
 const OLD = /(?<![\p{L}q])(?:[bcdđghklmnprstvx]|ch|kh|ng|nh|ph|th|tr)?(oà|oá|oả|oã|oạ|oè|oé|oẻ|oẽ|oẹ|uỳ|uý|uỷ|uỹ|uỵ)(?!\p{L})/giu;
-// Dấu thanh đặt nhầm lên o trong vần oa + phụ âm cuối (đọan → đoạn, hòan → hoàn): 156 chỗ lọt tới 21/12 vì bảng VI_TYPO không liệt kê hết.
-const MISTONE = /(?<![\p{L}])((?:[bcdđghklmnpqrstvx]|ch|gh|kh|ng|ngh|nh|ph|th|tr)?)([òóỏõọ])a(ng|nh|ch|n|c|t|m|p)(?![\p{L}])/giu, TONE_A = { ò: 'à', ó: 'á', ỏ: 'ả', õ: 'ã', ọ: 'ạ' };
-const fixTone = s => s.replace(MISTONE, (m, i, o, f) => i + (o === o.toLowerCase() ? 'o' : 'O') + TONE_A[o.toLowerCase()] + f);
+// Dấu thanh đặt nhầm lên o trong vần oa + phụ âm cuối (đọan → đoạn, lọai → loại) và lên u trong uy + phụ âm cuối (búyt → buýt): 156 chỗ lọt tới 21/12 vì bảng VI_TYPO không liệt kê hết.
+const MISTONE = /(?<![\p{L}])((?:[bcdđghklmnpqrstvx]|ch|gh|kh|ng|ngh|nh|ph|th|tr)?)([òóỏõọ])a(ng|nh|ch|n|c|t|m|p|i|y)(?![\p{L}])/giu, MISTONE_UY = /(?<![\p{L}])((?:[bcdđghklmnpqrstvx]|ch|gh|kh|ng|ngh|nh|ph|th|tr)?)([úùủũụ])y(nh|ch|n|t|p)(?![\p{L}])/gu, TONE_Y = { ú: 'ý', ù: 'ỳ', ủ: 'ỷ', ũ: 'ỹ', ụ: 'ỵ' }, TONE_A = { ò: 'à', ó: 'á', ỏ: 'ả', õ: 'ã', ọ: 'ạ' };
+const fixTone = s => s.replace(MISTONE, (m, i, o, f) => i + (o === o.toLowerCase() ? 'o' : 'O') + TONE_A[o.toLowerCase()] + f).replace(MISTONE_UY, (m, i, u, f) => i + 'u' + TONE_Y[u] + f);
 const files = []; const walk = (d, ext) => { if (!fs.statSync(d, { throwIfNoEntry: false })?.isDirectory()) return; for (const f of fs.readdirSync(d)) { const p = path.join(d, f); if (fs.statSync(p).isDirectory()) walk(p, ext); else if (p.endsWith(ext) && !SKIP.test(p)) files.push(p); } }; SCAN_ROOTS.forEach(r => walk(r, '.js')); if (fs.existsSync('content/blog')) for (const d of fs.readdirSync('content/blog')) walk(path.join('content/blog', d), '.md'); // chỉ thư mục bài (vi/, en/…), bỏ WRITING-GUIDE.md (có ví dụ sai cố ý)
 let n = 0;
 const NEWSTYLE = { oà: 'òa', oá: 'óa', oả: 'ỏa', oã: 'õa', oạ: 'ọa', oè: 'òe', oé: 'óe', oẻ: 'ỏe', oẽ: 'õe', oẹ: 'ọe', uỳ: 'ùy', uý: 'úy', uỷ: 'ủy', uỹ: 'ũy', uỵ: 'ụy' };
@@ -23,7 +23,7 @@ for (const f of files) {
     if (Object.hasOwn(TYPO, w)) { n++; console.log(`${f}: "${m[0]}" → "${TYPO[w]}"  …${s.slice(Math.max(0, m.index - 30), m.index + 20).replace(/\n/g, ' ')}…`); }
   }
   const cc = s.search(/[\x00-\x08\x0B\x0C\x0E-\x1F]/); if (cc >= 0) { n++; console.log(`${f}: ký tự điều khiển ẩn (mã ${s.charCodeAt(cc)}) ở vị trí ${cc}`); }
-  for (const m of s.matchAll(MISTONE)) { n++; console.log(`${f}: dấu thanh sai vị trí "${m[0]}" → "${fixTone(m[0])}"`); }
+  for (const m of [...s.matchAll(MISTONE), ...s.matchAll(MISTONE_UY)]) { n++; console.log(`${f}: dấu thanh sai vị trí "${m[0]}" → "${fixTone(m[0])}"`); }
   for (const m of s.matchAll(OLD)) { n++; console.log(`${f}: kiểu bỏ dấu cũ "${m[0]}"`); }
 }
 // Thuật ngữ chuẩn (docs/qa/GLOSSARY-VI.md): đếm biến thể lệch theo scripts/lib/vi-terms.json – max chỉ được giảm (0 = cấm). --terms: in số đếm hiện tại.
