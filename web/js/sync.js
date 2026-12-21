@@ -83,18 +83,20 @@
 
   // ---------- Gộp dữ liệu ----------
   const activity = c => Math.max(c.srs && c.srs.last || 0, c.added || 0, c.mod || 0);
+  const arr = x => Array.isArray(x) ? x : []; // dữ liệu hỏng/bản cũ: contexts/rl không phải mảng → coi như rỗng (một thẻ hỏng không được chặn cả lần đồng bộ)
   function mergeCards(a, b, deleted = {}) {
     const out = Object.assign(Object.create(null), a); // không kế thừa prototype (thẻ "constructor"…)
     for (const [k, c] of Object.entries(b)) {
+      if (!c || typeof c !== 'object') continue; // mục rỗng/hỏng từ thiết bị khác: bỏ, giữ bản hiện có
       const mine = out[k];
-      if (!mine) { out[k] = c; continue; }
+      if (!mine || typeof mine !== 'object') { out[k] = c; continue; }
       // Hòa giờ → so chuỗi ổn định: gộp thứ tự nào cũng cùng kết quả
       const remoteWins = activity(c) > activity(mine) || (activity(c) === activity(mine) && stable(c) > stable(mine));
       const win = { ...(remoteWins ? c : mine) };
       const lose = remoteWins ? mine : c;
-      const cx = [...(win.contexts || []), ...(lose.contexts || []).filter(x => !(win.contexts || []).some(y => y.text === x.text))].slice(0, 5);
-      if (cx.length || win.contexts) win.contexts = cx; // không thêm contexts: [] → gộp lũy đẳng, không "đổi" giả
-      const rl = [...new Set([...(mine.rl || []), ...(c.rl || [])])].sort((x, y) => x - y).slice(-50); // nhật ký ôn: hợp 2 máy
+      const cx = [...arr(win.contexts), ...arr(lose.contexts).filter(x => !arr(win.contexts).some(y => y && x && y.text === x.text))].slice(0, 5);
+      if (cx.length || Array.isArray(win.contexts)) win.contexts = cx; // không thêm contexts: [] → gộp lũy đẳng, không "đổi" giả
+      const rl = [...new Set([...arr(mine.rl), ...arr(c.rl)])].sort((x, y) => x - y).slice(-50); // nhật ký ôn: hợp 2 máy
       if (rl.length) win.rl = rl;
       out[k] = win;
     }
@@ -140,7 +142,7 @@
   function mergeGame0(a, b) {
     if (!b) return a; if (!a) return b;
     const days = { ...a.days };
-    for (const [k, v] of Object.entries(b.days || {})) { days[k] = { ...(days[k] || {}) }; for (const [m, n] of Object.entries(v)) days[k][m] = Math.max(days[k][m] || 0, n); }
+    for (const [k, v] of Object.entries(b.days || {})) { days[k] = { ...(days[k] || {}) }; for (const [m, n] of Object.entries(v && typeof v === 'object' ? v : {})) days[k][m] = Math.max(days[k][m] || 0, n); }
     const total = { ...a.total }; for (const [m, n] of Object.entries(b.total || {})) total[m] = Math.max(total[m] || 0, n);
     const best = { ...a.best }; if (b.best && b.best.match) best.match = Math.min(best.match || 1e9, b.best.match);
     const unitDone = { ...(b.unitDone || {}) };
@@ -148,7 +150,7 @@
     // Lượt đóng băng: lấy theo bản nhiều XP hơn (tiến độ mới hơn); ngày đã đóng băng: hợp 2 bên
     const lead = (b.xp || 0) > (a.xp || 0) ? b : a;
     return { ...b, ...a, xp: Math.max(a.xp || 0, b.xp || 0), days, total, best, unitDone, freezes: lead.freezes || 0, freezeAt: Math.max(a.freezeAt || 0, b.freezeAt || 0), frozen: { ...(b.frozen || {}), ...(a.frozen || {}) },
-      listenDone: maxMerge(a.listenDone, b.listenDone), grammarDone: maxMerge(a.grammarDone, b.grammarDone), pronDone: maxMerge(a.pronDone, b.pronDone), listenBest: maxMerge(a.listenBest, b.listenBest), rtype: (() => { const o = { ...(b.rtype || {}) }; for (const [k, v] of Object.entries(a.rtype || {})) if (!o[k] || v.t > o[k].t) o[k] = v; return o; })(), toeicBest: (a.toeicBest || {}).total >= ((b.toeicBest || {}).total || 0) ? a.toeicBest : b.toeicBest, badges: { ...b.badges, ...a.badges }, readDone: { ...(b.readDone || {}), ...(a.readDone || {}) }, questsDone: { ...(b.questsDone || {}), ...(a.questsDone || {}) }, ...((a.ret || b.ret) ? { ret: mergeRet(a.ret, b.ret) } : {}), ...((a.camBest || b.camBest) ? { camBest: maxMerge(a.camBest, b.camBest) } : {}), ...(camProg(a, b) ? { camProg: camProg(a, b) } : {}) };
+      listenDone: maxMerge(a.listenDone, b.listenDone), grammarDone: maxMerge(a.grammarDone, b.grammarDone), pronDone: maxMerge(a.pronDone, b.pronDone), listenBest: maxMerge(a.listenBest, b.listenBest), rtype: (() => { const o = { ...(b.rtype || {}) }; for (const [k, v] of Object.entries(a.rtype || {})) if (!o[k] || (v && v.t) > o[k].t) o[k] = v; return o; })(), toeicBest: (a.toeicBest || {}).total >= ((b.toeicBest || {}).total || 0) ? a.toeicBest : b.toeicBest, badges: { ...b.badges, ...a.badges }, readDone: { ...(b.readDone || {}), ...(a.readDone || {}) }, questsDone: { ...(b.questsDone || {}), ...(a.questsDone || {}) }, ...((a.ret || b.ret) ? { ret: mergeRet(a.ret, b.ret) } : {}), ...((a.camBest || b.camBest) ? { camBest: maxMerge(a.camBest, b.camBest) } : {}), ...(camProg(a, b) ? { camProg: camProg(a, b) } : {}) };
   }
 
   const pruneDel = d => { const cut = Date.now() - 90 * 864e5; for (const k of Object.keys(d)) if (d[k] < cut) delete d[k]; return d; };
