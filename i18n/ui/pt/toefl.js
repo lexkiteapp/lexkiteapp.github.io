@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["pt"] = Object.assign(D["pt"] || {}, {
 "(tự đánh giá)":"(autoavaliação)",
 "4 phần · {n} dạng bài · khoảng 90 phút":"4 seções · {n} tipos de tarefa · cerca de 90 minutos",
-"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>Passagem Acadêmica:</b> as questões seguem a ordem dos parágrafos; para NOT/EXCEPT questões, elimine as opções mencionadas.",
+"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>Texto acadêmico:</b> as questões seguem a ordem dos parágrafos; para questões NOT/EXCEPT, elimine as opções mencionadas.",
 "<b>Complete the Words:</b> đọc cả câu trước khi điền – loại từ, thì và số ít/số nhiều thường quyết định đáp án.":"<b>Complete as palavras:</b> leia a frase inteira primeiro – classe de palavras, tempo verbal e singular/plural geralmente decidem a resposta.",
 "<b>Listening:</b> ghi chú từ khóa, chú ý từ nối (however, so, actually) – đáp án thường nằm ngay sau chúng.":"<b>Ouvir:</b> observe as palavras-chave e observe as palavras-sinal (however, so, actually) – as respostas geralmente vêm logo depois delas.",
 "<b>Speaking:</b> Listen and Repeat chấm độ chính xác; Interview cần trả lời trực tiếp, có lý do và ví dụ.":"<b>Falar:</b> Listen and Repeat recompensa a precisão; na Entrevista, responda diretamente com motivos e exemplos.",
@@ -93,12 +93,12 @@
 "Đã ghi âm – nghe lại và so với câu trả lời mẫu.":"Gravado – reproduza e compare com o exemplo de resposta.",
 "Đạt {a}/{b} tiêu chí":"{a}/{b} critérios atendidos",
 "Đề":"Teste",
-"Đề {n}":"Solicitar {n}",
+"Đề {n}":"Enunciado {n}",
 "Định dạng mới từ 21/01/2026":"Novo formato a partir de 21 de janeiro de 2026",
 "Đọc bài học thuật; câu hỏi chi tiết, phủ định, suy luận, từ vựng trong ngữ cảnh và mục đích tu từ.":"Leia uma passagem acadêmica; questões factuais, factuais negativas, inferência, vocabulário em contexto e propósito retórico.",
 "Đọc thông báo, email, tờ rơi, tin nhắn đời thường và trả lời câu hỏi trắc nghiệm.":"Leia avisos diários, e-mails, folhetos e mensagens de texto e responda a perguntas de múltipla escolha.",
 "Đồng hồ ({m} phút) chạy khi bạn bắt đầu gõ. Bài nháp được lưu trên trình duyệt này.":"O cronômetro ({m} min) inicia quando você começa a digitar. Seu rascunho é salvo neste navegador.",
-"Độ giống do máy nhận dạng giọng nói ước tính – chỉ để tham khảo.":"As pontuações das partidas são estimadas por reconhecimento de fala – apenas para referência.",
+"Độ giống do máy nhận dạng giọng nói ước tính – chỉ để tham khảo.":"As pontuações de correspondência são estimadas por reconhecimento de fala – apenas para referência.",
 "Ước tính tham khảo trên đề tự biên soạn, không phải điểm chính thức của ETS.":"Uma estimativa aproximada baseada em nosso próprio conteúdo prático – não em uma pontuação oficial do ETS.",
 "≈ {s}/120 (thang cũ, ước tính)":"≈ {s}/120 (escala antiga, estimativa)",
 });

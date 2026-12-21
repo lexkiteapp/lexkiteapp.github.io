@@ -4,7 +4,7 @@
 "4 Tiêu chí IELTS Writing":"4 IELTS ライティング基準",
 "Bài phát triển tốt, ý liên quan, được mở rộng và có dẫn chứng; chỉ thỉnh thoảng thiếu sót nhỏ về nội dung.":"関連性があり、拡張され、サポートされたアイデアを備えた、よく練られた対応。内容に小さなギャップがある場合があります。",
 "Bí hoàn toàn khi gặp chủ đề trừu tượng.":"抽象的なトピックに関しては完全にフリーズします。",
-"Bước nhảy vọt":"Leap forward",
+"Bước nhảy vọt":"バンドの飛躍",
 "Bản chép không thể hiện phát âm; ở band 5 người nghe thường phải cố ở một số chỗ, vd. do thiếu âm cuối (-s, -ed) hoặc ngữ điệu đều đều.":"トランスクリプトでは発音を示すことはできません。バンド 5 では、リスナーは通常、時々何らかの努力を必要とします。語尾の音 (-s、-ed) または平坦なイントネーションが欠落しているためです。",
 "Bản chép không thể hiện phát âm; ở band 8 người nghe hiểu dễ dàng suốt bài, nhịp và ngữ điệu linh hoạt.":"トランスクリプトでは発音を示すことはできません。バンド 8 では、柔軟なリズムとイントネーションで、話者が全体を通して簡単に理解できます。",
 "Bản chép không thể hiện phát âm; ở mức này người nghe nhìn chung hiểu dễ dàng, dù trọng âm và ngữ điệu chưa thật ổn định.":"トランスクリプトでは発音を示すことはできません。このレベルでは、強勢とイントネーションが完全に一致しているわけではありませんが、聞き手は一般に容易に理解できます。",

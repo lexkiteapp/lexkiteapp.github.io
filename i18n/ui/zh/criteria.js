@@ -4,7 +4,7 @@
 "4 Tiêu chí IELTS Writing":"4 雅思写作标准",
 "Bài phát triển tốt, ý liên quan, được mở rộng và có dẫn chứng; chỉ thỉnh thoảng thiếu sót nhỏ về nội dung.":"完善的回应，包含相关的、扩展的和受支持的想法；内容中偶尔可能存在小间隙。",
 "Bí hoàn toàn khi gặp chủ đề trừu tượng.":"完全冻结在抽象主题上。",
-"Bước nhảy vọt":"Leap forward",
+"Bước nhảy vọt":"分数飞跃",
 "Bản chép không thể hiện phát âm; ở band 5 người nghe thường phải cố ở một số chỗ, vd. do thiếu âm cuối (-s, -ed) hoặc ngữ điệu đều đều.":"成绩单不能显示发音；在频段 5，听众通常有时需要付出一些努力，例如因为缺少尾音（-s、-ed）或降调。",
 "Bản chép không thể hiện phát âm; ở band 8 người nghe hiểu dễ dàng suốt bài, nhịp và ngữ điệu linh hoạt.":"成绩单不能显示发音；在第 8 频段，讲话者自始至终都很容易理解，节奏和语调灵活。",
 "Bản chép không thể hiện phát âm; ở mức này người nghe nhìn chung hiểu dễ dàng, dù trọng âm và ngữ điệu chưa thật ổn định.":"成绩单不能显示发音；在这个级别上，听者通常很容易理解，尽管重音和语调并不完全一致。",

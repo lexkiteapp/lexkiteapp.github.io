@@ -4,7 +4,7 @@
 "4 Tiêu chí IELTS Writing":"4 معايير الكتابة في اختبار IELTS",
 "Bài phát triển tốt, ý liên quan, được mở rộng và có dẫn chứng; chỉ thỉnh thoảng thiếu sót nhỏ về nội dung.":"استجابة متطورة تتضمن أفكارًا ذات صلة وممتدة ومدعومة؛ قد تكون هناك فجوات صغيرة في المحتوى في بعض الأحيان.",
 "Bí hoàn toàn khi gặp chủ đề trừu tượng.":"التجميد التام في المواضيع المجردة.",
-"Bước nhảy vọt":"Leap forward",
+"Bước nhảy vọt":"قفزة في الدرجة",
 "Bản chép không thể hiện phát âm; ở band 5 người nghe thường phải cố ở một số chỗ, vd. do thiếu âm cuối (-s, -ed) hoặc ngữ điệu đều đều.":"لا يمكن أن يُظهر النص النطق؛ في النطاق 5، يحتاج المستمع عادةً إلى بعض الجهد في بعض الأحيان، على سبيل المثال. بسبب فقدان الأصوات النهائية (-s، -ed) أو التجويد المسطح.",
 "Bản chép không thể hiện phát âm; ở band 8 người nghe hiểu dễ dàng suốt bài, nhịp và ngữ điệu linh hoạt.":"لا يمكن أن يُظهر النص النطق؛ في النطاق 8، يمكن فهم المتحدث بسهولة طوال الوقت، مع إيقاع ونغمة مرنين.",
 "Bản chép không thể hiện phát âm; ở mức này người nghe nhìn chung hiểu dễ dàng, dù trọng âm và ngữ điệu chưa thật ổn định.":"لا يمكن أن يُظهر النص النطق؛ في هذا المستوى، يفهم المستمع بسهولة بشكل عام، على الرغم من أن الضغط والتنغيم ليسا متسقين تمامًا.",

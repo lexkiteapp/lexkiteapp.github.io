@@ -95,7 +95,7 @@
 "Phân loại câu, câu hỏi, câu hỏi đuôi, câu mệnh lệnh, câu phức band 7+":"Tipos de frases, perguntas, tags de perguntas, imperativos e frases complexas de banda 7+",
 "Phân tích tự động để luyện tập, không thay thế giám khảo.":"Análise automática apenas para prática – não substitui um examinador real.",
 "Phòng luyện Speaking":"Estúdio de Speaking",
-"Phối hợp thì trong câu phức, mệnh đề thời gian, chọn thì cho IELTS":"Concordância tensa em sentenças complexas, cláusulas temporais e escolha de tempos verbais para o IELTS",
+"Phối hợp thì trong câu phức, mệnh đề thời gian, chọn thì cho IELTS":"Concordância de tempos verbais em frases complexas, orações temporais e escolha de tempos verbais para o IELTS",
 "Phụ âm":"Consoantes",
 "Rất tốt! Độ dài, tốc độ và từ vựng đều ổn – hãy thử câu khác hoặc chủ đề khác.":"Ótimo trabalho! Comprimento, ritmo e vocabulário parecem bons – tente outra pergunta ou tópico.",
 "Speaking mẫu":"Resposta modelo",

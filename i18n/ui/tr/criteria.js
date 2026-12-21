@@ -4,7 +4,7 @@
 "4 Tiêu chí IELTS Writing":"4 IELTS Yazma Kriteri",
 "Bài phát triển tốt, ý liên quan, được mở rộng và có dẫn chứng; chỉ thỉnh thoảng thiếu sót nhỏ về nội dung.":"İlgili, genişletilmiş ve desteklenen fikirlerle iyi geliştirilmiş bir yanıt; içerikte ara sıra küçük boşluklar olabilir.",
 "Bí hoàn toàn khi gặp chủ đề trừu tượng.":"Soyut konularda tamamen donmak.",
-"Bước nhảy vọt":"Leap forward",
+"Bước nhảy vọt":"Band sıçraması",
 "Bản chép không thể hiện phát âm; ở band 5 người nghe thường phải cố ở một số chỗ, vd. do thiếu âm cuối (-s, -ed) hoặc ngữ điệu đều đều.":"Bir transkript telaffuzu gösteremez; 5. bantta dinleyicinin genellikle zaman zaman biraz çabaya ihtiyacı olur; son seslerin (-s, -ed) eksik olması veya düz tonlama nedeniyle.",
 "Bản chép không thể hiện phát âm; ở band 8 người nghe hiểu dễ dàng suốt bài, nhịp và ngữ điệu linh hoạt.":"Bir transkript telaffuzu gösteremez; 8. bantta konuşmacı esnek ritim ve tonlamayla baştan sona kolayca anlaşılır.",
 "Bản chép không thể hiện phát âm; ở mức này người nghe nhìn chung hiểu dễ dàng, dù trọng âm và ngữ điệu chưa thật ổn định.":"Bir transkript telaffuzu gösteremez; Bu düzeyde, vurgu ve tonlama tam olarak tutarlı olmasa da dinleyici genellikle kolayca anlar.",

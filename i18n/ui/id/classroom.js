@@ -32,7 +32,7 @@
 "Học sinh":"Siswa",
 "IELTS Listening – Đề {n}":"Mendengarkan IELTS – Tes {n}",
 "IELTS Reading Academic – Đề {n}":"Akademik Membaca IELTS – Tes {n}",
-"IELTS Reading General Training – Đề {n}":"Pelatihan Umum Membaca IELTS – Tes {n}",
+"IELTS Reading General Training – Đề {n}":"IELTS Membaca General Training – Tes {n}",
 "Không tìm thấy lớp với mã này. Hãy hỏi lại giáo viên.":"Tidak ada kelas yang ditemukan dengan kode ini. Silakan periksa dengan gurumu.",
 "Làm bài trên Lexkite. Lần đầu: đăng nhập Google và bấm Tham gia lớp (mã {code}).":"Lakukan ini di Lexkite. Pertama kali: masuk dengan Google dan ketuk Gabung (kode kelas {code}).",
 "Lớp tôi dạy":"Kelas yang saya ajar",

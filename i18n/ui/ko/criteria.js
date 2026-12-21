@@ -4,7 +4,7 @@
 "4 Tiêu chí IELTS Writing":"4 IELTS 작문 기준",
 "Bài phát triển tốt, ý liên quan, được mở rộng và có dẫn chứng; chỉ thỉnh thoảng thiếu sót nhỏ về nội dung.":"관련성 있고, 확장되고, 지원되는 아이디어로 잘 개발된 답변 가끔 내용에 작은 공백이 있을 수 있습니다.",
 "Bí hoàn toàn khi gặp chủ đề trừu tượng.":"추상적인 주제에 대해서는 완전히 동결됩니다.",
-"Bước nhảy vọt":"Leap forward",
+"Bước nhảy vọt":"밴드 도약",
 "Bản chép không thể hiện phát âm; ở band 5 người nghe thường phải cố ở một số chỗ, vd. do thiếu âm cuối (-s, -ed) hoặc ngữ điệu đều đều.":"성적표에는 발음이 표시될 수 없습니다. 밴드 5에서 청취자는 일반적으로 때때로 약간의 노력이 필요합니다. 최종음(-s, -ed)이 누락되었거나 억양이 밋밋하기 때문입니다.",
 "Bản chép không thể hiện phát âm; ở band 8 người nghe hiểu dễ dàng suốt bài, nhịp và ngữ điệu linh hoạt.":"성적표에는 발음이 표시될 수 없습니다. 밴드 8에서는 화자가 유연한 리듬과 억양으로 전체적으로 쉽게 이해됩니다.",
 "Bản chép không thể hiện phát âm; ở mức này người nghe nhìn chung hiểu dễ dàng, dù trọng âm và ngữ điệu chưa thật ổn định.":"성적표에는 발음이 표시될 수 없습니다. 이 수준에서는 강세와 억양이 완전히 일치하지는 않지만 청취자는 일반적으로 쉽게 이해합니다.",

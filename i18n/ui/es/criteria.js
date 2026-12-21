@@ -4,7 +4,7 @@
 "4 Tiêu chí IELTS Writing":"4 criterios de redacción del IELTS",
 "Bài phát triển tốt, ý liên quan, được mở rộng và có dẫn chứng; chỉ thỉnh thoảng thiếu sót nhỏ về nội dung.":"Una respuesta bien desarrollada con ideas relevantes, ampliadas y respaldadas; Puede haber pequeñas lagunas ocasionales en el contenido.",
 "Bí hoàn toàn khi gặp chủ đề trừu tượng.":"Congelarse completamente en temas abstractos.",
-"Bước nhảy vọt":"Leap forward",
+"Bước nhảy vọt":"Salto de banda",
 "Bản chép không thể hiện phát âm; ở band 5 người nghe thường phải cố ở một số chỗ, vd. do thiếu âm cuối (-s, -ed) hoặc ngữ điệu đều đều.":"Una transcripción no puede mostrar pronunciación; en la banda 5, el oyente normalmente necesita algo de esfuerzo a veces, p. debido a la falta de sonidos finales (-s, -ed) o entonación plana.",
 "Bản chép không thể hiện phát âm; ở band 8 người nghe hiểu dễ dàng suốt bài, nhịp và ngữ điệu linh hoạt.":"Una transcripción no puede mostrar pronunciación; en la banda 8, el hablante es fácilmente comprendido en todo momento, con ritmo y entonación flexibles.",
 "Bản chép không thể hiện phát âm; ở mức này người nghe nhìn chung hiểu dễ dàng, dù trọng âm và ngữ điệu chưa thật ổn định.":"Una transcripción no puede mostrar pronunciación; En este nivel, el oyente generalmente comprende fácilmente, aunque el acento y la entonación no son completamente consistentes.",

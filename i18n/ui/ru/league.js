@@ -1,7 +1,7 @@
 /* UI ru – league (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ru"] = Object.assign(D["ru"] || {}, {
 "2–20 ký tự":"2–20 символов",
-"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"Пять последних учеников переходят на один уровень ниже (применяется от Серебряной лиги и выше, когда группа достаточно велика).",
+"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"Пять последних участников переходят на одну лигу ниже (с Серебряной лиги и выше, если в группе достаточно участников).",
 "An toàn":"Безопасно",
 "Biệt danh hiển thị trên bảng 30 người tuần này (2–20 ký tự).":"Псевдоним, отображаемый на доске из 30 человек на этой неделе (2–20 символов).",
 "Biệt danh phải từ 2–20 ký tự, không chứa ký tự lạ hoặc liên kết web.":"Никнейм должен состоять из 2–20 символов, без непонятных символов и веб-ссылок.",
@@ -61,7 +61,7 @@
 "Top {n} giữ hạng":"Топ-{n} остаются в",
 "Top {n} lên":"Топ-{n} переходят в",
 "Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và chuyển xuống {tier}. Tuần mới, khởi đầu mới – học đều mỗi ngày là đủ.":"На прошлой неделе вы заняли место #{rank}/{of} с {xp} XP и перешли в {tier}. Новая неделя — новый старт: понемногу каждый день вполне достаточно.",
-"Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và tiếp tục giữ vững {tier}.":"На прошлой неделе вы закончили #{rank}/{of} с {xp} опыта и сохранили свое место в {tier}.",
+"Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và tiếp tục giữ vững {tier}.":"На прошлой неделе вы заняли место #{rank} из {of} с {xp} XP и остались в лиге {tier}.",
 "Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và đã thăng hạng lên {tier}!":"На прошлой неделе вы закончили #{rank}/{of} с {xp} опыта и получили повышение до {tier}!",
 "Tích lũy XP":"Зарабатывайте опыт",
 "Tích lũy XP qua mọi hoạt động: ôn thẻ từ vựng FSRS (+10–15 XP), đọc bài (+10–20 XP), làm trắc nghiệm, luyện thi.":"Зарабатывайте XP за все действия: просматривая словарные карточки FSRS (+10–15 XP), читая статьи (+10–20 XP), выполняя викторины и проходя пробные тесты.",
@@ -73,7 +73,7 @@
 "Vùng xuống hạng":"Зона понижения",
 "Vị trí an toàn":"Безопасное положение",
 "Xuống hạng:":"Понижение:",
-"còn {d} ngày {h} giờ":"{d}д {h}ч осталось",
+"còn {d} ngày {h} giờ":"Осталось: {d}д {h}ч",
 "còn {h} giờ {m} phút":"{h}ч {m}м осталось",
 "còn {m} phút":"{m}м осталось",
 "{xp} XP tuần này":"{xp} XP на этой неделе",

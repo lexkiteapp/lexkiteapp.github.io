@@ -95,7 +95,7 @@
 "Phân loại câu, câu hỏi, câu hỏi đuôi, câu mệnh lệnh, câu phức band 7+":"Jenis kalimat, pertanyaan, tag pertanyaan, imperatif, dan kalimat kompleks band 7+",
 "Phân tích tự động để luyện tập, không thay thế giám khảo.":"Analisis otomatis hanya untuk latihan – bukan pengganti penguji sungguhan.",
 "Phòng luyện Speaking":"Studio Speaking",
-"Phối hợp thì trong câu phức, mệnh đề thời gian, chọn thì cho IELTS":"Kesepakatan tegang dalam kalimat kompleks, klausa waktu, dan pemilihan tenses untuk IELTS",
+"Phối hợp thì trong câu phức, mệnh đề thời gian, chọn thì cho IELTS":"Kesesuaian tense dalam kalimat kompleks, klausa waktu, dan pemilihan tense untuk IELTS",
 "Phụ âm":"Konsonan",
 "Rất tốt! Độ dài, tốc độ và từ vựng đều ổn – hãy thử câu khác hoặc chủ đề khác.":"Kerja bagus! Panjang, kecepatan, dan kosa kata semuanya terlihat bagus – coba pertanyaan atau topik lain.",
 "Speaking mẫu":"Contoh jawaban",

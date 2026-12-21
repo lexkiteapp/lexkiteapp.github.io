@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["id"] = Object.assign(D["id"] || {}, {
 "(tự đánh giá)":"(penilaian mandiri)",
 "4 phần · {n} dạng bài · khoảng 90 phút":"4 bagian · {n} jenis tugas · sekitar 90 menit",
-"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>Bagian Akademik:</b> pertanyaan mengikuti urutan paragraf; untuk pertanyaan NOT/EXCEPT, hilangkan opsi yang disebutkan.",
+"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>Bacaan Akademik:</b> pertanyaan mengikuti urutan paragraf; untuk pertanyaan NOT/EXCEPT, hilangkan opsi yang disebutkan.",
 "<b>Complete the Words:</b> đọc cả câu trước khi điền – loại từ, thì và số ít/số nhiều thường quyết định đáp án.":"<b>Lengkapi Kata-katanya:</b> baca seluruh kalimat terlebih dahulu – kelas kata, tense dan tunggal/jamak biasanya menentukan jawabannya.",
 "<b>Listening:</b> ghi chú từ khóa, chú ý từ nối (however, so, actually) – đáp án thường nằm ngay sau chúng.":"<b>Mendengarkan:</b> catat kata kunci dan perhatikan kata-kata isyarat (however, so, actually) – jawaban sering kali muncul tepat setelahnya.",
 "<b>Speaking:</b> Listen and Repeat chấm độ chính xác; Interview cần trả lời trực tiếp, có lý do và ví dụ.":"<b>Berbicara:</b> Listen and Repeat menghargai akurasi; dalam Wawancara, jawab langsung dengan alasan dan contoh.",
@@ -93,12 +93,12 @@
 "Đã ghi âm – nghe lại và so với câu trả lời mẫu.":"Direkam – memutarnya dan membandingkannya dengan contoh jawaban.",
 "Đạt {a}/{b} tiêu chí":"Kriteria {a}/{b} terpenuhi",
 "Đề":"Tes",
-"Đề {n}":"Perintah {n}",
+"Đề {n}":"Soal {n}",
 "Định dạng mới từ 21/01/2026":"Format baru mulai 21 Jan 2026",
 "Đọc bài học thuật; câu hỏi chi tiết, phủ định, suy luận, từ vựng trong ngữ cảnh và mục đích tu từ.":"Membaca bagian akademis; pertanyaan faktual, faktual negatif, inferensi, kosa kata dalam konteks, dan tujuan retoris.",
 "Đọc thông báo, email, tờ rơi, tin nhắn đời thường và trả lời câu hỏi trắc nghiệm.":"Baca pemberitahuan sehari-hari, email, pamflet, dan pesan teks, lalu jawab pertanyaan pilihan ganda.",
 "Đồng hồ ({m} phút) chạy khi bạn bắt đầu gõ. Bài nháp được lưu trên trình duyệt này.":"Pengatur waktu ({m} mnt) dimulai saat kamu mulai mengetik. Drafmu disimpan di browser ini.",
-"Độ giống do máy nhận dạng giọng nói ước tính – chỉ để tham khảo.":"Skor pertandingan diperkirakan dengan pengenalan suara – hanya untuk referensi.",
+"Độ giống do máy nhận dạng giọng nói ước tính – chỉ để tham khảo.":"Skor kecocokan diperkirakan dengan pengenalan suara – hanya untuk referensi.",
 "Ước tính tham khảo trên đề tự biên soạn, không phải điểm chính thức của ETS.":"Perkiraan kasar berdasarkan konten latihan kami – bukan skor ETS resmi.",
 "≈ {s}/120 (thang cũ, ước tính)":"≈ {s}/120 (skala lama, perkiraan)",
 });

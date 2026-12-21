@@ -181,7 +181,7 @@
 "Nói bệnh bắt đầu từ khi nào":"Katakan kapan mulai sakit",
 "Nói chuyện gì có thể đã xảy ra":"Menyebutkan apa yang mungkin terjadi",
 "Nói chuyện lịch sự với bạn cùng phòng về việc nhà và thống nhất cách chia việc":"Berbicara dengan sopan kepada teman serumah tentang pekerjaan rumah dan menyepakati pembagiannya",
-"Nói con số mong muốn và một lý do hợp lý":"Sebutkan sosok yang kamu harapkan dan satu alasan yang masuk akal",
+"Nói con số mong muốn và một lý do hợp lý":"Sebutkan angka yang kamu harapkan dan satu alasan yang masuk akal",
 "Nói các bước tiếp theo":"Sebutkan langkah-langkah berikutnya",
 "Nói cách phòng tránh lần sau":"Katakan bagaimana kamu akan mencegahnya lain kali",
 "Nói cảm nhận chung về năm vừa qua":"Katakan bagaimana perasaanmu tentang tahun lalu",

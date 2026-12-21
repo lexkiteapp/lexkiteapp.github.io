@@ -79,7 +79,7 @@
 "{n} rương sẵn sàng":"{n} peti siap",
 "{n}: Mỗi ngày một chút!":"{n}: Sedikit setiap hari!",
 "{n}: Thói quen tuyệt vời!":"{n}: Kebiasaan hebat!",
-"Ôn nhanh vài từ":"Ulasan cepat",
+"Ôn nhanh vài từ":"Tinjauan cepat",
 "Đã giữ chuỗi cho bạn 🧊":"Rentetanmu aman 🧊",
 "Đã giữ {n} ngày":"{n} hari terjaga",
 "Đã gom {a}/{b} mảnh":"{a}/{b} potongan dikumpulkan",

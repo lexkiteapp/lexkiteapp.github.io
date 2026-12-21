@@ -21,7 +21,7 @@
 "Chính xác":"Akurasi",
 "Chạm loa để nghe lại câu.":"Ketuk speaker untuk mendengar kalimat lagi.",
 "Chạm một từ rồi chạm nghĩa để nối":"Ketuk kata lalu artinya untuk menghubungkan",
-"Chẩn đoán nhanh":"Diagnosis cepat",
+"Chẩn đoán nhanh":"Diagnosis 15 menit",
 "Chỉ 5 phút mỗi ngày là giữ được chuỗi ngày.":"Cukup 5 menit sehari untuk menjaga rentetanmu.",
 "Chỉ số sẵn sàng":"Indeks kesiapan",
 "Chọn chữ":"Pilih huruf",

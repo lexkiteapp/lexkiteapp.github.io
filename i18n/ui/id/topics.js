@@ -81,7 +81,7 @@
 "TOEIC – du lịch, khách sạn, sự kiện, sản xuất":"TOEIC – perjalanan, hotel, acara, manufaktur",
 "Task 1: xu hướng, so sánh, quy trình, bản đồ · Task 2: lập luận, nguyên nhân – kết quả, giải pháp":"Tugas 1: tren, perbandingan, proses, peta · Tugas 2: argumen, sebab & akibat, solusi",
 "Thiết bị văn phòng, hợp đồng, tài chính, sửa chữa, nhân sự…":"Peralatan kantor, kontrak, keuangan, perbaikan, SDM…",
-"Thuê nhà, hóa đơn tiện ích, đổi trả & hoàn tiền, bảo hành, trung tâm thể thao, tin tuyển dụng, nội quy nơi làm việc, an toàn lao động – từ vựng Reading GT Section 1–2":"Penyewaan, tagihan utilitas, pengembalian & pengembalian uang, jaminan, pusat rekreasi, iklan pekerjaan, peraturan tempat kerja, kesehatan & keselamatan – kosakata untuk GT Reading Bagian 1–2",
+"Thuê nhà, hóa đơn tiện ích, đổi trả & hoàn tiền, bảo hành, trung tâm thể thao, tin tuyển dụng, nội quy nơi làm việc, an toàn lao động – từ vựng Reading GT Section 1–2":"Penyewaan, tagihan utilitas, pengembalian barang & uang, jaminan, pusat rekreasi, iklan pekerjaan, peraturan tempat kerja, kesehatan & keselamatan – kosakata untuk GT Reading Bagian 1–2",
 "Thành ngữ & cách nói tự nhiên được giám khảo đánh giá cao khi dùng đúng ngữ cảnh":"Idiom dan ekspresi alami akan dihargai oleh penguji bila digunakan dalam konteks yang tepat",
 "Thành ngữ cho Speaking":"Idiom untuk Speaking",
 "Thương hiệu, quảng cáo, PR, digital marketing, đo lường hiệu quả chiến dịch…":"Branding, periklanan, PR, pemasaran digital, pengukuran kampanye…",
