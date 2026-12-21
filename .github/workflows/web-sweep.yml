@@ -6,10 +6,10 @@
 name: Web sweep
 on:
   pull_request:
-    paths: ['web/**', '!web/**/*.md', '!web/**/*.txt', '!web/app/**', 'scripts/build-*.mjs', 'scripts/build-web.sh', 'scripts/lib/**', 'scripts/dict/**', 'workers/dict/**', 'content/legal/**', 'content/authority/**', 'scripts/test/web-sweep.*', 'scripts/test/seo-pages.known.txt', 'scripts/test/seo-pages.mjs', 'scripts/test/links-js.mjs', 'scripts/test/seo-sitemap.mjs', 'content/seo-en/**', 'content/blog/**', '.github/workflows/web-sweep.yml']
+    paths: ['web/**', '!web/**/*.md', '!web/**/*.txt', '!web/app/**', 'scripts/build-*.mjs', 'scripts/build-web.sh', 'scripts/lib/**', 'scripts/dict/**', 'workers/dict/**', 'content/legal/**', 'content/authority/**', 'scripts/test/web-sweep.*', 'scripts/test/seo-pages.known.txt', 'scripts/test/seo-pages.mjs', 'scripts/test/links-js.mjs', 'scripts/test/seo-sitemap.mjs', 'content/seo-en/**', 'content/blog/**', 'scripts/test/lib/static-dist.mjs', 'scripts/test/reduced-motion.mjs', 'scripts/test/reduced-motion-baseline.json', '.github/workflows/web-sweep.yml']
   push:
     branches: [main]
-    paths: ['web/**', '!web/**/*.md', '!web/**/*.txt', '!web/app/**', 'scripts/build-*.mjs', 'scripts/build-web.sh', 'scripts/lib/**', 'scripts/dict/**', 'workers/dict/**', 'content/legal/**', 'content/authority/**', 'scripts/test/web-sweep.*', 'scripts/test/seo-pages.known.txt', 'scripts/test/seo-pages.mjs', 'scripts/test/links-js.mjs', 'scripts/test/seo-sitemap.mjs', 'content/seo-en/**', 'content/blog/**', '.github/workflows/web-sweep.yml']
+    paths: ['web/**', '!web/**/*.md', '!web/**/*.txt', '!web/app/**', 'scripts/build-*.mjs', 'scripts/build-web.sh', 'scripts/lib/**', 'scripts/dict/**', 'workers/dict/**', 'content/legal/**', 'content/authority/**', 'scripts/test/web-sweep.*', 'scripts/test/seo-pages.known.txt', 'scripts/test/seo-pages.mjs', 'scripts/test/links-js.mjs', 'scripts/test/seo-sitemap.mjs', 'content/seo-en/**', 'content/blog/**', 'scripts/test/lib/static-dist.mjs', 'scripts/test/reduced-motion.mjs', 'scripts/test/reduced-motion-baseline.json', '.github/workflows/web-sweep.yml']
   workflow_dispatch:
     inputs:
       write_known: { description: '1 = ghi ngưỡng mới vào artifact (không commit)', required: false, default: '0' }
@@ -102,6 +102,9 @@ jobs:
           [ -n "$W" ] && cp scripts/test/web-sweep.known.json web-sweep-out/ || true
         env:
           LX_IN1: ${{ github.event.inputs.write_known }}
+      - name: Giảm chuyển động (#24)
+        if: ${{ !cancelled() }}
+        run: node scripts/test/reduced-motion.mjs dist
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: web-sweep, path: web-sweep-out, retention-days: 7 }
