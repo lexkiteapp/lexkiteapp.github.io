@@ -180,18 +180,23 @@
     const dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
     let ps = dv.getUint16(16); if (ps === 1) ps = 65536;
     const U = ps - b[20], X = U - 35, M = Math.floor((U - 12) * 32 / 255) - 23, nPages = Math.floor(b.length / ps);
+    if (ps < 512 || (ps & (ps - 1)) || U < 480) throw err('sqlite'); // đặc tả: cỡ trang là lũy thừa 2 trong 512…65536, phần dùng được ≥ 480 (đầu file hỏng → vòng đọc trang tràn không tiến)
     if (dv.getUint32(56) > 1) throw err('sqlite-utf16');
+    let spent = 0; // tổng byte ô tràn đã chép trong một lượt duyệt cây: không thể vượt cỡ file
     const XI = Math.floor((U - 12) * 64 / 255) - 23; // ngưỡng tràn của trang chỉ mục (bảng WITHOUT ROWID)
     const payloadOf = (p, index) => {
       const [P, n1] = getVarint(b, p), [rowid, n2] = index ? [0, 0] : getVarint(b, p + n1), s = p + n1 + n2, X2 = index ? XI : X;
+      if (P > b.length) throw err('sqlite'); // ô không thể dài hơn cả file → file hỏng
       let local = P; if (P > X2) { const K = M + ((P - M) % (U - 4)); local = K <= X2 ? K : M; }
       if (local === P) return [rowid, b.subarray(s, s + P)];
+      if ((spent += P) > b.length) throw err('sqlite'); // trang hỏng khai hàng nghìn ô tràn → không chép hàng GB
       const out = new Uint8Array(P); out.set(b.subarray(s, s + local)); let o = local, next = dv.getUint32(s + local), guard = 0;
       while (o < P && next && guard++ < nPages) { const base = (next - 1) * ps, n = Math.min(P - o, U - 4); out.set(b.subarray(base + 4, base + 4 + n), o); o += n; next = dv.getUint32(base); }
       return [rowid, out];
     };
     const decodeRecord = rec => {
       const [hl, n0] = getVarint(rec, 0), types = []; let p = n0;
+      if (hl > rec.length) throw err('sqlite'); // header khai dài hơn bản ghi (file hỏng) → vòng dưới sẽ chạy 2^50 lượt
       while (p < hl) { const [t, n] = getVarint(rec, p); types.push(t); p += n; }
       const vals = [], rv = new DataView(rec.buffer, rec.byteOffset, rec.byteLength); let o = hl;
       for (const t of types) {
@@ -203,13 +208,14 @@
       }
       return vals;
     };
-    const walk = (pg, out, depth = 0) => {
-      if (pg < 1 || pg > nPages || depth > 40) throw err('sqlite');
+    const walk = (pg, out, depth = 0, seen = (spent = 0, new Set())) => { // seen: cây b-tree hợp lệ không đi qua một trang hai lần (file hỏng trỏ chung trang con → 2^40 lượt)
+      if (pg < 1 || pg > nPages || depth > 40 || seen.has(pg)) throw err('sqlite');
+      seen.add(pg);
       const base = (pg - 1) * ps, off = base + (pg === 1 ? 100 : 0), type = b[off], n = dv.getUint16(off + 3);
       if (type === 0x0D) { for (let i = 0; i < n; i++) { const [rowid, rec] = payloadOf(base + dv.getUint16(off + 8 + 2 * i)); out.push([rowid, rec]); } }
-      else if (type === 0x05) { for (let i = 0; i < n; i++) walk(dv.getUint32(base + dv.getUint16(off + 12 + 2 * i)), out, depth + 1); walk(dv.getUint32(off + 8), out, depth + 1); }
+      else if (type === 0x05) { for (let i = 0; i < n; i++) walk(dv.getUint32(base + dv.getUint16(off + 12 + 2 * i)), out, depth + 1, seen); walk(dv.getUint32(off + 8), out, depth + 1, seen); }
       else if (type === 0x0A) { for (let i = 0; i < n; i++) out.push(payloadOf(base + dv.getUint16(off + 8 + 2 * i), true)); }
-      else if (type === 0x02) { for (let i = 0; i < n; i++) { const c = base + dv.getUint16(off + 12 + 2 * i); walk(dv.getUint32(c), out, depth + 1); out.push(payloadOf(c + 4, true)); } walk(dv.getUint32(off + 8), out, depth + 1); }
+      else if (type === 0x02) { for (let i = 0; i < n; i++) { const c = base + dv.getUint16(off + 12 + 2 * i); walk(dv.getUint32(c), out, depth + 1, seen); out.push(payloadOf(c + 4, true)); } walk(dv.getUint32(off + 8), out, depth + 1, seen); }
       else throw err('sqlite');
       return out;
     };
@@ -244,15 +250,30 @@
     const v = ENT[e.toLowerCase()]; return v != null ? v : m;
   });
   // Kết quả KHÔNG BAO GIỜ chứa < > (đổi thành ‹ ›) → dù nơi hiển thị quên escape cũng không chèn được thẻ HTML
+  // Mọi bước dưới đây chạy TUYẾN TÍNH theo độ dài ô: regex chỉ áp lên đoạn còn có dấu kết (>, ], }}) phía sau, nên chuỗi mở-không-đóng lặp lại
+  // (ô thẻ hỏng/độc hại kiểu "{{c1::"×3000, "<a"×10000) không thể làm treo bước nhập. Kết quả giống hệt cách viết cũ (scripts/test/anki-fuzz.mjs so với bản đối chứng).
+  const upTo = (s, tok, re, rep) => { const i = s.lastIndexOf(tok); if (i < 0) return s; const c = i + tok.length; return s.slice(0, c).replace(re, rep) + s.slice(c); };
+  const BLOCK = /<(script|style|template|iframe|object|svg|math|noscript|head|title)\b/gi, CLOSE = {};
+  function stripBlocks(s) { // <script>…</script> và họ hàng → 1 dấu cách; tên thẻ không còn thẻ đóng phía sau thì thôi dò (không quét lại từ mỗi thẻ mở)
+    const dead = new Set(); let out = '', last = 0, m; BLOCK.lastIndex = 0;
+    while ((m = BLOCK.exec(s))) {
+      const name = m[1].toLowerCase(); if (dead.has(name)) continue;
+      const close = CLOSE[name] || (CLOSE[name] = new RegExp('<\\/' + name + '\\s*>', 'gi')); close.lastIndex = BLOCK.lastIndex;
+      if (!close.exec(s)) { dead.add(name); continue; }
+      out += s.slice(last, m.index) + ' '; last = BLOCK.lastIndex = close.lastIndex;
+    }
+    return out + s.slice(last);
+  }
   function htmlToText(s, sep = ' · ') {
     s = String(s == null ? '' : s);
     if (s.length > 20000) s = s.slice(0, 20000);
-    s = s.replace(/<(script|style|template|iframe|object|svg|math|noscript|head|title)\b[\s\S]*?<\/\1\s*>/gi, ' ')
-      .replace(/<!--[\s\S]*?(-->|$)/g, ' ')
-      .replace(/<br\s*\/?>|<\/(div|p|li|tr|h[1-6]|blockquote)\s*>|<(li|tr)\b[^>]*>/gi, '\n')
-      .replace(/<\/?[a-z!/?][^>]*>/gi, '').replace(/<[a-z!/?][^>]*$/i, '')
-      .replace(/\[sound:[^\]]*\]/g, '').replace(/\[anki:[^\]]*\][\s\S]*?\[\/anki:[^\]]*\]/g, '')
-      .replace(/\{\{c\d+::([\s\S]*?)(?:::[\s\S]*?)?\}\}/g, '$1');
+    s = stripBlocks(s).replace(/<!--[\s\S]*?(-->|$)/g, ' ');
+    s = upTo(s, '>', /<br\s*\/?>|<\/(div|p|li|tr|h[1-6]|blockquote)\s*>|<(li|tr)\b[^>]*>/gi, '\n');
+    s = upTo(s, '>', /<\/?[a-z!/?][^>]*>/gi, '');
+    { const i = s.lastIndexOf('>') + 1; s = s.slice(0, i) + s.slice(i).replace(/<[a-z!/?][^>]*$/i, ''); }
+    s = upTo(s, ']', /\[sound:[^\]]*\]/g, '');
+    { const i = s.lastIndexOf('[/anki:', s.lastIndexOf(']')), j = i < 0 ? -1 : s.indexOf(']', i); if (j >= 0) s = s.slice(0, j + 1).replace(/\[anki:[^\]]*\][\s\S]*?\[\/anki:[^\]]*\]/g, '') + s.slice(j + 1); }
+    s = upTo(s, '}}', /\{\{c\d+::((?:(?!\}\}|::)[\s\S])*)(?:::(?:(?!\}\})[\s\S])*)?\}\}/g, '$1');
     s = decodeEntities(s).replace(/</g, '‹').replace(/>/g, '›').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F\u200B\uFEFF]/g, '');
     return s.split(/\r?\n/).map(x => x.replace(/[\s\u00A0]+/g, ' ').trim()).filter(Boolean).join(sep).trim();
   }
