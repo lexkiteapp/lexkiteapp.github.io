@@ -82,7 +82,7 @@
 "Tiếng Anh hằng ngày":"Anglais du quotidien",
 "Tiếp theo: {u}":"Suivant : {u}",
 "Tiếp tục nước rút ngày":"Reprendre le sprint du jour",
-"Truyện":"Historique",
+"Truyện":"Histoire",
 "Truyện đọc":"Lectures",
 "Tùy chọn":"Préférences",
 "Tới bài hiện tại →":"Voir tout le parcours →",

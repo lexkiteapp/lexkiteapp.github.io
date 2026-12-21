@@ -13,7 +13,7 @@
 "Sau {m} là động từ nguyên mẫu, không có “to”: {m} + {v}.":"Après {m}, on utilise le verbe à l’infinitif sans “to” : {m} + {v}.",
 "Thành ngữ":"Expression idiomatique",
 "Thử nói":"À vous",
-"Thử đổi từ":"Changer les mots",
+"Thử đổi từ":"Échanger les mots",
 "Trạng từ tần suất {adv} đứng sau chủ ngữ, trước động từ chính {v}: S + {adv} + V.":"L’adverbe de fréquence {adv} se place après le sujet et avant le verbe principal {v} : S + {adv} + V.",
 "Trạng từ tần suất {adv} đứng sau {be}.":"L’adverbe de fréquence {adv} se place après {be}.",
 "Trật tự từ trong câu":"L’ordre des mots dans cette phrase",

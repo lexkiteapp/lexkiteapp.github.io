@@ -343,7 +343,7 @@
 "Đề tự biên soạn theo đúng cấu trúc IELTS Listening (4 phần · 40 câu). Mỗi người nói một giọng riêng – Anh, Mỹ, Úc. Luyện từng phần với nghe lại & chỉ chỗ có đáp án, hoặc thi thật nghe một lần.":"Selbst erstellte Tests im IELTS-Listening-Format (4 Teile · 40 Fragen). Jede sprechende Person hat eine eigene britische, amerikanische oder australische Stimme. Üben Sie die Teile einzeln mit Wiederholungsfunktion und Fundstellen der Antworten oder hören Sie im Prüfungsmodus alles nur einmal.",
 "Đề tự biên soạn đúng cấu trúc đề thật: 200 câu, Listening ~45 phút, Reading 75 phút.":"Selbst erstellter Test nach der echten Prüfungsstruktur: 200 Fragen, Listening ~45 Min., Reading 75 Min.",
 "Đọc câu chủ đề + câu cuối mỗi đoạn; chọn tiêu đề khái quát ý CHÍNH, không phải chi tiết.":"Lesen Sie den Leitsatz und den letzten Satz jedes Absatzes; wählen Sie die Überschrift, die den HAUPTGEDANKEN zusammenfasst, nicht ein Detail.",
-"Đọc câu hỏi Part {n}":"Lesen Sie die Fragen zu Teil {n}.",
+"Đọc câu hỏi Part {n}":"Lesen Sie die Fragen zu Teil {n}",
 "Đọc câu hỏi, đoán loại từ cần điền, tìm từ khóa đồng nghĩa trong bài; chép đúng chính tả và giới hạn số từ.":"Lesen Sie die Frage, überlegen Sie, welche Wortart benötigt wird, und suchen Sie im Lesetext gezielt nach Synonymen der Schlüsselwörter; übernehmen Sie die Schreibweise genau und beachten Sie das Wortlimit.",
 "Đọc kỹ cả 5 phương án; 2 đáp án thường nằm ở các câu gần nhau trong bài.":"Lesen Sie alle 5 Antwortoptionen sorgfältig; die 2 Antworten stehen im Lesetext meist nah beieinander.",
 "Đọc lịch hoặc bảng thông tin rồi trả lời 3 câu hỏi của người gọi.":"Lesen Sie einen Zeitplan oder eine Infotabelle und beantworten Sie 3 Fragen eines Anrufers.",

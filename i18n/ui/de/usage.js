@@ -45,7 +45,7 @@
 "Mẫu động từ":"Verbmuster",
 "Mọi chuyên mục":"Alle Rubriken",
 "Mức độ":"Grad",
-"Nghĩa":"Bedeutung ansehen",
+"Nghĩa":"Bedeutung",
 "Nghĩa & cách dùng":"Bedeutung & Gebrauch",
 "Nhấn mạnh":"Betonung",
 "Rất tốt! Xem lại câu sai một chút nhé.":"Sehr gut! Sieh dir die falsche noch einmal an.",

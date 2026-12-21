@@ -1,6 +1,6 @@
 /* UI de – structs (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["de"] = Object.assign(D["de"] || {}, {
-"Bị động tường thuật":"Passiv melden",
+"Bị động tường thuật":"Passiv mit Berichtsverben",
 "Bổ nghĩa cho danh từ đứng trước. Có dấu phẩy = mệnh đề không xác định (không dùng “that”).":"Beschreibt das vorangehende Substantiv. Mit Kommas = nicht restriktiver Relativsatz (verwenden Sie nicht „that“).",
 "Chỉ mục đích":"Zweck",
 "Chủ ngữ giả “it” thay cho cụm to-V dài phía sau: “It is essential for governments to invest…”.":"Das formale Subjekt „it“ steht für eine längere, nachfolgende Infinitivgruppe mit to: „It is essential for governments to invest…“.",

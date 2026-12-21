@@ -29,7 +29,7 @@
 "Chọn dịch vụ và hỏi giấy hải quan":"Wählen Sie eine Dienstleistung und fragen Sie nach den Zollformularen",
 "Chọn gói và hỏi giờ mở cửa":"Wählen Sie einen Tarif und fragen Sie nach den Öffnungszeiten",
 "Chọn hoàn tiền hoặc đổi hàng":"Wähle Rückerstattung oder Umtausch",
-"Chọn hoàn tiền thay vì đổi hàng":"Wähle eine Rückerstattung statt eines Umtauschs",
+"Chọn hoàn tiền thay vì đổi hàng":"Wählen Sie eine Rückerstattung statt eines Umtauschs",
 "Chọn lịch học và hỏi thời lượng":"Einen Termin wählen und fragen, wie lange der Kurs dauert",
 "Chọn màu và xin thử đồ":"Wählen Sie eine Farbe und fragen Sie, ob Sie es anprobieren können",
 "Chọn trả bằng tiền mặt hay thẻ":"Wählen Sie Bar- oder Kartenzahlung",
