@@ -25,6 +25,11 @@ for (const l of LANGS) {
   ok(d.querySelectorAll('h1').length === 1, `${l}: cần đúng 1 H1`);
   ok(!/https?:\/\/(?!lexkite\.com|schema\.org)/.test(html.replace(/<script type="application\/ld\+json">.*?<\/script>/s, '')), `${l}: có tài nguyên ngoài lexkite.com`);
   ok([...d.querySelectorAll('a.btn[data-app]')].every(a => /^\/app\//.test(a.getAttribute('data-app'))), `${l}: CTA phải vào /app/`);
+  // Đường vào (GROWTH-1M §4): CTA đúng ngôn ngữ, có ngay màn đầu (trước quiz trong DOM, không phải cuộn), đủ vùng chạm 44 px
+  const ctas = [...d.querySelectorAll('[data-app]')], want = l === 'vi' ? '/app/' : `/app/?hl=${l}`;
+  ok(ctas.length >= 2 && ctas.every(a => a.getAttribute('data-app') === want && a.getAttribute('href') === want), `${l}: mọi CTA phải trỏ đúng ${want}`);
+  ok(!!ctas[0] && !!d.querySelector('#quiz') && !!(ctas[0].compareDocumentPosition(d.querySelector('#quiz')) & 4), `${l}: CTA mở app phải đứng TRƯỚC quiz (thấy ngay màn đầu)`);
+  ok(/\.open\{[^}]*min-height:44px/.test(html) && /\.btn\{[^}]*min-height:52px|\.opt,\.btn\{[^}]*min-height:52px/.test(html), `${l}: CTA phải cao ≥ 44 px (vùng chạm điện thoại)`);
   ok(d.querySelectorAll('.langs a').length === 15, `${l}: thiếu liên kết 15 ngôn ngữ`);
   ok(!/<(img)(?![^>]*\balt=)/.test(html), `${l}: ảnh thiếu alt`);
 }
