@@ -3,6 +3,7 @@
 import fs from 'node:fs'; import vm from 'node:vm'; import { webcrypto } from 'node:crypto';
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('✗', m); } };
 const DAY = 864e5, MIN = 6e4;
+await import('./props-xp.mjs'); // test thuộc tính XP / cấp độ / chuỗi / đóng băng (seed cố định)
 
 // ---------- FSRS ----------
 const ctx = { console, Date, Math, JSON, setTimeout, clearTimeout, t: (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => (o || {})[k]), localStorage: { getItem: () => null, setItem() {} }, navigator: {} };
