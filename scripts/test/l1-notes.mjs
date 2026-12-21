@@ -3,6 +3,7 @@
 // ✗ ≠ ✓, hai câu tiếng Anh, vì sao viết ĐÚNG chữ ngôn ngữ đó (không lẫn tiếng Việt/Anh), bài tồn tại, không trùng ✗.
 import fs from 'fs'; import path from 'path'; import vm from 'vm'; import { fileURLToPath } from 'url';
 import { SCRIPT, VI, norm } from '../content-qa/lib.mjs';
+import { pairIssues, whyIssues, setIssues } from '../content-qa/l1-lint.mjs'; // luật chất lượng (kiểm đột biến 21/12) – test: scripts/test/l1-lint.mjs
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const LANGS = 'vi es pt fr de id th zh ja ko hi ar ru tr'.split(' ');
 const g = { window: {}, self: {} }; g.window = g; g.self = g; vm.createContext(g);
@@ -16,13 +17,15 @@ for (const l of LANGS) {
   const f = path.join(ROOT, `web/cpack/grammar-l1/${l}.js`); if (!fs.existsSync(f)) { err.push(`${l}: thiếu tệp`); continue; }
   const w = {}; try { new Function('window', fs.readFileSync(f, 'utf8'))(w); } catch (e) { err.push(`${l}: lỗi cú pháp ${e.message}`); continue; }
   const D = w.GRAMMAR_L1; if (!D || D.lang !== l || !String(D.title || '').trim()) { err.push(`${l}: lang/title sai`); continue; }
-  const seen = new Set(), pats = []; let n = 0; const need = Object.values(D.notes || {}).flat().length >= 100; if (need && !String(D.because || '').trim()) err.push(`${l}: thiếu because (nhãn dòng l1Form)`);
+  const seen = new Set(), pats = [], whys = []; let n = 0; const need = Object.values(D.notes || {}).flat().length >= 100; if (need && !String(D.because || '').trim()) err.push(`${l}: thiếu because (nhãn dòng l1Form)`);
   for (const [id, list] of Object.entries(D.notes || {})) {
     if (!ids.has(id)) err.push(`${l}: bài không tồn tại "${id}"`);
     for (const x of list) {
       n++; const [bad, good, why, f] =Array.isArray(x) ? x : [], at = `${l}/${id}#${n}`;
       if (![bad, good, why].every(s => typeof s === 'string' && s.trim())) { err.push(`${at}: thiếu trường`); continue; }
       if (bad.trim() === good.trim()) err.push(`${at}: ✗ trùng ✓`);
+      for (const m of [...pairIssues(bad, good), ...whyIssues(l, why)]) err.push(`${at}: ${m}`);
+      whys.push({ at, why });
       if (!/^[\x20-\x7E’‘“”–—…]+$/.test(bad + good) || bad.split(/\s+/).length < 2 || good.split(/\s+/).length < 2) err.push(`${at}: ✗/✓ phải là câu tiếng Anh ASCII ≥ 2 từ`);
       if (why.trim().length < 25) err.push(`${at}: lời giải quá ngắn`);
       if (why.length > 420) err.push(`${at}: lời giải quá dài (>420)`);
@@ -51,6 +54,7 @@ for (const l of LANGS) {
       const key = norm(bad); if (seen.has(key)) err.push(`${at}: trùng ✗ "${bad}"`); seen.add(key);
     }
   }
+  err.push(...setIssues(whys));
   rows.push(`${l} ${n}`); if (n < (floors[l] || 0)) err.push(`${l}: ${n} mục < sàn ${floors[l]}`);
 }
 console.log('L1 notes:', rows.join(' · '));
