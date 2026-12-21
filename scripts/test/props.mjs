@@ -70,7 +70,6 @@ const activity = c => Math.max(c.srs && c.srs.last || 0, c.added || 0, c.mod || 
 const words = ['alpha', 'beta', 'gamma', 'delta', 'eps', 'zeta', 'eta', 'theta', 'iota', 'kappa', 'constructor', 'toString', '__proto__x'];
 const genCard = (w) => ({ word: w, vi: 'n' + int(0, 3), added: int(1, 50), mod: R() < 0.5 ? int(1, 90) : undefined, srs: { ...SRS.newState(), reps: int(0, 5), last: R() < 0.7 ? int(1, 100) : null, due: int(1, 200) }, contexts: Array.from({ length: int(0, 3) }, () => ({ text: 'c' + int(0, 6) })) });
 const genCards = () => { const o = {}; for (const w of words) if (R() < 0.5) o[w] = genCard(w); return o; };
-const withTies = (a, b) => b; // (chỗ để mở rộng)
 forAll('merge thẻ: idempotent (merge(a,a)=a)', genCards, a => eq(mergeCards(a, a), a) || 'merge(a,a) ≠ a');
 forAll('merge thẻ: không mất thẻ (khi không có dấu xóa)', () => [genCards(), genCards()], ([a, b]) => { const m = mergeCards(a, b); return [...Object.keys(a), ...Object.keys(b)].every(k => k in m) || 'mất thẻ'; });
 forAll('merge thẻ: giao hoán về tập khóa & thẻ thắng (hoạt động khác nhau)', () => [genCards(), genCards()], ([a, b]) => {
