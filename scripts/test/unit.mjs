@@ -197,4 +197,21 @@ ok((await call(B, { op: 'pull', have: {} })).s === 200, 'mở khóa → đồng 
   ok(/src === 'due'\) list = Cards\.dueList\(state\.cards, \{ practicable: true \}\)/.test(sy), 'due: nguồn luyện due dùng cùng dueList');
 }
 
+// Khoá thẻ: mọi chỗ tra state.cards phải qua Core.keyOf (chữ thường, nháy cong → nháy thẳng, gộp khoảng trắng) – toLowerCase() lệch khoá với thẻ "don’t", "look  forward to"
+// (nhập Anki, bộ thẻ chia sẻ, gõ iOS): addWord từng ghi sai khoá trong bộ nhớ → inDeck = false, sửa/xoá thẻ không mở, "từ khó nhất phiên"/tiến độ lộ trình bỏ sót thẻ.
+{
+  const dir = new URL('../../web/js/', import.meta.url), rd = f => fs.readFileSync(new URL(f, dir), 'utf8');
+  for (const f of fs.readdirSync(dir).filter(x => x.endsWith('.js') && x !== 'app-demo.js')) rd(f).split('\n').forEach((line, i) => { if (/state\.cards\[[^\]]*toLowerCase\(\)/.test(line)) ok(false, `khoá thẻ: web/js/${f}:${i + 1} tra state.cards bằng toLowerCase() – dùng Core.keyOf`); });
+  const WORDS = ['don’t', 'o‘clock', 'it`s', 'look  forward to', ' trailing ', 'Resilient', "can't", 'plain'], K = ctx.Core.keyOf;
+  ctx.state = { cards: Object.fromEntries(WORDS.map(w => [K(w), { word: w, srs: { lapses: w === 'don’t' ? 9 : 0 } }])) };
+  const inDeckSrc = (rd('app.js').match(/const inDeck = w => [^;]+;/) || [])[0], hardSrc = (rd('study.js').match(/function hardestOf\(missed\) \{[\s\S]*?\n  \}/) || [])[0];
+  ok(!!inDeckSrc && !!hardSrc, 'khoá thẻ: cắt được inDeck (app.js) và hardestOf (study.js)');
+  if (inDeckSrc && hardSrc) {
+    const inDeck = vm.runInContext(`(() => { ${inDeckSrc} return inDeck; })()`, ctx), hard = vm.runInContext(`(() => { ${hardSrc} return hardestOf; })()`, ctx);
+    for (const w of WORDS) ok(inDeck(w) === true, `khoá thẻ: inDeck(${JSON.stringify(w)}) = false dù thẻ đã có trong sổ`);
+    ok((hard(['plain', 'don’t']) || {}).w === 'don’t', 'khoá thẻ: hardestOf không tìm thấy thẻ có nháy cong → chọn sai "từ khó nhất phiên"');
+  }
+  delete ctx.state;
+}
+
 console.log(fails ? `✗ unit: ${fails} lỗi`: '✓ unit: FSRS, API đồng bộ & xuất Excel – tất cả đạt'); process.exit(fails ? 1 : 0);

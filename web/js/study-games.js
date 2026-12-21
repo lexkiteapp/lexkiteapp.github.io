@@ -85,7 +85,7 @@
     const one = query && query.get('w'), FX = window.LessonFx;
     if (!one && FX && FX.micOff()) return runQuiz(src, 'mcq', 'speak'); // 🎙️ đang tạm tắt micro → trắc nghiệm nghĩa thay thế
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-    const items = one ? [norm(INDEX[one.toLowerCase()] || state.cards[one.toLowerCase()] || { word: one })] : shuffle(pool(src)).slice(0, 10);
+    const items = one ? [norm(INDEX[one.toLowerCase()] || state.cards[Core.keyOf(one)] || { word: one })] : shuffle(pool(src)).slice(0, 10);
     if (!items.length) return emptySource(src);
     let i = 0, good = 0, rec = null, total = 0;
     const title = `🎙️ ${t('Luyện phát âm')} · ${one ? esc(one) : esc(srcName(src))}`;

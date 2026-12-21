@@ -17,7 +17,7 @@
   const itemRead = r => ({ t: r.title, em: r.emoji || '📰', href: '#/read/' + r.id, done: () => pctOf((gd().readDone || {})[r.id]) >= 0.6 });
   const MD = {}; // chế độ luyện bài mẫu đã đạt (đọc 1 lần từ Store)
   const itemModel = (m, label) => ({ t: label, em: '✍️', href: '#/model/' + m.id, done: () => (MD[m.id] || []).length >= 2 });
-  const itemTopic = tp => tp && { t: tp.name, em: tp.emoji || '📚', href: '#/topic/' + tp.id, done: () => { const ws = tp.words || []; if (!ws.length) return false; const ok = ws.filter(w => { const c = state.cards[String(w.word).toLowerCase()]; return c && c.srs && c.srs.reps >= 2; }).length; return ok / ws.length >= 0.8; } };
+  const itemTopic = tp => tp && { t: tp.name, em: tp.emoji || '📚', href: '#/topic/' + tp.id, done: () => { const ws = tp.words || []; if (!ws.length) return false; const ok = ws.filter(w => { const c = state.cards[Core.keyOf(w.word)]; return c && c.srs && c.srs.reps >= 2; }).length; return ok / ws.length >= 0.8; } };
   const topics = re => ((window.IELTS_DATA || {}).TOPICS || []).filter(x => re.test(x.id));
   const TYPE1 = { line: 'Line graph', bar: 'Bar chart', pie: 'Pie chart', table: 'Table', process: 'Process', map: 'Map', mixed: 'Mixed charts' };
   const writingUnits = () => {

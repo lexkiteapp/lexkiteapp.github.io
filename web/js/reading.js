@@ -35,7 +35,7 @@
     if (!r) return routes.reading();
     const kw = new Set(r.keywords.map(k => k.toLowerCase()));
     // Bọc từng từ thành phần tử chạm được + tô sáng AWL / từ nối / collocation / từ của tôi
-    const paras = Lexis.markText(r.text, { keywords: kw, mine: w => App.inDeck(w), known: w => Core.SRS.mastery(state.cards[String(w).toLowerCase()].srs) === 3 });
+    const paras = Lexis.markText(r.text, { keywords: kw, mine: w => App.inDeck(w), known: w => Core.SRS.mastery(state.cards[Core.keyOf(w)].srs) === 3 });
     const hl = (state.settings.hl == null ? 'kw mine known' : state.settings.hl).split(' ');
 
     view.innerHTML = `

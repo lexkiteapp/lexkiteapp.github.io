@@ -11,7 +11,7 @@
   // Tra bộ từ theo id bằng Map (bản đồ lộ trình gọi hàng nghìn… APP-NOTES §1
   let topIx = null;
   const topicOf = id => { if (!topIx || topIx.n !== TOPICS.length) { const m = new Map(); for (const t of TOPICS) if (!m.has(t.id)) m.set(t.id, t); topIx = { n: TOPICS.length, m }; } return topIx.m.get(id) || (App.subTopic && App.subTopic(id)); }; // + bài con lộ trình (path.js)
-  const inDeck = w => !!state.cards[String(w).toLowerCase()];
+  const inDeck = w => !!state.cards[Core.keyOf(w)]; // khoá kho thẻ (nháy cong, khoảng trắng) – không dùng toLowerCase (review-queue.mjs)
   const masteryDots = s => UI.masteryDots(s, SRS);
   // Nguồn gốc của từ → các bộ từ cá nhân tự động
   const ORIGINS = {
@@ -193,9 +193,9 @@
   async function addWord(entry, context, { silent } = {}) {
     const isNew = !inDeck(entry.word);
     const card = await Cards.add(entry, context);
-    if (!window.Target || Target.ofCard(card) === Target.cur()) state.cards[card.word.toLowerCase()] = card;
+    if (!window.Target || Target.ofCard(card) === Target.cur()) state.cards[Core.keyOf(card.word)] = card;
     // Thêm lẻ → bổ sung dữ liệu ngay; thêm hàng loạt → để dành tới khi thẻ được ôn (tránh hàng trăm lượt gọi API)
-    if (isNew && !silent) enrichLater(card.word.toLowerCase());
+    if (isNew && !silent) enrichLater(Core.keyOf(card.word));
     updateChrome();
     if (window.Sync) Sync.schedule();
     if (!silent) Sfx.pop();
@@ -1048,7 +1048,7 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
   function bindCommon(after) {
     $$('[data-speak]').forEach(b => b.onclick = e => { e.preventDefault(); e.stopPropagation(); speak(b.dataset.speak, b.dataset.accent || state.settings.accent, b.dataset.url || ''); });
     $$('[data-speak-text]').forEach(b => b.onclick = e => { e.stopPropagation(); speak(b.dataset.speakText, state.settings.accent); });
-    $$('[data-slow]').forEach(b => b.onclick = e => { e.stopPropagation(); const w = INDEX[String(b.dataset.slow).toLowerCase()] || state.cards[String(b.dataset.slow).toLowerCase()]; speak(b.dataset.slow, state.settings.accent, w && UI.audioFor(w, state.settings.accent), true); });
+    $$('[data-slow]').forEach(b => b.onclick = e => { e.stopPropagation(); const w = INDEX[String(b.dataset.slow).toLowerCase()] || state.cards[Core.keyOf(b.dataset.slow)]; speak(b.dataset.slow, state.settings.accent, w && UI.audioFor(w, state.settings.accent), true); });
     $$('[data-add-seed]').forEach(b => b.onclick = async e => {
       e.preventDefault();
       const k = b.dataset.addSeed.toLowerCase(), lr = !INDEX[k] && window.Lex ? await Lex.get(k).catch(() => null) : null;

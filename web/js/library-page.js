@@ -133,7 +133,7 @@
     };
     header(); draw();
     $$('#lvTabs button').forEach(b => b.onclick = () => { $$('#lvTabs button').forEach(x => x.classList.toggle('on', x === b)); lv = b.dataset.lv; draw(); });
-    $('#tpAnki').onclick = () => App.anki('export', { cards: tp.words.map(w => state.cards[w.word.toLowerCase()] || w), name: tp.name, progress: false });
+    $('#tpAnki').onclick = () => App.anki('export', { cards: tp.words.map(w => state.cards[Core.keyOf(w.word)] || w), name: tp.name, progress: false });
     $('#addAll').onclick = async () => {
       const list = missing(), ab = $('#addAll');
       if (ab) ab.disabled = true;
