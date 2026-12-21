@@ -334,9 +334,9 @@ explain: 'Cô nhờ anh "remind everyone to label their desk drawers before Frid
 { type: 'mcq', instr: 'Questions 35–37. Choose the best answer (A, B, C or D).',
 items: [
 { n: 35, q: 'What does the man want to do?', options: ['Close a savings account', 'Open an account for his child', 'Apply for a personal loan', 'Update his mailing address'], a: 1, cue: "I'd like to open a savings account for my daughter", lv: 'C1',
-explain: 'Anh nói "I\'d like to open a savings account for my daughter" (muốn mở tài khoản tiết kiệm cho con gái) → mở tài khoản cho con. Không có đề cập đến đóng tài khoản chung, vay kinh doanh hay đổi địa chỉ.' },
+explain: 'Anh nói "I\'d like to open a savings account for my daughter" (muốn mở tài khoản tiết kiệm cho con gái) → mở tài khoản cho con. Không có đề cập đến đóng tài khoản tiết kiệm, vay cá nhân hay đổi địa chỉ.' },
 { n: 36, q: 'What does the woman say about the Junior Saver account?', options: ['The account must be activated through a mobile app.', 'A fixed deposit is needed to maintain the account.', 'Opening the account comes with a welcome bonus.', 'It earns more interest than a regular account.'], a: 3, cue: 'It pays a higher interest rate than a regular account', lv: 'B2',
-explain: 'Đáp án D đúng vì tài khoản Junior Saver trả lãi suất cao hơn tài khoản thường. Các đáp án A‑C không đúng; không có yêu cầu mở trực tuyến, không yêu cầu số dư tối thiểu, cũng không có quà tặng.' },
+explain: 'Tài khoản Junior Saver "pays a higher interest rate than a regular account" → lãi cao hơn tài khoản thường. Các phương án còn lại không đúng; không có yêu cầu mở trực tuyến, không yêu cầu số dư tối thiểu, cũng không có quà tặng.' },
 { n: 37, q: 'What does the man imply when he says, "It\'s in my filing cabinet at home"?', options: ['He must bring a document later.', 'He wants to cancel his request.', 'He cannot afford the fees.', 'He has lost an important paper.'], a: 0, cue: "It's in my filing cabinet at home", lv: 'B1',
 explain: 'Cô nhân viên yêu cầu giấy khai sinh; anh trả lời giấy đó "in my filing cabinet at home" (trong tủ hồ sơ ở nhà) → hôm nay anh không có giấy đó và phải mang đến sau. Anh không nói đã làm mất hay muốn hủy.' },
 ] },
@@ -360,7 +360,7 @@ explain: 'Odette nhờ "Rafael, could you ask the author about doing a few books
 ] },
 { type: 'mcq', title: 'Compliance Training Schedule: Data Privacy (Mon, 9:00 A.M.) | Workplace Safety (Tue, 1:30 P.M.) | Anti-Bribery (Wed, 10:00 A.M.) | Records Management (Thu, 2:00 P.M.)', instr: 'Questions 44–46. Choose the best answer (A, B, C or D).',
 items: [
-{ n: 44, q: 'What are the speakers mainly discussing?', options: ['Required training sessions', 'A updated legal contract', 'A new client assignment', 'A weekly court schedule'], a: 0, cue: 'have you seen the compliance training schedule?', lv: 'B2',
+{ n: 44, q: 'What are the speakers mainly discussing?', options: ['Required training sessions', 'An updated legal contract', 'A new client assignment', 'A weekly court schedule'], a: 0, cue: 'have you seen the compliance training schedule?', lv: 'B2',
 explain: 'Người đàn ông mở đầu bằng "have you seen the compliance training schedule?" và nói mọi người phải hoàn thành bốn buổi → họ bàn về các buổi đào tạo bắt buộc. Phiên tòa chỉ là lý do phụ khiến cô vắng mặt.' },
 { n: 45, q: 'Look at the graphic. Which session will the woman miss?', options: ['Data Privacy', 'Workplace Safety', 'Anti-Bribery', 'Records Management'], a: 2, cue: 'I have a court hearing Wednesday morning', lv: 'C1',
 explain: 'Cô có "a court hearing Wednesday morning" (phiên tòa sáng thứ Tư); theo lịch, buổi sáng thứ Tư là Anti-Bribery (10:00 sáng) → cô sẽ lỡ buổi đó. Các buổi còn lại diễn ra vào ngày khác.' },
@@ -401,7 +401,7 @@ explain: 'Cô nói nhiều hội viên cho rằng "the evening classes are too c
 { n: 57, q: 'What does Dara imply when she says, "Wednesday evenings are usually quiet"?', options: ['Members dislike late classes.', 'A new class could be held then.', 'The studio will close early.', 'Personal training should be canceled.'], a: 1, cue: 'Well, Wednesday evenings are usually quiet.', lv: 'B1',
 explain: 'Joaquin lo phòng tập đã kín lịch huấn luyện cá nhân; Dara đáp tối thứ Tư thường vắng → ngầm gợi ý có thể mở lớp mới vào lúc đó. Cô không nói đóng cửa sớm hay hủy huấn luyện cá nhân.' },
 { n: 58, q: 'What will Joaquin do this afternoon?', options: ['Contact an instructor', 'Rearrange some equipment', 'Send a survey', 'Check a booking system'], a: 3, cue: 'Joaquin, could you check the booking system and confirm?', lv: 'B2',
-explain: 'Dara nhờ "Joaquin, could you check the booking system and confirm?" và anh nhận lời làm chiều nay → kiểm tra hệ thống đặt lịch. Mei Lin đã tự nguyện dạy, không cần liên hệ.' },
+explain: 'Camille nhờ "Joaquin, could you check the booking system and confirm?" và anh nhận lời làm chiều nay → kiểm tra hệ thống đặt lịch. Mei Lin đã tự nguyện dạy, không cần liên hệ.' },
 ] },
 { type: 'mcq', title: 'Lab Directory: Room 101 – Sample Storage | Room 102 – Microscope Suite | Room 103 – Chemical Supplies | Room 104 – Data Analysis', instr: 'Questions 59–61. Choose the best answer (A, B, C or D).',
 items: [
@@ -426,7 +426,7 @@ items: [
 { n: 65, q: 'What problem does the man report?', options: ['His flight was canceled.', 'His ticket is missing.', 'His luggage did not arrive.', 'His hotel room is unavailable.'], a: 2, cue: 'my suitcase never came out on the belt', lv: 'C1',
 explain: 'Anh nói "my suitcase never came out on the belt" (va li không ra trên băng chuyền) → hành lý chưa đến. Chuyến bay không bị hủy và không nhắc đến vé hay phòng khách sạn.' },
 { n: 66, q: 'What does the woman say the airline will do?', options: ['Rebook the flight for a later date', 'Deliver an item to a hotel', 'Provide a complimentary lounge access', 'Give a discount on future travel'], a: 1, cue: "We'll deliver it to your hotel free of charge", lv: 'B2',
-explain: 'Nhân viên thông báo sẽ giao hàng tới khách sạn miễn phí, không liên quan tới hoàn vé, đặt taxi hay bữa ăn. Vì vậy chỉ đáp án này đúng.' },
+explain: 'Nhân viên thông báo sẽ giao hàng tới khách sạn miễn phí, không phải đổi chuyến bay, phòng chờ miễn phí hay giảm giá cho chuyến sau. Vì vậy chỉ đáp án này đúng.' },
 { n: 67, q: 'What does the man mean when he says, "all of my business clothes are in that bag"?', options: ['He packed too many items.', 'He will buy new clothes.', 'He prefers a different hotel.', 'He needs the bag soon.'], a: 3, cue: 'all of my business clothes are in that bag', lv: 'B1',
 explain: 'Anh nói có cuộc họp quan trọng ngày mai và "all of my business clothes are in that bag" (toàn bộ quần áo công sở trong va li đó) → anh cần nhận va li sớm, nên cô đánh dấu ưu tiên. Anh không nói sẽ mua đồ mới.' },
 ] },
@@ -562,7 +562,7 @@ explain: 'Người nói cho biết "Due to a delay in the arrival of our aircraf
 { n: 72, q: 'What has changed about the flight?', options: ['The boarding gate', 'The destination', 'The airline', 'The ticket price'], a: 0, cue: 'the flight will now board at Gate nineteen instead of Gate eleven', lv: 'B2',
 explain: 'Chuyến bay "will now board at Gate nineteen instead of Gate eleven" (nay lên máy bay ở cổng 19 thay vì cổng 11) → cổng lên máy bay thay đổi. Điểm đến và hãng bay vẫn như cũ.' },
 { n: 73, q: 'What can passengers get at the information desk?', options: ['A seat reservation', 'A food voucher', 'A flight itinerary', 'A travel document'], a: 1, cue: 'we are offering every passenger a snack voucher', lv: 'B1',
-explain: 'Người nói cho biết "we are offering every passenger a snack voucher" (mời mỗi hành khách một phiếu đồ ăn nhẹ) tại quầy thông tin → phiếu ăn nhẹ. Không có nâng hạng, thẻ lên máy bay hay thẻ hành lý.' },
+explain: 'Người nói cho biết "we are offering every passenger a snack voucher" (mời mỗi hành khách một phiếu đồ ăn nhẹ) tại quầy thông tin → phiếu ăn nhẹ. Không nhắc đến đặt chỗ ngồi, lịch trình chuyến bay hay giấy tờ đi lại.' },
 ] },
 { type: 'mcq', instr: 'Questions 74–76. Choose the best answer (A, B, C or D).',
 items: [
@@ -603,7 +603,7 @@ explain: 'Người nói nhắc "please submit your vacation requests by Friday" 
 { type: 'mcq', instr: 'Questions 86–88. Choose the best answer (A, B, C or D).',
 items: [
 { n: 86, q: 'What is the report mainly about?', options: ['A delayed winter season', 'A recent product launch', 'A regional livestock auction', 'An expected larger harvest'], a: 3, cue: "this year's apple crop will be thirty percent larger than last year's", lv: 'B2',
-explain: 'Bản tin nói vụ táo năm nay "will be thirty percent larger than last year\'s" (lớn hơn năm ngoái 30%) → mùa thu hoạch dự kiến lớn hơn. Mưa là chuyện của mùa xuân, không có chợ mới hay đợt bán máy móc.' },
+explain: 'Bản tin nói vụ táo năm nay "will be thirty percent larger than last year\'s" (lớn hơn năm ngoái 30%) → mùa thu hoạch dự kiến lớn hơn. Mưa là chuyện của mùa xuân, không có mùa đông đến muộn, ra mắt sản phẩm hay phiên đấu giá gia súc.' },
 { n: 87, q: 'What concern does the association have?', options: ['A rise in product prices', 'A shortage of workers', 'A drop in rainfall amounts', 'A reduction in crop yields'], a: 1, cue: 'the association is worried about a shortage of workers', lv: 'B1',
 explain: 'Hiệp hội lo ngại về việc thiếu nhân công, vì vậy câu trả lời đúng là "A shortage of workers". Các lựa chọn khác nói về giá cả, thời tiết hay năng suất nông nghiệp, không liên quan tới mối quan ngại của hiệp hội.' },
 { n: 88, q: 'What has the county done?', options: ['Lowered local taxes', 'Bought some farmland', 'Opened a job center', 'Hired inspectors'], a: 2, cue: 'the county has opened a job center in the town hall', lv: 'B2',
