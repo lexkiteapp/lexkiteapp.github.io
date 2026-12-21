@@ -3,7 +3,6 @@ package com.lexkite.app.widget
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.glance.GlanceId
@@ -28,6 +27,7 @@ import com.lexkite.app.LexkiteApp
 import com.lexkite.app.core.today.TodayModel
 import com.lexkite.app.core.widget.WidgetModel
 import com.lexkite.app.core.widget.WidgetState
+import com.lexkite.app.design.LKColors
 import com.lexkite.app.i18n.L10n
 import com.lexkite.app.i18n.generated.L10nKey
 import kotlinx.coroutines.flow.first
@@ -47,9 +47,10 @@ class LexWidget : GlanceAppWidget() {
 
 class LexWidgetReceiver : GlanceAppWidgetReceiver() { override val glanceAppWidget: GlanceAppWidget = LexWidget() }
 
-private val BG = ColorProvider(Color(0xFFFBF7F1), Color(0xFF16130F))
-private val INK = ColorProvider(Color(0xFF1F1A14), Color(0xFFF3EDE4))
-private val MUTED = ColorProvider(Color(0xFF6B6055), Color(0xFFB5AA9C))
+// Generated Kit tokens (light / dark), never hand-written colours.
+private val BG = ColorProvider(LKColors.light.background, LKColors.dark.background)
+private val INK = ColorProvider(LKColors.light.onSurface, LKColors.dark.onSurface)
+private val MUTED = ColorProvider(LKColors.light.onSurfaceVariant, LKColors.dark.onSurfaceVariant)
 
 @androidx.compose.runtime.Composable
 private fun Body(t: L10n, s: WidgetState?) {
@@ -62,9 +63,11 @@ private fun Body(t: L10n, s: WidgetState?) {
             Spacer(GlanceModifier.padding(top = 6.dp))
         }
         if (s != null) Row {
-            Text("${t(L10nKey.todayStreakDays)}: ${t.num(s.streak)}", style = TextStyle(color = MUTED, fontSize = 12.sp), maxLines = 1)
+            val streakLine = t(L10nKey.todayStreakDays) + ": " + t.num(s.streak)
+            val goalLine = t(L10nKey.todayGoalShort) + ": " + s.goalPct + "%"
+            Text(streakLine, style = TextStyle(color = MUTED, fontSize = 12.sp), maxLines = 1)
             Spacer(GlanceModifier.width(12.dp))
-            Text("${t(L10nKey.todayGoalShort)}: ${s.goalPct}%", style = TextStyle(color = MUTED, fontSize = 12.sp), maxLines = 1)
+            Text(goalLine, style = TextStyle(color = MUTED, fontSize = 12.sp), maxLines = 1)
         }
     }
 }
