@@ -111,7 +111,7 @@
         <div id="pairGame" style="margin-top:.8rem"><button class="btn primary" id="startPairs">▶️ ${t('Bắt đầu ({n} lượt)', { n: 8 })}</button></div></div>` : ''}
 
       ${(x.sentences || []).length ? `<div class="card" style="margin-top:1rem"><h3>📢 ${t('Luyện câu')}</h3>${x.sentences.map((s, k) => `<div class="prow"><div class="grow">${esc(s)}</div>
-        <button class="icon-btn sm" data-speak-text="${esc(s.replace(/[↗↘‿]|\s\/\s/g, ' ').replace(/\s+/g, ' ').trim())}">🔊</button><button class="icon-btn sm smic" data-k="${k}">🎙️</button><span class="pscore" data-ss="${k}"></span></div>`).join('')}</div>` : ''}
+        <button class="icon-btn sm" data-speak-text="${esc(s.replace(/[↗↘‿]|\s\/\s/g, ' ').replace(/\s+/g, ' ').trim())}">🔊</button><button class="icon-btn sm smic" data-k="${k}" aria-label="${t('Nói')}">🎙️</button><span class="pscore" data-ss="${k}"></span></div>`).join('')}</div>` : ''}
 
       ${(x.quiz || []).length ? `<div class="card" style="margin-top:1rem"><h3>✏️ ${t('Kiểm tra nhanh')}</h3>${x.quiz.map((q, k) => `<div class="q-item" data-q="${k}"><b>${k + 1}. ${esc(q.q)}</b><div class="opts">${q.options.map((o, j) => `<button data-v="${j}">${esc(o)}</button>`).join('')}</div><div class="small" data-explain hidden></div></div>`).join('')}</div>` : ''}
 

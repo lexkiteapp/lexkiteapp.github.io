@@ -149,7 +149,7 @@
       pop.innerHTML = `${head(t('Bản dịch'), 'globe')}${trHtml(vi, info.text)}
         <div data-st>${stHtml()}</div>
         <div data-aiout></div>
-        <div class="row" style="margin-top:.5rem"><button class="btn sm" data-sp>🔊 ${t('Nghe')}</button><button class="btn sm" data-sps>🐢</button><button class="btn sm primary" data-deep>🤖 ${t('Giải thích sâu')}</button></div>`;
+        <div class="row" style="margin-top:.5rem"><button class="btn sm" data-sp>🔊 ${t('Nghe')}</button><button class="btn sm" data-sps aria-label="${t('Nghe chậm')}">🐢</button><button class="btn sm primary" data-deep>🤖 ${t('Giải thích sâu')}</button></div>`;
       // bản đến muộn thay nghĩa từng từ
       const paintTr = (v, busy) => { const box0 = $('[data-tr]', pop); if (!box0) return; box0.outerHTML = trHtml(v, info.text, busy); const r2 = $('[data-retry]', pop); if (r2) r2.onclick = retry; place(pop, info.rect); };
       const lateFill = r => r.late && r.late.then(v => { if (v && !stale()) paintTr(v); });
@@ -178,7 +178,7 @@
       } else {
         const mText = App.meanOf ? App.meanOf(d) : d.vi;
         pop.innerHTML = `<div class="row between nowrap"><div><b style="font-size:1.2rem">${esc(d.word)}</b> ${UI.posChip ? UI.posChip(d.pos) : ''}</div><button class="icon-btn sm" data-x aria-label="${t('Đóng')}">✕</button></div>
-          <div class="row" style="gap:.3rem">${UI.ipaHtml(d)}<button class="icon-btn sm" data-sp>🔊</button></div>
+          <div class="row" style="gap:.3rem">${UI.ipaHtml(d)}<button class="icon-btn sm" data-sp aria-label="${t('Nghe')}">🔊</button></div>
           ${mText ? `<div class="vi" style="font-size:1.05rem;margin:.2rem 0">${esc(mText)}</div>` : ''}
           ${d.def && d.def !== mText ? `<div class="small muted">${esc(d.def)}</div>` : ''}
           ${info.sentence && info.sentence !== info.text ? UI.ctxBox(info.sentence, d.word) : ''}
