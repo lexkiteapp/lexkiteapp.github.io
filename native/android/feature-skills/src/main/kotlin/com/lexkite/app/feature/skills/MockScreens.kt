@@ -61,10 +61,13 @@ fun MockHubScreen(s: MockHubState, onStart: () -> Unit, onExit: () -> Unit, tz: 
                     }
                 }
                 s.delta?.let { d ->
-                    val txt = if (d > 0) "+" + MockHub.band(d) else if (d < 0) MockHub.band(d) else t(L10nKey.mockNoChange)
+                    val txt = if (d > 0) ltr("+" + MockHub.band(d)) else if (d < 0) ltr(MockHub.band(d)) else t(L10nKey.mockNoChange)
                     Text(t(L10nKey.mockSinceFirst) + " " + txt, style = LKType.bodySm.toCompose(), color = if (d > 0) c.success else if (d < 0) c.error else c.onSurfaceVariant, modifier = Modifier.testTag("mock-delta"))
                 }
             }
         }
     }
 }
+
+/** A signed number keeps its sign in front in right-to-left text (LRI … PDI). */
+private fun ltr(s: String): String = "\u2066" + s + "\u2069"
