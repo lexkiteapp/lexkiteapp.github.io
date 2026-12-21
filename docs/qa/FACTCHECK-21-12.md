@@ -1,6 +1,6 @@
 # Kiểm chứng sự thật & độ đúng nội dung – 21/12/2026
 
-> TL;DR: Soát ≈3.800 câu hỏi, ≈1.000 khối giải thích ngữ pháp và 166 bài đọc/passage: 24 lỗi chắc chắn đã sửa (1 khoá sai, 5 câu "Phần nào sai?" lệch phương án, 7 câu 2 đáp án đúng…), 39 mục cần kiểm ở §4; không có sai sự kiện hay nội dung nhạy cảm trong bài đọc. Vòng 2 (§7): 32/39 mục cần kiểm đã sửa; soát thêm ≈4.050 mục (vocab, nghe, Cambridge B1/B2, TOEFL) → 33 chỗ sửa ở 3 PR, vocab chỉ ghi nhận. Vòng 3 (§8): TOEIC 20 đề + Cambridge A2/B1 – 2.635 câu, 192 chỗ sửa ở 3 PR (1 khoá sai, 1 câu không có đáp án đúng). Vòng 4 (§9): IELTS Reading rt11–20 + GT, Cambridge B2/C1, TOEFL data8–11 – 2.644 câu, 200 chỗ sửa ở 3 PR. Vòng 5 (§10): nghe IELTS 11–20, Cambridge C2, TOEFL data4–6, TOEIC S&W, hội thoại – ≈3.600 mục, 72 chỗ sửa ở 5 PR.
+> TL;DR: Soát ≈3.800 câu hỏi, ≈1.000 khối giải thích ngữ pháp và 166 bài đọc/passage: 24 lỗi chắc chắn đã sửa (1 khoá sai, 5 câu "Phần nào sai?" lệch phương án, 7 câu 2 đáp án đúng…), 39 mục cần kiểm ở §4; không có sai sự kiện hay nội dung nhạy cảm trong bài đọc. Vòng 2 (§7): 32/39 mục cần kiểm đã sửa; soát thêm ≈4.050 mục (vocab, nghe, Cambridge B1/B2, TOEFL) → 33 chỗ sửa ở 3 PR, vocab chỉ ghi nhận. Vòng 3 (§8): TOEIC 20 đề + Cambridge A2/B1 – 2.635 câu, 192 chỗ sửa ở 3 PR (1 khoá sai, 1 câu không có đáp án đúng). Vòng 4 (§9): IELTS Reading rt11–20 + GT, Cambridge B2/C1, TOEFL data8–11 – 2.644 câu, 200 chỗ sửa ở 3 PR. Vòng 5 (§10): nghe IELTS 11–20, Cambridge C2, TOEFL data4–6, TOEIC S&W, hội thoại – ≈3.600 mục, 72 chỗ sửa ở 5 PR. Vòng 6 (§11): các gói ngữ pháp chưa rà – ≈3.430 câu, 63 chỗ sửa ở 2 PR; 50 mục cần kiểm của §10 → 26 sửa (PR #5039), 12 giữ, 12 chờ thu lại audio.
 
 Gốc soát: `main` @ 551f799279. Nhật ký trước: `docs/audits/grammar-2026-10.md`, `docs/audits/exams-2026-11.md`.
 
@@ -278,3 +278,38 @@ Tổng ≈2.140 câu hỏi + ≈1.450 lượt thoại; 72 chỗ sửa, 42 mục 
 ### 10.3 Cổng vòng 5
 
 Cục bộ trên từng nhánh: syntax-check, vi-lint, content-check xanh; cambridge xanh (#5014); explain-check ≥93% (≈19 lời giải đổi chữ, đều ngắn). content-score/level-fit chạy trên CI.
+
+## 11. Vòng 6 (22/12) – ngữ pháp chưa rà + xử lý mục cần kiểm §10
+
+| Cụm | File | Đã soát | Sửa | Cần kiểm | PR |
+|---|---|---|---|---|---|
+| Ngân hàng bài tập | `grammar/xbank-g1.js`, `xbank-g2.js` | 75 bài · ≈1.780 câu | 16 | 8 | #5037 |
+| Bài học + drills | `academic.js`, `book2.js`, `chapters.js`, `check.js`, `c1plus*.js`, `drills-b/c/d/own.js` | ≈1.650 câu · ≈390 khối giải thích | 47 | 30 | #5038 |
+| Mục cần kiểm §10 | 14 file (C2, nghe, TOEFL, TOEIC, hội thoại) | 50 mục | 22 | – | #5039 |
+
+IELTS Listening trên `main` chỉ có test 1–20 (đã soát hết ở §7, §10); phần Reading của TOEFL nằm trong `data1…11.js` (đã soát ở §7, §9, §10).
+
+### 11.1 Loại lỗi đã sửa (ngữ pháp)
+
+- **Câu có 2–3 đáp án đúng** (13) → thay phương án nhiễu, giữ khoá: "The shop ___ open yesterday" (wasn't/didn't), "to an extent", "of which the cost" (đúng theo Swan), "outside a hospital", "quantity of cars", "detail" không đếm được…
+- **Drill sửa lỗi cho ra câu vẫn sai** (4): "suggested that I to reduce", "she was switched off", "Not having not studied"; câu tìm lỗi chấm "benefited by" là sai (chuẩn theo OALD).
+- **Key word transformation nhận đáp án không dùng từ cho sẵn** (3, `drills-d.js`) và **thiếu đáp án đúng hiển nhiên** (12).
+- **Lời giải nhắc phương án không có trong đề / gọi theo vị trí trong khi phương án bị xoay / sai lý do** (≈22).
+- Khác: nhãn "Be + that + it may" thiếu "as"; "works at university"; "→ D number of problems".
+
+### 11.2 Kết quả xử lý 50 mục cần kiểm của §10
+
+- **Sửa 26** (22 ở #5039, 4 đã nằm trong PR vòng 5): C2 t5 q1 ("harbour anything" cũng đúng), t6 q8 ("Counter to popular belief" cũng đúng), t1 q5; 2 regex nhánh roleplay (xác nhận qua `roleplay.js:80`); 7 chỗ dịch VI; 3 phương án nhiễu TOEFL; số từ/tiêu đề TOEIC S&W.
+- **Giữ 12** (không phải lỗi): C2 t5 q47 (khoá C đứng được), `practice.js` 3 câu (TOEIC chuẩn chọn lùi thì / hiện tại hoàn thành), đáp án lặp vô hại, vài câu thoại vụng nhưng đúng. `phrases.js` "born/borne" để mở vì đổi bảng làm đổi lemma `born`.
+- **Chờ thu lại audio 12**: danh sách ở §10.2 (transcript nghe t11–t13, t16p2, t17p1, t17p4; C2 t2/t6 Nghe; TOEFL tf1-lc3; TOEIC tsw-in5; "Food Band" cần đối chiếu ảnh).
+
+### 11.3 Cần kiểm mới (ngữ pháp, chưa sửa)
+
+- **Quy tắc bị tuyệt đối hoá** (`book2.js`): "very chỉ đi với tính từ nguyên mẫu" (the very best), "tính từ a- chỉ đứng sau động từ", "elder chỉ dùng cho anh chị em", "as if he is" gắn nhãn sai; `c1plus2.js`: "hence không đi với V-ing", "may not không dùng cho điều bị cấm", nhãn lỗi "Having not".
+- **Biến thể Anh–Mỹ / gây tranh cãi**: "I'd rather you not…", "recommend sb to do" (OALD có), "since two days ago", "two times higher than", "a three days' journey", "said she will be waiting".
+- **Có thể thêm đáp án**: "as if nothing happened", "Visitors are asked to…", "If it had not been" (bài "alternatives to if"), "Neither do I"; bài điền một từ ở `drills-d.js` nhận cụm nhiều từ ("in spite of", "as long as").
+- **Câu mẫu**: `drills-own.js` "forgotten his phone at home" (nên "left"), "good enough to watch films".
+
+### 11.4 Cổng vòng 6
+
+Cục bộ trên từng nhánh: syntax-check, vi-lint, content-check xanh; cambridge xanh (#5039); explain-check ≥93% (≈30 lời giải đổi chữ). content-score/level-fit chạy trên CI.
