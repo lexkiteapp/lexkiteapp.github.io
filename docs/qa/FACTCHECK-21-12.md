@@ -1,6 +1,6 @@
 # Kiểm chứng sự thật & độ đúng nội dung – 21/12/2026
 
-> TL;DR: Soát ≈3.800 câu hỏi, ≈1.000 khối giải thích ngữ pháp và 166 bài đọc/passage: 24 lỗi chắc chắn đã sửa (1 khoá sai, 5 câu "Phần nào sai?" lệch phương án, 7 câu 2 đáp án đúng…), 39 mục cần kiểm ở §4; không có sai sự kiện hay nội dung nhạy cảm trong bài đọc. Vòng 2 (§7): 32/39 mục cần kiểm đã sửa; soát thêm ≈4.050 mục (vocab, nghe, Cambridge B1/B2, TOEFL) → 33 chỗ sửa ở 3 PR, vocab chỉ ghi nhận.
+> TL;DR: Soát ≈3.800 câu hỏi, ≈1.000 khối giải thích ngữ pháp và 166 bài đọc/passage: 24 lỗi chắc chắn đã sửa (1 khoá sai, 5 câu "Phần nào sai?" lệch phương án, 7 câu 2 đáp án đúng…), 39 mục cần kiểm ở §4; không có sai sự kiện hay nội dung nhạy cảm trong bài đọc. Vòng 2 (§7): 32/39 mục cần kiểm đã sửa; soát thêm ≈4.050 mục (vocab, nghe, Cambridge B1/B2, TOEFL) → 33 chỗ sửa ở 3 PR, vocab chỉ ghi nhận. Vòng 3 (§8): TOEIC 20 đề + Cambridge A2/B1 – 2.635 câu, 192 chỗ sửa ở 3 PR (1 khoá sai, 1 câu không có đáp án đúng).
 
 Gốc soát: `main` @ 551f799279. Nhật ký trước: `docs/audits/grammar-2026-10.md`, `docs/audits/exams-2026-11.md`.
 
@@ -172,3 +172,38 @@ Kèm theo: đổi khoá dịch tương ứng trong `content/i18n/strings.json`, 
 
 ### 7.3 Cổng vòng 2
 Mỗi PR: `content-check` 0 lỗi · `syntax-check` · `vi-lint` · `size-budget`; #4939 thêm `vi-in-en` 0 thiếu, `level-fit`, `bank-audit`; #4945 thêm `cambridge.mjs`. `explain-check` 93% (cảnh báo có sẵn, bot dịch đêm bù). `content-score` do CI xác nhận.
+
+## 8. Vòng 3 (21/12, tối) – TOEIC 20 đề, Cambridge A2, B1 t4–t7
+
+Mẫu: **2.635 câu hỏi + ≈1.900 lời giải/văn bản/transcript** (10 reviewer độc lập; mỗi sửa được kiểm "khớp đúng 1 lần + file còn parse được" trước khi áp).
+
+| Cụm | Đã soát | Chắc chắn | Cần kiểm | Xử lý |
+|---|---|---|---|---|
+| TOEIC Reading đề 1–10 (`web/cpack/toeic/reading*.js`) | 1.000 câu, ≈190 văn bản | 71 | 44 | PR #4967 – 123 chỗ sửa |
+| TOEIC Listening đề 1–10 (`listening*.js`) | 1.000 câu, ≈230 transcript | 25 | 13 | PR #4968 – 38 chỗ sửa |
+| Cambridge A2 Key (7 đề) | 399 câu, 245 đoạn | 9 | 11 | PR #4966 – 19 chỗ sửa |
+| Cambridge B1 t4–t7 | 236 câu, ≈200 đoạn | 6 | 8 | PR #4966 – 12 chỗ sửa |
+
+**Kiểu lỗi chính**
+- *Khoá sai (1):* `listening9.js` Part 2 q23 – khoá chỉ "We budgeted for five.", đáp án đúng (và lời giải) là "She approved it with one small change." → `a: 0`.
+- *Không có đáp án đúng (1):* `reading9.js` Q112 – cả 4 đại từ quan hệ đều sai; thay 'whom' bằng 'whose' tại vị trí khoá.
+- *Hai đáp án đúng (≈20):* đại từ quan hệ that/who cùng đúng (tr3, tr5–tr8), insure/ensure, promptly/speedily, "make … into" (B1 t6 q22), nhiễu Part 7 cũng đúng theo văn bản (tr1 q183, tr3 q155, tl2 q81…) → thay phương án nhiễu, khoá giữ nguyên vị trí.
+- *Lời giải bác bỏ phương án không có trong đề (≈110, chiếm đa số):* lời giải sinh máy mô tả bộ nhiễu khác với mảng `options` thật; viết lại theo đúng phương án và văn bản.
+- *Open cloze thiếu đáp án đúng hiển nhiên (15):* A2 t1/t3/t5/t6, B1 t4–t7 (vd. "haven't written **in** a long time", "What time does **the** train arrive").
+- *Mâu thuẫn nội bộ:* B1 t7 thư của Nina ký "Ama"; A2 t6 "popular book of all" (đáp án "the most" cần danh từ số nhiều).
+
+**Còn "cần kiểm" (không sửa – cần viết lại bài hoặc thu lại audio)**
+
+| File · khoá | Vấn đề |
+|---|---|
+| `reading5.js` biên lai thuê xe (q165–166) | Nhận 8:30 thứ Hai, trả 18:15 thứ Năm nhưng tính "3 days" → nhiễu "trả xe trễ hạn" có vẻ có lý |
+| `reading6.js` q178 | 3 nhiễu là tên gói không có trong bảng giá → câu ghép hai văn bản mất tác dụng |
+| `listening2.js` Part 2 q17 | "I'm going there myself." là kiểu đáp gián tiếp hợp lý → nhiễu yếu (đáp án đọc trong audio) |
+| `listening3.js` Part 4 q98–100 | Transcript: "Portugal itself is fine" với hộ chiếu còn ~2 tháng; Schengen yêu cầu 3 tháng sau ngày rời (Schengen Borders Code điều 6) |
+| A2 `t1.js` L P1 q1/q3, `t10.js` L P1 q5 | Emoji tranh không khớp phương án (🕗 cho 8.15, 👕 cho coat, ⛏️ cho spade) |
+| A2 `t5.js` L P1 q2; `t10.js` L P1 q4, P4 q17 | Transcript/câu hỏi đọc trong audio thiếu "first"/"in the end" → 2 phương án đều nghe hợp lý |
+| A2 `t4.js` RW q6, `t10.js` RW q30; B1 `t4.js` q28 ("trip from last week"), `t6.js` ("Street art, also known as graffiti"), `t7.js` L P1 q6 ("Let us meet") | Cần sửa văn bản/đáp án đúng hoặc transcript |
+
+**Đã loại:** lời giải TOEIC gọi phương án bằng chữ (A)–(D) – gói TOEIC không xoay phương án lúc tải nên không lệch. Nhóm "mustn't suy đoán" của §7.1 (6 chỗ): Swan *PEU* – dạng rút gọn *mustn't* không dùng để suy đoán ở cả BrE lẫn AmE (AmE chỉ dùng *must not* không rút gọn) → nội dung đúng, đóng.
+
+**Lưu ý vận hành:** ~170 lời giải viết lại ở vòng 3 làm `explain-check` giảm tạm (ước ~90% nếu merge hết trước khi bot dịch đêm chạy; ngưỡng chặn 90%). Nên merge #4967 sau một lượt bot dịch, hoặc chạy bot dịch ngay sau khi merge.
