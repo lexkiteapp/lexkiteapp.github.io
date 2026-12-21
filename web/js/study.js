@@ -116,7 +116,7 @@
     const q = [...due];
     fresh.forEach((c, i) => q.splice(Math.min(q.length, i * 3 + 1), 0, c));
     const cap = +state.settings.sessionCap || 0;
-    return (cap ? q.slice(0, cap) : q).map(c => c.word.toLowerCase());
+    return (cap ? q.slice(0, cap) : q).map(c => Core.keyOf(c.word)); // khoá kho thẻ (nháy cong, khoảng trắng thừa) – toLowerCase lệch khoá → thẻ bị bỏ qua mãi (review-queue.mjs)
   }
 
   routes.review = function (arg, query) {
@@ -619,7 +619,7 @@
   // ---------- Trắc nghiệm / Điền từ / Nghe / Kiểm tra ----------
   // src=due: câu đầu của mỗi thẻ đến hạn = một lượt ôn → chấm FSRS
   async function gradeDue(w, ok, run) {
-    const k = w.word.toLowerCase(), c = state.cards[k], seen = run.graded = run.graded || new Set();
+    const k = Core.keyOf(w.word), c = state.cards[k], seen = run.graded = run.graded || new Set();
     if (!c || !c.srs || seen.has(k) || (c.srs.due || 0) > Core.endOfToday()) return; seen.add(k);
     c.srs = SRS.review(c.srs, ok ? 2 : 0); SRS.log(c, ok ? 2 : 0);
     try { await Cards.update(c); state.stats = await Stats.logReview(false); if (window.Sync) Sync.schedule(); } catch (e) { /* lần sau ôn lại */ }
