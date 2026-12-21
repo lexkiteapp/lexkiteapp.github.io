@@ -64,3 +64,5 @@ body.popup { width: 360px; padding: 14px; margin: 0; }
 .popup .pp-sec { margin: var(--sp-2) 0 var(--sp-1); } .popup .pp-quick { padding: var(--sp-2); margin: var(--sp-1) 0; } .popup .pp-set { margin-top: var(--sp-2); }
 .popup .pp-set .pp-wc, .popup .pp-set > .tiny { margin-top: var(--sp-3); }
 .popup .sync-row { margin-top: var(--sp-2); padding: var(--sp-2) var(--sp-3); } .popup .search { margin-top: var(--sp-2); }
+/* Bàn phím: mọi nút/liên kết/tóm tắt trong popup có vòng focus rõ (CWS Featured – trợ năng; cổng scripts/test/ext-focus.mjs) */
+.popup :is(button, a[href], summary, select, input[type="checkbox"], [role="button"], [tabindex]:not([tabindex="-1"])):focus-visible { outline: 2px solid #0E8F8E; outline-offset: 2px; }
