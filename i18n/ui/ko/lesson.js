@@ -20,6 +20,7 @@
 "Chưa rõ – thử lại nhé":"아직 잘 안 들려요. 다시 해 보세요",
 "Chạm để nghe":"눌러서 듣기",
 "Chạm để nói":"눌러서 말하기",
+"Chậm mà chắc nhé":"Slow and steady",
 "Chặng học {n}":"유닛 {n}",
 "Chọn từ còn thiếu":"빠진 단어 고르기",
 "Chọn từ đúng":"맞는 단어 고르기",

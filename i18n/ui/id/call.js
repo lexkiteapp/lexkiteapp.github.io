@@ -25,7 +25,7 @@
 "Dùng dịch vụ của trình duyệt (âm thanh được gửi đi để nhận dạng)":"Gunakan layanan ucapan browser (audio Anda dikirim agar dapat dikenali)",
 "Dùng nhận dạng giọng nói của hệ thống (âm thanh được gửi đi để nhận dạng)":"Gunakan pengenalan suara sistem (audiomu dikirim untuk dikenali)",
 "Dùng thêm từ nối như because, so, however, for example để câu trả lời liền mạch như bài thi band cao.":"Gunakan kata-kata penghubung seperti karena, jadi, namun, dan misalnya sehingga jawaban Anda mengalir seperti jawaban yang high-band.",
-"Dừng nghe":"Berhenti mendengar",
+"Dừng nghe":"Berhenti",
 "Gõ câu trả lời":"Ketik jawaban",
 "Gọi cho Ama & Carlos":"Telepon Ama & Carlos",
 "Gọi cho {a} & {b}":"Telepon {a} & {b}",

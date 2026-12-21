@@ -630,9 +630,9 @@
     foot.hidden = false; const qf = view.querySelector('.lsn-qfoot'); if (qf) qf.hidden = true;
     foot.className = ST.SHEET + ' ' + (ok ? ST.SHEET_OK : ST.SHEET_BAD); if (lv) lv.classList.add('st-dim'); // phần câu hỏi lùi lại sau tấm (mẫu: opacity 40 %)
     const c = it.card, w = L.who === 'carlos' ? 'carlos' : 'ama';
-    const coach = c ? ST.lsnCoach({ why: t('Vì sao?'), name: TNAME(L.who), role: t('Giáo viên của bạn'), head: ok ? t('Tuyệt!') : t('Đáp án'),
+    const coach = c ? ST.lsnCoach({ why: t('Vì sao?'), name: TNAME(L.who), role: t('Giáo viên của bạn'), head: ok ? praise(L.sess.combo) : t('Đáp án'),
       body: `${ok && it.type !== 'fix' ? '' : `<p class="m-0 font-body-md text-body-md text-primary font-bold"><b lang="en">${esc(it.type === 'fix' ? it.fixed : it.answer)}</b></p>${dictDiff(it)}`}<p class="m-0 font-headline-sm text-headline-sm text-on-surface leading-snug"><b lang="en">${esc(c.word)}</b> <span class="font-body-sm text-body-sm">${UI.pronHtml(c, { noEx: true })}</span></p><p class="m-0 font-body-md text-body-md text-on-surface-variant">${esc(meanOf(c))}</p>` }) : ''; // mẫu v2: từ (to) · phát âm · nghĩa (nhạt)
-    foot.innerHTML = ST.lsnSheet({ ok, chips: chips(ok), coach, card: !!c, head: ok ? '✓ ' + t('Tuyệt!') : '✗ ' + (it.type === 'match' ? t('Có cặp ghép nhầm') : t('Chưa đúng')), answer: !c && !ok && it.type !== 'match' ? it.answer : '',
+    foot.innerHTML = ST.lsnSheet({ ok, chips: chips(ok), coach, card: !!c, head: ok ? '✓ ' + praise(L.sess.combo) : '✗ ' + (it.type === 'match' ? t('Có cặp ghép nhầm') : wrongHead()), answer: !c && !ok && it.type !== 'match' ? it.answer : '',
       why: c ? t('Vì sao?') : '', next: t('Tiếp tục') });
     if (c) $('#lsnWhy').onclick = () => explain(it);
     const sw = storyWhy(it), fb0 = foot.querySelector('.lsn-fb'); if (sw && fb0) fb0.insertAdjacentHTML('beforeend', sw);
@@ -679,6 +679,8 @@
     box.insertAdjacentHTML('afterend', good || bad ? `<div class="lsn-otag mt-1 flex items-center gap-1 ${good ? 'lt:text-[#0D6964] dk:text-[#4FD1C5]' : 'lt:text-[#ba1a1a] dk:text-[#ff8a7a]'}" lang="${esc(document.documentElement.lang || '')}" dir="auto"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">${good ? 'check' : 'arrow_downward'}</span><span class="text-[11px] leading-[14px] tracking-[0.04em] font-bold">${esc(good ? t('Lựa chọn đúng') : t('Đáp án của bạn'))}</span></div>` : '<div class="h-4" aria-hidden="true"></div>');
   }
   // Lời khen đổi theo nhịp (đỡ nhàm): combo ≥ 5 → "Quá đỉnh!", còn lại xoay 3 câu theo số câu đã xong. Chỉ chữ, không đổi bố cục.
+  // 2 câu sai liền (lần này tính cả) → giọng động viên thay "Chưa đúng" (không dọa, không đổi ngưỡng). Tắt: localStorage vb.noWrongCheer = '1'
+  function wrongHead() { let n = 0; try { if (ls.get('vb.noWrongCheer') !== '1') for (let i = L.sess.log.length - 1; i >= 0 && L.sess.log[i].ok === false; i--) n++; } catch (e) { n = 0; } return n >= 2 ? t('Chậm mà chắc nhé') : t('Chưa đúng'); }
   function praise(combo) { return combo >= 5 ? t('Quá đỉnh!') : [t('Đúng rồi!'), t('Chuẩn rồi!'), t('Tuyệt!')][(L.sess.solved || 0) % 3]; }
   function feedbackV2(it, ok) {
     const foot = $('#lsnFoot'), c = it.card, last = L.sess.log.slice(-1)[0] || {}, qf = view.querySelector('.lsn-qfoot'), combo = L.sess.combo, streak = App.streak ? App.streak() : 0;
@@ -696,7 +698,7 @@
     const en = sentOf(it), box = c ? `<div class="${ST.BOOST}" id="lsnBoost" hidden></div><div class="${ST.XP}" id="lsnXp" hidden></div>` : en ? `<div class="${ST.XP}" id="lsnXp" hidden></div>` : '';
     const extra = pills + dictDiff(it) + (it.type === 'fix' ? `<p class="lsn-fixed m-0 text-[15px] leading-5 font-bold" lang="en">✓ ${esc(it.fixed)}</p>${it.note ? `<p class="m-0 text-[13px] leading-[18px]" lang="en">${esc(it.note)}</p>` : ''}` : '') + (en ? '<div id="lsnCard" class="lsn-fb"></div>' : '') + storyWhy(it);
     const q = { qkind: '', qpre: '', qpick: '', qpost: '' }; // đáp án chỉ hiện MỘT lần, ngay tại chỗ (viên tô màu trong câu / thẻ đáp án / ô nhập): không còn thẻ lặp câu trên cùng
-    const d = Object.assign(ok ? { head: praise(combo), xp: last.retry ? '' : '+2 XP' } : { head: it.type === 'match' ? t('Có cặp ghép nhầm') : t('Chưa đúng'), answer: it.type === 'match' ? '' : it.answer }, dict, q, { extra, boxes: box ? `<div class="lsn-fb flex flex-col gap-[0.5rem]">${box}</div>` : '' });
+    const d = Object.assign(ok ? { head: praise(combo), xp: last.retry ? '' : '+2 XP' } : { head: it.type === 'match' ? t('Có cặp ghép nhầm') : wrongHead(), answer: it.type === 'match' ? '' : it.answer }, dict, q, { extra, boxes: box ? `<div class="lsn-fb flex flex-col gap-[0.5rem]">${box}</div>` : '' });
     const K = ok ? 'feedback-correct' : 'feedback-wrong', o2 = ST2[K](d);
     foot.innerHTML = `<div class="v2s-${K}">${o2.main}</div>`;
     view.querySelectorAll('.lsn-fq').forEach(x => x.remove());

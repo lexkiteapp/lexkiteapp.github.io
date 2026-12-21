@@ -20,6 +20,7 @@
 "Chưa rõ – thử lại nhé":"Não ficou claro, tente de novo",
 "Chạm để nghe":"Toque para ouvir",
 "Chạm để nói":"Toque para falar",
+"Chậm mà chắc nhé":"Slow and steady",
 "Chặng học {n}":"Unidade {n}",
 "Chọn từ còn thiếu":"Escolha a palavra que falta",
 "Chọn từ đúng":"Escolha a palavra certa",
