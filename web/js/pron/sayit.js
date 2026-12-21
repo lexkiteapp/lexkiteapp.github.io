@@ -118,6 +118,11 @@
             out.innerHTML = `<div class="g-tip" style="text-align:left;margin-top:.5rem">${ic('lightbulb')} <b lang="en">${esc(it.target)} ${esc(ipa)}</b> – ${esc(tip)}</div>
               <div class="row center" style="margin-top:.5rem">${play}<button class="btn" id="sayModel2">${ic('audio-lines')} ${t('Nghe mẫu')}</button><button class="btn primary" id="sayNext">${t('Từ tiếp theo')}</button></div>`;
             $('#sayModel2').onclick = () => g.UI.speak(it.target, LANG);
+            // Khẩu hình theo tiếng mẹ đẻ (mouth_l1 trong gói pron-l1): có thì thêm dưới mẹo chung; tắt khẩn: localStorage 'vb.pron.mouthOff' = '1'
+            if (g.PronWrong && !(g.localStorage && localStorage.getItem('vb.pron.mouthOff') === '1')) PronWrong.loadL1().then(L1 => {
+              const m = PronWrong.mouthFor(L1, it.side ? c.b : c.a), box = out.querySelector('.g-tip');
+              if (m && box && box.isConnected) box.insertAdjacentHTML('beforeend', `<div class="small" style="margin-top:.3rem">${ic('mic')} ${esc(m)}</div>`);
+            }).catch(() => {});
           }
           bindMine(audio);
           $('#sayNext').onclick = next; $('#sayNext').focus();
