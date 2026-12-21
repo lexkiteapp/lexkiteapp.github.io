@@ -38,6 +38,7 @@
   const keyOf = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   const midnight = t => { const d = new Date(t); d.setHours(0, 0, 0, 0); return d.getTime(); };
   const addDays = (t, n) => { const d = new Date(t); d.setDate(d.getDate() + n); return d.getTime(); }; // đúng cả ngày đổi giờ mùa hè
+  const atMin = (t, n) => { const d = new Date(t); d.setHours(0, n, 0, 0); return d.getTime(); }; // giờ ĐỒNG HỒ n phút của ngày chứa t (nửa đêm + n phút lệch 1 tiếng hôm đổi giờ)
 
   let RECENT = null; // lịch sử giờ BẮT ĐẦU phiên học gần đây [{day, m}] (localStorage lk.rems, chỉ trên máy) – phần app gán
   /** Giờ hay học GẦN ĐÂY (cuộn ≤ 21 phiên, phiên mới nặng hơn ×0.9/phiên): ô 30 phút đông nhất (làm mượt 2 ô bên) → trung bình vòng tròn
@@ -102,7 +103,7 @@
     const out = [];
     for (const d of SEQ) {
       if (x.remote && d >= 3) break;                 // app gốc có FCM: máy chủ lo kéo lại (≥ 3 ngày)
-      const base = addDays(t0, d), at = base + min * 60e3, dt = new Date(at), day = keyOf(dt);
+      const base = addDays(t0, d), at = atMin(base, min), dt = new Date(at), day = keyOf(dt);
       if (at <= now + 60e3 && !(x.past && d === 0)) continue; // giờ hôm nay đã qua (app gốc/add-on không lên lịch quá khứ)
       if (d === 0 && studied && !partial) continue; // hôm nay đã học (đủ mục tiêu / không đặt mục tiêu) → không nhắc
       if (lastKept != null && dayN(day) - lastKept < 2) continue; // giãn cách sau nhiều lần bỏ qua
@@ -141,7 +142,7 @@
       out.push({ at, day, d, type, tpl: pick[0], title: tt(pick[1], v), body: tt(pick[2], v), url });
       // Tin 2: chưa học, chuỗi ≥ 2 hoặc đã mở tin gần đây, không lùi, cầu dao bật
       if (d === 0 && x.s2 !== false && !studied && lastKept == null && (st >= 2 || (+x.opens || 0) >= 1)) {
-        const [qa] = quietOf(s), m2 = Math.min(min + SAVE_GAP, qa > min ? qa - SAVE_PRE : 1439), at2 = base + m2 * 60e3;
+        const [qa] = quietOf(s), m2 = Math.min(min + SAVE_GAP, qa > min ? qa - SAVE_PRE : 1439), at2 = atMin(base, m2);
         if (m2 - min >= SAVE_MIN && !inQuiet(m2, s) && at2 > now + 60e3) {
           const sl = TPL.save.filter(([id]) => id !== 'sv2' || st >= 2), pk = sl.find(([id]) => !used.has(id) || used.get(id) <= lim) || sl.slice().sort((a, b) => ((used.get(a[0]) || '') < (used.get(b[0]) || '') ? -1 : 1))[0];
           used.set(pk[0], day); out.push({ at: at2, day, d: 0, type: 'save', tpl: pk[0], title: tt(pk[1], v), body: tt(pk[2], v), url: '#/review' });
