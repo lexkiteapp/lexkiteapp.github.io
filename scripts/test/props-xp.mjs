@@ -11,7 +11,7 @@ const sb = { console: { log() {}, warn() {}, error() {} }, Date, Math, JSON, Pro
   localStorage: { getItem: k => (k in mem ? mem[k] : null), setItem: (k, v) => { mem[k] = String(v); }, removeItem: k => { delete mem[k]; } }, document: { addEventListener() {}, getElementById: () => null }, addEventListener() {} };
 sb.self = sb; sb.window = sb; sb.globalThis = sb; vm.createContext(sb);
 for (const f of ['data.js', 'core.js', 'game.js']) vm.runInContext(fs.readFileSync(new URL('../../web/js/' + f, import.meta.url), 'utf8'), sb);
-const { Streak, todayKey, Store } = sb.Core, { Game } = sb;
+const { Streak, todayKey } = sb.Core, { Game } = sb;
 ok(Streak && Game && Game.levelOf, 'props-xp: không nạp được Core.Streak / Game');
 const DAY = 864e5, NOW = new Date('2026-06-15T10:00:00').getTime(), key = n => todayKey(new Date(NOW - n * DAY));
 
