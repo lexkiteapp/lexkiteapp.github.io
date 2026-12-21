@@ -22,6 +22,8 @@ has(pairIssues('She go to school', 'She go to school.'), /chỉ khác/, '✗/✓
 for (const [l, fill] of [['vi', 'ờ à ừ ạ '], ['es', 'bla ble bli '], ['ja', 'あいうえお'], ['hi', 'अआइई '], ['th', 'กขคง']]) has(whyIssues(l, fill.repeat(12)), /lặp vô nghĩa/, `${l}: chuỗi ký tự lặp đúng chữ viết`);
 has(whyIssues('vi', `«tôi sống ở làng» ${'rất '.repeat(9)}quan trọng nhé bạn ơi`), /lặp một từ/, 'lặp một từ quá nửa');
 for (const h of ['TODO viết lời giải cho mục này sau khi duyệt xong.', 'Vì {l1} khác tiếng Anh nên người học hay nhầm ở đây.', 'Lỗi này do undefined gây ra, cần xem lại quy tắc.']) has(whyIssues('vi', h), /giữ chỗ/, `chữ giữ chỗ: ${h.slice(0, 12)}`);
+assert.deepEqual(whyIssues('es', 'En español todo verbo lleva sujeto implícito, por eso se olvida el pronombre it en inglés.'), [], 'es: "todo" là chữ thật, không phải chữ giữ chỗ');
+assert.deepEqual(whyIssues('vi', 'Đây là điểm nan giải với người Việt vì tiếng Việt không chia động từ theo thì như tiếng Anh.'), [], 'vi: "nan giải" là chữ thật');
 const EN = 'In this language the verb does not change, so learners forget the ending in the past.';
 for (const l of ['es', 'pt', 'fr', 'de', 'id', 'tr']) has(whyIssues(l, EN), /tiếng Anh/, `${l}: lời giải viết bằng tiếng Anh`);
 assert.ok(!whyIssues('ja', EN).some(e => /tiếng Anh/.test(e)), 'ngôn ngữ có chữ viết riêng: cổng l1-notes đã bắt bằng SCRIPT, không báo đôi');

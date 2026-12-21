@@ -4,7 +4,7 @@
 // Thuần hàm, 0 token. Mỗi hàm trả mảng lý do (rỗng = sạch).
 import { SCRIPT } from './lib.mjs';
 
-const HOLD = /\b(?:TODO|TBD|FIXME|NaN)\b|lorem ipsum|\[object Object\]|\bundefined\b|\{\{?[a-z_]\w*\}?\}/i;
+const HOLD = /\b(?:TODO|TBD|FIXME)\b|\bNaN\b|[Ll]orem ipsum|\[object Object\]|\bundefined\b|\{\{?[a-z_]\w*\}?\}/; // phân biệt hoa-thường: "nan giải" (vi), "todo" (es/pt) là chữ thật
 const EN = new Set('the is are so does not this that in of to and it you they verb because with for'.split(' '));
 const tok = s => String(s ?? '').toLowerCase().match(/[\p{L}\p{N}']+/gu) || [];
 // phần lời giải do người viết (bỏ đoạn trích trong ngoặc kép – đó là câu L1/câu tiếng Anh được dẫn lại)
