@@ -25,7 +25,7 @@
 "Dùng dịch vụ của trình duyệt (âm thanh được gửi đi để nhận dạng)":"Tarayıcının konuşma hizmetini kullanın (sesiniz tanınmak üzere gönderilir)",
 "Dùng nhận dạng giọng nói của hệ thống (âm thanh được gửi đi để nhận dạng)":"Sistemin konuşma tanımasını kullan (sesin tanınmak üzere gönderilir)",
 "Dùng thêm từ nối như because, so, however, for example để câu trả lời liền mạch như bài thi band cao.":"Çünkü, bu yüzden, ancak gibi bağlantı kelimeleri kullanın ve örneğin cevaplarınızın yüksek bantlı bir cevap gibi akmasını sağlayın.",
-"Dừng nghe":"Durdur",
+"Dừng nghe":"Dinlemeyi durdur",
 "Gõ câu trả lời":"Cevabını yaz",
 "Gọi cho Ama & Carlos":"Ama ve Carlos’u ara",
 "Gọi cho {a} & {b}":"{a} ve {b}’u ara",

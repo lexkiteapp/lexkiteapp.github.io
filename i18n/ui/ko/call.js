@@ -25,7 +25,7 @@
 "Dùng dịch vụ của trình duyệt (âm thanh được gửi đi để nhận dạng)":"브라우저의 음성 서비스를 사용하세요. (인식을 위해 오디오가 다른 곳으로 전송됩니다.)",
 "Dùng nhận dạng giọng nói của hệ thống (âm thanh được gửi đi để nhận dạng)":"시스템 음성 인식 사용 (음성이 인식을 위해 전송됩니다)",
 "Dùng thêm từ nối như because, so, however, for example để câu trả lời liền mạch như bài thi band cao.":"왜냐하면, 그래서, 그러나, 예를 들어 응답이 고대역 응답처럼 흐르도록 연결 단어를 사용하십시오.",
-"Dừng nghe":"중지",
+"Dừng nghe":"듣기 중지",
 "Gõ câu trả lời":"답변 입력",
 "Gọi cho Ama & Carlos":"Ama & Carlos에게 전화",
 "Gọi cho {a} & {b}":"{a} & {b}에게 전화",
