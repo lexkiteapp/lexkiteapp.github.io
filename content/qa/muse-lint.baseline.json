@@ -1,0 +1,105 @@
+{
+ "_note": "Điểm yếu CÓ SẴN của dữ liệu chữ Muse theo scripts/content-qa/muse-lint.mjs (đo 21/12). CHỈ GIẢM: sửa nội dung rồi hạ số/xoá dòng; không thêm dòng, không nâng số. long = tỉ lệ đáp án đúng dài nhất (trần 0.3) · bestLonger = lựa chọn đúng dài hơn hẳn (trần 0.6) · whyTpl = lời giải hội thoại rập khuôn, cùng 3 từ mở đầu lặp ≥ 5 lần (trần 0.2) · level = bài đọc vượt cấp (luật level-fit).",
+ "long": {
+  "bai-doc/doc-B1-2.json": 0.42,
+  "bai-doc/doc-B2-2.json": 0.4,
+  "toeic-reading/part7/t7-1.json": 0.433,
+  "toeic-reading/part7/t7-3.json": 0.4,
+  "toeic-reading/part7/t7-4.json": 0.333
+ },
+ "bestLonger": {},
+ "whyTpl": {
+  "hoi-thoai/hoithoai-C1-3.json": 1
+ },
+ "level": {
+  "RD-B1-003": {
+   "pct": 0.9433,
+   "over": [
+    "dense",
+    "upward"
+   ]
+  },
+  "RD-B1-004": {
+   "pct": 0.9574,
+   "over": [
+    "posture"
+   ]
+  },
+  "RD-B1-005": {
+   "pct": 0.9634,
+   "over": [
+    "downstream",
+    "harvest"
+   ]
+  },
+  "RD-B1-006": {
+   "pct": 0.9894,
+   "over": [
+    "importantly"
+   ]
+  },
+  "RD-B1-008": {
+   "pct": 0.9802,
+   "over": [
+    "importantly"
+   ]
+  },
+  "RD-B1-009": {
+   "pct": 0.9529,
+   "over": [
+    "bench",
+    "benches"
+   ]
+  },
+  "RD-B1-013": {
+   "pct": 0.97,
+   "over": [
+    "upward"
+   ]
+  },
+  "RD-B1-014": {
+   "pct": 0.9608,
+   "over": [
+    "fluid",
+    "urine"
+   ]
+  },
+  "RD-B1-016": {
+   "pct": 0.9612,
+   "over": [
+    "barrel",
+    "drains"
+   ]
+  },
+  "RD-B1-019": {
+   "pct": 0.9749,
+   "over": [
+    "stir"
+   ]
+  },
+  "RD-B2-001": {
+   "pct": 0.9821,
+   "over": [
+    "spontaneity"
+   ]
+  },
+  "RD-B2-002": {
+   "pct": 0.9518,
+   "over": [
+    "avoidable"
+   ]
+  },
+  "RD-B2-004": {
+   "pct": 0.9741,
+   "over": [
+    "fades"
+   ]
+  },
+  "RD-B2-007": {
+   "pct": 0.9868,
+   "over": [
+    "irreversible"
+   ]
+  }
+ }
+}
