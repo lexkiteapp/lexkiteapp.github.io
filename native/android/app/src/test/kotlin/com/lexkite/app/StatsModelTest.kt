@@ -28,8 +28,8 @@ class StatsModelTest {
     @Test fun emptyDocIsAllZero() {
         val s = StatsModel.compute(SyncDoc(), now, tz)
         assertEquals(1, s.level.level); assertEquals(0, s.streak); assertEquals(0, s.cards)
-        // 26 weeks back from Wed 2026-03-04 is Thu 2025-09-04, aligned to Monday 2025-09-01 → 184 cells
-        assertEquals(184, s.heat.size); assertEquals("2025-09-01", s.heat.first().key); assertEquals("2026-03-04", s.heat.last().key)
+        // 26 weeks back from Wed 2026-03-04 is Thu 2025-09-04, aligned to Monday 2025-09-01 → 185 cells (30+31+30+31+31+28+4)
+        assertEquals(185, s.heat.size); assertEquals("2025-09-01", s.heat.first().key); assertEquals("2026-03-04", s.heat.last().key)
         assertEquals(14, s.past.size); assertEquals("2026-03-04", s.past.last().key); assertEquals("2026-02-19", s.past.first().key)
         assertTrue(s.forecast.all { it.n == 0 }); assertEquals(List(6) { 0 }, s.levels); assertEquals(List(4) { 0 }, s.mastery)
     }
