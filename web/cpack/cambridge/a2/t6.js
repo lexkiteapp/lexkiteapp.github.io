@@ -43,7 +43,7 @@
       { n: 21, options: ["finish", "change", "pay"], a: 1, cue: "she will … the date", explain: "If you need more time, the librarian changes the date when you must return the book." },
       { n: 22, options: ["at", "to", "for"], a: 2, cue: "you can only use them … homework", explain: "\"For homework\" gives the purpose of using the computers." },
       { n: 23, options: ["the more", "the most", "most"], a: 1, cue: "now they are … popular book of all", explain: "\"Of all\" needs a superlative: \"the most popular\"." },
-      { n: 24, options: ["about", "at", "for"], a: 0, cue: "to talk … the books they have read", explain: "We talk \"about\" a topic." },
+      { n: 24, options: ["about", "at", "for"], a: 0, cue: "to talk … the books they have read", explain: "We talk \"about\" a topic: \"talk about the books they have read\". \"At\" and \"for\" do not follow \"talk\" here." },
     ] },
     { n: 5, type: "open-gap", instr: "For each question, write the correct answer. Write ONE word for each gap.", title: "Message from Ben", text: "Hi Sofia,\nAre you free (25) Saturday? Some of us are going (26) the new ice rink in town. It opens at ten, so we (27) meet at the bus stop at half past nine. The rink isn't (28) expensive as the one near your house. We can have lunch (29) the park afterwards. Let me know (30) you can come.\nBen", items: [
       { n: 25, a: ["on"], cue: "Are you free … Saturday", explain: "We use \"on\" with days of the week." },
