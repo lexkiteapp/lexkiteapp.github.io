@@ -4,6 +4,46 @@
  "db": "lexkite-sync",
  "items": [
   {
+   "name": "lexkite-d1-main-20261221.bak.ndjson",
+   "day": "2026-12-21",
+   "week": "2026-W52",
+   "at": "2026-12-21T05:47:29.160Z",
+   "sha256": "6d531f88bf93a378fb9e3b3168883d7fdd1439892403bef87b515eaf6b3deb22",
+   "size": 5801438,
+   "rows": 1594,
+   "counts": {
+    "users": 371,
+    "docs": 512,
+    "league_member": 28,
+    "league_week": 67,
+    "classes": 0,
+    "class_member": 0,
+    "class_task": 0,
+    "class_progress": 0,
+    "notices": 0,
+    "notice_reads": 0,
+    "vid_uid": 525,
+    "reports": 16,
+    "report_events": 51,
+    "config": 22,
+    "quota_config": 0,
+    "quota_allow": 0,
+    "quota_block": 0,
+    "quota_flag": 1,
+    "api_keys": 1
+   },
+   "copies": [
+    {
+     "driveId": 47,
+     "fileId": "1ae0E0g1qzK6U2mkgD-9kPczns6q0GUkz"
+    },
+    {
+     "driveId": 51,
+     "fileId": "1wG-oZfW3YAHNmPktTmf3Sdy0yt6MYEo-"
+    }
+   ]
+  },
+  {
    "name": "lexkite-d1-main-20261220.bak.ndjson",
    "day": "2026-12-20",
    "week": "2026-W51",
@@ -718,46 +758,7 @@
      "fileId": "1JuYlg3RGqrDdPfuMNU3Ebr7ylioy91NP"
     }
    ]
-  },
-  {
-   "name": "lexkite-d1-main-20261026.bak.ndjson",
-   "week": "2026-W44",
-   "at": "2026-10-26T01:01:08.527Z",
-   "sha256": "6ce77dd7c7521c64a683e98e5de1c998b0932e5165de79f5837f50a095f421a6",
-   "size": 218960,
-   "rows": 354,
-   "counts": {
-    "users": 27,
-    "docs": 288,
-    "league_member": 0,
-    "league_week": 0,
-    "classes": 0,
-    "class_member": 0,
-    "class_task": 0,
-    "class_progress": 0,
-    "notices": 0,
-    "notice_reads": 0,
-    "vid_uid": 30,
-    "reports": 0,
-    "report_events": 0,
-    "config": 7,
-    "quota_config": 0,
-    "quota_allow": 0,
-    "quota_block": 0,
-    "quota_flag": 0,
-    "api_keys": 2
-   },
-   "copies": [
-    {
-     "driveId": 10,
-     "fileId": "1rRRwjDlAqiDq0n5lb69og3f5p0Anr3K9"
-    },
-    {
-     "driveId": 11,
-     "fileId": "1PuWavFFyhCpG6PkmizO9z1DcBBi98IdO"
-    }
-   ]
   }
  ],
- "updated": "2026-12-20T05:09:50.059Z"
+ "updated": "2026-12-21T05:47:29.160Z"
 }
