@@ -51,7 +51,7 @@
 "Rời bảng xếp hạng":"Sair da tabela de classificação",
 "Rời bảng xếp hạng tuần này? Điểm XP tuần này sẽ bị xóa khỏi giải đấu.":"Sair da tabela de classificação desta semana? Seu XP desta semana será removido da liga.",
 "Tham gia giải đấu tuần":"Junte-se à liga semanal",
-"Thi đua XP cùng 30 người học, thăng hạng mỗi tuần":"Concorra ao XP com 30 alunos, promova todas as semanas",
+"Thi đua XP cùng 30 người học, thăng hạng mỗi tuần":"Concorra ao XP com 30 alunos, suba de liga toda semana",
 "Thăng hạng":"Promoção",
 "Thăng hạng:":"Promoção:",
 "Thời gian còn lại":"Tempo restante",

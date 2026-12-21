@@ -49,7 +49,7 @@
 "Nghe rồi nói lại":"Ouça e repita",
 "Ngày {n}":"Dia {n}",
 "Ngữ pháp nhanh":"Gramática rápida",
-"Nhắc tôi lúc {time}":"Lembrar-me às {time}",
+"Nhắc tôi lúc {time}":"Me lembrar às {time}",
 "Nói tự tin ở quán cà phê, sân bay, khách sạn, cửa hàng, phòng khám…":"Fale com confiança em cafés, aeroportos, hotéis, lojas, no médico…",
 "Theo dõi thêm":"Adicionar plano",
 "Thi thử định kỳ":"Simulado periódico",

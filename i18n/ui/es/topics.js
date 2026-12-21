@@ -82,7 +82,7 @@
 "Task 1: xu hướng, so sánh, quy trình, bản đồ · Task 2: lập luận, nguyên nhân – kết quả, giải pháp":"Tarea 1: tendencias, comparaciones, procesos, mapas · Tarea 2: argumento, causa y efecto, soluciones",
 "Thiết bị văn phòng, hợp đồng, tài chính, sửa chữa, nhân sự…":"Equipamiento de oficina, contratación, finanzas, reparaciones, RRHH…",
 "Thuê nhà, hóa đơn tiện ích, đổi trả & hoàn tiền, bảo hành, trung tâm thể thao, tin tuyển dụng, nội quy nơi làm việc, an toàn lao động – từ vựng Reading GT Section 1–2":"Alquiler, facturas de servicios públicos, devoluciones y reembolsos, garantías, centros de ocio, anuncios de trabajo, normas en el lugar de trabajo, salud y seguridad: vocabulario para lectura GT, secciones 1 y 2",
-"Thành ngữ & cách nói tự nhiên được giám khảo đánh giá cao khi dùng đúng ngữ cảnh":"Los examinadores de modismos y expresiones naturales recompensan cuando se usan en el contexto correcto.",
+"Thành ngữ & cách nói tự nhiên được giám khảo đánh giá cao khi dùng đúng ngữ cảnh":"Modismos y expresiones naturales que los examinadores premian cuando se usan en el contexto adecuado",
 "Thành ngữ cho Speaking":"Modismos para Speaking",
 "Thương hiệu, quảng cáo, PR, digital marketing, đo lường hiệu quả chiến dịch…":"Branding, publicidad, relaciones públicas, marketing digital, medición de campañas…",
 "Thực phẩm & Nông nghiệp":"Alimentación y agricultura",

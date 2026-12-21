@@ -5,7 +5,7 @@
 "Bài nói chủ đề học thuật có phụ đề – bật add-on Lexkite trên YouTube để tra từ trong phụ đề.":"Pembicaraan tentang topik akademis dengan subtitle – aktifkan add-on Lexkite di YouTube untuk mencari kata-kata dalam subtitle.",
 "Bài đọc, nghe, ngữ pháp theo trình độ A1–C1 – có bài tập tương tác.":"Membaca, mendengarkan, dan tata bahasa berdasarkan level, A1–C1 – dengan latihan interaktif.",
 "Làm quen thi trên máy tính":"Biasakan dirimu dengan IELTS berbasis komputer",
-"Nghe 1 bài BBC 6 Minute English hoặc 1 video TED có phụ đề – tra từ trong phụ đề bằng add-on.":"Dengarkan 1 episode BBC 6 Menit berbahasa Inggris atau 1 TED talk dengan subtitle – cari kata-kata dalam subtitle dengan add-on.",
+"Nghe 1 bài BBC 6 Minute English hoặc 1 video TED có phụ đề – tra từ trong phụ đề bằng add-on.":"Dengarkan 1 episode BBC 6 Minute English atau 1 TED talk dengan subtitle – cari kata-kata dalam subtitle dengan add-on.",
 "Nghe một từ được người bản xứ phát âm trong hàng nghìn video thật.":"Dengarkan kata apa pun yang diucapkan oleh penutur asli dalam ribuan video nyata.",
 "Nói lại nội dung vừa nghe/đọc trong 1 phút ở Phòng Speaking.":"Ceritakan kembali apa yang baru saja kamu dengar atau baca dalam 1 menit di ruang Berbicara.",
 "Nộp đoạn viết để nhận phản hồi tự động miễn phí (cấp độ CEFR).":"Kirimkan tulisanmu untuk mendapatkan umpan balik otomatis gratis (tingkat CEFR).",
@@ -17,7 +17,7 @@
 "Đã chọn lọc từ các nguồn uy tín, hợp pháp. Mẹo: mở trang và dùng add-on Lexkite để <b>bấm đúp tra từ, bôi đen dịch câu</b> – mọi từ mới tự vào thư viện “Từ trang web”.":"Dipilih langsung dari sumber legal dan bereputasi baik. Tip: buka situs dan gunakan add-on Lexkite untuk <b>klik dua kali untuk mencari kata dan sorot untuk menerjemahkan kalimat</b> – kata-kata baru langsung masuk ke perpustakaan “Dari situs web” kamu.",
 "Đề mẫu chính thức IELTS":"Tes sampel IELTS resmi",
 "Đề mẫu cả 4 kỹ năng từ đơn vị tổ chức thi – dùng để làm quen dạng bài thật.":"Contoh pertanyaan untuk keempat keterampilan dari penyedia tes – kenali jenis pertanyaan sebenarnya.",
-"Đọc 1 bài trong Lexkite hoặc LearnEnglish – lưu 3–5 từ kèm câu gốc.":"Baca 1 bagian dalam Lexkite atau LearnEnglish – simpan 3–5 kata dengan kalimat aslinya.",
+"Đọc 1 bài trong Lexkite hoặc LearnEnglish – lưu 3–5 từ kèm câu gốc.":"Baca 1 teks di Lexkite atau LearnEnglish – simpan 3–5 kata dengan kalimat aslinya.",
 "“6 Minute English”, tin tức chậm – tuyệt vời để “tắm ngôn ngữ” mỗi ngày.":"“6 Minute English” dan berita lambat – bagus untuk mendalami bahasa sehari-hari.",
 });
 })(typeof self !== 'undefined' ? self : this);

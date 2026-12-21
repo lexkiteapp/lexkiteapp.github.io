@@ -52,7 +52,7 @@
 "Tiền bạc & Tiết kiệm":"Dinheiro e poupança",
 "Trang web & Ứng dụng":"Sites e aplicativos",
 "Tranh ảnh & Nhiếp ảnh":"Fotos e fotografia",
-"Trò chơi điện tử":"Videojogos",
+"Trò chơi điện tử":"Videogames",
 "Trường học thời nhỏ":"Dias de escola",
 "Tuổi thơ":"Infância",
 "Tái chế & Rác thải":"Reciclagem e resíduos",

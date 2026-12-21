@@ -108,7 +108,7 @@
 "Từ học thuật rất thông dụng – nền tảng cho Writing Task 2":"Kata-kata akademis yang sangat umum – dasar untuk Tugas Menulis 2",
 "Từ học thuật thông dụng – giúp lập luận và trình bày ý rõ ràng":"Kata-kata akademis umum untuk argumen dan presentasi yang jelas",
 "Từ học thuật trung cấp – hay gặp trong bài báo khoa học và Reading":"Kata akademis tingkat menengah – sering muncul dalam artikel ilmiah dan Bacaan",
-"Từ học thuật trung cấp – mô tả thay đổi, hệ thống và quan điểm":"Kata akademis perantara untuk menggambarkan perubahan, sistem dan sudut pandang",
+"Từ học thuật trung cấp – mô tả thay đổi, hệ thống và quan điểm":"Kata akademis tingkat menengah untuk menggambarkan perubahan, sistem dan sudut pandang",
 "Từ học thuật ít gặp hơn – giúp bài viết chính xác, trang trọng":"Kata-kata akademis yang lebih jarang digunakan untuk penulisan yang tepat dan formal",
 "Từ nối & liên kết câu":"Menghubungkan kata & kohesi",
 "Từ quen thuộc về công việc, học tập và cuộc sống":"Kata-kata familiar tentang pekerjaan, studi, dan kehidupan sehari-hari",

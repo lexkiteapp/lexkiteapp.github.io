@@ -156,6 +156,6 @@
 "Đọc đoạn hội thoại ở quầy check-in":"Leia um breve diálogo no balcão de check-in",
 "Đồng nghiệp, đi làm, giờ linh hoạt":"Colegas, trajeto para o trabalho, horário flexível",
 "Đổi mới và tự động hóa":"Inovação e automação",
-"Ở nước tôi, giáo dục là bắt buộc đến mười lăm tuổi.":"No meu país, a educação é obrigatória até aos quinze anos.",
+"Ở nước tôi, giáo dục là bắt buộc đến mười lăm tuổi.":"No meu país, a educação é obrigatória até os quinze anos.",
 });
 })(typeof self !== 'undefined' ? self : this);

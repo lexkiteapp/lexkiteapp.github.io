@@ -147,7 +147,7 @@
 "Nhờ bỏ món tính thừa và đưa hóa đơn mới":"Minta agar item yang berlebih dihapus dan minta tagihan baru",
 "Nhờ nhân viên giúp khi mất điện thoại: mô tả máy, nơi mất và để lại thông tin liên lạc":"Minta bantuan petugas setelah kehilangan ponsel: jelaskan ponselnya, sebutkan di mana hilangnya, dan tinggalkan kontak",
 "Nhờ nhóm hỗ trợ và nêu thời hạn":"Minta dukungan dari tim dan sebutkan tenggat waktunya",
-"Nêu hai thành tích cụ thể (có số liệu nếu được)":"Berikan dua prestasi konkrit (dengan angka jika bisa)",
+"Nêu hai thành tích cụ thể (có số liệu nếu được)":"Berikan dua prestasi konkret (dengan angka jika bisa)",
 "Nêu một yêu cầu đặc biệt hoặc dị ứng":"Menyebutkan permintaan khusus atau alergi",
 "Nêu mức lương mong muốn và lý do":"Sebutkan gaji yang kamu inginkan beserta alasannya",
 "Nêu vấn đề cụ thể, không trách móc":"Menyebutkan masalah yang spesifik, tanpa menyalahkan",

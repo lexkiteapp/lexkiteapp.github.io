@@ -60,7 +60,7 @@
 "Nghe chậm hơn":"Lebih pelan",
 "Nghe rảnh tay":"Dengar tanpa tangan",
 "Nghe rồi nói theo":"Dengarkan, lalu ucapkan",
-"Nghe và chép câu":"Dengar dan salin kalimatnya",
+"Nghe và chép câu":"Dengarkan dan tulis kalimatnya",
 "Nghe, chọn ảnh":"Dengar, pilih gambar",
 "Ngày mai ôn {n} từ để nhớ lâu":"Kata untuk diulas besok: {n}",
 "Ngày mai: bài tiếp theo đã sẵn sàng":"Besok: pelajaran berikutnya sudah siap",

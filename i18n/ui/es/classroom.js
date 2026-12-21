@@ -11,7 +11,7 @@
 "Bạn được mời vào lớp {code}.":"Has sido invitado a la clase {code}.",
 "Bộ từ vựng":"Lista de palabras",
 "Bộ từ: học rồi làm bài Kiểm tra hoặc Ghép thẻ. Đề thi: làm và nộp bài. Kết quả tự gửi cho giáo viên khi bạn đăng nhập.":"Listas de palabras: aprende las palabras y luego realiza la actividad Prueba o Emparejamiento. Pruebas de práctica: completar y enviar. Los resultados se envían a tu profesor automáticamente mientras estás registrado.",
-"Cao nhất {b}% · lần gần nhất {l}% · {n} lượt":"Mejores {b}% · últimos {l}% · {n} intentos",
+"Cao nhất {b}% · lần gần nhất {l}% · {n} lượt":"Mejor {b}% · último {l}% · {n} intentos",
 "Chia sẻ lên Google Classroom":"Compartir en Google Classroom",
 "Chưa có bài nào. Bấm “Giao bài” để chọn bộ từ hoặc đề luyện có sẵn.":"Aún no hay asignaciones. Toca \"Asignar\" para elegir una lista de palabras o una prueba de práctica.",
 "Chưa có học sinh. Gửi mã lớp hoặc chia sẻ lên Google Classroom để học sinh tham gia.":"Aún no hay estudiantes. Envía el código de la clase o compártelo en Google Classroom para que los estudiantes puedan unirse.",

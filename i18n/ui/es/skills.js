@@ -1,7 +1,7 @@
 /* UI es – skills (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["es"] = Object.assign(D["es"] || {}, {
 "1 phút chuẩn bị, nói 1–2 phút theo thẻ đề":"1 minuto para prepararte, luego habla durante 1 a 2 minutos en la tarjeta de referencia",
-"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"12 vocales: sonidos largos versus cortos (barco – oveja)",
+"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"12 vocales: sonidos largos versus cortos (ship – sheep)",
 "12 thì từ cơ bản đến nâng cao và cách diễn đạt tương lai":"Los 12 tiempos verbales, desde básico hasta avanzado, además de formas de hablar sobre el futuro.",
 "24 phụ âm – vô thanh/hữu thanh, vị trí cấu âm":"24 consonantes: sonoras o sordas, lugar de articulación",
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"8 diptongos: deslizándose de una vocal a otra",
@@ -36,7 +36,7 @@
 "Có thể nêu cả hai mặt rồi kết luận.":"Puede presentar ambos lados y luego concluir.",
 "Cấu trúc: quan điểm → lý do → ví dụ → (so sánh/hệ quả).":"Estructura: opinión → razón → ejemplo → (comparación/consecuencia).",
 "Cần cho phép dùng micro (biểu tượng 🎙️ trên thanh địa chỉ)":"Permite el acceso al micrófono (el ícono 🎙️ en la barra de direcciones)",
-"Cố nói đủ 2 phút – giám khảo sẽ ngắt khi hết giờ.":"Intenta hablar durante los 2 minutos completos; el examinador lo detendrá cuando se acabe el tiempo.",
+"Cố nói đủ 2 phút – giám khảo sẽ ngắt khi hết giờ.":"Intenta hablar durante los 2 minutos completos; el examinador te detendrá cuando se acabe el tiempo.",
 "Danh từ đếm được, lượng từ, từ hạn định, số liệu, hòa hợp chủ – vị":"Sustantivos contables, cuantificadores, determinantes, lenguaje de datos y concordancia sujeto-verbo",
 "Danh từ, động từ, động từ khuyết thiếu, tính từ, trạng từ, đại từ, mạo từ, giới từ, liên từ":"Sustantivos, verbos, modales, adjetivos, adverbios, pronombres, artículos, preposiciones y conjunciones",
 "Diễn tả số lượng":"Cantidad",
@@ -60,7 +60,7 @@
 "Không nhận được giọng nói":"No se detectó voz",
 "Kiểm tra chương":"Prueba del capítulo",
 "Kiểm tra tổng hợp":"Pruebas de repaso",
-"Kể bằng thì quá khứ khi miêu tả trải nghiệm, thêm chi tiết cảm xúc.":"Utiliza tiempos pasados ​​para describir experiencias y agrega detalles sobre tus sentimientos.",
+"Kể bằng thì quá khứ khi miêu tả trải nghiệm, thêm chi tiết cảm xúc.":"Utiliza tiempos pasados para describir experiencias y agrega detalles sobre tus sentimientos.",
 "Luyện câu":"Práctica de frases",
 "Luyện lượt mới":"Nueva ronda",
 "Luyện như ELSA: học khẩu hình từng âm IPA, nghe – phân biệt cặp từ dễ nhầm, nói và được chấm điểm, rồi sửa các lỗi người Việt hay mắc.":"Practica el estilo ELSA: aprenda la posición de la boca para cada sonido IPA, distinga pares de palabras confusas, habla y obtenga puntaje, luego corrija los errores comunes de los estudiantes.",
@@ -72,7 +72,7 @@
 "Lời nói gián tiếp":"Estilo indirecto",
 "Máy nghe: “{heard}”":"Escuchado: “{heard}”",
 "Mẹo & dấu hiệu":"Consejos y pistas",
-"Mẹo {part}":"{part} consejos",
+"Mẹo {part}":"Consejos de {part}",
 "Mệnh đề & cụm từ":"Cláusulas y frases",
 "Mục tiêu: {a}–{b} giây":"Objetivo: {a}–{b} segundos",
 "Mục tiêu: {a}–{b} giây (tối đa 2 phút)":"Objetivo: {a}–{b} segundos (2 minutos máximo)",
@@ -181,7 +181,7 @@
 "Đi lần lượt theo các gợi ý trên thẻ đề, ý cuối (“explain…”) là phần quan trọng nhất.":"Sigue las indicaciones de la tarjeta de referencia en orden; la última (“explain…”) es la más importante.",
 "Đáp án: <i>{a}</i>":"Respuesta: <i>{a}</i>",
 "Đảo ngữ, câu chẻ, nhấn mạnh với do/does/did (nhấn mạnh khi nói: xem Thư viện phát âm)":"Inversión, oraciones hendidas y do/does/did enfático (para acentuación hablada, consulta la biblioteca de pronunciación)",
-"Đề tổng hợp {n} câu":"{n}-pregunta prueba mixta",
+"Đề tổng hợp {n} câu":"Prueba mixta de {n} preguntas",
 "Đọc câu sai, tự tìm lỗi trong đầu rồi bấm để kiểm tra – cách nhớ lâu nhất là tự phát hiện.":"Lee la oración incorrecta, encuentra el error tú mismo y luego toca para verificarlo; detectarlo tú mismo es la mejor manera de recordarlo.",
 });
 })(typeof self !== 'undefined' ? self : this);

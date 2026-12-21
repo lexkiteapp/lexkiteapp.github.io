@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["id"] = Object.assign(D["id"] || {}, {
 "Bài này có vẻ quá dễ với bạn. Thử câu khó hơn (gõ thay vì chọn) để nhớ lâu hơn nhé?":"Ini tampaknya terlalu mudah bagimu. Mau soal yang lebih sulit (mengetik, bukan memilih) agar lebih lama diingat?",
 "Bật lại":"Aktifkan lagi",
-"Chuỗi dài nhất":"Beruntun terbaik",
+"Chuỗi dài nhất":"Rentetan terbaik",
 "Câu khó · +{n} XP":"Soal sulit · +{n} XP",
 "Câu sai hôm nay là điểm cộng ngày mai.":"Kesalahan hari ini adalah kemenangan esok hari.",
 "Cần gợi ý?":"Butuh petunjuk?",

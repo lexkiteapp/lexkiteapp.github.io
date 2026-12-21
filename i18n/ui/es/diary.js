@@ -46,7 +46,7 @@
 "Điểm từ {a} lên {b}":"Puntuación de {a} a {b}",
 "Đã lưu ngày 1. Hẹn bạn ở mốc ngày 7!":"Día 1 guardado. ¡Nos vemos el día 7!",
 "Đã lưu video và chép link – dán kèm khi đăng nhé":"Vídeo guardado y enlace copiado: pégalo al publicar",
-"Đã lỡ":"Perdido",
+"Đã lỡ":"Omitido",
 "Đến lúc thu!":"¡Hora de grabar!",
 "Đọc lại câu một lần nữa để lưu giọng của bạn vào nhật ký":"Lee la frase una vez más para guardar tu voz en el diario",
 });

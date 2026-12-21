@@ -70,7 +70,7 @@
 "Nước rút ngày {a}/{b}":"Sprint diario {a}/{b}",
 "Phần 1–4":"Secciones 1–4",
 "Sẵn sàng {p}%":"Listo {p}%",
-"TOEIC Part 5–7":"TOEIC Part 5–7",
+"TOEIC Part 5–7":"TOEIC Parte 5–7",
 "Tham gia ngay":"Unirme ahora",
 "Thi nói mô phỏng":"Simulacro en vivo",
 "Thi thử {x} đầy đủ":"Simulacro {x} completo",

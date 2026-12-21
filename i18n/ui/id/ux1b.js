@@ -27,13 +27,13 @@
 "{n} lượt ôn":"{n} ulasan",
 "{n} lỗi cần xem lại":"{n} kesalahan untuk diulas",
 "{n} ngày học":"{n} hari aktif",
-"{n} thẻ đến hạn":"{n} jatuh tempo",
+"{n} thẻ đến hạn":"{n} perlu ditinjau",
 "{n} từ ({p}%)":"{n} kata ({p}%)",
 "{n} từ chưa học · bấm vào cấp để ôn":"{n} kata belum dipelajari · ketuk level untuk mengulang",
 "{n} từ trong sổ":"{n} kata di dekmu",
 "{n} từ đã lưu":"{n} kata tersimpan",
 "{n} đã thuộc":"{n} dikuasai",
 "Đã mở {a}/{b} huy hiệu":"{a} / {b} lencana terbuka",
-"Đến hạn":"Jatuh tempo",
+"Đến hạn":"Perlu ditinjau",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -51,7 +51,7 @@
 "{n} từ đang ở thời điểm sắp quên – ôn 3 phút để nhớ lâu hơn.":"{n} palabras están a punto de olvidarse: revísalas durante 3 minutos para recordarlas por más tiempo.",
 "Ôn ngay":"Repasar ahora",
 "Ôn ngay →":"Repasar ahora →",
-"Đánh dấu từ đã học trên trang":"Resalte las palabras aprendidas en las páginas",
+"Đánh dấu từ đã học trên trang":"Resalta las palabras aprendidas en las páginas",
 "Đóng (Esc)":"Cerrar (Esc)",
 "Ảnh không đúng – ẩn ảnh này":"Imagen incorrecta: escóndela",
 "⏰ Thời điểm vàng!":"⏰ ¡Momento ideal!",

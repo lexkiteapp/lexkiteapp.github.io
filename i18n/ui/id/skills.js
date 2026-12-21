@@ -1,8 +1,8 @@
 /* UI id – skills (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["id"] = Object.assign(D["id"] || {}, {
 "1 phút chuẩn bị, nói 1–2 phút theo thẻ đề":"1 menit untuk bersiap, lalu bicaralah selama 1–2 menit pada kartu isyarat",
-"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"12 vokal – bunyi panjang vs. pendek (kapal – domba)",
-"12 thì từ cơ bản đến nâng cao và cách diễn đạt tương lai":"Ke-12 tenses tersebut, dari dasar hingga lanjutan, ditambah cara berbicara tentang masa depan",
+"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"12 vokal – bunyi panjang vs. pendek (ship – sheep)",
+"12 thì từ cơ bản đến nâng cao và cách diễn đạt tương lai":"Semua 12 tense, dari dasar hingga lanjutan, ditambah cara berbicara tentang masa depan",
 "24 phụ âm – vô thanh/hữu thanh, vị trí cấu âm":"24 konsonan – bersuara vs. tak bersuara, tempat artikulasi",
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"8 diftong – meluncur dari satu vokal ke vokal lainnya",
 "Bài tiếp theo":"Pelajaran berikutnya",
@@ -37,7 +37,7 @@
 "Cấu trúc: quan điểm → lý do → ví dụ → (so sánh/hệ quả).":"Struktur: opini → alasan → contoh → (perbandingan/konsekuensi).",
 "Cần cho phép dùng micro (biểu tượng 🎙️ trên thanh địa chỉ)":"Harap izinkan akses mikrofon (ikon 🎙️ di bilah alamat)",
 "Cố nói đủ 2 phút – giám khảo sẽ ngắt khi hết giờ.":"Cobalah untuk berbicara selama 2 menit penuh – penguji akan menghentikanmu ketika waktunya habis.",
-"Danh từ đếm được, lượng từ, từ hạn định, số liệu, hòa hợp chủ – vị":"Kata benda yang dapat dihitung, bilangan, penentu, bahasa data dan kesepakatan subjek-kata kerja",
+"Danh từ đếm được, lượng từ, từ hạn định, số liệu, hòa hợp chủ – vị":"Kata benda yang dapat dihitung, bilangan, penentu, bahasa data, dan kesesuaian subjek-kata kerja",
 "Danh từ, động từ, động từ khuyết thiếu, tính từ, trạng từ, đại từ, mạo từ, giới từ, liên từ":"Kata benda, kata kerja, modals, kata sifat, kata keterangan, kata ganti, artikel, preposisi dan konjungsi",
 "Diễn tả số lượng":"Kuantitas",
 "Diễn đạt một ý bằng nhiều cách – paraphrase, hedging, danh từ hóa, liên kết, dấu câu":"Ucapkan gagasan yang sama dengan cara yang berbeda – parafrase, lindung nilai, nominalisasi, kohesi, dan tanda baca",
@@ -110,7 +110,7 @@
 "Tránh chỉ “Yes/No”.":"Hindari menjawab hanya dengan “Yes/No”.",
 "Trả lời 2–3 câu: câu trả lời trực tiếp + lý do + chi tiết.":"Jawab dalam 2–3 kalimat: jawaban langsung + alasan + detail.",
 "Trọng âm & ngữ điệu":"Tekanan & intonasi",
-"Trọng âm từ, câu, ngữ điệu, nối âm – điểm Pronunciation band 7+":"Penekanan kata dan kalimat, intonasi, tautan – untuk skor Pengucapan Band 7+",
+"Trọng âm từ, câu, ngữ điệu, nối âm – điểm Pronunciation band 7+":"Penekanan kata dan kalimat, intonasi, penyambungan bunyi – untuk skor Pengucapan Band 7+",
 "Trộn câu hỏi từ các bài đã học (hoặc mọi bài)":"Pertanyaan campuran dari pelajaran yang telah kamu pelajari (atau semua pelajaran)",
 "Trợ động từ":"Kata kerja bantu",
 "Tìm lỗi sai":"Temukan kesalahan",
@@ -180,8 +180,8 @@
 "Đang nghe…":"Mendengarkan…",
 "Đi lần lượt theo các gợi ý trên thẻ đề, ý cuối (“explain…”) là phần quan trọng nhất.":"Ikuti petunjuk kartu petunjuk secara berurutan – yang terakhir (“explain…”) paling penting.",
 "Đáp án: <i>{a}</i>":"Jawaban: <i>{a}</i>",
-"Đảo ngữ, câu chẻ, nhấn mạnh với do/does/did (nhấn mạnh khi nói: xem Thư viện phát âm)":"Inversi, kalimat sumbing, dan do/does/did yang tegas (untuk tekanan lisan, lihat perpustakaan Pengucapan)",
-"Đề tổng hợp {n} câu":"{n}-soal tes campuran",
+"Đảo ngữ, câu chẻ, nhấn mạnh với do/does/did (nhấn mạnh khi nói: xem Thư viện phát âm)":"Inversi, kalimat cleft, dan do/does/did penegas (untuk tekanan lisan, lihat perpustakaan Pengucapan)",
+"Đề tổng hợp {n} câu":"Tes campuran {n} soal",
 "Đọc câu sai, tự tìm lỗi trong đầu rồi bấm để kiểm tra – cách nhớ lâu nhất là tự phát hiện.":"Baca kalimat yang salah, temukan sendiri kesalahannya, lalu ketuk untuk memeriksa – menemukannya sendiri adalah cara terbaik untuk mengingatnya.",
 });
 })(typeof self !== 'undefined' ? self : this);
