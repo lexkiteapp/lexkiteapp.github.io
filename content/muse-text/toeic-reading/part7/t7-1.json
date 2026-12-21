@@ -14,7 +14,7 @@
       "To announce a change to a training session",
       "To ask the team to order new products",
       "To thank Carlos for his hard work",
-      "To invite clients to a product meeting"
+      "To invite clients to a new product meeting"
      ],
      "answer": 0,
      "cue": "our product training session will start at two o'clock instead of ten",
@@ -31,7 +31,7 @@
      "type": "detail",
      "q": "What should team members bring to the session?",
      "options": [
-      "Their computers and phones",
+      "Their computers and mobile phones",
       "Their notebooks and price lists",
       "Coffee and water",
       "The new ordering system"
@@ -123,7 +123,7 @@
       "To hire new English teachers",
       "To attract students to evening classes",
       "To sell phones to learners",
-      "To announce a new office opening"
+      "To announce the opening of a new office"
      ],
      "answer": 1,
      "cue": "offers evening classes for busy adults",
@@ -358,7 +358,7 @@
      "options": [
       "Why bakeries close on weekends",
       "How to write a paper notebook",
-      "The history of small town shops",
+      "The long history of small town shops",
       "How small shops reach customers online"
      ],
      "answer": 3,
@@ -467,7 +467,7 @@
      "options": [
       "A lunch invitation",
       "New design tools",
-      "A training program",
+      "A new training program",
       "A report and some photos"
      ],
      "answer": 3,
@@ -655,7 +655,7 @@
       "To hire cooks for a kitchen",
       "To promote a meal delivery service",
       "To teach families to cook",
-      "To sell vegetables to farms"
+      "To sell fresh vegetables to local farms"
      ],
      "answer": 1,
      "cue": "delivers healthy, ready-made meals to your home",
