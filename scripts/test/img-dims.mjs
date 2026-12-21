@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process';
 const BL = 'scripts/test/img-dims.baseline.json';
 const files = execFileSync('git', ['ls-files', 'web/js', 'web/cpack', 'web/app'], { encoding: 'utf8', maxBuffer: 1 << 26 }).split('\n')
   .filter(f => /\.(js|html)$/.test(f) && !/\/(i18n|vendor|notes)\/|\/admin/.test(f));
-const TAG = /<img\b(?:[^>"'`]|"[^"]*"|'[^']*'|\$\{[^}]*\})*>/g;
+const TAG = /<img\b(?:[^>"'`$]|"[^"]*"|'[^']*'|\$\{[^}]*\}|\$(?!\{))*>/g;
 const cur = {};
 for (const f of files) {
   const s = fs.readFileSync(f, 'utf8'); let dims = 0, dec = 0;
