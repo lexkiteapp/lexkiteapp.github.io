@@ -41,7 +41,10 @@ export function verdict(m, floor) {
   for (const [g, f] of Object.entries(floor.groups || {})) {
     const x = m[g];
     if (!x) { bad.push(`${g}: nhóm biến mất khỏi đo độ phủ (đổi tên → sửa ${FLOOR} cùng PR)`); continue; }
+    if (!(typeof f.pct === 'number' && f.pct >= 0 && f.pct <= 100 && Number.isInteger(f.missing) && f.missing >= 0)) { bad.push(`${g}: sàn hỏng (${JSON.stringify(f)}) – pct phải là số 0…100, missing số nguyên ≥ 0`); continue; }
     if (x.pct < f.pct && x.missing > f.missing + GRACE) bad.push(`${g}: ${x.pct}% < sàn ${f.pct}% (thiếu ${x.missing} > ${f.missing} + ${GRACE})`);
+    // Nhóm nhỏ (≤ 2 × GRACE câu) có thể mất GẦN HẾT giọng mà vẫn lọt GRACE (kiểm đột biến 21/12: ui-lines 8/8, say-native 25/30 câu mất file → xanh)
+    else if (x.total >= 4 && x.pct < f.pct && x.missing > f.missing && x.missing > x.total / 2) bad.push(`${g}: ${x.missing}/${x.total} câu rơi về giọng máy (hơn nửa nhóm, sàn ${f.pct}%)`);
   }
   for (const g of Object.keys(m)) if (!(floor.groups || {})[g]) bad.push(`${g}: nhóm mới chưa có sàn – chạy node scripts/audio/coverage.mjs --ratchet`);
   return bad;

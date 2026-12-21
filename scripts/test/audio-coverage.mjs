@@ -10,6 +10,22 @@ assert.equal(verdict({}, f).length, 1, 'nhóm biến mất → đỏ');
 assert.equal(verdict({ a: { pct: 90, missing: 10 }, b: { pct: 1, missing: 9 } }, f).length, 1, 'nhóm mới phải có sàn');
 const up = ratchet({ a: { pct: 95, missing: 5 } }, f), down = ratchet({ a: { pct: 80, missing: 30 } }, f);
 assert.deepEqual([up.groups.a.pct, up.groups.a.missing, down.groups.a.pct, down.groups.a.missing], [95, 5, 90, 10], 'sàn chỉ lên');
+// ---- Kiểm đột biến (21/12): các ca dưới từng XANH ----
+{ const F = { groups: { ui: { pct: 100, missing: 0 }, big: { pct: 100, missing: 0 } } }, big = { total: 5000, have: 5000, missing: 0, pct: 100 }, g = (total, missing) => ({ total, have: total - missing, missing, pct: +(100 * (total - missing) / total).toFixed(2) });
+  assert.equal(verdict({ ui: g(8, 8), big }, F).length, 1, 'nhóm 8 câu mất cả 8 file → đỏ (trước đây lọt vì ≤ GRACE)');
+  assert.equal(verdict({ ui: g(30, 25), big }, F).length, 1, 'nhóm 30 câu mất 25 → đỏ');
+  assert.equal(verdict({ ui: g(41, 21), big }, F).length, 1, 'mất hơn nửa nhóm → đỏ');
+  assert.deepEqual(verdict({ ui: g(13, 5), big }, F), [], 'thêm 5 câu mới chưa render vào nhóm 8 câu → vẫn xanh (render đêm sau khi gộp)');
+  assert.deepEqual(verdict({ ui: g(8, 0), big: g(5000, GRACE) }, F), [], 'nhóm lớn thiếu ≤ GRACE → xanh như cũ');
+  assert.deepEqual(verdict({ ui: g(40, 22), big }, { groups: { ui: { pct: 40, missing: 24 }, big: F.groups.big } }), [], 'nhóm vốn đã thiếu nhiều (sàn thấp), không tệ hơn → xanh');
+  for (const bad of [{ pct: '100', missing: 0 }, { pct: NaN, missing: 0 }, { pct: 100 }, { pct: 100, missing: -5 }, { pct: 140, missing: 0 }, { pct: 100, missing: 1.5 }])
+    assert.ok(verdict({ ui: g(8, 0), big }, { groups: { ui: bad, big: F.groups.big } }).some(e => /sàn hỏng/.test(e)), `sàn hỏng ${JSON.stringify(bad)} → đỏ (so sánh với NaN/chuỗi luôn "đạt")`);
+}
+// Sàn đã đạt 100 % / thiếu 0 thì KHÔNG được hạ tay hay xoá rồi --ratchet lại ở mức thấp (kiểm đột biến: hạ coverage.json + mất file → từng xanh). Danh sách chỉ thêm.
+{ const FULL = 'listening cambridge-listening lesson-stories calls cambridge-speaking mediation-source toefl-speaking speaking-questions readings speaking-samples confidence roleplay toeic-speaking ui-lines toefl-models mock-speaking pron speak-situations lesson-teacher gold-examples models say-native irregular ideas grammar examples-uk examples-us misses words-uk words-us'.split(' ');
+  const fl = readFloor().groups, low = FULL.filter(k => !fl[k] || fl[k].pct !== 100 || fl[k].missing !== 0);
+  assert.deepEqual(low, [], `web/audio/coverage.json: sàn đã 100 %/0 bị hạ hoặc mất: ${low.join(', ')}`);
+}
 // Cổng giọng khi xuất lô lexicon-expand (06/11: 54 từ xuất khi chưa có giọng → words-uk/us 99,39 % → npm test đỏ mọi PR)
 {
   const { wordsWithoutAudio } = await import('../audio/coverage.mjs'); const { pendingWords } = await import('../word-audio/lib.mjs');
