@@ -478,6 +478,7 @@ node scripts/test/native-parity.mjs
 node scripts/test/native-m2-vectors.mjs
 node scripts/test/sync-cross-client.mjs
 node scripts/test/native-compat.mjs
+node scripts/test/native-goal.mjs
 node scripts/native/content-publish.mjs check
 node scripts/test/native-pick-sim.mjs
 node scripts/test/native-ios-paths.mjs
