@@ -6891,6 +6891,5242 @@
      ]
     }
    ]
+  },
+  {
+   "id": "zh-ban-jia-bangmang",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "📦",
+   "title": "帮朋友搬家",
+   "titleTr": {
+    "vi": "Giúp bạn chuyển nhà",
+    "en": "Helping a friend move",
+    "es": "Ayudar a un amigo a mudarse",
+    "pt": "Ajudar um amigo a se mudar",
+    "fr": "Aider un ami à déménager",
+    "de": "Einem Freund beim Umzug helfen",
+    "id": "Membantu teman pindah rumah",
+    "th": "ช่วยเพื่อนย้ายบ้าน",
+    "ja": "友達の引っ越しを手伝う",
+    "ko": "친구 이사 돕기",
+    "hi": "दोस्त को घर बदलने में मदद करना",
+    "ar": "مساعدة صديق على الانتقال",
+    "ru": "Помогать другу переезжать",
+    "tr": "Arkadaşın taşınmasına yardım etmek"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "zh": "楼上朋友今天搬家。",
+     "tr": {
+      "vi": "Người bạn ở tầng trên hôm nay chuyển nhà.",
+      "en": "The friend upstairs is moving today.",
+      "es": "El amigo de arriba se muda hoy.",
+      "pt": "O amigo do andar de cima se muda hoje.",
+      "fr": "L'ami du dessus déménage aujourd'hui.",
+      "de": "Der Freund oben zieht heute um.",
+      "id": "Teman di lantai atas pindah rumah hari ini.",
+      "th": "เพื่อนชั้นบนย้ายบ้านวันนี้",
+      "ja": "上の階の友達が今日引っ越します。",
+      "ko": "위층 친구가 오늘 이사해요.",
+      "hi": "ऊपर वाला दोस्त आज घर बदल रहा है।",
+      "ar": "الصديق في الطابق العلوي ينتقل اليوم.",
+      "ru": "Друг сверху сегодня переезжает.",
+      "tr": "Üst kattaki arkadaş bugün taşınıyor."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "他一个人搬得完吗？",
+     "tr": {
+      "vi": "Một mình anh ấy chuyển xong được không?",
+      "en": "Can he finish moving by himself?",
+      "es": "¿Podrá terminar la mudanza él solo?",
+      "pt": "Ele consegue terminar a mudança sozinho?",
+      "fr": "Pourra-t-il finir de déménager tout seul ?",
+      "de": "Schafft er den Umzug allein?",
+      "id": "Bisakah dia selesai pindah sendirian?",
+      "th": "เขาย้ายคนเดียวเสร็จไหมคะ",
+      "ja": "一人で引っ越しを終えられますか？",
+      "ko": "혼자서 이사를 마칠 수 있을까요?",
+      "hi": "क्या वह अकेले घर बदलना पूरा कर पाएगा?",
+      "ar": "هل يستطيع إنهاء الانتقال وحده؟",
+      "ru": "Сможет ли он закончить переезд один?",
+      "tr": "Tek başına taşınmayı bitirebilir mi?"
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "箱子很多，他需要帮忙。",
+     "tr": {
+      "vi": "Thùng rất nhiều, anh ấy cần giúp đỡ.",
+      "en": "There are many boxes; he needs help.",
+      "es": "Hay muchas cajas; necesita ayuda.",
+      "pt": "Há muitas caixas; ele precisa de ajuda.",
+      "fr": "Il y a beaucoup de cartons ; il a besoin d'aide.",
+      "de": "Es gibt viele Kisten; er braucht Hilfe.",
+      "id": "Kotaknya banyak; dia butuh bantuan.",
+      "th": "กล่องเยอะมาก เขาต้องการความช่วยเหลือ",
+      "ja": "箱がたくさんあって、手伝いが必要です。",
+      "ko": "상자가 많아서 도움이 필요해요.",
+      "hi": "डिब्बे बहुत हैं; उसे मदद चाहिए।",
+      "ar": "توجد صناديق كثيرة؛ إنه يحتاج إلى مساعدة.",
+      "ru": "Коробок много; ему нужна помощь.",
+      "tr": "Çok kutu var; yardıma ihtiyacı var."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我下午有空，可以去。",
+     "tr": {
+      "vi": "Chiều nay tôi rảnh, có thể đi.",
+      "en": "I'm free this afternoon and can go.",
+      "es": "Esta tarde estoy libre y puedo ir.",
+      "pt": "Estou livre esta tarde e posso ir.",
+      "fr": "Je suis libre cet après-midi et je peux y aller.",
+      "de": "Ich habe heute Nachmittag Zeit und kann gehen.",
+      "id": "Saya bebas sore ini dan bisa pergi.",
+      "th": "บ่ายนี้ฉันว่าง ไปได้ค่ะ",
+      "ja": "午後は空いているので行けます。",
+      "ko": "오후에 시간이 있어서 갈 수 있어요.",
+      "hi": "मैं आज दोपहर खाली हूँ और जा सकती हूँ।",
+      "ar": "أنا متفرغة بعد الظهر ويمكنني الذهاب.",
+      "ru": "Я свободна днём и могу пойти.",
+      "tr": "Öğleden sonra boşum, gidebilirim."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "先搬书，再搬桌子。",
+     "tr": {
+      "vi": "Trước hết chuyển sách, rồi chuyển bàn.",
+      "en": "Move the books first, then the table.",
+      "es": "Primero mueve los libros y luego la mesa.",
+      "pt": "Primeiro leve os livros, depois a mesa.",
+      "fr": "D'abord les livres, ensuite la table.",
+      "de": "Zuerst die Bücher, dann den Tisch.",
+      "id": "Pindahkan buku dulu, lalu mejanya.",
+      "th": "ย้ายหนังสือก่อน แล้วค่อยย้ายโต๊ะ",
+      "ja": "まず本を運んで、それから机を運びましょう。",
+      "ko": "먼저 책을 옮기고 그다음 책상을 옮겨요.",
+      "hi": "पहले किताबें ले चलो, फिर मेज़।",
+      "ar": "انقل الكتب أولًا، ثم الطاولة.",
+      "ru": "Сначала книги, потом стол.",
+      "tr": "Önce kitapları, sonra masayı taşıyalım."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "这箱书真重，小心腰。",
+     "tr": {
+      "vi": "Thùng sách này nặng thật, cẩn thận cái lưng nhé.",
+      "en": "This box of books is really heavy; mind your back.",
+      "es": "Esta caja de libros pesa mucho; cuida tu espalda.",
+      "pt": "Esta caixa de livros é muito pesada; cuidado com as costas.",
+      "fr": "Ce carton de livres est vraiment lourd ; attention à ton dos.",
+      "de": "Diese Bücherkiste ist wirklich schwer; pass auf deinen Rücken auf.",
+      "id": "Kotak buku ini berat sekali; hati-hati punggungmu.",
+      "th": "กล่องหนังสือนี้หนักจริง ระวังหลังนะคะ",
+      "ja": "この本の箱は本当に重いです。腰に気をつけてください。",
+      "ko": "이 책 상자는 정말 무거워요. 허리 조심하세요.",
+      "hi": "किताबों का यह डिब्बा सचमुच भारी है; कमर का ध्यान रखो।",
+      "ar": "صندوق الكتب هذا ثقيل حقًا؛ انتبه لظهرك.",
+      "ru": "Эта коробка книг действительно тяжёлая; береги спину.",
+      "tr": "Bu kitap kutusu gerçekten ağır; beline dikkat et."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "我们一起抬这一箱。",
+     "tr": {
+      "vi": "Chúng ta cùng khiêng thùng này nhé.",
+      "en": "Let's lift this box together.",
+      "es": "Levantemos esta caja juntos.",
+      "pt": "Vamos levantar esta caixa juntos.",
+      "fr": "Levons ce carton ensemble.",
+      "de": "Heben wir diese Kiste zusammen.",
+      "id": "Ayo kita angkat kotak ini bersama.",
+      "th": "เรายกกล่องนี้ด้วยกันเถอะ",
+      "ja": "この箱を一緒に持ち上げましょう。",
+      "ko": "이 상자를 함께 들어요.",
+      "hi": "आओ इस डिब्बे को साथ मिलकर उठाएँ।",
+      "ar": "لنرفع هذا الصندوق معًا.",
+      "ru": "Давай поднимем эту коробку вместе.",
+      "tr": "Bu kutuyu birlikte kaldıralım."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "新家离这里只有十分钟。",
+     "tr": {
+      "vi": "Nhà mới cách đây chỉ mười phút thôi.",
+      "en": "The new home is only ten minutes from here.",
+      "es": "La casa nueva está a solo diez minutos de aquí.",
+      "pt": "A casa nova fica a apenas dez minutos daqui.",
+      "fr": "Le nouveau logement n'est qu'à dix minutes d'ici.",
+      "de": "Das neue Zuhause ist nur zehn Minuten von hier entfernt.",
+      "id": "Rumah barunya hanya sepuluh menit dari sini.",
+      "th": "บ้านใหม่ห่างจากที่นี่แค่สิบนาทีค่ะ",
+      "ja": "新しい家はここから十分だけです。",
+      "ko": "새집은 여기서 10분밖에 안 걸려요.",
+      "hi": "नया घर यहाँ से सिर्फ़ दस मिनट दूर है।",
+      "ar": "المنزل الجديد يبعد عشر دقائق فقط عن هنا.",
+      "ru": "Новый дом всего в десяти минутах отсюда.",
+      "tr": "Yeni ev buradan sadece on dakika uzakta."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "朋友请我们喝茶感谢。",
+     "tr": {
+      "vi": "Người bạn mời chúng ta uống trà để cảm ơn.",
+      "en": "Our friend is treating us to tea to thank us.",
+      "es": "Nuestro amigo nos invita a té para agradecernos.",
+      "pt": "Nosso amigo vai nos oferecer chá para agradecer.",
+      "fr": "Notre ami nous offre du thé pour nous remercier.",
+      "de": "Unser Freund lädt uns zum Tee ein, um sich zu bedanken.",
+      "id": "Teman kita mentraktir teh untuk berterima kasih.",
+      "th": "เพื่อนเลี้ยงชาเราเพื่อขอบคุณ",
+      "ja": "友達がお礼にお茶をごちそうしてくれます。",
+      "ko": "친구가 고맙다고 차를 대접해요.",
+      "hi": "हमारा दोस्त धन्यवाद के लिए हमें चाय पिला रहा है।",
+      "ar": "صديقنا يدعونا إلى الشاي ليشكرنا.",
+      "ru": "Друг угощает нас чаем в благодарность.",
+      "tr": "Arkadaşımız teşekkür etmek için bize çay ısmarlıyor."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "帮别人让我心里很暖。",
+     "tr": {
+      "vi": "Giúp người khác khiến lòng tôi rất ấm áp.",
+      "en": "Helping others makes my heart feel warm.",
+      "es": "Ayudar a otros me calienta el corazón.",
+      "pt": "Ajudar os outros aquece meu coração.",
+      "fr": "Aider les autres me réchauffe le cœur.",
+      "de": "Anderen zu helfen wärmt mein Herz.",
+      "id": "Membantu orang lain membuat hati saya hangat.",
+      "th": "การช่วยผู้อื่นทำให้ใจฉันอบอุ่นค่ะ",
+      "ja": "人を手伝うと心が温かくなります。",
+      "ko": "다른 사람을 도우면 마음이 따뜻해져요.",
+      "hi": "दूसरों की मदद करने से मेरा मन गर्म हो जाता है।",
+      "ar": "مساعدة الآخرين تدفئ قلبي.",
+      "ru": "Помощь другим согревает моё сердце.",
+      "tr": "Başkalarına yardım etmek kalbimi ısıtıyor."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 0,
+     "type": "tap",
+     "line": 0,
+     "extra": [
+      "同事",
+      "客人"
+     ]
+    },
+    {
+     "at": 3,
+     "type": "q",
+     "q": "阿玛什么时候有空？",
+     "qTr": {
+      "vi": "Khi nào Ama rảnh?",
+      "en": "When is Ama free?",
+      "es": "¿Cuándo está libre Ama?",
+      "pt": "Quando Ama está livre?",
+      "fr": "Quand Ama est-elle libre ?",
+      "de": "Wann hat Ama Zeit?",
+      "id": "Kapan Ama bebas?",
+      "th": "อามาว่างเมื่อไร",
+      "ja": "アマはいつ空いていますか？",
+      "ko": "아마는 언제 시간이 있나요?",
+      "hi": "अमा कब खाली है?",
+      "ar": "متى تكون أما متفرغة؟",
+      "ru": "Когда Ама свободна?",
+      "tr": "Ama ne zaman boş?"
+     },
+     "options": [
+      "上午",
+      "下午",
+      "晚上"
+     ],
+     "answer": 1,
+     "why": "Ama: «我下午有空，可以去。» → 下午"
+    },
+    {
+     "at": 8,
+     "type": "q",
+     "q": "新家离这里多远？",
+     "qTr": {
+      "vi": "Nhà mới cách đây bao xa?",
+      "en": "How far is the new home from here?",
+      "es": "¿A qué distancia está la casa nueva de aquí?",
+      "pt": "Qual é a distância da casa nova até aqui?",
+      "fr": "À quelle distance d'ici se trouve le nouveau logement ?",
+      "de": "Wie weit ist das neue Zuhause von hier entfernt?",
+      "id": "Seberapa jauh rumah baru dari sini?",
+      "th": "บ้านใหม่อยู่ห่างจากที่นี่แค่ไหน",
+      "ja": "新しい家はここからどれくらい遠いですか？",
+      "ko": "새집은 여기서 얼마나 멀어요?",
+      "hi": "नया घर यहाँ से कितनी दूर है?",
+      "ar": "كم يبعد المنزل الجديد عن هنا؟",
+      "ru": "Как далеко новый дом отсюда?",
+      "tr": "Yeni ev buradan ne kadar uzakta?"
+     },
+     "options": [
+      "十分钟",
+      "半小时",
+      "一个小时"
+     ],
+     "answer": 0,
+     "why": "Ama: «新家离这里只有十分钟。» → 十分钟"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "朋友今天搬家",
+       "m": {
+        "vi": "người bạn hôm nay chuyển nhà",
+        "en": "the friend is moving today",
+        "es": "el amigo se muda hoy",
+        "pt": "o amigo se muda hoje",
+        "fr": "l'ami déménage aujourd'hui",
+        "de": "der Freund zieht heute um",
+        "id": "teman pindah rumah hari ini",
+        "th": "เพื่อนย้ายบ้านวันนี้",
+        "ja": "友達が今日引っ越します",
+        "ko": "친구가 오늘 이사해요",
+        "hi": "दोस्त आज घर बदल रहा है",
+        "ar": "الصديق ينتقل اليوم",
+        "ru": "друг сегодня переезжает",
+        "tr": "arkadaş bugün taşınıyor"
+       }
+      },
+      {
+       "zh": "需要帮忙",
+       "m": {
+        "vi": "cần giúp đỡ",
+        "en": "need help",
+        "es": "necesita ayuda",
+        "pt": "precisa de ajuda",
+        "fr": "avoir besoin d'aide",
+        "de": "Hilfe brauchen",
+        "id": "butuh bantuan",
+        "th": "ต้องการความช่วยเหลือ",
+        "ja": "手伝いが必要です",
+        "ko": "도움이 필요해요",
+        "hi": "मदद चाहिए",
+        "ar": "يحتاج إلى مساعدة",
+        "ru": "нужна помощь",
+        "tr": "yardıma ihtiyacı var"
+       }
+      },
+      {
+       "zh": "一起抬",
+       "m": {
+        "vi": "cùng khiêng",
+        "en": "lift together",
+        "es": "levantar juntos",
+        "pt": "levantar juntos",
+        "fr": "lever ensemble",
+        "de": "zusammen heben",
+        "id": "angkat bersama",
+        "th": "ยกด้วยกัน",
+        "ja": "一緒に持ち上げる",
+        "ko": "함께 들다",
+        "hi": "साथ मिलकर उठाना",
+        "ar": "الرفع معًا",
+        "ru": "поднять вместе",
+        "tr": "birlikte kaldırmak"
+       }
+      },
+      {
+       "zh": "请我们喝茶",
+       "m": {
+        "vi": "mời chúng ta uống trà",
+        "en": "treat us to tea",
+        "es": "invitarnos a té",
+        "pt": "oferecer-nos chá",
+        "fr": "nous offrir du thé",
+        "de": "uns zum Tee einladen",
+        "id": "mentraktir kita teh",
+        "th": "เลี้ยงชาเรา",
+        "ja": "お茶をごちそうする",
+        "ko": "차를 대접하다",
+        "hi": "हमें चाय पिलाना",
+        "ar": "دعوتنا إلى الشاي",
+        "ru": "угощать нас чаем",
+        "tr": "bize çay ısmarlamak"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-dianying-piao",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "🎬",
+   "title": "卖完的电影票",
+   "titleTr": {
+    "vi": "Vé xem phim đã bán hết",
+    "en": "The sold-out movie tickets",
+    "es": "Las entradas de cine agotadas",
+    "pt": "Os ingressos de cinema esgotados",
+    "fr": "Les billets de cinéma épuisés",
+    "de": "Die ausverkauften Kinokarten",
+    "id": "Tiket bioskop yang habis",
+    "th": "ตั๋วหนังที่ขายหมด",
+    "ja": "売り切れた映画のチケット",
+    "ko": "매진된 영화 표",
+    "hi": "बिक चुकी फ़िल्म की टिकटें",
+    "ar": "تذاكر الفيلم التي نفدت",
+    "ru": "Распроданные билеты в кино",
+    "tr": "Tükenen sinema biletleri"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "zh": "你想看哪部电影？",
+     "tr": {
+      "vi": "Bạn muốn xem bộ phim nào?",
+      "en": "Which movie do you want to watch?",
+      "es": "¿Qué película quieres ver?",
+      "pt": "Que filme você quer assistir?",
+      "fr": "Quel film veux-tu voir ?",
+      "de": "Welchen Film möchtest du sehen?",
+      "id": "Film apa yang ingin kamu tonton?",
+      "th": "คุณอยากดูหนังเรื่องไหน",
+      "ja": "どの映画を見たいですか？",
+      "ko": "어떤 영화를 보고 싶어요?",
+      "hi": "तुम कौन-सी फ़िल्म देखना चाहती हो?",
+      "ar": "أي فيلم تريدين مشاهدته؟",
+      "ru": "Какой фильм ты хочешь посмотреть?",
+      "tr": "Hangi filmi izlemek istersin?"
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "那部讲大海的纪录片。",
+     "tr": {
+      "vi": "Bộ phim tài liệu về biển ấy.",
+      "en": "That documentary about the sea.",
+      "es": "Ese documental sobre el mar.",
+      "pt": "Aquele documentário sobre o mar.",
+      "fr": "Ce documentaire sur la mer.",
+      "de": "Den Dokumentarfilm über das Meer.",
+      "id": "Film dokumenter tentang laut itu.",
+      "th": "สารคดีเรื่องทะเลเรื่องนั้นค่ะ",
+      "ja": "海についてのあのドキュメンタリーです。",
+      "ko": "바다에 관한 그 다큐멘터리요.",
+      "hi": "समुद्र के बारे में वह वृत्तचित्र।",
+      "ar": "ذلك الفيلم الوثائقي عن البحر.",
+      "ru": "Тот документальный фильм о море.",
+      "tr": "Deniz hakkındaki o belgesel."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "糟糕，今晚的票卖完了。",
+     "tr": {
+      "vi": "Chết rồi, vé tối nay bán hết rồi.",
+      "en": "Oh no, tonight's tickets are sold out.",
+      "es": "Vaya, las entradas de esta noche están agotadas.",
+      "pt": "Ah não, os ingressos de hoje à noite esgotaram.",
+      "fr": "Zut, les billets de ce soir sont épuisés.",
+      "de": "Oh nein, die Karten für heute Abend sind ausverkauft.",
+      "id": "Wah, tiket malam ini sudah habis.",
+      "th": "แย่แล้ว ตั๋วคืนนี้ขายหมดแล้ว",
+      "ja": "大変、今夜のチケットは売り切れました。",
+      "ko": "큰일이에요. 오늘 밤 표가 매진됐어요.",
+      "hi": "अरे नहीं, आज रात की टिकटें बिक चुकी हैं।",
+      "ar": "يا إلهي، نفدت تذاكر الليلة.",
+      "ru": "О нет, билеты на сегодняшний вечер распроданы.",
+      "tr": "Eyvah, bu akşamın biletleri tükendi."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "明天下午还有票吗？",
+     "tr": {
+      "vi": "Chiều mai còn vé không?",
+      "en": "Are there still tickets for tomorrow afternoon?",
+      "es": "¿Todavía hay entradas para mañana por la tarde?",
+      "pt": "Ainda há ingressos para amanhã à tarde?",
+      "fr": "Y a-t-il encore des billets pour demain après-midi ?",
+      "de": "Gibt es noch Karten für morgen Nachmittag?",
+      "id": "Apakah besok sore masih ada tiket?",
+      "th": "พรุ่งนี้บ่ายยังมีตั๋วไหมคะ",
+      "ja": "明日の午後はまだチケットがありますか？",
+      "ko": "내일 오후 표는 아직 있나요?",
+      "hi": "क्या कल दोपहर के लिए टिकटें अभी हैं?",
+      "ar": "هل ما زالت هناك تذاكر لبعد ظهر الغد؟",
+      "ru": "Есть ещё билеты на завтрашний день?",
+      "tr": "Yarın öğleden sonra için hâlâ bilet var mı?"
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "有，但是只剩第一排。",
+     "tr": {
+      "vi": "Có, nhưng chỉ còn hàng đầu tiên thôi.",
+      "en": "Yes, but only the first row is left.",
+      "es": "Sí, pero solo queda la primera fila.",
+      "pt": "Tem, mas só restou a primeira fileira.",
+      "fr": "Oui, mais il ne reste que le premier rang.",
+      "de": "Ja, aber es ist nur noch die erste Reihe übrig.",
+      "id": "Ada, tapi hanya tersisa baris pertama.",
+      "th": "มีครับ แต่เหลือแค่แถวแรก",
+      "ja": "ありますが、一列目しか残っていません。",
+      "ko": "있지만 첫 번째 줄만 남았어요.",
+      "hi": "हैं, लेकिन सिर्फ़ पहली पंक्ति बची है।",
+      "ar": "نعم، لكن لم يتبقَّ سوى الصف الأول.",
+      "ru": "Есть, но остался только первый ряд.",
+      "tr": "Var ama sadece ilk sıra kaldı."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "第一排看屏幕太累了。",
+     "tr": {
+      "vi": "Hàng đầu tiên nhìn màn hình mệt lắm.",
+      "en": "Watching the screen from the first row is too tiring.",
+      "es": "Ver la pantalla desde la primera fila cansa mucho.",
+      "pt": "Assistir à tela da primeira fileira cansa demais.",
+      "fr": "Regarder l'écran depuis le premier rang est trop fatigant.",
+      "de": "Von der ersten Reihe aus ist der Bildschirm zu anstrengend.",
+      "id": "Menonton layar dari baris pertama terlalu melelahkan.",
+      "th": "แถวแรกดูจอเหนื่อยเกินไปค่ะ",
+      "ja": "一列目から画面を見るのは疲れすぎます。",
+      "ko": "첫 번째 줄에서 화면을 보는 건 너무 피곤해요.",
+      "hi": "पहली पंक्ति से स्क्रीन देखना बहुत थकाने वाला है।",
+      "ar": "مشاهدة الشاشة من الصف الأول متعبة جدًا.",
+      "ru": "Смотреть на экран с первого ряда слишком утомительно.",
+      "tr": "İlk sıradan ekrana bakmak çok yorucu."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "周六上午有中间的座位。",
+     "tr": {
+      "vi": "Sáng thứ Bảy có ghế ở giữa.",
+      "en": "On Saturday morning there are seats in the middle.",
+      "es": "El sábado por la mañana hay asientos en el centro.",
+      "pt": "No sábado de manhã há lugares no meio.",
+      "fr": "Samedi matin, il y a des places au milieu.",
+      "de": "Am Samstagvormittag gibt es Plätze in der Mitte.",
+      "id": "Sabtu pagi ada kursi di tengah.",
+      "th": "เช้าวันเสาร์มีที่นั่งตรงกลางครับ",
+      "ja": "土曜日の午前は真ん中の席があります。",
+      "ko": "토요일 오전에는 가운데 좌석이 있어요.",
+      "hi": "शनिवार सुबह बीच की सीटें हैं।",
+      "ar": "صباح السبت توجد مقاعد في الوسط.",
+      "ru": "В субботу утром есть места посередине.",
+      "tr": "Cumartesi sabahı ortada koltuklar var."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "好，我们就买周六的。",
+     "tr": {
+      "vi": "Được, chúng ta mua vé thứ Bảy nhé.",
+      "en": "Okay, let's buy the Saturday ones.",
+      "es": "Bien, compremos las del sábado.",
+      "pt": "Certo, vamos comprar os de sábado.",
+      "fr": "D'accord, prenons ceux du samedi.",
+      "de": "Gut, nehmen wir die für Samstag.",
+      "id": "Baik, kita beli yang hari Sabtu saja.",
+      "th": "ดีค่ะ เราซื้อของวันเสาร์กันเถอะ",
+      "ja": "分かりました。土曜日のを買いましょう。",
+      "ko": "좋아요. 토요일 것으로 사요.",
+      "hi": "ठीक है, हम शनिवार वाली ही खरीदते हैं।",
+      "ar": "حسنًا، لنشترِ تذاكر السبت.",
+      "ru": "Хорошо, купим на субботу.",
+      "tr": "Tamam, cumartesi olanları alalım."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "我现在就在网上订票。",
+     "tr": {
+      "vi": "Bây giờ tôi đặt vé trên mạng luôn.",
+      "en": "I'll book the tickets online right now.",
+      "es": "Ahora mismo reservo las entradas por internet.",
+      "pt": "Vou reservar os ingressos online agora mesmo.",
+      "fr": "Je réserve les billets en ligne tout de suite.",
+      "de": "Ich buche die Karten jetzt gleich online.",
+      "id": "Saya pesan tiketnya online sekarang juga.",
+      "th": "ผมจองตั๋วออนไลน์ตอนนี้เลยครับ",
+      "ja": "今すぐネットでチケットを予約します。",
+      "ko": "지금 바로 온라인으로 표를 예매할게요.",
+      "hi": "मैं अभी ऑनलाइन टिकट बुक करता हूँ।",
+      "ar": "سأحجز التذاكر عبر الإنترنت الآن.",
+      "ru": "Я прямо сейчас забронирую билеты онлайн.",
+      "tr": "Biletleri hemen şimdi internetten ayırtacağım."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "订好后把座位号发给我。",
+     "tr": {
+      "vi": "Đặt xong gửi số ghế cho tôi nhé.",
+      "en": "After booking, send me the seat numbers.",
+      "es": "Cuando las reserves, envíame los números de asiento.",
+      "pt": "Depois de reservar, me envie os números dos lugares.",
+      "fr": "Après la réservation, envoie-moi les numéros de place.",
+      "de": "Schick mir nach der Buchung die Sitznummern.",
+      "id": "Setelah dipesan, kirimkan nomor kursinya kepada saya.",
+      "th": "จองเสร็จแล้วส่งเลขที่นั่งมาให้ฉันนะคะ",
+      "ja": "予約したら座席番号を送ってください。",
+      "ko": "예매한 뒤 좌석 번호를 보내 주세요.",
+      "hi": "बुकिंग के बाद सीट नंबर मुझे भेज देना।",
+      "ar": "بعد الحجز، أرسل إليّ أرقام المقاعد.",
+      "ru": "После бронирования пришли мне номера мест.",
+      "tr": "Ayırttıktan sonra koltuk numaralarını bana gönder."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 0,
+     "type": "tap",
+     "line": 0,
+     "extra": [
+      "音乐",
+      "小说"
+     ]
+    },
+    {
+     "at": 3,
+     "type": "q",
+     "q": "阿玛想看什么电影？",
+     "qTr": {
+      "vi": "Ama muốn xem phim gì?",
+      "en": "What movie does Ama want to watch?",
+      "es": "¿Qué película quiere ver Ama?",
+      "pt": "Que filme Ama quer assistir?",
+      "fr": "Quel film Ama veut-elle voir ?",
+      "de": "Welchen Film möchte Ama sehen?",
+      "id": "Film apa yang ingin ditonton Ama?",
+      "th": "อามาอยากดูหนังอะไร",
+      "ja": "アマはどんな映画を見たいですか？",
+      "ko": "아마는 어떤 영화를 보고 싶어 하나요?",
+      "hi": "अमा कौन-सी फ़िल्म देखना चाहती है?",
+      "ar": "ما الفيلم الذي تريد أما مشاهدته؟",
+      "ru": "Какой фильм хочет посмотреть Ама?",
+      "tr": "Ama hangi filmi izlemek istiyor?"
+     },
+     "options": [
+      "讲大海的纪录片",
+      "爱情故事",
+      "足球比赛"
+     ],
+     "answer": 0,
+     "why": "Ama: «那部讲大海的纪录片。» → 讲大海的纪录片"
+    },
+    {
+     "at": 8,
+     "type": "q",
+     "q": "他们最后买哪天的票？",
+     "qTr": {
+      "vi": "Cuối cùng họ mua vé ngày nào?",
+      "en": "Which day's tickets do they finally buy?",
+      "es": "¿Para qué día compran al final las entradas?",
+      "pt": "Para que dia eles compram os ingressos no final?",
+      "fr": "Pour quel jour achètent-ils finalement les billets ?",
+      "de": "Für welchen Tag kaufen sie am Ende die Karten?",
+      "id": "Akhirnya mereka membeli tiket untuk hari apa?",
+      "th": "สุดท้ายพวกเขาซื้อตั๋ววันไหน",
+      "ja": "彼らは最終的に何曜日のチケットを買いますか？",
+      "ko": "그들은 결국 어느 날 표를 사나요?",
+      "hi": "वे अंत में किस दिन की टिकटें खरीदते हैं?",
+      "ar": "لأي يوم يشترون التذاكر في النهاية؟",
+      "ru": "На какой день они в итоге покупают билеты?",
+      "tr": "Sonunda hangi günün biletlerini alıyorlar?"
+     },
+     "options": [
+      "今晚",
+      "明天下午",
+      "周六上午"
+     ],
+     "answer": 2,
+     "why": "Carlos: «周六上午有中间的座位。» → 周六上午"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "纪录片",
+       "m": {
+        "vi": "phim tài liệu",
+        "en": "documentary",
+        "es": "documental",
+        "pt": "documentário",
+        "fr": "documentaire",
+        "de": "Dokumentarfilm",
+        "id": "film dokumenter",
+        "th": "สารคดี",
+        "ja": "ドキュメンタリー",
+        "ko": "다큐멘터리",
+        "hi": "वृत्तचित्र",
+        "ar": "فيلم وثائقي",
+        "ru": "документальный фильм",
+        "tr": "belgesel"
+       }
+      },
+      {
+       "zh": "票卖完了",
+       "m": {
+        "vi": "vé đã bán hết",
+        "en": "the tickets are sold out",
+        "es": "las entradas están agotadas",
+        "pt": "os ingressos esgotaram",
+        "fr": "les billets sont épuisés",
+        "de": "die Karten sind ausverkauft",
+        "id": "tiket sudah habis",
+        "th": "ตั๋วขายหมดแล้ว",
+        "ja": "チケットは売り切れました",
+        "ko": "표가 매진됐어요",
+        "hi": "टिकटें बिक चुकी हैं",
+        "ar": "نفدت التذاكر",
+        "ru": "билеты распроданы",
+        "tr": "biletler tükendi"
+       }
+      },
+      {
+       "zh": "第一排",
+       "m": {
+        "vi": "hàng đầu tiên",
+        "en": "first row",
+        "es": "primera fila",
+        "pt": "primeira fileira",
+        "fr": "premier rang",
+        "de": "erste Reihe",
+        "id": "baris pertama",
+        "th": "แถวแรก",
+        "ja": "一列目",
+        "ko": "첫 번째 줄",
+        "hi": "पहली पंक्ति",
+        "ar": "الصف الأول",
+        "ru": "первый ряд",
+        "tr": "ilk sıra"
+       }
+      },
+      {
+       "zh": "座位号",
+       "m": {
+        "vi": "số ghế",
+        "en": "seat numbers",
+        "es": "números de asiento",
+        "pt": "números dos lugares",
+        "fr": "numéros de place",
+        "de": "Sitznummern",
+        "id": "nomor kursi",
+        "th": "เลขที่นั่ง",
+        "ja": "座席番号",
+        "ko": "좌석 번호",
+        "hi": "सीट नंबर",
+        "ar": "أرقام المقاعد",
+        "ru": "номера мест",
+        "tr": "koltuk numaraları"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-pao-bu-bisai",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "🏃",
+   "title": "跑步比赛那天",
+   "titleTr": {
+    "vi": "Ngày thi chạy bộ",
+    "en": "The day of the running race",
+    "es": "El día de la carrera",
+    "pt": "O dia da corrida",
+    "fr": "Le jour de la course à pied",
+    "de": "Der Tag des Laufs",
+    "id": "Hari lomba lari",
+    "th": "วันแข่งวิ่ง",
+    "ja": "ランニング大会の日",
+    "ko": "달리기 대회 날",
+    "hi": "दौड़ प्रतियोगिता का दिन",
+    "ar": "يوم سباق الجري",
+    "ru": "День соревнований по бегу",
+    "tr": "Koşu yarışı günü"
+   },
+   "lines": [
+    {
+     "who": "ama",
+     "zh": "明天有五公里跑步比赛。",
+     "tr": {
+      "vi": "Ngày mai có cuộc thi chạy năm ki-lô-mét.",
+      "en": "Tomorrow there's a five-kilometer running race.",
+      "es": "Mañana hay una carrera de cinco kilómetros.",
+      "pt": "Amanhã há uma corrida de cinco quilômetros.",
+      "fr": "Demain, il y a une course de cinq kilomètres.",
+      "de": "Morgen gibt es einen Fünf-Kilometer-Lauf.",
+      "id": "Besok ada lomba lari lima kilometer.",
+      "th": "พรุ่งนี้มีแข่งวิ่งห้ากิโลเมตรค่ะ",
+      "ja": "明日五キロのランニング大会があります。",
+      "ko": "내일 5킬로미터 달리기 대회가 있어요.",
+      "hi": "कल पाँच किलोमीटर की दौड़ प्रतियोगिता है।",
+      "ar": "غدًا توجد مسابقة جري لمسافة خمسة كيلومترات.",
+      "ru": "Завтра соревнования по бегу на пять километров.",
+      "tr": "Yarın beş kilometrelik bir koşu yarışı var."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "你准备得怎么样了？",
+     "tr": {
+      "vi": "Bạn chuẩn bị đến đâu rồi?",
+      "en": "How is your preparation going?",
+      "es": "¿Cómo va tu preparación?",
+      "pt": "Como está a sua preparação?",
+      "fr": "Comment se passe ta préparation ?",
+      "de": "Wie läuft deine Vorbereitung?",
+      "id": "Bagaimana persiapanmu?",
+      "th": "คุณเตรียมตัวเป็นอย่างไรบ้าง",
+      "ja": "準備はどうですか？",
+      "ko": "준비는 어떻게 되고 있어요?",
+      "hi": "तुम्हारी तैयारी कैसी चल रही है?",
+      "ar": "كيف يسير استعدادك؟",
+      "ru": "Как идёт твоя подготовка?",
+      "tr": "Hazırlığın nasıl gidiyor?"
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我每天早上练习跑步。",
+     "tr": {
+      "vi": "Mỗi buổi sáng tôi đều luyện chạy bộ.",
+      "en": "I practice running every morning.",
+      "es": "Practico correr cada mañana.",
+      "pt": "Eu treino corrida todas as manhãs.",
+      "fr": "Je m'entraîne à courir chaque matin.",
+      "de": "Ich trainiere jeden Morgen das Laufen.",
+      "id": "Saya berlatih lari setiap pagi.",
+      "th": "ฉันฝึกวิ่งทุกเช้าค่ะ",
+      "ja": "毎朝ランニングの練習をしています。",
+      "ko": "매일 아침 달리기 연습을 해요.",
+      "hi": "मैं हर सुबह दौड़ने का अभ्यास करती हूँ।",
+      "ar": "أتدرّب على الجري كل صباح.",
+      "ru": "Я тренируюсь бегать каждое утро.",
+      "tr": "Her sabah koşu antrenmanı yapıyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "膝盖还疼吗？",
+     "tr": {
+      "vi": "Đầu gối còn đau không?",
+      "en": "Does your knee still hurt?",
+      "es": "¿Todavía te duele la rodilla?",
+      "pt": "Seu joelho ainda dói?",
+      "fr": "Ton genou te fait-il encore mal ?",
+      "de": "Tut dein Knie noch weh?",
+      "id": "Apakah lututmu masih sakit?",
+      "th": "เข่ายังเจ็บอยู่ไหม",
+      "ja": "膝はまだ痛みますか？",
+      "ko": "무릎은 아직 아파요?",
+      "hi": "क्या तुम्हारा घुटना अभी भी दर्द करता है?",
+      "ar": "هل ما زالت ركبتك تؤلمك؟",
+      "ru": "Колено ещё болит?",
+      "tr": "Dizin hâlâ ağrıyor mu?"
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "不疼了，但我有点紧张。",
+     "tr": {
+      "vi": "Không đau nữa, nhưng tôi hơi hồi hộp.",
+      "en": "It doesn't hurt anymore, but I'm a bit nervous.",
+      "es": "Ya no me duele, pero estoy un poco nerviosa.",
+      "pt": "Não dói mais, mas estou um pouco nervosa.",
+      "fr": "Il ne me fait plus mal, mais je suis un peu nerveuse.",
+      "de": "Es tut nicht mehr weh, aber ich bin ein bisschen nervös.",
+      "id": "Sudah tidak sakit, tapi saya sedikit gugup.",
+      "th": "ไม่เจ็บแล้วค่ะ แต่ฉันตื่นเต้นนิดหน่อย",
+      "ja": "もう痛くありませんが、少し緊張しています。",
+      "ko": "이제 아프지 않지만 조금 긴장돼요.",
+      "hi": "अब दर्द नहीं होता, लेकिन मैं थोड़ी घबराई हुई हूँ।",
+      "ar": "لم تعد تؤلمني، لكنني متوترة قليلًا.",
+      "ru": "Уже не болит, но я немного нервничаю.",
+      "tr": "Artık ağrımıyor ama biraz gerginim."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "慢慢跑，不要一开始太快。",
+     "tr": {
+      "vi": "Chạy chậm thôi, đừng quá nhanh ngay từ đầu.",
+      "en": "Run slowly; don't go too fast at the start.",
+      "es": "Corre despacio; no vayas demasiado rápido al principio.",
+      "pt": "Corra devagar; não vá rápido demais no começo.",
+      "fr": "Cours lentement, ne pars pas trop vite.",
+      "de": "Lauf langsam und sei am Anfang nicht zu schnell.",
+      "id": "Berlarilah pelan-pelan, jangan terlalu cepat di awal.",
+      "th": "วิ่งช้า ๆ นะ อย่าเร็วเกินไปตั้งแต่เริ่ม",
+      "ja": "ゆっくり走って、最初から速すぎないでください。",
+      "ko": "천천히 뛰고 처음부터 너무 빠르게 가지 마세요.",
+      "hi": "धीरे दौड़ो, शुरुआत में बहुत तेज़ मत जाओ।",
+      "ar": "اجرِي ببطء، ولا تكوني سريعة جدًا في البداية.",
+      "ru": "Беги медленно, не слишком быстро в начале.",
+      "tr": "Yavaş koş, başta çok hızlı olma."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "你会在终点等我吗？",
+     "tr": {
+      "vi": "Bạn sẽ đợi tôi ở đích chứ?",
+      "en": "Will you wait for me at the finish line?",
+      "es": "¿Me esperarás en la meta?",
+      "pt": "Você vai me esperar na linha de chegada?",
+      "fr": "Tu m'attendras à l'arrivée ?",
+      "de": "Wirst du im Ziel auf mich warten?",
+      "id": "Apakah kamu akan menungguku di garis finis?",
+      "th": "คุณจะรอฉันที่เส้นชัยไหมคะ",
+      "ja": "ゴールで待っていてくれますか？",
+      "ko": "결승선에서 기다려 줄 거예요?",
+      "hi": "क्या तुम फिनिश लाइन पर मेरा इंतज़ार करोगे?",
+      "ar": "هل ستنتظرني عند خط النهاية؟",
+      "ru": "Ты будешь ждать меня на финише?",
+      "tr": "Bitiş çizgisinde beni bekleyecek misin?"
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "当然，我还带了水。",
+     "tr": {
+      "vi": "Tất nhiên, tôi còn mang theo nước nữa.",
+      "en": "Of course, and I've brought water too.",
+      "es": "Claro, y también traje agua.",
+      "pt": "Claro, e ainda trouxe água.",
+      "fr": "Bien sûr, et j'ai aussi apporté de l'eau.",
+      "de": "Natürlich, und ich habe auch Wasser mitgebracht.",
+      "id": "Tentu saja, saya juga membawa air.",
+      "th": "แน่นอน ผมเอาน้ำมาด้วย",
+      "ja": "もちろん、水も持ってきました。",
+      "ko": "물론이죠. 물도 가져왔어요.",
+      "hi": "बिल्कुल, और मैं पानी भी लाया हूँ।",
+      "ar": "بالطبع، وقد أحضرت الماء أيضًا.",
+      "ru": "Конечно, и я ещё взял воду.",
+      "tr": "Elbette, su da getirdim."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我跑完了，还得了第三名！",
+     "tr": {
+      "vi": "Tôi chạy xong rồi, còn được hạng ba nữa!",
+      "en": "I finished the race and even got third place!",
+      "es": "¡Terminé la carrera y hasta quedé tercera!",
+      "pt": "Terminei a corrida e ainda fiquei em terceiro lugar!",
+      "fr": "J'ai fini la course et j'ai même eu la troisième place !",
+      "de": "Ich habe den Lauf geschafft und sogar den dritten Platz bekommen!",
+      "id": "Saya selesai berlari dan bahkan dapat juara ketiga!",
+      "th": "ฉันวิ่งจบแล้ว และได้ที่สามด้วยค่ะ!",
+      "ja": "走り終えて、三位にもなりました！",
+      "ko": "다 뛰었고 3등까지 했어요!",
+      "hi": "मैंने दौड़ पूरी की और तीसरा स्थान भी मिला!",
+      "ar": "أنهيت السباق وحصلت حتى على المركز الثالث!",
+      "ru": "Я добежала и даже заняла третье место!",
+      "tr": "Koşuyu bitirdim, hatta üçüncü oldum!"
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "太棒了，你真的做到了！",
+     "tr": {
+      "vi": "Tuyệt quá, bạn thật sự làm được rồi!",
+      "en": "Fantastic, you really did it!",
+      "es": "¡Fantástico, de verdad lo lograste!",
+      "pt": "Fantástico, você realmente conseguiu!",
+      "fr": "Fantastique, tu as vraiment réussi !",
+      "de": "Großartig, du hast es wirklich geschafft!",
+      "id": "Luar biasa, kamu benar-benar berhasil!",
+      "th": "เยี่ยมมาก คุณทำได้จริง ๆ!",
+      "ja": "すごいです。本当にできましたね！",
+      "ko": "대단해요. 정말 해냈어요!",
+      "hi": "शानदार, तुमने सचमुच कर दिखाया!",
+      "ar": "رائع، لقد نجحتِ حقًا!",
+      "ru": "Здорово, ты действительно смогла!",
+      "tr": "Harika, gerçekten başardın!"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 2,
+     "type": "q",
+     "q": "比赛要跑多远？",
+     "qTr": {
+      "vi": "Cuộc thi phải chạy bao xa?",
+      "en": "How far is the race?",
+      "es": "¿Qué distancia tiene la carrera?",
+      "pt": "Qual é a distância da corrida?",
+      "fr": "Quelle est la distance de la course ?",
+      "de": "Wie weit ist der Lauf?",
+      "id": "Seberapa jauh lombanya?",
+      "th": "การแข่งขันต้องวิ่งไกลแค่ไหน",
+      "ja": "大会ではどれくらい走りますか？",
+      "ko": "대회에서는 얼마나 뛰나요?",
+      "hi": "दौड़ कितनी लंबी है?",
+      "ar": "ما مسافة السباق؟",
+      "ru": "Какая дистанция у соревнований?",
+      "tr": "Yarış ne kadar uzun?"
+     },
+     "options": [
+      "三公里",
+      "五公里",
+      "十公里"
+     ],
+     "answer": 1,
+     "why": "Ama: «明天有五公里跑步比赛。» → 五公里"
+    },
+    {
+     "at": 3,
+     "type": "tap",
+     "line": 3,
+     "extra": [
+      "胳膊",
+      "肚子"
+     ]
+    },
+    {
+     "at": 9,
+     "type": "q",
+     "q": "阿玛得了第几名？",
+     "qTr": {
+      "vi": "Ama được hạng mấy?",
+      "en": "What place did Ama get?",
+      "es": "¿En qué lugar quedó Ama?",
+      "pt": "Em que lugar Ama ficou?",
+      "fr": "Quelle place Ama a-t-elle obtenue ?",
+      "de": "Welchen Platz hat Ama bekommen?",
+      "id": "Ama dapat juara berapa?",
+      "th": "อามาได้ที่เท่าไร",
+      "ja": "アマは何位になりましたか？",
+      "ko": "아마는 몇 등을 했나요?",
+      "hi": "अमा को कौन-सा स्थान मिला?",
+      "ar": "ما المركز الذي حصلت عليه أما؟",
+      "ru": "Какое место заняла Ама?",
+      "tr": "Ama kaçıncı oldu?"
+     },
+     "options": [
+      "第一名",
+      "第二名",
+      "第三名"
+     ],
+     "answer": 2,
+     "why": "Ama: «我跑完了，还得了第三名！» → 第三名"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "五公里",
+       "m": {
+        "vi": "năm ki-lô-mét",
+        "en": "five kilometers",
+        "es": "cinco kilómetros",
+        "pt": "cinco quilômetros",
+        "fr": "cinq kilomètres",
+        "de": "fünf Kilometer",
+        "id": "lima kilometer",
+        "th": "ห้ากิโลเมตร",
+        "ja": "五キロ",
+        "ko": "5킬로미터",
+        "hi": "पाँच किलोमीटर",
+        "ar": "خمسة كيلومترات",
+        "ru": "пять километров",
+        "tr": "beş kilometre"
+       }
+      },
+      {
+       "zh": "练习跑步",
+       "m": {
+        "vi": "luyện chạy bộ",
+        "en": "practice running",
+        "es": "practicar correr",
+        "pt": "treinar corrida",
+        "fr": "s'entraîner à courir",
+        "de": "das Laufen trainieren",
+        "id": "berlatih lari",
+        "th": "ฝึกวิ่ง",
+        "ja": "ランニングの練習をする",
+        "ko": "달리기 연습을 하다",
+        "hi": "दौड़ने का अभ्यास करना",
+        "ar": "التدرب على الجري",
+        "ru": "тренироваться бегать",
+        "tr": "koşu antrenmanı yapmak"
+       }
+      },
+      {
+       "zh": "有点紧张",
+       "m": {
+        "vi": "hơi hồi hộp",
+        "en": "a bit nervous",
+        "es": "un poco nerviosa",
+        "pt": "um pouco nervosa",
+        "fr": "un peu nerveuse",
+        "de": "ein bisschen nervös",
+        "id": "sedikit gugup",
+        "th": "ตื่นเต้นนิดหน่อย",
+        "ja": "少し緊張している",
+        "ko": "조금 긴장되다",
+        "hi": "थोड़ी घबराई हुई",
+        "ar": "متوترة قليلًا",
+        "ru": "немного нервничаю",
+        "tr": "biraz gergin"
+       }
+      },
+      {
+       "zh": "第三名",
+       "m": {
+        "vi": "hạng ba",
+        "en": "third place",
+        "es": "tercer lugar",
+        "pt": "terceiro lugar",
+        "fr": "troisième place",
+        "de": "dritter Platz",
+        "id": "juara ketiga",
+        "th": "ที่สาม",
+        "ja": "三位",
+        "ko": "3등",
+        "hi": "तीसरा स्थान",
+        "ar": "المركز الثالث",
+        "ru": "третье место",
+        "tr": "üçüncülük"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-shequ-zhiyuanzhe",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "🌳",
+   "title": "社区志愿者",
+   "titleTr": {
+    "vi": "Tình nguyện viên cộng đồng",
+    "en": "Community volunteer",
+    "es": "Voluntaria de la comunidad",
+    "pt": "Voluntária da comunidade",
+    "fr": "Bénévole du quartier",
+    "de": "Freiwillige in der Gemeinde",
+    "id": "Relawan komunitas",
+    "th": "อาสาสมัครชุมชน",
+    "ja": "地域のボランティア",
+    "ko": "지역 자원봉사자",
+    "hi": "सामुदायिक स्वयंसेविका",
+    "ar": "متطوعة في الحي",
+    "ru": "Волонтёр в своём районе",
+    "tr": "Topluluk gönüllüsü"
+   },
+   "lines": [
+    {
+     "who": "ama",
+     "zh": "周六我想去社区做志愿者。",
+     "tr": {
+      "vi": "Thứ Bảy tôi muốn đến cộng đồng làm tình nguyện viên.",
+      "en": "On Saturday I want to volunteer in the community.",
+      "es": "El sábado quiero ser voluntaria en la comunidad.",
+      "pt": "No sábado quero ser voluntária na comunidade.",
+      "fr": "Samedi, je veux faire du bénévolat dans le quartier.",
+      "de": "Am Samstag möchte ich mich in der Gemeinde freiwillig engagieren.",
+      "id": "Sabtu ini saya ingin jadi relawan di komunitas.",
+      "th": "วันเสาร์ฉันอยากไปเป็นอาสาสมัครในชุมชนค่ะ",
+      "ja": "土曜日に地域でボランティアをしたいです。",
+      "ko": "토요일에 지역에서 자원봉사를 하고 싶어요.",
+      "hi": "शनिवार को मैं समुदाय में स्वयंसेवा करना चाहती हूँ।",
+      "ar": "يوم السبت أريد أن أتطوع في الحي.",
+      "ru": "В субботу я хочу стать волонтёром в своём районе.",
+      "tr": "Cumartesi toplulukta gönüllü olmak istiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "你打算做什么工作？",
+     "tr": {
+      "vi": "Bạn định làm công việc gì?",
+      "en": "What work do you plan to do?",
+      "es": "¿Qué trabajo piensas hacer?",
+      "pt": "Que trabalho você pretende fazer?",
+      "fr": "Quel travail comptes-tu faire ?",
+      "de": "Welche Arbeit planst du zu tun?",
+      "id": "Pekerjaan apa yang kamu rencanakan?",
+      "th": "คุณตั้งใจจะทำงานอะไร",
+      "ja": "どんな仕事をするつもりですか？",
+      "ko": "어떤 일을 할 계획이에요?",
+      "hi": "तुम क्या काम करने की योजना बना रही हो?",
+      "ar": "ما العمل الذي تخططين للقيام به؟",
+      "ru": "Какую работу ты планируешь делать?",
+      "tr": "Ne iş yapmayı planlıyorsun?"
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "帮老人学用手机买菜。",
+     "tr": {
+      "vi": "Giúp người già học dùng điện thoại mua rau.",
+      "en": "Help elderly people learn to buy groceries with a phone.",
+      "es": "Ayudar a las personas mayores a aprender a comprar comida con el móvil.",
+      "pt": "Ajudar idosos a aprender a comprar comida pelo celular.",
+      "fr": "Aider les personnes âgées à apprendre à acheter des courses avec un téléphone.",
+      "de": "Älteren Menschen helfen, mit dem Handy Lebensmittel zu kaufen.",
+      "id": "Membantu lansia belajar membeli bahan makanan dengan ponsel.",
+      "th": "ช่วยผู้สูงอายุเรียนรู้การใช้โทรศัพท์ซื้อของกินค่ะ",
+      "ja": "お年寄りが携帯で食料品を買うのを手伝います。",
+      "ko": "노인분들이 휴대전화로 장보는 법을 배우도록 도울 거예요.",
+      "hi": "बुज़ुर्गों को फ़ोन से किराना खरीदना सीखने में मदद करना।",
+      "ar": "مساعدة كبار السن على تعلّم شراء الطعام بالهاتف.",
+      "ru": "Помогать пожилым людям учиться покупать продукты по телефону.",
+      "tr": "Yaşlıların telefonla market alışverişi yapmayı öğrenmesine yardım etmek."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "这个想法很有意义。",
+     "tr": {
+      "vi": "Ý tưởng này rất có ý nghĩa.",
+      "en": "That idea is very meaningful.",
+      "es": "Esa idea tiene mucho sentido.",
+      "pt": "Essa ideia é muito significativa.",
+      "fr": "Cette idée a beaucoup de sens.",
+      "de": "Diese Idee ist sehr sinnvoll.",
+      "id": "Ide itu sangat bermakna.",
+      "th": "ความคิดนี้มีความหมายมาก",
+      "ja": "その考えはとても意義があります。",
+      "ko": "그 생각은 아주 의미가 있어요.",
+      "hi": "यह विचार बहुत सार्थक है।",
+      "ar": "هذه الفكرة ذات معنى كبير.",
+      "ru": "Эта идея очень значимая.",
+      "tr": "Bu fikir çok anlamlı."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "可是我怕自己教不好。",
+     "tr": {
+      "vi": "Nhưng tôi sợ mình dạy không tốt.",
+      "en": "But I'm afraid I won't teach well.",
+      "es": "Pero temo no enseñar bien.",
+      "pt": "Mas tenho medo de não ensinar bem.",
+      "fr": "Mais j'ai peur de mal enseigner.",
+      "de": "Aber ich habe Angst, nicht gut zu unterrichten.",
+      "id": "Tapi saya takut tidak bisa mengajar dengan baik.",
+      "th": "แต่ฉันกลัวว่าตัวเองจะสอนได้ไม่ดีค่ะ",
+      "ja": "でも、うまく教えられないのではないかと心配です。",
+      "ko": "하지만 잘 가르치지 못할까 봐 걱정돼요.",
+      "hi": "लेकिन मुझे डर है कि मैं अच्छी तरह नहीं सिखा पाऊँगी।",
+      "ar": "لكنني أخشى ألا أعلّم جيدًا.",
+      "ru": "Но я боюсь, что буду плохо учить.",
+      "tr": "Ama iyi öğretememekten korkuyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "慢慢讲，他们会懂的。",
+     "tr": {
+      "vi": "Cứ giảng chậm rãi, họ sẽ hiểu thôi.",
+      "en": "Explain slowly and they will understand.",
+      "es": "Explica despacio y lo entenderán.",
+      "pt": "Explique devagar e eles vão entender.",
+      "fr": "Explique lentement et ils comprendront.",
+      "de": "Erklär es langsam, dann werden sie es verstehen.",
+      "id": "Jelaskan pelan-pelan, mereka akan paham.",
+      "th": "ค่อย ๆ อธิบาย พวกเขาจะเข้าใจเอง",
+      "ja": "ゆっくり説明すれば、皆さん分かりますよ。",
+      "ko": "천천히 설명하면 이해하실 거예요.",
+      "hi": "धीरे-धीरे समझाओ, वे समझ जाएँगे।",
+      "ar": "اشرحي ببطء وسيفهمون.",
+      "ru": "Объясняй медленно, и они поймут.",
+      "tr": "Yavaşça anlat, anlayacaklar."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我还准备了大字说明。",
+     "tr": {
+      "vi": "Tôi còn chuẩn bị bản hướng dẫn chữ to nữa.",
+      "en": "I've also prepared instructions in large print.",
+      "es": "También preparé instrucciones con letra grande.",
+      "pt": "Também preparei instruções com letras grandes.",
+      "fr": "J'ai aussi préparé des instructions en gros caractères.",
+      "de": "Ich habe auch Anleitungen in großer Schrift vorbereitet.",
+      "id": "Saya juga menyiapkan petunjuk dengan huruf besar.",
+      "th": "ฉันเตรียมคำอธิบายตัวอักษรใหญ่ไว้ด้วยค่ะ",
+      "ja": "大きな文字の説明も用意しました。",
+      "ko": "큰 글자 설명서도 준비했어요.",
+      "hi": "मैंने बड़े अक्षरों में निर्देश भी तैयार किए हैं।",
+      "ar": "لقد أعددت أيضًا تعليمات بحروف كبيرة.",
+      "ru": "Я ещё подготовила инструкции крупным шрифтом.",
+      "tr": "Büyük harfli talimatlar da hazırladım."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "老人们一定会喜欢。",
+     "tr": {
+      "vi": "Các cụ nhất định sẽ thích.",
+      "en": "The elderly people will surely like it.",
+      "es": "A las personas mayores seguro les gustará.",
+      "pt": "Os idosos certamente vão gostar.",
+      "fr": "Les personnes âgées vont sûrement aimer.",
+      "de": "Die älteren Menschen werden es bestimmt mögen.",
+      "id": "Para lansia pasti akan menyukainya.",
+      "th": "ผู้สูงอายุจะต้องชอบแน่นอน",
+      "ja": "お年寄りの皆さんはきっと気に入ります。",
+      "ko": "노인분들이 분명 좋아하실 거예요.",
+      "hi": "बुज़ुर्गों को यह ज़रूर पसंद आएगा।",
+      "ar": "سيعجب كبار السن بالتأكيد.",
+      "ru": "Пожилым людям это обязательно понравится.",
+      "tr": "Yaşlılar kesinlikle beğenecek."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "活动后还有免费午餐。",
+     "tr": {
+      "vi": "Sau hoạt động còn có bữa trưa miễn phí nữa.",
+      "en": "After the activity there's also a free lunch.",
+      "es": "Después de la actividad también hay almuerzo gratis.",
+      "pt": "Depois da atividade também há almoço gratuito.",
+      "fr": "Après l'activité, il y a aussi un déjeuner gratuit.",
+      "de": "Nach der Aktivität gibt es auch ein kostenloses Mittagessen.",
+      "id": "Setelah kegiatan juga ada makan siang gratis.",
+      "th": "หลังกิจกรรมยังมีอาหารกลางวันฟรีด้วยค่ะ",
+      "ja": "活動の後には無料の昼食もあります。",
+      "ko": "활동 후에는 무료 점심도 있어요.",
+      "hi": "गतिविधि के बाद मुफ़्त दोपहर का खाना भी है।",
+      "ar": "بعد النشاط يوجد أيضًا غداء مجاني.",
+      "ru": "После мероприятия ещё будет бесплатный обед.",
+      "tr": "Etkinlikten sonra ücretsiz öğle yemeği de var."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "那我也报名参加吧。",
+     "tr": {
+      "vi": "Vậy tôi cũng đăng ký tham gia nhé.",
+      "en": "Then I'll sign up to join too.",
+      "es": "Entonces yo también me apunto a participar.",
+      "pt": "Então eu também vou me inscrever para participar.",
+      "fr": "Alors je m'inscris aussi pour participer.",
+      "de": "Dann melde ich mich auch zur Teilnahme an.",
+      "id": "Kalau begitu saya juga daftar ikut.",
+      "th": "ถ้าอย่างนั้นผมก็สมัครเข้าร่วมด้วยนะ",
+      "ja": "では、私も参加を申し込みます。",
+      "ko": "그럼 저도 참가 신청할게요.",
+      "hi": "तो मैं भी भाग लेने के लिए नाम लिखवाता हूँ।",
+      "ar": "إذن سأسجّل للمشاركة أنا أيضًا.",
+      "ru": "Тогда я тоже запишусь участвовать.",
+      "tr": "O hâlde ben de katılmak için kaydolayım."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 3,
+     "type": "tap",
+     "line": 3,
+     "extra": [
+      "无聊",
+      "危险"
+     ]
+    },
+    {
+     "at": 3,
+     "type": "q",
+     "q": "阿玛打算帮老人做什么？",
+     "qTr": {
+      "vi": "Ama định giúp người già làm gì?",
+      "en": "What does Ama plan to help elderly people do?",
+      "es": "¿Qué planea Ama ayudar a hacer a las personas mayores?",
+      "pt": "O que Ama pretende ajudar os idosos a fazer?",
+      "fr": "Qu'est-ce qu'Ama compte aider les personnes âgées à faire ?",
+      "de": "Wobei plant Ama, älteren Menschen zu helfen?",
+      "id": "Ama berencana membantu lansia melakukan apa?",
+      "th": "อามาตั้งใจจะช่วยผู้สูงอายุทำอะไร",
+      "ja": "アマはお年寄りの何を手伝うつもりですか？",
+      "ko": "아마는 노인분들의 무엇을 도울 계획인가요?",
+      "hi": "अमा बुज़ुर्गों की किस काम में मदद करने की योजना बना रही है?",
+      "ar": "ما الذي تخطط أما لمساعدة كبار السن على فعله؟",
+      "ru": "Что Ама планирует помогать делать пожилым людям?",
+      "tr": "Ama yaşlılara ne yapmaları için yardım etmeyi planlıyor?"
+     },
+     "options": [
+      "学用手机买菜",
+      "学开车",
+      "学唱歌"
+     ],
+     "answer": 0,
+     "why": "Ama: «帮老人学用手机买菜。» → 学用手机买菜"
+    },
+    {
+     "at": 8,
+     "type": "q",
+     "q": "阿玛准备了什么？",
+     "qTr": {
+      "vi": "Ama đã chuẩn bị gì?",
+      "en": "What has Ama prepared?",
+      "es": "¿Qué ha preparado Ama?",
+      "pt": "O que Ama preparou?",
+      "fr": "Qu'est-ce qu'Ama a préparé ?",
+      "de": "Was hat Ama vorbereitet?",
+      "id": "Apa yang sudah disiapkan Ama?",
+      "th": "อามาเตรียมอะไรไว้",
+      "ja": "アマは何を用意しましたか？",
+      "ko": "아마는 무엇을 준비했나요?",
+      "hi": "अमा ने क्या तैयार किया है?",
+      "ar": "ماذا أعدّت أما؟",
+      "ru": "Что подготовила Ама?",
+      "tr": "Ama ne hazırladı?"
+     },
+     "options": [
+      "小字说明",
+      "大字说明",
+      "一首歌"
+     ],
+     "answer": 1,
+     "why": "Ama: «我还准备了大字说明。» → 大字说明"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "做志愿者",
+       "m": {
+        "vi": "làm tình nguyện viên",
+        "en": "volunteer",
+        "es": "ser voluntaria",
+        "pt": "ser voluntária",
+        "fr": "faire du bénévolat",
+        "de": "sich freiwillig engagieren",
+        "id": "jadi relawan",
+        "th": "เป็นอาสาสมัคร",
+        "ja": "ボランティアをする",
+        "ko": "자원봉사를 하다",
+        "hi": "स्वयंसेवा करना",
+        "ar": "التطوع",
+        "ru": "быть волонтёром",
+        "tr": "gönüllü olmak"
+       }
+      },
+      {
+       "zh": "学用手机",
+       "m": {
+        "vi": "học dùng điện thoại",
+        "en": "learn to use a phone",
+        "es": "aprender a usar el móvil",
+        "pt": "aprender a usar o celular",
+        "fr": "apprendre à utiliser un téléphone",
+        "de": "lernen, ein Handy zu benutzen",
+        "id": "belajar menggunakan ponsel",
+        "th": "เรียนรู้การใช้โทรศัพท์",
+        "ja": "携帯の使い方を学ぶ",
+        "ko": "휴대전화 사용법을 배우다",
+        "hi": "फ़ोन इस्तेमाल करना सीखना",
+        "ar": "تعلّم استخدام الهاتف",
+        "ru": "учиться пользоваться телефоном",
+        "tr": "telefon kullanmayı öğrenmek"
+       }
+      },
+      {
+       "zh": "大字说明",
+       "m": {
+        "vi": "bản hướng dẫn chữ to",
+        "en": "instructions in large print",
+        "es": "instrucciones con letra grande",
+        "pt": "instruções com letras grandes",
+        "fr": "instructions en gros caractères",
+        "de": "Anleitungen in großer Schrift",
+        "id": "petunjuk dengan huruf besar",
+        "th": "คำอธิบายตัวอักษรใหญ่",
+        "ja": "大きな文字の説明",
+        "ko": "큰 글자 설명서",
+        "hi": "बड़े अक्षरों में निर्देश",
+        "ar": "تعليمات بحروف كبيرة",
+        "ru": "инструкции крупным шрифтом",
+        "tr": "büyük harfli talimatlar"
+       }
+      },
+      {
+       "zh": "免费午餐",
+       "m": {
+        "vi": "bữa trưa miễn phí",
+        "en": "free lunch",
+        "es": "almuerzo gratis",
+        "pt": "almoço gratuito",
+        "fr": "déjeuner gratuit",
+        "de": "kostenloses Mittagessen",
+        "id": "makan siang gratis",
+        "th": "อาหารกลางวันฟรี",
+        "ja": "無料の昼食",
+        "ko": "무료 점심",
+        "hi": "मुफ़्त दोपहर का खाना",
+        "ar": "غداء مجاني",
+        "ru": "бесплатный обед",
+        "tr": "ücretsiz öğle yemeği"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-tushuguan-jieshu",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "📚",
+   "title": "借不到的那本书",
+   "titleTr": {
+    "vi": "Cuốn sách không mượn được",
+    "en": "The book that couldn't be borrowed",
+    "es": "El libro que no se pudo pedir",
+    "pt": "O livro que não deu para pegar emprestado",
+    "fr": "Le livre impossible à emprunter",
+    "de": "Das Buch, das nicht auszuleihen war",
+    "id": "Buku yang tidak bisa dipinjam",
+    "th": "หนังสือที่ยืมไม่ได้",
+    "ja": "借りられなかった本",
+    "ko": "빌릴 수 없었던 책",
+    "hi": "वह किताब जो उधार नहीं मिली",
+    "ar": "الكتاب الذي تعذّرت استعارته",
+    "ru": "Книга, которую не удалось взять",
+    "tr": "Ödünç alınamayan kitap"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "zh": "你找这本书找了很久吗？",
+     "tr": {
+      "vi": "Bạn tìm cuốn sách này lâu chưa?",
+      "en": "Have you been looking for this book for long?",
+      "es": "¿Llevas mucho tiempo buscando este libro?",
+      "pt": "Você está procurando este livro há muito tempo?",
+      "fr": "Tu cherches ce livre depuis longtemps ?",
+      "de": "Suchst du dieses Buch schon lange?",
+      "id": "Sudah lama kamu mencari buku ini?",
+      "th": "คุณหาหนังสือเล่มนี้มานานแล้วหรือ",
+      "ja": "この本をずっと探しているのですか？",
+      "ko": "이 책을 오래 찾고 있었어요?",
+      "hi": "क्या तुम इस किताब को बहुत देर से ढूँढ रही हो?",
+      "ar": "هل تبحثين عن هذا الكتاب منذ وقت طويل؟",
+      "ru": "Ты уже давно ищешь эту книгу?",
+      "tr": "Bu kitabı uzun zamandır mı arıyorsun?"
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "是的，我想写一篇报告。",
+     "tr": {
+      "vi": "Đúng vậy, tôi muốn viết một bài báo cáo.",
+      "en": "Yes, I want to write a report.",
+      "es": "Sí, quiero escribir un informe.",
+      "pt": "Sim, quero escrever um relatório.",
+      "fr": "Oui, je veux écrire un rapport.",
+      "de": "Ja, ich möchte einen Bericht schreiben.",
+      "id": "Ya, saya ingin menulis sebuah laporan.",
+      "th": "ใช่ค่ะ ฉันอยากเขียนรายงานสักฉบับ",
+      "ja": "はい、レポートを書きたいのです。",
+      "ko": "네, 보고서를 쓰고 싶어요.",
+      "hi": "हाँ, मैं एक रिपोर्ट लिखना चाहती हूँ।",
+      "ar": "نعم، أريد أن أكتب تقريرًا.",
+      "ru": "Да, я хочу написать доклад.",
+      "tr": "Evet, bir rapor yazmak istiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "电脑显示它昨天被借走了。",
+     "tr": {
+      "vi": "Máy tính cho thấy hôm qua nó đã được mượn rồi.",
+      "en": "The computer shows it was borrowed yesterday.",
+      "es": "El ordenador muestra que lo pidieron ayer.",
+      "pt": "O computador mostra que ele foi emprestado ontem.",
+      "fr": "L'ordinateur indique qu'il a été emprunté hier.",
+      "de": "Der Computer zeigt, dass es gestern ausgeliehen wurde.",
+      "id": "Komputer menunjukkan buku itu dipinjam kemarin.",
+      "th": "คอมพิวเตอร์แสดงว่ามันถูกยืมไปเมื่อวาน",
+      "ja": "パソコンでは、昨日貸し出されたと表示されています。",
+      "ko": "컴퓨터에는 어제 대출된 것으로 나와요.",
+      "hi": "कंप्यूटर दिखा रहा है कि यह कल उधार लिया गया था।",
+      "ar": "يُظهر الحاسوب أنه استُعير أمس.",
+      "ru": "Компьютер показывает, что её взяли вчера.",
+      "tr": "Bilgisayar, dün ödünç alındığını gösteriyor."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "真不巧，明天就要交报告。",
+     "tr": {
+      "vi": "Thật không may, ngày mai phải nộp báo cáo rồi.",
+      "en": "What bad luck, the report is due tomorrow.",
+      "es": "Qué mala suerte, mañana hay que entregar el informe.",
+      "pt": "Que azar, o relatório tem de ser entregue amanhã.",
+      "fr": "Pas de chance, le rapport est à rendre demain.",
+      "de": "Wie schade, der Bericht muss morgen abgegeben werden.",
+      "id": "Sayang sekali, laporan harus diserahkan besok.",
+      "th": "แย่จัง พรุ่งนี้ต้องส่งรายงานแล้ว",
+      "ja": "残念です。明日レポートを提出しなければなりません。",
+      "ko": "아쉽네요. 내일 보고서를 제출해야 해요.",
+      "hi": "कितनी बुरी बात है, रिपोर्ट कल जमा करनी है।",
+      "ar": "يا لسوء الحظ، يجب تسليم التقرير غدًا.",
+      "ru": "Какая досада, доклад нужно сдать завтра.",
+      "tr": "Ne yazık, rapor yarın teslim edilmeli."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "楼上还有一本旧版本。",
+     "tr": {
+      "vi": "Trên tầng còn một bản cũ nữa.",
+      "en": "There's an old edition upstairs.",
+      "es": "Arriba hay una edición antigua.",
+      "pt": "Lá em cima há uma edição antiga.",
+      "fr": "Il y a une ancienne édition à l'étage.",
+      "de": "Oben gibt es noch eine alte Ausgabe.",
+      "id": "Di lantai atas masih ada edisi lama.",
+      "th": "ชั้นบนยังมีฉบับเก่าอีกเล่มหนึ่ง",
+      "ja": "上の階に古い版がもう一冊あります。",
+      "ko": "위층에 구판이 한 권 더 있어요.",
+      "hi": "ऊपर एक पुराना संस्करण और है।",
+      "ar": "توجد نسخة قديمة في الطابق العلوي.",
+      "ru": "Наверху есть ещё старое издание.",
+      "tr": "Yukarıda eski bir baskı daha var."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "内容和新版本一样吗？",
+     "tr": {
+      "vi": "Nội dung có giống bản mới không?",
+      "en": "Is the content the same as the new edition?",
+      "es": "¿El contenido es igual que el de la edición nueva?",
+      "pt": "O conteúdo é igual ao da edição nova?",
+      "fr": "Le contenu est-il le même que dans la nouvelle édition ?",
+      "de": "Ist der Inhalt derselbe wie in der neuen Ausgabe?",
+      "id": "Isinya sama dengan edisi baru?",
+      "th": "เนื้อหาเหมือนฉบับใหม่ไหม",
+      "ja": "内容は新しい版と同じですか？",
+      "ko": "내용이 새 판과 같아요?",
+      "hi": "क्या सामग्री नए संस्करण जैसी ही है?",
+      "ar": "هل المحتوى مثل النسخة الجديدة؟",
+      "ru": "Содержание такое же, как в новом издании?",
+      "tr": "İçeriği yeni baskıyla aynı mı?"
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "大部分一样，图片少一些。",
+     "tr": {
+      "vi": "Phần lớn giống nhau, hình ảnh ít hơn một chút.",
+      "en": "Mostly the same, with fewer pictures.",
+      "es": "La mayor parte es igual, con menos imágenes.",
+      "pt": "A maior parte é igual, com menos imagens.",
+      "fr": "L'essentiel est pareil, avec moins d'images.",
+      "de": "Das meiste ist gleich, mit weniger Bildern.",
+      "id": "Sebagian besar sama, gambarnya lebih sedikit.",
+      "th": "ส่วนใหญ่เหมือนกัน แต่รูปภาพน้อยกว่า",
+      "ja": "ほとんど同じで、写真が少し少ないです。",
+      "ko": "대부분 같고 그림이 조금 적어요.",
+      "hi": "ज़्यादातर वैसा ही है, तस्वीरें कुछ कम हैं।",
+      "ar": "معظمه متشابه، والصور أقل.",
+      "ru": "В основном то же, только картинок меньше.",
+      "tr": "Çoğu aynı, resimler biraz daha az."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "那我先借旧版本吧。",
+     "tr": {
+      "vi": "Vậy tôi mượn bản cũ trước nhé.",
+      "en": "Then I'll borrow the old edition for now.",
+      "es": "Entonces pediré la edición antigua por ahora.",
+      "pt": "Então vou pegar a edição antiga por enquanto.",
+      "fr": "Alors j'emprunte d'abord l'ancienne édition.",
+      "de": "Dann leihe ich erst einmal die alte Ausgabe.",
+      "id": "Kalau begitu saya pinjam edisi lama dulu.",
+      "th": "ถ้าอย่างนั้นฉันยืมฉบับเก่าไปก่อนนะคะ",
+      "ja": "では、まず古い版を借ります。",
+      "ko": "그럼 먼저 구판을 빌릴게요.",
+      "hi": "तो मैं अभी पुराना संस्करण उधार लेती हूँ।",
+      "ar": "إذن سأستعير النسخة القديمة أولًا.",
+      "ru": "Тогда я пока возьму старое издание.",
+      "tr": "O hâlde şimdilik eski baskıyı ödünç alayım."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "记得两周内还回来。",
+     "tr": {
+      "vi": "Nhớ trả lại trong vòng hai tuần nhé.",
+      "en": "Remember to return it within two weeks.",
+      "es": "Recuerda devolverlo en dos semanas.",
+      "pt": "Lembre-se de devolvê-lo em duas semanas.",
+      "fr": "N'oublie pas de le rendre sous deux semaines.",
+      "de": "Denk daran, es innerhalb von zwei Wochen zurückzugeben.",
+      "id": "Ingat, kembalikan dalam dua minggu.",
+      "th": "อย่าลืมคืนภายในสองสัปดาห์นะ",
+      "ja": "二週間以内に返すのを忘れないでください。",
+      "ko": "2주 안에 반납하는 것을 잊지 마세요.",
+      "hi": "याद रखना, दो हफ़्तों के अंदर लौटा देना।",
+      "ar": "تذكّري أن تعيديه خلال أسبوعين.",
+      "ru": "Не забудь вернуть её в течение двух недель.",
+      "tr": "İki hafta içinde geri getirmeyi unutma."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "好的，我还会写读书笔记。",
+     "tr": {
+      "vi": "Được ạ, tôi còn sẽ viết ghi chép đọc sách nữa.",
+      "en": "Okay, I'll also write reading notes.",
+      "es": "De acuerdo, también escribiré notas de lectura.",
+      "pt": "Está bem, também vou fazer anotações de leitura.",
+      "fr": "D'accord, je prendrai aussi des notes de lecture.",
+      "de": "Gut, ich werde auch Lesenotizen schreiben.",
+      "id": "Baik, saya juga akan menulis catatan membaca.",
+      "th": "ได้ค่ะ ฉันจะจดบันทึกการอ่านด้วย",
+      "ja": "分かりました。読書ノートも書きます。",
+      "ko": "좋아요. 독서 노트도 쓸게요.",
+      "hi": "ठीक है, मैं पढ़ने के नोट्स भी लिखूँगी।",
+      "ar": "حسنًا، سأكتب أيضًا ملاحظات عن القراءة.",
+      "ru": "Хорошо, я ещё напишу читательские заметки.",
+      "tr": "Tamam, okuma notları da yazacağım."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 3,
+     "type": "q",
+     "q": "阿玛为什么要找这本书？",
+     "qTr": {
+      "vi": "Vì sao Ama tìm cuốn sách này?",
+      "en": "Why is Ama looking for this book?",
+      "es": "¿Por qué busca Ama este libro?",
+      "pt": "Por que Ama está procurando este livro?",
+      "fr": "Pourquoi Ama cherche-t-elle ce livre ?",
+      "de": "Warum sucht Ama dieses Buch?",
+      "id": "Mengapa Ama mencari buku ini?",
+      "th": "ทำไมอามาถึงหาหนังสือเล่มนี้",
+      "ja": "アマはなぜこの本を探しているのですか？",
+      "ko": "아마는 왜 이 책을 찾고 있나요?",
+      "hi": "अमा इस किताब को क्यों ढूँढ रही है?",
+      "ar": "لماذا تبحث أما عن هذا الكتاب؟",
+      "ru": "Почему Ама ищет эту книгу?",
+      "tr": "Ama bu kitabı neden arıyor?"
+     },
+     "options": [
+      "她想写一篇报告。",
+      "她想送给朋友。",
+      "她想学做菜。"
+     ],
+     "answer": 0,
+     "why": "Ama: «是的，我想写一篇报告。» → 她想写一篇报告。"
+    },
+    {
+     "at": 7,
+     "type": "tap",
+     "line": 7,
+     "extra": [
+      "新版本",
+      "杂志"
+     ]
+    },
+    {
+     "at": 9,
+     "type": "q",
+     "q": "阿玛要在什么时候还书？",
+     "qTr": {
+      "vi": "Ama phải trả sách khi nào?",
+      "en": "When must Ama return the book?",
+      "es": "¿Cuándo debe devolver Ama el libro?",
+      "pt": "Quando Ama deve devolver o livro?",
+      "fr": "Quand Ama doit-elle rendre le livre ?",
+      "de": "Wann muss Ama das Buch zurückgeben?",
+      "id": "Kapan Ama harus mengembalikan buku itu?",
+      "th": "อามาต้องคืนหนังสือเมื่อไร",
+      "ja": "アマはいつ本を返さなければなりませんか？",
+      "ko": "아마는 언제 책을 반납해야 하나요?",
+      "hi": "अमा को किताब कब लौटानी है?",
+      "ar": "متى يجب أن تعيد أما الكتاب؟",
+      "ru": "Когда Ама должна вернуть книгу?",
+      "tr": "Ama kitabı ne zaman geri getirmeli?"
+     },
+     "options": [
+      "明天",
+      "两周内",
+      "一个月后"
+     ],
+     "answer": 1,
+     "why": "Carlos: «记得两周内还回来。» → 两周内"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "找了很久",
+       "m": {
+        "vi": "tìm đã lâu",
+        "en": "have been looking for long",
+        "es": "buscar desde hace mucho",
+        "pt": "procurar há muito tempo",
+        "fr": "chercher depuis longtemps",
+        "de": "schon lange suchen",
+        "id": "mencari sejak lama",
+        "th": "หามานาน",
+        "ja": "ずっと探している",
+        "ko": "오래 찾고 있다",
+        "hi": "बहुत देर से ढूँढना",
+        "ar": "البحث منذ وقت طويل",
+        "ru": "давно искать",
+        "tr": "uzun zamandır aramak"
+       }
+      },
+      {
+       "zh": "一篇报告",
+       "m": {
+        "vi": "một bài báo cáo",
+        "en": "a report",
+        "es": "un informe",
+        "pt": "um relatório",
+        "fr": "un rapport",
+        "de": "ein Bericht",
+        "id": "sebuah laporan",
+        "th": "รายงานหนึ่งฉบับ",
+        "ja": "一つのレポート",
+        "ko": "보고서 한 편",
+        "hi": "एक रिपोर्ट",
+        "ar": "تقرير واحد",
+        "ru": "один доклад",
+        "tr": "bir rapor"
+       }
+      },
+      {
+       "zh": "旧版本",
+       "m": {
+        "vi": "bản cũ",
+        "en": "old edition",
+        "es": "edición antigua",
+        "pt": "edição antiga",
+        "fr": "ancienne édition",
+        "de": "alte Ausgabe",
+        "id": "edisi lama",
+        "th": "ฉบับเก่า",
+        "ja": "古い版",
+        "ko": "구판",
+        "hi": "पुराना संस्करण",
+        "ar": "نسخة قديمة",
+        "ru": "старое издание",
+        "tr": "eski baskı"
+       }
+      },
+      {
+       "zh": "读书笔记",
+       "m": {
+        "vi": "ghi chép đọc sách",
+        "en": "reading notes",
+        "es": "notas de lectura",
+        "pt": "anotações de leitura",
+        "fr": "notes de lecture",
+        "de": "Lesenotizen",
+        "id": "catatan membaca",
+        "th": "บันทึกการอ่าน",
+        "ja": "読書ノート",
+        "ko": "독서 노트",
+        "hi": "पढ़ने के नोट्स",
+        "ar": "ملاحظات عن القراءة",
+        "ru": "читательские заметки",
+        "tr": "okuma notları"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-xiu-zixingche",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "🚲",
+   "title": "修自行车",
+   "titleTr": {
+    "vi": "Sửa xe đạp",
+    "en": "Repairing the bicycle",
+    "es": "Reparar la bicicleta",
+    "pt": "Consertar a bicicleta",
+    "fr": "Réparer le vélo",
+    "de": "Das Fahrrad reparieren",
+    "id": "Memperbaiki sepeda",
+    "th": "ซ่อมจักรยาน",
+    "ja": "自転車を直す",
+    "ko": "자전거 고치기",
+    "hi": "साइकिल की मरम्मत",
+    "ar": "إصلاح الدراجة",
+    "ru": "Ремонт велосипеда",
+    "tr": "Bisikleti tamir etmek"
+   },
+   "lines": [
+    {
+     "who": "ama",
+     "zh": "我的自行车轮胎没气了。",
+     "tr": {
+      "vi": "Lốp xe đạp của tôi hết hơi rồi.",
+      "en": "My bicycle tire has gone flat.",
+      "es": "La rueda de mi bicicleta se ha desinflado.",
+      "pt": "O pneu da minha bicicleta murchou.",
+      "fr": "Le pneu de mon vélo est dégonflé.",
+      "de": "Mein Fahrradreifen hat keine Luft mehr.",
+      "id": "Ban sepeda saya kempes.",
+      "th": "ยางจักรยานของฉันแบนแล้วค่ะ",
+      "ja": "私の自転車のタイヤの空気がなくなりました。",
+      "ko": "제 자전거 타이어에 바람이 빠졌어요.",
+      "hi": "मेरी साइकिल के टायर की हवा निकल गई है।",
+      "ar": "فرغ هواء إطار دراجتي.",
+      "ru": "У моего велосипеда спустила шина.",
+      "tr": "Bisikletimin lastiğinin havası indi."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "可能是扎了一个小钉子。",
+     "tr": {
+      "vi": "Có thể là bị đâm một cái đinh nhỏ.",
+      "en": "Maybe it ran over a small nail.",
+      "es": "Quizá se clavó un clavo pequeño.",
+      "pt": "Talvez tenha furado com um preguinho.",
+      "fr": "Peut-être qu'un petit clou l'a percé.",
+      "de": "Vielleicht ist ein kleiner Nagel hineingefahren.",
+      "id": "Mungkin tertusuk paku kecil.",
+      "th": "อาจจะโดนตะปูเล็ก ๆ ทิ่ม",
+      "ja": "小さい釘が刺さったのかもしれません。",
+      "ko": "작은 못이 박혔을지도 몰라요.",
+      "hi": "शायद इसमें एक छोटी कील चुभ गई है।",
+      "ar": "ربما ثقبه مسمار صغير.",
+      "ru": "Возможно, в неё впился маленький гвоздь.",
+      "tr": "Belki küçük bir çivi batmıştır."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "修车店离这里远吗？",
+     "tr": {
+      "vi": "Tiệm sửa xe cách đây xa không?",
+      "en": "Is the repair shop far from here?",
+      "es": "¿Está lejos de aquí el taller de reparación?",
+      "pt": "A oficina de reparos fica longe daqui?",
+      "fr": "L'atelier de réparation est-il loin d'ici ?",
+      "de": "Ist die Reparaturwerkstatt weit von hier?",
+      "id": "Apakah bengkelnya jauh dari sini?",
+      "th": "ร้านซ่อมอยู่ไกลจากที่นี่ไหมคะ",
+      "ja": "修理店はここから遠いですか？",
+      "ko": "수리점은 여기서 멀어요?",
+      "hi": "क्या मरम्मत की दुकान यहाँ से दूर है?",
+      "ar": "هل محل التصليح بعيد عن هنا؟",
+      "ru": "Мастерская далеко отсюда?",
+      "tr": "Tamirci buradan uzak mı?"
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "不远，就在桥的旁边。",
+     "tr": {
+      "vi": "Không xa, ngay cạnh cây cầu thôi.",
+      "en": "Not far, it's right beside the bridge.",
+      "es": "No está lejos, está justo al lado del puente.",
+      "pt": "Não é longe, fica bem ao lado da ponte.",
+      "fr": "Pas loin, c'est juste à côté du pont.",
+      "de": "Nicht weit, sie ist gleich neben der Brücke.",
+      "id": "Tidak jauh, tepat di samping jembatan.",
+      "th": "ไม่ไกล อยู่ข้างสะพานเลย",
+      "ja": "遠くありません。橋のすぐそばです。",
+      "ko": "멀지 않아요. 다리 바로 옆이에요.",
+      "hi": "दूर नहीं है, पुल के ठीक बगल में है।",
+      "ar": "ليس بعيدًا، إنه بجانب الجسر تمامًا.",
+      "ru": "Недалеко, прямо рядом с мостом.",
+      "tr": "Uzak değil, köprünün hemen yanında."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "修好大概要多少钱？",
+     "tr": {
+      "vi": "Sửa xong khoảng bao nhiêu tiền?",
+      "en": "About how much will the repair cost?",
+      "es": "¿Cuánto costará más o menos la reparación?",
+      "pt": "Quanto custará mais ou menos o conserto?",
+      "fr": "Combien coûtera environ la réparation ?",
+      "de": "Wie viel wird die Reparatur ungefähr kosten?",
+      "id": "Kira-kira berapa biaya perbaikannya?",
+      "th": "ค่าซ่อมประมาณเท่าไรคะ",
+      "ja": "修理はだいたいいくらかかりますか？",
+      "ko": "수리비는 대략 얼마예요?",
+      "hi": "मरम्मत में लगभग कितने पैसे लगेंगे?",
+      "ar": "كم ستكلف عملية التصليح تقريبًا؟",
+      "ru": "Сколько примерно будет стоить ремонт?",
+      "tr": "Tamir yaklaşık ne kadar tutar?"
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "换轮胎只要三十块。",
+     "tr": {
+      "vi": "Thay lốp chỉ tốn ba mươi tệ thôi.",
+      "en": "Changing the tire costs only thirty yuan.",
+      "es": "Cambiar la rueda cuesta solo treinta yuanes.",
+      "pt": "Trocar o pneu custa só trinta yuans.",
+      "fr": "Changer le pneu ne coûte que trente yuans.",
+      "de": "Der Reifenwechsel kostet nur dreißig Yuan.",
+      "id": "Mengganti ban hanya tiga puluh yuan.",
+      "th": "เปลี่ยนยางแค่สามสิบหยวนเท่านั้น",
+      "ja": "タイヤ交換は三十元だけです。",
+      "ko": "타이어 교체는 30위안밖에 안 해요.",
+      "hi": "टायर बदलने में सिर्फ़ तीस युआन लगेंगे।",
+      "ar": "تغيير الإطار يكلف ثلاثين يوانًا فقط.",
+      "ru": "Замена шины стоит всего тридцать юаней.",
+      "tr": "Lastiği değiştirmek sadece otuz yuan."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "那我推着车过去吧。",
+     "tr": {
+      "vi": "Vậy tôi dắt xe qua đó nhé.",
+      "en": "Then I'll push the bike over there.",
+      "es": "Entonces llevaré la bicicleta empujándola.",
+      "pt": "Então vou empurrar a bicicleta até lá.",
+      "fr": "Alors je vais pousser le vélo jusque là-bas.",
+      "de": "Dann schiebe ich das Fahrrad dorthin.",
+      "id": "Kalau begitu saya dorong sepedanya ke sana.",
+      "th": "ถ้าอย่างนั้นฉันเข็นรถไปที่นั่นนะคะ",
+      "ja": "では、自転車を押して行きます。",
+      "ko": "그럼 자전거를 밀고 갈게요.",
+      "hi": "तो मैं साइकिल को धकेलकर वहाँ ले जाती हूँ।",
+      "ar": "إذن سأدفع الدراجة إلى هناك.",
+      "ru": "Тогда я поведу велосипед туда пешком.",
+      "tr": "O hâlde bisikleti iterek oraya götüreyim."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "我陪你，顺便买车锁。",
+     "tr": {
+      "vi": "Tôi đi cùng bạn, tiện thể mua khóa xe luôn.",
+      "en": "I'll go with you and buy a bike lock on the way.",
+      "es": "Te acompaño y de paso compro un candado para la bici.",
+      "pt": "Vou com você e aproveito para comprar um cadeado de bicicleta.",
+      "fr": "Je t'accompagne et j'en profite pour acheter un antivol.",
+      "de": "Ich begleite dich und kaufe gleich ein Fahrradschloss.",
+      "id": "Saya temani kamu sekalian membeli kunci sepeda.",
+      "th": "ผมไปด้วย และแวะซื้อที่ล็อกจักรยานด้วย",
+      "ja": "一緒に行って、ついでに自転車の鍵を買います。",
+      "ko": "같이 가면서 자전거 자물쇠도 살게요.",
+      "hi": "मैं तुम्हारे साथ चलता हूँ और साथ में साइकिल का ताला भी खरीद लूँगा।",
+      "ar": "سأرافقك وأشتري قفلًا للدراجة في الطريق.",
+      "ru": "Я пойду с тобой и заодно куплю замок для велосипеда.",
+      "tr": "Seninle geleyim, bu arada bisiklet kilidi de alayım."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "师傅说半小时就能修好。",
+     "tr": {
+      "vi": "Thợ nói nửa tiếng là sửa xong.",
+      "en": "The repairman says it can be fixed in half an hour.",
+      "es": "El técnico dice que puede repararla en media hora.",
+      "pt": "O técnico diz que consegue consertar em meia hora.",
+      "fr": "Le réparateur dit qu'il peut la réparer en une demi-heure.",
+      "de": "Der Handwerker sagt, in einer halben Stunde ist es repariert.",
+      "id": "Tukangnya bilang setengah jam bisa selesai diperbaiki.",
+      "th": "ช่างบอกว่าซ่อมเสร็จภายในครึ่งชั่วโมงค่ะ",
+      "ja": "職人さんは三十分で直せると言っています。",
+      "ko": "수리 기사님이 30분이면 고칠 수 있대요.",
+      "hi": "कारीगर का कहना है कि आधे घंटे में ठीक हो जाएगी।",
+      "ar": "يقول الفني إنه يستطيع إصلاحها في نصف ساعة.",
+      "ru": "Мастер говорит, что починит за полчаса.",
+      "tr": "Usta yarım saatte tamir edebileceğini söylüyor."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "太好了，下午还能骑车。",
+     "tr": {
+      "vi": "Tuyệt quá, chiều nay vẫn đạp xe được.",
+      "en": "Great, we can still ride this afternoon.",
+      "es": "Qué bien, esta tarde todavía podremos montar en bici.",
+      "pt": "Ótimo, à tarde ainda dá para andar de bicicleta.",
+      "fr": "Super, on pourra encore faire du vélo cet après-midi.",
+      "de": "Toll, heute Nachmittag können wir noch Rad fahren.",
+      "id": "Bagus sekali, sore ini masih bisa bersepeda.",
+      "th": "ดีจัง บ่ายนี้ยังขี่จักรยานได้",
+      "ja": "よかったです。午後も自転車に乗れますね。",
+      "ko": "좋아요. 오후에도 자전거를 탈 수 있겠네요.",
+      "hi": "बहुत बढ़िया, दोपहर को फिर भी साइकिल चला सकेंगे।",
+      "ar": "رائع، ما زال بإمكاننا ركوب الدراجة بعد الظهر.",
+      "ru": "Отлично, днём ещё можно будет покататься.",
+      "tr": "Harika, öğleden sonra hâlâ bisiklete binebiliriz."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 1,
+     "type": "q",
+     "q": "自行车怎么了？",
+     "qTr": {
+      "vi": "Xe đạp bị làm sao vậy?",
+      "en": "What's wrong with the bicycle?",
+      "es": "¿Qué le pasa a la bicicleta?",
+      "pt": "O que aconteceu com a bicicleta?",
+      "fr": "Qu'est-ce qui ne va pas avec le vélo ?",
+      "de": "Was ist mit dem Fahrrad los?",
+      "id": "Ada apa dengan sepedanya?",
+      "th": "จักรยานเป็นอะไร",
+      "ja": "自転車はどうしましたか？",
+      "ko": "자전거가 어떻게 됐나요?",
+      "hi": "साइकिल को क्या हुआ है?",
+      "ar": "ما مشكلة الدراجة؟",
+      "ru": "Что случилось с велосипедом?",
+      "tr": "Bisiklete ne oldu?"
+     },
+     "options": [
+      "轮胎没气了",
+      "车锁丢了",
+      "颜色不好看"
+     ],
+     "answer": 0,
+     "why": "Ama: «我的自行车轮胎没气了。» → 轮胎没气了"
+    },
+    {
+     "at": 2,
+     "type": "tap",
+     "line": 2,
+     "extra": [
+      "学校",
+      "医院"
+     ]
+    },
+    {
+     "at": 9,
+     "type": "q",
+     "q": "修车要多长时间？",
+     "qTr": {
+      "vi": "Sửa xe mất bao lâu?",
+      "en": "How long will the repair take?",
+      "es": "¿Cuánto tardará la reparación?",
+      "pt": "Quanto tempo levará o conserto?",
+      "fr": "Combien de temps prendra la réparation ?",
+      "de": "Wie lange dauert die Reparatur?",
+      "id": "Berapa lama perbaikannya?",
+      "th": "ซ่อมรถใช้เวลานานแค่ไหน",
+      "ja": "修理にはどれくらいかかりますか？",
+      "ko": "수리에는 얼마나 걸리나요?",
+      "hi": "मरम्मत में कितना समय लगेगा?",
+      "ar": "كم ستستغرق عملية التصليح؟",
+      "ru": "Сколько займёт ремонт?",
+      "tr": "Tamir ne kadar sürecek?"
+     },
+     "options": [
+      "十分钟",
+      "半小时",
+      "一整天"
+     ],
+     "answer": 1,
+     "why": "Ama: «师傅说半小时就能修好。» → 半小时"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "轮胎没气了",
+       "m": {
+        "vi": "lốp hết hơi rồi",
+        "en": "the tire has gone flat",
+        "es": "la rueda se ha desinflado",
+        "pt": "o pneu murchou",
+        "fr": "le pneu est dégonflé",
+        "de": "der Reifen hat keine Luft mehr",
+        "id": "ban kempes",
+        "th": "ยางแบนแล้ว",
+        "ja": "タイヤの空気がなくなりました",
+        "ko": "타이어에 바람이 빠졌어요",
+        "hi": "टायर की हवा निकल गई है",
+        "ar": "فرغ هواء الإطار",
+        "ru": "шина спустила",
+        "tr": "lastiğin havası indi"
+       }
+      },
+      {
+       "zh": "小钉子",
+       "m": {
+        "vi": "cái đinh nhỏ",
+        "en": "small nail",
+        "es": "clavo pequeño",
+        "pt": "preguinho",
+        "fr": "petit clou",
+        "de": "kleiner Nagel",
+        "id": "paku kecil",
+        "th": "ตะปูเล็ก ๆ",
+        "ja": "小さい釘",
+        "ko": "작은 못",
+        "hi": "छोटी कील",
+        "ar": "مسمار صغير",
+        "ru": "маленький гвоздь",
+        "tr": "küçük çivi"
+       }
+      },
+      {
+       "zh": "三十块",
+       "m": {
+        "vi": "ba mươi tệ",
+        "en": "thirty yuan",
+        "es": "treinta yuanes",
+        "pt": "trinta yuans",
+        "fr": "trente yuans",
+        "de": "dreißig Yuan",
+        "id": "tiga puluh yuan",
+        "th": "สามสิบหยวน",
+        "ja": "三十元",
+        "ko": "30위안",
+        "hi": "तीस युआन",
+        "ar": "ثلاثون يوانًا",
+        "ru": "тридцать юаней",
+        "tr": "otuz yuan"
+       }
+      },
+      {
+       "zh": "半小时",
+       "m": {
+        "vi": "nửa tiếng",
+        "en": "half an hour",
+        "es": "media hora",
+        "pt": "meia hora",
+        "fr": "une demi-heure",
+        "de": "eine halbe Stunde",
+        "id": "setengah jam",
+        "th": "ครึ่งชั่วโมง",
+        "ja": "三十分",
+        "ko": "30분",
+        "hi": "आधा घंटा",
+        "ar": "نصف ساعة",
+        "ru": "полчаса",
+        "tr": "yarım saat"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-xue-bao-jiaozi",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "🥟",
+   "title": "第一次包饺子",
+   "titleTr": {
+    "vi": "Lần đầu gói sủi cảo",
+    "en": "Making dumplings for the first time",
+    "es": "Hacer empanadillas por primera vez",
+    "pt": "Fazer bolinhos pela primeira vez",
+    "fr": "Faire des raviolis pour la première fois",
+    "de": "Zum ersten Mal Teigtaschen machen",
+    "id": "Membuat pangsit untuk pertama kali",
+    "th": "ทำเกี๊ยวครั้งแรก",
+    "ja": "初めて餃子を作る",
+    "ko": "처음으로 만두 빚기",
+    "hi": "पहली बार मोमो बनाना",
+    "ar": "صنع الزلابية لأول مرة",
+    "ru": "Первый раз лепить пельмени",
+    "tr": "İlk kez mantı yapmak"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "zh": "今天我教你包饺子。",
+     "tr": {
+      "vi": "Hôm nay tôi dạy bạn gói sủi cảo.",
+      "en": "Today I'll teach you to make dumplings.",
+      "es": "Hoy te enseño a hacer empanadillas.",
+      "pt": "Hoje vou te ensinar a fazer bolinhos.",
+      "fr": "Aujourd'hui, je t'apprends à faire des raviolis.",
+      "de": "Heute bringe ich dir bei, Teigtaschen zu machen.",
+      "id": "Hari ini saya ajari kamu membuat pangsit.",
+      "th": "วันนี้ผมจะสอนคุณทำเกี๊ยว",
+      "ja": "今日は餃子の作り方を教えます。",
+      "ko": "오늘 만두 빚는 법을 가르쳐 줄게요.",
+      "hi": "आज मैं तुम्हें मोमो बनाना सिखाऊँगा।",
+      "ar": "اليوم سأعلّمك صنع الزلابية.",
+      "ru": "Сегодня я научу тебя лепить пельмени.",
+      "tr": "Bugün sana mantı yapmayı öğreteceğim."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "太好了，我最爱吃饺子。",
+     "tr": {
+      "vi": "Tuyệt quá, tôi thích ăn sủi cảo nhất.",
+      "en": "Great, dumplings are my favorite food.",
+      "es": "Qué bien, las empanadillas son mi comida favorita.",
+      "pt": "Ótimo, bolinhos são minha comida favorita.",
+      "fr": "Super, les raviolis sont mon plat préféré.",
+      "de": "Toll, Teigtaschen esse ich am liebsten.",
+      "id": "Bagus sekali, pangsit adalah makanan favorit saya.",
+      "th": "ดีจัง เกี๊ยวเป็นอาหารโปรดของฉันค่ะ",
+      "ja": "やった、餃子が一番好きです。",
+      "ko": "좋아요. 만두를 제일 좋아해요.",
+      "hi": "बहुत बढ़िया, मोमो मेरा सबसे पसंदीदा खाना है।",
+      "ar": "رائع، الزلابية هي طعامي المفضل.",
+      "ru": "Отлично, пельмени — моя любимая еда.",
+      "tr": "Harika, mantı en sevdiğim yemektir."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "先把面和好，再切菜。",
+     "tr": {
+      "vi": "Trước hết nhào bột cho kỹ, rồi cắt rau.",
+      "en": "First knead the dough well, then chop the vegetables.",
+      "es": "Primero amasa bien y luego corta las verduras.",
+      "pt": "Primeiro amasse bem a massa e depois corte os legumes.",
+      "fr": "D'abord pétris bien la pâte, puis coupe les légumes.",
+      "de": "Knete zuerst den Teig gut und schneide dann das Gemüse.",
+      "id": "Pertama uleni adonan dengan baik, lalu potong sayurnya.",
+      "th": "ก่อนอื่นนวดแป้งให้ดี แล้วค่อยหั่นผัก",
+      "ja": "まず生地をよくこねて、それから野菜を切ってください。",
+      "ko": "먼저 반죽을 잘 치대고 그다음 채소를 썰어요.",
+      "hi": "पहले आटा अच्छी तरह गूँधो, फिर सब्ज़ियाँ काटो।",
+      "ar": "اعجني العجين جيدًا أولًا، ثم قطّعي الخضار.",
+      "ru": "Сначала хорошо замеси тесто, потом нарежь овощи.",
+      "tr": "Önce hamuru iyice yoğur, sonra sebzeleri doğra."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "馅里放盐还是放糖？",
+     "tr": {
+      "vi": "Trong nhân cho muối hay cho đường?",
+      "en": "Should I put salt or sugar in the filling?",
+      "es": "¿Pongo sal o azúcar en el relleno?",
+      "pt": "Ponho sal ou açúcar no recheio?",
+      "fr": "Je mets du sel ou du sucre dans la farce ?",
+      "de": "Kommt Salz oder Zucker in die Füllung?",
+      "id": "Isiannya diberi garam atau gula?",
+      "th": "ไส้ใส่เกลือหรือน้ำตาลคะ",
+      "ja": "具には塩と砂糖のどちらを入れますか？",
+      "ko": "소에는 소금을 넣어요, 설탕을 넣어요?",
+      "hi": "भरावन में नमक डालूँ या चीनी?",
+      "ar": "هل أضع الملح أم السكر في الحشوة؟",
+      "ru": "В начинку класть соль или сахар?",
+      "tr": "İçine tuz mu şeker mi koyayım?"
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "放盐，千万别放糖。",
+     "tr": {
+      "vi": "Cho muối, tuyệt đối đừng cho đường.",
+      "en": "Put salt; whatever you do, don't add sugar.",
+      "es": "Pon sal; sobre todo, no pongas azúcar.",
+      "pt": "Ponha sal; de jeito nenhum ponha açúcar.",
+      "fr": "Mets du sel, surtout pas de sucre.",
+      "de": "Nimm Salz, auf keinen Fall Zucker.",
+      "id": "Beri garam, jangan sekali-kali beri gula.",
+      "th": "ใส่เกลือ ห้ามใส่น้ำตาลเด็ดขาด",
+      "ja": "塩を入れてください。絶対に砂糖は入れないでください。",
+      "ko": "소금을 넣고 설탕은 절대 넣지 마세요.",
+      "hi": "नमक डालो, चीनी बिल्कुल मत डालना।",
+      "ar": "ضعي الملح، وإياك أن تضعي السكر.",
+      "ru": "Клади соль, ни в коем случае не сахар.",
+      "tr": "Tuz koy, sakın şeker koyma."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我包的饺子站不起来。",
+     "tr": {
+      "vi": "Sủi cảo tôi gói không đứng được.",
+      "en": "The dumplings I make won't stand up.",
+      "es": "Las empanadillas que hago no se mantienen de pie.",
+      "pt": "Os bolinhos que faço não ficam em pé.",
+      "fr": "Les raviolis que je fais ne tiennent pas debout.",
+      "de": "Die Teigtaschen, die ich mache, bleiben nicht stehen.",
+      "id": "Pangsit buatan saya tidak bisa berdiri.",
+      "th": "เกี๊ยวที่ฉันทำตั้งไม่อยู่ค่ะ",
+      "ja": "私が作った餃子は立ってくれません。",
+      "ko": "제가 빚은 만두가 서 있지 않아요.",
+      "hi": "मेरे बनाए मोमो खड़े नहीं होते।",
+      "ar": "الزلابية التي أصنعها لا تقف.",
+      "ru": "Пельмени, которые я леплю, не стоят.",
+      "tr": "Yaptığım mantılar ayakta durmuyor."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "边上捏紧一点就行。",
+     "tr": {
+      "vi": "Bóp chặt mép lại một chút là được.",
+      "en": "Just pinch the edges a bit tighter.",
+      "es": "Solo aprieta un poco más los bordes.",
+      "pt": "É só apertar um pouco mais as bordas.",
+      "fr": "Pince simplement les bords un peu plus fort.",
+      "de": "Drück die Ränder einfach etwas fester zusammen.",
+      "id": "Cubit saja tepinya sedikit lebih rapat.",
+      "th": "บีบขอบให้แน่นขึ้นอีกหน่อยก็พอ",
+      "ja": "縁を少し強くつまめば大丈夫です。",
+      "ko": "가장자리를 조금 더 단단히 집으면 돼요.",
+      "hi": "किनारों को थोड़ा और कसकर दबा दो।",
+      "ar": "اضغطي الحواف بقوة أكبر قليلًا فقط.",
+      "ru": "Просто защипни края чуть крепче.",
+      "tr": "Kenarlarını biraz daha sıkı sıkıştırman yeterli."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "看，这个像小月亮！",
+     "tr": {
+      "vi": "Nhìn này, cái này giống mặt trăng nhỏ!",
+      "en": "Look, this one looks like a little moon!",
+      "es": "¡Mira, esta parece una lunita!",
+      "pt": "Olha, este parece uma luazinha!",
+      "fr": "Regarde, celui-ci ressemble à une petite lune !",
+      "de": "Schau, diese sieht aus wie ein kleiner Mond!",
+      "id": "Lihat, yang ini seperti bulan kecil!",
+      "th": "ดูสิ อันนี้เหมือนพระจันทร์ดวงเล็กเลย!",
+      "ja": "見て、これは小さい月のようです！",
+      "ko": "보세요, 이건 작은 달 같아요!",
+      "hi": "देखो, यह छोटा-सा चाँद जैसा लगता है!",
+      "ar": "انظر، هذه تبدو كقمر صغير!",
+      "ru": "Смотри, этот похож на маленькую луну!",
+      "tr": "Bak, bu küçük bir aya benziyor!"
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "煮十分钟就可以吃了。",
+     "tr": {
+      "vi": "Luộc mười phút là ăn được rồi.",
+      "en": "Boil them for ten minutes and they're ready to eat.",
+      "es": "Hiérvelas diez minutos y ya se pueden comer.",
+      "pt": "Ferva por dez minutos e já dá para comer.",
+      "fr": "Fais-les bouillir dix minutes et on pourra les manger.",
+      "de": "Koch sie zehn Minuten, dann kann man sie essen.",
+      "id": "Rebus sepuluh menit dan sudah bisa dimakan.",
+      "th": "ต้มสิบนาทีก็กินได้แล้ว",
+      "ja": "十分ゆでれば食べられます。",
+      "ko": "10분 삶으면 먹을 수 있어요.",
+      "hi": "दस मिनट उबालो और ये खाने के लिए तैयार हैं।",
+      "ar": "اسلقيها عشر دقائق وستكون جاهزة للأكل.",
+      "ru": "Повари десять минут — и можно есть.",
+      "tr": "On dakika haşla, yenmeye hazır olur."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "味道真香，我学会了！",
+     "tr": {
+      "vi": "Mùi vị thơm thật, tôi học được rồi!",
+      "en": "They smell so good; I've learned how!",
+      "es": "Huelen muy bien; ¡ya aprendí!",
+      "pt": "O cheiro está ótimo; já aprendi!",
+      "fr": "Ça sent très bon, j'ai appris !",
+      "de": "Sie duften herrlich, ich habe es gelernt!",
+      "id": "Baunya harum sekali, saya sudah bisa!",
+      "th": "กลิ่นหอมมาก ฉันทำเป็นแล้วค่ะ!",
+      "ja": "とてもいい香りです。作れるようになりました！",
+      "ko": "냄새가 정말 좋아요. 이제 배웠어요!",
+      "hi": "खुशबू बहुत अच्छी है, मैंने सीख लिया!",
+      "ar": "رائحتها شهية حقًا، لقد تعلّمت!",
+      "ru": "Пахнет замечательно, я научилась!",
+      "tr": "Kokusu harika, öğrendim!"
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 0,
+     "type": "tap",
+     "line": 0,
+     "extra": [
+      "面条",
+      "包子"
+     ]
+    },
+    {
+     "at": 5,
+     "type": "q",
+     "q": "饺子馅里应该放什么？",
+     "qTr": {
+      "vi": "Trong nhân sủi cảo nên cho gì?",
+      "en": "What should go in the dumpling filling?",
+      "es": "¿Qué hay que poner en el relleno?",
+      "pt": "O que deve ir no recheio dos bolinhos?",
+      "fr": "Que faut-il mettre dans la farce ?",
+      "de": "Was gehört in die Füllung?",
+      "id": "Apa yang harus dimasukkan ke isian pangsit?",
+      "th": "ไส้เกี๊ยวควรใส่อะไร",
+      "ja": "餃子の具には何を入れるべきですか？",
+      "ko": "만두 소에는 무엇을 넣어야 하나요?",
+      "hi": "मोमो के भरावन में क्या डालना चाहिए?",
+      "ar": "ماذا يجب أن يوضع في حشوة الزلابية؟",
+      "ru": "Что нужно класть в начинку?",
+      "tr": "Mantının içine ne konmalı?"
+     },
+     "options": [
+      "糖",
+      "盐",
+      "醋"
+     ],
+     "answer": 1,
+     "why": "Carlos: «放盐，千万别放糖。» → 盐"
+    },
+    {
+     "at": 9,
+     "type": "q",
+     "q": "饺子要煮多久？",
+     "qTr": {
+      "vi": "Sủi cảo phải luộc bao lâu?",
+      "en": "How long should the dumplings boil?",
+      "es": "¿Cuánto tiempo hay que hervir las empanadillas?",
+      "pt": "Por quanto tempo os bolinhos devem ferver?",
+      "fr": "Combien de temps faut-il faire bouillir les raviolis ?",
+      "de": "Wie lange müssen die Teigtaschen kochen?",
+      "id": "Berapa lama pangsit harus direbus?",
+      "th": "เกี๊ยวต้องต้มนานแค่ไหน",
+      "ja": "餃子はどれくらいゆでますか？",
+      "ko": "만두는 얼마나 삶아야 하나요?",
+      "hi": "मोमो कितनी देर उबालने चाहिए?",
+      "ar": "كم من الوقت يجب سلق الزلابية؟",
+      "ru": "Сколько варить пельмени?",
+      "tr": "Mantılar ne kadar haşlanmalı?"
+     },
+     "options": [
+      "五分钟",
+      "十分钟",
+      "半小时"
+     ],
+     "answer": 1,
+     "why": "Carlos: «煮十分钟就可以吃了。» → 十分钟"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "包饺子",
+       "m": {
+        "vi": "gói sủi cảo",
+        "en": "make dumplings",
+        "es": "hacer empanadillas",
+        "pt": "fazer bolinhos",
+        "fr": "faire des raviolis",
+        "de": "Teigtaschen machen",
+        "id": "membuat pangsit",
+        "th": "ทำเกี๊ยว",
+        "ja": "餃子を作る",
+        "ko": "만두를 빚다",
+        "hi": "मोमो बनाना",
+        "ar": "صنع الزلابية",
+        "ru": "лепить пельмени",
+        "tr": "mantı yapmak"
+       }
+      },
+      {
+       "zh": "放盐",
+       "m": {
+        "vi": "cho muối",
+        "en": "put salt",
+        "es": "poner sal",
+        "pt": "pôr sal",
+        "fr": "mettre du sel",
+        "de": "Salz nehmen",
+        "id": "beri garam",
+        "th": "ใส่เกลือ",
+        "ja": "塩を入れる",
+        "ko": "소금을 넣다",
+        "hi": "नमक डालना",
+        "ar": "وضع الملح",
+        "ru": "класть соль",
+        "tr": "tuz koymak"
+       }
+      },
+      {
+       "zh": "小月亮",
+       "m": {
+        "vi": "mặt trăng nhỏ",
+        "en": "little moon",
+        "es": "lunita",
+        "pt": "luazinha",
+        "fr": "petite lune",
+        "de": "kleiner Mond",
+        "id": "bulan kecil",
+        "th": "พระจันทร์ดวงเล็ก",
+        "ja": "小さい月",
+        "ko": "작은 달",
+        "hi": "छोटा-सा चाँद",
+        "ar": "قمر صغير",
+        "ru": "маленькая луна",
+        "tr": "küçük ay"
+       }
+      },
+      {
+       "zh": "十分钟",
+       "m": {
+        "vi": "mười phút",
+        "en": "ten minutes",
+        "es": "diez minutos",
+        "pt": "dez minutos",
+        "fr": "dix minutes",
+        "de": "zehn Minuten",
+        "id": "sepuluh menit",
+        "th": "สิบนาที",
+        "ja": "十分",
+        "ko": "10분",
+        "hi": "दस मिनट",
+        "ar": "عشر دقائق",
+        "ru": "десять минут",
+        "tr": "on dakika"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-yinhangka-diule",
+   "kind": "story",
+   "cefr": "B1",
+   "em": "💳",
+   "title": "丢了的银行卡",
+   "titleTr": {
+    "vi": "Thẻ ngân hàng bị mất",
+    "en": "The lost bank card",
+    "es": "La tarjeta bancaria perdida",
+    "pt": "O cartão bancário perdido",
+    "fr": "La carte bancaire perdue",
+    "de": "Die verlorene Bankkarte",
+    "id": "Kartu bank yang hilang",
+    "th": "บัตรธนาคารที่หายไป",
+    "ja": "なくした銀行カード",
+    "ko": "잃어버린 은행 카드",
+    "hi": "खोया हुआ बैंक कार्ड",
+    "ar": "بطاقة البنك المفقودة",
+    "ru": "Потерянная банковская карта",
+    "tr": "Kaybolan banka kartı"
+   },
+   "lines": [
+    {
+     "who": "ama",
+     "zh": "糟糕，我的银行卡不见了。",
+     "tr": {
+      "vi": "Chết rồi, thẻ ngân hàng của tôi mất rồi.",
+      "en": "Oh no, my bank card is missing.",
+      "es": "Vaya, mi tarjeta bancaria ha desaparecido.",
+      "pt": "Ah não, meu cartão bancário sumiu.",
+      "fr": "Zut, ma carte bancaire a disparu.",
+      "de": "Oh nein, meine Bankkarte ist weg.",
+      "id": "Wah, kartu bank saya hilang.",
+      "th": "แย่แล้ว บัตรธนาคารของฉันหายไป",
+      "ja": "大変、私の銀行カードがなくなりました。",
+      "ko": "큰일이에요. 제 은행 카드가 없어졌어요.",
+      "hi": "अरे नहीं, मेरा बैंक कार्ड गुम हो गया है।",
+      "ar": "يا إلهي، اختفت بطاقتي المصرفية.",
+      "ru": "О нет, моя банковская карта пропала.",
+      "tr": "Eyvah, banka kartım kayboldu."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "你最后一次用它是什么时候？",
+     "tr": {
+      "vi": "Lần cuối bạn dùng nó là khi nào?",
+      "en": "When did you last use it?",
+      "es": "¿Cuándo la usaste por última vez?",
+      "pt": "Quando você o usou pela última vez?",
+      "fr": "Quand l'as-tu utilisée pour la dernière fois ?",
+      "de": "Wann hast du sie zuletzt benutzt?",
+      "id": "Kapan terakhir kali kamu menggunakannya?",
+      "th": "ครั้งสุดท้ายที่คุณใช้มันคือเมื่อไร",
+      "ja": "最後に使ったのはいつですか？",
+      "ko": "마지막으로 사용한 게 언제예요?",
+      "hi": "तुमने इसे आख़िरी बार कब इस्तेमाल किया था?",
+      "ar": "متى كانت آخر مرة استخدمتِها فيها؟",
+      "ru": "Когда ты пользовалась ею в последний раз?",
+      "tr": "Onu en son ne zaman kullandın?"
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "昨天在超市买东西时。",
+     "tr": {
+      "vi": "Hôm qua khi mua đồ ở siêu thị.",
+      "en": "Yesterday, when I was shopping at the supermarket.",
+      "es": "Ayer, cuando compraba en el supermercado.",
+      "pt": "Ontem, quando eu fazia compras no supermercado.",
+      "fr": "Hier, quand je faisais des courses au supermarché.",
+      "de": "Gestern, als ich im Supermarkt einkaufte.",
+      "id": "Kemarin, saat berbelanja di supermarket.",
+      "th": "เมื่อวานตอนซื้อของที่ซูเปอร์มาร์เก็ตค่ะ",
+      "ja": "昨日スーパーで買い物をしたときです。",
+      "ko": "어제 슈퍼마켓에서 물건을 살 때요.",
+      "hi": "कल, जब मैं सुपरमार्केट में खरीदारी कर रही थी।",
+      "ar": "أمس، عندما كنت أتسوق في السوبرماركت.",
+      "ru": "Вчера, когда я покупала вещи в супермаркете.",
+      "tr": "Dün süpermarketten alışveriş yaparken."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "先打电话把卡停掉吧。",
+     "tr": {
+      "vi": "Trước hết hãy gọi điện khóa thẻ đi.",
+      "en": "First, call to block the card.",
+      "es": "Primero llama para bloquear la tarjeta.",
+      "pt": "Primeiro ligue para bloquear o cartão.",
+      "fr": "D'abord, appelle pour bloquer la carte.",
+      "de": "Ruf zuerst an und lass die Karte sperren.",
+      "id": "Pertama, telepon untuk memblokir kartunya.",
+      "th": "ก่อนอื่นโทรไปอายัดบัตรก่อนเถอะ",
+      "ja": "まず電話してカードを止めてください。",
+      "ko": "먼저 전화해서 카드를 정지하세요.",
+      "hi": "पहले फ़ोन करके कार्ड बंद करवा दो।",
+      "ar": "اتصلي أولًا لإيقاف البطاقة.",
+      "ru": "Сначала позвони и заблокируй карту.",
+      "tr": "Önce arayıp kartı bloke ettir."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我已经停了，还要去银行。",
+     "tr": {
+      "vi": "Tôi khóa rồi, còn phải đến ngân hàng nữa.",
+      "en": "I've already blocked it, and I still need to go to the bank.",
+      "es": "Ya la bloqueé y todavía tengo que ir al banco.",
+      "pt": "Já bloqueei e ainda preciso ir ao banco.",
+      "fr": "Je l'ai déjà bloquée et je dois encore aller à la banque.",
+      "de": "Ich habe sie schon gesperrt und muss noch zur Bank.",
+      "id": "Saya sudah memblokirnya dan masih harus ke bank.",
+      "th": "ฉันอายัดแล้ว และยังต้องไปธนาคารอีกค่ะ",
+      "ja": "もう止めました。銀行にも行かなければなりません。",
+      "ko": "이미 정지했고 은행에도 가야 해요.",
+      "hi": "मैंने इसे बंद करवा दिया है और मुझे बैंक भी जाना है।",
+      "ar": "لقد أوقفتها بالفعل وما زال عليّ الذهاب إلى البنك.",
+      "ru": "Я уже заблокировала её, и мне ещё нужно в банк.",
+      "tr": "Zaten bloke ettirdim, bir de bankaya gitmem gerekiyor."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "带身份证了吗？",
+     "tr": {
+      "vi": "Bạn mang theo chứng minh thư chưa?",
+      "en": "Did you bring your ID card?",
+      "es": "¿Trajiste tu documento de identidad?",
+      "pt": "Você trouxe seu documento de identidade?",
+      "fr": "Tu as apporté ta pièce d'identité ?",
+      "de": "Hast du deinen Ausweis dabei?",
+      "id": "Apakah kamu membawa kartu identitas?",
+      "th": "เอาบัตรประชาชนมาหรือเปล่า",
+      "ja": "身分証を持ってきましたか？",
+      "ko": "신분증을 가져왔어요?",
+      "hi": "क्या तुम पहचान पत्र लाई हो?",
+      "ar": "هل أحضرتِ بطاقة الهوية؟",
+      "ru": "Ты взяла удостоверение личности?",
+      "tr": "Kimlik kartını getirdin mi?"
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "带了，在我的包里。",
+     "tr": {
+      "vi": "Mang rồi, ở trong túi của tôi.",
+      "en": "Yes, it's in my bag.",
+      "es": "Sí, está en mi bolso.",
+      "pt": "Sim, está na minha bolsa.",
+      "fr": "Oui, elle est dans mon sac.",
+      "de": "Ja, er ist in meiner Tasche.",
+      "id": "Sudah, ada di tas saya.",
+      "th": "เอามาค่ะ อยู่ในกระเป๋าของฉัน",
+      "ja": "はい、私のバッグの中にあります。",
+      "ko": "네, 제 가방 안에 있어요.",
+      "hi": "हाँ, यह मेरे बैग में है।",
+      "ar": "نعم، إنها في حقيبتي.",
+      "ru": "Да, оно в моей сумке.",
+      "tr": "Evet, çantamda."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "银行说新卡要等七天。",
+     "tr": {
+      "vi": "Ngân hàng nói thẻ mới phải đợi bảy ngày.",
+      "en": "The bank says the new card will take seven days.",
+      "es": "El banco dice que la tarjeta nueva tardará siete días.",
+      "pt": "O banco diz que o cartão novo levará sete dias.",
+      "fr": "La banque dit qu'il faudra attendre sept jours pour la nouvelle carte.",
+      "de": "Die Bank sagt, die neue Karte dauert sieben Tage.",
+      "id": "Bank bilang kartu baru harus menunggu tujuh hari.",
+      "th": "ธนาคารบอกว่าบัตรใหม่ต้องรอเจ็ดวัน",
+      "ja": "銀行によると、新しいカードは七日かかります。",
+      "ko": "은행에서는 새 카드가 7일 걸린대요.",
+      "hi": "बैंक का कहना है कि नए कार्ड के लिए सात दिन लगेंगे।",
+      "ar": "يقول البنك إن البطاقة الجديدة تحتاج إلى سبعة أيام.",
+      "ru": "В банке говорят, новую карту ждать семь дней.",
+      "tr": "Banka, yeni kartın yedi gün süreceğini söylüyor."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "这几天我只能用现金了。",
+     "tr": {
+      "vi": "Mấy ngày này tôi chỉ có thể dùng tiền mặt thôi.",
+      "en": "These days I can only use cash.",
+      "es": "Estos días solo puedo usar efectivo.",
+      "pt": "Nestes dias só posso usar dinheiro vivo.",
+      "fr": "Ces jours-ci, je ne peux utiliser que des espèces.",
+      "de": "In diesen Tagen kann ich nur Bargeld benutzen.",
+      "id": "Beberapa hari ini saya hanya bisa memakai uang tunai.",
+      "th": "ช่วงนี้ฉันใช้ได้แค่เงินสดค่ะ",
+      "ja": "この数日は現金しか使えません。",
+      "ko": "며칠 동안은 현금만 쓸 수 있어요.",
+      "hi": "इन दिनों मैं सिर्फ़ नकद इस्तेमाल कर सकती हूँ।",
+      "ar": "في هذه الأيام لا أستطيع استخدام إلا النقود.",
+      "ru": "В эти дни я могу пользоваться только наличными.",
+      "tr": "Bu günlerde sadece nakit kullanabilirim."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "我陪你去银行吧。",
+     "tr": {
+      "vi": "Tôi đi cùng bạn đến ngân hàng nhé.",
+      "en": "I'll go with you to the bank.",
+      "es": "Te acompaño al banco.",
+      "pt": "Eu vou com você ao banco.",
+      "fr": "Je t'accompagne à la banque.",
+      "de": "Ich begleite dich zur Bank.",
+      "id": "Saya temani kamu ke bank.",
+      "th": "ผมไปธนาคารเป็นเพื่อนคุณนะ",
+      "ja": "銀行まで一緒に行きます。",
+      "ko": "은행에 같이 가 줄게요.",
+      "hi": "मैं तुम्हारे साथ बैंक चलता हूँ।",
+      "ar": "سأرافقك إلى البنك.",
+      "ru": "Я пойду с тобой в банк.",
+      "tr": "Bankaya seninle geleyim."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 2,
+     "type": "q",
+     "q": "阿玛最后一次用银行卡是什么时候？",
+     "qTr": {
+      "vi": "Lần cuối Ama dùng thẻ ngân hàng là khi nào?",
+      "en": "When did Ama last use her bank card?",
+      "es": "¿Cuándo usó Ama su tarjeta por última vez?",
+      "pt": "Quando Ama usou o cartão pela última vez?",
+      "fr": "Quand Ama a-t-elle utilisé sa carte pour la dernière fois ?",
+      "de": "Wann hat Ama ihre Bankkarte zuletzt benutzt?",
+      "id": "Kapan Ama terakhir menggunakan kartu banknya?",
+      "th": "ครั้งสุดท้ายที่อามาใช้บัตรธนาคารคือเมื่อไร",
+      "ja": "アマが最後に銀行カードを使ったのはいつですか？",
+      "ko": "아마가 은행 카드를 마지막으로 사용한 것은 언제인가요?",
+      "hi": "अमा ने बैंक कार्ड आख़िरी बार कब इस्तेमाल किया था?",
+      "ar": "متى كانت آخر مرة استخدمت فيها أما بطاقتها المصرفية؟",
+      "ru": "Когда Ама в последний раз пользовалась банковской картой?",
+      "tr": "Ama banka kartını en son ne zaman kullandı?"
+     },
+     "options": [
+      "昨天在超市买东西时",
+      "今天早上",
+      "上个星期"
+     ],
+     "answer": 0,
+     "why": "Ama: «昨天在超市买东西时。» → 昨天在超市买东西时"
+    },
+    {
+     "at": 5,
+     "type": "tap",
+     "line": 5,
+     "extra": [
+      "护照",
+      "钥匙"
+     ]
+    },
+    {
+     "at": 9,
+     "type": "q",
+     "q": "新卡要等多久？",
+     "qTr": {
+      "vi": "Thẻ mới phải đợi bao lâu?",
+      "en": "How long will the new card take?",
+      "es": "¿Cuánto tardará la tarjeta nueva?",
+      "pt": "Quanto tempo levará o cartão novo?",
+      "fr": "Combien de temps faudra-t-il pour la nouvelle carte ?",
+      "de": "Wie lange dauert die neue Karte?",
+      "id": "Berapa lama kartu baru harus ditunggu?",
+      "th": "บัตรใหม่ต้องรอนานแค่ไหน",
+      "ja": "新しいカードはどれくらいかかりますか？",
+      "ko": "새 카드는 얼마나 걸리나요?",
+      "hi": "नए कार्ड में कितना समय लगेगा?",
+      "ar": "كم ستحتاج البطاقة الجديدة من الوقت؟",
+      "ru": "Сколько ждать новую карту?",
+      "tr": "Yeni kart ne kadar sürecek?"
+     },
+     "options": [
+      "三天",
+      "七天",
+      "一个月"
+     ],
+     "answer": 1,
+     "why": "Carlos: «银行说新卡要等七天。» → 七天"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "我的银行卡不见了",
+       "m": {
+        "vi": "thẻ ngân hàng của tôi mất rồi",
+        "en": "my bank card is missing",
+        "es": "mi tarjeta bancaria ha desaparecido",
+        "pt": "meu cartão bancário sumiu",
+        "fr": "ma carte bancaire a disparu",
+        "de": "meine Bankkarte ist weg",
+        "id": "kartu bank saya hilang",
+        "th": "บัตรธนาคารของฉันหายไป",
+        "ja": "私の銀行カードがなくなりました",
+        "ko": "제 은행 카드가 없어졌어요",
+        "hi": "मेरा बैंक कार्ड गुम हो गया है",
+        "ar": "اختفت بطاقتي المصرفية",
+        "ru": "моя банковская карта пропала",
+        "tr": "banka kartım kayboldu"
+       }
+      },
+      {
+       "zh": "打电话",
+       "m": {
+        "vi": "gọi điện thoại",
+        "en": "make a phone call",
+        "es": "llamar por teléfono",
+        "pt": "ligar",
+        "fr": "téléphoner",
+        "de": "anrufen",
+        "id": "menelepon",
+        "th": "โทรศัพท์",
+        "ja": "電話する",
+        "ko": "전화하다",
+        "hi": "फ़ोन करना",
+        "ar": "الاتصال هاتفيًا",
+        "ru": "позвонить",
+        "tr": "telefon etmek"
+       }
+      },
+      {
+       "zh": "身份证",
+       "m": {
+        "vi": "chứng minh thư",
+        "en": "ID card",
+        "es": "documento de identidad",
+        "pt": "documento de identidade",
+        "fr": "pièce d'identité",
+        "de": "Ausweis",
+        "id": "kartu identitas",
+        "th": "บัตรประชาชน",
+        "ja": "身分証",
+        "ko": "신분증",
+        "hi": "पहचान पत्र",
+        "ar": "بطاقة الهوية",
+        "ru": "удостоверение личности",
+        "tr": "kimlik kartı"
+       }
+      },
+      {
+       "zh": "用现金",
+       "m": {
+        "vi": "dùng tiền mặt",
+        "en": "use cash",
+        "es": "usar efectivo",
+        "pt": "usar dinheiro vivo",
+        "fr": "utiliser des espèces",
+        "de": "Bargeld benutzen",
+        "id": "memakai uang tunai",
+        "th": "ใช้เงินสด",
+        "ja": "現金を使う",
+        "ko": "현금을 쓰다",
+        "hi": "नकद इस्तेमाल करना",
+        "ar": "استخدام النقود",
+        "ru": "пользоваться наличными",
+        "tr": "nakit kullanmak"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-laji-fenlei",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "♻️",
+   "title": "垃圾分类的新办法",
+   "titleTr": {
+    "vi": "Cách mới để phân loại rác",
+    "en": "A new way to sort rubbish",
+    "es": "Una nueva forma de clasificar la basura",
+    "pt": "Uma nova forma de separar o lixo",
+    "fr": "Une nouvelle façon de trier les déchets",
+    "de": "Eine neue Art, Müll zu trennen",
+    "id": "Cara baru memilah sampah",
+    "th": "วิธีใหม่ในการแยกขยะ",
+    "ja": "ごみ分別の新しい方法",
+    "ko": "쓰레기 분리의 새로운 방법",
+    "hi": "कचरा अलग करने का नया तरीका",
+    "ar": "طريقة جديدة لفرز النفايات",
+    "ru": "Новый способ сортировки мусора",
+    "tr": "Çöp ayırmanın yeni yolu"
+   },
+   "lines": [
+    {
+     "who": "ama",
+     "zh": "我们小区的垃圾桶太乱了。",
+     "tr": {
+      "vi": "Thùng rác trong khu dân cư của chúng ta lộn xộn quá.",
+      "en": "The rubbish bins in our neighborhood are too messy.",
+      "es": "Los contenedores de basura de nuestro barrio están muy desordenados.",
+      "pt": "As lixeiras do nosso bairro estão muito bagunçadas.",
+      "fr": "Les poubelles de notre quartier sont trop en désordre.",
+      "de": "Die Mülltonnen in unserer Wohnanlage sind zu unordentlich.",
+      "id": "Tempat sampah di lingkungan kita terlalu berantakan.",
+      "th": "ถังขยะในชุมชนของเราเละเทะเกินไปค่ะ",
+      "ja": "私たちの地区のごみ箱は散らかりすぎています。",
+      "ko": "우리 동네 쓰레기통이 너무 지저분해요.",
+      "hi": "हमारे मोहल्ले के कचरे के डिब्बे बहुत अस्त-व्यस्त हैं।",
+      "ar": "صناديق النفايات في حينا فوضوية جدًا.",
+      "ru": "Мусорные баки в нашем районе слишком захламлены.",
+      "tr": "Mahallemizdeki çöp kutuları çok dağınık."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "很多人还分不清塑料和纸。",
+     "tr": {
+      "vi": "Nhiều người vẫn không phân biệt được nhựa và giấy.",
+      "en": "Many people still can't tell plastic from paper.",
+      "es": "Mucha gente todavía no distingue el plástico del papel.",
+      "pt": "Muita gente ainda não distingue plástico de papel.",
+      "fr": "Beaucoup de gens ne distinguent toujours pas le plastique du papier.",
+      "de": "Viele Leute können Plastik und Papier noch nicht unterscheiden.",
+      "id": "Banyak orang masih tidak bisa membedakan plastik dan kertas.",
+      "th": "หลายคนยังแยกพลาสติกกับกระดาษไม่ออก",
+      "ja": "多くの人がまだプラスチックと紙を区別できません。",
+      "ko": "많은 사람이 아직 플라스틱과 종이를 구분하지 못해요.",
+      "hi": "बहुत से लोग अभी भी प्लास्टिक और कागज़ में अंतर नहीं कर पाते।",
+      "ar": "كثير من الناس ما زالوا لا يميزون بين البلاستيك والورق.",
+      "ru": "Многие люди всё ещё не отличают пластик от бумаги.",
+      "tr": "Birçok kişi hâlâ plastik ile kâğıdı ayırt edemiyor."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我想做一张清楚的说明图。",
+     "tr": {
+      "vi": "Tôi muốn làm một sơ đồ hướng dẫn rõ ràng.",
+      "en": "I want to make a clear instruction chart.",
+      "es": "Quiero hacer un cartel de instrucciones claro.",
+      "pt": "Quero fazer um quadro de instruções claro.",
+      "fr": "Je veux faire un schéma d'instructions clair.",
+      "de": "Ich möchte eine klare Anleitungstafel machen.",
+      "id": "Saya ingin membuat bagan petunjuk yang jelas.",
+      "th": "ฉันอยากทำแผนภาพคำอธิบายที่ชัดเจนค่ะ",
+      "ja": "分かりやすい説明図を作りたいです。",
+      "ko": "명확한 설명 그림을 만들고 싶어요.",
+      "hi": "मैं एक स्पष्ट निर्देश चार्ट बनाना चाहती हूँ।",
+      "ar": "أريد أن أعدّ مخطط تعليمات واضحًا.",
+      "ru": "Я хочу сделать понятную схему с инструкциями.",
+      "tr": "Açık bir talimat şeması yapmak istiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "还可以在桶上贴颜色标签。",
+     "tr": {
+      "vi": "Còn có thể dán nhãn màu lên thùng nữa.",
+      "en": "We can also put colored labels on the bins.",
+      "es": "También podemos poner etiquetas de colores en los contenedores.",
+      "pt": "Também podemos colocar etiquetas coloridas nas lixeiras.",
+      "fr": "On peut aussi mettre des étiquettes de couleur sur les poubelles.",
+      "de": "Wir können auch farbige Etiketten auf die Tonnen kleben.",
+      "id": "Kita juga bisa menempelkan label berwarna di tempat sampah.",
+      "th": "ยังติดป้ายสีบนถังได้ด้วย",
+      "ja": "ごみ箱に色のラベルを貼ることもできます。",
+      "ko": "쓰레기통에 색깔 라벨을 붙일 수도 있어요.",
+      "hi": "डिब्बों पर रंगीन लेबल भी लगा सकते हैं।",
+      "ar": "يمكننا أيضًا وضع ملصقات ملونة على الصناديق.",
+      "ru": "Можно также наклеить на баки цветные этикетки.",
+      "tr": "Kutulara renkli etiketler de yapıştırabiliriz."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "周末我们先教孩子们分类。",
+     "tr": {
+      "vi": "Cuối tuần chúng ta dạy trẻ em phân loại trước.",
+      "en": "This weekend we'll first teach the children to sort.",
+      "es": "Este fin de semana primero enseñaremos a los niños a clasificar.",
+      "pt": "Neste fim de semana, primeiro ensinaremos as crianças a separar.",
+      "fr": "Ce week-end, nous apprendrons d'abord aux enfants à trier.",
+      "de": "Am Wochenende bringen wir zuerst den Kindern das Trennen bei.",
+      "id": "Akhir pekan ini kita ajari anak-anak memilah dulu.",
+      "th": "สุดสัปดาห์นี้เราสอนเด็ก ๆ แยกขยะก่อนค่ะ",
+      "ja": "週末にまず子供たちに分別を教えましょう。",
+      "ko": "주말에 먼저 아이들에게 분리하는 법을 가르쳐요.",
+      "hi": "इस सप्ताहांत हम पहले बच्चों को अलग करना सिखाएँगे।",
+      "ar": "في نهاية هذا الأسبوع سنعلّم الأطفال الفرز أولًا.",
+      "ru": "В эти выходные мы сначала научим детей сортировать.",
+      "tr": "Bu hafta sonu önce çocuklara ayırmayı öğretelim."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "孩子学会了，会提醒父母。",
+     "tr": {
+      "vi": "Trẻ em học được rồi sẽ nhắc cha mẹ.",
+      "en": "Once children learn, they will remind their parents.",
+      "es": "Cuando los niños aprendan, se lo recordarán a sus padres.",
+      "pt": "Quando as crianças aprenderem, vão lembrar os pais.",
+      "fr": "Quand les enfants auront appris, ils le rappelleront à leurs parents.",
+      "de": "Wenn die Kinder es gelernt haben, werden sie ihre Eltern daran erinnern.",
+      "id": "Setelah anak-anak bisa, mereka akan mengingatkan orang tua.",
+      "th": "พอเด็ก ๆ เรียนรู้แล้ว พวกเขาจะเตือนพ่อแม่",
+      "ja": "子供たちが覚えたら、親に注意してくれます。",
+      "ko": "아이들이 배우면 부모님께 알려 줄 거예요.",
+      "hi": "बच्चे सीख जाएँगे तो माता-पिता को याद दिलाएँगे।",
+      "ar": "عندما يتعلم الأطفال، سيذكّرون والديهم.",
+      "ru": "Когда дети научатся, они будут напоминать родителям.",
+      "tr": "Çocuklar öğrendiğinde anne babalarına hatırlatacaklar."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "回收站离小区也近。",
+     "tr": {
+      "vi": "Trạm tái chế cách khu dân cư cũng không xa.",
+      "en": "The recycling station isn't far from the neighborhood either.",
+      "es": "La estación de reciclaje tampoco está lejos del barrio.",
+      "pt": "A estação de reciclagem também não fica longe do bairro.",
+      "fr": "La station de recyclage n'est pas loin du quartier non plus.",
+      "de": "Die Recyclingstation ist auch nicht weit von der Wohnanlage entfernt.",
+      "id": "Stasiun daur ulang juga tidak jauh dari lingkungan kita.",
+      "th": "สถานีรีไซเคิลก็อยู่ไม่ไกลจากชุมชนค่ะ",
+      "ja": "リサイクルステーションも地区から遠くありません。",
+      "ko": "재활용 센터도 동네에서 멀지 않아요.",
+      "hi": "रीसाइक्लिंग स्टेशन भी मोहल्ले से दूर नहीं है।",
+      "ar": "محطة إعادة التدوير ليست بعيدة عن الحي أيضًا.",
+      "ru": "Пункт переработки тоже недалеко от района.",
+      "tr": "Geri dönüşüm istasyonu da mahalleden uzak değil."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "旧衣服可以捐给需要的人。",
+     "tr": {
+      "vi": "Quần áo cũ có thể quyên góp cho người cần.",
+      "en": "Old clothes can be donated to people who need them.",
+      "es": "La ropa vieja se puede donar a quienes la necesitan.",
+      "pt": "Roupas velhas podem ser doadas a quem precisa.",
+      "fr": "Les vieux vêtements peuvent être donnés à ceux qui en ont besoin.",
+      "de": "Alte Kleidung kann man Menschen spenden, die sie brauchen.",
+      "id": "Pakaian lama bisa disumbangkan kepada yang membutuhkan.",
+      "th": "เสื้อผ้าเก่าบริจาคให้ผู้ที่ต้องการได้",
+      "ja": "古い服は必要な人に寄付できます。",
+      "ko": "헌 옷은 필요한 사람들에게 기부할 수 있어요.",
+      "hi": "पुराने कपड़े ज़रूरतमंद लोगों को दान किए जा सकते हैं।",
+      "ar": "يمكن التبرع بالملابس القديمة لمن يحتاجونها.",
+      "ru": "Старую одежду можно отдать тем, кто в ней нуждается.",
+      "tr": "Eski giysiler ihtiyacı olanlara bağışlanabilir."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "一个月后我们检查效果。",
+     "tr": {
+      "vi": "Một tháng sau chúng ta kiểm tra hiệu quả.",
+      "en": "After a month we'll check the results.",
+      "es": "Después de un mes comprobaremos los resultados.",
+      "pt": "Depois de um mês, verificaremos os resultados.",
+      "fr": "Après un mois, nous vérifierons les résultats.",
+      "de": "Nach einem Monat prüfen wir die Wirkung.",
+      "id": "Sebulan kemudian kita periksa hasilnya.",
+      "th": "หนึ่งเดือนต่อมาเราตรวจสอบผลกันค่ะ",
+      "ja": "一か月後に効果を確認しましょう。",
+      "ko": "한 달 뒤에 효과를 확인해요.",
+      "hi": "एक महीने बाद हम परिणाम जाँचेंगे।",
+      "ar": "بعد شهر سنتحقق من النتائج.",
+      "ru": "Через месяц мы проверим результат.",
+      "tr": "Bir ay sonra sonucu kontrol edeceğiz."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "如果有效，就推广到别的楼。",
+     "tr": {
+      "vi": "Nếu hiệu quả, sẽ mở rộng sang các tòa nhà khác.",
+      "en": "If it works, we'll extend it to other buildings.",
+      "es": "Si funciona, lo extenderemos a otros edificios.",
+      "pt": "Se funcionar, vamos estender para outros prédios.",
+      "fr": "Si ça marche, nous l'étendrons à d'autres bâtiments.",
+      "de": "Wenn es wirkt, führen wir es auch in anderen Gebäuden ein.",
+      "id": "Kalau berhasil, kita perluas ke gedung lain.",
+      "th": "ถ้าได้ผล ก็ขยายไปยังอาคารอื่น",
+      "ja": "効果があれば、ほかの建物にも広げましょう。",
+      "ko": "효과가 있으면 다른 건물로도 확대해요.",
+      "hi": "अगर यह कारगर हुआ तो इसे अन्य इमारतों तक बढ़ाएँगे।",
+      "ar": "إذا نجح الأمر، سنعمّمه على مبانٍ أخرى.",
+      "ru": "Если это сработает, распространим на другие дома.",
+      "tr": "İşe yararsa başka binalara da yayacağız."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 2,
+     "type": "q",
+     "q": "很多人分不清什么？",
+     "qTr": {
+      "vi": "Nhiều người không phân biệt được gì?",
+      "en": "What can many people not tell apart?",
+      "es": "¿Qué no distingue mucha gente?",
+      "pt": "O que muita gente não distingue?",
+      "fr": "Qu'est-ce que beaucoup de gens ne distinguent pas ?",
+      "de": "Was können viele Leute nicht unterscheiden?",
+      "id": "Apa yang tidak bisa dibedakan banyak orang?",
+      "th": "หลายคนแยกอะไรไม่ออก",
+      "ja": "多くの人は何を区別できませんか？",
+      "ko": "많은 사람은 무엇을 구분하지 못하나요?",
+      "hi": "बहुत से लोग किसमें अंतर नहीं कर पाते?",
+      "ar": "ما الذي لا يميزه كثير من الناس؟",
+      "ru": "Что многие люди не отличают?",
+      "tr": "Birçok kişi neyi ayırt edemiyor?"
+     },
+     "options": [
+      "塑料和纸",
+      "水和茶",
+      "书和报纸"
+     ],
+     "answer": 0,
+     "why": "Carlos: «很多人还分不清塑料和纸。» → 塑料和纸"
+    },
+    {
+     "at": 6,
+     "type": "tap",
+     "line": 6,
+     "extra": [
+      "学校",
+      "市场"
+     ]
+    },
+    {
+     "at": 9,
+     "type": "q",
+     "q": "他们什么时候检查效果？",
+     "qTr": {
+      "vi": "Khi nào họ kiểm tra hiệu quả?",
+      "en": "When will they check the results?",
+      "es": "¿Cuándo comprobarán los resultados?",
+      "pt": "Quando eles verificarão os resultados?",
+      "fr": "Quand vérifieront-ils les résultats ?",
+      "de": "Wann prüfen sie die Wirkung?",
+      "id": "Kapan mereka memeriksa hasilnya?",
+      "th": "พวกเขาตรวจสอบผลเมื่อไร",
+      "ja": "彼らはいつ効果を確認しますか？",
+      "ko": "그들은 언제 효과를 확인하나요?",
+      "hi": "वे परिणाम कब जाँचेंगे?",
+      "ar": "متى سيتحققون من النتائج؟",
+      "ru": "Когда они проверят результат?",
+      "tr": "Sonucu ne zaman kontrol edecekler?"
+     },
+     "options": [
+      "一周后",
+      "一个月后",
+      "一年后"
+     ],
+     "answer": 1,
+     "why": "Ama: «一个月后我们检查效果。» → 一个月后"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "垃圾桶太乱了",
+       "m": {
+        "vi": "thùng rác lộn xộn quá",
+        "en": "the rubbish bins are too messy",
+        "es": "los contenedores están muy desordenados",
+        "pt": "as lixeiras estão muito bagunçadas",
+        "fr": "les poubelles sont trop en désordre",
+        "de": "die Mülltonnen sind zu unordentlich",
+        "id": "tempat sampah terlalu berantakan",
+        "th": "ถังขยะเละเทะเกินไป",
+        "ja": "ごみ箱は散らかりすぎています",
+        "ko": "쓰레기통이 너무 지저분해요",
+        "hi": "कचरे के डिब्बे बहुत अस्त-व्यस्त हैं",
+        "ar": "صناديق النفايات فوضوية جدًا",
+        "ru": "мусорные баки слишком захламлены",
+        "tr": "çöp kutuları çok dağınık"
+       }
+      },
+      {
+       "zh": "颜色标签",
+       "m": {
+        "vi": "nhãn màu",
+        "en": "colored labels",
+        "es": "etiquetas de colores",
+        "pt": "etiquetas coloridas",
+        "fr": "étiquettes de couleur",
+        "de": "farbige Etiketten",
+        "id": "label berwarna",
+        "th": "ป้ายสี",
+        "ja": "色のラベル",
+        "ko": "색깔 라벨",
+        "hi": "रंगीन लेबल",
+        "ar": "ملصقات ملونة",
+        "ru": "цветные этикетки",
+        "tr": "renkli etiketler"
+       }
+      },
+      {
+       "zh": "教孩子们分类",
+       "m": {
+        "vi": "dạy trẻ em phân loại",
+        "en": "teach the children to sort",
+        "es": "enseñar a los niños a clasificar",
+        "pt": "ensinar as crianças a separar",
+        "fr": "apprendre aux enfants à trier",
+        "de": "den Kindern das Trennen beibringen",
+        "id": "mengajari anak-anak memilah",
+        "th": "สอนเด็ก ๆ แยกขยะ",
+        "ja": "子供たちに分別を教える",
+        "ko": "아이들에게 분리하는 법을 가르치다",
+        "hi": "बच्चों को अलग करना सिखाना",
+        "ar": "تعليم الأطفال الفرز",
+        "ru": "научить детей сортировать",
+        "tr": "çocuklara ayırmayı öğretmek"
+       }
+      },
+      {
+       "zh": "检查效果",
+       "m": {
+        "vi": "kiểm tra hiệu quả",
+        "en": "check the results",
+        "es": "comprobar los resultados",
+        "pt": "verificar os resultados",
+        "fr": "vérifier les résultats",
+        "de": "die Wirkung prüfen",
+        "id": "memeriksa hasilnya",
+        "th": "ตรวจสอบผล",
+        "ja": "効果を確認する",
+        "ko": "효과를 확인하다",
+        "hi": "परिणाम जाँचना",
+        "ar": "التحقق من النتائج",
+        "ru": "проверить результат",
+        "tr": "sonucu kontrol etmek"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-linju-zaoyin",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "🔊",
+   "title": "楼上的噪音",
+   "titleTr": {
+    "vi": "Tiếng ồn ở tầng trên",
+    "en": "The noise upstairs",
+    "es": "El ruido de arriba",
+    "pt": "O barulho do andar de cima",
+    "fr": "Le bruit à l'étage du dessus",
+    "de": "Der Lärm von oben",
+    "id": "Kebisingan di lantai atas",
+    "th": "เสียงดังจากชั้นบน",
+    "ja": "上の階の騒音",
+    "ko": "위층 소음",
+    "hi": "ऊपर का शोर",
+    "ar": "الضوضاء في الطابق العلوي",
+    "ru": "Шум сверху",
+    "tr": "Üst kattaki gürültü"
+   },
+   "lines": [
+    {
+     "who": "ama",
+     "zh": "楼上昨晚半夜还在装修。",
+     "tr": {
+      "vi": "Tầng trên tối qua nửa đêm vẫn còn sửa nhà.",
+      "en": "Upstairs they were still renovating at midnight last night.",
+      "es": "Arriba anoche a medianoche todavía estaban renovando.",
+      "pt": "No andar de cima, ontem à meia-noite ainda estavam reformando.",
+      "fr": "À l'étage du dessus, hier à minuit, ils rénovaient encore.",
+      "de": "Oben wurde gestern um Mitternacht noch renoviert.",
+      "id": "Di lantai atas tadi malam tengah malam masih merenovasi.",
+      "th": "ชั้นบนเมื่อคืนเที่ยงคืนยังซ่อมแซมบ้านอยู่ค่ะ",
+      "ja": "上の階では昨夜真夜中もリフォームしていました。",
+      "ko": "위층에서는 어젯밤 자정에도 인테리어 공사를 하고 있었어요.",
+      "hi": "ऊपर कल आधी रात को भी नवीनीकरण चल रहा था।",
+      "ar": "في الطابق العلوي كانوا ما زالوا يجددون عند منتصف الليل أمس.",
+      "ru": "Сверху вчера в полночь всё ещё делали ремонт.",
+      "tr": "Üst katta dün gece yarısı hâlâ tadilat yapılıyordu."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "噪音让你睡不着觉吗？",
+     "tr": {
+      "vi": "Tiếng ồn khiến bạn không ngủ được à?",
+      "en": "Did the noise keep you from sleeping?",
+      "es": "¿El ruido no te dejó dormir?",
+      "pt": "O barulho não deixou você dormir?",
+      "fr": "Le bruit t'a-t-il empêchée de dormir ?",
+      "de": "Hat dich der Lärm vom Schlafen abgehalten?",
+      "id": "Apakah kebisingan membuatmu tidak bisa tidur?",
+      "th": "เสียงดังทำให้คุณนอนไม่หลับหรือ",
+      "ja": "騒音で眠れなかったのですか？",
+      "ko": "소음 때문에 잠을 못 잤어요?",
+      "hi": "क्या शोर के कारण तुम्हें नींद नहीं आई?",
+      "ar": "هل منعتك الضوضاء من النوم؟",
+      "ru": "Шум не давал тебе спать?",
+      "tr": "Gürültü uyumanı engelledi mi?"
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "是的，我今天工作没精神。",
+     "tr": {
+      "vi": "Đúng vậy, hôm nay tôi làm việc không có tinh thần.",
+      "en": "Yes, I have no energy for work today.",
+      "es": "Sí, hoy no tengo energía para trabajar.",
+      "pt": "Sim, hoje estou sem energia para trabalhar.",
+      "fr": "Oui, je n'ai pas d'énergie pour travailler aujourd'hui.",
+      "de": "Ja, ich habe heute keine Energie für die Arbeit.",
+      "id": "Ya, hari ini saya tidak bersemangat bekerja.",
+      "th": "ใช่ค่ะ วันนี้ฉันทำงานไม่มีแรงเลย",
+      "ja": "はい、今日は仕事をする元気がありません。",
+      "ko": "네, 오늘 일할 기운이 없어요.",
+      "hi": "हाँ, आज काम करने की ऊर्जा नहीं है।",
+      "ar": "نعم، ليس لدي طاقة للعمل اليوم.",
+      "ru": "Да, у меня сегодня нет сил работать.",
+      "tr": "Evet, bugün çalışacak hâlim yok."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "先和邻居谈谈吧。",
+     "tr": {
+      "vi": "Trước hết hãy nói chuyện với hàng xóm nhé.",
+      "en": "Talk to the neighbor first.",
+      "es": "Habla primero con el vecino.",
+      "pt": "Converse primeiro com o vizinho.",
+      "fr": "Parle d'abord au voisin.",
+      "de": "Sprich zuerst mit dem Nachbarn.",
+      "id": "Bicaralah dulu dengan tetangga.",
+      "th": "คุยกับเพื่อนบ้านก่อนเถอะ",
+      "ja": "まず近所の人と話してみてください。",
+      "ko": "먼저 이웃과 이야기해 보세요.",
+      "hi": "पहले पड़ोसी से बात करो।",
+      "ar": "تحدثي مع الجار أولًا.",
+      "ru": "Сначала поговори с соседом.",
+      "tr": "Önce komşuyla konuş."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我写了一张友好的纸条。",
+     "tr": {
+      "vi": "Tôi đã viết một tờ giấy nhắn thân thiện.",
+      "en": "I wrote a friendly note.",
+      "es": "Escribí una nota amistosa.",
+      "pt": "Escrevi um bilhete amigável.",
+      "fr": "J'ai écrit un mot amical.",
+      "de": "Ich habe eine freundliche Notiz geschrieben.",
+      "id": "Saya menulis catatan yang ramah.",
+      "th": "ฉันเขียนโน้ตที่เป็นมิตรไว้ค่ะ",
+      "ja": "親しみのあるメモを書きました。",
+      "ko": "친근한 쪽지를 썼어요.",
+      "hi": "मैंने एक मैत्रीपूर्ण नोट लिखा।",
+      "ar": "كتبت ملاحظة ودية.",
+      "ru": "Я написала дружелюбную записку.",
+      "tr": "Dostane bir not yazdım."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "也可以请物业帮忙沟通。",
+     "tr": {
+      "vi": "Cũng có thể nhờ ban quản lý giúp trao đổi.",
+      "en": "You can also ask the property management to help communicate.",
+      "es": "También puedes pedir a la administración que ayude a comunicarse.",
+      "pt": "Você também pode pedir à administração do prédio para ajudar na comunicação.",
+      "fr": "Tu peux aussi demander à la gestion de l'immeuble d'aider à communiquer.",
+      "de": "Du kannst auch die Hausverwaltung bitten, bei der Kommunikation zu helfen.",
+      "id": "Kamu juga bisa meminta pengelola gedung membantu berkomunikasi.",
+      "th": "ขอให้ฝ่ายบริหารอาคารช่วยสื่อสารก็ได้",
+      "ja": "管理会社に連絡の手伝いを頼むこともできます。",
+      "ko": "관리사무소에 소통을 도와 달라고 할 수도 있어요.",
+      "hi": "तुम संपत्ति प्रबंधन से संवाद में मदद के लिए भी कह सकती हो।",
+      "ar": "يمكنك أيضًا أن تطلبي من إدارة المبنى المساعدة في التواصل.",
+      "ru": "Можно также попросить управляющую компанию помочь с общением.",
+      "tr": "Site yönetiminden iletişimde yardım da isteyebilirsin."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "邻居道歉了，说九点后停工。",
+     "tr": {
+      "vi": "Hàng xóm đã xin lỗi và nói sau chín giờ sẽ dừng thi công.",
+      "en": "The neighbor apologized and said work would stop after nine.",
+      "es": "El vecino se disculpó y dijo que la obra pararía después de las nueve.",
+      "pt": "O vizinho pediu desculpas e disse que a obra pararia depois das nove.",
+      "fr": "Le voisin s'est excusé et a dit que les travaux s'arrêteraient après neuf heures.",
+      "de": "Der Nachbar hat sich entschuldigt und gesagt, nach neun Uhr werde die Arbeit eingestellt.",
+      "id": "Tetangga meminta maaf dan bilang pekerjaan berhenti setelah jam sembilan.",
+      "th": "เพื่อนบ้านขอโทษแล้ว และบอกว่าหลังสามทุ่มจะหยุดงานค่ะ",
+      "ja": "近所の人は謝って、九時以降は工事を止めると言いました。",
+      "ko": "이웃이 사과하고 9시 이후에는 공사를 멈추겠다고 했어요.",
+      "hi": "पड़ोसी ने माफ़ी माँगी और कहा कि नौ बजे के बाद काम बंद हो जाएगा।",
+      "ar": "اعتذر الجار وقال إن العمل سيتوقف بعد التاسعة.",
+      "ru": "Сосед извинился и сказал, что после девяти работы прекратятся.",
+      "tr": "Komşu özür diledi ve dokuzdan sonra işin duracağını söyledi."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "这样解决比吵架好多了。",
+     "tr": {
+      "vi": "Giải quyết như vậy tốt hơn cãi nhau nhiều.",
+      "en": "Solving it this way is much better than arguing.",
+      "es": "Resolverlo así es mucho mejor que discutir.",
+      "pt": "Resolver assim é muito melhor do que brigar.",
+      "fr": "Résoudre cela ainsi vaut bien mieux que se disputer.",
+      "de": "Es so zu lösen ist viel besser als zu streiten.",
+      "id": "Menyelesaikan seperti ini jauh lebih baik daripada bertengkar.",
+      "th": "แก้แบบนี้ดีกว่าทะเลาะกันมาก",
+      "ja": "こう解決するほうが喧嘩よりずっといいです。",
+      "ko": "이렇게 해결하는 것이 다투는 것보다 훨씬 좋아요.",
+      "hi": "इस तरह सुलझाना झगड़ने से कहीं बेहतर है।",
+      "ar": "حل الأمر بهذه الطريقة أفضل بكثير من الشجار.",
+      "ru": "Решить так гораздо лучше, чем ссориться.",
+      "tr": "Böyle çözmek tartışmaktan çok daha iyi."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "他还送了我一盒水果。",
+     "tr": {
+      "vi": "Anh ấy còn tặng tôi một hộp trái cây nữa.",
+      "en": "He even gave me a box of fruit.",
+      "es": "Incluso me regaló una caja de fruta.",
+      "pt": "Ele ainda me deu uma caixa de frutas.",
+      "fr": "Il m'a même offert une boîte de fruits.",
+      "de": "Er hat mir sogar eine Schachtel Obst geschenkt.",
+      "id": "Dia bahkan memberi saya sekotak buah.",
+      "th": "เขายังให้ผลไม้ฉันหนึ่งกล่องด้วยค่ะ",
+      "ja": "果物の箱までくれました。",
+      "ko": "과일 한 상자까지 줬어요.",
+      "hi": "उसने मुझे फलों का एक डिब्बा भी दिया।",
+      "ar": "لقد أهداني حتى صندوقًا من الفاكهة.",
+      "ru": "Он даже подарил мне коробку фруктов.",
+      "tr": "Bana bir kutu meyve bile verdi."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "互相理解，邻里关系更好。",
+     "tr": {
+      "vi": "Hiểu nhau thì quan hệ hàng xóm sẽ tốt hơn.",
+      "en": "Mutual understanding makes neighborly relations better.",
+      "es": "Entenderse mutuamente mejora la relación entre vecinos.",
+      "pt": "Entender-se mutuamente melhora a relação entre vizinhos.",
+      "fr": "Se comprendre mutuellement améliore les relations de voisinage.",
+      "de": "Gegenseitiges Verständnis verbessert die Nachbarschaftsbeziehungen.",
+      "id": "Saling memahami membuat hubungan bertetangga lebih baik.",
+      "th": "เข้าใจกัน ความสัมพันธ์เพื่อนบ้านก็ดีขึ้น",
+      "ja": "互いに理解すれば、近所の関係は良くなります。",
+      "ko": "서로 이해하면 이웃 관계가 더 좋아져요.",
+      "hi": "आपसी समझ से पड़ोसी संबंध बेहतर होते हैं।",
+      "ar": "التفاهم المتبادل يجعل علاقات الجيران أفضل.",
+      "ru": "Взаимопонимание улучшает отношения между соседями.",
+      "tr": "Karşılıklı anlayış komşuluk ilişkilerini iyileştirir."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 2,
+     "type": "q",
+     "q": "阿玛为什么睡不着觉？",
+     "qTr": {
+      "vi": "Vì sao Ama không ngủ được?",
+      "en": "Why couldn't Ama sleep?",
+      "es": "¿Por qué no pudo dormir Ama?",
+      "pt": "Por que Ama não conseguiu dormir?",
+      "fr": "Pourquoi Ama n'a-t-elle pas pu dormir ?",
+      "de": "Warum konnte Ama nicht schlafen?",
+      "id": "Mengapa Ama tidak bisa tidur?",
+      "th": "ทำไมอามานอนไม่หลับ",
+      "ja": "アマはなぜ眠れなかったのですか？",
+      "ko": "아마는 왜 잠을 못 잤나요?",
+      "hi": "अमा को नींद क्यों नहीं आई?",
+      "ar": "لماذا لم تستطع أما النوم؟",
+      "ru": "Почему Ама не могла спать?",
+      "tr": "Ama neden uyuyamadı?"
+     },
+     "options": [
+      "楼上半夜装修",
+      "她喝了咖啡",
+      "她看电影太晚"
+     ],
+     "answer": 0,
+     "why": "Ama: «楼上昨晚半夜还在装修。» → 楼上半夜装修"
+    },
+    {
+     "at": 3,
+     "type": "tap",
+     "line": 3,
+     "extra": [
+      "生气",
+      "吵架"
+     ]
+    },
+    {
+     "at": 8,
+     "type": "q",
+     "q": "邻居答应什么时候停工？",
+     "qTr": {
+      "vi": "Hàng xóm hứa khi nào dừng thi công?",
+      "en": "When did the neighbor promise to stop the work?",
+      "es": "¿Cuándo prometió el vecino parar la obra?",
+      "pt": "Quando o vizinho prometeu parar a obra?",
+      "fr": "Quand le voisin a-t-il promis d'arrêter les travaux ?",
+      "de": "Wann hat der Nachbar versprochen, die Arbeit einzustellen?",
+      "id": "Kapan tetangga berjanji menghentikan pekerjaan?",
+      "th": "เพื่อนบ้านสัญญาว่าจะหยุดงานเมื่อไร",
+      "ja": "近所の人はいつ工事を止めると約束しましたか？",
+      "ko": "이웃은 언제 공사를 멈추겠다고 약속했나요?",
+      "hi": "पड़ोसी ने काम कब बंद करने का वादा किया?",
+      "ar": "متى وعد الجار بإيقاف العمل؟",
+      "ru": "Когда сосед пообещал прекратить работы?",
+      "tr": "Komşu işi ne zaman durduracağına söz verdi?"
+     },
+     "options": [
+      "七点后",
+      "八点后",
+      "九点后"
+     ],
+     "answer": 2,
+     "why": "Ama: «邻居道歉了，说九点后停工。» → 九点后"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "半夜还在装修",
+       "m": {
+        "vi": "nửa đêm vẫn còn sửa nhà",
+        "en": "still renovating at midnight",
+        "es": "todavía renovando a medianoche",
+        "pt": "ainda reformando à meia-noite",
+        "fr": "rénovant encore à minuit",
+        "de": "um Mitternacht noch renovieren",
+        "id": "tengah malam masih merenovasi",
+        "th": "เที่ยงคืนยังซ่อมแซมบ้านอยู่",
+        "ja": "真夜中もリフォームしていました",
+        "ko": "자정에도 인테리어 공사를 하고 있었어요",
+        "hi": "आधी रात को भी नवीनीकरण चल रहा था",
+        "ar": "ما زالوا يجددون عند منتصف الليل",
+        "ru": "в полночь всё ещё делали ремонт",
+        "tr": "gece yarısı hâlâ tadilat yapılıyordu"
+       }
+      },
+      {
+       "zh": "睡不着觉",
+       "m": {
+        "vi": "không ngủ được",
+        "en": "can't sleep",
+        "es": "no poder dormir",
+        "pt": "não conseguir dormir",
+        "fr": "ne pas pouvoir dormir",
+        "de": "nicht schlafen können",
+        "id": "tidak bisa tidur",
+        "th": "นอนไม่หลับ",
+        "ja": "眠れない",
+        "ko": "잠을 못 자다",
+        "hi": "नींद नहीं आना",
+        "ar": "لا تستطيع النوم",
+        "ru": "не мочь спать",
+        "tr": "uyuyamamak"
+       }
+      },
+      {
+       "zh": "友好的纸条",
+       "m": {
+        "vi": "tờ giấy nhắn thân thiện",
+        "en": "friendly note",
+        "es": "nota amistosa",
+        "pt": "bilhete amigável",
+        "fr": "mot amical",
+        "de": "freundliche Notiz",
+        "id": "catatan yang ramah",
+        "th": "โน้ตที่เป็นมิตร",
+        "ja": "親しみのあるメモ",
+        "ko": "친근한 쪽지",
+        "hi": "मैत्रीपूर्ण नोट",
+        "ar": "ملاحظة ودية",
+        "ru": "дружелюбная записка",
+        "tr": "dostane not"
+       }
+      },
+      {
+       "zh": "九点后停工",
+       "m": {
+        "vi": "sau chín giờ dừng thi công",
+        "en": "work stops after nine",
+        "es": "la obra para después de las nueve",
+        "pt": "a obra para depois das nove",
+        "fr": "les travaux s'arrêtent après neuf heures",
+        "de": "nach neun Uhr wird die Arbeit eingestellt",
+        "id": "pekerjaan berhenti setelah jam sembilan",
+        "th": "หลังสามทุ่มหยุดงาน",
+        "ja": "九時以降は工事を止める",
+        "ko": "9시 이후에는 공사를 멈추다",
+        "hi": "नौ बजे के बाद काम बंद हो जाएगा",
+        "ar": "العمل يتوقف بعد التاسعة",
+        "ru": "после девяти работы прекратятся",
+        "tr": "dokuzdan sonra iş duracak"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-mai-ershou-che",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "🚗",
+   "title": "买二手车要小心",
+   "titleTr": {
+    "vi": "Mua xe cũ phải cẩn thận",
+    "en": "Be careful when buying a used car",
+    "es": "Hay que tener cuidado al comprar un coche usado",
+    "pt": "É preciso cuidado ao comprar um carro usado",
+    "fr": "Il faut être prudent en achetant une voiture d'occasion",
+    "de": "Beim Kauf eines Gebrauchtwagens muss man vorsichtig sein",
+    "id": "Hati-hati saat membeli mobil bekas",
+    "th": "ซื้อรถมือสองต้องระวัง",
+    "ja": "中古車を買うときは注意が必要です",
+    "ko": "중고차를 살 때는 조심해야 해요",
+    "hi": "पुरानी कार खरीदते समय सावधान रहना चाहिए",
+    "ar": "يجب الحذر عند شراء سيارة مستعملة",
+    "ru": "При покупке подержанной машины нужно быть осторожным",
+    "tr": "İkinci el araba alırken dikkatli olmak gerekir"
+   },
+   "lines": [
+    {
+     "who": "ama",
+     "zh": "我看中了一辆二手车。",
+     "tr": {
+      "vi": "Tôi đã ưng ý một chiếc xe cũ.",
+      "en": "I've set my eye on a used car.",
+      "es": "Me ha gustado un coche usado.",
+      "pt": "Gostei de um carro usado.",
+      "fr": "J'ai repéré une voiture d'occasion.",
+      "de": "Mir gefällt ein Gebrauchtwagen.",
+      "id": "Saya naksir sebuah mobil bekas.",
+      "th": "ฉันถูกใจรถมือสองคันหนึ่งค่ะ",
+      "ja": "中古車が一台気に入りました。",
+      "ko": "중고차 한 대가 마음에 들어요.",
+      "hi": "मुझे एक पुरानी कार पसंद आई है।",
+      "ar": "أعجبتني سيارة مستعملة.",
+      "ru": "Мне приглянулась одна подержанная машина.",
+      "tr": "Bir ikinci el arabayı gözüme kestirdim."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "价格便宜，但要检查发动机。",
+     "tr": {
+      "vi": "Giá rẻ, nhưng phải kiểm tra động cơ.",
+      "en": "The price is cheap, but you must check the engine.",
+      "es": "El precio es barato, pero hay que revisar el motor.",
+      "pt": "O preço é barato, mas é preciso verificar o motor.",
+      "fr": "Le prix est bas, mais il faut vérifier le moteur.",
+      "de": "Der Preis ist günstig, aber man muss den Motor prüfen.",
+      "id": "Harganya murah, tapi harus memeriksa mesinnya.",
+      "th": "ราคาถูก แต่ต้องตรวจเครื่องยนต์",
+      "ja": "値段は安いですが、エンジンを点検しなければなりません。",
+      "ko": "가격은 싸지만 엔진을 점검해야 해요.",
+      "hi": "कीमत सस्ती है, लेकिन इंजन की जाँच करनी चाहिए।",
+      "ar": "السعر رخيص، لكن يجب فحص المحرك.",
+      "ru": "Цена низкая, но нужно проверить двигатель.",
+      "tr": "Fiyatı ucuz ama motoru kontrol etmek gerekir."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "卖家说车只开了三年。",
+     "tr": {
+      "vi": "Người bán nói xe chỉ chạy ba năm thôi.",
+      "en": "The seller says the car has only been driven for three years.",
+      "es": "El vendedor dice que el coche solo se ha usado tres años.",
+      "pt": "O vendedor diz que o carro só foi usado por três anos.",
+      "fr": "Le vendeur dit que la voiture n'a roulé que trois ans.",
+      "de": "Der Verkäufer sagt, das Auto wurde nur drei Jahre gefahren.",
+      "id": "Penjual bilang mobil itu baru dipakai tiga tahun.",
+      "th": "ผู้ขายบอกว่ารถขับมาแค่สามปีค่ะ",
+      "ja": "売り手は車は三年しか走っていないと言っています。",
+      "ko": "판매자는 차를 3년만 탔다고 해요.",
+      "hi": "विक्रेता का कहना है कि कार सिर्फ़ तीन साल चली है।",
+      "ar": "يقول البائع إن السيارة قيدت ثلاث سنوات فقط.",
+      "ru": "Продавец говорит, что на машине ездили только три года.",
+      "tr": "Satıcı arabanın sadece üç yıl kullanıldığını söylüyor."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "我们应该请师傅一起看。",
+     "tr": {
+      "vi": "Chúng ta nên mời thợ cùng xem.",
+      "en": "We should ask a mechanic to look at it with us.",
+      "es": "Deberíamos pedir a un mecánico que lo revise con nosotros.",
+      "pt": "Devemos pedir a um mecânico para olhar com a gente.",
+      "fr": "Nous devrions demander à un mécanicien de la regarder avec nous.",
+      "de": "Wir sollten einen Mechaniker bitten, sie mit uns anzusehen.",
+      "id": "Kita sebaiknya meminta montir ikut melihat.",
+      "th": "เราควรชวนช่างมาดูด้วยกัน",
+      "ja": "整備士に一緒に見てもらうべきです。",
+      "ko": "정비사에게 함께 봐 달라고 해야 해요.",
+      "hi": "हमें मैकेनिक को साथ में देखने के लिए कहना चाहिए।",
+      "ar": "يجب أن نطلب من فني أن ينظر إليها معنا.",
+      "ru": "Нам стоит попросить механика посмотреть её вместе с нами.",
+      "tr": "Bir tamirciden bizimle bakmasını istemeliyiz."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "师傅发现刹车有点问题。",
+     "tr": {
+      "vi": "Thợ phát hiện phanh có chút vấn đề.",
+      "en": "The mechanic found a small problem with the brakes.",
+      "es": "El mecánico encontró un pequeño problema en los frenos.",
+      "pt": "O mecânico encontrou um pequeno problema nos freios.",
+      "fr": "Le mécanicien a trouvé un petit problème de freins.",
+      "de": "Der Mechaniker hat ein kleines Problem mit den Bremsen gefunden.",
+      "id": "Montir menemukan sedikit masalah pada rem.",
+      "th": "ช่างพบว่าเบรกมีปัญหานิดหน่อยค่ะ",
+      "ja": "整備士がブレーキに少し問題を見つけました。",
+      "ko": "정비사가 브레이크에 작은 문제를 발견했어요.",
+      "hi": "मैकेनिक को ब्रेक में छोटी समस्या मिली।",
+      "ar": "اكتشف الفني مشكلة صغيرة في الفرامل.",
+      "ru": "Механик нашёл небольшую проблему с тормозами.",
+      "tr": "Tamirci frenlerde küçük bir sorun buldu."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "修刹车大概需要八百块。",
+     "tr": {
+      "vi": "Sửa phanh khoảng cần tám trăm tệ.",
+      "en": "Repairing the brakes will cost about eight hundred yuan.",
+      "es": "Reparar los frenos costará unos ochocientos yuanes.",
+      "pt": "Consertar os freios custará cerca de oitocentos yuans.",
+      "fr": "Réparer les freins coûtera environ huit cents yuans.",
+      "de": "Die Bremsen zu reparieren wird etwa achthundert Yuan kosten.",
+      "id": "Memperbaiki rem kira-kira perlu delapan ratus yuan.",
+      "th": "ซ่อมเบรกต้องใช้ประมาณแปดร้อยหยวน",
+      "ja": "ブレーキの修理には八百元ほどかかります。",
+      "ko": "브레이크 수리에는 약 800위안이 필요해요.",
+      "hi": "ब्रेक की मरम्मत में लगभग आठ सौ युआन लगेंगे।",
+      "ar": "إصلاح الفرامل سيكلف حوالي ثمانمائة يوان.",
+      "ru": "Ремонт тормозов будет стоить около восьмисот юаней.",
+      "tr": "Frenleri tamir etmek yaklaşık sekiz yüz yuan tutacak."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "那我要求卖家降价。",
+     "tr": {
+      "vi": "Vậy tôi yêu cầu người bán giảm giá.",
+      "en": "Then I'll ask the seller to lower the price.",
+      "es": "Entonces pediré al vendedor que baje el precio.",
+      "pt": "Então vou pedir ao vendedor que baixe o preço.",
+      "fr": "Alors je demanderai au vendeur de baisser le prix.",
+      "de": "Dann bitte ich den Verkäufer, den Preis zu senken.",
+      "id": "Kalau begitu saya minta penjual menurunkan harga.",
+      "th": "ถ้าอย่างนั้นฉันจะขอให้ผู้ขายลดราคาค่ะ",
+      "ja": "では、売り手に値下げを求めます。",
+      "ko": "그럼 판매자에게 가격을 낮춰 달라고 할게요.",
+      "hi": "तो मैं विक्रेता से कीमत कम करने को कहूँगी।",
+      "ar": "إذن سأطلب من البائع تخفيض السعر.",
+      "ru": "Тогда я попрошу продавца снизить цену.",
+      "tr": "O hâlde satıcıdan fiyatı düşürmesini isteyeceğim."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "他同意少收五百块。",
+     "tr": {
+      "vi": "Anh ấy đồng ý bớt năm trăm tệ.",
+      "en": "He agreed to charge five hundred yuan less.",
+      "es": "Aceptó cobrar quinientos yuanes menos.",
+      "pt": "Ele concordou em cobrar quinhentos yuans a menos.",
+      "fr": "Il a accepté de faire payer cinq cents yuans de moins.",
+      "de": "Er hat zugestimmt, fünfhundert Yuan weniger zu verlangen.",
+      "id": "Dia setuju mengurangi lima ratus yuan.",
+      "th": "เขาตกลงลดให้ห้าร้อยหยวน",
+      "ja": "彼は五百元安くすることに同意しました。",
+      "ko": "그는 500위안을 덜 받기로 했어요.",
+      "hi": "वह पाँच सौ युआन कम लेने पर सहमत हो गया।",
+      "ar": "وافق على أن يأخذ خمسمائة يوان أقل.",
+      "ru": "Он согласился взять на пятьсот юаней меньше.",
+      "tr": "Beş yüz yuan eksik almayı kabul etti."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "合同里要写清维修责任。",
+     "tr": {
+      "vi": "Trong hợp đồng phải ghi rõ trách nhiệm sửa chữa.",
+      "en": "The contract must clearly state the repair responsibility.",
+      "es": "En el contrato debe quedar clara la responsabilidad de reparación.",
+      "pt": "No contrato deve ficar clara a responsabilidade pelo conserto.",
+      "fr": "Le contrat doit indiquer clairement la responsabilité des réparations.",
+      "de": "Im Vertrag muss die Reparaturverantwortung klar stehen.",
+      "id": "Di kontrak harus tertulis jelas tanggung jawab perbaikan.",
+      "th": "ในสัญญาต้องเขียนความรับผิดชอบในการซ่อมให้ชัดค่ะ",
+      "ja": "契約書に修理の責任をはっきり書かなければなりません。",
+      "ko": "계약서에 수리 책임을 분명히 써야 해요.",
+      "hi": "अनुबंध में मरम्मत की ज़िम्मेदारी स्पष्ट लिखी होनी चाहिए।",
+      "ar": "يجب أن ينص العقد بوضوح على مسؤولية الإصلاح.",
+      "ru": "В договоре нужно чётко прописать ответственность за ремонт.",
+      "tr": "Sözleşmede tamir sorumluluğu açıkça yazmalı."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "签字前再仔细看一遍。",
+     "tr": {
+      "vi": "Trước khi ký hãy xem kỹ lại một lần nữa.",
+      "en": "Read it carefully once more before signing.",
+      "es": "Léelo con cuidado una vez más antes de firmar.",
+      "pt": "Leia com atenção mais uma vez antes de assinar.",
+      "fr": "Relis-le attentivement avant de signer.",
+      "de": "Lies ihn vor dem Unterschreiben noch einmal sorgfältig.",
+      "id": "Baca dengan teliti sekali lagi sebelum menandatangani.",
+      "th": "ก่อนเซ็นอ่านอย่างละเอียดอีกครั้งนะ",
+      "ja": "署名する前にもう一度よく読んでください。",
+      "ko": "서명하기 전에 다시 꼼꼼히 읽어 보세요.",
+      "hi": "हस्ताक्षर करने से पहले एक बार फिर ध्यान से पढ़ लो।",
+      "ar": "اقرئيه بعناية مرة أخرى قبل التوقيع.",
+      "ru": "Перед подписанием прочитай ещё раз внимательно.",
+      "tr": "İmzalamadan önce bir kez daha dikkatlice oku."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 5,
+     "type": "q",
+     "q": "车有什么问题？",
+     "qTr": {
+      "vi": "Xe có vấn đề gì?",
+      "en": "What problem does the car have?",
+      "es": "¿Qué problema tiene el coche?",
+      "pt": "Que problema o carro tem?",
+      "fr": "Quel problème a la voiture ?",
+      "de": "Welches Problem hat das Auto?",
+      "id": "Apa masalah mobilnya?",
+      "th": "รถมีปัญหาอะไร",
+      "ja": "車にはどんな問題がありますか？",
+      "ko": "차에 어떤 문제가 있나요?",
+      "hi": "कार में क्या समस्या है?",
+      "ar": "ما مشكلة السيارة؟",
+      "ru": "Какая проблема у машины?",
+      "tr": "Arabanın ne sorunu var?"
+     },
+     "options": [
+      "发动机坏了",
+      "刹车有点问题",
+      "轮胎没气了"
+     ],
+     "answer": 1,
+     "why": "Ama: «师傅发现刹车有点问题。» → 刹车有点问题"
+    },
+    {
+     "at": 6,
+     "type": "tap",
+     "line": 6,
+     "extra": [
+      "涨价",
+      "退货"
+     ]
+    },
+    {
+     "at": 8,
+     "type": "q",
+     "q": "卖家同意少收多少钱？",
+     "qTr": {
+      "vi": "Người bán đồng ý bớt bao nhiêu tiền?",
+      "en": "How much less did the seller agree to charge?",
+      "es": "¿Cuánto menos aceptó cobrar el vendedor?",
+      "pt": "Quanto a menos o vendedor concordou em cobrar?",
+      "fr": "Combien de moins le vendeur a-t-il accepté de faire payer ?",
+      "de": "Wie viel weniger hat der Verkäufer zugestimmt zu verlangen?",
+      "id": "Berapa pengurangan yang disetujui penjual?",
+      "th": "ผู้ขายตกลงลดให้เท่าไร",
+      "ja": "売り手はいくら安くすることに同意しましたか？",
+      "ko": "판매자는 얼마를 덜 받기로 했나요?",
+      "hi": "विक्रेता कितने कम लेने पर सहमत हुआ?",
+      "ar": "كم وافق البائع على أن يأخذ أقل؟",
+      "ru": "На сколько меньше согласился взять продавец?",
+      "tr": "Satıcı ne kadar eksik almayı kabul etti?"
+     },
+     "options": [
+      "三百块",
+      "五百块",
+      "八百块"
+     ],
+     "answer": 1,
+     "why": "Carlos: «他同意少收五百块。» → 五百块"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "二手车",
+       "m": {
+        "vi": "xe cũ",
+        "en": "used car",
+        "es": "coche usado",
+        "pt": "carro usado",
+        "fr": "voiture d'occasion",
+        "de": "Gebrauchtwagen",
+        "id": "mobil bekas",
+        "th": "รถมือสอง",
+        "ja": "中古車",
+        "ko": "중고차",
+        "hi": "पुरानी कार",
+        "ar": "سيارة مستعملة",
+        "ru": "подержанная машина",
+        "tr": "ikinci el araba"
+       }
+      },
+      {
+       "zh": "检查发动机",
+       "m": {
+        "vi": "kiểm tra động cơ",
+        "en": "check the engine",
+        "es": "revisar el motor",
+        "pt": "verificar o motor",
+        "fr": "vérifier le moteur",
+        "de": "den Motor prüfen",
+        "id": "memeriksa mesin",
+        "th": "ตรวจเครื่องยนต์",
+        "ja": "エンジンを点検する",
+        "ko": "엔진을 점검하다",
+        "hi": "इंजन की जाँच करना",
+        "ar": "فحص المحرك",
+        "ru": "проверить двигатель",
+        "tr": "motoru kontrol etmek"
+       }
+      },
+      {
+       "zh": "刹车有点问题",
+       "m": {
+        "vi": "phanh có chút vấn đề",
+        "en": "a small problem with the brakes",
+        "es": "un pequeño problema en los frenos",
+        "pt": "um pequeno problema nos freios",
+        "fr": "un petit problème de freins",
+        "de": "ein kleines Problem mit den Bremsen",
+        "id": "sedikit masalah pada rem",
+        "th": "เบรกมีปัญหานิดหน่อย",
+        "ja": "ブレーキに少し問題",
+        "ko": "브레이크에 작은 문제",
+        "hi": "ब्रेक में छोटी समस्या",
+        "ar": "مشكلة صغيرة في الفرامل",
+        "ru": "небольшая проблема с тормозами",
+        "tr": "frenlerde küçük bir sorun"
+       }
+      },
+      {
+       "zh": "维修责任",
+       "m": {
+        "vi": "trách nhiệm sửa chữa",
+        "en": "repair responsibility",
+        "es": "responsabilidad de reparación",
+        "pt": "responsabilidade pelo conserto",
+        "fr": "responsabilité des réparations",
+        "de": "Reparaturverantwortung",
+        "id": "tanggung jawab perbaikan",
+        "th": "ความรับผิดชอบในการซ่อม",
+        "ja": "修理の責任",
+        "ko": "수리 책임",
+        "hi": "मरम्मत की ज़िम्मेदारी",
+        "ar": "مسؤولية الإصلاح",
+        "ru": "ответственность за ремонт",
+        "tr": "tamir sorumluluğu"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-mianshi-fanyi",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "💼",
+   "title": "翻译工作的面试",
+   "titleTr": {
+    "vi": "Buổi phỏng vấn công việc dịch thuật",
+    "en": "Interview for a translation job",
+    "es": "Entrevista para un trabajo de traducción",
+    "pt": "Entrevista para um trabalho de tradução",
+    "fr": "Entretien pour un poste de traduction",
+    "de": "Vorstellungsgespräch für eine Übersetzerstelle",
+    "id": "Wawancara untuk pekerjaan penerjemah",
+    "th": "สัมภาษณ์งานแปล",
+    "ja": "翻訳の仕事の面接",
+    "ko": "번역 일 면접",
+    "hi": "अनुवाद की नौकरी का इंटरव्यू",
+    "ar": "مقابلة لوظيفة ترجمة",
+    "ru": "Собеседование на работу переводчика",
+    "tr": "Çeviri işi görüşmesi"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "zh": "你为什么想做翻译工作？",
+     "tr": {
+      "vi": "Vì sao bạn muốn làm công việc dịch thuật?",
+      "en": "Why do you want to do translation work?",
+      "es": "¿Por qué quieres trabajar en traducción?",
+      "pt": "Por que você quer trabalhar com tradução?",
+      "fr": "Pourquoi veux-tu faire de la traduction ?",
+      "de": "Warum möchtest du als Übersetzerin arbeiten?",
+      "id": "Mengapa kamu ingin bekerja sebagai penerjemah?",
+      "th": "ทำไมคุณอยากทำงานแปล",
+      "ja": "なぜ翻訳の仕事をしたいのですか？",
+      "ko": "왜 번역 일을 하고 싶어요?",
+      "hi": "तुम अनुवाद का काम क्यों करना चाहती हो?",
+      "ar": "لماذا تريدين العمل في الترجمة؟",
+      "ru": "Почему ты хочешь работать переводчиком?",
+      "tr": "Neden çeviri işi yapmak istiyorsun?"
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我喜欢语言，也了解两种文化。",
+     "tr": {
+      "vi": "Tôi thích ngôn ngữ và cũng hiểu hai nền văn hóa.",
+      "en": "I like languages and I also understand two cultures.",
+      "es": "Me gustan los idiomas y también conozco dos culturas.",
+      "pt": "Gosto de línguas e também conheço duas culturas.",
+      "fr": "J'aime les langues et je connais aussi deux cultures.",
+      "de": "Ich mag Sprachen und kenne auch zwei Kulturen.",
+      "id": "Saya suka bahasa dan juga memahami dua budaya.",
+      "th": "ฉันชอบภาษาและเข้าใจสองวัฒนธรรมด้วยค่ะ",
+      "ja": "言語が好きで、二つの文化も理解しています。",
+      "ko": "언어를 좋아하고 두 문화도 이해해요.",
+      "hi": "मुझे भाषाएँ पसंद हैं और मैं दो संस्कृतियों को भी समझती हूँ।",
+      "ar": "أحب اللغات وأفهم أيضًا ثقافتين.",
+      "ru": "Я люблю языки и понимаю две культуры.",
+      "tr": "Dilleri seviyorum ve iki kültürü de anlıyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "你有翻译方面的经验吗？",
+     "tr": {
+      "vi": "Bạn có kinh nghiệm về dịch thuật không?",
+      "en": "Do you have experience in translation?",
+      "es": "¿Tienes experiencia en traducción?",
+      "pt": "Você tem experiência em tradução?",
+      "fr": "As-tu de l'expérience en traduction ?",
+      "de": "Hast du Erfahrung im Übersetzen?",
+      "id": "Apakah kamu punya pengalaman menerjemahkan?",
+      "th": "คุณมีประสบการณ์ด้านการแปลไหม",
+      "ja": "翻訳の経験はありますか？",
+      "ko": "번역 경험이 있나요?",
+      "hi": "क्या तुम्हें अनुवाद का अनुभव है?",
+      "ar": "هل لديك خبرة في الترجمة؟",
+      "ru": "У тебя есть опыт перевода?",
+      "tr": "Çeviri deneyimin var mı?"
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我翻译过儿童故事和新闻。",
+     "tr": {
+      "vi": "Tôi đã dịch truyện thiếu nhi và tin tức.",
+      "en": "I have translated children's stories and news.",
+      "es": "He traducido cuentos infantiles y noticias.",
+      "pt": "Já traduzi histórias infantis e notícias.",
+      "fr": "J'ai traduit des histoires pour enfants et des actualités.",
+      "de": "Ich habe Kindergeschichten und Nachrichten übersetzt.",
+      "id": "Saya pernah menerjemahkan cerita anak dan berita.",
+      "th": "ฉันเคยแปลเรื่องเด็กและข่าวค่ะ",
+      "ja": "子供の物語とニュースを翻訳したことがあります。",
+      "ko": "어린이 이야기와 뉴스를 번역한 적이 있어요.",
+      "hi": "मैंने बच्चों की कहानियाँ और समाचार अनुवाद किए हैं।",
+      "ar": "لقد ترجمت قصص أطفال وأخبارًا.",
+      "ru": "Я переводила детские рассказы и новости.",
+      "tr": "Çocuk hikâyeleri ve haberler çevirdim."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "这工作经常要加班。",
+     "tr": {
+      "vi": "Công việc này thường xuyên phải làm thêm giờ.",
+      "en": "This job often requires overtime.",
+      "es": "Este trabajo a menudo exige horas extra.",
+      "pt": "Este trabalho frequentemente exige horas extras.",
+      "fr": "Ce poste demande souvent des heures supplémentaires.",
+      "de": "Bei dieser Stelle muss man oft Überstunden machen.",
+      "id": "Pekerjaan ini sering mengharuskan lembur.",
+      "th": "งานนี้ต้องทำงานล่วงเวลาบ่อย",
+      "ja": "この仕事ではよく残業が必要です。",
+      "ko": "이 일은 야근을 자주 해야 해요.",
+      "hi": "इस नौकरी में अक्सर ओवरटाइम करना पड़ता है।",
+      "ar": "تتطلب هذه الوظيفة العمل الإضافي كثيرًا.",
+      "ru": "На этой работе часто приходится работать сверхурочно.",
+      "tr": "Bu iş sık sık fazla mesai gerektirir."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "偶尔加班我可以接受。",
+     "tr": {
+      "vi": "Thỉnh thoảng làm thêm giờ thì tôi chấp nhận được.",
+      "en": "I can accept occasional overtime.",
+      "es": "Puedo aceptar horas extra de vez en cuando.",
+      "pt": "Posso aceitar horas extras de vez em quando.",
+      "fr": "Je peux accepter des heures supplémentaires occasionnelles.",
+      "de": "Gelegentliche Überstunden kann ich akzeptieren.",
+      "id": "Lembur sesekali bisa saya terima.",
+      "th": "ทำงานล่วงเวลาเป็นครั้งคราวฉันยอมรับได้ค่ะ",
+      "ja": "時々の残業なら受け入れられます。",
+      "ko": "가끔 야근하는 것은 받아들일 수 있어요.",
+      "hi": "कभी-कभार ओवरटाइम मैं स्वीकार कर सकती हूँ।",
+      "ar": "يمكنني قبول العمل الإضافي أحيانًا.",
+      "ru": "Иногда сверхурочную работу я могу принять.",
+      "tr": "Ara sıra fazla mesaiyi kabul edebilirim."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "如果客户临时改要求呢？",
+     "tr": {
+      "vi": "Nếu khách hàng đột ngột thay đổi yêu cầu thì sao?",
+      "en": "What if a client suddenly changes the requirements?",
+      "es": "¿Y si un cliente cambia los requisitos de repente?",
+      "pt": "E se um cliente mudar os requisitos de repente?",
+      "fr": "Et si un client change soudainement ses exigences ?",
+      "de": "Was, wenn ein Kunde plötzlich die Anforderungen ändert?",
+      "id": "Bagaimana jika klien tiba-tiba mengubah permintaan?",
+      "th": "ถ้าลูกค้าเปลี่ยนความต้องการกะทันหันล่ะ",
+      "ja": "顧客が急に要望を変えたらどうしますか？",
+      "ko": "고객이 갑자기 요구 사항을 바꾸면요?",
+      "hi": "अगर ग्राहक अचानक आवश्यकताएँ बदल दे तो?",
+      "ar": "ماذا لو غيّر العميل المتطلبات فجأة؟",
+      "ru": "А если клиент внезапно изменит требования?",
+      "tr": "Müşteri gereksinimleri aniden değiştirirse ne olur?"
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我会先确认，再重新安排。",
+     "tr": {
+      "vi": "Tôi sẽ xác nhận trước, rồi sắp xếp lại.",
+      "en": "I will confirm first, then rearrange things.",
+      "es": "Primero lo confirmaré y luego lo reorganizaré.",
+      "pt": "Primeiro vou confirmar e depois reorganizar.",
+      "fr": "Je confirmerai d'abord, puis je réorganiserai.",
+      "de": "Ich werde es zuerst bestätigen und dann neu planen.",
+      "id": "Saya akan mengonfirmasi dulu, lalu mengatur ulang.",
+      "th": "ฉันจะยืนยันก่อน แล้วจัดเรียงใหม่ค่ะ",
+      "ja": "まず確認して、それから調整し直します。",
+      "ko": "먼저 확인한 뒤 다시 조정할게요.",
+      "hi": "मैं पहले पुष्टि करूँगी, फिर फिर से व्यवस्था करूँगी।",
+      "ar": "سأؤكد أولًا، ثم أعيد الترتيب.",
+      "ru": "Сначала я уточню, а потом всё перепланирую.",
+      "tr": "Önce teyit edeceğim, sonra yeniden düzenleyeceğim."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "你的回答很清楚，也很冷静。",
+     "tr": {
+      "vi": "Câu trả lời của bạn rất rõ ràng và bình tĩnh.",
+      "en": "Your answers are clear and calm.",
+      "es": "Tus respuestas son claras y tranquilas.",
+      "pt": "Suas respostas são claras e calmas.",
+      "fr": "Tes réponses sont claires et calmes.",
+      "de": "Deine Antworten sind klar und ruhig.",
+      "id": "Jawabanmu jelas dan tenang.",
+      "th": "คำตอบของคุณชัดเจนและสงบมาก",
+      "ja": "あなたの答えは明確で落ち着いています。",
+      "ko": "답변이 명확하고 차분해요.",
+      "hi": "तुम्हारे जवाब स्पष्ट और शांत हैं।",
+      "ar": "إجاباتك واضحة وهادئة.",
+      "ru": "Твои ответы ясные и спокойные.",
+      "tr": "Cevapların açık ve sakin."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "谢谢，我希望能加入团队。",
+     "tr": {
+      "vi": "Cảm ơn, tôi hy vọng có thể gia nhập đội ngũ.",
+      "en": "Thank you, I hope I can join the team.",
+      "es": "Gracias, espero poder unirme al equipo.",
+      "pt": "Obrigada, espero poder entrar para a equipe.",
+      "fr": "Merci, j'espère pouvoir rejoindre l'équipe.",
+      "de": "Danke, ich hoffe, ich kann Teil des Teams werden.",
+      "id": "Terima kasih, saya berharap bisa bergabung dengan tim.",
+      "th": "ขอบคุณค่ะ ฉันหวังว่าจะได้เข้าร่วมทีม",
+      "ja": "ありがとうございます。チームに加われたらと思います。",
+      "ko": "감사합니다. 팀에 합류할 수 있기를 바라요.",
+      "hi": "धन्यवाद, मुझे उम्मीद है कि मैं टीम में शामिल हो सकूँगी।",
+      "ar": "شكرًا، آمل أن أتمكن من الانضمام إلى الفريق.",
+      "ru": "Спасибо, надеюсь, я смогу присоединиться к команде.",
+      "tr": "Teşekkürler, ekibe katılabilmeyi umuyorum."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 4,
+     "type": "tap",
+     "line": 4,
+     "extra": [
+      "旅行",
+      "休息"
+     ]
+    },
+    {
+     "at": 4,
+     "type": "q",
+     "q": "阿玛翻译过什么？",
+     "qTr": {
+      "vi": "Ama đã dịch những gì?",
+      "en": "What has Ama translated?",
+      "es": "¿Qué ha traducido Ama?",
+      "pt": "O que Ama já traduziu?",
+      "fr": "Qu'est-ce qu'Ama a traduit ?",
+      "de": "Was hat Ama übersetzt?",
+      "id": "Apa yang pernah diterjemahkan Ama?",
+      "th": "อามาเคยแปลอะไรบ้าง",
+      "ja": "アマは何を翻訳したことがありますか？",
+      "ko": "아마는 무엇을 번역한 적이 있나요?",
+      "hi": "अमा ने क्या अनुवाद किया है?",
+      "ar": "ماذا ترجمت أما؟",
+      "ru": "Что переводила Ама?",
+      "tr": "Ama ne çevirdi?"
+     },
+     "options": [
+      "儿童故事和新闻",
+      "一本字典",
+      "电影字幕"
+     ],
+     "answer": 0,
+     "why": "Ama: «我翻译过儿童故事和新闻。» → 儿童故事和新闻"
+    },
+    {
+     "at": 8,
+     "type": "q",
+     "q": "客户临时改要求时，阿玛会怎么做？",
+     "qTr": {
+      "vi": "Khi khách hàng đột ngột thay đổi yêu cầu, Ama sẽ làm gì?",
+      "en": "What will Ama do when a client suddenly changes the requirements?",
+      "es": "¿Qué hará Ama cuando un cliente cambie los requisitos de repente?",
+      "pt": "O que Ama fará quando um cliente mudar os requisitos de repente?",
+      "fr": "Que fera Ama quand un client changera soudainement ses exigences ?",
+      "de": "Was wird Ama tun, wenn ein Kunde plötzlich die Anforderungen ändert?",
+      "id": "Apa yang akan dilakukan Ama ketika klien tiba-tiba mengubah permintaan?",
+      "th": "เมื่อลูกค้าเปลี่ยนความต้องการกะทันหัน อามาจะทำอย่างไร",
+      "ja": "顧客が急に要望を変えたとき、アマはどうしますか？",
+      "ko": "고객이 갑자기 요구 사항을 바꿀 때 아마는 어떻게 하나요?",
+      "hi": "जब ग्राहक अचानक आवश्यकताएँ बदल देगा तो अमा क्या करेगी?",
+      "ar": "ماذا ستفعل أما عندما يغيّر العميل المتطلبات فجأة؟",
+      "ru": "Что сделает Ама, когда клиент внезапно изменит требования?",
+      "tr": "Müşteri gereksinimleri aniden değiştirdiğinde Ama ne yapacak?"
+     },
+     "options": [
+      "直接拒绝",
+      "先确认，再重新安排",
+      "马上加班"
+     ],
+     "answer": 1,
+     "why": "Ama: «我会先确认，再重新安排。» → 先确认，再重新安排"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "翻译工作",
+       "m": {
+        "vi": "công việc dịch thuật",
+        "en": "translation work",
+        "es": "trabajo de traducción",
+        "pt": "trabalho de tradução",
+        "fr": "travail de traduction",
+        "de": "Übersetzerarbeit",
+        "id": "pekerjaan penerjemah",
+        "th": "งานแปล",
+        "ja": "翻訳の仕事",
+        "ko": "번역 일",
+        "hi": "अनुवाद का काम",
+        "ar": "عمل الترجمة",
+        "ru": "работа переводчика",
+        "tr": "çeviri işi"
+       }
+      },
+      {
+       "zh": "两种文化",
+       "m": {
+        "vi": "hai nền văn hóa",
+        "en": "two cultures",
+        "es": "dos culturas",
+        "pt": "duas culturas",
+        "fr": "deux cultures",
+        "de": "zwei Kulturen",
+        "id": "dua budaya",
+        "th": "สองวัฒนธรรม",
+        "ja": "二つの文化",
+        "ko": "두 문화",
+        "hi": "दो संस्कृतियाँ",
+        "ar": "ثقافتان",
+        "ru": "две культуры",
+        "tr": "iki kültür"
+       }
+      },
+      {
+       "zh": "经常要加班",
+       "m": {
+        "vi": "thường xuyên phải làm thêm giờ",
+        "en": "often requires overtime",
+        "es": "a menudo exige horas extra",
+        "pt": "frequentemente exige horas extras",
+        "fr": "demande souvent des heures supplémentaires",
+        "de": "oft Überstunden machen müssen",
+        "id": "sering mengharuskan lembur",
+        "th": "ต้องทำงานล่วงเวลาบ่อย",
+        "ja": "よく残業が必要です",
+        "ko": "야근을 자주 해야 해요",
+        "hi": "अक्सर ओवरटाइम करना पड़ता है",
+        "ar": "يتطلب العمل الإضافي كثيرًا",
+        "ru": "часто приходится работать сверхурочно",
+        "tr": "sık sık fazla mesai gerektirir"
+       }
+      },
+      {
+       "zh": "加入团队",
+       "m": {
+        "vi": "gia nhập đội ngũ",
+        "en": "join the team",
+        "es": "unirme al equipo",
+        "pt": "entrar para a equipe",
+        "fr": "rejoindre l'équipe",
+        "de": "Teil des Teams werden",
+        "id": "bergabung dengan tim",
+        "th": "เข้าร่วมทีม",
+        "ja": "チームに加わる",
+        "ko": "팀에 합류하다",
+        "hi": "टीम में शामिल होना",
+        "ar": "الانضمام إلى الفريق",
+        "ru": "присоединиться к команде",
+        "tr": "ekibe katılmak"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-miaohui-dengmi",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "🏮",
+   "title": "庙会上的灯谜",
+   "titleTr": {
+    "vi": "Câu đố đèn ở hội chùa",
+    "en": "Lantern riddles at the temple fair",
+    "es": "Adivinanzas de faroles en la feria del templo",
+    "pt": "Charadas de lanternas na feira do templo",
+    "fr": "Devinettes de lanternes à la foire du temple",
+    "de": "Laternenrätsel auf dem Tempelfest",
+    "id": "Teka-teki lampion di pasar malam kuil",
+    "th": "ปริศนาโคมไฟในงานวัด",
+    "ja": "お寺の縁日の灯籠クイズ",
+    "ko": "사원 축제의 등불 수수께끼",
+    "hi": "मंदिर मेले में लालटेन पहेलियाँ",
+    "ar": "ألغاز الفوانيس في معرض المعبد",
+    "ru": "Загадки на фонарях на храмовой ярмарке",
+    "tr": "Tapınak panayırında fener bilmeceleri"
+   },
+   "lines": [
+    {
+     "who": "carlos",
+     "zh": "今晚庙会上有舞狮表演。",
+     "tr": {
+      "vi": "Tối nay ở hội chùa có biểu diễn múa lân.",
+      "en": "Tonight at the temple fair there's a lion dance performance.",
+      "es": "Esta noche en la feria del templo hay una danza del león.",
+      "pt": "Esta noite, na feira do templo, há uma dança do leão.",
+      "fr": "Ce soir, à la foire du temple, il y a une danse du lion.",
+      "de": "Heute Abend gibt es auf dem Tempelfest einen Löwentanz.",
+      "id": "Malam ini di pasar malam kuil ada pertunjukan barongsai.",
+      "th": "คืนนี้ที่งานวัดมีการแสดงเชิดสิงโต",
+      "ja": "今夜お寺の縁日で獅子舞の公演があります。",
+      "ko": "오늘 밤 사원 축제에서 사자춤 공연이 있어요.",
+      "hi": "आज रात मंदिर मेले में सिंह नृत्य का प्रदर्शन है।",
+      "ar": "الليلة في معرض المعبد توجد رقصة الأسد.",
+      "ru": "Сегодня вечером на храмовой ярмарке будет танец льва.",
+      "tr": "Bu akşam tapınak panayırında aslan dansı gösterisi var."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我最想猜灯谜。",
+     "tr": {
+      "vi": "Tôi muốn đoán câu đố đèn nhất.",
+      "en": "What I most want is to guess lantern riddles.",
+      "es": "Lo que más quiero es adivinar las adivinanzas de faroles.",
+      "pt": "O que mais quero é adivinhar as charadas de lanternas.",
+      "fr": "Ce que je veux surtout, c'est deviner les énigmes des lanternes.",
+      "de": "Am liebsten möchte ich Laternenrätsel raten.",
+      "id": "Yang paling saya inginkan adalah menebak teka-teki lampion.",
+      "th": "ฉันอยากทายปริศนาโคมไฟที่สุดค่ะ",
+      "ja": "灯籠クイズを解くのが一番楽しみです。",
+      "ko": "등불 수수께끼를 맞히는 게 가장 하고 싶어요.",
+      "hi": "मैं सबसे ज़्यादा लालटेन पहेलियाँ बूझना चाहती हूँ।",
+      "ar": "أكثر ما أريده هو حل ألغاز الفوانيس.",
+      "ru": "Больше всего я хочу разгадывать загадки на фонарях.",
+      "tr": "En çok fener bilmecelerini tahmin etmek istiyorum."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "这个谜语和月亮有关。",
+     "tr": {
+      "vi": "Câu đố này liên quan đến mặt trăng.",
+      "en": "This riddle is related to the moon.",
+      "es": "Esta adivinanza está relacionada con la luna.",
+      "pt": "Esta charada está relacionada com a lua.",
+      "fr": "Cette devinette est liée à la lune.",
+      "de": "Dieses Rätsel hat mit dem Mond zu tun.",
+      "id": "Teka-teki ini berhubungan dengan bulan.",
+      "th": "ปริศนานี้เกี่ยวกับพระจันทร์",
+      "ja": "このクイズは月に関係しています。",
+      "ko": "이 수수께끼는 달과 관련이 있어요.",
+      "hi": "यह पहेली चाँद से संबंधित है।",
+      "ar": "هذا اللغز يتعلق بالقمر.",
+      "ru": "Эта загадка связана с луной.",
+      "tr": "Bu bilmece ayla ilgili."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "答案是不是一面镜子？",
+     "tr": {
+      "vi": "Đáp án có phải là một chiếc gương không?",
+      "en": "Is the answer a mirror?",
+      "es": "¿La respuesta es un espejo?",
+      "pt": "A resposta é um espelho?",
+      "fr": "La réponse est-elle un miroir ?",
+      "de": "Ist die Antwort ein Spiegel?",
+      "id": "Apakah jawabannya cermin?",
+      "th": "คำตอบคือกระจกหรือเปล่าคะ",
+      "ja": "答えは鏡ですか？",
+      "ko": "정답이 거울인가요?",
+      "hi": "क्या उत्तर एक आईना है?",
+      "ar": "هل الإجابة مرآة؟",
+      "ru": "Ответ — зеркало?",
+      "tr": "Cevap bir ayna mı?"
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "不对，再想想水里的影子。",
+     "tr": {
+      "vi": "Không đúng, hãy nghĩ lại về cái bóng trong nước.",
+      "en": "No, think again about the shadow in the water.",
+      "es": "No, piensa otra vez en la sombra en el agua.",
+      "pt": "Não, pense de novo na sombra na água.",
+      "fr": "Non, réfléchis encore à l'ombre dans l'eau.",
+      "de": "Nein, denk noch einmal an den Schatten im Wasser.",
+      "id": "Bukan, pikirkan lagi bayangan di air.",
+      "th": "ไม่ใช่ ลองนึกถึงเงาในน้ำอีกครั้ง",
+      "ja": "違います。水の中の影をもう一度考えてください。",
+      "ko": "아니에요. 물속 그림자를 다시 생각해 보세요.",
+      "hi": "नहीं, पानी में परछाई के बारे में फिर सोचो।",
+      "ar": "لا، فكّري مرة أخرى في الظل في الماء.",
+      "ru": "Нет, подумай ещё раз о тени в воде.",
+      "tr": "Hayır, sudaki gölgeyi tekrar düşün."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我知道了，是月亮的倒影！",
+     "tr": {
+      "vi": "Tôi biết rồi, là bóng ngược của mặt trăng!",
+      "en": "I know, it's the reflection of the moon!",
+      "es": "¡Ya sé, es el reflejo de la luna!",
+      "pt": "Já sei, é o reflexo da lua!",
+      "fr": "Je sais, c'est le reflet de la lune !",
+      "de": "Ich weiß es, es ist das Spiegelbild des Mondes!",
+      "id": "Saya tahu, itu bayangan bulan di air!",
+      "th": "รู้แล้วค่ะ คือเงาสะท้อนของพระจันทร์!",
+      "ja": "分かりました。月の映り込みです！",
+      "ko": "알겠어요. 달의 반영이에요!",
+      "hi": "मुझे पता है, यह चाँद का प्रतिबिंब है!",
+      "ar": "عرفت، إنه انعكاس القمر!",
+      "ru": "Я поняла, это отражение луны!",
+      "tr": "Bildim, ayın yansıması!"
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "猜对了，你赢了一个小灯笼。",
+     "tr": {
+      "vi": "Đoán đúng rồi, bạn thắng một chiếc đèn lồng nhỏ.",
+      "en": "You guessed right; you won a small lantern.",
+      "es": "Acertaste; ganaste un farolito.",
+      "pt": "Você acertou; ganhou uma lanterninha.",
+      "fr": "Tu as deviné juste ; tu as gagné une petite lanterne.",
+      "de": "Richtig geraten; du hast eine kleine Laterne gewonnen.",
+      "id": "Tebakanmu benar; kamu memenangkan lampion kecil.",
+      "th": "ทายถูกแล้ว คุณชนะโคมไฟเล็ก ๆ หนึ่งอัน",
+      "ja": "正解です。小さい灯籠を獲得しました。",
+      "ko": "맞혔어요. 작은 등불을 땄어요.",
+      "hi": "सही बूझा; तुमने एक छोटी लालटेन जीती।",
+      "ar": "أصبتِ؛ لقد ربحتِ فانوسًا صغيرًا.",
+      "ru": "Угадала; ты выиграла маленький фонарь.",
+      "tr": "Doğru tahmin ettin; küçük bir fener kazandın."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "那边还有手工糖画呢。",
+     "tr": {
+      "vi": "Bên kia còn có tranh đường thủ công nữa.",
+      "en": "Over there there are also handmade sugar paintings.",
+      "es": "Allí también hay pinturas de azúcar hechas a mano.",
+      "pt": "Ali também há pinturas de açúcar feitas à mão.",
+      "fr": "Là-bas, il y a aussi des peintures en sucre faites à la main.",
+      "de": "Dort gibt es auch handgemachte Zuckerbilder.",
+      "id": "Di sana juga ada lukisan gula buatan tangan.",
+      "th": "ตรงนั้นยังมีภาพน้ำตาลทำมือด้วยค่ะ",
+      "ja": "あちらには手作りの砂糖絵もあります。",
+      "ko": "저쪽에는 수제 설탕 그림도 있어요.",
+      "hi": "वहाँ हस्तनिर्मित चीनी चित्र भी हैं।",
+      "ar": "هناك أيضًا رسوم سكرية مصنوعة يدويًا.",
+      "ru": "Там ещё есть картины из сахара ручной работы.",
+      "tr": "Orada el yapımı şeker resimleri de var."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "我们边吃边看表演吧。",
+     "tr": {
+      "vi": "Chúng ta vừa ăn vừa xem biểu diễn nhé.",
+      "en": "Let's eat while watching the performance.",
+      "es": "Comamos mientras vemos la actuación.",
+      "pt": "Vamos comer enquanto assistimos à apresentação.",
+      "fr": "Mangeons en regardant le spectacle.",
+      "de": "Essen wir, während wir die Aufführung ansehen.",
+      "id": "Ayo makan sambil menonton pertunjukan.",
+      "th": "เรากินไปดูการแสดงไปกันเถอะ",
+      "ja": "食べながら公演を見ましょう。",
+      "ko": "먹으면서 공연을 봐요.",
+      "hi": "आओ खाते हुए प्रदर्शन देखें।",
+      "ar": "لنأكل أثناء مشاهدة العرض.",
+      "ru": "Давай есть и смотреть представление.",
+      "tr": "Yemek yerken gösteriyi izleyelim."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "这个节日让我更了解文化。",
+     "tr": {
+      "vi": "Lễ hội này giúp tôi hiểu văn hóa hơn.",
+      "en": "This festival helps me understand the culture better.",
+      "es": "Este festival me ayuda a conocer mejor la cultura.",
+      "pt": "Este festival me ajuda a entender melhor a cultura.",
+      "fr": "Cette fête m'aide à mieux comprendre la culture.",
+      "de": "Dieses Fest hilft mir, die Kultur besser zu verstehen.",
+      "id": "Festival ini membantu saya memahami budaya lebih baik.",
+      "th": "เทศกาลนี้ทำให้ฉันเข้าใจวัฒนธรรมมากขึ้นค่ะ",
+      "ja": "この祭りで文化をより理解できました。",
+      "ko": "이 축제 덕분에 문화를 더 잘 이해하게 됐어요.",
+      "hi": "यह त्योहार मुझे संस्कृति को बेहतर समझने में मदद करता है।",
+      "ar": "يساعدني هذا المهرجان على فهم الثقافة بشكل أفضل.",
+      "ru": "Этот праздник помогает мне лучше понять культуру.",
+      "tr": "Bu festival kültürü daha iyi anlamama yardım ediyor."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 1,
+     "type": "tap",
+     "line": 1,
+     "extra": [
+      "唱歌",
+      "跳舞"
+     ]
+    },
+    {
+     "at": 6,
+     "type": "q",
+     "q": "谜语的答案是什么？",
+     "qTr": {
+      "vi": "Đáp án của câu đố là gì?",
+      "en": "What is the answer to the riddle?",
+      "es": "¿Cuál es la respuesta de la adivinanza?",
+      "pt": "Qual é a resposta da charada?",
+      "fr": "Quelle est la réponse de la devinette ?",
+      "de": "Was ist die Antwort auf das Rätsel?",
+      "id": "Apa jawaban teka-tekinya?",
+      "th": "คำตอบของปริศนาคืออะไร",
+      "ja": "クイズの答えは何ですか？",
+      "ko": "수수께끼의 정답은 무엇인가요?",
+      "hi": "पहेली का उत्तर क्या है?",
+      "ar": "ما إجابة اللغز؟",
+      "ru": "Какой ответ у загадки?",
+      "tr": "Bilmecenin cevabı ne?"
+     },
+     "options": [
+      "一面镜子",
+      "月亮的倒影",
+      "一盏灯"
+     ],
+     "answer": 1,
+     "why": "Ama: «我知道了，是月亮的倒影！» → 月亮的倒影"
+    },
+    {
+     "at": 8,
+     "type": "q",
+     "q": "阿玛赢了什么？",
+     "qTr": {
+      "vi": "Ama đã thắng gì?",
+      "en": "What did Ama win?",
+      "es": "¿Qué ganó Ama?",
+      "pt": "O que Ama ganhou?",
+      "fr": "Qu'est-ce qu'Ama a gagné ?",
+      "de": "Was hat Ama gewonnen?",
+      "id": "Apa yang dimenangkan Ama?",
+      "th": "อามาชนะอะไร",
+      "ja": "アマは何を獲得しましたか？",
+      "ko": "아마는 무엇을 땄나요?",
+      "hi": "अमा ने क्या जीता?",
+      "ar": "ماذا ربحت أما؟",
+      "ru": "Что выиграла Ама?",
+      "tr": "Ama ne kazandı?"
+     },
+     "options": [
+      "一个小灯笼",
+      "一幅糖画",
+      "一本书"
+     ],
+     "answer": 0,
+     "why": "Carlos: «猜对了，你赢了一个小灯笼。» → 一个小灯笼"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "舞狮表演",
+       "m": {
+        "vi": "biểu diễn múa lân",
+        "en": "lion dance performance",
+        "es": "danza del león",
+        "pt": "dança do leão",
+        "fr": "danse du lion",
+        "de": "Löwentanz",
+        "id": "pertunjukan barongsai",
+        "th": "การแสดงเชิดสิงโต",
+        "ja": "獅子舞の公演",
+        "ko": "사자춤 공연",
+        "hi": "सिंह नृत्य का प्रदर्शन",
+        "ar": "رقصة الأسد",
+        "ru": "танец льва",
+        "tr": "aslan dansı gösterisi"
+       }
+      },
+      {
+       "zh": "猜灯谜",
+       "m": {
+        "vi": "đoán câu đố đèn",
+        "en": "guess lantern riddles",
+        "es": "adivinar las adivinanzas de faroles",
+        "pt": "adivinhar as charadas de lanternas",
+        "fr": "deviner les énigmes des lanternes",
+        "de": "Laternenrätsel raten",
+        "id": "menebak teka-teki lampion",
+        "th": "ทายปริศนาโคมไฟ",
+        "ja": "灯籠クイズを解く",
+        "ko": "등불 수수께끼를 맞히다",
+        "hi": "लालटेन पहेलियाँ बूझना",
+        "ar": "حل ألغاز الفوانيس",
+        "ru": "разгадывать загадки на фонарях",
+        "tr": "fener bilmecelerini tahmin etmek"
+       }
+      },
+      {
+       "zh": "月亮的倒影",
+       "m": {
+        "vi": "bóng ngược của mặt trăng",
+        "en": "the reflection of the moon",
+        "es": "el reflejo de la luna",
+        "pt": "o reflexo da lua",
+        "fr": "le reflet de la lune",
+        "de": "das Spiegelbild des Mondes",
+        "id": "bayangan bulan di air",
+        "th": "เงาสะท้อนของพระจันทร์",
+        "ja": "月の映り込み",
+        "ko": "달의 반영",
+        "hi": "चाँद का प्रतिबिंब",
+        "ar": "انعكاس القمر",
+        "ru": "отражение луны",
+        "tr": "ayın yansıması"
+       }
+      },
+      {
+       "zh": "小灯笼",
+       "m": {
+        "vi": "đèn lồng nhỏ",
+        "en": "small lantern",
+        "es": "farolito",
+        "pt": "lanterninha",
+        "fr": "petite lanterne",
+        "de": "kleine Laterne",
+        "id": "lampion kecil",
+        "th": "โคมไฟเล็ก ๆ",
+        "ja": "小さい灯籠",
+        "ko": "작은 등불",
+        "hi": "छोटी लालटेन",
+        "ar": "فانوس صغير",
+        "ru": "маленький фонарь",
+        "tr": "küçük fener"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zh-yuancheng-huiyi",
+   "kind": "story",
+   "cefr": "B2",
+   "em": "💻",
+   "title": "远程会议的意外",
+   "titleTr": {
+    "vi": "Sự cố trong cuộc họp từ xa",
+    "en": "A mishap in the remote meeting",
+    "es": "Un imprevisto en la reunión a distancia",
+    "pt": "Um imprevisto na reunião remota",
+    "fr": "Un imprévu pendant la réunion à distance",
+    "de": "Eine Panne bei der Fernbesprechung",
+    "id": "Kejutan dalam rapat jarak jauh",
+    "th": "เหตุไม่คาดคิดในการประชุมทางไกล",
+    "ja": "リモート会議のハプニング",
+    "ko": "원격 회의의 돌발 상황",
+    "hi": "दूरस्थ बैठक में अप्रत्याशित घटना",
+    "ar": "مفاجأة في الاجتماع عن بُعد",
+    "ru": "Неожиданность на удалённой встрече",
+    "tr": "Uzaktan toplantıdaki sürpriz"
+   },
+   "lines": [
+    {
+     "who": "ama",
+     "zh": "下午我要在线介绍新计划。",
+     "tr": {
+      "vi": "Chiều nay tôi sẽ giới thiệu kế hoạch mới trực tuyến.",
+      "en": "This afternoon I'll present the new plan online.",
+      "es": "Esta tarde presentaré el nuevo plan en línea.",
+      "pt": "Esta tarde vou apresentar o novo plano online.",
+      "fr": "Cet après-midi, je présenterai le nouveau plan en ligne.",
+      "de": "Heute Nachmittag stelle ich den neuen Plan online vor.",
+      "id": "Sore ini saya akan mempresentasikan rencana baru secara online.",
+      "th": "บ่ายนี้ฉันจะนำเสนอแผนใหม่ออนไลน์ค่ะ",
+      "ja": "午後、新しい計画をオンラインで紹介します。",
+      "ko": "오후에 새 계획을 온라인으로 발표할 거예요.",
+      "hi": "आज दोपहर मैं नई योजना ऑनलाइन प्रस्तुत करूँगी।",
+      "ar": "بعد الظهر سأقدّم الخطة الجديدة عبر الإنترنت.",
+      "ru": "Днём я представлю новый план онлайн.",
+      "tr": "Öğleden sonra yeni planı çevrimiçi sunacağım."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "你的电脑和网络都正常吗？",
+     "tr": {
+      "vi": "Máy tính và mạng của bạn đều bình thường chứ?",
+      "en": "Are your computer and internet both working normally?",
+      "es": "¿Tu ordenador e internet funcionan con normalidad?",
+      "pt": "Seu computador e sua internet estão normais?",
+      "fr": "Ton ordinateur et ta connexion fonctionnent-ils normalement ?",
+      "de": "Funktionieren dein Computer und dein Internet normal?",
+      "id": "Apakah komputer dan internetmu normal?",
+      "th": "คอมพิวเตอร์และอินเทอร์เน็ตของคุณปกติไหม",
+      "ja": "パソコンとネットはどちらも正常ですか？",
+      "ko": "컴퓨터와 인터넷은 모두 정상인가요?",
+      "hi": "क्या तुम्हारा कंप्यूटर और इंटरनेट दोनों सामान्य हैं?",
+      "ar": "هل حاسوبك واتصالك بالإنترنت يعملان بشكل طبيعي؟",
+      "ru": "Твой компьютер и интернет работают нормально?",
+      "tr": "Bilgisayarın ve internetin normal çalışıyor mu?"
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "刚才网络突然断了两次。",
+     "tr": {
+      "vi": "Vừa rồi mạng đột ngột đứt hai lần.",
+      "en": "Just now the internet suddenly cut out twice.",
+      "es": "Hace un momento internet se cortó de repente dos veces.",
+      "pt": "Agora há pouco a internet caiu de repente duas vezes.",
+      "fr": "À l'instant, la connexion s'est coupée soudainement deux fois.",
+      "de": "Gerade ist das Internet zweimal plötzlich ausgefallen.",
+      "id": "Barusan internet tiba-tiba terputus dua kali.",
+      "th": "เมื่อกี้อินเทอร์เน็ตหลุดกะทันหันสองครั้งค่ะ",
+      "ja": "さっきネットが急に二回切れました。",
+      "ko": "방금 인터넷이 갑자기 두 번 끊겼어요.",
+      "hi": "अभी-अभी इंटरनेट अचानक दो बार बंद हो गया।",
+      "ar": "قبل قليل انقطع الإنترنت فجأة مرتين.",
+      "ru": "Только что интернет внезапно отключился дважды.",
+      "tr": "Az önce internet aniden iki kez kesildi."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "最好提前准备一份备份文件。",
+     "tr": {
+      "vi": "Tốt nhất nên chuẩn bị trước một tệp dự phòng.",
+      "en": "You'd better prepare a backup file in advance.",
+      "es": "Será mejor preparar un archivo de respaldo con antelación.",
+      "pt": "É melhor preparar um arquivo de backup com antecedência.",
+      "fr": "Tu ferais mieux de préparer un fichier de sauvegarde à l'avance.",
+      "de": "Du solltest am besten vorher eine Sicherungsdatei vorbereiten.",
+      "id": "Sebaiknya siapkan berkas cadangan sebelumnya.",
+      "th": "ควรเตรียมไฟล์สำรองไว้ล่วงหน้า",
+      "ja": "あらかじめバックアップファイルを用意したほうがいいです。",
+      "ko": "미리 백업 파일을 준비하는 게 좋아요.",
+      "hi": "बेहतर होगा कि पहले से एक बैकअप फ़ाइल तैयार रखो।",
+      "ar": "من الأفضل إعداد ملف احتياطي مسبقًا.",
+      "ru": "Лучше заранее подготовить резервный файл.",
+      "tr": "Önceden bir yedek dosya hazırlasan iyi olur."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "我把文件存在手机里了。",
+     "tr": {
+      "vi": "Tôi đã lưu tệp vào điện thoại rồi.",
+      "en": "I've saved the file on my phone.",
+      "es": "Guardé el archivo en mi móvil.",
+      "pt": "Salvei o arquivo no meu celular.",
+      "fr": "J'ai enregistré le fichier sur mon téléphone.",
+      "de": "Ich habe die Datei auf meinem Handy gespeichert.",
+      "id": "Saya sudah menyimpan berkasnya di ponsel.",
+      "th": "ฉันบันทึกไฟล์ไว้ในโทรศัพท์แล้วค่ะ",
+      "ja": "ファイルを携帯に保存しました。",
+      "ko": "파일을 휴대전화에 저장했어요.",
+      "hi": "मैंने फ़ाइल अपने फ़ोन में सहेज ली है।",
+      "ar": "حفظت الملف في هاتفي.",
+      "ru": "Я сохранила файл на телефоне.",
+      "tr": "Dosyayı telefonuma kaydettim."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "会议开始前先试一下声音。",
+     "tr": {
+      "vi": "Trước khi họp bắt đầu, hãy thử âm thanh trước.",
+      "en": "Test the sound before the meeting starts.",
+      "es": "Prueba el sonido antes de que empiece la reunión.",
+      "pt": "Teste o som antes de a reunião começar.",
+      "fr": "Teste le son avant le début de la réunion.",
+      "de": "Teste den Ton, bevor die Besprechung beginnt.",
+      "id": "Coba suaranya sebelum rapat dimulai.",
+      "th": "ก่อนประชุมเริ่ม ลองเสียงก่อนนะ",
+      "ja": "会議が始まる前に音を試してください。",
+      "ko": "회의 시작 전에 소리를 시험해 보세요.",
+      "hi": "बैठक शुरू होने से पहले आवाज़ जाँच लो।",
+      "ar": "جرّبي الصوت قبل بدء الاجتماع.",
+      "ru": "Проверь звук перед началом встречи.",
+      "tr": "Toplantı başlamadan önce sesi dene."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "同事说我的声音有点小。",
+     "tr": {
+      "vi": "Đồng nghiệp nói giọng tôi hơi nhỏ.",
+      "en": "My colleague says my voice is a bit quiet.",
+      "es": "Mi colega dice que mi voz se oye un poco baja.",
+      "pt": "Meu colega diz que minha voz está um pouco baixa.",
+      "fr": "Mon collègue dit que ma voix est un peu faible.",
+      "de": "Mein Kollege sagt, meine Stimme ist etwas leise.",
+      "id": "Rekan saya bilang suara saya agak pelan.",
+      "th": "เพื่อนร่วมงานบอกว่าเสียงฉันเบาไปหน่อยค่ะ",
+      "ja": "同僚は私の声が少し小さいと言っています。",
+      "ko": "동료가 제 목소리가 조금 작대요.",
+      "hi": "मेरे सहकर्मी का कहना है कि मेरी आवाज़ थोड़ी धीमी है।",
+      "ar": "يقول زميلي إن صوتي منخفض قليلًا.",
+      "ru": "Коллега говорит, что мой голос немного тихий.",
+      "tr": "Meslektaşım sesimin biraz kısık olduğunu söylüyor."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "换个耳机试试吧。",
+     "tr": {
+      "vi": "Thử đổi tai nghe khác xem.",
+      "en": "Try changing to another headset.",
+      "es": "Prueba con otros auriculares.",
+      "pt": "Experimente trocar de fone de ouvido.",
+      "fr": "Essaie un autre casque.",
+      "de": "Versuch es mit einem anderen Headset.",
+      "id": "Coba ganti headset lain.",
+      "th": "ลองเปลี่ยนหูฟังดูสิ",
+      "ja": "別のヘッドセットを試してみてください。",
+      "ko": "다른 헤드셋으로 바꿔 보세요.",
+      "hi": "दूसरा हेडसेट आज़माकर देखो।",
+      "ar": "جرّبي سماعة أخرى.",
+      "ru": "Попробуй другую гарнитуру.",
+      "tr": "Başka bir kulaklık dene."
+     }
+    },
+    {
+     "who": "ama",
+     "zh": "现在清楚了，会议很顺利。",
+     "tr": {
+      "vi": "Bây giờ rõ rồi, cuộc họp rất suôn sẻ.",
+      "en": "Now it's clear, and the meeting went very smoothly.",
+      "es": "Ahora se oye claro y la reunión fue muy bien.",
+      "pt": "Agora está claro e a reunião foi muito bem.",
+      "fr": "Maintenant c'est clair et la réunion s'est très bien passée.",
+      "de": "Jetzt ist es klar und die Besprechung lief sehr gut.",
+      "id": "Sekarang jelas dan rapatnya berjalan sangat lancar.",
+      "th": "ตอนนี้ชัดแล้ว การประชุมราบรื่นมากค่ะ",
+      "ja": "今ははっきり聞こえて、会議はとても順調でした。",
+      "ko": "이제 또렷하고 회의도 아주 순조로웠어요.",
+      "hi": "अब स्पष्ट है और बैठक बहुत सुचारू रही।",
+      "ar": "الآن أصبح واضحًا وسار الاجتماع بسلاسة كبيرة.",
+      "ru": "Теперь слышно ясно, и встреча прошла очень гладко.",
+      "tr": "Şimdi net ve toplantı çok sorunsuz geçti."
+     }
+    },
+    {
+     "who": "carlos",
+     "zh": "准备充分，意外也不怕。",
+     "tr": {
+      "vi": "Chuẩn bị đầy đủ thì sự cố cũng không sợ.",
+      "en": "With good preparation, mishaps are nothing to fear.",
+      "es": "Con buena preparación, los imprevistos no dan miedo.",
+      "pt": "Com boa preparação, imprevistos não assustam.",
+      "fr": "Bien préparé, on ne craint pas les imprévus.",
+      "de": "Gut vorbereitet braucht man Pannen nicht zu fürchten.",
+      "id": "Dengan persiapan matang, kejutan pun tidak menakutkan.",
+      "th": "เตรียมพร้อมดี เหตุไม่คาดคิดก็ไม่น่ากลัว",
+      "ja": "準備が十分なら、ハプニングも怖くありません。",
+      "ko": "준비가 충분하면 돌발 상황도 두렵지 않아요.",
+      "hi": "अच्छी तैयारी हो तो अप्रत्याशित घटनाओं से डर नहीं लगता।",
+      "ar": "مع الاستعداد الجيد، لا نخشى المفاجآت.",
+      "ru": "С хорошей подготовкой неожиданностей не страшно.",
+      "tr": "İyi hazırlıkla sürprizlerden korkulmaz."
+     }
+    }
+   ],
+   "checks": [
+    {
+     "at": 4,
+     "type": "q",
+     "q": "阿玛把备份文件存在哪里？",
+     "qTr": {
+      "vi": "Ama lưu tệp dự phòng ở đâu?",
+      "en": "Where did Ama save the backup file?",
+      "es": "¿Dónde guardó Ama el archivo de respaldo?",
+      "pt": "Onde Ama salvou o arquivo de backup?",
+      "fr": "Où Ama a-t-elle enregistré le fichier de sauvegarde ?",
+      "de": "Wo hat Ama die Sicherungsdatei gespeichert?",
+      "id": "Di mana Ama menyimpan berkas cadangan?",
+      "th": "อามาบันทึกไฟล์สำรองไว้ที่ไหน",
+      "ja": "アマはバックアップファイルをどこに保存しましたか？",
+      "ko": "아마는 백업 파일을 어디에 저장했나요?",
+      "hi": "अमा ने बैकअप फ़ाइल कहाँ सहेजी?",
+      "ar": "أين حفظت أما الملف الاحتياطي؟",
+      "ru": "Где Ама сохранила резервный файл?",
+      "tr": "Ama yedek dosyayı nereye kaydetti?"
+     },
+     "options": [
+      "电脑里",
+      "手机里",
+      "办公室里"
+     ],
+     "answer": 1,
+     "why": "Ama: «我把文件存在手机里了。» → 手机里"
+    },
+    {
+     "at": 7,
+     "type": "tap",
+     "line": 7,
+     "extra": [
+      "话筒",
+      "屏幕"
+     ]
+    },
+    {
+     "at": 8,
+     "type": "q",
+     "q": "阿玛的声音有什么问题？",
+     "qTr": {
+      "vi": "Giọng của Ama có vấn đề gì?",
+      "en": "What problem did Ama's voice have?",
+      "es": "¿Qué problema tenía la voz de Ama?",
+      "pt": "Que problema tinha a voz de Ama?",
+      "fr": "Quel problème avait la voix d'Ama ?",
+      "de": "Welches Problem hatte Amas Stimme?",
+      "id": "Apa masalah suara Ama?",
+      "th": "เสียงของอามามีปัญหาอะไร",
+      "ja": "アマの声にはどんな問題がありましたか？",
+      "ko": "아마의 목소리에 어떤 문제가 있었나요?",
+      "hi": "अमा की आवाज़ में क्या समस्या थी?",
+      "ar": "ما المشكلة في صوت أما؟",
+      "ru": "Какая проблема была с голосом Амы?",
+      "tr": "Ama'nın sesinde ne sorun vardı?"
+     },
+     "options": [
+      "有点小",
+      "太快了",
+      "听不见"
+     ],
+     "answer": 0,
+     "why": "Ama: «同事说我的声音有点小。» → 有点小"
+    },
+    {
+     "at": 9,
+     "type": "match",
+     "pairs": [
+      {
+       "zh": "在线介绍",
+       "m": {
+        "vi": "giới thiệu trực tuyến",
+        "en": "present online",
+        "es": "presentar en línea",
+        "pt": "apresentar online",
+        "fr": "présenter en ligne",
+        "de": "online vorstellen",
+        "id": "mempresentasikan secara online",
+        "th": "นำเสนอออนไลน์",
+        "ja": "オンラインで紹介する",
+        "ko": "온라인으로 발표하다",
+        "hi": "ऑनलाइन प्रस्तुत करना",
+        "ar": "التقديم عبر الإنترنت",
+        "ru": "представить онлайн",
+        "tr": "çevrimiçi sunmak"
+       }
+      },
+      {
+       "zh": "网络突然断了",
+       "m": {
+        "vi": "mạng đột ngột đứt",
+        "en": "the internet suddenly cut out",
+        "es": "internet se cortó de repente",
+        "pt": "a internet caiu de repente",
+        "fr": "la connexion s'est coupée soudainement",
+        "de": "das Internet ist plötzlich ausgefallen",
+        "id": "internet tiba-tiba terputus",
+        "th": "อินเทอร์เน็ตหลุดกะทันหัน",
+        "ja": "ネットが急に切れました",
+        "ko": "인터넷이 갑자기 끊겼어요",
+        "hi": "इंटरनेट अचानक बंद हो गया",
+        "ar": "انقطع الإنترنت فجأة",
+        "ru": "интернет внезапно отключился",
+        "tr": "internet aniden kesildi"
+       }
+      },
+      {
+       "zh": "备份文件",
+       "m": {
+        "vi": "tệp dự phòng",
+        "en": "backup file",
+        "es": "archivo de respaldo",
+        "pt": "arquivo de backup",
+        "fr": "fichier de sauvegarde",
+        "de": "Sicherungsdatei",
+        "id": "berkas cadangan",
+        "th": "ไฟล์สำรอง",
+        "ja": "バックアップファイル",
+        "ko": "백업 파일",
+        "hi": "बैकअप फ़ाइल",
+        "ar": "ملف احتياطي",
+        "ru": "резервный файл",
+        "tr": "yedek dosya"
+       }
+      },
+      {
+       "zh": "会议很顺利",
+       "m": {
+        "vi": "cuộc họp rất suôn sẻ",
+        "en": "the meeting went very smoothly",
+        "es": "la reunión fue muy bien",
+        "pt": "a reunião foi muito bem",
+        "fr": "la réunion s'est très bien passée",
+        "de": "die Besprechung lief sehr gut",
+        "id": "rapatnya berjalan sangat lancar",
+        "th": "การประชุมราบรื่นมาก",
+        "ja": "会議はとても順調でした",
+        "ko": "회의가 아주 순조로웠어요",
+        "hi": "बैठक बहुत सुचारू रही",
+        "ar": "سار الاجتماع بسلاسة كبيرة",
+        "ru": "встреча прошла очень гладко",
+        "tr": "toplantı çok sorunsuz geçti"
+       }
+      }
+     ]
+    }
+   ]
   }
  ]
 }

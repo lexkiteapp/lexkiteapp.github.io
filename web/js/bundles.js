@@ -149,6 +149,7 @@
     callfr: ['cpack/fr/cl.js'], // 24 cuộc gọi AI tiếng Pháp A1–C1 (french-course.md W4; js/call.js chọn theo tl)
     callpt: ['packs/tl/pt/cl.js'], // cuộc gọi pt-BR, ngoài cpack
     storyfi: ['packs/tl/fi/st.js'], // truyện ngắn fi
+    storyde: ['packs/tl/de/st.js'], // truyện ngắn de (cùng pipeline storyfr)
     storyzh: ['packs/tl/zh/st.js'], // truyện ngắn zh (cùng pipeline storyfr)
     storyes: ['packs/tl/es/st.js'], // truyện ngắn es (cùng pipeline storyfr)
     storypt: ['packs/tl/pt/st.js'], // truyện ngắn pt-BR (cùng pipeline storyfr)
