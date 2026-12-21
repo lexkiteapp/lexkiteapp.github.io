@@ -19,7 +19,7 @@
       if (/from the (passage|text)|list of (people|researchers|res)/i.test(ins) || /Look at the following/i.test(ins)) return 'features';
       return (gr.options || []).every(o => !label(o)) ? 'info' : 'lmatch';
     }
-    if (/\bmap\b|\bplan\b|diagram/i.test(ins)) return 'map';
+    if (gr.type === 'map' || /\bmap\b|\bplan\b|diagram/i.test(ins)) return 'map';
     if (gr.type === 'summary' || gr.type === 'summarybank') return 'summary';
     if (gr.type === 'sentence' || gr.type === 'shortanswer') return 'sentence';
     return /choose .*from the (passage|text)/i.test(ins) ? 'rnotes' : 'notes';

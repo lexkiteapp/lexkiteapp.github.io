@@ -89,7 +89,7 @@
         const el = $(`[data-qn="${it.n}"]`, root);
         if (gr.type === 'mcq') { const v = $(`input[name="q${it.n}"]:checked`, root); const given = v ? +v.value : null; res[it.n] = { ok: given === it.a, given: given == null ? '' : L[given], answer: L[it.a] + '. ' + it.options[it.a], cue: it.cue, q: it.q, type: 'mcq', kind, alts: [String(it.a)], stm: gr.photo ? it.options : null }; }
         else if (TF[gr.type]) { const v = $(`input[name="q${it.n}"]:checked`, root); const given = v ? v.value : ''; res[it.n] = { ok: given === it.a, given, answer: it.a, cue: it.cue, q: it.text, type: gr.type, kind, alts: [it.a] }; }
-        else if (gr.type === 'match' || gr.type === 'summarybank') { const v = el ? el.value : ''; const opt = gr.bank ? gr.bank[L.indexOf(it.a)] : gr.options.find(o => code(o) === it.a); res[it.n] = { ok: v === it.a, given: v, answer: it.a + (gr.bank ? ' – ' + opt : opt && label(opt) ? ' – ' + label(opt) : ''), type: 'match', cue: it.cue, q: it.text, kind, alts: [it.a] }; }
+        else if (gr.type === 'match' || gr.type === 'map' || gr.type === 'summarybank') { const v = el ? el.value : ''; const opt = gr.bank ? gr.bank[L.indexOf(it.a)] : gr.options.find(o => code(o) === it.a); res[it.n] = { ok: v === it.a, given: v, answer: it.a + (gr.bank ? ' – ' + opt : opt && label(opt) ? ' – ' + label(opt) : ''), type: 'match', cue: it.cue, q: it.text, kind, alts: [it.a] }; }
         else { const v = el ? el.value.trim() : ''; const lim = limitOf(gr), r = gradeGap(it, lim, v); res[it.n] = { ok: r.ok, over: r.over, given: v, answer: it.a[0], cue: it.cue, q: it.text || it.q, type: 'gap', kind, alts: it.a, limit: lim }; }
       });
     });
@@ -114,9 +114,11 @@
       <div class="lq-opts">${it.options.map((o, k) => `<label><input type="radio" name="q${it.n}" value="${k}"> <b>${L[k]}</b>${o === L[k] ? '' : ' ' + esc(o)}</label>`).join('')}</div><div class="lq-fb" hidden></div></div>`).join('')}</div>`;
     if (TF[gr.type]) return `<div class="lq-group">${head}${gr.items.map(it => `<div class="lq-item" data-item="${it.n}"><div><span class="qn">${it.n}</span> ${esc(it.text)}</div>
       <div class="lq-tf">${TF[gr.type].map((v, k) => `<label><input type="radio" name="q${it.n}" value="${v}"> <b>${k + 1}</b> <span>${v}</span></label>`).join('')}</div><div class="lq-fb" hidden></div></div>`).join('')}</div>`;
-    if (gr.type === 'match') {
+    if (gr.type === 'match' || gr.type === 'map') {
+      // map (IELTS Listening Part 2: bản đồ/sơ đồ): gr.layout = 5–16 dòng ASCII có ô [A]…[H] nằm TRÊN hình → <pre>; mỗi câu chọn chữ như match (gr.options = mã chữ cái)
+      const fig = gr.type === 'map' && Array.isArray(gr.layout) && gr.layout.length ? `<pre class="lq-map" style="margin:.5rem 0;padding:.6rem .8rem;overflow-x:auto;white-space:pre;font:13px/1.25 ui-monospace,Menlo,monospace;background:var(--card,#f6f6f8);border-radius:12px">${esc(gr.layout.join('\n'))}</pre>` : '';
       const box = gr.options.some(o => label(o)) ? `<div class="lq-box">${gr.options.map(o => `<div><b>${esc(code(o))}</b> ${esc(label(o))}</div>`).join('')}</div>` : '';
-      return `<div class="lq-group">${head}${box}${gr.items.map(it => `<div class="lq-item lq-row" data-item="${it.n}"><span class="qn">${it.n}</span><span style="flex:1">${esc(it.text)}</span><select data-qn="${it.n}"><option value="">–</option>${gr.options.map(o => `<option>${esc(code(o))}</option>`).join('')}</select><div class="lq-fb" hidden></div></div>`).join('')}</div>`;
+      return `<div class="lq-group">${head}${fig}${box}${gr.items.map(it => `<div class="lq-item lq-row" data-item="${it.n}"><span class="qn">${it.n}</span><span style="flex:1">${esc(it.text)}</span><select data-qn="${it.n}"><option value="">–</option>${gr.options.map(o => `<option>${esc(code(o))}</option>`).join('')}</select><div class="lq-fb" hidden></div></div>`).join('')}</div>`;
     }
     if (gr.type === 'multi') return `<div class="lq-group">${head}<div class="lq-item" data-item="${gr.n.join(',')}"><div><span class="qn">${gr.n.join('–')}</span> ${esc(gr.q)}</div>
       <div class="lq-opts">${gr.options.map(o => `<label><input type="checkbox" data-multi="${gi}" value="${esc(code(o))}"> <b>${esc(code(o))}</b> ${esc(label(o))}</label>`).join('')}</div><div class="lq-fb" hidden></div></div></div>`;
