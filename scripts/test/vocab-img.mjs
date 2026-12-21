@@ -12,7 +12,10 @@ let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 
 // 1. cổng img.json (mục {h, url, alt, sv, q, ph, at, fmt:[avif,webp], x2?}) + chỉ mục v2 gọn
 const senses = new Set(['apple#n', 'run#v']), base = 'https://media.lexkite.com/vimg/';
-const good = { v: 1, style: { v: 's1' }, base, items: { 'apple#n': { h: '0123456789abcdef', url: base + '0123456789abcdef.webp', alt: 'apple', sv: 's1', q: { score: 0.9, vision: 'judge-x', conf: 90 }, fmt: ['avif', 'webp'], ph: 'aaaaaaaaaaaaaaaa', at: '2026-12-01', kind: 'scene', src: { tier: 'ai', lic: 'own', by: 'Lexkite' } } }, rejected: {} };
+const good = { v: 1, style: { v: 's1' }, base, items: { 'apple#n': { h: '0123456789abcdef', url: base + '0123456789abcdef.webp', alt: 'apple', sv: 's1', q: { score: 0.9 }, fmt: ['avif', 'webp'] } }, rejected: {} };
+// Mẫu tốt mang đủ trường mà checkImg siết từ đợt kiểm đột biến 21/12 (dòng riêng – không nối dài dòng trên)
+Object.assign(good.items['apple#n'].q, { vision: 'judge-x', conf: 90 });
+Object.assign(good.items['apple#n'], { ph: 'aaaaaaaaaaaaaaaa', at: '2026-12-01', kind: 'scene', src: { tier: 'ai', lic: 'own', by: 'Lexkite' } });
 ok(checkImg(good, senses).length === 0, 'mục hợp lệ phải qua');
 { // Kiểm đột biến 21/12: mỗi kiểu mục xấu dưới đây từng QUA cổng img.json – giờ phải đỏ đúng lý do
   const A = good.items['apple#n'], mk = (f, extra) => { const j = JSON.parse(JSON.stringify(good)); f(j.items['apple#n'], j); if (extra) j.items['run#v'] = extra(j.items['apple#n']); return checkImg(j, senses); };
