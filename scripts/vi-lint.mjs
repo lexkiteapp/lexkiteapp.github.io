@@ -22,5 +22,10 @@ for (const f of files) {
   const cc = s.search(/[\x00-\x08\x0B\x0C\x0E-\x1F]/); if (cc >= 0) { n++; console.log(`${f}: ký tự điều khiển ẩn (mã ${s.charCodeAt(cc)}) ở vị trí ${cc}`); }
   for (const m of s.matchAll(OLD)) { n++; console.log(`${f}: kiểu bỏ dấu cũ "${m[0]}"`); }
 }
+// Thuật ngữ chuẩn (docs/qa/GLOSSARY-VI.md): đếm biến thể lệch theo scripts/lib/vi-terms.json – max chỉ được giảm (0 = cấm). --terms: in số đếm hiện tại.
+const TERMS = JSON.parse(fs.readFileSync('scripts/lib/vi-terms.json', 'utf8')).terms, tc = TERMS.map(() => 0), tw = TERMS.map(() => '');
+const TRE = TERMS.map(t => new RegExp('(?<![\\p{L}-])' + t.bad.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}-])', 'giu'));
+for (const f of files) { const s = fs.readFileSync(f, 'utf8').normalize('NFC'); TRE.forEach((re, i) => { const m = s.match(re); if (m) { tc[i] += m.length; tw[i] = tw[i] || f; } }); }
+TERMS.forEach((t, i) => { if (process.argv.includes('--terms')) console.log(`${t.bad} → ${t.good}: ${tc[i]} (max ${t.max})`); if (tc[i] > t.max) { n++; console.log(`thuật ngữ lệch "${t.bad}" → dùng "${t.good}": ${tc[i]} chỗ (cho phép ≤ ${t.max}), vd. ${tw[i]}`); } });
 console.log(n ? `✗ vi-lint: ${n} lỗi` : `✓ vi-lint: ${files.length} file, không lỗi chính tả`);
 process.exit(n ? 1 : 0);

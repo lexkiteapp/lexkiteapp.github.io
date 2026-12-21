@@ -22,7 +22,7 @@ shots: [
 diagrams: [
   {id: d1, type: compare, title: 'Một chữ "đã" của tiếng Việt, hai thì của tiếng Anh', cols: ['Câu tiếng Việt', 'Câu tiếng Anh'], rows: [['Tôi đã tới, xe buýt đã chạy', 'When I arrived, the bus had left (xe chạy trước)'], ['Tôi đã tới, rồi xe buýt chạy', 'When I arrived, the bus left (xe chạy sau)'], ['Hôm qua tôi đã đi chợ', 'I went to the market yesterday (một việc, không cần mốc trước)']]},
   {id: d2, type: timeline, title: 'Sáng nay ở trạm xe buýt', span: [-5, 1], now: 'bây giờ', events: [{at: -4.2, label: 'xe chạy → had left'}, {at: -2.8, label: 'tôi tới trạm → arrived'}, {at: -1.5, label: 'tôi gọi xe công nghệ → called'}]},
-  {id: d3, type: boxes, title: 'Công thức quá khứ hoàn thành', parts: [{t: 'chủ ngữ', r: 'tôi, anh, họ…'}, {t: 'had', r: 'không đổi theo chủ ngữ'}, {t: 'V3', r: 'phân từ quá khứ: finished, gone, written'}]}
+  {id: d3, type: boxes, title: 'Công thức quá khứ hoàn thành', parts: [{t: 'chủ ngữ', r: 'tôi, anh, họ…'}, {t: 'had', r: 'không đổi theo chủ ngữ'}, {t: 'V3', r: 'quá khứ phân từ: finished, gone, written'}]}
 ]
 quiz: [
   {

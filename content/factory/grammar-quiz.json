@@ -397,7 +397,7 @@
      "Having left"
     ],
     "answer": 1,
-    "explain": "Phân từ quá khứ 'Left to his own devices' đóng vai trò điều kiện ngụ ý (rút gọn từ 'If he were left...').",
+    "explain": "Quá khứ phân từ 'Left to his own devices' đóng vai trò điều kiện ngụ ý (rút gọn từ 'If he were left...').",
     "qa": {
      "gen": "gemini-3.8-flash",
      "j": {
@@ -1483,7 +1483,7 @@
      "knows"
     ],
     "answer": 0,
-    "explain": "Động từ trạng thái \"know\" không dùng dạng tiếp diễn, dùng dạng nguyên thể hiện tại đơn.",
+    "explain": "Động từ trạng thái \"know\" không dùng dạng tiếp diễn, dùng dạng nguyên mẫu hiện tại đơn.",
     "qa": {
      "gen": "@cf/openai/gpt-oss-120b",
      "j": {
