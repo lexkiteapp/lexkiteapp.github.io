@@ -945,37 +945,6 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
 
   // Khối thống kê cũ của trang chủ (thời điểm vàng, tuần này, cấp độ nhớ) → js/stats-page.js (gói lười statsp)
 
-  function modeTiles() {
-    return [
-      ['learn', '🧠', t('Học thông minh'), t('Trắc nghiệm → gõ từ, thích ứng theo bạn'), 'var(--accent-soft)'],
-      ['blitz', '⏱️', t('Thử thách 60 giây'), t('Ôn từ đến hạn, combo, thách đấu bạn bè'), 'var(--again-soft)'],
-      ['rhythm', '🥁', t('Nhịp điệu'), t('Chạm đúng nhịp nhấn của câu tiếng Anh'), 'var(--primary-soft)'],
-      ['crossword', '🧩', t('Ô chữ mỗi ngày'), t('Từ của bạn đan thành ô chữ – mỗi ngày một ô mới'), 'var(--gold-soft)'],
-      ['wordle', '🔤', t('Đoán từ mỗi ngày'), t('Đoán từ của bạn trong 6 lượt, chia sẻ ô màu'), 'var(--good-soft)'],
-      ['piano', '🎹', t('Đàn trọng âm'), t('Chơi giai điệu của câu: từ nhấn cao, từ yếu thấp'), 'var(--primary-soft)'],
-      ['hive', '🐝', t('Tổ ong chữ'), t('Ghép 7 chữ thành từ của bạn'), 'var(--gold-soft)'],
-      ['picmatch', '🖼️', t('Ghép tranh'), t('Nối 6 ảnh với đúng từ – nhìn là nhớ'), 'var(--gold-soft)'],
-      ['match', '⚡', t('Ghép thẻ'), t('Ghép từ với nghĩa thật nhanh'), 'var(--gold-soft)'],
-      ['speak', '🎙️', t('Luyện phát âm'), t('Nói vào micro, chấm điểm ngay'), 'var(--primary-soft)'],
-      ['mcq', '🧩', t('Trắc nghiệm'), t('Chọn nghĩa đúng'), 'var(--good-soft)'],
-      ['cloze', '✍️', t('Điền từ'), t('Hoàn thành câu IELTS'), 'var(--accent-soft)'],
-      ['listen', '🎧', t('Nghe & chép'), t('Nghe phát âm, gõ lại'), 'var(--good-soft)'],
-      ['handsfree', '🎧', t('Học rảnh tay'), t('Nghe liên tục, khóa màn hình vẫn học'), 'var(--gold-soft)'],
-      ['reflex', '⚡', t('Phản xạ 60 giây'), t('Nghe câu ngắn, nhại lại, chấm từng từ'), 'var(--primary-soft)'],
-      ['test', '📝', t('Bài kiểm tra'), t('20 câu tổng hợp, chấm điểm'), 'var(--accent-soft)'],
-      ['write', '✍️', t('Phòng viết'), t('Viết Task 2, phân tích từ vựng'), 'var(--gold-soft)'],
-      ['speaking', '🗣️', t('Phòng Speaking'), t('Part 1–3, ghi âm, chấm từ vựng'), 'var(--good-soft)'],
-      ...(window.Target && Target.enabled('es') ? [['es', '🇪🇸', t('Luyện tiếng Tây Ban Nha'), t('Chia động từ và ngữ pháp, giải thích bằng ngôn ngữ của bạn'), 'var(--gold-soft)'], ['esp', '🇪🇸', t('Luyện phát âm'), t('Nói vào micro, chấm điểm ngay'), 'var(--primary-soft)'], ['esx', '🇪🇸', t('Luyện định dạng DELE/SIELE'), t('Đọc, nghe, viết, nói theo cấu trúc đề thi'), 'var(--gold-soft)']] : []),
-      ...(window.Target && Target.enabled('fr') ? [['frd', '📅', t('Lộ trình'), t('Từ mới, ngữ pháp và cuộc gọi AI mỗi ngày'), 'var(--primary-soft)'], ['fr', '🇫🇷', t('Luyện tiếng Pháp'), t('Chia động từ và ngữ pháp, giải thích bằng ngôn ngữ của bạn'), 'var(--gold-soft)'], ['frp', '🇫🇷', t('Luyện phát âm'), t('Nói vào micro, chấm điểm ngay'), 'var(--primary-soft)'], ...(Object.keys(App.frX.lv).length ? [['frx', '🇫🇷', t('Luyện định dạng DELF/DALF'), t('Đọc, nghe, viết, nói theo cấu trúc đề thi'), 'var(--gold-soft)']] : [])] : []),
-      ...(window.Target && Target.enabled('ja') ? [['jak', '🇯🇵', t('Chữ cái tiếng Nhật'), t('Hiragana và katakana: nhận diện, nghe, viết nét'), 'var(--primary-soft)'], ['ja', '🇯🇵', t('Luyện tiếng Nhật'), t('Chia động từ và ngữ pháp, giải thích bằng ngôn ngữ của bạn'), 'var(--gold-soft)'], ['jax', '🇯🇵', t('Luyện theo định dạng JLPT'), t('Đọc, nghe, viết, nói theo cấu trúc đề thi'), 'var(--primary-soft)']] : []),
-      ...(window.Target && Target.enabled('ko') && !Store.isExtension ? [['kox', '🇰🇷', t('Luyện theo định dạng TOPIK'), t('Đọc và viết theo cấu trúc đề thi'), 'var(--primary-soft)']] : []),
-      ...(window.Target && Target.enabled('zh') && !Store.isExtension ? [['zh', '🇨🇳', t('Luyện tiếng Trung'), t('Điền từ ngữ pháp, giải thích bằng ngôn ngữ của bạn'), 'var(--gold-soft)']] : []),
-      ...(window.Target && Target.enabled('fi') && !Store.isExtension ? [['fi', '🇫🇮', t('Luyện tiếng Phần Lan'), t('Điền từ ngữ pháp, giải thích bằng ngôn ngữ của bạn'), 'var(--gold-soft)']] : []),
-      ...(window.Target && Target.enabled('pt') ? [['ptd', '📅', t('Lộ trình'), t('Từ mới, ngữ pháp và cuộc gọi AI mỗi ngày'), 'var(--primary-soft)'], ['pt', '🇧🇷', t('Luyện tiếng Bồ Đào Nha'), t('Chia động từ và ngữ pháp, giải thích bằng ngôn ngữ của bạn'), 'var(--gold-soft)'], ['ptp', '🇧🇷', t('Luyện phát âm'), t('Nói vào micro, chấm điểm ngay'), 'var(--primary-soft)'], ...(Object.keys(App.ptX.lv).length ? [['ptx', '🇧🇷', t('Luyện định dạng Celpe-Bras'), t('Đọc, nghe, viết, nói theo cấu trúc đề thi'), 'var(--gold-soft)']] : [])] : []),
-    ].map(([id, em, name, desc, bg]) => `<a class="mode" href="${id === 'write' || id === 'speaking' || id === 'handsfree' || id === 'reflex' ? '#/' + id : '#/practice/' + id}"><span class="em" style="background:${bg}">${UI.glyph(em)}</span><b>${name}</b><span class="muted small">${desc}</span></a>`);
-  }
-  App.modeTiles = modeTiles;
-
   // ================= THƯ VIỆN + CHỦ ĐỀ: trang #/library… APP-NOTES §65
 
   // ================= TỪ ĐIỂN: trang #/dict ở js/dict-page.js… APP-NOTES §66
