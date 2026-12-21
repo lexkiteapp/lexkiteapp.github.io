@@ -28,7 +28,12 @@ object MockScore {
     fun round5(x: Double): Double = Math.floor(x * 2 + 0.5) / 2
 
     /** `MM:SS` of max(0, s); minutes are not capped at 59. */
-    fun clock(s: Double): String { val t = Math.max(0.0, s); fun p(n: Long) = n.toString().padStart(2, '0'); return "${p(Math.floor(t / 60).toLong())}:${p(Math.floor(t % 60).toLong())}" }
+    fun clock(s: Double): String {
+        val t = Math.max(0.0, s)
+        val m = Math.floor(t / 60).toLong().toString().padStart(2, '0')
+        val r = Math.floor(t % 60).toLong().toString().padStart(2, '0')
+        return "$m:$r"
+    }
 
     class Grammar(val g: Double, val avg: Double, val sd: Double, val cx: Double)
 
