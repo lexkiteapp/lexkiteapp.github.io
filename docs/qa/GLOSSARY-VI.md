@@ -91,3 +91,6 @@ Chuỗi tiếng Việt thường là **khoá i18n** (`content/i18n/strings.json`
 
 ### Cụm 10 (21/12)
 Đọc 2.700 mục (giải thích bài đọc/nghe, giải thích TOEIC, ghi chú lỗi theo từ): 6 lỗi mới (lặp «nên nên», «than phí cao», «tính cách khác» → «tìm cách khác», ghi chú Dear Sir or Madam tự mâu thuẫn). Tỉ lệ lỗi còn ~0,2% – các nhóm hay gặp đã bão hoà.
+
+### Cụm 11 (22/12)
+Đọc 3.000 mục (mẹo nhớ từ, giải thích ngữ pháp, cách dùng/nhận xét bài viết-nói, giải thích đọc/nghe/TOEFL): 5 lỗi mới (~0,17%) – «seasonality là seasonality của season», «inter- là bên trong» (đúng: intern-), «a bad news sai vì không có a», «cuối kì» → «cuối kỳ». Lỗi dấu thanh kiểu «hòan/đọan» đã hết từ cụm 7.

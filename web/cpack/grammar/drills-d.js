@@ -193,7 +193,7 @@
       { q: 'Take an umbrella ___ it rains later.', options: ['in case', 'unless', 'although', 'otherwise'], answer: 0, explain: 'in case + S + V = phòng khi. unless = trừ khi; although = mặc dù; otherwise đứng riêng, không nối mệnh đề trực tiếp như vậy.' },
     ],
     determiners: [
-      { q: "I'm afraid I've got ___ news for you: the flight is cancelled.", options: ['some bad', 'a bad', 'bad a', 'many bad'], answer: 0, explain: 'news là danh từ không đếm được: some bad news. a bad news sai vì không có a; many dùng với danh từ đếm được.' },
+      { q: "I'm afraid I've got ___ news for you: the flight is cancelled.", options: ['some bad', 'a bad', 'bad a', 'many bad'], answer: 0, explain: 'news là danh từ không đếm được: some bad news. a bad news sai vì news không đi với a; many dùng với danh từ đếm được.' },
     ],
     'quantity-advanced': [
       { q: 'We have made very ___ progress this month.', options: ['little', 'few', 'many', 'a few'], answer: 0, explain: 'progress không đếm được → little. few / a few / many dùng với danh từ đếm được.' },
