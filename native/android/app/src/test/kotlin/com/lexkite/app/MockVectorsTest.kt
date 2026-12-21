@@ -2,6 +2,7 @@ package com.lexkite.app
 
 import com.lexkite.app.core.exam.MockScore
 import com.lexkite.app.core.skills.Qx
+import com.lexkite.app.core.skills.SkillsContent
 import com.lexkite.app.core.write.Essay
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonNull
@@ -18,6 +19,7 @@ import org.junit.Test
 
 /** MockScore (core/exam/MockScore.kt) against vectors/mock.json – generated from the real web/js/mock.js + web/js/qengine.js (scripts/native/gen-mock.mjs). */
 class MockVectorsTest {
+    init { SkillsContent.parse(Json.parseToJsonElement(javaClass.classLoader!!.getResource("skills-pack.json")!!.readText()).jsonObject) } // installs the band consts Qx.bandOf reads
     private val v = Json.parseToJsonElement(javaClass.classLoader!!.getResource("mock.json")!!.readText()).jsonObject
     private fun rows(k: String) = v.getValue(k).jsonArray.map { it.jsonObject }
     private fun JsonObject.s(k: String) = getValue(k).jsonPrimitive.content
