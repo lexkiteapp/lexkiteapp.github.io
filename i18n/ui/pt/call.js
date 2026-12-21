@@ -25,7 +25,7 @@
 "Dùng dịch vụ của trình duyệt (âm thanh được gửi đi để nhận dạng)":"Use o serviço de fala do navegador (seu áudio é enviado para ser reconhecido)",
 "Dùng nhận dạng giọng nói của hệ thống (âm thanh được gửi đi để nhận dạng)":"Usar o reconhecimento de voz do sistema (seu áudio é enviado para ser reconhecido)",
 "Dùng thêm từ nối như because, so, however, for example để câu trả lời liền mạch như bài thi band cao.":"Use palavras de ligação como porque, então, porém e por exemplo, para que suas respostas fluam como uma resposta de banda alta.",
-"Dừng nghe":"Parar",
+"Dừng nghe":"Parar de ouvir",
 "Gõ câu trả lời":"Digite sua resposta",
 "Gọi cho Ama & Carlos":"Ligue para Ama e Carlos",
 "Gọi cho {a} & {b}":"Ligue para {a} e {b}",

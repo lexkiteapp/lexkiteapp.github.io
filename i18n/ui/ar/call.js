@@ -25,7 +25,7 @@
 "Dùng dịch vụ của trình duyệt (âm thanh được gửi đi để nhận dạng)":"استخدم خدمة الكلام في المتصفح (يتم إرسال الصوت الخاص بك بعيدًا ليتم التعرف عليه)",
 "Dùng nhận dạng giọng nói của hệ thống (âm thanh được gửi đi để nhận dạng)":"استخدم التعرّف على الصوت في النظام (يُرسل صوتك ليجري التعرّف عليه)",
 "Dùng thêm từ nối như because, so, however, for example để câu trả lời liền mạch như bài thi band cao.":"استخدم كلمات الربط مثل لأنه، ومع ذلك، وعلى سبيل المثال، بحيث تتدفق إجاباتك مثل إجابة عالية النطاق.",
-"Dừng nghe":"إيقاف",
+"Dừng nghe":"إيقاف الاستماع",
 "Gõ câu trả lời":"اكتب إجابتك",
 "Gọi cho Ama & Carlos":"اتصل بـ Ama و Carlos",
 "Gọi cho {a} & {b}":"اتصل بـ {a} و {b}",

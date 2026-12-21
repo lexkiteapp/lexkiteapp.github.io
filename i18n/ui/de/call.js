@@ -25,7 +25,7 @@
 "Dùng dịch vụ của trình duyệt (âm thanh được gửi đi để nhận dạng)":"Nutzen Sie den Spracherkennungsdienst des Browsers (Ihre Audiodaten werden zur Erkennung übermittelt)",
 "Dùng nhận dạng giọng nói của hệ thống (âm thanh được gửi đi để nhận dạng)":"Spracherkennung des Systems verwenden (Ihre Audiodaten werden zur Erkennung übermittelt)",
 "Dùng thêm từ nối như because, so, however, for example để câu trả lời liền mạch như bài thi band cao.":"Verwenden Sie Verknüpfungswörter wie because, so, however und for example, damit Ihre Antworten flüssiger klingen und eine hohe Band-Bewertung erreichen können.",
-"Dừng nghe":"Anhalten",
+"Dừng nghe":"Zuhören beenden",
 "Gõ câu trả lời":"Antwort eingeben",
 "Gọi cho Ama & Carlos":"Ama & Carlos anrufen",
 "Gọi cho {a} & {b}":"{a} & {b} anrufen",
