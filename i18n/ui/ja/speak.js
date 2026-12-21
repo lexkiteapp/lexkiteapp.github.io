@@ -1,7 +1,7 @@
 /* UI ja – speak (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ja"] = Object.assign(D["ja"] || {}, {
 "Bước {n}/{m}":"ステップ {n}/{m}",
-"Chưa nghe rõ – cho qua, không tính sao.":"うまく聞き取れませんでした。スキップします（星はつきません）。",
+"Chưa nghe rõ – cho qua, không tính sao.":"うまく聞き取れませんでした。今回は合格にします（星はつきません）。",
 "Chưa nói được lúc này":"今は話せません",
 "Chưa đúng thứ tự – thử từ khác nhé.":"順番がまだ違います。別の単語を試してみましょう。",
 "Chạm các từ theo đúng thứ tự.":"単語を正しい順番にタップしてください。",

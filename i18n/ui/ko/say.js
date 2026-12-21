@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ko"] = Object.assign(D["ko"] || {}, {
 "Báo lỗi thẻ này":"이 카드 신고",
 "Chia sẻ thẻ":"카드 공유",
-"Chuẩn như người bản xứ! {p}%":"원주민처럼! {p}%",
+"Chuẩn như người bản xứ! {p}%":"원어민처럼! {p}%",
 "Chép link":"링크 복사",
 "Chưa giống lắm ({p}%). Nghe từ tốn rồi nói lại nhé.":"아직은 아닙니다({p}%). 천천히 듣고 다시 말해보세요.",
 "Câu người bản xứ hay nói, kèm tình huống dùng và câu nên tránh. Chạm thẻ để lật.":"원어민들이 실제로 사용하는 문구와 언제 사용해야 하는지, 무엇을 피해야 하는지 알아보세요. 뒤집으려면 카드를 탭하세요.",
@@ -15,7 +15,7 @@
 "Hãy cho phép dùng micro để luyện nói":"마이크가 말하기 연습을 할 수 있도록 허용",
 "Khéo lắm! Không ai phật lòng.":"센스 있어요! 기분 상할 사람이 없어요.",
 "Không nghe rõ – thử lại nhé":"인식하지 못했습니다. 다시 시도해 주세요.",
-"Luyện nói câu này cùng {name}":"{name}로 이 표현을 연습해보세요",
+"Luyện nói câu này cùng {name}":"{name}와 함께 이 표현을 연습해 보세요",
 "Lật thẻ – xem nghĩa và cách dùng":"카드를 뒤집어 뜻과 쓰임 보기",
 "Lịch sự":"정중함",
 "Nghe gay gắt":"말이 세게 들려요",

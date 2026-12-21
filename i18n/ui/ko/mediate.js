@@ -16,7 +16,7 @@
 "Giải thích số liệu":"자료 설명하기",
 "Gửi tới":"받는 사람",
 "Hiện chữ":"텍스트 보기",
-"Hãy dùng lời của bạn – có đoạn chép nguyên văn từ nguồn:":"자신만의 단어를 사용하세요. 이 중 일부는 소스에서 단어 단위로 복사되었습니다.",
+"Hãy dùng lời của bạn – có đoạn chép nguyên văn từ nguồn:":"자신의 표현으로 쓰세요 – 일부가 원문에서 그대로 복사되었어요:",
 "Không tải được bài – thử lại sau":"이 작업을 로드할 수 없습니다. 나중에 다시 시도해 주세요.",
 "Kiểm tra bài của tôi":"내 답 확인하기",
 "Mẹo":"팁",

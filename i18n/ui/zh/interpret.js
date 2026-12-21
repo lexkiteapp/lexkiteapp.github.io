@@ -14,7 +14,7 @@
 "Câu nói mẫu":"常用语手册",
 "Câu vừa dịch":"最新翻译",
 "Câu đáng nhớ":"值得保留的短语",
-"Cần cho phép micro để dùng Phiên dịch":"允许麦克风使用口译员",
+"Cần cho phép micro để dùng Phiên dịch":"允许使用麦克风，以便使用口译功能",
 "Dùng được offline sau khi tải gói ngôn ngữ. Lịch sử chỉ lưu trên máy này.":"下载语言包后即可离线工作。历史记录仅保留在此设备上。",
 "Hãy nói: “{s}”":"说：“{s}”",
 "Không tải được câu mẫu – thử lại sau":"无法加载短语手册 – 稍后重试",

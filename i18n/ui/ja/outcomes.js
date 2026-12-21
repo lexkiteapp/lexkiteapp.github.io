@@ -3,7 +3,7 @@
 "Bài viết dưới {m} từ – chưa chấm phần viết.":"文章が{m}語未満のため、ライティングは採点されませんでした。",
 "Bài viết mới có {n} từ. Nộp luôn chứ? Phần viết cần ít nhất {m} từ để được chấm.":"文章は{n}語しかありません。このまま提出しますか?ライティングの採点には{m}語以上が必要です。",
 "Bài đo đầu vào: nói + viết":"スタートチェック：スピーキング + ライティング",
-"Bài đo: nói + viết (~12 phút)":"進捗チェック:speaking + writing(約12分)",
+"Bài đo: nói + viết (~12 phút)":"進捗チェック：スピーキング＋ライティング（約12分）",
 "Bạn mới nói {s} giây. Dừng thật chứ? Nói lâu hơn giúp đo chính xác hơn.":"まだ{s}秒しか話していません。ここで止めますか?長く話すほど、結果が正確になります。",
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"「スタート」をタップして、大きな声ではっきり話してください。終わったらもう一度タップします。",
 "Bắt đầu bài đo":"チェックを始める",

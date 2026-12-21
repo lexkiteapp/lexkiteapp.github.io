@@ -31,7 +31,7 @@
 "Phương tiện công cộng":"公共交通",
 "Quy định & Luật lệ":"规则和法律",
 "Quà tặng":"礼物",
-"Quê hương & Nơi ở":"故乡与故乡",
+"Quê hương & Nơi ở":"家乡与家",
 "Rèn luyện thể chất":"身体素质",
 "Sông, hồ & Biển":"河流、湖泊和海洋",
 "Thành công & Động lực":"成功与动力",

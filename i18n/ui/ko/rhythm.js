@@ -70,7 +70,7 @@
 "Độ chính xác {n}%":"정확도 {n}%",
 "điểm":"점",
 "đúng chỗ":"위치 정확",
-"Ảnh minh họa đang mở dần – thử chế độ khác nhé":"그림은 단계적으로 열리는 중이에요. 다른 모드를 해 보세요",
+"Ảnh minh họa đang mở dần – thử chế độ khác nhé":"그림을 계속 추가하는 중이에요. 다른 모드를 이용해 보세요",
 "Ảnh {n}":"그림 {n}",
 });
 })(typeof self !== 'undefined' ? self : this);

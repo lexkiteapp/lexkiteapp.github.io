@@ -11,7 +11,7 @@
 "Câu đã che – nói từ trí nhớ":"句子已隐藏——凭记忆说",
 "Còn {n} mẫu câu":"还剩 {n} 个句型",
 "Cô chưa nghe rõ – thử lại nhé, không bị trừ điểm.":"我没听清楚——再试一次吧，不会扣分。",
-"Cô {n}":"{n} 老师",
+"Cô {n}":"老师 {n}",
 "Cô đang nghe…":"正在聆听…",
 "Dùng mic":"使用麦克风",
 "Giờ nói lại từ trí nhớ nhé.":"现在凭记忆说一遍。",

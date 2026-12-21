@@ -3,7 +3,7 @@
 "App mở nhanh hơn và chạy mượt hơn, kể cả trên máy cấu hình thấp.":"アプリの起動が速くなり、古い端末でもよりスムーズに動きます。",
 "Bản dịch giao diện tự nhiên hơn ở cả 15 ngôn ngữ.":"アプリの全 15 言語で、より自然な翻訳に。",
 "Chuỗi ngày học, phần thưởng và lời nhắc nhẹ nhàng, dễ chịu hơn.":"連続学習・ごほうび・リマインダーがよりやさしく、心地よくなりました。",
-"Cùng nhiều sửa lỗi nhỏ giúp app ổn định hơn. Cảm ơn bạn đã học cùng Lexkite!":"ほかにも細かな修正を多数行い、アプリがより安定しました。Lexkite で学んでくれてありがとう！",
+"Cùng nhiều sửa lỗi nhỏ giúp app ổn định hơn. Cảm ơn bạn đã học cùng Lexkite!":"ほかにも細かな修正を多数行い、アプリがより安定しました。Lexkite で学んでいただきありがとうございます！",
 "Giao diện gọn gàng, dễ nhìn và dễ thao tác hơn.":"すっきりしたデザインで、見やすく操作しやすくなりました。",
 "Giáo viên AI trò chuyện tự nhiên và giải thích dễ hiểu hơn.":"AI 先生との会話がより自然に、説明もわかりやすくなりました。",
 "Luyện nói và phát âm tự nhiên hơn, phản hồi dễ hiểu hơn.":"スピーキングと発音の練習がより自然になり、フィードバックもわかりやすくなりました。",

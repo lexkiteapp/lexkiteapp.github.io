@@ -171,7 +171,7 @@
 "tell + người; say + điều gì (say to sb).":"tell + 사람; say + 무언가(누군가에게 말함).",
 "want + to V.":"want + to + verb.",
 "{c} trên {n} câu đúng":"{n}문제 중 {c}문제 정답",
-"{n} lỗi cần xem":"{n} 검토할 실수",
+"{n} lỗi cần xem":"복습할 실수 {n}개",
 "{n} động từ":"{n} 동사",
 "{n} động từ, đã lưu {s} vào ôn tập":"동사 {n}개, 복습에 {s}개 저장됨",
 "Áp dụng: {r}":"적용: {r}",

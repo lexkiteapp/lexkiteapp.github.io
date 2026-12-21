@@ -9,7 +9,7 @@
 "Thông báo quan trọng":"重要なお知らせ",
 "Vừa xong":"たった今",
 "Xem báo lỗi":"報告を見る",
-"{n} chưa đọc":"{n} 未読",
+"{n} chưa đọc":"未読 {n} 件",
 "Đã nhận báo lỗi {id}":"報告 {id} を受け付けました",
 "Đã sửa xong báo lỗi {id}":"報告 {id} は修正されました",
 "Đã đọc tất cả":"すべて既読にする",

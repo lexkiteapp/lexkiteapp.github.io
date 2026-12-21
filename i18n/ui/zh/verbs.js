@@ -171,7 +171,7 @@
 "tell + người; say + điều gì (say to sb).":"tell + 一个人； say +某事（对某人说）。",
 "want + to V.":"want + to + verb.",
 "{c} trên {n} câu đúng":"{n} 题中答对 {c} 题",
-"{n} lỗi cần xem":"{n} 需要检查的错误",
+"{n} lỗi cần xem":"{n} 道错题待复习",
 "{n} động từ":"{n} 动词",
 "{n} động từ, đã lưu {s} vào ôn tập":"{n} 个动词，已将 {s} 个加入复习",
 "Áp dụng: {r}":"应用：{r}",
