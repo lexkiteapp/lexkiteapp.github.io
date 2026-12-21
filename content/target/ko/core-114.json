@@ -51,7 +51,24 @@
     "fixed": "review",
     "spot": true
    },
-   "rank": 34208
+   "rank": 34208,
+   "exTr": {
+    "ko": "꼭꼭 잡아요.",
+    "en": "Hold it tightly.",
+    "vi": "Hãy nắm thật chặt.",
+    "es": "Agárralo bien fuerte.",
+    "pt": "Segure bem firme.",
+    "fr": "Tiens-le bien fort.",
+    "de": "Halte es fest.",
+    "id": "Pegang dengan erat.",
+    "th": "จับไว้ให้แน่น",
+    "zh": "紧紧抓住。",
+    "ja": "しっかり握ってください。",
+    "hi": "इसे कसकर पकड़ो।",
+    "ar": "أمسكه بإحكام.",
+    "ru": "Держи крепко.",
+    "tr": "Sıkıca tut."
+   }
   },
   {
    "word": "소화기",
@@ -96,7 +113,24 @@
     "fixed": "review",
     "spot": true
    },
-   "rank": 35752
+   "rank": 35752,
+   "exTr": {
+    "ko": "소화기를 사용하세요.",
+    "en": "Please use the fire extinguisher.",
+    "vi": "Vui lòng sử dụng bình chữa cháy.",
+    "es": "Por favor, use el extintor de incendios.",
+    "pt": "Por favor, use o extintor de incêndio.",
+    "fr": "Veuillez utiliser l'extincteur.",
+    "de": "Bitte benutzen Sie den Feuerlöscher.",
+    "id": "Silakan gunakan alat pemadam kebakaran.",
+    "th": "กรุณาใช้ถังดับเพลิง",
+    "zh": "请使用灭火器。",
+    "ja": "消火器を使ってください。",
+    "hi": "कृपया अग्निशामक यंत्र का उपयोग करें।",
+    "ar": "يرجى استخدام طفاية الحريق.",
+    "ru": "Пожалуйста, воспользуйтесь огнетушителем.",
+    "tr": "Lütfen yangın söndürücüyü kullanın."
+   }
   },
   {
    "word": "모자라다",
@@ -141,7 +175,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 41155
+   "rank": 41155,
+   "exTr": {
+    "ko": "시간이 모자라요.",
+    "en": "There isn't enough time.",
+    "vi": "Không đủ thời gian.",
+    "es": "No hay tiempo suficiente.",
+    "pt": "Não há tempo suficiente.",
+    "fr": "Il n'y a pas assez de temps.",
+    "de": "Es ist nicht genug Zeit.",
+    "id": "Waktunya tidak cukup.",
+    "th": "เวลาไม่พอ",
+    "zh": "时间不够。",
+    "ja": "時間が足りません。",
+    "hi": "समय पर्याप्त नहीं है।",
+    "ar": "لا يوجد وقت كافٍ.",
+    "ru": "Времени не хватает.",
+    "tr": "Yeterince zaman yok."
+   }
   },
   {
    "word": "바둑",
@@ -185,7 +236,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 41279
+   "rank": 41279,
+   "exTr": {
+    "ko": "바둑을 배워요.",
+    "en": "I'm learning to play go.",
+    "vi": "Tôi đang học chơi cờ vây.",
+    "es": "Estoy aprendiendo a jugar al go.",
+    "pt": "Estou aprendendo a jogar go.",
+    "fr": "J'apprends à jouer au go.",
+    "de": "Ich lerne, Go zu spielen.",
+    "id": "Saya sedang belajar bermain go.",
+    "th": "ฉันกำลังเรียนเล่นโกะ",
+    "zh": "我正在学下围棋。",
+    "ja": "囲碁を習っています。",
+    "hi": "मैं गो खेलना सीख रहा हूँ।",
+    "ar": "أتعلم لعب الغو.",
+    "ru": "Я учусь играть в го.",
+    "tr": "Go oynamayı öğreniyorum."
+   }
   },
   {
    "word": "가정방문",
@@ -230,7 +298,24 @@
     "fixed": "review"
    },
    "rank": 42819,
-   "exForm": "가정방문을"
+   "exForm": "가정방문을",
+   "exTr": {
+    "ko": "선생님이 가정방문을 오셨어요.",
+    "en": "The teacher came for a home visit.",
+    "vi": "Giáo viên đã đến thăm nhà.",
+    "es": "El maestro vino de visita a casa.",
+    "pt": "O professor veio fazer uma visita domiciliar.",
+    "fr": "L'enseignant est venu pour une visite à domicile.",
+    "de": "Der Lehrer kam zu einem Hausbesuch.",
+    "id": "Guru datang untuk kunjungan ke rumah.",
+    "th": "ครูมาเยี่ยมบ้าน",
+    "zh": "老师来家访了。",
+    "ja": "先生が家庭訪問に来ました。",
+    "hi": "शिक्षक घर के दौरे पर आए।",
+    "ar": "جاء المعلم في زيارة منزلية.",
+    "ru": "Учитель пришёл с визитом на дом.",
+    "tr": "Öğretmen ev ziyareti için geldi."
+   }
   },
   {
    "word": "담낭",
@@ -274,6 +359,23 @@
      5
     ],
     "fixed": "review"
+   },
+   "exTr": {
+    "ko": "담낭에 문제가 있어요.",
+    "en": "There is a problem with the gallbladder.",
+    "vi": "Có vấn đề với túi mật.",
+    "es": "Hay un problema con la vesícula biliar.",
+    "pt": "Há um problema com a vesícula biliar.",
+    "fr": "Il y a un problème avec la vésicule biliaire.",
+    "de": "Es gibt ein Problem mit der Gallenblase.",
+    "id": "Ada masalah dengan kantong empedu.",
+    "th": "มีปัญหากับถุงน้ำดี",
+    "zh": "胆囊有问题。",
+    "ja": "胆嚢に問題があります。",
+    "hi": "पित्ताशय में समस्या है।",
+    "ar": "هناك مشكلة في المرارة.",
+    "ru": "Есть проблема с жёлчным пузырём.",
+    "tr": "Safra kesesinde bir sorun var."
    }
   },
   {
@@ -318,7 +420,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 47664
+   "rank": 47664,
+   "exTr": {
+    "ko": "광부들이 열심히 일해요.",
+    "en": "The miners work hard.",
+    "vi": "Các thợ mỏ làm việc chăm chỉ.",
+    "es": "Los mineros trabajan duro.",
+    "pt": "Os mineiros trabalham muito.",
+    "fr": "Les mineurs travaillent dur.",
+    "de": "Die Bergleute arbeiten hart.",
+    "id": "Para penambang bekerja keras.",
+    "th": "คนงานเหมืองทำงานหนัก",
+    "zh": "矿工们工作很努力。",
+    "ja": "鉱夫たちは一生懸命働いています。",
+    "hi": "खनिक कड़ी मेहनत करते हैं।",
+    "ar": "يعمل عمال المناجم بجد.",
+    "ru": "Шахтёры усердно работают.",
+    "tr": "Madenciler çok çalışıyor."
+   }
   },
   {
    "word": "은신처",
@@ -362,7 +481,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 47903
+   "rank": 47903,
+   "exTr": {
+    "ko": "그는 은신처에 숨었어요.",
+    "en": "He hid in a hideout.",
+    "vi": "Anh ấy đã trốn trong một nơi ẩn náu.",
+    "es": "Se escondió en un escondite.",
+    "pt": "Ele se escondeu num esconderijo.",
+    "fr": "Il s'est caché dans une cachette.",
+    "de": "Er versteckte sich in einem Versteck.",
+    "id": "Dia bersembunyi di tempat persembunyian.",
+    "th": "เขาซ่อนตัวอยู่ในที่หลบซ่อน",
+    "zh": "他躲在了一个藏身处。",
+    "ja": "彼は隠れ家に隠れました。",
+    "hi": "वह एक छिपने की जगह में छिप गया।",
+    "ar": "اختبأ في مخبأ.",
+    "ru": "Он спрятался в укрытии.",
+    "tr": "Bir sığınağa saklandı."
+   }
   },
   {
    "word": "율법",
@@ -412,6 +548,23 @@
     "tense": [
      1
     ]
+   },
+   "exTr": {
+    "ko": "성경에서는 율법을 따르는 것이 중요해요.",
+    "en": "In the Bible, it is important to follow the law.",
+    "vi": "Trong Kinh Thánh, việc tuân theo luật lệ là quan trọng.",
+    "es": "En la Biblia, es importante seguir la ley.",
+    "pt": "Na Bíblia, é importante seguir a lei.",
+    "fr": "Dans la Bible, il est important de suivre la loi.",
+    "de": "In der Bibel ist es wichtig, das Gesetz zu befolgen.",
+    "id": "Dalam Alkitab, penting untuk mengikuti hukum.",
+    "th": "ในพระคัมภีร์ การปฏิบัติตามธรรมบัญญัติเป็นสิ่งสำคัญ",
+    "zh": "在圣经中，遵守律法很重要。",
+    "ja": "聖書では、律法に従うことが大切です。",
+    "hi": "बाइबिल में, नियम का पालन करना महत्वपूर्ण है।",
+    "ar": "في الكتاب المقدس، من المهم اتباع الشريعة.",
+    "ru": "В Библии важно следовать закону.",
+    "tr": "Kutsal Kitap'ta yasaya uymak önemlidir."
    }
   },
   {
@@ -457,7 +610,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 51222
+   "rank": 51222,
+   "exTr": {
+    "ko": "개가 크게 짖어요.",
+    "en": "The dog barks loudly.",
+    "vi": "Con chó sủa lớn.",
+    "es": "El perro ladra fuerte.",
+    "pt": "O cachorro late alto.",
+    "fr": "Le chien aboie fort.",
+    "de": "Der Hund bellt laut.",
+    "id": "Anjing itu menggonggong dengan keras.",
+    "th": "สุนัขเห่าเสียงดัง",
+    "zh": "狗大声吠叫。",
+    "ja": "犬が大きく吠えます。",
+    "hi": "कुत्ता ज़ोर से भौंकता है।",
+    "ar": "ينبح الكلب بصوت عالٍ.",
+    "ru": "Собака громко лает.",
+    "tr": "Köpek yüksek sesle havlıyor."
+   }
   },
   {
    "word": "대왕",
@@ -502,7 +672,24 @@
     "fixed": "review"
    },
    "rank": 53434,
-   "exForm": "대왕은"
+   "exForm": "대왕은",
+   "exTr": {
+    "ko": "세종 대왕은 한글을 만들었어요.",
+    "en": "King Sejong the Great created Hangul.",
+    "vi": "Vua Sejong Đại đế đã tạo ra chữ Hangul.",
+    "es": "El rey Sejong el Grande creó el hangul.",
+    "pt": "O rei Sejong, o Grande, criou o hangul.",
+    "fr": "Le roi Sejong le Grand a créé le hangul.",
+    "de": "König Sejong der Große schuf das Hangul.",
+    "id": "Raja Sejong Agung menciptakan hangul.",
+    "th": "พระเจ้าเซจงมหาราชทรงสร้างอักษรฮันกึล",
+    "zh": "世宗大王创造了韩文。",
+    "ja": "世宗大王はハングルを作りました。",
+    "hi": "राजा सेजोंग महान ने हांगुल बनाया।",
+    "ar": "صنع الملك سيجونغ العظيم الهانغول.",
+    "ru": "Король Седжон Великий создал хангыль.",
+    "tr": "Büyük Kral Sejong, Hangul'ü yarattı."
+   }
   }
  ]
 }

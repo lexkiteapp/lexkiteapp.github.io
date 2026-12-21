@@ -49,7 +49,24 @@
      5
     ]
    },
-   "rank": 2047
+   "rank": 2047,
+   "exTr": {
+    "ko": "친구와 다방에 갔어요.",
+    "en": "I went to a coffee shop with a friend.",
+    "vi": "Tôi đã đi quán cà phê với bạn.",
+    "es": "Fui a una cafetería con un amigo.",
+    "pt": "Eu fui a um café com um amigo.",
+    "fr": "Je suis allé dans un café avec un ami.",
+    "de": "Ich bin mit einem Freund in ein Café gegangen.",
+    "id": "Saya pergi ke kedai kopi bersama teman.",
+    "th": "ฉันไปร้านกาแฟกับเพื่อน.",
+    "zh": "我和朋友去了咖啡馆。",
+    "ja": "私は友達と喫茶店に行きました。",
+    "hi": "मैं दोस्त के साथ कॉफ़ी की दुकान गया।",
+    "ar": "ذهبتُ إلى مقهى مع صديق.",
+    "ru": "Я ходил с другом в кофейню.",
+    "tr": "Bir arkadaşımla bir kafeye gittim."
+   }
   },
   {
    "word": "탑",
@@ -92,6 +109,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "ko": "학교 옆에 큰 탑이 있어요.",
+    "en": "There is a big tower next to the school.",
+    "vi": "Bên cạnh trường có một tòa tháp lớn.",
+    "es": "Hay una torre grande junto a la escuela.",
+    "pt": "Há uma torre grande ao lado da escola.",
+    "fr": "Il y a une grande tour à côté de l'école.",
+    "de": "Neben der Schule steht ein großer Turm.",
+    "id": "Ada menara besar di samping sekolah.",
+    "th": "ข้างโรงเรียนมีหอคอยใหญ่.",
+    "zh": "学校旁边有一座大塔。",
+    "ja": "学校の隣に大きな塔があります。",
+    "hi": "स्कूल के बगल में एक बड़ी मीनार है।",
+    "ar": "يوجد برج كبير بجوار المدرسة.",
+    "ru": "Рядом со школой стоит большая башня.",
+    "tr": "Okulun yanında büyük bir kule var."
    }
   },
   {
@@ -136,7 +170,24 @@
     ],
     "spot": true
    },
-   "rank": 2722
+   "rank": 2722,
+   "exTr": {
+    "ko": "운동을 하면 체력이 좋아져요.",
+    "en": "Exercise improves physical strength.",
+    "vi": "Tập thể dục giúp thể lực tốt hơn.",
+    "es": "El ejercicio mejora la fuerza física.",
+    "pt": "O exercício melhora a força física.",
+    "fr": "L'exercice améliore la force physique.",
+    "de": "Sport verbessert die körperliche Fitness.",
+    "id": "Berolahraga meningkatkan kekuatan fisik.",
+    "th": "การออกกำลังกายทำให้ร่างกายแข็งแรงขึ้น.",
+    "zh": "运动能增强体力。",
+    "ja": "運動すると体力が向上します。",
+    "hi": "व्यायाम से शारीरिक शक्ति बढ़ती है।",
+    "ar": "ممارسة الرياضة تحسّن القوة البدنية.",
+    "ru": "Физические упражнения улучшают физическую силу.",
+    "tr": "Egzersiz fiziksel gücü artırır."
+   }
   },
   {
    "word": "정비",
@@ -180,7 +231,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 2818
+   "rank": 2818,
+   "exTr": {
+    "ko": "자동차를 정비했어요.",
+    "en": "I serviced the car.",
+    "vi": "Tôi đã bảo dưỡng chiếc ô tô.",
+    "es": "Hice revisar el coche.",
+    "pt": "Eu fiz a manutenção do carro.",
+    "fr": "J'ai fait l'entretien de la voiture.",
+    "de": "Ich habe das Auto gewartet.",
+    "id": "Saya menyervis mobil itu.",
+    "th": "ฉันซ่อมบำรุงรถยนต์.",
+    "zh": "我保养了汽车。",
+    "ja": "私は車を整備しました。",
+    "hi": "मैंने कार का रखरखाव किया।",
+    "ar": "قمتُ بصيانة السيارة.",
+    "ru": "Я обслужил автомобиль.",
+    "tr": "Arabaya bakım yaptım."
+   }
   },
   {
    "word": "태풍",
@@ -224,6 +292,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "어제 큰 태풍이 있었어요.",
+    "en": "There was a big typhoon yesterday.",
+    "vi": "Hôm qua đã có một cơn bão lớn.",
+    "es": "Ayer hubo un tifón grande.",
+    "pt": "Ontem houve um grande tufão.",
+    "fr": "Il y a eu un gros typhon hier.",
+    "de": "Gestern gab es einen großen Taifun.",
+    "id": "Kemarin ada topan besar.",
+    "th": "เมื่อวานมีพายุไต้ฝุ่นลูกใหญ่.",
+    "zh": "昨天有一场大台风。",
+    "ja": "昨日、大きな台風がありました。",
+    "hi": "कल एक बड़ा तूफ़ान आया था।",
+    "ar": "كان هناك إعصار كبير أمس.",
+    "ru": "Вчера был большой тайфун.",
+    "tr": "Dün büyük bir tayfun vardı."
    }
   },
   {
@@ -268,7 +353,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 3811
+   "rank": 3811,
+   "exTr": {
+    "ko": "그는 아직 미혼이에요.",
+    "en": "He is still unmarried.",
+    "vi": "Anh ấy vẫn chưa kết hôn.",
+    "es": "Él todavía está soltero.",
+    "pt": "Ele ainda é solteiro.",
+    "fr": "Il est toujours célibataire.",
+    "de": "Er ist immer noch unverheiratet.",
+    "id": "Dia masih belum menikah.",
+    "th": "เขายังไม่ได้แต่งงาน.",
+    "zh": "他还没结婚。",
+    "ja": "彼はまだ独身です。",
+    "hi": "वह अभी भी अविवाहित है।",
+    "ar": "إنه ما زال غير متزوج.",
+    "ru": "Он всё ещё не женат.",
+    "tr": "O hâlâ bekâr."
+   }
   },
   {
    "word": "문법",
@@ -316,6 +418,23 @@
     "tense": [
      1
     ]
+   },
+   "exTr": {
+    "ko": "문법을 공부해요.",
+    "en": "I study grammar.",
+    "vi": "Tôi học ngữ pháp.",
+    "es": "Estudio gramática.",
+    "pt": "Eu estudo gramática.",
+    "fr": "J'étudie la grammaire.",
+    "de": "Ich lerne Grammatik.",
+    "id": "Saya belajar tata bahasa.",
+    "th": "ฉันเรียนไวยากรณ์.",
+    "zh": "我学语法。",
+    "ja": "私は文法を勉強します。",
+    "hi": "मैं व्याकरण पढ़ता हूँ।",
+    "ar": "أدرس القواعد.",
+    "ru": "Я изучаю грамматику.",
+    "tr": "Dil bilgisi çalışıyorum."
    }
   },
   {
@@ -359,7 +478,24 @@
      5
     ]
    },
-   "rank": 5413
+   "rank": 5413,
+   "exTr": {
+    "ko": "냉방을 켰어요.",
+    "en": "I turned on the air conditioning.",
+    "vi": "Tôi đã bật điều hòa.",
+    "es": "Encendí el aire acondicionado.",
+    "pt": "Eu liguei o ar-condicionado.",
+    "fr": "J'ai allumé la climatisation.",
+    "de": "Ich habe die Klimaanlage eingeschaltet.",
+    "id": "Saya menyalakan pendingin udara.",
+    "th": "ฉันเปิดเครื่องปรับอากาศ.",
+    "zh": "我打开了空调。",
+    "ja": "私は冷房をつけました。",
+    "hi": "मैंने वातानुकूलन चालू किया।",
+    "ar": "شغّلتُ التكييف.",
+    "ru": "Я включил кондиционер.",
+    "tr": "Klimayı açtım."
+   }
   },
   {
    "word": "수류탄",
@@ -402,7 +538,24 @@
      5
     ]
    },
-   "rank": 17103
+   "rank": 17103,
+   "exTr": {
+    "ko": "박물관에서 오래된 수류탄 모형을 봤어요.",
+    "en": "I saw a model of an old grenade at the museum.",
+    "vi": "Tôi đã thấy mô hình một quả lựu đạn cũ ở bảo tàng.",
+    "es": "Vi una maqueta de una granada de mano antigua en el museo.",
+    "pt": "Eu vi um modelo de uma granada de mão antiga no museu.",
+    "fr": "J'ai vu la maquette d'une vieille grenade à main au musée.",
+    "de": "Ich habe im Museum ein Modell einer alten Handgranate gesehen.",
+    "id": "Saya melihat model granat tua di museum.",
+    "th": "ฉันเห็นแบบจำลองระเบิดมือเก่าในพิพิธภัณฑ์.",
+    "zh": "我在博物馆看到了一枚旧手榴弹的模型。",
+    "ja": "私は博物館で古い手榴弾の模型を見ました。",
+    "hi": "मैंने संग्रहालय में एक पुराने हथगोले का मॉडल देखा।",
+    "ar": "رأيتُ نموذجًا لقنبلة يدوية قديمة في المتحف.",
+    "ru": "Я видел в музее модель старой гранаты.",
+    "tr": "Müzede eski bir el bombasının modelini gördüm."
+   }
   },
   {
    "word": "양손",
@@ -445,6 +598,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "ko": "양손으로 문을 잡으세요.",
+    "en": "Hold the door with both hands.",
+    "vi": "Hãy giữ cửa bằng cả hai tay.",
+    "es": "Sujeta la puerta con ambas manos.",
+    "pt": "Segure a porta com as duas mãos.",
+    "fr": "Tenez la porte à deux mains.",
+    "de": "Halten Sie die Tür mit beiden Händen fest.",
+    "id": "Pegang pintunya dengan kedua tangan.",
+    "th": "จับประตูด้วยมือทั้งสองข้าง",
+    "zh": "请用双手抓住门。",
+    "ja": "両手でドアをつかんでください。",
+    "hi": "दरवाज़े को दोनों हाथों से पकड़िए।",
+    "ar": "أمسك الباب بكلتا يديك.",
+    "ru": "Держите дверь обеими руками.",
+    "tr": "Kapıyı iki elinizle tutun."
    }
   },
   {
@@ -488,7 +658,24 @@
      5
     ]
    },
-   "rank": 26965
+   "rank": 26965,
+   "exTr": {
+    "ko": "우리 함대는 오늘 출항해요.",
+    "en": "Our fleet departs today.",
+    "vi": "Hạm đội của chúng ta khởi hành hôm nay.",
+    "es": "Nuestra flota zarpa hoy.",
+    "pt": "Nossa frota parte hoje.",
+    "fr": "Notre flotte part aujourd'hui.",
+    "de": "Unsere Flotte läuft heute aus.",
+    "id": "Armada kami berangkat hari ini.",
+    "th": "กองเรือของเราจะออกเดินทางวันนี้",
+    "zh": "我们的舰队今天出发。",
+    "ja": "私たちの艦隊は今日出航します。",
+    "hi": "हमारा बेड़ा आज रवाना होगा।",
+    "ar": "يبحر أسطولنا اليوم.",
+    "ru": "Наш флот отплывает сегодня.",
+    "tr": "Filomuz bugün denize açılıyor."
+   }
   },
   {
    "word": "해커",
@@ -530,7 +717,24 @@
      5
     ]
    },
-   "rank": 27734
+   "rank": 27734,
+   "exTr": {
+    "ko": "그는 해커예요.",
+    "en": "He is a hacker.",
+    "vi": "Anh ấy là một tin tặc.",
+    "es": "Él es un hacker.",
+    "pt": "Ele é um hacker.",
+    "fr": "C'est un pirate informatique.",
+    "de": "Er ist ein Hacker.",
+    "id": "Dia adalah seorang peretas.",
+    "th": "เขาเป็นแฮกเกอร์",
+    "zh": "他是一名黑客。",
+    "ja": "彼はハッカーです。",
+    "hi": "वह एक हैकर है।",
+    "ar": "هو مخترق.",
+    "ru": "Он хакер.",
+    "tr": "O bir bilgisayar korsanı."
+   }
   },
   {
    "word": "호감",
@@ -573,7 +777,24 @@
      5
     ]
    },
-   "rank": 29946
+   "rank": 29946,
+   "exTr": {
+    "ko": "그녀는 그에게 호감을 보여요.",
+    "en": "She shows interest in him.",
+    "vi": "Cô ấy thể hiện sự có cảm tình với anh ấy.",
+    "es": "Ella muestra interés por él.",
+    "pt": "Ela demonstra interesse por ele.",
+    "fr": "Elle montre de l'intérêt pour lui.",
+    "de": "Sie zeigt Interesse an ihm.",
+    "id": "Dia menunjukkan ketertarikan padanya.",
+    "th": "เธอแสดงความสนใจในตัวเขา",
+    "zh": "她对他表现出好感。",
+    "ja": "彼女は彼に好意を示しています。",
+    "hi": "वह उसमें रुचि दिखाती है।",
+    "ar": "تُظهر اهتمامًا به.",
+    "ru": "Она проявляет к нему интерес.",
+    "tr": "Ona ilgi gösteriyor."
+   }
   },
   {
    "word": "통조림",
@@ -616,7 +837,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 36602
+   "rank": 36602,
+   "exTr": {
+    "ko": "점심에 통조림을 먹었어요.",
+    "en": "I ate canned food for lunch.",
+    "vi": "Tôi đã ăn đồ hộp vào bữa trưa.",
+    "es": "Comí comida enlatada en el almuerzo.",
+    "pt": "Comi comida enlatada no almoço.",
+    "fr": "J'ai mangé des conserves au déjeuner.",
+    "de": "Ich habe zum Mittagessen Dosenessen gegessen.",
+    "id": "Saya makan makanan kaleng untuk makan siang.",
+    "th": "ฉันกินอาหารกระป๋องเป็นมื้อเที่ยง",
+    "zh": "我午饭吃了罐头食品。",
+    "ja": "昼ごはんに缶詰を食べました。",
+    "hi": "मैंने दोपहर के खाने में डिब्बाबंद खाना खाया।",
+    "ar": "تناولت طعامًا معلبًا في الغداء.",
+    "ru": "На обед у меня были консервы.",
+    "tr": "Öğle yemeğinde konserve yedim."
+   }
   },
   {
    "word": "전신",
@@ -660,7 +898,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 40398
+   "rank": 40398,
+   "exTr": {
+    "ko": "전신 사진을 찍었어요.",
+    "en": "I took a full‑body photo.",
+    "vi": "Tôi đã chụp một bức ảnh toàn thân.",
+    "es": "Me tomé una foto de cuerpo entero.",
+    "pt": "Tirei uma foto de corpo inteiro.",
+    "fr": "J'ai pris une photo en pied.",
+    "de": "Ich habe ein Ganzkörperfoto gemacht.",
+    "id": "Saya mengambil foto seluruh badan.",
+    "th": "ฉันถ่ายรูปเต็มตัว",
+    "zh": "我拍了一张全身照。",
+    "ja": "全身写真を撮りました。",
+    "hi": "मैंने पूरे शरीर की तस्वीर ली।",
+    "ar": "التقطت صورة لكامل الجسم.",
+    "ru": "Я сделал фотографию в полный рост.",
+    "tr": "Tam boy bir fotoğraf çektim."
+   }
   },
   {
    "word": "탐지기",
@@ -702,7 +957,24 @@
      5
     ]
    },
-   "rank": 41173
+   "rank": 41173,
+   "exTr": {
+    "ko": "새로운 탐지기를 샀어요.",
+    "en": "I bought a new detector.",
+    "vi": "Tôi đã mua một máy dò mới.",
+    "es": "Compré un detector nuevo.",
+    "pt": "Comprei um detector novo.",
+    "fr": "J'ai acheté un nouveau détecteur.",
+    "de": "Ich habe einen neuen Detektor gekauft.",
+    "id": "Saya membeli detektor baru.",
+    "th": "ฉันซื้อเครื่องตรวจจับเครื่องใหม่",
+    "zh": "我买了一个新的探测器。",
+    "ja": "新しい探知機を買いました。",
+    "hi": "मैंने एक नया डिटेक्टर खरीदा।",
+    "ar": "اشتريت كاشفًا جديدًا.",
+    "ru": "Я купил новый детектор.",
+    "tr": "Yeni bir dedektör satın aldım."
+   }
   },
   {
    "word": "모시다",
@@ -746,7 +1018,24 @@
      5
     ]
    },
-   "rank": 43011
+   "rank": 43011,
+   "exTr": {
+    "ko": "제가 모실게요.",
+    "en": "I will escort you.",
+    "vi": "Tôi sẽ đưa bạn đi.",
+    "es": "Te acompañaré.",
+    "pt": "Vou acompanhar você.",
+    "fr": "Je vais vous accompagner.",
+    "de": "Ich werde Sie begleiten.",
+    "id": "Saya akan mengantar Anda.",
+    "th": "ฉันจะพาคุณไป",
+    "zh": "我会陪您去。",
+    "ja": "私がお連れします。",
+    "hi": "मैं आपके साथ चलूँगा।",
+    "ar": "سأرافقك.",
+    "ru": "Я провожу вас.",
+    "tr": "Size eşlik edeceğim."
+   }
   },
   {
    "word": "척하다",
@@ -790,7 +1079,24 @@
      5
     ]
    },
-   "rank": 43253
+   "rank": 43253,
+   "exTr": {
+    "ko": "그는 모르는 척할 거예요.",
+    "en": "He will pretend not to know.",
+    "vi": "Anh ấy sẽ giả vờ không biết.",
+    "es": "Fingirá no saberlo.",
+    "pt": "Ele vai fingir que não sabe.",
+    "fr": "Il fera semblant de ne pas savoir.",
+    "de": "Er wird so tun, als wüsste er es nicht.",
+    "id": "Dia akan berpura-pura tidak tahu.",
+    "th": "เขาจะแกล้งทำเป็นไม่รู้",
+    "zh": "他会假装不知道。",
+    "ja": "彼は知らないふりをするでしょう。",
+    "hi": "वह न जानने का बहाना करेगा।",
+    "ar": "سيتظاهر بأنه لا يعرف.",
+    "ru": "Он будет притворяться, что не знает.",
+    "tr": "Bilmiyormuş gibi yapacak."
+   }
   },
   {
    "word": "발코니",
@@ -832,7 +1138,24 @@
      5
     ]
    },
-   "rank": 43818
+   "rank": 43818,
+   "exTr": {
+    "ko": "발코니에서 바람을 쐬었어요.",
+    "en": "I got some fresh air on the balcony.",
+    "vi": "Tôi đã hóng gió ở ban công.",
+    "es": "Tomé aire fresco en el balcón.",
+    "pt": "Peguei um ar fresco na varanda.",
+    "fr": "J'ai pris l'air sur le balcon.",
+    "de": "Ich habe auf dem Balkon frische Luft geschnappt.",
+    "id": "Saya menghirup udara segar di balkon.",
+    "th": "ฉันออกไปรับลมที่ระเบียง",
+    "zh": "我在阳台上呼吸了新鲜空气。",
+    "ja": "バルコニーで風に当たりました。",
+    "hi": "मैंने बालकनी में ताज़ी हवा ली।",
+    "ar": "استنشقت الهواء النقي في الشرفة.",
+    "ru": "Я подышал свежим воздухом на балконе.",
+    "tr": "Balkonda temiz hava aldım."
+   }
   },
   {
    "word": "은폐",
@@ -877,6 +1200,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "spot": true
+   },
+   "exTr": {
+    "ko": "정보의 은폐는 큰 문제예요.",
+    "en": "Concealment of information is a big problem.",
+    "vi": "Việc che giấu thông tin là một vấn đề lớn.",
+    "es": "Ocultar información es un gran problema.",
+    "pt": "Ocultar informações é um grande problema.",
+    "fr": "Cacher des informations est un gros problème.",
+    "de": "Das Verbergen von Informationen ist ein großes Problem.",
+    "id": "Menyembunyikan informasi adalah masalah besar.",
+    "th": "การปกปิดข้อมูลเป็นปัญหาใหญ่",
+    "zh": "隐瞒信息是一个大问题。",
+    "ja": "情報の隠蔽は大きな問題です。",
+    "hi": "जानकारी छिपाना एक बड़ी समस्या है।",
+    "ar": "إخفاء المعلومات مشكلة كبيرة.",
+    "ru": "Сокрытие информации — большая проблема.",
+    "tr": "Bilgileri gizlemek büyük bir sorundur."
    }
   },
   {
@@ -921,7 +1261,24 @@
      5
     ]
    },
-   "rank": 44795
+   "rank": 44795,
+   "exTr": {
+    "ko": "친구에게 자리를 내줬어요.",
+    "en": "I gave up my seat to my friend.",
+    "vi": "Tôi đã nhường chỗ cho bạn mình.",
+    "es": "Le cedí mi asiento a mi amigo.",
+    "pt": "Cedi meu lugar ao meu amigo.",
+    "fr": "J'ai cédé ma place à mon ami.",
+    "de": "Ich habe meinen Platz meinem Freund überlassen.",
+    "id": "Saya memberikan tempat duduk saya kepada teman saya.",
+    "th": "ฉันสละที่นั่งให้เพื่อน",
+    "zh": "我把座位让给了朋友。",
+    "ja": "友達に席を譲りました。",
+    "hi": "मैंने अपनी सीट अपने दोस्त को दे दी।",
+    "ar": "تنازلت عن مقعدي لصديقي.",
+    "ru": "Я уступил своё место другу.",
+    "tr": "Koltuğumu arkadaşıma verdim."
+   }
   },
   {
    "word": "머물다",
@@ -965,7 +1322,24 @@
      5
     ]
    },
-   "rank": 44861
+   "rank": 44861,
+   "exTr": {
+    "ko": "이 호텔에 이틀 동안 머물 거예요.",
+    "en": "I will stay at this hotel for two days.",
+    "vi": "Tôi sẽ ở khách sạn này hai ngày.",
+    "es": "Me quedaré en este hotel dos días.",
+    "pt": "Vou ficar neste hotel por dois dias.",
+    "fr": "Je vais rester deux jours dans cet hôtel.",
+    "de": "Ich werde zwei Tage in diesem Hotel bleiben.",
+    "id": "Saya akan menginap di hotel ini selama dua hari.",
+    "th": "ฉันจะพักที่โรงแรมนี้สองวัน",
+    "zh": "我会在这家酒店住两天。",
+    "ja": "このホテルに二日間滞在します。",
+    "hi": "मैं इस होटल में दो दिन रहूँगा।",
+    "ar": "سأقيم في هذا الفندق لمدة يومين.",
+    "ru": "Я останусь в этом отеле на два дня.",
+    "tr": "Bu otelde iki gün kalacağım."
+   }
   }
  ]
 }

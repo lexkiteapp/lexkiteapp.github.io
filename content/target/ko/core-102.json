@@ -52,7 +52,24 @@
     ],
     "spot": true
    },
-   "rank": 35774
+   "rank": 35774,
+   "exTr": {
+    "ko": "버튼을 누르세요.",
+    "en": "Press the button.",
+    "vi": "Hãy nhấn nút.",
+    "es": "Pulsa el botón.",
+    "pt": "Aperte o botão.",
+    "fr": "Appuyez sur le bouton.",
+    "de": "Drücken Sie den Knopf.",
+    "id": "Tekan tombolnya.",
+    "th": "กดปุ่ม",
+    "zh": "请按下按钮。",
+    "ja": "ボタンを押してください。",
+    "hi": "बटन दबाइए।",
+    "ar": "اضغط على الزر.",
+    "ru": "Нажмите кнопку.",
+    "tr": "Düğmeye basın."
+   }
   },
   {
    "word": "기반",
@@ -96,6 +113,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "이 연구는 기존 데이터를 기반으로 해요.",
+    "en": "This study is based on existing data.",
+    "vi": "Nghiên cứu này dựa trên dữ liệu hiện có.",
+    "es": "Este estudio se basa en datos existentes.",
+    "pt": "Este estudo é baseado em dados existentes.",
+    "fr": "Cette étude est basée sur des données existantes.",
+    "de": "Diese Studie basiert auf vorhandenen Daten.",
+    "id": "Penelitian ini berdasarkan data yang sudah ada.",
+    "th": "การศึกษานี้อิงจากข้อมูลที่มีอยู่",
+    "zh": "这项研究基于现有数据。",
+    "ja": "この研究は既存のデータに基づいています。",
+    "hi": "यह अध्ययन मौजूदा आंकड़ों पर आधारित है।",
+    "ar": "تستند هذه الدراسة إلى بيانات موجودة.",
+    "ru": "Это исследование основано на имеющихся данных.",
+    "tr": "Bu çalışma mevcut verilere dayanmaktadır."
    }
   },
   {
@@ -140,7 +174,24 @@
      5
     ]
    },
-   "rank": 37824
+   "rank": 37824,
+   "exTr": {
+    "ko": "칠판의 글씨를 지워요.",
+    "en": "I erase the writing on the board.",
+    "vi": "Tôi xóa chữ trên bảng.",
+    "es": "Borro lo escrito en la pizarra.",
+    "pt": "Apago o que está escrito no quadro.",
+    "fr": "J'efface ce qui est écrit au tableau.",
+    "de": "Ich wische die Schrift von der Tafel.",
+    "id": "Saya menghapus tulisan di papan tulis.",
+    "th": "ฉันลบตัวหนังสือบนกระดาน",
+    "zh": "我擦掉黑板上的字。",
+    "ja": "黒板の文字を消します。",
+    "hi": "मैं बोर्ड पर लिखे शब्द मिटाता हूँ।",
+    "ar": "أمسح الكتابة عن السبورة.",
+    "ru": "Я стираю надписи с доски.",
+    "tr": "Tahtadaki yazıyı siliyorum."
+   }
   },
   {
    "word": "따다",
@@ -184,7 +235,24 @@
      5
     ]
    },
-   "rank": 37876
+   "rank": 37876,
+   "exTr": {
+    "ko": "나무에서 사과를 따요.",
+    "en": "I pick apples from the tree.",
+    "vi": "Tôi hái táo từ trên cây.",
+    "es": "Recojo manzanas del árbol.",
+    "pt": "Colho maçãs da árvore.",
+    "fr": "Je cueille des pommes dans l'arbre.",
+    "de": "Ich pflücke Äpfel vom Baum.",
+    "id": "Saya memetik apel dari pohon.",
+    "th": "ฉันเก็บแอปเปิลจากต้นไม้",
+    "zh": "我从树上摘苹果。",
+    "ja": "木からりんごを摘みます。",
+    "hi": "मैं पेड़ से सेब तोड़ता हूँ।",
+    "ar": "أقطف التفاح من الشجرة.",
+    "ru": "Я срываю яблоки с дерева.",
+    "tr": "Ağaçtan elma topluyorum."
+   }
   },
   {
    "word": "휴전",
@@ -227,7 +295,24 @@
      5
     ]
    },
-   "rank": 37902
+   "rank": 37902,
+   "exTr": {
+    "ko": "휴전이 계속돼요.",
+    "en": "The ceasefire continues.",
+    "vi": "Lệnh ngừng bắn vẫn tiếp tục.",
+    "es": "El alto el fuego continúa.",
+    "pt": "O cessar-fogo continua.",
+    "fr": "Le cessez-le-feu se poursuit.",
+    "de": "Die Waffenruhe dauert an.",
+    "id": "Gencatan senjata berlanjut.",
+    "th": "การหยุดยิงยังคงดำเนินต่อไป",
+    "zh": "停火仍在继续。",
+    "ja": "停戦が続いています。",
+    "hi": "युद्धविराम जारी है।",
+    "ar": "يستمر وقف إطلاق النار.",
+    "ru": "Перемирие продолжается.",
+    "tr": "Ateşkes devam ediyor."
+   }
   }
  ]
 }

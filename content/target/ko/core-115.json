@@ -52,7 +52,24 @@
     ],
     "spot": true
    },
-   "rank": 40148
+   "rank": 40148,
+   "exTr": {
+    "ko": "그것은 좋은 계획이었어요.",
+    "en": "It was a good plan.",
+    "vi": "Đó là một kế hoạch tốt.",
+    "es": "Fue un buen plan.",
+    "pt": "Foi um bom plano.",
+    "fr": "C'était un bon plan.",
+    "de": "Es war ein guter Plan.",
+    "id": "Itu adalah rencana yang baik.",
+    "th": "นั่นเป็นแผนที่ดี",
+    "zh": "那是个好计划。",
+    "ja": "それは良い計画でした。",
+    "hi": "यह एक अच्छी योजना थी।",
+    "ar": "كانت خطة جيدة.",
+    "ru": "Это был хороший план.",
+    "tr": "İyi bir plandı."
+   }
   },
   {
    "word": "배낭",
@@ -97,7 +114,24 @@
     "fixed": "review",
     "spot": true
    },
-   "hanja": "背囊"
+   "hanja": "背囊",
+   "exTr": {
+    "ko": "배낭을 메고 있어요.",
+    "en": "I am wearing a backpack.",
+    "vi": "Tôi đang đeo ba lô.",
+    "es": "Llevo una mochila puesta.",
+    "pt": "Estou usando uma mochila.",
+    "fr": "Je porte un sac à dos.",
+    "de": "Ich trage einen Rucksack.",
+    "id": "Saya memakai ransel.",
+    "th": "ฉันสะพายเป้อยู่",
+    "zh": "我背着背包。",
+    "ja": "リュックサックを背負っています。",
+    "hi": "मैंने एक बैग पहना है।",
+    "ar": "أرتدي حقيبة ظهر.",
+    "ru": "Я ношу рюкзак.",
+    "tr": "Sırt çantası takıyorum."
+   }
   },
   {
    "word": "도미노",
@@ -140,7 +174,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 43913
+   "rank": 43913,
+   "exTr": {
+    "ko": "도미노 게임을 해요.",
+    "en": "We play a domino game.",
+    "vi": "Chúng tôi chơi trò domino.",
+    "es": "Jugamos al dominó.",
+    "pt": "Jogamos dominó.",
+    "fr": "Nous jouons aux dominos.",
+    "de": "Wir spielen Domino.",
+    "id": "Kami bermain domino.",
+    "th": "เราเล่นเกมโดมิโน",
+    "zh": "我们玩多米诺游戏。",
+    "ja": "ドミノゲームをします。",
+    "hi": "हम डोमिनो खेल खेलते हैं।",
+    "ar": "نلعب لعبة الدومينو.",
+    "ru": "Мы играем в домино.",
+    "tr": "Domino oyunu oynuyoruz."
+   }
   },
   {
    "word": "심심하다",
@@ -185,7 +236,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 45196
+   "rank": 45196,
+   "exTr": {
+    "ko": "심심해서 책을 읽었어요.",
+    "en": "I was bored, so I read a book.",
+    "vi": "Tôi thấy chán nên đã đọc sách.",
+    "es": "Estaba aburrido, así que leí un libro.",
+    "pt": "Estava entediado, então li um livro.",
+    "fr": "Je m'ennuyais, alors j'ai lu un livre.",
+    "de": "Mir war langweilig, also las ich ein Buch.",
+    "id": "Saya bosan, jadi saya membaca buku.",
+    "th": "ฉันเบื่อ เลยอ่านหนังสือ",
+    "zh": "我很无聊，所以看了一本书。",
+    "ja": "退屈だったので、本を読みました。",
+    "hi": "मैं ऊब गया था, इसलिए मैंने एक किताब पढ़ी।",
+    "ar": "شعرت بالملل، فقرأت كتابًا.",
+    "ru": "Мне было скучно, поэтому я почитал книгу.",
+    "tr": "Sıkıldığım için kitap okudum."
+   }
   },
   {
    "word": "연결되다",
@@ -230,7 +298,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 45440
+   "rank": 45440,
+   "exTr": {
+    "ko": "인터넷이 연결돼요.",
+    "en": "The internet is connected.",
+    "vi": "Internet đã được kết nối.",
+    "es": "Internet está conectado.",
+    "pt": "A internet está conectada.",
+    "fr": "Internet est connecté.",
+    "de": "Das Internet ist verbunden.",
+    "id": "Internet terhubung.",
+    "th": "อินเทอร์เน็ตเชื่อมต่อแล้ว",
+    "zh": "网络已连接。",
+    "ja": "インターネットがつながっています。",
+    "hi": "इंटरनेट जुड़ा हुआ है।",
+    "ar": "الإنترنت متصل.",
+    "ru": "Интернет подключён.",
+    "tr": "İnternet bağlı."
+   }
   },
   {
    "word": "우편함",
@@ -274,7 +359,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 46165
+   "rank": 46165,
+   "exTr": {
+    "ko": "우편함에 편지가 있어요.",
+    "en": "There is a letter in the mailbox.",
+    "vi": "Có một lá thư trong hộp thư.",
+    "es": "Hay una carta en el buzón.",
+    "pt": "Há uma carta na caixa de correio.",
+    "fr": "Il y a une lettre dans la boîte aux lettres.",
+    "de": "Es liegt ein Brief im Briefkasten.",
+    "id": "Ada surat di kotak surat.",
+    "th": "มีจดหมายอยู่ในตู้ไปรษณีย์",
+    "zh": "邮箱里有一封信。",
+    "ja": "郵便受けに手紙があります。",
+    "hi": "डाकपेटी में एक पत्र है।",
+    "ar": "توجد رسالة في صندوق البريد.",
+    "ru": "В почтовом ящике лежит письмо.",
+    "tr": "Posta kutusunda bir mektup var."
+   }
   },
   {
    "word": "회계사",
@@ -318,7 +420,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 50648
+   "rank": 50648,
+   "exTr": {
+    "ko": "그는 회계사예요.",
+    "en": "He is an accountant.",
+    "vi": "Anh ấy là kế toán.",
+    "es": "Él es contador.",
+    "pt": "Ele é contador.",
+    "fr": "Il est comptable.",
+    "de": "Er ist Buchhalter.",
+    "id": "Dia adalah seorang akuntan.",
+    "th": "เขาเป็นนักบัญชี",
+    "zh": "他是一名会计师。",
+    "ja": "彼は会計士です。",
+    "hi": "वह एक लेखाकार है।",
+    "ar": "إنه محاسب.",
+    "ru": "Он бухгалтер.",
+    "tr": "O bir muhasebecidir."
+   }
   },
   {
    "word": "일시정지",
@@ -368,6 +487,23 @@
     "tense": [
      1
     ]
+   },
+   "exTr": {
+    "ko": "잠깐 일시정지를 눌러 주세요.",
+    "en": "Please press pause for a moment.",
+    "vi": "Vui lòng nhấn tạm dừng một lát.",
+    "es": "Por favor, pulse pausa un momento.",
+    "pt": "Por favor, aperte pausa por um momento.",
+    "fr": "Veuillez appuyer sur pause un instant.",
+    "de": "Bitte drücken Sie kurz auf Pause.",
+    "id": "Silakan tekan jeda sebentar.",
+    "th": "กรุณากดหยุดชั่วคราวสักครู่",
+    "zh": "请暂时按一下暂停。",
+    "ja": "少し一時停止を押してください。",
+    "hi": "कृपया कुछ देर के लिए विराम दबाएँ।",
+    "ar": "يرجى الضغط على الإيقاف المؤقت للحظة.",
+    "ru": "Пожалуйста, нажмите паузу на минуту.",
+    "tr": "Lütfen bir anlığına duraklatmaya basın."
    }
   },
   {
@@ -412,6 +548,23 @@
      5
     ],
     "fixed": "review"
+   },
+   "exTr": {
+    "ko": "기한이 다가와요.",
+    "en": "The deadline is approaching.",
+    "vi": "Hạn chót đang đến gần.",
+    "es": "La fecha límite se acerca.",
+    "pt": "O prazo está se aproximando.",
+    "fr": "La date limite approche.",
+    "de": "Die Frist rückt näher.",
+    "id": "Tenggat waktunya semakin dekat.",
+    "th": "กำหนดเวลากำลังใกล้เข้ามา",
+    "zh": "截止日期快到了。",
+    "ja": "期限が近づいています。",
+    "hi": "समय सीमा नज़दीक आ रही है।",
+    "ar": "الموعد النهائي يقترب.",
+    "ru": "Крайний срок приближается.",
+    "tr": "Son tarih yaklaşıyor."
    }
   },
   {
@@ -457,7 +610,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 51287
+   "rank": 51287,
+   "exTr": {
+    "ko": "얼룩을 깨끗이 없앴어요.",
+    "en": "I removed the stain completely.",
+    "vi": "Tôi đã tẩy sạch vết bẩn hoàn toàn.",
+    "es": "Quité la mancha por completo.",
+    "pt": "Removi a mancha completamente.",
+    "fr": "J'ai complètement enlevé la tache.",
+    "de": "Ich habe den Fleck vollständig entfernt.",
+    "id": "Saya menghilangkan noda itu sepenuhnya.",
+    "th": "ฉันขจัดคราบออกจนหมด",
+    "zh": "我把污渍彻底去除了。",
+    "ja": "汚れをきれいに取り除きました。",
+    "hi": "मैंने दाग को पूरी तरह हटा दिया।",
+    "ar": "أزلت البقعة تمامًا.",
+    "ru": "Я полностью удалил пятно.",
+    "tr": "Lekeyi tamamen çıkardım."
+   }
   },
   {
    "word": "나오다",
@@ -502,7 +672,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 51372
+   "rank": 51372,
+   "exTr": {
+    "ko": "달이 구름 사이에서 나왔어요.",
+    "en": "The moon came out from between the clouds.",
+    "vi": "Mặt trăng đã ló ra khỏi những đám mây.",
+    "es": "La luna salió de entre las nubes.",
+    "pt": "A lua saiu de entre as nuvens.",
+    "fr": "La lune est sortie d'entre les nuages.",
+    "de": "Der Mond kam zwischen den Wolken hervor.",
+    "id": "Bulan muncul dari antara awan.",
+    "th": "ดวงจันทร์โผล่ออกมาจากหมู่เมฆ",
+    "zh": "月亮从云层中出来了。",
+    "ja": "月が雲の間から出てきました。",
+    "hi": "चाँद बादलों के बीच से बाहर आया।",
+    "ar": "خرج القمر من بين السحب.",
+    "ru": "Луна вышла из-за туч.",
+    "tr": "Ay bulutların arasından çıktı."
+   }
   },
   {
    "word": "여드름",
@@ -545,7 +732,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 53208
+   "rank": 53208,
+   "exTr": {
+    "ko": "여드름이 많이 났어요.",
+    "en": "I got a lot of acne.",
+    "vi": "Tôi bị nổi rất nhiều mụn.",
+    "es": "Me salió mucho acné.",
+    "pt": "Tive muita acne.",
+    "fr": "J'ai eu beaucoup d'acné.",
+    "de": "Ich habe viel Akne bekommen.",
+    "id": "Saya berjerawat banyak.",
+    "th": "ฉันเป็นสิวเยอะมาก",
+    "zh": "我长了很多痘痘。",
+    "ja": "ニキビがたくさんできました。",
+    "hi": "मुझे बहुत मुंहासे हो गए।",
+    "ar": "ظهر لي الكثير من حب الشباب.",
+    "ru": "У меня появилось много прыщей.",
+    "tr": "Çok sivilcem çıktı."
+   }
   },
   {
    "word": "성깔",
@@ -588,6 +792,23 @@
      5
     ],
     "fixed": "review"
+   },
+   "exTr": {
+    "ko": "그 사람은 성깔이 있어요.",
+    "en": "That person has a temper.",
+    "vi": "Người đó tính khí nóng nảy.",
+    "es": "Esa persona tiene mal genio.",
+    "pt": "Aquela pessoa tem temperamento forte.",
+    "fr": "Cette personne a du caractère.",
+    "de": "Diese Person hat ein Temperament.",
+    "id": "Orang itu pemarah.",
+    "th": "คนนั้นเป็นคนอารมณ์ร้อน",
+    "zh": "那个人脾气很大。",
+    "ja": "あの人は気性が荒いです。",
+    "hi": "उस व्यक्ति का स्वभाव तेज़ है।",
+    "ar": "ذلك الشخص حاد الطبع.",
+    "ru": "У этого человека вспыльчивый характер.",
+    "tr": "O kişinin öfkeli bir mizacı var."
    }
   },
   {
@@ -632,7 +853,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 53244
+   "rank": 53244,
+   "exTr": {
+    "ko": "직속 상사와 회의를 했어요.",
+    "en": "I had a meeting with my immediate supervisor.",
+    "vi": "Tôi đã họp với cấp trên trực tiếp của mình.",
+    "es": "Tuve una reunión con mi jefe directo.",
+    "pt": "Tive uma reunião com meu chefe direto.",
+    "fr": "J'ai eu une réunion avec mon supérieur direct.",
+    "de": "Ich hatte ein Meeting mit meinem direkten Vorgesetzten.",
+    "id": "Saya rapat dengan atasan langsung saya.",
+    "th": "ฉันประชุมกับหัวหน้าโดยตรงของฉัน",
+    "zh": "我和直属上司开会了。",
+    "ja": "直属の上司と会議をしました。",
+    "hi": "मैंने अपने तत्काल वरिष्ठ के साथ बैठक की।",
+    "ar": "عقدت اجتماعًا مع مديري المباشر.",
+    "ru": "Я провёл совещание со своим непосредственным руководителем.",
+    "tr": "Doğrudan amirimle toplantı yaptım."
+   }
   }
  ]
 }

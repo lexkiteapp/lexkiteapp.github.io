@@ -675,6 +675,7 @@ node scripts/muse/watch.mjs --offline
 node scripts/test/teacher-hello-pick.mjs
 node scripts/test/muse-bulk.mjs
 node scripts/test/muse-lang.mjs
+node scripts/test/muse-ex-tr.mjs
 node scripts/test/share-og.mjs
 node scripts/test/bgplayer.mjs
 node scripts/test/gate-checks.mjs

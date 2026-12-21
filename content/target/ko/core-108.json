@@ -51,7 +51,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 39672
+   "rank": 39672,
+   "exTr": {
+    "ko": "경찰차가 지나갔어요.",
+    "en": "A police car passed by.",
+    "vi": "Một chiếc xe cảnh sát đã đi qua.",
+    "es": "Un coche de policía pasó.",
+    "pt": "Um carro de polícia passou.",
+    "fr": "Une voiture de police est passée.",
+    "de": "Ein Polizeiauto fuhr vorbei.",
+    "id": "Sebuah mobil polisi lewat.",
+    "th": "รถตำรวจคันหนึ่งแล่นผ่านไป",
+    "zh": "一辆警车开过去了。",
+    "ja": "パトカーが通り過ぎました。",
+    "hi": "एक पुलिस की गाड़ी गुज़री।",
+    "ar": "مرت سيارة شرطة.",
+    "ru": "Проехала полицейская машина.",
+    "tr": "Bir polis arabası geçti."
+   }
   },
   {
    "word": "이윤",
@@ -94,7 +111,24 @@
      5
     ]
    },
-   "rank": 46394
+   "rank": 46394,
+   "exTr": {
+    "ko": "이 사업의 이윤은 얼마예요?",
+    "en": "What is the profit of this business?",
+    "vi": "Lợi nhuận của việc kinh doanh này là bao nhiêu?",
+    "es": "¿Cuál es la ganancia de este negocio?",
+    "pt": "Qual é o lucro deste negócio?",
+    "fr": "Quel est le bénéfice de cette entreprise ?",
+    "de": "Wie hoch ist der Gewinn dieses Geschäfts?",
+    "id": "Berapa keuntungan usaha ini?",
+    "th": "กำไรของธุรกิจนี้คือเท่าไหร่?",
+    "zh": "这项生意的利润是多少？",
+    "ja": "この事業の利益はいくらですか？",
+    "hi": "इस व्यवसाय का लाभ कितना है?",
+    "ar": "كم ربح هذا العمل؟",
+    "ru": "Какова прибыль этого бизнеса?",
+    "tr": "Bu işin kârı ne kadar?"
+   }
   },
   {
    "word": "사이보그",
@@ -136,7 +170,24 @@
      5
     ]
    },
-   "rank": 46490
+   "rank": 46490,
+   "exTr": {
+    "ko": "그는 사이보그처럼 보였어요.",
+    "en": "He looked like a cyborg.",
+    "vi": "Anh ấy trông giống người máy.",
+    "es": "Él parecía un cíborg.",
+    "pt": "Ele parecia um ciborgue.",
+    "fr": "Il ressemblait à un cyborg.",
+    "de": "Er sah aus wie ein Cyborg.",
+    "id": "Dia tampak seperti siborg.",
+    "th": "เขาดูเหมือนไซบอร์ก",
+    "zh": "他看起来像个半机械人。",
+    "ja": "彼はサイボーグのように見えました。",
+    "hi": "वह साइबोर्ग जैसा दिखता था।",
+    "ar": "بدا وكأنه سايبورغ.",
+    "ru": "Он выглядел как киборг.",
+    "tr": "Bir siborg gibi görünüyordu."
+   }
   },
   {
    "word": "장작",
@@ -178,7 +229,24 @@
      5
     ]
    },
-   "rank": 46604
+   "rank": 46604,
+   "exTr": {
+    "ko": "우리는 장작을 모았어요.",
+    "en": "We gathered firewood.",
+    "vi": "Chúng tôi đã thu thập củi.",
+    "es": "Recogimos leña.",
+    "pt": "Recolhemos lenha.",
+    "fr": "Nous avons ramassé du bois de chauffage.",
+    "de": "Wir sammelten Brennholz.",
+    "id": "Kami mengumpulkan kayu bakar.",
+    "th": "เรารวบรวมฟืน",
+    "zh": "我们收集了柴火。",
+    "ja": "私たちは薪を集めました。",
+    "hi": "हमने जलाऊ लकड़ी इकट्ठा की।",
+    "ar": "جمعنا الحطب.",
+    "ru": "Мы собрали дрова.",
+    "tr": "Odun topladık."
+   }
   },
   {
    "word": "말싸움",
@@ -220,7 +288,24 @@
      5
     ]
    },
-   "rank": 47010
+   "rank": 47010,
+   "exTr": {
+    "ko": "그들은 말싸움을 했어요.",
+    "en": "They had an argument.",
+    "vi": "Họ đã cãi nhau.",
+    "es": "Ellos tuvieron una discusión.",
+    "pt": "Eles tiveram uma discussão.",
+    "fr": "Ils se sont disputés.",
+    "de": "Sie hatten einen Streit.",
+    "id": "Mereka bertengkar.",
+    "th": "พวกเขาโต้เถียงกัน",
+    "zh": "他们吵架了。",
+    "ja": "彼らは言い争いをしました。",
+    "hi": "उनमें बहस हुई।",
+    "ar": "تشاجروا بالكلام.",
+    "ru": "Они поссорились.",
+    "tr": "Tartıştılar."
+   }
   },
   {
    "word": "레이블",
@@ -263,7 +348,24 @@
     ],
     "spot": true
    },
-   "rank": 49226
+   "rank": 49226,
+   "exTr": {
+    "ko": "새 레이블을 만들었어요.",
+    "en": "I made a new label.",
+    "vi": "Tôi đã tạo một nhãn mới.",
+    "es": "Creé una etiqueta nueva.",
+    "pt": "Criei um rótulo novo.",
+    "fr": "J'ai créé une nouvelle étiquette.",
+    "de": "Ich habe ein neues Etikett erstellt.",
+    "id": "Saya membuat label baru.",
+    "th": "ฉันสร้างป้ายกำกับใหม่",
+    "zh": "我做了一个新标签。",
+    "ja": "新しいラベルを作りました。",
+    "hi": "मैंने नया लेबल बनाया।",
+    "ar": "صنعت ملصقًا جديدًا.",
+    "ru": "Я создал новую этикетку.",
+    "tr": "Yeni bir etiket yaptım."
+   }
   }
  ]
 }

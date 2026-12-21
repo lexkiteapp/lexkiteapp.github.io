@@ -52,6 +52,23 @@
     ],
     "fixed": "review",
     "spot": true
+   },
+   "exTr": {
+    "ko": "최근에 체중이 감소했어요.",
+    "en": "My weight has decreased recently.",
+    "vi": "Gần đây cân nặng của tôi đã giảm.",
+    "es": "Mi peso ha disminuido recientemente.",
+    "pt": "Meu peso diminuiu recentemente.",
+    "fr": "Mon poids a diminué récemment.",
+    "de": "Mein Gewicht ist in letzter Zeit gesunken.",
+    "id": "Berat badan saya menurun akhir-akhir ini.",
+    "th": "น้ำหนักของฉันลดลงเมื่อเร็ว ๆ นี้",
+    "zh": "我最近体重下降了。",
+    "ja": "最近、体重が減りました。",
+    "hi": "हाल ही में मेरा वजन घटा है।",
+    "ar": "انخفض وزني مؤخرًا.",
+    "ru": "Мой вес в последнее время снизился.",
+    "tr": "Kilom son zamanlarda azaldı."
    }
   },
   {
@@ -97,7 +114,24 @@
     "fixed": "review",
     "spot": true
    },
-   "rank": 21057
+   "rank": 21057,
+   "exTr": {
+    "ko": "그는 전술을 잘 사용해요.",
+    "en": "He uses tactics well.",
+    "vi": "Anh ấy sử dụng chiến thuật rất giỏi.",
+    "es": "Él usa bien las tácticas.",
+    "pt": "Ele usa bem as táticas.",
+    "fr": "Il utilise bien les tactiques.",
+    "de": "Er setzt Taktiken gut ein.",
+    "id": "Dia menggunakan taktik dengan baik.",
+    "th": "เขาใช้กลยุทธ์ได้ดี",
+    "zh": "他很会运用战术。",
+    "ja": "彼は戦術をうまく使います。",
+    "hi": "वह रणनीति का अच्छा उपयोग करता है।",
+    "ar": "هو يستخدم التكتيكات جيدًا.",
+    "ru": "Он хорошо использует тактику.",
+    "tr": "O taktikleri iyi kullanıyor."
+   }
   },
   {
    "word": "빤히",
@@ -140,7 +174,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 24159
+   "rank": 24159,
+   "exTr": {
+    "ko": "그는 나를 빤히 바라봤어요.",
+    "en": "He stared straight at me.",
+    "vi": "Anh ấy nhìn chằm chằm thẳng vào tôi.",
+    "es": "Él me miró fijamente.",
+    "pt": "Ele olhou fixamente para mim.",
+    "fr": "Il m'a regardé fixement.",
+    "de": "Er starrte mich direkt an.",
+    "id": "Dia menatap tajam ke arah saya.",
+    "th": "เขาจ้องมองฉันตรง ๆ",
+    "zh": "他直直地盯着我看。",
+    "ja": "彼は私をじっと見つめました。",
+    "hi": "उसने मुझे घूरकर देखा।",
+    "ar": "حدّق بي مباشرة.",
+    "ru": "Он пристально посмотрел на меня.",
+    "tr": "O, gözünü ayırmadan bana baktı."
+   }
   }
  ]
 }
