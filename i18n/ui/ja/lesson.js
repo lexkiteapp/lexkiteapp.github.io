@@ -20,7 +20,7 @@
 "Chưa rõ – thử lại nhé":"まだはっきりしません。もう一度どうぞ",
 "Chạm để nghe":"タップして聞く",
 "Chạm để nói":"タップして話す",
-"Chậm mà chắc nhé":"Slow and steady",
+"Chậm mà chắc nhé":"ゆっくり確実に",
 "Chặng học {n}":"ユニット {n}",
 "Chọn từ còn thiếu":"抜けた単語を選ぼう",
 "Chọn từ đúng":"正しい単語を選ぼう",

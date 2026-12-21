@@ -20,7 +20,7 @@
 "Chưa rõ – thử lại nhé":"Belum jelas, coba lagi ya",
 "Chạm để nghe":"Ketuk untuk mendengar",
 "Chạm để nói":"Ketuk untuk bicara",
-"Chậm mà chắc nhé":"Slow and steady",
+"Chậm mà chắc nhé":"Pelan tapi pasti",
 "Chặng học {n}":"Unit {n}",
 "Chọn từ còn thiếu":"Pilih kata yang hilang",
 "Chọn từ đúng":"Pilih kata yang benar",
