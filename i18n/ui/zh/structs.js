@@ -50,7 +50,7 @@
 "Suy đoán hoặc tiếc nuối về quá khứ: must have = chắc hẳn đã; should have = lẽ ra nên.":"对过去的猜测或遗憾：must have = 肯定做了； should have = 应该有。",
 "Theo sau là danh từ hoặc V-ing, KHÔNG dùng mệnh đề (trừ “despite the fact that…”).":"后跟名词或-ing 形式，而不是从句（“despite the fact that…”除外）。",
 "There is/are …":"There is/are …",
-"Thêm một ý cùng chiều – giúp tăng điểm Coherence & Cohesion.":"在同一方向添加一个点 - 有助于您的连贯性和凝聚力得分。",
+"Thêm một ý cùng chiều – giúp tăng điểm Coherence & Cohesion.":"在同一方向添加一个点 - 有助于你的连贯性和凝聚力得分。",
 "Too … to / … enough to":"Too … to / … enough to",
 "Tính từ + danh từ xu hướng":"形容词+趋势名词",
 "Tương lai hoàn thành":"未来完美",

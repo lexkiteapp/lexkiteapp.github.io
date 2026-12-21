@@ -56,7 +56,7 @@
 "Mở đầu, nêu mục đích, phàn nàn, đề nghị, xin lỗi, cảm ơn, mời, khuyên, kết thư – theo giọng trang trọng, bán trang trọng và thân mật (Writing Task 1 GT)":"开头、陈述你的目的、抱怨、请求、道歉、感谢、邀请、建议、结束——用正式、半正式和非正式的语气（GT写作任务1）",
 "Ngôn ngữ & Giao tiếp":"语言与交流",
 "Nhà ở & Kiến trúc":"住房与建筑",
-"Nhóm cuối NGSL – từ nâng cao, hoàn thiện vốn từ cốt lõi":"最后一个 NGSL 组 – 完善您的核心词汇的高级单词",
+"Nhóm cuối NGSL – từ nâng cao, hoàn thiện vốn từ cốt lõi":"最后一个 NGSL 组 – 完善你的核心词汇的高级单词",
 "Nhóm từ học thuật cuối cùng – ít gặp nhưng ghi điểm cao trong Writing":"最后的学术子列表——在写作中得分较高的罕见单词",
 "Nhóm từ học thuật phổ biến nhất – xuất hiện dày đặc trong Reading":"最常见的学术词汇——阅读中随处可见",
 "Nhóm từ thông dụng nhất – nền móng cho mọi kỹ năng":"最常见的单词——每项技能的基础",
