@@ -116,7 +116,7 @@
     const q = [...due];
     fresh.forEach((c, i) => q.splice(Math.min(q.length, i * 3 + 1), 0, c));
     const cap = +state.settings.sessionCap || 0;
-    return (cap ? q.slice(0, cap) : q).map(c => c.word.toLowerCase());
+    return (cap ? q.slice(0, cap) : q).map(c => Core.keyOf(c.word)); // khóa của state.cards (nháy cong, khoảng trắng kép) – toLowerCase() làm thẻ "don’t" bị bỏ qua lặng lẽ
   }
 
   routes.review = function (arg, query) {
@@ -135,7 +135,7 @@
       t0: Date.now(), reverse: !!session && session.reverse, mode: session && session.mode,
     };
     // Từ widget màn hình chính/khóa (#/review?w=từ): đưa đúng thẻ đang hiện lên đầu phiên ôn
-    const pin = query && query.get && String(query.get('w') || '').toLowerCase();
+    const pin = query && query.get && Core.keyOf(query.get('w') || '');
     if (pin && state.cards[pin]) session.queue = [pin, ...session.queue.filter(k => k !== pin)];
     session.total = session.queue.length;
     if (!session.queue.length) return reviewDone(true);
