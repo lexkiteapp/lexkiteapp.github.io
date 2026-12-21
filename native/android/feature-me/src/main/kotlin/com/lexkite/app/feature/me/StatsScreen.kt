@@ -41,6 +41,8 @@ import com.lexkite.app.ui.TopBarVariant
 @Composable
 fun StatsScreen(s: StatsState, onExit: () -> Unit) {
     val t = LocalL10n.current; val c = LocalLKColors.current
+    val streakLine = t.num(s.streak) + " " + t(L10nKey.statsStreakDays)
+    val unlearned = t.num(s.levels[0]) + " " + t(L10nKey.statsWords) + " · " + t(L10nKey.statsM0)
     LKScreen(TopBarVariant.Inner, t(L10nKey.statsTitle), t, onExit) {
         Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = LKSpacing.gutter, vertical = LKSpacing.spaceMd), verticalArrangement = Arrangement.spacedBy(LKSpacing.spaceMd)) {
             LKCard {
@@ -48,7 +50,7 @@ fun StatsScreen(s: StatsState, onExit: () -> Unit) {
                 Text(t(L10nKey.statsLevelN, mapOf("n" to s.level.level)), style = LKType.headlineSm.toCompose(), color = c.onSurface, modifier = Modifier.semantics { heading() }.testTag("stats-level"))
                 Bar(s.level.into.toFloat() / s.level.need, c.secondary, c.outlineVariant, Modifier.fillMaxWidth().height(10.dp))
                 Text(t(L10nKey.statsXpTo, mapOf("a" to s.level.into, "b" to s.level.need, "n" to s.level.level + 1)) + " · " + t(L10nKey.statsTotalXp, mapOf("xp" to s.xp)), style = LKType.bodySm.toCompose(), color = c.onSurfaceVariant)
-                Text("${t.num(s.streak)} ${t(L10nKey.statsStreakDays)}", style = LKType.titlePill.toCompose(), color = c.tertiary, modifier = Modifier.testTag("stats-streak"))
+                Text(streakLine, style = LKType.titlePill.toCompose(), color = c.tertiary, modifier = Modifier.testTag("stats-streak"))
             }
             Row(horizontalArrangement = Arrangement.spacedBy(LKSpacing.spaceSm)) {
                 Tile(t(L10nKey.statsReviews), t.num(s.reviews), Modifier.weight(1f)); Tile(t(L10nKey.statsQuizzes), t.num(s.quizzes), Modifier.weight(1f)); Tile(t(L10nKey.statsSpoken), t.num(s.spoken), Modifier.weight(1f))
@@ -68,7 +70,7 @@ fun StatsScreen(s: StatsState, onExit: () -> Unit) {
                     Bar(s.levels[i].toFloat() / max, level5Color(i, c.success, c.error, c.tertiary, c.secondary), c.outlineVariant, Modifier.weight(1f).height(10.dp))
                     Text(t.num(s.levels[i]), style = LKType.bodySm.toCompose(), color = c.onSurface, modifier = Modifier.width(44.dp).testTag("stats-l$i"))
                 }
-                Text("${t.num(s.levels[0])} ${t(L10nKey.statsWords)} · ${t(L10nKey.statsM0)}", style = LKType.bodySm.toCompose(), color = c.onSurfaceVariant)
+                Text(unlearned, style = LKType.bodySm.toCompose(), color = c.onSurfaceVariant)
             }
             LKCard {
                 Text(t(L10nKey.statsMastery), style = LKType.titlePill.toCompose(), color = c.onSurface, modifier = Modifier.semantics { heading() })
