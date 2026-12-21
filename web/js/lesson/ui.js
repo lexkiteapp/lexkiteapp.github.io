@@ -282,6 +282,7 @@
       if (fl) fl.style.width = pc + '%'; b.setAttribute('aria-valuenow', pc); if (pe) pe.textContent = pc + '%';
       if (qn2) qn2.textContent = t('Câu {a}/{b}', { a: Math.min(s.solved + 1, s.total), b: s.total });
       const half = s.total >= 6 && s.solved === Math.floor(s.total / 2), last = s.total >= 3 && s.solved === s.total - 1; // nhịp bài: giữa chặng / câu cuối → lời nhắn thay nhãn dạng câu (không combo)
+      if (s.combo < 3 && (last || half)) lsnHab('pace'); // đo: đã thấy lời nhắn nhịp (≤1 lượt/máy/ngày)
       const kind = s.combo >= 3 ? '' : last ? t('Câu cuối rồi!') : half ? t('Nửa chặng rồi!') : (cur && TITLE(cur)) || '';
       if (ct) ct.textContent = s.combo >= 3 ? t('COMBO ×{n}', { n: s.combo }) : kind; if (cb) { cb.classList.toggle('on', s.combo >= 3); cb.style.visibility = ct && ct.textContent ? 'visible' : ''; const ic = cb.querySelector('.material-symbols-outlined'); if (ic) ic.textContent = s.combo >= 3 ? 'local_fire_department' : last || half ? 'flag' : 'edit_note'; }
       if (window.Feel && Feel.on) { if (Feel.fill) Feel.fill(b, pc); if (Feel.combo && s.combo >= 3 && cb) Feel.combo(cb, s.combo); }
@@ -680,8 +681,8 @@
   }
   // Lời khen đổi theo nhịp (đỡ nhàm): combo ≥ 5 → "Quá đỉnh!", còn lại xoay 3 câu theo số câu đã xong. Chỉ chữ, không đổi bố cục.
   // 2 câu sai liền (lần này tính cả) → giọng động viên thay "Chưa đúng" (không dọa, không đổi ngưỡng). Tắt: localStorage vb.noWrongCheer = '1'
-  function wrongHead() { let n = 0; try { if (ls.get('vb.noWrongCheer') !== '1') for (let i = L.sess.log.length - 1; i >= 0 && L.sess.log[i].ok === false; i--) n++; } catch (e) { n = 0; } return n >= 2 ? t('Chậm mà chắc nhé') : t('Chưa đúng'); }
-  function praise(combo) { return combo >= 5 ? t('Quá đỉnh!') : [t('Đúng rồi!'), t('Chuẩn rồi!'), t('Tuyệt!')][(L.sess.solved || 0) % 3]; }
+  function wrongHead() { let n = 0; try { if (ls.get('vb.noWrongCheer') !== '1') for (let i = L.sess.log.length - 1; i >= 0 && L.sess.log[i].ok === false; i--) n++; } catch (e) { n = 0; } if (n >= 2) { lsnHab('steady'); return t('Chậm mà chắc nhé'); } return t('Chưa đúng'); }
+  function praise(combo) { lsnHab(combo >= 5 ? 'combo5' : 'praise'); return combo >= 5 ? t('Quá đỉnh!') : [t('Đúng rồi!'), t('Chuẩn rồi!'), t('Tuyệt!')][(L.sess.solved || 0) % 3]; }
   function feedbackV2(it, ok) {
     const foot = $('#lsnFoot'), c = it.card, last = L.sess.log.slice(-1)[0] || {}, qf = view.querySelector('.lsn-qfoot'), combo = L.sess.combo, streak = App.streak ? App.streak() : 0;
     if (qf) { qf.hidden = true; qf.after(foot); }
