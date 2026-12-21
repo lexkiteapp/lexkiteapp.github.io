@@ -2,7 +2,7 @@
  "v": 1,
  "tl": "de",
  "variant": "de-DE",
- "status": "pending-review",
+ "status": "reviewed",
  "source": {
   "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 de_50k",
   "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
@@ -543,7 +543,7 @@
    "plural": "Lieblinge",
    "ipa": "ˈliːblɪŋ",
    "gl": {
-    "vi": "yêu thích",
+    "vi": "người yêu quý, cưng",
     "de": "Liebling",
     "en": "darling, favourite",
     "es": "favorito, querido",
@@ -552,12 +552,12 @@
     "id": "kesayangan",
     "th": "ที่รัก",
     "zh": "亲爱的人",
-    "ja": "恋人、好きな人",
-    "ko": "연인, 애인",
+    "ja": "愛しい人、お気に入り",
+    "ko": "자기, 귀염둥이",
     "hi": "प्यारा, प्रिय",
     "ar": "حبيب",
     "ru": "любимый",
-    "tr": "sevgili"
+    "tr": "canım, biricik"
    },
    "ex": {
     "de": "Mein Liebling kommt später nach Hause.",
@@ -1100,5 +1100,14 @@
     ]
    }
   }
- ]
+ ],
+ "review": {
+  "by": "sonnet-review-B",
+  "at": "2026-12-19",
+  "checked": 77,
+  "fixed": 4,
+  "dropped": 0,
+  "sample": 77,
+  "note": "mẫu mỗi 6 từ trên toàn bộ lõi; lỗi de 4/77 (gl rải rác); cổng cơ học build --check xanh"
+ }
 }

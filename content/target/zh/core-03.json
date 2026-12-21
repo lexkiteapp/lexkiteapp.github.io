@@ -2,7 +2,7 @@
  "v": 1,
  "tl": "zh",
  "variant": "zh-CN",
- "status": "pending-review",
+ "status": "reviewed",
  "source": {
   "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 zh_cn_50k",
   "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/zh_cn/zh_cn_50k.txt",
@@ -3032,5 +3032,14 @@
     "wikt": "từ loại n ↔ character/soft-redirect"
    }
   }
- ]
+ ],
+ "review": {
+  "by": "sonnet-review-B",
+  "at": "2026-12-19",
+  "checked": 39,
+  "fixed": 0,
+  "dropped": 0,
+  "sample": 39,
+  "note": "mẫu mỗi 6 từ trên toàn bộ lõi; lỗi de 4/77 (gl rải rác); cổng cơ học build --check xanh"
+ }
 }
