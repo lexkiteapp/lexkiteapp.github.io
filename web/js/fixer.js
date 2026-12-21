@@ -14,7 +14,7 @@
     if (css) return; css = true;
     const s = document.createElement('style');
     s.textContent = `.fx{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:1rem;align-items:start}
-.fx-c-spelling{--c:var(--again)}.fx-c-grammar{--c:#d97706}.fx-c-punct{--c:var(--easy)}.fx-c-style{--c:var(--accent)}
+.fx-c-spelling{--c:var(--again)}.fx-c-grammar{--c:var(--sun)}.fx-c-punct{--c:var(--easy)}.fx-c-style{--c:var(--accent)}
 .fx-ed{position:relative;border:1px solid var(--line);border-radius:16px;background:var(--surface);transition:border-color .15s,box-shadow .15s}
 .fx-ed:focus-within{outline:3px solid var(--accent);outline-offset:2px}
 .fx-hl,.fx-ta{margin:0;padding:1rem 1.1rem;font:16px/1.75 var(--font);letter-spacing:normal;white-space:pre-wrap;overflow-wrap:break-word;word-break:normal;tab-size:4}

@@ -635,7 +635,7 @@
   const critMeta = {
     tr: { color: 'var(--accent-text)', bg: 'var(--accent-soft)' },
     cc: { color: 'var(--primary-text)', bg: 'var(--primary-soft)' },
-    lr: { color: 'var(--gold-text)', bg: 'rgba(217, 119, 6, .12)' },
+    lr: { color: 'var(--gold-text)', bg: 'var(--gold-soft)' },
     gra: { color: 'var(--good-text)', bg: 'var(--good-soft)' },
     fc: { color: 'var(--accent-text)', bg: 'var(--accent-soft)' },
     pr: { color: 'var(--primary-text)', bg: 'var(--primary-soft)' }
