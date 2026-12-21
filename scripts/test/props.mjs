@@ -52,11 +52,21 @@ forAll('FSRS: migration thẻ cũ (ef/interval, chưa có S/D) → sau 1 lần �
 });
 forAll('FSRS: random fuzz không phá bất biến (giãn ±5%)', () => genGrades(), gs => { let s = SRS.newState(), now = base; for (const g of gs) { s = SRS.review(s, g, now); now = Math.max(now + MIN, s.due); if (!(s.interval >= 0 && s.interval <= 3650 && Number.isFinite(s.due))) return 'vỡ giới hạn'; } });
 
-// ---------- 2. Gộp đồng bộ (sync.js) – cắt hàm thuần ra khỏi IIFE ----------
-const src = fs.readFileSync(new URL('../../web/js/sync.js', import.meta.url), 'utf8');
-const a0 = src.indexOf('const activity = c =>'), b0 = src.indexOf('// Dấu “đã xóa”');
-if (a0 < 0 || b0 < a0) { ok(false, 'props: không tìm thấy khối gộp trong sync.js'); }
-const { mergeCards, mergeStats, mergeGame, activity } = new Function(src.slice(a0, b0) + '; return { mergeCards, mergeStats, mergeGame, activity };')();
+// ---------- 2. Gộp đồng bộ (sync.js) – chạy MÃ THẬT trong vm có stub, lấy qua móc Sync._merge (không cắt chuỗi nguồn) ----------
+const sb = { console: { log() {}, warn() {}, error() {} }, structuredClone, Blob, Response, TextEncoder, TextDecoder, btoa, atob, Promise, JSON, Date, Math, setTimeout, clearTimeout,
+  chrome: { storage: { local: { get: async () => ({}), set: async () => {}, remove: async () => {}, }, onChanged: { addListener() {} } } },
+  localStorage: { getItem: () => null, setItem() {}, removeItem() {} }, navigator: { onLine: true }, location: { hostname: 'lexkite.com', protocol: 'https:', hash: '#/home', search: '' },
+  document: { hidden: false, head: { appendChild() {} }, createElement: () => ({}), getElementById: () => null, querySelector: () => null, querySelectorAll: () => [], addEventListener() {} }, addEventListener() {},
+  fetch: async () => { throw new Error('offline'); }, confirm: () => true, t: (x, v) => (v ? x.replace(/\{(\w+)\}/g, (_, k) => v[k]) : x),
+  UI: { $: () => null, esc: x => x, toast() {}, modal() {}, icon: () => '' }, App: { state: {}, need: async () => {}, load: async () => {}, route() {}, updateChrome() {}, meCss() {} },
+  I18N: { lang: () => 'vi' }, IELTS_DATA: { INDEX: {} }, FIREBASE_CONFIG: { apiKey: 'test' }, LK_SYNC: { mode: 'auto', drive: false }, scrollY: 0, scrollTo() {}, requestAnimationFrame: f => f() };
+sb.self = sb; sb.window = sb; sb.globalThis = sb; vm.createContext(sb); sb.LXDialog = { confirm: async () => true };
+for (const f of ['data.js', 'core.js']) vm.runInContext(fs.readFileSync(new URL('../../web/js/' + f, import.meta.url), 'utf8'), sb);
+sb.Game = { get: async () => null };
+vm.runInContext(fs.readFileSync(new URL('../../web/js/sync.js', import.meta.url), 'utf8'), sb);
+const M = sb.Sync && sb.Sync._merge; ok(M && M.cards && M.stats && M.game, 'props: sync.js phải lộ Sync._merge { cards, stats, game }');
+const { cards: mergeCards, stats: mergeStats, game: mergeGame } = M || {};
+const activity = c => Math.max(c.srs && c.srs.last || 0, c.added || 0, c.mod || 0);
 const words = ['alpha', 'beta', 'gamma', 'delta', 'eps', 'zeta', 'eta', 'theta', 'iota', 'kappa', 'constructor', 'toString', '__proto__x'];
 const genCard = (w) => ({ word: w, vi: 'n' + int(0, 3), added: int(1, 50), mod: R() < 0.5 ? int(1, 90) : undefined, srs: { ...SRS.newState(), reps: int(0, 5), last: R() < 0.7 ? int(1, 100) : null, due: int(1, 200) }, contexts: Array.from({ length: int(0, 3) }, () => ({ text: 'c' + int(0, 6) })) });
 const genCards = () => { const o = {}; for (const w of words) if (R() < 0.5) o[w] = genCard(w); return o; };
