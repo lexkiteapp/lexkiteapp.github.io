@@ -15,11 +15,12 @@ const VIS = /[ăđĩũơưạảấầẩẫậắằẳẵặẹẻẽếềể
 const HOLD = /\b(?:TODO|TBD|FIXME)\b|\bNaN\b|[Ll]orem ipsum|\[object Object\]|\bundefined\b|\{\{?[a-z_]\w*\}?\}/; // phân biệt hoa-thường: "nan giải" (vi), "todo" (es/pt) là chữ thật
 const EN = new Set('a an the of to is are in on for with and or that this thing something someone number used which'.split(' '));
 const POS = new Set(['n', 'v', 'adj', 'adv', 'prep', 'conj', 'pron', 'det', 'phr', 'phrase', 'num', 'int', 'modal', 'aux', 'excl', 'idiom', 'phr v', 'pv', 'abbr', 'prefix', 'suffix', 'art', 'collocation', 'phrasal v']);
+const VI_ONLY = /[ăđĩũơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i, COL_WORDS = 9; // chữ CHỈ tiếng Việt có (café, fiancé là cụm thật)
 const lc = s => String(s ?? '').toLowerCase().trim(), toks = s => lc(s).match(/[\p{L}\p{N}']+/gu) || [];
 const bare = s => lc(s).normalize('NFD').replace(/[̀-ͯ]/g, '');
 // Một mục từ → tên luật vi phạm. row = [word, ipa, pos, vi, def, ex, col, syn, level, emoji, ipaUS?]
 export function rules(row) {
-  const [w, ipa, pos, vi, def, ex, , syn, level] = row.map(x => String(x ?? '')), r = [], word = lc(w);
+  const [w, ipa, pos, vi, def, ex, col, syn, level] = row.map(x => String(x ?? '')), r = [], word = lc(w);
   if (w !== w.trim() || /\s{2,}/.test(w)) r.push('từ-thừa-khoảng-trắng');
   for (const p of pos.split(/[\/,]/).map(lc).filter(Boolean)) if (!POS.has(p)) { r.push('loại-từ-lạ'); break; }
   if (HOLD.test([vi, def, ex].join(' ¦ '))) r.push('giữ-chỗ');
@@ -36,11 +37,23 @@ export function rules(row) {
   }
   if (!level.trim()) r.push('thiếu-cấp');
   if (syn.split(/[|,;]/).map(lc).includes(word)) r.push('đồng-nghĩa-là-chính-nó');
+  // Cụm hay gặp (ô 7, "cụm 1|cụm 2"): kiểm đột biến 22/12 – trước đây không cổng nào đọc ô này ở tệp nguồn (build-lexicon chỉ soát col.json)
+  if (col.trim()) {
+    const cs = col.split('|'), L = cs.map(lc);
+    if (L.some(c => !c)) r.push('cụm-rỗng');
+    if (new Set(L).size < L.length) r.push('cụm-lặp');
+    if (L.includes(word)) r.push('cụm-là-chính-từ');
+    if (HOLD.test(col)) r.push('cụm-giữ-chỗ');
+    if (VI_ONLY.test(col)) r.push('cụm-tiếng-Việt');
+    if (cs.some(c => (/[.!?]$/.test(c.trim()) && !/(?:\.\.\.|…)$/.test(c.trim())) || toks(c).length > COL_WORDS)) r.push('cụm-là-cả-câu');
+  }
   return r;
 }
+// Luật theo tệp: mục từ viết tay (web/cpack/…) phải có cụm hay gặp; mục mở rộng 20k (content/lexicon/expand) do máy sinh, col.json lấp dần
+export const fileRules = (file, row) => (/(?:^|\/)web\/cpack\//.test(String(file).replace(/\\/g, '/')) && !String(row[6] ?? '').trim() ? ['thiếu-cụm'] : []);
 function scan(entries) {
   const cnt = {}, sample = {};
-  for (const { file, line, row } of entries) for (const rule of rules(row)) { const k = `${path.basename(file)}/${rule}`; cnt[k] = (cnt[k] || 0) + 1; (sample[k] ||= []).length < 3 && sample[k].push(`${row[0]} (dòng ${line + 1})`); }
+  for (const { file, line, row } of entries) for (const rule of [...rules(row), ...fileRules(file, row)]) { const k = `${path.basename(file)}/${rule}`; cnt[k] = (cnt[k] || 0) + 1; (sample[k] ||= []).length < 3 && sample[k].push(`${row[0]} (dòng ${line + 1})`); }
   return { cnt, sample };
 }
 export function check(entries, base = {}) {

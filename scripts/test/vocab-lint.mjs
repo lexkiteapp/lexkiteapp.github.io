@@ -1,7 +1,7 @@
 // Test cổng vocab-lint bằng KIỂM ĐỘT BIẾN: mục từ tốt phải sạch; mỗi kiểu mục xấu từng lọt content-check + cổng QA + build-lexicon (đo 21/12)
 // phải bị bắt đúng luật; baseline chỉ giảm; rồi chạy trên KHO THẬT.
 import assert from 'node:assert/strict';
-import { rules, check, run } from '../content-qa/vocab-lint.mjs';
+import { rules, check, run, fileRules } from '../content-qa/vocab-lint.mjs';
 
 const good = (w = 'harvest') => [w, '/ˈhɑːvɪst/', 'n', 'vụ thu hoạch', 'the time when crops are gathered from the fields', `The ${w} was very good this year.`, `good ${w}|${w} time`, 'crop|yield', 'B1', '🌾', '/ˈhɑːrvɪst/'];
 const mut = (i, v, w) => { const r = good(w); r[i] = v; return r; };
@@ -22,6 +22,22 @@ for (const [rule, bad] of Object.entries({
   'thiếu-ví-dụ': [mut(5, '')], 'ví-dụ-cụt': [mut(5, 'harvest'), mut(5, 'Good harvest.')], 'ví-dụ-không-chứa-từ': [mut(5, 'The cat sat on the mat today.')],
   'thiếu-cấp': [mut(8, '')], 'đồng-nghĩa-là-chính-nó': [mut(7, 'harvest|crop'), mut(7, 'crop, Harvest')],
 })) for (const [k, row] of bad.entries()) assert.ok(rules(row).includes(rule), `đột biến ${rule}#${k + 1} phải bị bắt – nhận: ${rules(row).join(', ') || '(sạch)'}`);
+
+// ---- Cụm hay gặp (ô 7) – kiểm đột biến 22/12: 9 kiểu ô cụm xấu ở tệp nguồn từng lọt mọi cổng ----
+for (const [name, ok] of Object.entries({ 'cụm có chữ Pháp (café)': mut(6, 'harvest café|harvest time'), 'cụm bỏ lửng "..."': mut(6, 'harvest, ...|harvest time'), 'cụm 9 từ': mut(6, 'bring the harvest in before the first autumn rain|harvest time') }))
+  assert.deepEqual(rules(ok), [], `hợp lệ: ${name}`);
+for (const [rule, bad] of Object.entries({
+  'cụm-là-chính-từ': [mut(6, 'harvest|good harvest'), mut(6, 'good harvest|Harvest ')],
+  'cụm-lặp': [mut(6, 'good harvest|harvest time|Good harvest')],
+  'cụm-rỗng': [mut(6, 'good harvest||harvest time'), mut(6, 'good harvest|')],
+  'cụm-giữ-chỗ': [mut(6, 'TODO|harvest time'), mut(6, 'good {word}|harvest time')],
+  'cụm-tiếng-Việt': [mut(6, 'vụ thu hoạch tốt|harvest time')],
+  'cụm-là-cả-câu': [mut(6, 'The harvest was good.|harvest time'), mut(6, 'the harvest was so good this year that we sold it all|harvest time')],
+})) for (const [k, row] of bad.entries()) assert.ok(rules(row).includes(rule), `đột biến ${rule}#${k + 1} phải bị bắt – nhận: ${rules(row).join(', ') || '(sạch)'}`);
+assert.deepEqual(fileRules('web/cpack/lib/x.js', mut(6, '')), ['thiếu-cụm'], 'mục viết tay thiếu cụm hay gặp → đỏ');
+assert.deepEqual(fileRules('web/cpack/lib/x.js', good()), [], 'mục viết tay có cụm → sạch');
+assert.deepEqual(fileRules('content/lexicon/expand/20261201.json', mut(6, '')), [], 'mục mở rộng do máy sinh: col.json lấp dần, không chặn');
+assert.ok(check([{ file: 'web/cpack/lib/x.js', line: 0, row: mut(6, '') }], {}).errs[0].startsWith('x.js/thiếu-cụm'), 'thiếu-cụm đi qua check() theo tệp');
 
 // baseline chỉ giảm (đếm theo tệp × luật)
 const E = rows => rows.map((row, line) => ({ file: 'web/js/lib/x.js', line, row })), nine = E([good(), ...Array.from({ length: 9 }, () => mut(8, ''))]), k = 'x.js/thiếu-cấp';
