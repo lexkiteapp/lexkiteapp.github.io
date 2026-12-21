@@ -32,7 +32,7 @@
 "Học sinh":"Élève",
 "IELTS Listening – Đề {n}":"Écoute IELTS – Test {n}",
 "IELTS Reading Academic – Đề {n}":"Lecture académique IELTS – Test {n}",
-"IELTS Reading General Training – Đề {n}":"IELTS Reading General Training – Test {n}",
+"IELTS Reading General Training – Đề {n}":"Lecture IELTS General Training – Test {n}",
 "Không tìm thấy lớp với mã này. Hãy hỏi lại giáo viên.":"Aucune classe ne correspond à ce code. Vérifiez auprès de votre professeur.",
 "Làm bài trên Lexkite. Lần đầu: đăng nhập Google và bấm Tham gia lớp (mã {code}).":"À faire sur Lexkite. Première fois : connectez-vous avec Google et touchez Rejoindre (code de classe {code}).",
 "Lớp tôi dạy":"Classes que j’enseigne",
