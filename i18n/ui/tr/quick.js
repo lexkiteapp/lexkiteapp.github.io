@@ -30,7 +30,7 @@
 "Hết 15 giây!":"Süre doldu!",
 "Hệ Cầu Toàn & Chuẩn Xác":"Titiz Mimar",
 "Hệ Khám Phá & Tri Thức":"Meraklı Kâşif",
-"Hệ Tối Giản & Thực Chiến":"Pratik Başarıcı",
+"Hệ Tối Giản & Thực Chiến":"Pragmatik Başarı Odaklı",
 "Hệ Tự Nhiên & Phản Xạ":"Doğal Doğaçlamacı",
 "Hỏi thẳng: \"How do you say... in English?\" 🙋":"Doğrudan sorarım: \"How do you say... in English?\" 🙋",
 "Khi học từ mới, điều gì giúp bạn nhớ lâu nhất:":"Yeni kelimeler öğrenirken onları hatırlamana en çok ne yardım eder?",

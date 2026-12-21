@@ -12,7 +12,7 @@
 "Bản đồ bài học":"Ders haritası",
 "COMBO cao nhất":"En iyi COMBO",
 "COMBO ×{n}":"COMBO ×{n}",
-"Chia sẻ thành tích":"Başarını paylaş",
+"Chia sẻ thành tích":"Başarınızı paylaşın",
 "Chuẩn rồi!":"Spot on!",
 "Chuỗi hiện tại":"Güncel seri",
 "Chưa có giải thích riêng cho từ này.":"Bu kelime için henüz ek açıklama yok.",

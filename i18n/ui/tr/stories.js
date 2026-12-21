@@ -27,7 +27,7 @@
 "Xem kết quả":"Sonucu gör",
 "phút":"dk",
 "{n} tập":"{n} bölüm",
-"{n} từ đã đánh dấu biết":"{n} kelime biliyor olarak işaretlendi",
+"{n} từ đã đánh dấu biết":"{n} kelime bilinen olarak işaretlendi",
 "Ôn {n} từ vừa học":"Yeni öğrendiğiniz {n} kelimeyi tekrar edin",
 "Đã biết":"Biliyorum",
 "Đã lưu vào thẻ ôn":"Tekrar kartlarına kaydedildi",

@@ -9,7 +9,7 @@
 "In / Lưu PDF":"Yazdır / PDF kaydet",
 "Lần ôn tới":"Sonraki tekrar",
 "Mọi thẻ, tiến độ FSRS, chuỗi ngày và XP – nhập lại được ở Cài đặt":"Tüm kartlar, FSRS ilerlemesi, seri ve XP – Ayarlar'dan yeniden içe aktarılabilir",
-"Mức độ nhớ":"Hatırlama düzeyi",
+"Mức độ nhớ":"Hafıza seviyesi",
 "Nghĩa của từ":"Anlam",
 "Ngữ cảnh đã lưu":"Kayıtlı bağlam",
 "Sao lưu đầy đủ (.json)":"Tam yedek (.json)",

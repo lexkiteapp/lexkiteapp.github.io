@@ -94,7 +94,7 @@
 "Chuyển sang nội dung khác khi gần hết giờ":"Zaman azken sonraki konuya geç",
 "Chuyển sang phần tiếp theo":"Konuşmanın sonraki bölümüne geç",
 "Chào hỏi và nói chuyện xã giao":"Selamlaşma ve küçük sohbet",
-"Chào người mới quen, hỏi thăm và chào tạm biệt thật tự nhiên.":"Yeni biriyle selamlaş, nasıl olduğunu sor ve doğal bir şekilde vedalaş.",
+"Chào người mới quen, hỏi thăm và chào tạm biệt thật tự nhiên.":"Yeni biriyle selamlaşın, nasıl olduğunu sorun ve doğal bir şekilde vedalaşın.",
 "Chào tạm biệt người bạn sẽ còn gặp lại":"Tekrar göreceğin biriyle vedalaş",
 "Chúc ai đó buổi tối vui khi chia tay":"Ayrılırken birine güzel bir akşam dile",
 "Chỉ người nghe nhìn vào số liệu trên slide":"İnsanların dikkatini slayttaki verilere yönlendir",
