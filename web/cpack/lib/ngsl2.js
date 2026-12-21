@@ -223,7 +223,7 @@ add('ngsl10', 'Từ cốt lõi 2530–2809', '🧱', 'Nhóm cuối NGSL – từ
 ['empire', '/ˈempaɪə/', 'n', 'đế chế', 'group of countries controlled by one government', 'The Roman Empire lasted for centuries.', '', 'kingdom|realm|dominion', 'B2', '👑', '/ˈempaɪər/'],
 ['subsequently', '/ˈsʌbsɪkwəntli/', 'adv', 'sau đó', 'after something else has happened', 'He moved to Hanoi and subsequently found a job there.', '', 'later|afterward', 'B2', '⏭️', '/ˈsʌbsəkwəntli/'],
 ['gentle', '/ˈdʒentl/', 'adj', 'nhẹ nhàng', 'kind and quiet in nature; not harsh or violent', 'The nurse was very gentle with the children.', '', 'mild|tender|soft', 'B1', '🕊️'],
-['attendance', '/əˈtendəns/', 'n', 'sự có mặt; sự chuyên cần, điểm danh, việc đi học đầy đủ', 'state of being present at a place or event', 'Attendance at the lectures is compulsory.', '', 'presence|turnout', 'C1', '🙋'],
+['attendance', '/əˈtendəns/', 'n', 'sự có mặt, việc điểm danh; số người tham dự', 'state of being present at a place or event', 'Attendance at the lectures is compulsory.', '', 'presence|turnout', 'C1', '🙋'],
 ['ownership', '/ˈəʊnəʃɪp/', 'n', 'quyền sở hữu', 'legal right to have something belong to you', 'Home ownership is rising among young people.', '', 'possession|title', 'B2', '🔑', '/ˈoʊnərʃɪp/'],
 ['qualification', '/ˌkwɒlɪfɪˈkeɪʃən/', 'n', 'bằng cấp', 'official record proving a certain standard or level', 'What qualifications do you need for this job?', '', 'certificate|credential|diploma', 'B1', '🎓', '/ˌkwɑːləfəˈkeɪʃn/'],
 ['suspend', '/səˈspend/', 'v', 'đình chỉ; treo; tạm ngừng', 'to stop something for a period of time; to interrupt', 'The match was suspended because of the rain.', '', 'halt|pause', 'B2', '⏸️'],
