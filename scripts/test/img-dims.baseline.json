@@ -52,12 +52,20 @@
   "dims": 1
  },
  "web/js/st/v2/me.js": {
-  "dec": 0,
+  "dec": 1,
   "dims": 1
  },
  "web/js/st/v2/runtime.js": {
-  "dec": 0,
+  "dec": 2,
   "dims": 1
+ },
+ "web/js/st/v2/today-new.js": {
+  "dec": 1,
+  "dims": 0
+ },
+ "web/js/st/v2/today.js": {
+  "dec": 1,
+  "dims": 0
  },
  "web/js/sync.js": {
   "dec": 2,
