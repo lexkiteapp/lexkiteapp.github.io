@@ -1,7 +1,7 @@
 /* UI th – skills (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["th"] = Object.assign(D["th"] || {}, {
 "1 phút chuẩn bị, nói 1–2 phút theo thẻ đề":"เตรียมตัว 1 นาที จากนั้นพูดบนคิวการ์ด 1-2 นาที",
-"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"สระ 12 ตัว – เสียงยาวเทียบกับเสียงสั้น (เรือ – แกะ)",
+"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"สระ 12 ตัว – เสียงยาวเทียบกับเสียงสั้น (ship – sheep)",
 "12 thì từ cơ bản đến nâng cao và cách diễn đạt tương lai":"กาลทั้ง 12 กาล ตั้งแต่ขั้นพื้นฐานไปจนถึงขั้นสูง พร้อมวิธีพูดคุยเกี่ยวกับอนาคต",
 "24 phụ âm – vô thanh/hữu thanh, vị trí cấu âm":"พยัญชนะ 24 ตัว – เปล่งเสียงกับไม่มีเสียง, จุดประกบ",
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"สระควบกล้ำ 8 ตัว - เลื่อนจากสระหนึ่งไปอีกสระหนึ่ง",
