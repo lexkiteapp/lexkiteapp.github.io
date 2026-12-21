@@ -4,7 +4,7 @@
 
 | Loại | Bài | Đỏ | Trung bình trong cấp |
 |---|---|---|---|
-| read | 146 | 0 | 99.5 % |
+| read | 146 | 5 | 99.5 % |
 | readtest | 90 | 34 | 97.8 % |
 | listen | 80 | 13 | 99.4 % |
 | cam | 72 | 28 | 99.3 % |
@@ -27,6 +27,7 @@
 | readtest:gt6#1 | B1 | 95.5 % | cancellations, noon, rhymes, vending |
 | readtest:rt10#1 | B1 | 95.6 % | bundles, costly, harvests, nest, province, readily, reminder, rental, strips, weaken |
 | readtest:rt7#1 | B1 | 95.8 % | atomic, crystal, leap, marine, merely, noon, rotation |
+| read:home-recycling | A2 | 95.9 % | peel |
 | readtest:gt4#1 | B1 | 96.1 % | claws, fitting, lawn, poles, replacement, seasonal |
 | readtest:rt4#2 | B2 | 96.6 % | hydrologist |
 | readtest:gt5#1 | B1 | 96.9 % | allowance, beneath, closure |
@@ -48,14 +49,17 @@
 | cam:a2-t10#listen | a2 | 97.7 % | delayed, excuse, ruby, spare |
 | readtest:gt2#1 | B1 | 97.7 % | broadband |
 | readtest:rt18#2 | B2 | 98.0 % | smallpox |
+| read:learning-to-swim | A2 | 98.0 % | breathing |
 | readtest:rt11#1 | B2 | 98.1 % | wearers |
 | readtest:gt3#2 | B1 | 98.1 % | courtyard, masks |
 | readtest:gt4#2 | B1 | 98.1 % | alongside, vending |
+| read:street-food | A2 | 98.2 % | enjoyable |
 | cam:b1-t6#rw | b1 | 98.3 % | swap |
 | cam:a2-t3#rw | a2 | 98.3 % | envelopes, stall |
 | cam:a2-t4#rw | a2 | 98.3 % | council, float, helmet, sue |
 | listen:t18p1 | B1 | 98.3 % | confirmation |
 | readtest:gt1#2 | B1 | 98.4 % | alongside |
+| read:at-the-market | A1 | 98.4 % | stalls |
 | readtest:rt15#2 | B2 | 98.4 % | faded |
 | readtest:gt9#1 | B1 | 98.5 % | breed |
 | listen:t19p1 | B1 | 98.5 % | confirmation, reminder |
@@ -73,6 +77,7 @@
 | readtest:gt8#3 | B2 | 98.9 % | glasshouses |
 | cam:b1-t2#listen | b1 | 98.9 % | alongside, barrels |
 | listen:t17p1 | B1 | 98.9 % | celery, reassuring |
+| read:interview-prep | B1 | 99.0 % | interviewers |
 | cam:b1-t6#listen | b1 | 99.0 % | halfway |
 | cam:b1-t2#rw | b1 | 99.0 % | landlord |
 | cam:b1-t1#listen | b1 | 99.1 % | lakeside, reminder |

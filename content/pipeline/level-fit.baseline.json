@@ -1,4 +1,34 @@
 {
+ "read:street-food": {
+  "pct": 0.9821,
+  "over": [
+   "enjoyable"
+  ]
+ },
+ "read:home-recycling": {
+  "pct": 0.9594,
+  "over": [
+   "peel"
+  ]
+ },
+ "read:learning-to-swim": {
+  "pct": 0.9803,
+  "over": [
+   "breathing"
+  ]
+ },
+ "read:interview-prep": {
+  "pct": 0.9895,
+  "over": [
+   "interviewers"
+  ]
+ },
+ "read:at-the-market": {
+  "pct": 0.9839,
+  "over": [
+   "stalls"
+  ]
+ },
  "readtest:gt1#2": {
   "pct": 0.9838,
   "over": [
