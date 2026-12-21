@@ -168,7 +168,7 @@ export async function onRequestPost({ request, env }) {
   try { b = await readJSON(request, 1024); } catch (e) { const f = bodyFail(e); return json(request, f.status, { error: f.error }); }
   if (!b || typeof b !== 'object') return json(request, 400, { error: 'json' });
 
-  const id = String(b.id || '').trim();
+  const id = typeof b.id === 'string' ? b.id.trim() : '';
   if (!/^n_[a-z0-9_]{4,40}$/.test(id)) return json(request, 400, { error: 'id-invalid' });
   const act = b.act === 'click' ? 'click' : 'read';
 

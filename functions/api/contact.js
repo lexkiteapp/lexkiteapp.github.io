@@ -19,7 +19,8 @@ export async function onRequestPost({ request, env }) {
   if (!env.DB) return json(request, 500, { error: 'no-db' });
   let b; try { b = await readJSON(request, 32768); } catch (e) { const f = bodyFail(e); return json(request, f.status, { error: f.error }); }
   if (!b || typeof b !== 'object') return json(request, 400, { error: 'json' });
-  const name = String(b.name || '').trim().slice(0, 100), email = String(b.email || '').trim().slice(0, 200), msg = String(b.msg || '').trim().slice(0, 5000), lang = String(b.lang || '').slice(0, 8);
+  const str = v => (typeof v === 'string' ? v : ''); // trường không phải chuỗi coi như trống (String({toString:1}) ném TypeError → 500)
+  const name = str(b.name).trim().slice(0, 100), email = str(b.email).trim().slice(0, 200), msg = str(b.msg).trim().slice(0, 5000), lang = str(b.lang).slice(0, 8);
   if (b.hp || Number(b.ms) < 3000) return json(request, 200, { ok: true }); // máy spam: giả vờ thành công
   if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email) || msg.length < 10) return json(request, 400, { error: 'invalid' });
   // Người thật (02/11, fail closed): có TURNSTILE_SECRET_KEY → BẮT BUỘC token Turnstile (form web) hoặc vé X-Lexkite-Human (app gốc: web/js/human.js); siteverify lỗi → 503, máy khách thử lại

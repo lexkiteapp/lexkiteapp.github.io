@@ -24,6 +24,7 @@ export async function onRequestPost({ request, env }) {
   if (!ORIGINS.test(request.headers.get('Origin') || '')) return json(request, 403, { error: 'origin' });
   const ip = request.headers.get('CF-Connecting-IP') || 'x';
   let req; try { req = await readJSON(request, MAX + 1000); } catch (e) { const f = bodyFail(e); return json(request, f.status, { error: f.error }); }
+  if (!req || typeof req !== 'object') return json(request, 400, { error: 'json' }); // thân `null`/số/chuỗi: lỗi của máy khách, không phải 500
   const db = env.DB, now = Date.now();
   try {
     await setup(db);
@@ -31,7 +32,7 @@ export async function onRequestPost({ request, env }) {
       { const w = await limit(`handoff-put:${ip}`, 6, 600); if (w) return json(request, 429, { error: 'too-fast', wait: w }); }
       const q = await gate(request, env, 'handoff', { who: null, json }); if (q.res) return q.res;
       if ((await q.take()).res) return q.res;
-      const blob = String(req.blob || '');
+      const blob = typeof req.blob === 'string' ? req.blob : '';
       if (!blob || blob.length > MAX || !/^[A-Za-z0-9+/=]+$/.test(blob)) return json(request, 400, { error: 'blob' });
       await db.prepare('DELETE FROM handoff WHERE exp < ?').bind(now).run(); // dọn bản hết hạn (lười, không cần cron)
       const code = newCode();
@@ -40,7 +41,7 @@ export async function onRequestPost({ request, env }) {
     }
     if (req.op === 'get') {
       { const w = await limit(`handoff-get:${ip}`, 20, 600); if (w) return json(request, 429, { error: 'too-fast', wait: w }); }
-      const code = String(req.code || '').toUpperCase();
+      const code = typeof req.code === 'string' ? req.code.toUpperCase() : '';
       if (!/^[A-Z2-9]{10}$/.test(code)) return json(request, 400, { error: 'code' });
       const row = await db.prepare('SELECT blob, exp FROM handoff WHERE code = ?').bind(code).first();
       if (row) await db.prepare('DELETE FROM handoff WHERE code = ?').bind(code).run(); // dùng 1 lần

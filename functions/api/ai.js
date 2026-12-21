@@ -53,7 +53,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (!env.DB) return json(request, 500, { error: 'no-db' });
   let body; try { body = await readJSON(request, 65536); } catch (e) { const f = bodyFail(e, 'size'); return json(request, f.status, { error: f.error }); } // đề ≤ 14 000 ký tự + tham số roleplay; đếm byte thật, không tin Content-Length
   if (!body || typeof body !== 'object' || Array.isArray(body)) return json(request, 400, { error: 'json' });
-  const prompt = String(body.prompt || '');
+  const prompt = typeof body.prompt === 'string' ? body.prompt : ''; // chỉ nhận chuỗi: String({toString:1}) ném TypeError → 500
   if (prompt.length < 40 || prompt.length > MAX_PROMPT) return json(request, 400, { error: 'size' });
   const pick = pickSys(body); if (pick.error) return json(request, 400, { error: pick.error });
   const sys = pick.sys + schemaNote(pick.task), { rp, imp } = pick; // schemaNote: CU4 – mô tả lược đồ JSON (máy chủ ghép, không đổi chữ máy khách) // 'import' = AI điền nghĩa cho Nhập tài liệu (tính năng `import`, đếm theo từ)

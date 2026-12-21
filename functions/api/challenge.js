@@ -23,7 +23,7 @@ export const newId = () => [...crypto.getRandomValues(new Uint8Array(10))].map(x
 export const overall = (fl, pr) => Math.round(0.45 * fl + 0.55 * pr);
 /** Ước lượng CEFR từ điểm tổng (ước lượng vui, không phải kết quả thi). */
 export const cefrOf = s => (s < 30 ? 'A1' : s < 45 ? 'A2' : s < 60 ? 'B1' : s < 75 ? 'B2' : s < 88 ? 'C1' : 'C2');
-const int = (v, lo, hi) => { const n = Number(v); return Number.isInteger(n) && n >= lo && n <= hi ? n : null; };
+const int = (v, lo, hi) => { const n = v !== null && typeof v === 'object' ? NaN : Number(v); return Number.isInteger(n) && n >= lo && n <= hi ? n : null; };
 /** Thẻ hợp lệ → { fl, pr, score, cefr, pid, lang } hoặc null. Điểm tổng & CEFR luôn tính lại ở đây. */
 export function cardOf(o) {
   if (!o || typeof o !== 'object') return null;
@@ -68,6 +68,7 @@ export async function onRequestPost({ request, env }) {
   if (!env.DB) return json(request, 500, { error: 'no-db' });
   if (!ORIGINS.test(request.headers.get('Origin') || '')) return json(request, 403, { error: 'origin' });
   let req; try { req = await readJSON(request, 2048); } catch (e) { const f = bodyFail(e); return json(request, f.status, { error: f.error }); }
+  if (!req || typeof req !== 'object') return json(request, 400, { error: 'json' }); // thân `null`/số/chuỗi: lỗi của máy khách, không phải 500
   const db = env.DB, now = Date.now(), ip = ipOf(request);
   try {
     await setup(db);
@@ -81,7 +82,7 @@ export async function onRequestPost({ request, env }) {
       return json(request, 200, { id });
     }
     if (req.op === 'reply') {
-      if (!ID_RE.test(req.id || '')) return json(request, 400, { error: 'id' });
+      if (typeof req.id !== 'string' || !ID_RE.test(req.id)) return json(request, 400, { error: 'id' });
       if (await limit(`sc-rep:${ip}:${req.id}`, 1, 3600)) return json(request, 200, { dup: true }); // 1 lượt/IP/giờ/thẻ: chống bơm số lượt
       const r = await db.prepare('UPDATE sc_card SET plays = plays + 1 WHERE id = ?1 RETURNING plays').bind(req.id).first();
       return r ? json(request, 200, { plays: r.plays | 0 }) : json(request, 404, { error: 'not-found' });
