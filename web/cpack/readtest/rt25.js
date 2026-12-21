@@ -5,7 +5,7 @@ R.push({
 id: 'rt25', test: 25,
 passages: [
 /* ───────────── PASSAGE 1 ───────────── */
-{ n: 1, title: 'Stripping the Cork Oak', titleVi: 'Thu hoạch vỏ sồi bần', topic: 'Environment', level: 'B2',
+{ n: 1, title: 'Stripping the Cork Oak', titleVi: 'Thu họach vỏ sồi bần', topic: 'Environment', level: 'B2',
 paras: [
 { k: 'A', t: "In the oak woodlands of southern Portugal, a strange sight greets summer visitors: trees whose lower trunks are a deep reddish brown, as if someone had peeled them, each with a single white numeral painted on it. That is, in fact, what has happened. The cork oak is one of very few trees that can lose its outer bark without dying, and people around the western Mediterranean have taken advantage of this for well over two thousand years. Ancient fishermen used the light, waterproof material to float their nets, and it was later cut into soles for sandals and stoppers for jars. Today Portugal alone supplies about half of the world's cork, and the harvest is still carried out entirely by hand." },
 { k: 'B', t: "What makes the material so useful is its structure. Cork consists of tiny dead cells filled with air, packed together like a honeycomb, and their walls contain a waxy substance that keeps out water. When the English scientist Robert Hooke examined a thin slice under his microscope in 1665, the little boxes he saw reminded him of the rooms in which monks lived, and he gave them the name that biologists have used ever since: cells. Because so much of its volume is air, cork is light and can be squeezed to about half its width, yet it springs back when released. It also burns slowly and conducts heat poorly, which is why the tree developed it in the first place: as a shield against the fires that regularly sweep through dry Mediterranean forests." },
@@ -116,7 +116,7 @@ items: [
 ],
 vocab: [
 { w: 'queue', vi: 'hàng người chờ' },
-{ w: 'exchange', vi: 'tổng đài điện thoại' },
+{ w: 'exchange', vi: 'tổng đài điện thọai' },
 { w: 'checkout', vi: 'quầy tính tiền' },
 { w: 'occupied', vi: 'có việc để làm, bận' },
 { w: 'uncertainty', vi: 'sự không chắc chắn' },
@@ -219,7 +219,7 @@ E.rt25 = {
 17: { why: "Đoạn D: chờ không biết bao lâu khó chịu hơn chờ lâu mà được báo trước; bảng điện tử ở trạm xe buýt, công viên báo dư giờ – biết thời gian thì dễ chịu → i.", para: "D", keys: [["knowing how long", "has been announced"]] },
 18: { why: "Đoạn E bàn về công bằng và giải pháp “A single winding line that feeds all the tills” – một hàng chung cho mọi quầy → vi.", para: "E", keys: [["One line", "A single winding line"]] },
 19: { why: "Đoạn F là thí nghiệm chen hàng: người đứng “immediately behind the intruder” phản ứng nhiều nhất, người phía sau im lặng – ai lên tiếng khi luật bị phá → iii.", para: "F", keys: [["speaks up", "protested"], ["rules are broken", "the order is broken"]] },
-20: { why: "Đoạn G nói về lấy số, xếp hàng qua điện thoại (cách chờ mới) và việc trả tiền “to move ahead” (cách tránh phải chờ) → x.", para: "G", keys: [["avoid waiting", "pay to move ahead"]] },
+20: { why: "Đoạn G nói về lấy số, xếp hàng qua điện thọai (cách chờ mới) và việc trả tiền “to move ahead” (cách tránh phải chờ) → x.", para: "G", keys: [["avoid waiting", "pay to move ahead"]] },
 21: { why: "Đoạn A: Erlang muốn biết “how many lines an exchange needed” để người gọi hiếm khi gặp máy bận – tức tổng đài cần bao nhiêu thiết bị → B. Siêu thị, bệnh viện, dữ liệu là ứng dụng về sau.", para: "A", keys: [["equipment a telephone exchange required", "lines an exchange needed"]] },
 22: { why: "Đoạn D: khách được báo 40 phút mà chỉ chờ 30 thì “feels fortunate”; báo dư là để thời gian chờ thật thành bất ngờ dễ chịu → D. Bài không nói tới việc xua khách hay bán vé nhanh ở đoạn này.", para: "D", keys: [["pleasant surprise", "feels fortunate"]] },
 23: { why: "Đoạn F: người đứng xa hơn “who lost just as much time, usually stayed silent” – mất thời gian như nhau nhưng hiếm khi phản đối → A.", para: "F", keys: [["rarely objected", "usually stayed silent"], ["delayed equally", "lost just as much time"]] },
@@ -237,7 +237,7 @@ E.rt25 = {
 35: { why: "Đoạn F: người học theo cách mình thích “feel more confident … without actually remembering more” – tự tin hơn mà không nhớ hơn → D.", para: "F", keys: [["more sure of themselves", "more confident"], ["recalling", "remembering"]] },
 36: { why: "Đoạn G: “a method that suits a beginner can actually hold back an expert” – cách hợp người mới có thể kìm người đã giỏi → A.", para: "G", keys: [["slow the progress", "hold back"], ["somebody more advanced", "an expert"]] },
 37: { why: "Đoạn B mở bằng “It is worth being precise about what is in dispute” rồi tách sở thích (không ai phủ nhận) khỏi “The claim under examination” – tác giả khoanh đúng nhận định bị phản bác → B.", para: "B", keys: [["exactly which claim", "being precise about what is in dispute"]] },
-38: { why: "Đoạn D: không ai học hình bờ biển qua lời tả hay nguyên âm tiếng Pháp qua sơ đồ; hai ví dụ minh hoạ cho “matching the method to the material” – nội dung quyết định cách dạy → C.", para: "D", keys: [["subject matter", "the material"]] },
+38: { why: "Đoạn D: không ai học hình bờ biển qua lời tả hay nguyên âm tiếng Pháp qua sơ đồ; hai ví dụ minh họa cho “matching the method to the material” – nội dung quyết định cách dạy → C.", para: "D", keys: [["subject matter", "the material"]] },
 39: { why: "Đoạn F: tác giả “not persuaded” vì thời gian và tiền phân loại học sinh “are not spent on methods that do have support” – nguồn lực bị lấy khỏi phương pháp có căn cứ → D.", para: "F", keys: [["resources", "Time and money"], ["better-supported methods", "methods that do have support"]] },
 40: { why: "Đoạn G: y học đã học cách “ask for trials before adopting a treatment”, giáo dục chậm hơn – nghề giáo cần đòi bằng chứng trước khi theo ý tưởng mới → A. Câu đầu đoạn bác việc dạy mọi trò như nhau.", para: "G", keys: [["require evidence", "ask for trials"]] },
 };

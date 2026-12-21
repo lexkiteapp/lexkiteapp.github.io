@@ -5,7 +5,7 @@ R.push({
 id: 'rt26', test: 26,
 passages: [
 /* ───────────── PASSAGE 1 ───────────── */
-{ n: 1, title: 'The Slow Triumph of the Zip', titleVi: 'Chiếc khoá kéo: thành công đến chậm', topic: 'History', level: 'B2',
+{ n: 1, title: 'The Slow Triumph of the Zip', titleVi: 'Chiếc khóa kéo: thành công đến chậm', topic: 'History', level: 'B2',
 paras: [
 { k: 'A', t: "Few inventions are used as often, or thought about as little, as the zip fastener. A person getting dressed, packing a bag and closing a tent may operate a dozen of them in a day without a moment's reflection. Yet the device took more than twenty years to become reliable and another twenty to find its way into ordinary clothing. Its history is a reminder that a clever idea is rarely enough. A product must also be manufactured cheaply, must work every time, and must overcome the suspicion of customers who are satisfied with what they already have, which in this case meant buttons, hooks and laces." },
 { k: 'B', t: "The story begins in Chicago with Whitcomb Judson, an inventor who already held a number of patents for a railway system driven by compressed air. In 1893 he patented what he called a clasp locker, a row of hooks and eyes that could be drawn together by a sliding guide. It was intended for the high boots of the period, which took a long time to fasten by hand. Judson displayed the device at the great exhibition held in Chicago that year, but visitors showed little interest, and it is said that only a handful were sold. The trouble was simple: the fastener had a habit of springing open without warning." },
@@ -45,10 +45,10 @@ items: [
 ] },
 ],
 vocab: [
-{ w: 'fastener', vi: 'khoá cài, đồ cài' },
+{ w: 'fastener', vi: 'khóa cài, đồ cài' },
 { w: 'patent', vi: 'bằng sáng chế' },
 { w: 'clasp', vi: 'móc cài' },
-{ w: 'slider', vi: 'con trượt (đầu khoá)' },
+{ w: 'slider', vi: 'con trượt (đầu khóa)' },
 { w: 'strain', vi: 'sức căng' },
 { w: 'tailor', vi: 'thợ may' },
 { w: 'rust', vi: 'gỉ sét' },
@@ -198,13 +198,13 @@ vocab: [
 
 const E = g.READ_EXPLAIN = g.READ_EXPLAIN || {};
 E.rt26 = {
-1: { why: "Đoạn B: Judson “already held a number of patents for a railway system driven by compressed air” – ông đã có bằng sáng chế ở lĩnh vực đường sắt trước khi làm khoá cài → TRUE.", para: "B", keys: [["protected inventions", "held a number of patents"], ["a different field", "a railway system"]] },
+1: { why: "Đoạn B: Judson “already held a number of patents for a railway system driven by compressed air” – ông đã có bằng sáng chế ở lĩnh vực đường sắt trước khi làm khóa cài → TRUE.", para: "B", keys: [["protected inventions", "held a number of patents"], ["a different field", "a railway system"]] },
 2: { why: "Đoạn B: clasp locker “was intended for the high boots of the period” – ban đầu dành cho giày ống cao → TRUE.", para: "B", keys: [["footwear", "high boots"]] },
 3: { why: "Đoạn B: ở triển lãm Chicago “visitors showed little interest” và nghe nói chỉ bán được một ít → trái với “sold in large numbers” → FALSE.", para: "B", keys: [["sold in large numbers", "only a handful were sold"]] },
-4: { why: "Đoạn C chỉ nói Sundback là kỹ sư điện di cư từ Thuỵ Điển và vào công ty năm 1906; bài không cho biết ông học nghề ở đâu → NOT GIVEN.", para: "C", keys: [["training as an engineer", "an electrical engineer"]] },
+4: { why: "Đoạn C chỉ nói Sundback là kỹ sư điện di cư từ Thụy Điển và vào công ty năm 1906; bài không cho biết ông học nghề ở đâu → NOT GIVEN.", para: "C", keys: [["training as an engineer", "an electrical engineer"]] },
 5: { why: "Đoạn E: thợ may “distrusted” món đồ kim loại vì nó “could not be repaired with a needle and thread” – họ ngờ vực, và nó khó sửa → FALSE.", para: "E", keys: [["welcomed", "distrusted"], ["simple to mend", "could not be repaired"]] },
 6: { why: "Đoạn G: hãng của Yoshida kiểm soát mọi khâu, “from making its own metal and thread to building its own machines” – tự làm vật liệu → D.", para: "G", keys: [["produced the materials", "making its own metal and thread"]] },
-7: { why: "Đoạn E: B. F. Goodrich “called the boots Zippers” và công chúng sớm dùng từ ấy cho chính chiếc khoá → C.", para: "E", keys: [["people later gave to the fastener", "the public soon applied the word to the fastener itself"]] },
+7: { why: "Đoạn E: B. F. Goodrich “called the boots Zippers” và công chúng sớm dùng từ ấy cho chính chiếc khóa → C.", para: "E", keys: [["people later gave to the fastener", "the public soon applied the word to the fastener itself"]] },
 8: { why: "Đoạn C: Sundback “abandoned hooks and eyes altogether” và dùng hai hàng răng kim loại nhỏ → B.", para: "C", keys: [["gave up", "abandoned"], ["rows of teeth", "two rows of small metal teeth"]] },
 9: { why: "Đoạn B: Judson trưng bày thiết bị ở triển lãm lớn, mà nó có tật “springing open without warning” – hay tự bung → A.", para: "B", keys: [["showed the public", "displayed the device"], ["failed to stay closed", "springing open"]] },
 10: { why: "Đoạn D: máy của Sundback “cut the teeth from a length of wire” rồi gắn lên băng vải → “wire”.", para: "D", keys: [["attached them to tape", "fixed them onto a cloth tape"]] },
@@ -223,14 +223,14 @@ E.rt26 = {
 23: { why: "Phương án A đúng: đoạn F nói liễu trong rào “grew tall only where a dam had raised the level of water in the soil” – chỉ cao cạnh đập nhân tạo. B và D không có trong bài; E trái với thiết kế thí nghiệm (không đo mật độ sói).", para: "F", keys: [["next to an artificial dam", "where a dam had raised the level of water"]] },
 24: { why: "Phương án C đúng: đoạn F kết luận “removing the elk could not by itself restore the wet conditions” – ngăn nai thôi không làm đất ẩm trở lại vì suối đã xói sâu, đất đã khô.", para: "F", keys: [["Keeping elk away", "removing the elk"], ["wet ground", "the wet conditions"]] },
 25: { why: "Đoạn D: câu chuyện “had everything” – kẻ ác thành anh hùng, chuỗi hệ quả gọn gàng và “a hopeful moral about nature's capacity to heal” → C. Phim không do nhà khoa học làm, và thông điệp là hy vọng chứ không cảnh báo.", para: "D", keys: [["neat sequence of events", "a chain of consequences"], ["hopeful message", "a hopeful moral"]] },
-26: { why: "Đoạn G: bài học không phải sói vô tác dụng (loại A) mà là hệ sinh thái “is not a machine that returns to its previous state when a missing part is replaced” – thả lại loài chưa chắc xoá được hậu quả của việc mất nó → D.", para: "G", keys: [["Putting a species back", "a missing part is replaced"], ["may not undo", "not a machine that returns to its previous state"]] },
+26: { why: "Đoạn G: bài học không phải sói vô tác dụng (loại A) mà là hệ sinh thái “is not a machine that returns to its previous state when a missing part is replaced” – thả lại loài chưa chắc xóa được hậu quả của việc mất nó → D.", para: "G", keys: [["Putting a species back", "a missing part is replaced"], ["may not undo", "not a machine that returns to its previous state"]] },
 27: { why: "Đoạn A: nhiều người tưởng tiếng Anh có “special fitness for precise thought”; tác giả đáp gọn “It has none” → trái với nhận định → NO.", para: "A", keys: [["better suited to exact reasoning", "special fitness for precise thought"]] },
 28: { why: "Đoạn B: “What ended this balance was politics, not merit” – tiếng Đức mất vị thế vì chính trị chứ không vì chất lượng nghiên cứu → NO.", para: "B", keys: [["declined in quality", "not merit"]] },
 29: { why: "Đoạn C: hình ảnh giới học thuật trò chuyện bằng nửa tá thứ tiếng “forgets how few people were ever admitted to it” – tác giả cho rằng rất ít người được tham gia → YES.", para: "C", keys: [["open to only a small number", "how few people were ever admitted"]] },
 30: { why: "Đoạn D: sau khi kể các bất lợi, tác giả viết “None of this has anything to do with scientific ability” – khó khăn không liên quan năng lực khoa học → YES.", para: "D", keys: [["unconnected with their skill", "has anything to do with scientific ability"]] },
 31: { why: "Đoạn D chỉ nói bản thảo của người không bản ngữ hay bị trả lại vì ngôn ngữ; tác giả không so tỉ lệ từ chối giữa tạp chí khoa học tự nhiên và ngành khác → NOT GIVEN.", para: "D", keys: [["turn down more papers", "more often returned"]] },
 32: { why: "Đoạn B đi từ lệnh tẩy chay sau Thế chiến I, biến động thập niên 1930 đến tiền của Mỹ sau 1945 và chốt “English rose with the power of those who spoke it” – ưu thế đến từ chính trị, kinh tế → A.", para: "B", keys: [["political and economic events", "politics, not merit"]] },
-33: { why: "Đoạn E: ví dụ cúm theo ngay sau ý nghiên cứu ngoài tiếng Anh “is never noticed”; các báo cáo ấy “attracted little attention abroad” – minh hoạ việc bị bỏ sót → B. Bài không chê độ tin cậy của tạp chí tiếng Trung.", para: "E", keys: [["go unnoticed", "attracted little attention abroad"]] },
+33: { why: "Đoạn E: ví dụ cúm theo ngay sau ý nghiên cứu ngoài tiếng Anh “is never noticed”; các báo cáo ấy “attracted little attention abroad” – minh họa việc bị bỏ sót → B. Bài không chê độ tin cậy của tạp chí tiếng Trung.", para: "E", keys: [["go unnoticed", "attracted little attention abroad"]] },
 34: { why: "Đoạn F: dạy tiếng Anh tốt hơn giúp cá nhân nhưng “leaves the burden exactly where it was”; tác giả muốn “ask something of the other side” – cách đó không đòi hỏi gì ở người bản ngữ → A.", para: "F", keys: [["asks nothing of those who already speak English", "ask something of the other side"]] },
 35: { why: "Đoạn F: dịch máy chưa hoàn hảo nhưng “its faults are of a kind that a specialist can usually detect” – lỗi thường bị chuyên gia nhận ra → B.", para: "F", keys: [["mistakes", "faults"], ["spotted by an expert", "a specialist can usually detect"]] },
 36: { why: "Đoạn C: sinh viên học một ngoại ngữ “gains access to nearly the whole of current research” – đọc được gần hết nghiên cứu hiện nay → C.", para: "C", keys: [["almost everything that is currently published", "nearly the whole of current research"]] },
