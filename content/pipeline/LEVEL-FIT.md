@@ -5,7 +5,7 @@
 | Loại | Bài | Đỏ | Trung bình trong cấp |
 |---|---|---|---|
 | read | 146 | 19 | 99.3 % |
-| readtest | 99 | 36 | 97.7 % |
+| readtest | 102 | 36 | 97.8 % |
 | listen | 80 | 15 | 99.2 % |
 
 ## Bài đỏ (xếp theo % trong cấp tăng dần)
