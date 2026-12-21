@@ -4,7 +4,8 @@
     "levelTest": "İngilizce seviye testi",
     "toeic": "TOEIC Part 5 pratiği",
     "band": "IELTS puan hesaplama",
-    "toefl": "TOEFL Reading alıştırması"
+    "toefl": "TOEFL Reading alıştırması",
+    "cam": "Cambridge Use of English alıştırması"
   },
   "test": {
     "title": "Ücretsiz İngilizce seviye testi (CEFR A1–C2) – 15 dk, anında sonuç",
@@ -172,5 +173,20 @@
     "fullH": "Tam TOEFL alıştırmasını ister misiniz?",
     "full": "Lexkite uygulamasında ayrıca Listening, Writing ve Speaking görevleri ile Complete the Words alıştırması da var; hepsi yeni TOEFL formatında.",
     "openApp": "TOEFL’ı uygulamada çalışın"
+  },
+  "cam": {
+    "title": "Cambridge B2 First ve C1 Advanced Use of English alıştırması – ücretsiz, açıklamalı",
+    "desc": "B2 First ve C1 Advanced için ücretsiz Cambridge English Reading and Use of English Part 1 (çoktan seçmeli boşluk doldurma) alıştırması: {u} metinde {n} özgün soru, anında puanlama ve her cevap için açıklama. Kayıt gerekmez.",
+    "h1": "Cambridge Use of English alıştırması: çoktan seçmeli boşluk doldurma",
+    "lead": "Her set, Cambridge B2 First ve C1 Advanced Reading and Use of English sınavının Part 1 bölümü tarzında, sekiz boşluklu kısa bir metindir. Her boşluk için en uygun sözcüğü seçin, sonra açıklamayı okuyun.",
+    "facts": ["Her sette bir metin", "{u} metinde {n} boşluk", "Her cevap için açıklama", "Ücretsiz · kayıt yok"],
+    "passage": "Metin",
+    "tipsH": "Çoktan seçmeli boşluk doldurmayı hızlı çözme",
+    "tips": ["Önce genel fikri anlamak için metnin tamamını okuyun, sonra her boşluğa dönün.", "Boşlukların çoğu eş dizimlilik, kalıp ifade veya phrasal verb ölçer. Her seçeneği boşluğa koyup doğal duyulanı seçin, örneğin <i>gain popularity</i>, “win popularity” değil.", "Boşluğun öncesindeki ve sonrasındaki sözcüklere bakıp edat ya da dil bilgisi kalıbı arayın; iki seçenek çoğu zaman neredeyse aynı anlama gelir ama yalnızca biri yapıya uyar."],
+    "aboutH": "Bu sorular hakkında",
+    "about": "Tüm metinler ve sorular özgündür; Lexkite ekibi tarafından Cambridge English sınavları tarzında yazılmıştır. Cambridge English, B2 First ve C1 Advanced, Cambridge University Press & Assessment’ın ticari markalarıdır; bu alıştırma onlar tarafından onaylanmamıştır.",
+    "fullH": "Tam Cambridge alıştırmasını ister misiniz?",
+    "full": "Lexkite uygulamasında A2 Key, B2 First ve C1 Advanced için sınavın her bölümünü kapsayan tam deneme sınavları ve yazma ile konuşma için değerlendirme rehberi var.",
+    "openApp": "Cambridge’i uygulamada çalışın"
   }
 }

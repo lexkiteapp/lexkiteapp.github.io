@@ -4,7 +4,8 @@
     "levelTest": "แบบทดสอบระดับภาษาอังกฤษ",
     "toeic": "ฝึกทำข้อสอบ TOEIC Part 5",
     "band": "คำนวณคะแนน IELTS Band",
-    "toefl": "ฝึก TOEFL Reading"
+    "toefl": "ฝึก TOEFL Reading",
+    "cam": "ฝึก Cambridge Use of English"
   },
   "test": {
     "title": "แบบทดสอบระดับภาษาอังกฤษฟรี (CEFR A1–C2) 15 นาที รู้ผลทันที",
@@ -172,5 +173,20 @@
     "fullH": "อยากฝึก TOEFL แบบเต็มรูปแบบ?",
     "full": "แอป Lexkite ยังมีงาน Listening, Writing, Speaking และแบบฝึก Complete the Words ทั้งหมดในรูปแบบ TOEFL ใหม่",
     "openApp": "ฝึก TOEFL ในแอป"
+  },
+  "cam": {
+    "title": "ฝึก Cambridge B2 First และ C1 Advanced Use of English ฟรี พร้อมคำอธิบาย",
+    "desc": "ฝึก Cambridge English Reading and Use of English Part 1 (เติมคำแบบเลือกตอบ) สำหรับ B2 First และ C1 Advanced ฟรี: โจทย์ต้นฉบับ {n} ข้อจากบทอ่าน {u} บท ตรวจคะแนนทันที พร้อมคำอธิบายทุกข้อ ไม่ต้องสมัคร",
+    "h1": "ฝึก Cambridge Use of English: เติมคำแบบเลือกตอบ",
+    "lead": "แต่ละชุดคือบทอ่านสั้น 1 บทที่มีช่องว่างแปดช่อง ในสไตล์ Part 1 ของข้อสอบ Reading and Use of English ระดับ Cambridge B2 First และ C1 Advanced เลือกคำที่เหมาะที่สุดในแต่ละช่อง แล้วอ่านคำอธิบาย",
+    "facts": ["ชุดละ 1 บทอ่าน", "ช่องว่าง {n} ช่องจาก {u} บทอ่าน", "มีคำอธิบายทุกข้อ", "ฟรี · ไม่ต้องสมัคร"],
+    "passage": "บทอ่าน",
+    "tipsH": "วิธีทำข้อเติมคำแบบเลือกตอบให้เร็ว",
+    "tips": ["อ่านทั้งบทก่อนเพื่อจับใจความรวม แล้วค่อยกลับไปที่แต่ละช่อง", "ช่องว่างส่วนใหญ่ทดสอบคำที่มักใช้คู่กัน วลีตายตัว หรือ phrasal verb ลองแทนแต่ละตัวเลือกแล้วเลือกที่ฟังเป็นธรรมชาติ เช่น <i>gain popularity</i> ไม่ใช่ “win popularity”", "ดูคำก่อนและหลังช่องว่างเพื่อหาคำบุพบทหรือรูปแบบไวยากรณ์ สองตัวเลือกมักความหมายใกล้กัน แต่มีเพียงตัวเดียวที่เข้ากับโครงสร้าง"],
+    "aboutH": "เกี่ยวกับข้อสอบชุดนี้",
+    "about": "บทอ่านและโจทย์ทั้งหมดเป็นงานต้นฉบับของทีม Lexkite เขียนตามสไตล์ข้อสอบ Cambridge English Cambridge English, B2 First และ C1 Advanced เป็นเครื่องหมายการค้าของ Cambridge University Press & Assessment การฝึกนี้ไม่ได้รับการรับรองจากเจ้าของ",
+    "fullH": "อยากฝึก Cambridge แบบเต็มรูปแบบ?",
+    "full": "แอป Lexkite มีข้อสอบจำลองครบทุกส่วนสำหรับ A2 Key, B2 First และ C1 Advanced พร้อมแนวทางการให้คะแนนการเขียนและการพูด",
+    "openApp": "ฝึก Cambridge ในแอป"
   }
 }

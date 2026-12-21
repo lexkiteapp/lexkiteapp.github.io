@@ -4,7 +4,8 @@
     "levelTest": "영어 레벨 테스트",
     "toeic": "TOEIC Part 5 연습",
     "band": "IELTS 밴드 점수 계산기",
-    "toefl": "TOEFL 리딩 연습"
+    "toefl": "TOEFL 리딩 연습",
+    "cam": "케임브리지 Use of English 연습"
   },
   "test": {
     "title": "무료 영어 레벨 테스트 (CEFR A1–C2) 15분, 바로 결과 확인",
@@ -163,5 +164,20 @@
     "fullH": "TOEFL 전체 연습을 원하시나요?",
     "full": "Lexkite 앱에는 리스닝, 라이팅, 스피킹 과제와 Complete the Words 연습도 있으며, 모두 새 TOEFL 형식입니다.",
     "openApp": "앱에서 TOEFL 연습하기"
+  },
+  "cam": {
+    "title": "케임브리지 B2 First·C1 Advanced Use of English 연습 – 무료, 해설 포함",
+    "desc": "무료 케임브리지 영어 Reading and Use of English Part 1(객관식 빈칸 채우기) 연습, B2 First·C1 Advanced 대응: 지문 {u}개에 직접 만든 문제 {n}개, 즉시 채점, 모든 답에 해설. 가입 필요 없음.",
+    "h1": "케임브리지 Use of English 연습: 객관식 빈칸 채우기",
+    "lead": "각 세트는 케임브리지 B2 First·C1 Advanced Reading and Use of English Part 1 스타일로, 빈칸 여덟 개가 있는 짧은 지문 한 편입니다. 빈칸마다 가장 알맞은 단어를 고른 뒤 해설을 확인하세요.",
+    "facts": ["세트마다 지문 한 편", "지문 {u}개에 빈칸 {n}개", "모든 답에 해설", "무료 · 가입 불필요"],
+    "passage": "지문",
+    "tipsH": "객관식 빈칸 채우기를 빨리 푸는 법",
+    "tips": ["먼저 지문 전체를 읽어 대강의 내용을 파악한 뒤 각 빈칸으로 돌아가세요.", "빈칸 대부분은 연어, 고정 표현, 구동사를 묻습니다. 각 선택지를 넣어 보고 자연스럽게 들리는 것을 고르세요. 예: <i>gain popularity</i>(“win popularity”가 아님).", "빈칸 앞뒤 단어에서 전치사나 문법 패턴을 찾으세요. 두 선택지의 뜻이 비슷해도 구조에 맞는 것은 하나뿐인 경우가 많습니다."],
+    "aboutH": "이 문제들에 대하여",
+    "about": "모든 지문과 문제는 Lexkite 팀이 케임브리지 영어 시험 형식에 맞춰 직접 만든 것입니다. Cambridge English, B2 First, C1 Advanced는 Cambridge University Press & Assessment의 상표이며, 이 연습은 해당 기관의 승인을 받지 않았습니다.",
+    "fullH": "케임브리지 전체 연습을 원하시나요?",
+    "full": "Lexkite 앱에는 A2 Key, B2 First, C1 Advanced의 시험 전 파트를 담은 모의고사와 쓰기·말하기 채점 가이드가 있습니다.",
+    "openApp": "앱에서 케임브리지 영어 연습하기"
   }
 }

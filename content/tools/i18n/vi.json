@@ -4,7 +4,8 @@
     "levelTest": "Kiểm tra trình độ tiếng Anh",
     "toeic": "Luyện TOEIC Part 5",
     "band": "Tính điểm IELTS",
-    "toefl": "Luyện TOEFL Reading"
+    "toefl": "Luyện TOEFL Reading",
+    "cam": "Luyện Use of English Cambridge"
   },
   "test": {
     "title": "Kiểm tra trình độ tiếng Anh miễn phí (CEFR A1–C2) – 15 phút, có kết quả ngay",
@@ -172,5 +173,20 @@
     "fullH": "Muốn luyện TOEFL đầy đủ?",
     "full": "App Lexkite còn có bài Listening, Writing, Speaking và Complete the Words, tất cả theo định dạng TOEFL mới.",
     "openApp": "Luyện TOEFL trong app"
+  },
+  "cam": {
+    "title": "Luyện Use of English Cambridge B2 First & C1 Advanced miễn phí, có giải thích",
+    "desc": "Luyện miễn phí Cambridge English Reading and Use of English Part 1 (điền từ trắc nghiệm) cho B2 First và C1 Advanced: {n} câu tự biên soạn trong {u} bài, chấm điểm ngay và giải thích từng đáp án. Không cần đăng ký.",
+    "h1": "Luyện Use of English Cambridge: điền từ trắc nghiệm",
+    "lead": "Mỗi lượt là một đoạn văn ngắn có tám chỗ trống, theo dạng Part 1 của bài thi Reading and Use of English Cambridge B2 First và C1 Advanced. Với mỗi chỗ trống, chọn từ phù hợp nhất rồi đọc phần giải thích.",
+    "facts": ["Mỗi lượt một đoạn văn", "{n} chỗ trống trong {u} đoạn", "Giải thích mọi đáp án", "Miễn phí · không đăng ký"],
+    "passage": "Đoạn văn",
+    "tipsH": "Cách làm nhanh bài điền từ trắc nghiệm",
+    "tips": ["Đọc cả đoạn trước để nắm ý chung, rồi quay lại từng chỗ trống.", "Phần lớn chỗ trống kiểm tra collocation, cụm cố định hoặc cụm động từ. Thử từng đáp án vào chỗ trống và chọn từ nghe tự nhiên, ví dụ <i>gain popularity</i> chứ không phải “win popularity”.", "Xem từ đứng trước và sau chỗ trống để tìm giới từ hoặc mẫu ngữ pháp; hai đáp án thường gần nghĩa nhưng chỉ một đáp án khớp cấu trúc."],
+    "aboutH": "Về bộ câu hỏi này",
+    "about": "Mọi đoạn văn và câu hỏi đều do đội ngũ Lexkite tự biên soạn theo dạng bài thi Cambridge English. Cambridge English, B2 First và C1 Advanced là nhãn hiệu của Cambridge University Press & Assessment; bài luyện này không được họ bảo trợ.",
+    "fullH": "Muốn luyện Cambridge đầy đủ?",
+    "full": "App Lexkite có các đề luyện đầy đủ cho A2 Key, B2 First và C1 Advanced, bao gồm mọi phần của bài thi, cùng hướng dẫn chấm Viết và Nói.",
+    "openApp": "Luyện Cambridge trong app"
   }
 }

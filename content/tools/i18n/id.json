@@ -4,7 +4,8 @@
     "levelTest": "Tes level bahasa Inggris",
     "toeic": "Latihan TOEIC Part 5",
     "band": "Kalkulator Band IELTS",
-    "toefl": "Latihan TOEFL Reading"
+    "toefl": "Latihan TOEFL Reading",
+    "cam": "Latihan Use of English Cambridge"
   },
   "test": {
     "title": "Tes level bahasa Inggris gratis (CEFR A1–C2) – 15 menit, hasil instan",
@@ -172,5 +173,20 @@
     "fullH": "Ingin latihan TOEFL yang lengkap?",
     "full": "Aplikasi Lexkite juga punya tugas Listening, Writing, dan Speaking serta latihan Complete the Words, semuanya dalam format TOEFL baru.",
     "openApp": "Latihan TOEFL di aplikasi"
+  },
+  "cam": {
+    "title": "Latihan Use of English Cambridge B2 First & C1 Advanced gratis, dengan pembahasan",
+    "desc": "Latihan gratis Cambridge English Reading and Use of English Part 1 (cloze pilihan ganda) untuk B2 First dan C1 Advanced: {n} soal orisinal dari {u} bacaan, penilaian langsung, dan pembahasan setiap jawaban. Tanpa daftar.",
+    "h1": "Latihan Use of English Cambridge: cloze pilihan ganda",
+    "lead": "Setiap sesi berisi satu bacaan pendek dengan delapan bagian rumpang, bergaya Part 1 ujian Reading and Use of English Cambridge B2 First dan C1 Advanced. Untuk tiap rumpang pilih kata yang paling cocok, lalu baca pembahasannya.",
+    "facts": ["Satu bacaan per sesi", "{n} rumpang dari {u} bacaan", "Pembahasan setiap jawaban", "Gratis · tanpa daftar"],
+    "passage": "Bacaan",
+    "tipsH": "Cara menjawab cloze pilihan ganda dengan cepat",
+    "tips": ["Baca seluruh teks dulu untuk memahami gagasan umum, lalu kembali ke tiap rumpang.", "Kebanyakan rumpang menguji kolokasi, frasa tetap, atau phrasal verb. Coba setiap pilihan di rumpang dan pilih yang terdengar alami, misalnya <i>gain popularity</i>, bukan “win popularity”.", "Perhatikan kata sebelum dan sesudah rumpang untuk mencari preposisi atau pola tata bahasa; dua pilihan sering bermakna hampir sama, tetapi hanya satu yang cocok dengan strukturnya."],
+    "aboutH": "Tentang soal-soal ini",
+    "about": "Semua bacaan dan soal adalah karya orisinal tim Lexkite dengan gaya ujian Cambridge English. Cambridge English, B2 First, dan C1 Advanced adalah merek dagang Cambridge University Press & Assessment; latihan ini tidak didukung oleh mereka.",
+    "fullH": "Ingin latihan Cambridge yang lengkap?",
+    "full": "Aplikasi Lexkite punya tes latihan lengkap untuk A2 Key, B2 First, dan C1 Advanced, mencakup semua bagian ujian, plus panduan penilaian untuk menulis dan berbicara.",
+    "openApp": "Latihan Cambridge di aplikasi"
   }
 }

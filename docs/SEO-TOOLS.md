@@ -29,6 +29,9 @@
 - Dùng lại `web/js/tools/toeic5.js` (khóa `ks`/`hit` + `units` trong dữ liệu trang), khối chuỗi `toefl` + `nav.toefl` trong `content/tools/i18n/<lang>.json`; trang mẫu có bài đọc + 3 câu + lời giải (Quiz JSON-LD). Listening (470 câu) cần âm thanh → chưa làm công cụ web.
 - `TOEFL_COUNT` (tools-links.mjs) = số câu/bài hiển thị ở hộp blog; test kiểm khớp dữ liệu thật.
 
+## 3c. Cambridge Use of English (B2 First + C1 Advanced · Part 1 cloze)
+- `/<lang>/<cambridge-use-of-english-practice>/` (TOOL_SLUGS.cam): 12 bài × 8 chỗ trống = 96 câu (`web/cpack/cambridge/{b2,c1}/t*.js`, phần `mcq-gap`; chỉ bài đã có lời giải dịch đủ 14 ngôn ngữ – `CAM_COUNT`). Cùng khuôn TOEFL (§3b): `unitsFor(..., whole)` giữ bài khi đủ lời giải, deep-link `#/cambridge`. Chuỗi: khối `cam` + `nav.cam`.
+
 ## 4. SEO
 - JSON-LD: bài test = WebApplication + Quiz (educationalAlignment CEFR); cấp độ = WebPage + DefinedTerm; TOEIC = Quiz (3 câu mẫu, acceptedAnswer + giải thích) + WebApplication; mọi trang BreadcrumbList. Không FAQPage (SEO-ARCH §2).
 - hreflang 15 + x-default (en) hai chiều; `sitemap-tools.xml` (tự vào sitemap index).

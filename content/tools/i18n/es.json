@@ -4,7 +4,8 @@
     "levelTest": "Test de nivel de inglés",
     "toeic": "Práctica TOEIC Part 5",
     "band": "Calculadora de nota IELTS",
-    "toefl": "Práctica TOEFL Reading"
+    "toefl": "Práctica TOEFL Reading",
+    "cam": "Práctica Use of English Cambridge"
   },
   "test": {
     "title": "Test de nivel de inglés gratis (CEFR A1–C2) – 15 min, al instante",
@@ -172,5 +173,20 @@
     "fullH": "¿Quieres la práctica completa de TOEFL?",
     "full": "La app de Lexkite también tiene tareas de Listening, Writing y Speaking y práctica de Complete the Words, todo en el nuevo formato del TOEFL.",
     "openApp": "Practica TOEFL en la app"
+  },
+  "cam": {
+    "title": "Práctica Use of English Cambridge B2 First y C1 Advanced – gratis, con explicaciones",
+    "desc": "Práctica gratis de Cambridge English Reading and Use of English Part 1 (cloze de opción múltiple) para B2 First y C1 Advanced: {n} preguntas originales en {u} textos, corrección al instante y una explicación para cada respuesta. Sin registro.",
+    "h1": "Práctica Use of English Cambridge: cloze de opción múltiple",
+    "lead": "Cada serie es un texto breve con ocho huecos, al estilo de la Part 1 del examen Reading and Use of English de Cambridge B2 First y C1 Advanced. En cada hueco elige la palabra que mejor encaje y lee la explicación.",
+    "facts": ["Un texto por serie", "{n} huecos en {u} textos", "Explicación de cada respuesta", "Gratis · sin registro"],
+    "passage": "Texto",
+    "tipsH": "Cómo resolver rápido el cloze de opción múltiple",
+    "tips": ["Lee primero todo el texto para captar la idea general y luego vuelve a cada hueco.", "La mayoría de los huecos evalúan colocaciones, expresiones fijas o phrasal verbs. Prueba cada opción en el hueco y elige la que suene natural, por ejemplo <i>gain popularity</i>, no “win popularity”.", "Fíjate en las palabras anteriores y posteriores al hueco, por si hay una preposición o una estructura gramatical; dos opciones suelen significar casi lo mismo, pero solo una encaja en la estructura."],
+    "aboutH": "Sobre estas preguntas",
+    "about": "Todos los textos y preguntas son originales y los escribió el equipo de Lexkite al estilo de los exámenes Cambridge English. Cambridge English, B2 First y C1 Advanced son marcas de Cambridge University Press & Assessment; esta práctica no cuenta con su respaldo.",
+    "fullH": "¿Quieres la práctica completa de Cambridge?",
+    "full": "La app de Lexkite tiene exámenes de práctica completos de A2 Key, B2 First y C1 Advanced, con todas las partes de la prueba y una guía de corrección para escritura y expresión oral.",
+    "openApp": "Practica Cambridge en la app"
   }
 }

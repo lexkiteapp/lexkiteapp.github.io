@@ -4,7 +4,8 @@
     "levelTest": "Englisch-Einstufungstest",
     "toeic": "TOEIC Part 5 üben",
     "band": "IELTS Band Rechner",
-    "toefl": "TOEFL-Reading-Übungen"
+    "toefl": "TOEFL-Reading-Übungen",
+    "cam": "Cambridge-Use-of-English-Übungen"
   },
   "test": {
     "title": "Englisch-Einstufungstest kostenlos (CEFR A1–C2) – 15 Min., sofort",
@@ -172,5 +173,20 @@
     "fullH": "Sie möchten das komplette TOEFL-Training?",
     "full": "Die Lexkite-App enthält außerdem Aufgaben zu Listening, Writing und Speaking sowie Complete-the-Words-Training, alles im neuen TOEFL-Format.",
     "openApp": "TOEFL in der App üben"
+  },
+  "cam": {
+    "title": "Cambridge B2 First & C1 Advanced Use of English üben – kostenlos, mit Erklärungen",
+    "desc": "Kostenlose Übungen zu Cambridge English Reading and Use of English Part 1 (Multiple-Choice-Lückentext) für B2 First und C1 Advanced: {n} Originalfragen zu {u} Texten, sofortige Auswertung und eine Erklärung zu jeder Antwort. Ohne Anmeldung.",
+    "h1": "Cambridge-Use-of-English-Übungen: Multiple-Choice-Lückentext",
+    "lead": "Jeder Durchgang ist ein kurzer Text mit acht Lücken im Stil von Part 1 der Prüfung Reading and Use of English bei Cambridge B2 First und C1 Advanced. Wählen Sie für jede Lücke das passendste Wort und lesen Sie dann die Erklärung.",
+    "facts": ["Ein Text pro Durchgang", "{n} Lücken in {u} Texten", "Erklärung zu jeder Antwort", "Kostenlos · ohne Anmeldung"],
+    "passage": "Text",
+    "tipsH": "So lösen Sie Multiple-Choice-Lückentexte schnell",
+    "tips": ["Lesen Sie zuerst den ganzen Text für den Gesamteindruck und gehen Sie dann zu jeder Lücke zurück.", "Die meisten Lücken prüfen Kollokationen, feste Wendungen oder Phrasal Verbs. Setzen Sie jede Option ein und wählen Sie die natürlich klingende, zum Beispiel <i>gain popularity</i>, nicht „win popularity“.", "Achten Sie auf die Wörter vor und nach der Lücke, etwa eine Präposition oder ein Grammatikmuster; zwei Optionen bedeuten oft fast dasselbe, aber nur eine passt zur Struktur."],
+    "aboutH": "Zu diesen Fragen",
+    "about": "Alle Texte und Fragen sind Originale des Lexkite-Teams im Stil der Cambridge-English-Prüfungen. Cambridge English, B2 First und C1 Advanced sind Marken von Cambridge University Press & Assessment; diese Übung wird von ihnen nicht unterstützt.",
+    "fullH": "Sie möchten das komplette Cambridge-Training?",
+    "full": "Die Lexkite-App enthält komplette Übungstests für A2 Key, B2 First und C1 Advanced mit allen Prüfungsteilen sowie Bewertungshilfen für Schreiben und Sprechen.",
+    "openApp": "Cambridge in der App üben"
   }
 }

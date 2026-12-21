@@ -40,7 +40,7 @@ var c = +b.getAttribute('data-k'), ok = c === it.a; if (ok) right++;
 bs.forEach(function (x, i) { x.disabled = true; if (i === it.a) x.className = 'ok'; else if (i === c) x.className = 'no'; });
 var seen = get(); seen.push(it.id); put(seen);
 var last = k === set.length - 1;
-d.getElementById('qz-fb').innerHTML = '<div class="fb"><p><strong>' + esc(ok ? U.correct : fill(U.wrong, { a: '(' + L[it.a] + ') ' + it.o[it.a] })) + '</strong></p><p><b>' + esc(U.explain) + ':</b> ' + esc(it.x) + '</p></div>' +
+d.getElementById('qz-fb').innerHTML = '<div class="fb"><p><strong>' + esc(ok ? U.correct : fill(U.wrong, { a: '(' + L[it.a] + ') ' + it.o[it.a] })) + '</strong></p><p><b>' + esc(U.explain) + ':</b> ' + (U.xl ? '<span lang="' + U.xl + '" dir="ltr">' + esc(it.x) + '</span>' : esc(it.x)) + '</p></div>' +
 '<div class="row"><button type="button" class="btn" id="qz-next">' + esc(last ? U.finish : U.next) + ' →</button></div>';
 var nb = d.getElementById('qz-next'); nb.onclick = function () { if (last) done(); else { k++; ask(); d.getElementById('qz-q').focus({ preventScroll: true }); } }; nb.focus({ preventScroll: true });
 };

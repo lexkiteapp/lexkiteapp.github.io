@@ -4,7 +4,8 @@
     "levelTest": "اختبار تحديد مستوى اللغة الإنجليزية",
     "toeic": "تدريب TOEIC Part 5",
     "band": "حاسبة درجات IELTS",
-    "toefl": "تدريب TOEFL Reading"
+    "toefl": "تدريب TOEFL Reading",
+    "cam": "تدريب Cambridge Use of English"
   },
   "test": {
     "title": "اختبار تحديد مستوى اللغة الإنجليزية مجانًا (CEFR A1–C2) – 15 دقيقة",
@@ -163,5 +164,20 @@
     "fullH": "تريد تدريب TOEFL الكامل؟",
     "full": "يضم تطبيق Lexkite أيضًا مهام Listening وWriting وSpeaking وتدريب Complete the Words، كلها بصيغة TOEFL الجديدة.",
     "openApp": "تدرّب على TOEFL في التطبيق"
+  },
+  "cam": {
+    "title": "تدريب Cambridge B2 First وC1 Advanced Use of English – مجاني مع الشرح",
+    "desc": "تدريب مجاني على Cambridge English Reading and Use of English Part 1 (ملء الفراغات بالاختيار من متعدد) لمستويي B2 First وC1 Advanced: {n} سؤالًا أصليًا في {u} نصًا، وتصحيح فوري وشرح لكل إجابة. بلا تسجيل.",
+    "h1": "تدريب Cambridge Use of English: ملء الفراغات بالاختيار من متعدد",
+    "lead": "كل مجموعة نص قصير فيه ثمانية فراغات على نمط Part 1 من ورقة Reading and Use of English في Cambridge B2 First وC1 Advanced. اختر لكل فراغ الكلمة الأنسب ثم اقرأ الشرح.",
+    "facts": ["نص واحد في كل مجموعة", "{n} فراغًا في {u} نصًا", "شرح لكل إجابة", "مجاني · بلا تسجيل"],
+    "passage": "النص",
+    "tipsH": "كيف تحل ملء الفراغات بسرعة",
+    "tips": ["اقرأ النص كاملًا أولًا لتفهم الفكرة العامة ثم عد إلى كل فراغ.", "معظم الفراغات تختبر المتلازمات اللفظية أو العبارات الثابتة أو الأفعال المركبة. جرّب كل خيار في الفراغ واختر ما يبدو طبيعيًا، مثل <i>gain popularity</i> لا «win popularity».", "انظر إلى الكلمات قبل الفراغ وبعده بحثًا عن حرف جر أو نمط نحوي؛ كثيرًا ما يتقارب معنى خيارين لكن واحدًا فقط يناسب التركيب."],
+    "aboutH": "عن هذه الأسئلة",
+    "about": "جميع النصوص والأسئلة أصلية كتبها فريق Lexkite على نمط اختبارات Cambridge English. Cambridge English وB2 First وC1 Advanced علامات تجارية لـ Cambridge University Press & Assessment؛ هذا التدريب غير معتمد منها.",
+    "fullH": "تريد تدريب Cambridge الكامل؟",
+    "full": "يضم تطبيق Lexkite اختبارات تدريبية كاملة لمستويات A2 Key وB2 First وC1 Advanced تغطي كل أجزاء الاختبار مع دليل تقييم للكتابة والمحادثة.",
+    "openApp": "تدرّب على Cambridge في التطبيق"
   }
 }

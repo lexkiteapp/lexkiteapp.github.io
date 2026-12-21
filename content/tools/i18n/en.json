@@ -5,7 +5,8 @@
     "levelTest": "English level test",
     "toeic": "TOEIC Part 5 practice",
     "band": "IELTS band calculator",
-    "toefl": "TOEFL Reading practice"
+    "toefl": "TOEFL Reading practice",
+    "cam": "Cambridge Use of English practice"
   },
   "test": {
     "title": "Free English Level Test (CEFR A1–C2) – 15 minutes, instant result",
@@ -173,5 +174,20 @@
     "fullH": "Want the full TOEFL practice?",
     "full": "The Lexkite app also has Listening, Writing and Speaking tasks and Complete the Words practice, all in the new TOEFL format.",
     "openApp": "Practise TOEFL in the app"
+  },
+  "cam": {
+    "title": "Cambridge B2 First & C1 Advanced Use of English practice – free, with explanations",
+    "desc": "Free Cambridge English Reading and Use of English Part 1 (multiple-choice cloze) practice for B2 First and C1 Advanced: {n} original questions in {u} passages, instant scoring and an explanation for every answer. No sign-up.",
+    "h1": "Cambridge Use of English practice: multiple-choice cloze",
+    "lead": "Each set is one short passage with eight gaps, in the style of Part 1 of the Cambridge B2 First and C1 Advanced Reading and Use of English paper. For every gap choose the word that fits best, then read the explanation.",
+    "facts": ["One passage per set", "{n} gaps in {u} passages", "Explanation for every answer", "Free · no sign-up"],
+    "passage": "Passage",
+    "tipsH": "How to answer multiple-choice cloze quickly",
+    "tips": ["Read the whole passage first for the general idea, then go back to each gap.", "Most gaps test collocations, fixed phrases or phrasal verbs. Try each option in the gap and choose the one that sounds natural, for example <i>gain popularity</i>, not “win popularity”.", "Check the words before and after the gap for a preposition or grammar pattern; two options often mean nearly the same, but only one fits the structure."],
+    "aboutH": "About these questions",
+    "about": "All passages and questions are original and written by the Lexkite team in the style of the Cambridge English exams. Cambridge English, B2 First and C1 Advanced are trademarks of Cambridge University Press & Assessment; this practice is not endorsed by them.",
+    "fullH": "Want the full Cambridge practice?",
+    "full": "The Lexkite app has complete practice tests for A2 Key, B2 First and C1 Advanced, covering every part of the exam, with a marking guide for writing and speaking.",
+    "openApp": "Practise Cambridge in the app"
   }
 }

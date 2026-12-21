@@ -4,7 +4,8 @@
     "levelTest": "英語レベルチェック",
     "toeic": "TOEIC Part 5 練習",
     "band": "IELTS バンドスコア計算",
-    "toefl": "TOEFL リーディング練習"
+    "toefl": "TOEFL リーディング練習",
+    "cam": "ケンブリッジ Use of English 練習"
   },
   "test": {
     "title": "無料の英語レベルチェック（CEFR A1〜C2）15分で結果がわかる",
@@ -163,5 +164,20 @@
     "fullH": "TOEFLの総合練習をしたい方へ",
     "full": "Lexkiteアプリには、リスニング・ライティング・スピーキングの課題やComplete the Words練習もあり、すべて新しいTOEFL形式です。",
     "openApp": "アプリでTOEFLを練習"
+  },
+  "cam": {
+    "title": "ケンブリッジ B2 First・C1 Advanced Use of English 練習 – 無料・解説つき",
+    "desc": "無料のケンブリッジ英検 Reading and Use of English Part 1（選択式穴埋め）練習（B2 First・C1 Advanced 対応）：{u}本の文章にオリジナル問題{n}問、即時採点、全問に解説つき。登録不要。",
+    "h1": "ケンブリッジ Use of English 練習：選択式穴埋め",
+    "lead": "各セットは、ケンブリッジ B2 First・C1 Advanced の Reading and Use of English Part 1 風に、空所が8つある短い文章1本です。空所ごとに最も合う語を選び、解説を確認しましょう。",
+    "facts": ["1セットにつき文章1本", "{u}本の文章に空所{n}個", "全問に解説つき", "無料・登録不要"],
+    "passage": "文章",
+    "tipsH": "選択式穴埋めを速く解くコツ",
+    "tips": ["まず文章全体を読んで大意をつかみ、その後に各空所へ戻ります。", "空所の多くはコロケーション・決まり文句・句動詞を問います。各選択肢を入れて自然に聞こえるものを選びます。例：<i>gain popularity</i>（「win popularity」ではない）。", "空所の前後の語から前置詞や文法パターンを探します。2つの選択肢が似た意味でも、構造に合うのは1つだけのことが多いです。"],
+    "aboutH": "この問題について",
+    "about": "すべての文章と問題はLexkiteチームがケンブリッジ英検の形式に合わせて作成したオリジナルです。Cambridge English、B2 First、C1 AdvancedはCambridge University Press & Assessmentの商標であり、この練習は同団体の承認を受けていません。",
+    "fullH": "ケンブリッジの総合練習をしたい方へ",
+    "full": "Lexkiteアプリには、A2 Key・B2 First・C1 Advancedの全パートを網羅した模擬試験と、ライティング・スピーキングの採点ガイドがあります。",
+    "openApp": "アプリでケンブリッジ英検を練習"
   }
 }

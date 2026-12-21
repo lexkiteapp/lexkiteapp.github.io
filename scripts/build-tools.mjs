@@ -37,10 +37,17 @@ export function loadToefl() {
   for (const f of fs.readdirSync('web/cpack/toefl').filter(f => /^data\d+\.js$/.test(f)).sort((a, b) => a.replace(/\D/g, '') - b.replace(/\D/g, ''))) vm.runInNewContext(fs.readFileSync('web/cpack/toefl/' + f, 'utf8'), ctx);
   return ctx.self.TOEFL.reading.filter(u => u.task === 'daily' || u.task === 'academic').map(u => ({ id: u.id, t: u.title, k: u.task, p: u.text || u.paras.join('\n\n'), items: u.groups.flatMap(g => g.items.map(i => ({ id: `${u.id}-${i.n}`, q: i.q, o: i.options, a: i.a, x: i.explain }))) }));
 }
-const toeflFor = (lang, units) => {
-  const tr = lang === 'vi' ? null : J(`web/i18n/explain/${lang}.json`);
-  return units.map(u => ({ id: u.id, k: u.k, p: u.p, items: u.items.map(i => ({ id: i.id, q: i.q, o: i.o, a: i.a, x: tr ? tr[fnv(i.x)] : i.x })).filter(i => i.x) })).filter(u => u.items.length);
+// srcEn: lời giải gốc tiếng Anh (Cambridge) → en dùng nguyên văn, vi chưa có bảng dịch (hiện tiếng Anh, gắn lang="en"); lời giải gốc tiếng Việt (TOEFL): vi = gốc
+const unitsFor = (lang, units, whole, srcEn) => {
+  const tr = (srcEn ? lang === 'en' || lang === 'vi' : lang === 'vi') ? null : J(`web/i18n/explain/${lang}.json`);
+  return units.map(u => ({ id: u.id, k: u.k, p: u.p, items: u.items.map(i => ({ id: i.id, q: i.q, o: i.o, a: i.a, x: tr ? tr[fnv(i.x)] : i.x })).filter(i => i.x) })).filter(u => whole ? u.items.length === units.find(v => v.id === u.id).items.length : u.items.length);   // whole: bài đục lỗ chỉ giữ khi đủ mọi lời giải đã dịch
 };
+// Cambridge B2 First / C1 Advanced · Reading & Use of English Part 1 (multiple-choice cloze): đề tự soạn của app (web/cpack/cambridge/{b2,c1}/t*.js), mỗi đề 1 bài × 8 chỗ trống
+export function loadCam() {
+  const ctx = { self: {} }, ref = J('web/i18n/explain/es.json');   // chỉ bài đã có lời giải dịch (es = bảng tham chiếu; mọi ngôn ngữ cùng bộ)
+  for (const lv of ['b2', 'c1']) for (const f of fs.readdirSync(`web/cpack/cambridge/${lv}`).filter(f => /^t\d+\.js$/.test(f)).sort((a, b) => a.replace(/\D/g, '') - b.replace(/\D/g, ''))) vm.runInNewContext(fs.readFileSync(`web/cpack/cambridge/${lv}/${f}`, 'utf8'), ctx);
+  return ctx.self.CAMBRIDGE.flatMap(t => t.rw.parts.filter(p => p.type === 'mcq-gap' && p.items.every(i => i.n && i.options && i.explain && ref[fnv(i.explain)])).map(p => ({ id: t.id, t: p.title, k: t.level, p: `${p.title} · ${{ b2: 'B2 First', c1: 'C1 Advanced' }[t.level]}\n\n${p.text}`, items: p.items.map(i => ({ id: `${t.id}-${i.n}`, q: `(${i.n})`, o: i.options, a: i.a, x: i.explain })) })));
+}
 const toeicFor = (lang, items) => {
   const tr = lang === 'vi' ? null : J(`web/i18n/explain/${lang}.json`);
   return items.map(i => ({ id: i.id, q: i.q, o: i.o, a: i.a, x: tr ? tr[fnv(i.x)] : i.x })).filter(i => i.x);
@@ -71,7 +78,7 @@ const TOOL_CSS = `.tool .lead{font-size:1.1rem;max-width:62ch}.facts{display:fle
 const page = ({ lang, kind, lv, title, desc, crumbs, body, jsonld = [], og, script = '', data = null }) => {
   const p = toolPath(lang, kind, lv), alts = altsOf(l => toolPath(l, kind, lv));
   const t = S[lang], s = toolStrings(lang), dir = RTL.has(lang) ? ' dir="rtl"' : '';
-  const nav = [[`/${lang}/blog/`, 'Blog', ''], [toolPath(lang, 'test'), esc(s.nav.levelTest), kind === 'test' ? ' aria-current="page"' : ''], [toolPath(lang, 'toeic'), esc(s.nav.toeic), kind === 'toeic' ? ' aria-current="page"' : ''], [toolPath(lang, 'band'), esc(s.nav.band), kind === 'band' ? ' aria-current="page"' : ''], [toolPath(lang, 'toefl'), esc(s.nav.toefl), kind === 'toefl' ? ' aria-current="page"' : '']];
+  const nav = [[`/${lang}/blog/`, 'Blog', ''], [toolPath(lang, 'test'), esc(s.nav.levelTest), kind === 'test' ? ' aria-current="page"' : ''], [toolPath(lang, 'toeic'), esc(s.nav.toeic), kind === 'toeic' ? ' aria-current="page"' : ''], [toolPath(lang, 'band'), esc(s.nav.band), kind === 'band' ? ' aria-current="page"' : ''], [toolPath(lang, 'toefl'), esc(s.nav.toefl), kind === 'toefl' ? ' aria-current="page"' : ''], [toolPath(lang, 'cam'), esc(s.nav.cam), kind === 'cam' ? ' aria-current="page"' : '']];
   const head = `<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(fitTitle(title))}</title><meta name="description" content="${esc(desc)}"><meta name="theme-color" content="#0F3D3E"><link rel="canonical" href="${url(p)}">${alts.map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${url(u)}">`).join('')}<meta property="og:type" content="website"><meta property="og:site_name" content="Lexkite"><meta property="og:locale" content="${lang}"><meta property="og:url" content="${url(p)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}${og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(title)}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/icons/icon.svg?v=3" type="image/svg+xml"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=3">${[...jsonld, crumbsLd(crumbs)].map(ld).join('')}`;
   urls.push([p, lastmod, alts]);
   return `<!doctype html><html lang="${lang}"${dir}><head>${head}<style>${CSS}\n${SEO_CSS}\n${TOOL_CSS}</style></head><body><a class="skip" href="#nd">${esc(t.skip)}</a>
@@ -108,12 +115,12 @@ let lastmod = today;
 export function build() {
   const missing = LANGS.filter(l => !toolStrings(l));
   if (missing.length) throw new Error('build-tools: thiếu content/tools/i18n/' + missing.join(', ') + '.json');
-  const bank = publishBank(J('content/tools/cefr-bank.json').items), t5 = loadToeic5(), tf = loadToefl();
+  const bank = publishBank(J('content/tools/cefr-bank.json').items), t5 = loadToeic5(), tf = loadToefl(), cam = loadCam();
   fs.mkdirSync(path.join(D, 'data/tools'), { recursive: true });
   fs.writeFileSync(path.join(D, 'data/tools/cefr-bank.json'), JSON.stringify({ v: 1, items: bank }));
   const lmTest = gitDate('content/tools', 'scripts/build-tools.mjs', 'web/js/tools'), lmToeic = gitDate('web/js/toeic', 'web/cpack/toeic', 'web/i18n/explain', 'content/tools/i18n', 'scripts/build-tools.mjs');
   const lmBand = gitDate('content/tools/ielts-band.json', 'content/tools/i18n', 'scripts/build-tools.mjs', 'web/js/tools/ielts-band.js');
-  const lmToefl = gitDate('web/cpack/toefl', 'web/i18n/explain', 'content/tools/i18n', 'web/js/tools/toeic5.js', 'scripts/build-tools.mjs');
+  const lmUnit = d => gitDate(d, 'web/i18n/explain', 'content/tools/i18n', 'web/js/tools/toeic5.js', 'scripts/build-tools.mjs'), lmToefl = lmUnit('web/cpack/toefl'), lmCam = lmUnit('web/cpack/cambridge');
   let n = 0;
   for (const lang of LANGS) {
     const t = S[lang], s = toolStrings(lang), T = s.test, home = [t.home, landingHref(lang)], pT = toolPath(lang, 'test');
@@ -175,28 +182,30 @@ ${lvSample(bank, lv, P, o)}${lvWords(lang, lv, P, o)}<section><h2>${esc(nx ? fil
 <section><h2>${esc(X.aboutH)}</h2>${sample.map((q, k) => `<div class="sample"><p lang="en" dir="ltr"><b>${k + 1}.</b> ${esc(q.q)}</p><ol type="A" lang="en" dir="ltr">${q.o.map(x => `<li>${esc(x)}</li>`).join('')}</ol><details><summary>${esc(X.explain)}</summary><p><b lang="en" dir="ltr">${'ABCD'[q.a]}. ${esc(q.o[q.a])}</b> – ${esc(q.x)}</p></details></div>`).join('')}<p>${esc(X.about)}</p></section>
 <section><h2>${esc(X.fullH)}</h2><p>${esc(X.full)}</p><p><a class="btn" href="${app(lang, 'toeic')}" data-hit="tool_toeic_app">${esc(X.openApp)} →</a></p><p><a href="${pT}">${esc(X.otherTool)}</a></p></section>` }));
     n++;
-    // Quiz TOEFL iBT Reading: mỗi lượt = 1 bài đọc + các câu của nó (cùng script toeic5.js, dữ liệu dạng units)
-    lastmod = lmToefl;
-    const F = { ...s.toeic, ...s.toefl }, us = toeflFor(lang, tf), nF = us.reduce((a, u) => a + u.items.length, 0), pF = toolPath(lang, 'toefl'), fd = { n: nF, u: us.length };
-    fs.writeFileSync(path.join(D, `data/tools/toefl-${lang}.json`), JSON.stringify({ v: 1, units: us.map(u => ({ id: u.id, p: u.p, items: u.items })) }));
-    const su = us.find(u => u.k === 'daily' && u.items.length >= 3 && u.p.length < 900) || us[0], sq = su.items.slice(0, 3);
-    write(pF, page({ lang, kind: 'toefl', title: F.title, desc: fill(F.desc, fd), og: '/img/tools/og-cefr.png', crumbs: [home, [s.nav.toefl, pF]], script: '/js/tools/toeic5.js',
-      data: { ...F, loadErr: T.loadErr, desc: undefined, facts: undefined, tips: undefined, data: `/data/tools/toefl-${lang}.json`, app: app(lang, 'toefl'), ks: 'lk-tool-toefl-seen', hit: 'tool_toefl_app', passage: F.passage },
+    // Quiz theo bài đọc (TOEFL Reading, Cambridge cloze): mỗi lượt = 1 bài + các câu của nó (cùng script toeic5.js, dữ liệu dạng units)
+    for (const [kind, all, lm, whole] of [['toefl', tf, lmToefl, false], ['cam', cam, lmCam, true]]) {
+    lastmod = lm;
+    const F = { ...s.toeic, ...s[kind] }, us = unitsFor(lang, all, whole, kind === 'cam'), nF = us.reduce((a, u) => a + u.items.length, 0), pF = toolPath(lang, kind), fd = { n: nF, u: us.length };
+    fs.writeFileSync(path.join(D, `data/tools/${kind}-${lang}.json`), JSON.stringify({ v: 1, units: us.map(u => ({ id: u.id, p: u.p, items: u.items })) }));
+    const su = [...us].filter(u => u.items.length >= 3).sort((x, y) => x.p.length - y.p.length)[0] || us[0], sq = su.items.slice(0, 3);
+    write(pF, page({ lang, kind, title: F.title, desc: fill(F.desc, fd), og: '/img/tools/og-cefr.png', crumbs: [home, [s.nav[kind], pF]], script: '/js/tools/toeic5.js',
+      data: { ...F, loadErr: T.loadErr, desc: undefined, facts: undefined, tips: undefined, data: `/data/tools/${kind}-${lang}.json`, app: app(lang, kind === 'cam' ? 'cambridge' : kind), xl: kind === 'cam' && lang === 'vi' ? 'en' : undefined, ks: `lk-tool-${kind}-seen`, hit: `tool_${kind}_app`, passage: F.passage },
       jsonld: [
-        { '@context': 'https://schema.org', '@type': 'Quiz', name: F.h1, description: fill(F.desc, fd), url: url(pF), inLanguage: 'en', isAccessibleForFree: true, educationalLevel: 'B1–C1', about: { '@type': 'Thing', name: 'TOEFL iBT Reading' }, provider: ORG,
+        { '@context': 'https://schema.org', '@type': 'Quiz', name: F.h1, description: fill(F.desc, fd), url: url(pF), inLanguage: 'en', isAccessibleForFree: true, educationalLevel: 'B1–C1', about: { '@type': 'Thing', name: kind === 'cam' ? 'Cambridge English B2 First and C1 Advanced – Reading and Use of English Part 1' : 'TOEFL iBT Reading' }, provider: ORG,
           hasPart: sq.map(q => ({ '@type': 'Question', eduQuestionType: 'Multiple choice', text: q.q, encodingFormat: 'text/plain', acceptedAnswer: { '@type': 'Answer', text: q.o[q.a], answerExplanation: { '@type': 'Comment', text: q.x } }, suggestedAnswer: q.o.filter((_, k) => k !== q.a).map(x => ({ '@type': 'Answer', text: x })) })) },
         { '@context': 'https://schema.org', '@type': 'WebApplication', name: F.h1, url: url(pF), applicationCategory: 'EducationalApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', inLanguage: lang, isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, provider: ORG },
       ],
       body: `<h1>${esc(F.h1)}</h1><p class="lead">${esc(F.lead)}</p><ul class="facts">${F.facts.map(f => `<li>${esc(fill(f, fd))}</li>`).join('')}</ul>
 <section class="qz" id="qz" aria-live="polite"><noscript><p>${esc(T.noJs)}</p></noscript><p><button type="button" class="btn" id="qz-start" disabled>${esc(F.start)} →</button></p><p class="hint">${esc(T.privacy)}</p></section>
 <section><h2>${esc(F.tipsH)}</h2><ul>${F.tips.map(x => `<li>${x}</li>`).join('')}</ul></section>
-<section><h2>${esc(F.aboutH)}</h2><div class="sample"><blockquote lang="en" dir="ltr">${su.p.split('\n\n').map(x => `<p>${esc(x)}</p>`).join('')}</blockquote>${sq.map((q, k) => `<p lang="en" dir="ltr"><b>${k + 1}.</b> ${esc(q.q)}</p><ol type="A" lang="en" dir="ltr">${q.o.map(x => `<li>${esc(x)}</li>`).join('')}</ol><details><summary>${esc(F.explain)}</summary><p><b lang="en" dir="ltr">${'ABCD'[q.a]}. ${esc(q.o[q.a])}</b> – ${esc(q.x)}</p></details>`).join('')}</div><p>${esc(F.about)}</p></section>
-<section><h2>${esc(F.fullH)}</h2><p>${esc(F.full)}</p><p><a class="btn" href="${app(lang, 'toefl')}" data-hit="tool_toefl_app">${esc(F.openApp)} →</a></p><p><a href="${pT}">${esc(F.otherTool)}</a></p></section>` }));
+<section><h2>${esc(F.aboutH)}</h2><div class="sample"><blockquote lang="en" dir="ltr">${su.p.split('\n\n').map(x => `<p>${esc(x)}</p>`).join('')}</blockquote>${sq.map((q, k) => `<p lang="en" dir="ltr"><b>${k + 1}.</b> ${esc(q.q)}</p><ol type="A" lang="en" dir="ltr">${q.o.map(x => `<li>${esc(x)}</li>`).join('')}</ol><details><summary>${esc(F.explain)}</summary><p><b lang="en" dir="ltr">${'ABCD'[q.a]}. ${esc(q.o[q.a])}</b> – ${kind === 'cam' && lang === 'vi' ? `<span lang="en" dir="ltr">${esc(q.x)}</span>` : esc(q.x)}</p></details>`).join('')}</div><p>${esc(F.about)}</p></section>
+<section><h2>${esc(F.fullH)}</h2><p>${esc(F.full)}</p><p><a class="btn" href="${app(lang, kind === 'cam' ? 'cambridge' : kind)}" data-hit="tool_${kind}_app">${esc(F.openApp)} →</a></p><p><a href="${pT}">${esc(F.otherTool)}</a></p></section>` }));
     n++;
+    }
   }
   // Sitemap riêng (đo index theo loại trong GSC) – build-sitemap-index.mjs tự gom mọi dist/sitemap-*.xml
   fs.writeFileSync(path.join(D, 'sitemap-tools.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map(([p, lm, alts]) => `<url><loc>${url(p)}</loc><lastmod>${lm}</lastmod>${alts.map(([l, u]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${url(u)}"/>`).join('')}</url>`).join('\n')}\n</urlset>\n`);
-  console.log(`✓ Công cụ: ${n} trang (${LANGS.length} ngôn ngữ × 10), ${bank.length} câu CEFR, ${t5.length} câu TOEIC Part 5, ${tf.reduce((a, u) => a + u.items.length, 0)} câu TOEFL Reading → sitemap-tools.xml`);
+  console.log(`✓ Công cụ: ${n} trang (${LANGS.length} ngôn ngữ × 11), ${bank.length} câu CEFR, ${t5.length} câu TOEIC Part 5, ${tf.reduce((a, u) => a + u.items.length, 0)} câu TOEFL Reading → sitemap-tools.xml`);
   return { n, urls };
 }
 if (/build-tools\.mjs$/.test(process.argv[1] || '')) build();

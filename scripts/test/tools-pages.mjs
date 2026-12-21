@@ -3,14 +3,14 @@
 //  1) ngân hàng CEFR hợp lệ (đủ cấp × kỹ năng, 4 phương án khác nhau, đáp án sau khi xáo vẫn đúng, vị trí A–D phân bố đều)
 //  2) engine thích ứng: mô phỏng 1.800 người làm bài → đúng cấp ≥ 72 %, lệch ≤ 1 cấp ≥ 98 %, số câu trung bình trong [MIN, MAX], tái lập theo hạt giống
 //  3) chuỗi 15 ngôn ngữ: cùng cấu trúc với en, giữ {biến} và thẻ <i>, không lẫn chữ Việt ngoài vi, không bỏ sót (chuỗi dài giống hệt en)
-//  4) trang dựng: 150 trang, canonical = chính nó, hreflang 15 + x-default hai chiều, tiêu đề/mô tả duy nhất, JSON-LD hợp lệ (Quiz, WebApplication,
+//  4) trang dựng: 165 trang, canonical = chính nó, hreflang 15 + x-default hai chiều, tiêu đề/mô tả duy nhất, JSON-LD hợp lệ (Quiz, WebApplication,
 //     BreadcrumbList), og:image + script tồn tại, deep-link app trỏ route có thật, sitemap-tools đủ URL, liên kết nội bộ (chân trang, blog, trang từ)
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import vm from 'node:vm'; import { execFileSync } from 'node:child_process';
 const errs = [], ok = (c, m) => { if (!c) errs.push(m); };
 const J = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 const VI = /[ăđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
 const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-const { TOOL_LANGS, toolPath, blogToolBox, toolFoot, TOEFL_COUNT } = await import('../lib/tools-links.mjs');
+const { TOOL_LANGS, toolPath, blogToolBox, toolFoot, TOEFL_COUNT, CAM_COUNT } = await import('../lib/tools-links.mjs');
 
 // 1) Ngân hàng
 const raw = J('content/tools/cefr-bank.json').items;
@@ -24,7 +24,7 @@ for (const i of raw) {
   ok(i.sk === 'r' ? !!(i.p && i.p.length > 40) : /___/.test(i.q), `bank ${i.id}: ${i.sk === 'r' ? 'thiếu đoạn đọc' : 'thiếu chỗ trống ___'}`);
   ok(!('a' in i), `bank ${i.id}: đáp án đúng phải viết đầu, không khai báo a`);
 }
-const { publishBank, loadToeic5, loadToefl, PLAN, EXAMS, build } = await import('../build-tools.mjs');
+const { publishBank, loadToeic5, loadToefl, loadCam, PLAN, EXAMS, build } = await import('../build-tools.mjs');
 const pub = publishBank(raw), pos = [0, 0, 0, 0];
 for (const [k, i] of pub.entries()) { ok(i.o[i.a] === raw[k].o[0], `bank ${i.id}: đáp án sai sau khi xáo`); pos[i.a]++; }
 ok(pos.every(n => n >= raw.length * 0.15 && n <= raw.length * 0.35), `bank: vị trí đáp án lệch ${pos}`);
@@ -67,10 +67,10 @@ for (const l of TOOL_LANGS) {
 const D = fs.mkdtempSync(path.join(os.tmpdir(), 'tools-pages-'));
 process.env.TOOLS_DIST = D;
 const { n, urls } = await (async () => { const mod = await import('../build-tools.mjs?d=' + Date.now()); return mod.build(); })();
-ok(n === TOOL_LANGS.length * 10, `pages: ${n} trang ≠ ${TOOL_LANGS.length * 10}`);
+ok(n === TOOL_LANGS.length * 11, `pages: ${n} trang ≠ ${TOOL_LANGS.length * 11}`);
 const SITE = 'https://lexkite.com';
 const routes = new Set(execFileSync('grep', ['-rhoE', 'routes\\.[a-zA-Z]+ *=', 'web/js'], { encoding: 'utf8' }).split('\n').map(s => s.replace(/routes\.| *=/g, '')).filter(Boolean));
-for (const k of new Set(Object.values(PLAN).flat().concat('toeic', 'toefl'))) ok(routes.has(k), `deep-link #/${k}: không có routes.${k} trong web/js`);
+for (const k of new Set(Object.values(PLAN).flat().concat('toeic', 'toefl', 'cambridge'))) ok(routes.has(k), `deep-link #/${k}: không có routes.${k} trong web/js`);
 const pathsAll = new Set(urls.map(u => u[0])), titles = new Map(), descs = new Map();
 for (const [p, , alts] of urls) {
   ok(/^\/[a-z]{2}\/[a-z0-9-]+\/([abc][12]\/)?$/.test(p), `url không phải ASCII gọn: ${p}`);
@@ -87,13 +87,13 @@ for (const [p, , alts] of urls) {
   const lds = [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => { try { return JSON.parse(m[1]); } catch { errs.push(`${p}: JSON-LD hỏng`); return {}; } });
   const types = lds.map(x => x['@type']); ok(types.includes('BreadcrumbList'), `${p}: thiếu BreadcrumbList`);
   if (p === toolPath(lang, 'test')) ok(types.includes('Quiz') && types.includes('WebApplication'), `${p}: trang test thiếu Quiz/WebApplication`);
-  if (/toefl/.test(p)) { const q = lds.find(x => x['@type'] === 'Quiz'); ok(q && q.hasPart && q.hasPart.length === 3 && q.hasPart.every(x => x.acceptedAnswer && x.acceptedAnswer.text && x.suggestedAnswer.length === 3), `${p}: Quiz TOEFL thiếu câu mẫu`); ok(/<blockquote lang="en" dir="ltr">/.test(h), `${p}: thiếu bài đọc mẫu`); }
+  if (/toefl|cambridge/.test(p)) { const q = lds.find(x => x['@type'] === 'Quiz'); ok(q && q.hasPart && q.hasPart.length === 3 && q.hasPart.every(x => x.acceptedAnswer && x.acceptedAnswer.text && x.suggestedAnswer.length === 3), `${p}: Quiz TOEFL/Cambridge thiếu câu mẫu`); ok(/<blockquote lang="en" dir="ltr">/.test(h), `${p}: thiếu bài đọc mẫu`); }
   if (/toeic/.test(p)) { const q = lds.find(x => x['@type'] === 'Quiz'); ok(q && q.hasPart && q.hasPart.length === 3 && q.hasPart.every(x => x.acceptedAnswer && x.acceptedAnswer.text), `${p}: Quiz TOEIC thiếu câu mẫu`); }
   const og = (h.match(/<meta property="og:image" content="https:\/\/lexkite\.com([^"]+)"/) || [])[1]; ok(og && fs.existsSync('web' + og), `${p}: og:image không tồn tại ${og}`);
   if (/[abc][12]\/$/.test(p)) ok(og === `/img/tools/og-cefr-${p.slice(-3, -1)}.png`, `${p}: og:image phải theo cấp`);
   for (const m of h.matchAll(/<script src="([^"]+)"/g)) ok(fs.existsSync('web' + m[1].split('?')[0]), `${p}: script ${m[1]} không tồn tại`);
   for (const m of h.matchAll(/href="\/app\/[^"#]*#\/([a-z]+)/g)) ok(routes.has(m[1]), `${p}: deep-link #/${m[1]} không có route`);
-  for (const [k] of [['test'], ['toeic'], ['toefl']]) ok(h.includes(`href="${toolPath(lang, k)}"`), `${p}: thiếu liên kết nội bộ tới ${toolPath(lang, k)}`);
+  for (const [k] of [['test'], ['toeic'], ['toefl'], ['cam']]) ok(h.includes(`href="${toolPath(lang, k)}"`), `${p}: thiếu liên kết nội bộ tới ${toolPath(lang, k)}`);
   if (lang !== 'vi') ok(!VI.test(h.replace(/<script>[\s\S]*?<\/script>/g, '').replace(/<a [^>]*lang="vi"[^>]*>[^<]*<\/a>/g, '').replace(/hreflang="vi"[^>]*>[^<]*/g, '')), `${p}: lẫn chữ Việt`);
 }
 for (const l of TOOL_LANGS) { const x = J(path.join(D, `data/tools/toeic5-${l}.json`)).items; ok(x.length >= 200, `toeic5-${l}: chỉ ${x.length} câu`); if (l !== 'vi') ok(!x.some(i => VI.test(i.x)), `toeic5-${l}: lời giải lẫn chữ Việt`); }
@@ -101,6 +101,9 @@ for (const l of TOOL_LANGS) { const x = J(path.join(D, `data/tools/toeic5-${l}.j
   ok(tn === TOEFL_COUNT.n && tu.length === TOEFL_COUNT.u, `toefl: ${tn} câu / ${tu.length} bài ≠ TOEFL_COUNT ${TOEFL_COUNT.n}/${TOEFL_COUNT.u} (tools-links.mjs)`);
   for (const u of tu) for (const i of u.items) ok(i.o.length === 4 && new Set(i.o).size === 4 && i.o[i.a] && i.x, `toefl ${i.id}: 4 phương án khác nhau + đáp án + lời giải`);
   for (const l of TOOL_LANGS) { const x = J(path.join(D, `data/tools/toefl-${l}.json`)).units, c = x.reduce((a, u) => a + u.items.length, 0); ok(c >= 250 && x.length >= 55, `toefl-${l}: chỉ ${c} câu / ${x.length} bài`); if (l !== 'vi') ok(!x.some(u => u.items.some(i => VI.test(i.x))), `toefl-${l}: lời giải lẫn chữ Việt`); } }
+{ const cu = loadCam(), cn = cu.reduce((a, u) => a + u.items.length, 0);
+  ok(cn === CAM_COUNT.n && cu.length === CAM_COUNT.u, `cam: ${cn} câu / ${cu.length} bài ≠ CAM_COUNT ${CAM_COUNT.n}/${CAM_COUNT.u} (tools-links.mjs)`);
+  for (const l of TOOL_LANGS) { const x = J(path.join(D, `data/tools/cam-${l}.json`)).units; ok(x.length === CAM_COUNT.u && x.every(u => u.items.length === 8), `cam-${l}: ${x.length} bài ≠ ${CAM_COUNT.u} hoặc thiếu chỗ trống`); if (l !== 'vi') ok(!x.some(u => u.items.some(i => VI.test(i.x))), `cam-${l}: lời giải lẫn chữ Việt`); } }
 ok(loadToeic5().length >= 200, 'toeic5: thiếu dữ liệu Part 5 của app');
 const sm = fs.readFileSync(path.join(D, 'sitemap-tools.xml'), 'utf8'); ok((sm.match(/<loc>/g) || []).length === n, 'sitemap-tools: thiếu URL');
 ok(Object.keys(EXAMS).length === 6, 'EXAMS: thiếu cấp');
@@ -148,14 +151,14 @@ ok(fs.readFileSync('scripts/build-web.sh', 'utf8').includes('build-tools.mjs'), 
     const lvp = U.lvUrl[res.textContent], w2 = open(lvp, '/js/tools/level-test.js'); w2.localStorage.setItem('lk-tool-cefr', w.localStorage.getItem('lk-tool-cefr'));
     w2.eval(fs.readFileSync('web/js/tools/level-test.js', 'utf8')); ok(!w2.document.getElementById('you').hidden, `e2e ${lvp}: không hiện kết quả của người xem`);
   }
-  for (const lang of ['en', 'ar']) {   // TOEFL Reading: 1 lượt = 1 bài đọc + đủ câu của nó, có đoạn đọc hiển thị, điểm cuối
-    const p = toolPath(lang, 'toefl'), w = open(p, '/js/tools/toeic5.js'), d = w.document, U = JSON.parse(d.getElementById('tool-data').textContent);
+  for (const [kind, lang] of [['toefl', 'en'], ['toefl', 'ar'], ['cam', 'en'], ['cam', 'ja']]) {   // TOEFL Reading + Cambridge cloze: 1 lượt = 1 bài đọc + đủ câu của nó, có đoạn đọc hiển thị, điểm cuối
+    const p = toolPath(lang, kind), w = open(p, '/js/tools/toeic5.js'), d = w.document, U = JSON.parse(d.getElementById('tool-data').textContent);
     d.getElementById('qz-start').click(); for (let k = 0; k < 5; k++) await tick();
     ok(d.querySelector('#qz .psg div[lang="en"] p'), `e2e ${p}: không hiện bài đọc`);
     let n = 0; while (d.querySelector('#qz .opts button:not([disabled])') && n < 12) { d.querySelector('#qz .opts button').click(); const nx = d.getElementById('qz-next'); n++; nx.click(); }
     ok(n >= 2 && n <= 10 && /\d/.test((d.getElementById('qz-r') || {}).textContent || ''), `e2e ${p}: lượt ${n} câu, không có điểm`);
-    ok(d.querySelector(`#qz a[href="${U.app}"][data-hit="tool_toefl_app"]`), `e2e ${p}: thiếu deep-link app #/toefl`);
-    ok(JSON.parse(w.localStorage.getItem('lk-tool-toefl-seen') || '[]').length === n, `e2e ${p}: chưa ghi câu đã gặp`);
+    ok(d.querySelector(`#qz a[href="${U.app}"][data-hit="tool_${kind}_app"]`), `e2e ${p}: thiếu deep-link app #/toefl`);
+    ok(JSON.parse(w.localStorage.getItem(`lk-tool-${kind}-seen`) || '[]').length === n, `e2e ${p}: chưa ghi câu đã gặp`);
   }
   for (const lang of ['en', 'ja']) {
     const p = toolPath(lang, 'toeic'), w = open(p, '/js/tools/toeic5.js'), d = w.document, U = JSON.parse(d.getElementById('tool-data').textContent);

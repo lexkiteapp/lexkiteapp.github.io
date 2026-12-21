@@ -4,7 +4,8 @@
     "levelTest": "英语水平测试",
     "toeic": "TOEIC Part 5 练习",
     "band": "雅思分数计算器",
-    "toefl": "TOEFL 阅读练习"
+    "toefl": "TOEFL 阅读练习",
+    "cam": "剑桥 Use of English 练习"
   },
   "test": {
     "title": "免费英语水平测试（CEFR A1–C2）15 分钟出结果",
@@ -172,5 +173,20 @@
     "fullH": "想要完整的 TOEFL 练习？",
     "full": "Lexkite 应用还提供听力、写作、口语任务和 Complete the Words 练习，全部采用新版 TOEFL 题型。",
     "openApp": "在应用中练习 TOEFL"
+  },
+  "cam": {
+    "title": "剑桥 B2 First 与 C1 Advanced Use of English 练习 – 免费，附解析",
+    "desc": "免费剑桥英语 Reading and Use of English Part 1（选择填空）练习，适用于 B2 First 和 C1 Advanced：{u} 篇短文共 {n} 道原创题，即时评分，每题附解析。无需注册。",
+    "h1": "剑桥 Use of English 练习：选择填空",
+    "lead": "每组是一篇带八个空格的短文，仿照剑桥 B2 First 和 C1 Advanced 阅读与英语运用试卷的 Part 1。每个空选出最合适的词，再看解析。",
+    "facts": ["每组一篇短文", "{u} 篇短文共 {n} 个空", "每题都有解析", "免费 · 无需注册"],
+    "passage": "短文",
+    "tipsH": "如何快速做选择填空",
+    "tips": ["先通读全文了解大意，再回到每个空。", "多数空考查搭配、固定短语或短语动词。把每个选项代入空格，选读起来自然的，例如 <i>gain popularity</i>，而不是“win popularity”。", "看空格前后的词，找介词或语法结构；两个选项往往意思相近，但只有一个符合结构。"],
+    "aboutH": "关于这些题目",
+    "about": "所有短文和题目均为 Lexkite 团队仿照剑桥英语考试原创。Cambridge English、B2 First 和 C1 Advanced 是 Cambridge University Press & Assessment 的商标；本练习未获其认可。",
+    "fullH": "想要完整的剑桥练习？",
+    "full": "Lexkite 应用提供 A2 Key、B2 First 和 C1 Advanced 的完整模拟试卷，涵盖考试各部分，并附写作和口语评分指南。",
+    "openApp": "在应用中练习剑桥英语"
   }
 }

@@ -4,7 +4,8 @@
     "levelTest": "Test de niveau d'anglais",
     "toeic": "Entraînement TOEIC Part 5",
     "band": "Calculateur de note IELTS",
-    "toefl": "Entraînement TOEFL Reading"
+    "toefl": "Entraînement TOEFL Reading",
+    "cam": "Entraînement Use of English Cambridge"
   },
   "test": {
     "title": "Test de niveau d'anglais gratuit (CEFR A1–C2) – 15 min, résultat immédiat",
@@ -172,5 +173,20 @@
     "fullH": "Envie de l’entraînement TOEFL complet ?",
     "full": "L’appli Lexkite propose aussi des tâches de Listening, Writing et Speaking et un entraînement Complete the Words, le tout au nouveau format du TOEFL.",
     "openApp": "S’entraîner au TOEFL dans l’appli"
+  },
+  "cam": {
+    "title": "Entraînement Use of English Cambridge B2 First et C1 Advanced – gratuit, avec explications",
+    "desc": "Entraînement gratuit à Cambridge English Reading and Use of English Part 1 (texte à trous à choix multiples) pour B2 First et C1 Advanced : {n} questions originales sur {u} textes, correction immédiate et explication de chaque réponse. Sans inscription.",
+    "h1": "Entraînement Use of English Cambridge : texte à trous à choix multiples",
+    "lead": "Chaque série est un court texte à huit trous, dans le style de la Part 1 de l’épreuve Reading and Use of English du Cambridge B2 First et C1 Advanced. Pour chaque trou, choisissez le mot qui convient le mieux, puis lisez l’explication.",
+    "facts": ["Un texte par série", "{n} trous sur {u} textes", "Explication de chaque réponse", "Gratuit · sans inscription"],
+    "passage": "Texte",
+    "tipsH": "Comment réussir vite un texte à trous à choix multiples",
+    "tips": ["Lisez d’abord tout le texte pour saisir l’idée générale, puis revenez à chaque trou.", "La plupart des trous testent des collocations, des expressions figées ou des phrasal verbs. Essayez chaque option dans le trou et choisissez celle qui sonne naturel, par exemple <i>gain popularity</i>, pas « win popularity ».", "Regardez les mots avant et après le trou pour repérer une préposition ou une structure grammaticale ; deux options ont souvent presque le même sens, mais une seule convient à la structure."],
+    "aboutH": "À propos de ces questions",
+    "about": "Tous les textes et questions sont originaux et rédigés par l’équipe Lexkite dans le style des examens Cambridge English. Cambridge English, B2 First et C1 Advanced sont des marques de Cambridge University Press & Assessment ; cet entraînement n’est pas approuvé par eux.",
+    "fullH": "Envie de l’entraînement Cambridge complet ?",
+    "full": "L’appli Lexkite propose des tests complets pour A2 Key, B2 First et C1 Advanced, avec toutes les parties de l’examen et un guide de notation pour l’écrit et l’oral.",
+    "openApp": "S’entraîner à Cambridge dans l’appli"
   }
 }

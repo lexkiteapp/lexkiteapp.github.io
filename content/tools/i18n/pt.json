@@ -4,7 +4,8 @@
     "levelTest": "Teste de nível de inglês",
     "toeic": "Prática TOEIC Part 5",
     "band": "Calculadora de nota IELTS",
-    "toefl": "Simulado TOEFL Reading"
+    "toefl": "Simulado TOEFL Reading",
+    "cam": "Simulado Use of English Cambridge"
   },
   "test": {
     "title": "Teste de nível de inglês grátis (CEFR A1–C2) – 15 min, resultado na hora",
@@ -172,5 +173,20 @@
     "fullH": "Quer o treino completo de TOEFL?",
     "full": "O app Lexkite também tem tarefas de Listening, Writing e Speaking e treino de Complete the Words, tudo no novo formato do TOEFL.",
     "openApp": "Treine TOEFL no app"
+  },
+  "cam": {
+    "title": "Simulado Use of English Cambridge B2 First e C1 Advanced – grátis, com explicações",
+    "desc": "Simulado grátis de Cambridge English Reading and Use of English Part 1 (cloze de múltipla escolha) para B2 First e C1 Advanced: {n} questões originais em {u} textos, correção na hora e explicação de cada resposta. Sem cadastro.",
+    "h1": "Simulado Use of English Cambridge: cloze de múltipla escolha",
+    "lead": "Cada série é um texto curto com oito lacunas, no estilo da Part 1 da prova Reading and Use of English do Cambridge B2 First e C1 Advanced. Em cada lacuna escolha a palavra que melhor se encaixa e leia a explicação.",
+    "facts": ["Um texto por série", "{n} lacunas em {u} textos", "Explicação de cada resposta", "Grátis · sem cadastro"],
+    "passage": "Texto",
+    "tipsH": "Como resolver rápido o cloze de múltipla escolha",
+    "tips": ["Leia primeiro o texto inteiro para pegar a ideia geral e depois volte a cada lacuna.", "A maioria das lacunas testa colocações, expressões fixas ou phrasal verbs. Teste cada opção na lacuna e escolha a que soa natural, por exemplo <i>gain popularity</i>, não “win popularity”.", "Observe as palavras antes e depois da lacuna em busca de uma preposição ou estrutura gramatical; duas opções costumam ter quase o mesmo sentido, mas só uma combina com a estrutura."],
+    "aboutH": "Sobre estas questões",
+    "about": "Todos os textos e questões são originais e foram escritos pela equipe Lexkite no estilo dos exames Cambridge English. Cambridge English, B2 First e C1 Advanced são marcas da Cambridge University Press & Assessment; este simulado não tem o aval deles.",
+    "fullH": "Quer o treino completo de Cambridge?",
+    "full": "O app Lexkite tem simulados completos de A2 Key, B2 First e C1 Advanced, com todas as partes da prova e um guia de correção para escrita e fala.",
+    "openApp": "Treine Cambridge no app"
   }
 }
