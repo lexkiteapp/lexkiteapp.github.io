@@ -54,12 +54,13 @@ private val MUTED = ColorProvider(LKColors.light.onSurfaceVariant, LKColors.dark
 
 @androidx.compose.runtime.Composable
 private fun Body(t: L10n, s: WidgetState?) {
-    val open = actionStartActivity(Intent(Intent.ACTION_VIEW, Uri.parse(if (s?.word != null) "lexkite://word/${Uri.encode(s.word.word)}" else "lexkite://review")))
+    val w = s?.word   // local copy: no smart cast across modules
+    val open = actionStartActivity(Intent(Intent.ACTION_VIEW, Uri.parse(if (w != null) "lexkite://word/${Uri.encode(w.word)}" else "lexkite://review")))
     Column(GlanceModifier.fillMaxSize().background(BG).padding(14.dp).clickable(open)) {
-        if (s?.word != null) {
-            Text(s.word.word, style = TextStyle(color = INK, fontSize = 22.sp, fontWeight = FontWeight.Bold), maxLines = 1)
-            if (s.word.ipa.isNotBlank()) Text(s.word.ipa, style = TextStyle(color = MUTED, fontSize = 13.sp), maxLines = 1)
-            Text(s.word.def, style = TextStyle(color = INK, fontSize = 13.sp), maxLines = 2)
+        if (w != null) {
+            Text(w.word, style = TextStyle(color = INK, fontSize = 22.sp, fontWeight = FontWeight.Bold), maxLines = 1)
+            if (w.ipa.isNotBlank()) Text(w.ipa, style = TextStyle(color = MUTED, fontSize = 13.sp), maxLines = 1)
+            Text(w.def, style = TextStyle(color = INK, fontSize = 13.sp), maxLines = 2)
             Spacer(GlanceModifier.padding(top = 6.dp))
         }
         if (s != null) Row {
