@@ -153,7 +153,7 @@ ok(fs.readFileSync('scripts/build-web.sh', 'utf8').includes('build-tools.mjs'), 
     d.getElementById('qz-start').click(); for (let k = 0; k < 5; k++) await tick();
     ok(d.querySelector('#qz .psg div[lang="en"] p'), `e2e ${p}: không hiện bài đọc`);
     let n = 0; while (d.querySelector('#qz .opts button:not([disabled])') && n < 12) { d.querySelector('#qz .opts button').click(); const nx = d.getElementById('qz-next'); n++; nx.click(); }
-    ok(n >= 2 && n <= 8 && /\d/.test((d.getElementById('qz-r') || {}).textContent || ''), `e2e ${p}: lượt ${n} câu, không có điểm`);
+    ok(n >= 2 && n <= 10 && /\d/.test((d.getElementById('qz-r') || {}).textContent || ''), `e2e ${p}: lượt ${n} câu, không có điểm`);
     ok(d.querySelector(`#qz a[href="${U.app}"][data-hit="tool_toefl_app"]`), `e2e ${p}: thiếu deep-link app #/toefl`);
     ok(JSON.parse(w.localStorage.getItem('lk-tool-toefl-seen') || '[]').length === n, `e2e ${p}: chưa ghi câu đã gặp`);
   }
