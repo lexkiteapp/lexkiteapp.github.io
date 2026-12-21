@@ -83,6 +83,26 @@ ok(res.at(-1).some(x => x.key === 'sustainable'), 'gợi ý "sustainable" có m�
 ok(res.every((r, i) => r.every(x => x.key.startsWith(qs[i]))), 'gợi ý luôn đúng tiền tố đang gõ');
 const one = Object.keys(INDEX).filter(k => k.startsWith('co')).sort().slice(0, 6); eq((await Lex.suggest('co', 6)).map(x => x.key), one, 'gợi ý "co" = 6 khóa đầu theo thứ tự');
 
+// 5b) Thuộc tính (hạt giống cố định): với MỌI tiền tố lấy từ khóa thật, gợi ý = n khóa đầu của phép duyệt cả kho (đúng thứ tự, không sót mục nằm ở mảnh kế, không trùng);
+//     và tra từ chịu được cách gõ ngoài đời (HOA, thừa dấu cách, nháy cong, bỏ dấu) → về đúng mục đó
+{
+  let sd = 20261221; const R = () => { sd = (sd + 0x6D2B79F5) | 0; let x = Math.imul(sd ^ (sd >>> 15), 1 | sd); x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x; return ((x ^ (x >>> 14)) >>> 0) / 4294967296; };
+  const keys = idx.c.flatMap(([, id]) => Object.keys(JSON.parse(fs.readFileSync(path.join(OUT, 'data/lex/c/' + id + '.json'), 'utf8')).e)).sort(); let bad = 0, miss = 0, first = ''; // khóa ĐÃ chuẩn hóa trong mảnh
+  ok(keys.length === Object.keys(INDEX).length && new Set(keys).size === keys.length, `mảnh giữ đủ ${keys.length} khóa, không trùng`);
+  for (let i = 0; i < 1500; i++) {
+    const k = keys[Math.floor(R() * keys.length)], q = k.slice(0, 1 + Math.floor(R() * Math.min(7, k.length))).trim(), nn = 1 + Math.floor(R() * 12);
+    const want = keys.filter(x => x.startsWith(q)).slice(0, nn), got = (await Lex.suggest(i % 3 ? q : ' ' + q.toUpperCase() + '  ', nn)).map(x => x.key);
+    if (got.join('|') !== want.join('|')) { bad++; first = first || `${JSON.stringify(q)}×${nn}: ${got.join('|').slice(0, 80)} ≠ ${want.join('|').slice(0, 80)}`; }
+  }
+  ok(bad === 0, `gợi ý = duyệt cả kho trên 1500 tiền tố ngẫu nhiên (${bad} lệch; ${first})`);
+  for (let i = 0; i < 1500; i++) {
+    const k = keys[Math.floor(R() * keys.length)];
+    for (const v of [k.toUpperCase(), '  ' + k.replace(/ /g, '   ') + ' ', k.replace(/'/g, '’'), k.replace(/-/g, '–')]) { const r = await Lex.get(v); if (!r || r.key !== k) { miss++; first = first || `${JSON.stringify(v)} → ${r && r.key}`; } }
+    const fd = k.normalize('NFD').replace(/[̀-ͯ]/g, ''); if (fd !== k) { const r = await Lex.get(fd); if (!r) { miss++; first = first || `bỏ dấu ${fd} → không thấy`; } }
+  }
+  ok(miss === 0, `tra từ chịu HOA / thừa dấu cách / nháy cong / gạch dài / bỏ dấu trên 1500 khóa ngẫu nhiên (${miss} trượt; ${first})`);
+}
+
 // 6) Phiên bản: kho đổi → mục lục mới → dữ liệu mới (không trả bản cũ), mảnh cũ không còn trong mục lục
 const OUT2 = fs.mkdtempSync(path.join(os.tmpdir(), 'lex2-'));
 fs.cpSync(OUT, OUT2, { recursive: true });
