@@ -20,7 +20,7 @@ const FUNC = /^(det|prep|conj|pron|aux|modal|art|num|int|interj|phr ?v|phrv|idio
 const words = s => String(s || '').trim().split(/\s+/).filter(Boolean);
 const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 // Cụm nhiều từ: mọi từ của cụm phải có (từng từ chấp nhận dạng biến đổi), từ đầu tiên cho phép chia (go through → went through)
-export const hasForm = (head, s) => { const ws = words(head.replace(/\b(sb|sth|one's|someone|something)\b/g, '')); return ws.length > 0 && ws.every(w => has(w, s)); };
+export const hasForm = (head, s) => { let ws = words(head.replace(/\b(sb|sth|one's|someone|something)\b/g, '')); if (!ws.length) ws = words(head); return ws.length > 0 && ws.every(w => has(w, s)); };
 
 export function checkEntry(k, e, ctx) {
   const errs = [], E = m => errs.push(`${k}: ${m}`);
