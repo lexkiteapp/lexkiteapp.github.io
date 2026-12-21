@@ -32,6 +32,13 @@ for (const base of [process.env.SHELL_BASE, 'origin/main', 'real/main'].filter(B
   if (b.shellGz && budget.shellGz > b.shellGz) errs.push(`budget.shellGz ${budget.shellGz} > ${b.shellGz} của ${base} – trần khung không được nâng; gọt byte khỏi khung (PR thêm vào khung phải gọt bằng nhau)`);
   break;
 }
+// 1d) Khung app.js (byte thô) CHỈ ĐI XUỐNG (ROADMAP BA0–6: ≤ 140 KB, đích kế ≤ 130 KB): khoá thành quả tách khối; thêm mã vào app.js ⇒ chuyển khối khác ra gói lười bằng nhau
+{ const appB = fs.statSync('web/js/app.js').size; if (budget.appJs && appB > budget.appJs) errs.push(`web/js/app.js ${appB} B > trần ${budget.appJs} B – chuyển khối ít dùng sang gói tải lười (xem docs/plans/b3-split-plan.md), không nâng budget.appJs`); }
+for (const base of [process.env.SHELL_BASE, 'origin/main', 'real/main'].filter(Boolean)) {
+  let b; try { b = JSON.parse(execFileSync('git', ['show', `${base}:${B}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })); } catch (e) { continue; }
+  if (b.appJs && budget.appJs > b.appJs) errs.push(`budget.appJs ${budget.appJs} > ${b.appJs} của ${base} – trần app.js không được nâng`);
+  break;
+}
 // 2) + 3) File JS
 const LB = learnerBytes('.'), total = LB.learner, big = []; // 5/11: nền + gói ngôn ngữ LỚN NHẤT (người học thật tải)
 const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else if (p.endsWith('.js')) {
