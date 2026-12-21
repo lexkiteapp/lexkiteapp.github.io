@@ -84,20 +84,36 @@
   // ---------- Gộp dữ liệu ----------
   const activity = c => Math.max(c.srs && c.srs.last || 0, c.added || 0, c.mod || 0);
   const arr = x => Array.isArray(x) ? x : []; // dữ liệu hỏng/bản cũ: contexts/rl không phải mảng → coi như rỗng (một thẻ hỏng không được chặn cả lần đồng bộ)
+  // Gộp THEO TRƯỜNG (hai thanh ghi "ghi sau thắng" độc lập – đồng hồ ở core.js Cards.fc / Cards.sc):
+  //   · các trường (nghĩa, ghi chú, ngữ cảnh, added…) lấy của bên sửa trường mới hơn (fm); · srs lấy của bên ghi srs mới hơn (sm – ôn, đặt lại, hoàn tác).
+  // Sửa ghi chú ở máy này không còn đè lượt ôn ở máy kia, và ngược lại. Hòa đồng hồ → so chuỗi ổn định (giao hoán, kết hợp, lũy đẳng).
+  // Kết quả luôn mang fm/sm và mod = max(fm, sm) ≥ mod hai bên → bản app cũ (gộp nguyên thẻ theo hoạt động) không bao giờ coi bản gộp là cũ hơn.
+  // Đồng hồ thẻ – PHẢI trùng core.js (stamp): có dấu khi mod === max(fm, sm); không dấu (thẻ cũ / app cũ ghi) → trường theo hoạt động (luật cũ), srs theo srs.last
+  const cnum = x => (typeof x === 'number' && isFinite(x) ? x : 0);
+  const stamped = c => typeof c.fm === 'number' && typeof c.sm === 'number' && c.mod === Math.max(c.fm, c.sm);
+  const fc = c => (stamped(c) ? c.fm : Math.max(cnum(c.srs && c.srs.last), cnum(c.added), cnum(c.mod))); // không dấu: đúng "hoạt động" của luật cũ
+  const sc = c => (stamped(c) ? c.sm : cnum(c.srs && c.srs.last));
+  const fpart = c => { const { srs, rl, mod, fm, sm, ...rest } = c; return rest; };
+  const tkey = c => { const { contexts, ...rest } = fpart(c); return rest; }; // khóa phân xử khi hòa: bỏ contexts (đằng nào cũng hợp; bản qua mạng có thể thêm contexts: [])
   function mergeCards(a, b, deleted = {}) {
     const out = Object.assign(Object.create(null), a); // không kế thừa prototype (thẻ "constructor"…)
     for (const [k, c] of Object.entries(b)) {
       if (!c || typeof c !== 'object') continue; // mục rỗng/hỏng từ thiết bị khác: bỏ, giữ bản hiện có
       const mine = out[k];
       if (!mine || typeof mine !== 'object') { out[k] = c; continue; }
-      // Hòa giờ → so chuỗi ổn định: gộp thứ tự nào cũng cùng kết quả
-      const remoteWins = activity(c) > activity(mine) || (activity(c) === activity(mine) && stable(c) > stable(mine));
-      const win = { ...(remoteWins ? c : mine) };
-      const lose = remoteWins ? mine : c;
-      const cx = [...arr(win.contexts), ...arr(lose.contexts).filter(x => !arr(win.contexts).some(y => y && x && y.text === x.text))].slice(0, 5);
-      if (cx.length || Array.isArray(win.contexts)) win.contexts = cx; // không thêm contexts: [] → gộp lũy đẳng, không "đổi" giả
+      if (stable(mine) === stable(c)) continue; // giống hệt → giữ nguyên (lũy đẳng, không thêm dấu)
+      const fm = Math.max(fc(mine), fc(c)), sm = Math.max(sc(mine), sc(c));
+      const tm = stable(tkey(mine)), tc = stable(tkey(c)); // hòa đồng hồ → so trường; trường cũng giống → so ngữ cảnh (thứ tự hợp "bên thắng trước" phải xác định)
+      const fRemote = fc(c) > fc(mine) || (fc(c) === fc(mine) && (tc > tm || (tc === tm && stable(arr(c.contexts)) > stable(arr(mine.contexts)))));
+      const sRemote = sc(c) > sc(mine) || (sc(c) === sc(mine) && stable(c.srs == null ? null : c.srs) > stable(mine.srs == null ? null : mine.srs));
+      const fw = fRemote ? c : mine, fl = fRemote ? mine : c, srs = (sRemote ? c : mine).srs;
+      const win = { ...fpart(fw) };
+      if (srs !== undefined) win.srs = srs;
+      const cx = [...arr(fw.contexts), ...arr(fl.contexts).filter(x => !arr(fw.contexts).some(y => y && x && y.text === x.text))].slice(0, 5);
+      if (cx.length || Array.isArray(mine.contexts) || Array.isArray(c.contexts)) win.contexts = cx; else delete win.contexts; // có ở bên nào thì giữ (đối xứng); không bên nào có → không thêm contexts: []
       const rl = [...new Set([...arr(mine.rl), ...arr(c.rl)])].sort((x, y) => x - y).slice(-50); // nhật ký ôn: hợp 2 máy
       if (rl.length) win.rl = rl;
+      win.fm = fm; win.sm = sm; win.mod = Math.max(fm, sm);
       out[k] = win;
     }
     // Thẻ đã xóa (ở bất kỳ thiết bị nào) sau lần hoạt động cuối → bỏ

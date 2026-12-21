@@ -52,21 +52,44 @@ object SyncMerge {
     /** `stable(v)` – JSON with sorted keys; ties broken by plain UTF-16 string compare. */
     fun stable(v: JsonElement?): String = Js.stringify(v, sortKeys = true)
 
+    // Card clocks – same as web/js/sync.js stamped / fc / sc (and core.js stamp): a card is "stamped" when mod === max(fm, sm).
+    // fm = last field edit, sm = last srs write. Unstamped (old card / old app wrote it) → fields by activity (old rule), srs by srs.last.
+    private fun cnum(e: JsonElement?): Double { if (!Js.isNumber(e)) return 0.0; val d = Js.num(e); return if (d.isNaN() || d.isInfinite()) 0.0 else d }
+    private fun stamped(c: JsonElement?): Boolean {
+        val f = prop(c, "fm"); val s = prop(c, "sm"); val m = prop(c, "mod")
+        return Js.isNumber(f) && Js.isNumber(s) && Js.isNumber(m) && Js.num(m) == java.lang.Math.max(Js.num(f), Js.num(s))
+    }
+    fun fc(c: JsonElement?): Double = if (stamped(c)) cnum(prop(c, "fm")) else java.lang.Math.max(java.lang.Math.max(cnum(prop(prop(c, "srs"), "last")), cnum(prop(c, "added"))), cnum(prop(c, "mod")))
+    fun sc(c: JsonElement?): Double = if (stamped(c)) cnum(prop(c, "sm")) else cnum(prop(prop(c, "srs"), "last"))
+    /** card without srs / rl / mod / fm / sm */
+    private fun fpart(c: JsonObject): LinkedHashMap<String, JsonElement> = LinkedHashMap<String, JsonElement>(c).apply { for (k in listOf("srs", "rl", "mod", "fm", "sm")) remove(k) }
+    /** tie-break key: fpart without contexts (they are unioned anyway) */
+    private fun tkey(c: JsonObject): String = stable(JsonObject(fpart(c).apply { remove("contexts") }))
+
+    /**
+     * Field-level merge: two independent last-writer-wins registers – fields by [fc], srs by [sc]; ties → stable-string compare.
+     * The result always carries fm / sm and mod = max(fm, sm) ≥ both inputs' mod.
+     */
     fun mergeCards(a: Map<String, JsonObject>, b: Map<String, JsonObject>, deleted: Map<String, JsonElement> = emptyMap()): Map<String, JsonObject> {
         val out = LinkedHashMap(a)
         for ((k, c) in b) {
             val mine = out[k]
             if (mine == null) { out[k] = c; continue }
-            val ac = activity(c); val am = activity(mine)
-            val remoteWins = ac > am || (ac == am && stable(c) > stable(mine))
-            val win = LinkedHashMap<String, JsonElement>(if (remoteWins) c else mine)
-            val lose = if (remoteWins) mine else c
-            val wc = arr(win["contexts"]); val lc = arr(lose["contexts"])
-            val merged = wc + lc.filter { x -> wc.none { y -> Js.strictEq(prop(y, "text"), prop(x, "text")) } }
-            win["contexts"] = JsonArray(merged.take(5))
+            if (stable(mine) == stable(c)) continue // identical → keep as is (idempotent, no stamps added)
+            val fm = java.lang.Math.max(fc(mine), fc(c)); val sm = java.lang.Math.max(sc(mine), sc(c))
+            val tm = tkey(mine); val tc = tkey(c)
+            val fRemote = fc(c) > fc(mine) || (fc(c) == fc(mine) && (tc > tm || (tc == tm && stable(JsonArray(arr(c["contexts"]))) > stable(JsonArray(arr(mine["contexts"]))))))
+            val sRemote = sc(c) > sc(mine) || (sc(c) == sc(mine) && stable(c["srs"] ?: JsonNull) > stable(mine["srs"] ?: JsonNull))
+            val fw = if (fRemote) c else mine; val fl = if (fRemote) mine else c
+            val win = fpart(fw)
+            (if (sRemote) c else mine)["srs"]?.let { win["srs"] = it }
+            val wc = arr(fw["contexts"]); val lc = arr(fl["contexts"])
+            val cx = (wc + lc.filter { x -> wc.none { y -> truthy(y) && truthy(x) && Js.strictEq(prop(y, "text"), prop(x, "text")) } }).take(5)
+            if (cx.isNotEmpty() || mine["contexts"] is JsonArray || c["contexts"] is JsonArray) win["contexts"] = JsonArray(cx) else win.remove("contexts")
             // review log (card.rl): union of both sides, newest 50
             val rl = (arr(mine["rl"]) + arr(c["rl"])).distinctBy { Js.num(it) }.sortedBy { Js.num(it) }
             if (rl.isNotEmpty()) win["rl"] = JsonArray(rl.takeLast(50))
+            win["fm"] = Js.number(fm); win["sm"] = Js.number(sm); win["mod"] = Js.number(java.lang.Math.max(fm, sm))
             out[k] = JsonObject(win)
         }
         for ((k, t) in deleted) { val c = out[k]; if (c != null && activity(c) < Js.num(t)) out.remove(k) }

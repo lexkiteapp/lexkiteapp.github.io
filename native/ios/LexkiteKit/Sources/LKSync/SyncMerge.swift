@@ -48,22 +48,44 @@ public enum SyncMerge {
         return JSON.jsMax(last, JSON.orZero(c["added"]), JSON.orZero(c["mod"]))
     }
 
+    // Card clocks – same as web/js/sync.js stamped / fc / sc (and core.js stamp): a card is "stamped" when mod === max(fm, sm).
+    // fm = last field edit, sm = last srs write. Unstamped (old card / old app wrote it) → fields by activity (old rule), srs by srs.last.
+    private static func cnum(_ v: JSON?) -> Double { if case .number(let n)? = v, n.isFinite { return n }; return 0 }
+    private static func stamped(_ c: JSON) -> Bool {
+        guard case .number(let f)? = c["fm"], case .number(let s)? = c["sm"], case .number(let m)? = c["mod"] else { return false }
+        return m == JSON.jsMax(f, s)
+    }
+    static func fc(_ c: JSON) -> Double { stamped(c) ? cnum(c["fm"]) : JSON.jsMax(cnum(c["srs"]?["last"]), cnum(c["added"]), cnum(c["mod"])) }
+    static func sc(_ c: JSON) -> Double { stamped(c) ? cnum(c["sm"]) : cnum(c["srs"]?["last"]) }
+    /// card without srs / rl / mod / fm / sm
+    private static func fpart(_ c: JSON) -> [String: JSON] { var o = JSON.spread(c); for k in ["srs", "rl", "mod", "fm", "sm"] { o[k] = nil }; return o }
+    /// tie-break key: fpart without contexts (they are unioned anyway)
+    private static func tkey(_ c: JSON) -> JSON { var o = fpart(c); o["contexts"] = nil; return .object(o) }
+
+    /// Field-level merge: two independent last-writer-wins registers – fields by `fc`, srs by `sc`; ties → stable-string compare.
+    /// The result always carries fm / sm and mod = max(fm, sm) ≥ both inputs' mod.
     public static func mergeCards(_ a: [String: JSON], _ b: [String: JSON], deleted: [String: Double] = [:]) -> [String: JSON] {
         var out = a
         for (k, c) in b {
             guard let mine = out[k] else { out[k] = c; continue }
-            let ac = activity(c), am = activity(mine)
-            // tie on activity → compare the stable JSON text so two devices merging in any order agree
-            let remoteWins = ac > am || (ac == am && JSON.utf16Less(mine.stableString, c.stableString))
-            var win = JSON.spread(remoteWins ? c : mine)
-            let lose = remoteWins ? mine : c
-            // `[...(win.contexts || []), ...(lose.contexts || []).filter(x => !(win.contexts || []).some(y => y.text === x.text))].slice(0, 5)`
-            let winCtx = win["contexts"]?.array ?? [], lc = lose["contexts"]?.array ?? []
-            let extra = lc.filter { x in !winCtx.contains { y in textOf(y) == textOf(x) } }
-            win["contexts"] = .array(Array((winCtx + extra).prefix(5)))
+            if mine.stableString == c.stableString { continue } // identical → keep as is (idempotent, no stamps added)
+            let fm = JSON.jsMax(fc(mine), fc(c)), sm = JSON.jsMax(sc(mine), sc(c))
+            let tm = tkey(mine).stableString, tc = tkey(c).stableString
+            let cm = JSON.array(mine["contexts"]?.array ?? []).stableString, cc = JSON.array(c["contexts"]?.array ?? []).stableString
+            let fRemote = fc(c) > fc(mine) || (fc(c) == fc(mine) && (JSON.utf16Less(tm, tc) || (tm == tc && JSON.utf16Less(cm, cc))))
+            let sRemote = sc(c) > sc(mine) || (sc(c) == sc(mine) && JSON.utf16Less((mine["srs"] ?? .null).stableString, (c["srs"] ?? .null).stableString))
+            let fw = fRemote ? c : mine, fl = fRemote ? mine : c
+            var win = fpart(fw)
+            if let srs = (sRemote ? c : mine)["srs"] { win["srs"] = srs }
+            // `[...arr(fw.contexts), ...arr(fl.contexts).filter(x => !arr(fw.contexts).some(y => y && x && y.text === x.text))].slice(0, 5)`
+            let winCtx = fw["contexts"]?.array ?? [], lc = fl["contexts"]?.array ?? []
+            let extra = lc.filter { x in !winCtx.contains { y in y.truthy && x.truthy && textOf(y) == textOf(x) } }
+            let cx = Array((winCtx + extra).prefix(5))
+            if !cx.isEmpty || mine["contexts"]?.array != nil || c["contexts"]?.array != nil { win["contexts"] = .array(cx) } else { win["contexts"] = nil }
             // review log (card.rl): union of both sides, newest 50
             let rl = Set(((mine["rl"]?.array ?? []) + (c["rl"]?.array ?? [])).map { JSON.orZero($0) }).sorted()
             if !rl.isEmpty { win["rl"] = .array(rl.suffix(50).map { .number($0) }) }
+            win["fm"] = .number(fm); win["sm"] = .number(sm); win["mod"] = .number(JSON.jsMax(fm, sm))
             out[k] = .object(win)
         }
         // deleted on any device after the card's last activity → drop

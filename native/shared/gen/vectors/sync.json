@@ -164,6 +164,8 @@
               "D": 4.5
             },
             "mod": 1770120000000,
+            "fm": 1769774400000,
+            "sm": 1770120000000,
             "L": 1
           },
           "kerfuffle": {
@@ -241,6 +243,8 @@
               "D": 4.5
             },
             "mod": 1770120000000,
+            "fm": 1769774400000,
+            "sm": 1770120000000,
             "L": 1
           },
           "kerfuffle": {
@@ -340,7 +344,9 @@
               "S": 7.488,
               "D": 4.51
             },
-            "mod": 1771675200000
+            "mod": 1771675200000,
+            "fm": 1771502400000,
+            "sm": 1771675200000
           }
         },
         "deleted": {},
@@ -430,7 +436,9 @@
               "S": 7.488,
               "D": 4.51
             },
-            "mod": 1771675200000
+            "mod": 1771675200000,
+            "fm": 1771502400000,
+            "sm": 1771675200000
           }
         },
         "deleted": {},
@@ -702,6 +710,8 @@
               "D": 5.273
             },
             "mod": 1769083200000,
+            "fm": 1768910400000,
+            "sm": 1769083200000,
             "L": 1
           }
         },
@@ -752,6 +762,8 @@
               "D": 6.775
             },
             "mod": 1769428800000,
+            "fm": 1768910400000,
+            "sm": 1769428800000,
             "L": 1
           }
         },
@@ -801,6 +813,8 @@
               "S": 1.66,
               "D": 6.775
             },
+            "fm": 1768910400000,
+            "sm": 1769428800000,
             "mod": 1769428800000,
             "L": 1
           }
@@ -873,7 +887,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           }
         },
         "deleted": {},
@@ -931,7 +947,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1771934400000
+            "mod": 1771934400000,
+            "fm": 1771934400000,
+            "sm": 0
           }
         },
         "deleted": {},
@@ -989,6 +1007,8 @@
               "last": null,
               "step": 0
             },
+            "fm": 1772280000000,
+            "sm": 0,
             "mod": 1772280000000
           }
         },
@@ -1060,7 +1080,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772107200000
+            "mod": 1772107200000,
+            "fm": 1772107200000,
+            "sm": 0
           }
         },
         "deleted": {},
@@ -1118,7 +1140,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772107200000
+            "mod": 1772107200000,
+            "fm": 1772107200000,
+            "sm": 0
           }
         },
         "deleted": {},
@@ -1176,7 +1200,991 @@
               "last": null,
               "step": 0
             },
+            "fm": 1772107200000,
+            "sm": 0,
             "mod": 1772107200000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "unitDone": {},
+          "freezes": 0,
+          "freezeAt": 0,
+          "frozen": {},
+          "listenDone": {},
+          "grammarDone": {},
+          "pronDone": {},
+          "listenBest": {},
+          "rtype": {},
+          "readDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      }
+    },
+    {
+      "name": "same card (field-level): local reviewed, remote edited the note later → local srs + remote note",
+      "local": {
+        "cards": {
+          "kerfuffle": {
+            "word": "kerfuffle",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của kerfuffle",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 4,
+              "reps": 1,
+              "lapses": 0,
+              "due": 1772510400000,
+              "last": 1772193600000,
+              "step": 0,
+              "S": 4.467,
+              "D": 5.273
+            },
+            "mod": 1772193600000,
+            "fm": 1770638400000,
+            "sm": 1772193600000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "remote": {
+        "cards": {
+          "kerfuffle": {
+            "word": "kerfuffle",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của kerfuffle",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "note": "remote note",
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 0,
+              "reps": 0,
+              "lapses": 0,
+              "due": 1770638400000,
+              "last": null,
+              "step": 0
+            },
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "out": {
+        "cards": {
+          "kerfuffle": {
+            "word": "kerfuffle",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của kerfuffle",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "note": "remote note",
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 4,
+              "reps": 1,
+              "lapses": 0,
+              "due": 1772510400000,
+              "last": 1772193600000,
+              "step": 0,
+              "S": 4.467,
+              "D": 5.273
+            },
+            "fm": 1772280000000,
+            "sm": 1772193600000,
+            "mod": 1772280000000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "unitDone": {},
+          "freezes": 0,
+          "freezeAt": 0,
+          "frozen": {},
+          "listenDone": {},
+          "grammarDone": {},
+          "pronDone": {},
+          "listenBest": {},
+          "rtype": {},
+          "readDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      }
+    },
+    {
+      "name": "same card (field-level): local edited the note, remote reviewed later → local note + remote srs",
+      "local": {
+        "cards": {
+          "kerfuffle": {
+            "word": "kerfuffle",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của kerfuffle",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "note": "local note",
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 0,
+              "reps": 0,
+              "lapses": 0,
+              "due": 1770638400000,
+              "last": null,
+              "step": 0
+            },
+            "mod": 1772107200000,
+            "fm": 1772107200000,
+            "sm": 0
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "remote": {
+        "cards": {
+          "kerfuffle": {
+            "word": "kerfuffle",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của kerfuffle",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 7,
+              "reps": 1,
+              "lapses": 0,
+              "due": 1772856000000,
+              "last": 1772280000000,
+              "step": 0,
+              "S": 7.488,
+              "D": 4.51
+            },
+            "mod": 1772280000000,
+            "fm": 1770638400000,
+            "sm": 1772280000000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "out": {
+        "cards": {
+          "kerfuffle": {
+            "word": "kerfuffle",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của kerfuffle",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "note": "local note",
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 7,
+              "reps": 1,
+              "lapses": 0,
+              "due": 1772856000000,
+              "last": 1772280000000,
+              "step": 0,
+              "S": 7.488,
+              "D": 4.51
+            },
+            "fm": 1772107200000,
+            "sm": 1772280000000,
+            "mod": 1772280000000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "unitDone": {},
+          "freezes": 0,
+          "freezeAt": 0,
+          "frozen": {},
+          "listenDone": {},
+          "grammarDone": {},
+          "pronDone": {},
+          "listenBest": {},
+          "rtype": {},
+          "readDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      }
+    },
+    {
+      "name": "same card (field-level): card reset (srs.last null) written later beats an older review",
+      "local": {
+        "cards": {
+          "brouhaha": {
+            "word": "brouhaha",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của brouhaha",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 0,
+              "reps": 0,
+              "lapses": 0,
+              "due": 1772280000000,
+              "last": null,
+              "step": 0
+            },
+            "mod": 1772280000000,
+            "fm": 1770638400000,
+            "sm": 1772280000000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "remote": {
+        "cards": {
+          "brouhaha": {
+            "word": "brouhaha",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của brouhaha",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 4,
+              "reps": 1,
+              "lapses": 0,
+              "due": 1772337600000,
+              "last": 1772020800000,
+              "step": 0,
+              "S": 4.467,
+              "D": 5.273
+            },
+            "mod": 1772020800000,
+            "fm": 1770638400000,
+            "sm": 1772020800000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "out": {
+        "cards": {
+          "brouhaha": {
+            "word": "brouhaha",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của brouhaha",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 0,
+              "reps": 0,
+              "lapses": 0,
+              "due": 1772280000000,
+              "last": null,
+              "step": 0
+            },
+            "fm": 1770638400000,
+            "sm": 1772280000000,
+            "mod": 1772280000000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "unitDone": {},
+          "freezes": 0,
+          "freezeAt": 0,
+          "frozen": {},
+          "listenDone": {},
+          "grammarDone": {},
+          "pronDone": {},
+          "listenBest": {},
+          "rtype": {},
+          "readDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      }
+    },
+    {
+      "name": "same card (field-level): both clocks tie → stable-string tie-break per register",
+      "local": {
+        "cards": {
+          "brouhaha": {
+            "word": "brouhaha",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của brouhaha",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "note": "aaa",
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 9,
+              "reps": 2,
+              "lapses": 0,
+              "due": 1772712000000,
+              "last": 1771934400000,
+              "step": 0,
+              "S": 9,
+              "D": 5
+            },
+            "mod": 1771934400000,
+            "fm": 1771934400000,
+            "sm": 1771934400000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "remote": {
+        "cards": {
+          "brouhaha": {
+            "word": "brouhaha",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của brouhaha",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "note": "zzz",
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 3,
+              "reps": 1,
+              "lapses": 0,
+              "due": 1772193600000,
+              "last": 1771934400000,
+              "step": 0,
+              "S": 3,
+              "D": 5
+            },
+            "mod": 1771934400000,
+            "fm": 1771934400000,
+            "sm": 1771934400000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "out": {
+        "cards": {
+          "brouhaha": {
+            "word": "brouhaha",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của brouhaha",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "note": "zzz",
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 9,
+              "reps": 2,
+              "lapses": 0,
+              "due": 1772712000000,
+              "last": 1771934400000,
+              "step": 0,
+              "S": 9,
+              "D": 5
+            },
+            "fm": 1771934400000,
+            "sm": 1771934400000,
+            "mod": 1771934400000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "unitDone": {},
+          "freezes": 0,
+          "freezeAt": 0,
+          "frozen": {},
+          "listenDone": {},
+          "grammarDone": {},
+          "pronDone": {},
+          "listenBest": {},
+          "rtype": {},
+          "readDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      }
+    },
+    {
+      "name": "same card (field-level): old app wrote over a stamped card (mod ≠ max(fm, sm)) → old activity rule for it",
+      "local": {
+        "cards": {
+          "hullabaloo": {
+            "word": "hullabaloo",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của hullabaloo",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "note": "web",
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 0,
+              "reps": 0,
+              "lapses": 0,
+              "due": 1771848600000,
+              "last": 1771848000000,
+              "step": 1,
+              "S": 3.173,
+              "D": 5.282
+            },
+            "mod": 1772107200000,
+            "fm": 1772107200000,
+            "sm": 1771848000000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "remote": {
+        "cards": {
+          "hullabaloo": {
+            "word": "hullabaloo",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của hullabaloo",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "note": "old app",
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 0,
+              "reps": 0,
+              "lapses": 0,
+              "due": 1771589400000,
+              "last": 1771588800000,
+              "step": 1,
+              "S": 3.173,
+              "D": 5.282
+            },
+            "mod": 1772280000000,
+            "fm": 1770638400000,
+            "sm": 1771588800000
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "out": {
+        "cards": {
+          "hullabaloo": {
+            "word": "hullabaloo",
+            "ipa": "",
+            "pos": "",
+            "vi": "nghĩa của hullabaloo",
+            "def": "",
+            "ex": "",
+            "col": [],
+            "syn": [],
+            "level": "",
+            "topic": "mine",
+            "emoji": "📘",
+            "imageCredit": null,
+            "note": "old app",
+            "added": 1770638400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 0,
+              "reps": 0,
+              "lapses": 0,
+              "due": 1771848600000,
+              "last": 1771848000000,
+              "step": 1,
+              "S": 3.173,
+              "D": 5.282
+            },
+            "fm": 1772280000000,
+            "sm": 1771848000000,
+            "mod": 1772280000000
           }
         },
         "deleted": {},
@@ -1242,6 +2250,8 @@
               206,
               311
             ],
+            "fm": 1768910400000,
+            "sm": 1771934400000,
             "L": 1
           }
         },
@@ -1294,6 +2304,8 @@
               100,
               250
             ],
+            "fm": 1768910400000,
+            "sm": 1772280000000,
             "L": 1
           }
         },
@@ -1341,13 +2353,15 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000,
             "rl": [
               100,
               206,
               250,
               311
             ],
+            "fm": 1768910400000,
+            "sm": 1772280000000,
+            "mod": 1772280000000,
             "L": 1
           }
         },
@@ -1423,6 +2437,8 @@
               "step": 0
             },
             "mod": 1770206460000,
+            "fm": 1770206460000,
+            "sm": 0,
             "L": 1
           }
         },
@@ -1487,6 +2503,8 @@
               "D": 5.282
             },
             "mod": 1770638400000,
+            "fm": 1770206460000,
+            "sm": 1770638400000,
             "L": 1
           }
         },
@@ -1562,6 +2580,8 @@
               "S": 3.173,
               "D": 5.282
             },
+            "fm": 1770206460000,
+            "sm": 1770638400000,
             "mod": 1770638400000,
             "L": 1
           }
@@ -1650,6 +2670,8 @@
               "step": 0
             },
             "mod": 1770206580000,
+            "fm": 1770206580000,
+            "sm": 0,
             "L": 1
           }
         },
@@ -1724,6 +2746,8 @@
               "step": 0
             },
             "mod": 1770120180000,
+            "fm": 1770120180000,
+            "sm": 0,
             "L": 1
           }
         },
@@ -1803,6 +2827,8 @@
               "last": null,
               "step": 0
             },
+            "fm": 1770206580000,
+            "sm": 0,
             "mod": 1770206580000,
             "L": 1
           }
@@ -1875,7 +2901,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1771675200000
+            "mod": 1771675200000,
+            "fm": 1771675200000,
+            "sm": 0
           }
         },
         "deleted": {},
@@ -2012,7 +3040,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772193600000
+            "mod": 1772193600000,
+            "fm": 1772193600000,
+            "sm": 0
           }
         },
         "deleted": {},
@@ -2103,7 +3133,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772193600000
+            "mod": 1772193600000,
+            "fm": 1772193600000,
+            "sm": 0
           }
         },
         "deleted": {
@@ -2210,7 +3242,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1769947200000
+            "mod": 1769947200000,
+            "fm": 1769774400000,
+            "sm": 1769947200000
           }
         },
         "deleted": {},
@@ -5370,6 +6404,8 @@
               "step": 0
             },
             "mod": 1771329660000,
+            "fm": 1771329660000,
+            "sm": 0,
             "L": 1
           },
           "ja:食べる": {
@@ -5532,7 +6568,9 @@
               "S": 15.691,
               "D": 3.225
             },
-            "mod": 1771761600000
+            "mod": 1771761600000,
+            "fm": 1771156800000,
+            "sm": 1771761600000
           }
         },
         "deleted": {},
@@ -5607,6 +6645,8 @@
               "step": 0
             },
             "mod": 1771329660000,
+            "fm": 1771329660000,
+            "sm": 0,
             "L": 1
           },
           "es:niño": {
@@ -5686,6 +6726,8 @@
               "S": 15.691,
               "D": 3.225
             },
+            "fm": 1771156800000,
+            "sm": 1771761600000,
             "mod": 1771761600000
           }
         },
@@ -5814,7 +6856,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           }
         },
         "deleted": {},
@@ -5872,6 +6916,8 @@
               "last": null,
               "step": 0
             },
+            "fm": 1772280000000,
+            "sm": 0,
             "mod": 1772280000000
           }
         },
@@ -6001,7 +7047,9 @@
               "S": 3.173,
               "D": 5.282
             },
-            "mod": 1772020800000
+            "mod": 1772020800000,
+            "fm": 1771848000000,
+            "sm": 1772020800000
           }
         },
         "deleted": {},
@@ -6060,6 +7108,8 @@
               "S": 3.173,
               "D": 5.282
             },
+            "fm": 1771848000000,
+            "sm": 1772020800000,
             "mod": 1772020800000
           }
         },
@@ -6132,7 +7182,9 @@
               "S": 98765.4321,
               "D": 1.0000001
             },
-            "mod": 1772193600000
+            "mod": 1772193600000,
+            "fm": 1766318400000,
+            "sm": 1772193600000
           }
         },
         "deleted": {},
@@ -6191,7 +7243,9 @@
               "S": 120.5,
               "D": 3.2
             },
-            "mod": 1772107200000
+            "mod": 1772107200000,
+            "fm": 1766318400000,
+            "sm": 1772107200000
           }
         },
         "deleted": {},
@@ -6250,6 +7304,8 @@
               "S": 98765.4321,
               "D": 1.0000001
             },
+            "fm": 1766318400000,
+            "sm": 1772193600000,
             "mod": 1772193600000
           }
         },
@@ -6312,6 +7368,8 @@
               "step": 0
             },
             "mod": 1772020800000,
+            "fm": 1772020800000,
+            "sm": 0,
             "L": 1
           }
         },
@@ -6361,6 +7419,8 @@
               "step": 0
             },
             "mod": 1772193600000,
+            "fm": 1772193600000,
+            "sm": 0,
             "L": 1
           }
         },
@@ -6409,6 +7469,8 @@
               "last": null,
               "step": 0
             },
+            "fm": 1772193600000,
+            "sm": 0,
             "mod": 1772193600000,
             "L": 1
           }
@@ -6482,7 +7544,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768219200000
+            "mod": 1768219200000,
+            "fm": 1767182400000,
+            "sm": 1768219200000
           },
           "w001": {
             "word": "w001",
@@ -6559,7 +7623,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768245120000
+            "mod": 1768245120000,
+            "fm": 1767234240000,
+            "sm": 1768245120000
           },
           "w004": {
             "word": "w004",
@@ -6636,7 +7702,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768271040000
+            "mod": 1768271040000,
+            "fm": 1767286080000,
+            "sm": 1768271040000
           },
           "w007": {
             "word": "w007",
@@ -6713,7 +7781,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768296960000
+            "mod": 1768296960000,
+            "fm": 1767337920000,
+            "sm": 1768296960000
           },
           "w010": {
             "word": "w010",
@@ -6790,7 +7860,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768322880000
+            "mod": 1768322880000,
+            "fm": 1767389760000,
+            "sm": 1768322880000
           },
           "w013": {
             "word": "w013",
@@ -6867,7 +7939,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768348800000
+            "mod": 1768348800000,
+            "fm": 1767441600000,
+            "sm": 1768348800000
           },
           "w016": {
             "word": "w016",
@@ -6944,7 +8018,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768374720000
+            "mod": 1768374720000,
+            "fm": 1767493440000,
+            "sm": 1768374720000
           },
           "w019": {
             "word": "w019",
@@ -7021,7 +8097,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768400640000
+            "mod": 1768400640000,
+            "fm": 1767545280000,
+            "sm": 1768400640000
           },
           "w022": {
             "word": "w022",
@@ -7098,7 +8176,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768426560000
+            "mod": 1768426560000,
+            "fm": 1767597120000,
+            "sm": 1768426560000
           },
           "w025": {
             "word": "w025",
@@ -7175,7 +8255,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768452480000
+            "mod": 1768452480000,
+            "fm": 1767648960000,
+            "sm": 1768452480000
           },
           "w028": {
             "word": "w028",
@@ -7252,7 +8334,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768478400000
+            "mod": 1768478400000,
+            "fm": 1767700800000,
+            "sm": 1768478400000
           },
           "w031": {
             "word": "w031",
@@ -7329,7 +8413,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768504320000
+            "mod": 1768504320000,
+            "fm": 1767752640000,
+            "sm": 1768504320000
           },
           "w034": {
             "word": "w034",
@@ -7406,7 +8492,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768530240000
+            "mod": 1768530240000,
+            "fm": 1767804480000,
+            "sm": 1768530240000
           },
           "w037": {
             "word": "w037",
@@ -7483,7 +8571,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768556160000
+            "mod": 1768556160000,
+            "fm": 1767856320000,
+            "sm": 1768556160000
           }
         },
         "deleted": {},
@@ -7542,7 +8632,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768219200000
+            "mod": 1768219200000,
+            "fm": 1767182400000,
+            "sm": 1768219200000
           },
           "w021": {
             "word": "w021",
@@ -7568,7 +8660,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w022": {
             "word": "w022",
@@ -7621,7 +8715,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 1768245120000
           },
           "w024": {
             "word": "w024",
@@ -7672,7 +8768,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w026": {
             "word": "w026",
@@ -7699,7 +8797,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768271040000
+            "mod": 1768271040000,
+            "fm": 1767286080000,
+            "sm": 1768271040000
           },
           "w027": {
             "word": "w027",
@@ -7725,7 +8825,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w028": {
             "word": "w028",
@@ -7778,7 +8880,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 1768296960000
           },
           "w030": {
             "word": "w030",
@@ -7829,7 +8933,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w032": {
             "word": "w032",
@@ -7856,7 +8962,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768322880000
+            "mod": 1768322880000,
+            "fm": 1767389760000,
+            "sm": 1768322880000
           },
           "w033": {
             "word": "w033",
@@ -7882,7 +8990,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w034": {
             "word": "w034",
@@ -7935,7 +9045,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 1768348800000
           },
           "w036": {
             "word": "w036",
@@ -7986,7 +9098,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w038": {
             "word": "w038",
@@ -8013,7 +9127,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768374720000
+            "mod": 1768374720000,
+            "fm": 1767493440000,
+            "sm": 1768374720000
           },
           "w039": {
             "word": "w039",
@@ -8039,7 +9155,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w040": {
             "word": "w040",
@@ -8092,7 +9210,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 1768400640000
           },
           "w042": {
             "word": "w042",
@@ -8143,7 +9263,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w044": {
             "word": "w044",
@@ -8170,7 +9292,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768426560000
+            "mod": 1768426560000,
+            "fm": 1767597120000,
+            "sm": 1768426560000
           },
           "w045": {
             "word": "w045",
@@ -8196,7 +9320,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w046": {
             "word": "w046",
@@ -8249,7 +9375,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 1768452480000
           },
           "w048": {
             "word": "w048",
@@ -8300,7 +9428,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w050": {
             "word": "w050",
@@ -8327,7 +9457,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768478400000
+            "mod": 1768478400000,
+            "fm": 1767700800000,
+            "sm": 1768478400000
           },
           "w051": {
             "word": "w051",
@@ -8353,7 +9485,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w052": {
             "word": "w052",
@@ -8406,7 +9540,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 1768504320000
           },
           "w054": {
             "word": "w054",
@@ -8457,7 +9593,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w056": {
             "word": "w056",
@@ -8484,7 +9622,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768530240000
+            "mod": 1768530240000,
+            "fm": 1767804480000,
+            "sm": 1768530240000
           },
           "w057": {
             "word": "w057",
@@ -8510,7 +9650,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w058": {
             "word": "w058",
@@ -8563,7 +9705,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 1768556160000
           }
         },
         "deleted": {},
@@ -8622,7 +9766,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768219200000
+            "mod": 1768219200000,
+            "fm": 1767182400000,
+            "sm": 1768219200000
           },
           "w001": {
             "word": "w001",
@@ -8699,7 +9845,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768245120000
+            "mod": 1768245120000,
+            "fm": 1767234240000,
+            "sm": 1768245120000
           },
           "w004": {
             "word": "w004",
@@ -8776,7 +9924,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768271040000
+            "mod": 1768271040000,
+            "fm": 1767286080000,
+            "sm": 1768271040000
           },
           "w007": {
             "word": "w007",
@@ -8853,7 +10003,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768296960000
+            "mod": 1768296960000,
+            "fm": 1767337920000,
+            "sm": 1768296960000
           },
           "w010": {
             "word": "w010",
@@ -8930,7 +10082,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768322880000
+            "mod": 1768322880000,
+            "fm": 1767389760000,
+            "sm": 1768322880000
           },
           "w013": {
             "word": "w013",
@@ -9007,7 +10161,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768348800000
+            "mod": 1768348800000,
+            "fm": 1767441600000,
+            "sm": 1768348800000
           },
           "w016": {
             "word": "w016",
@@ -9084,7 +10240,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768374720000
+            "mod": 1768374720000,
+            "fm": 1767493440000,
+            "sm": 1768374720000
           },
           "w019": {
             "word": "w019",
@@ -9115,7 +10273,7 @@
             "word": "w020",
             "ipa": "",
             "pos": "",
-            "vi": "nghĩa 0",
+            "vi": "nghĩa 20",
             "def": "",
             "ex": "",
             "col": [],
@@ -9124,7 +10282,7 @@
             "topic": "mine",
             "emoji": "📘",
             "imageCredit": null,
-            "added": 1767182400000,
+            "added": 1767528000000,
             "srs": {
               "ef": 2.5,
               "interval": 4,
@@ -9136,6 +10294,8 @@
               "S": 4.467,
               "D": 5.273
             },
+            "fm": 1767528000000,
+            "sm": 1768219200000,
             "mod": 1768219200000
           },
           "w021": {
@@ -9155,13 +10315,17 @@
             "added": 1767199680000,
             "srs": {
               "ef": 2.5,
-              "interval": 0,
-              "reps": 0,
+              "interval": 4,
+              "reps": 1,
               "lapses": 0,
-              "due": 1767199680000,
-              "last": null,
-              "step": 0
+              "due": 1768708800000,
+              "last": 1768400640000,
+              "step": 0,
+              "S": 4.467,
+              "D": 5.273
             },
+            "fm": 1772280000000,
+            "sm": 1768400640000,
             "mod": 1772280000000
           },
           "w022": {
@@ -9187,6 +10351,8 @@
               "last": null,
               "step": 0
             },
+            "fm": 1767562560000,
+            "sm": 0,
             "mod": 1767562560000
           },
           "w023": {
@@ -9215,6 +10381,8 @@
               "S": 4.467,
               "D": 5.273
             },
+            "fm": 1772280000000,
+            "sm": 1768245120000,
             "mod": 1772280000000
           },
           "w024": {
@@ -9242,6 +10410,8 @@
               "S": 4.467,
               "D": 5.273
             },
+            "fm": 1767597120000,
+            "sm": 1768426560000,
             "mod": 1768426560000
           },
           "w025": {
@@ -9264,17 +10434,19 @@
               "interval": 0,
               "reps": 0,
               "lapses": 0,
-              "due": 1767268800000,
+              "due": 1767614400000,
               "last": null,
               "step": 0
             },
+            "fm": 1772280000000,
+            "sm": 0,
             "mod": 1772280000000
           },
           "w026": {
             "word": "w026",
             "ipa": "",
             "pos": "",
-            "vi": "nghĩa 6",
+            "vi": "nghĩa 26",
             "def": "",
             "ex": "",
             "col": [],
@@ -9283,7 +10455,7 @@
             "topic": "mine",
             "emoji": "📘",
             "imageCredit": null,
-            "added": 1767286080000,
+            "added": 1767631680000,
             "srs": {
               "ef": 2.5,
               "interval": 4,
@@ -9295,6 +10467,8 @@
               "S": 4.467,
               "D": 5.273
             },
+            "fm": 1767631680000,
+            "sm": 1768271040000,
             "mod": 1768271040000
           },
           "w027": {
@@ -9314,13 +10488,17 @@
             "added": 1767303360000,
             "srs": {
               "ef": 2.5,
-              "interval": 0,
-              "reps": 0,
+              "interval": 4,
+              "reps": 1,
               "lapses": 0,
-              "due": 1767303360000,
-              "last": null,
-              "step": 0
+              "due": 1768795200000,
+              "last": 1768452480000,
+              "step": 0,
+              "S": 4.467,
+              "D": 5.273
             },
+            "fm": 1772280000000,
+            "sm": 1768452480000,
             "mod": 1772280000000
           },
           "w028": {
@@ -9346,6 +10524,8 @@
               "last": null,
               "step": 0
             },
+            "fm": 1767666240000,
+            "sm": 0,
             "mod": 1767666240000
           },
           "w029": {
@@ -9374,6 +10554,8 @@
               "S": 4.467,
               "D": 5.273
             },
+            "fm": 1772280000000,
+            "sm": 1768296960000,
             "mod": 1772280000000
           },
           "w030": {
@@ -9401,6 +10583,8 @@
               "S": 4.467,
               "D": 5.273
             },
+            "fm": 1767700800000,
+            "sm": 1768478400000,
             "mod": 1768478400000
           },
           "w031": {
@@ -9423,17 +10607,19 @@
               "interval": 0,
               "reps": 0,
               "lapses": 0,
-              "due": 1767372480000,
+              "due": 1767718080000,
               "last": null,
               "step": 0
             },
+            "fm": 1772280000000,
+            "sm": 0,
             "mod": 1772280000000
           },
           "w032": {
             "word": "w032",
             "ipa": "",
             "pos": "",
-            "vi": "nghĩa 12",
+            "vi": "nghĩa 32",
             "def": "",
             "ex": "",
             "col": [],
@@ -9442,7 +10628,7 @@
             "topic": "mine",
             "emoji": "📘",
             "imageCredit": null,
-            "added": 1767389760000,
+            "added": 1767735360000,
             "srs": {
               "ef": 2.5,
               "interval": 4,
@@ -9454,6 +10640,8 @@
               "S": 4.467,
               "D": 5.273
             },
+            "fm": 1767735360000,
+            "sm": 1768322880000,
             "mod": 1768322880000
           },
           "w033": {
@@ -9473,13 +10661,17 @@
             "added": 1767407040000,
             "srs": {
               "ef": 2.5,
-              "interval": 0,
-              "reps": 0,
+              "interval": 4,
+              "reps": 1,
               "lapses": 0,
-              "due": 1767407040000,
-              "last": null,
-              "step": 0
+              "due": 1768795200000,
+              "last": 1768504320000,
+              "step": 0,
+              "S": 4.467,
+              "D": 5.273
             },
+            "fm": 1772280000000,
+            "sm": 1768504320000,
             "mod": 1772280000000
           },
           "w034": {
@@ -9505,6 +10697,8 @@
               "last": null,
               "step": 0
             },
+            "fm": 1767769920000,
+            "sm": 0,
             "mod": 1767769920000
           },
           "w035": {
@@ -9533,6 +10727,8 @@
               "S": 4.467,
               "D": 5.273
             },
+            "fm": 1772280000000,
+            "sm": 1768348800000,
             "mod": 1772280000000
           },
           "w036": {
@@ -9560,6 +10756,8 @@
               "S": 4.467,
               "D": 5.273
             },
+            "fm": 1767804480000,
+            "sm": 1768530240000,
             "mod": 1768530240000
           },
           "w037": {
@@ -9582,17 +10780,19 @@
               "interval": 0,
               "reps": 0,
               "lapses": 0,
-              "due": 1767476160000,
+              "due": 1767821760000,
               "last": null,
               "step": 0
             },
+            "fm": 1772280000000,
+            "sm": 0,
             "mod": 1772280000000
           },
           "w038": {
             "word": "w038",
             "ipa": "",
             "pos": "",
-            "vi": "nghĩa 18",
+            "vi": "nghĩa 38",
             "def": "",
             "ex": "",
             "col": [],
@@ -9601,7 +10801,7 @@
             "topic": "mine",
             "emoji": "📘",
             "imageCredit": null,
-            "added": 1767493440000,
+            "added": 1767839040000,
             "srs": {
               "ef": 2.5,
               "interval": 4,
@@ -9613,6 +10813,8 @@
               "S": 4.467,
               "D": 5.273
             },
+            "fm": 1767839040000,
+            "sm": 1768374720000,
             "mod": 1768374720000
           },
           "w039": {
@@ -9632,13 +10834,17 @@
             "added": 1767510720000,
             "srs": {
               "ef": 2.5,
-              "interval": 0,
-              "reps": 0,
+              "interval": 4,
+              "reps": 1,
               "lapses": 0,
-              "due": 1767510720000,
-              "last": null,
-              "step": 0
+              "due": 1768881600000,
+              "last": 1768556160000,
+              "step": 0,
+              "S": 4.467,
+              "D": 5.273
             },
+            "fm": 1772280000000,
+            "sm": 1768556160000,
             "mod": 1772280000000
           },
           "w040": {
@@ -9692,7 +10898,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 1768400640000
           },
           "w042": {
             "word": "w042",
@@ -9743,7 +10951,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w044": {
             "word": "w044",
@@ -9770,7 +10980,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768426560000
+            "mod": 1768426560000,
+            "fm": 1767597120000,
+            "sm": 1768426560000
           },
           "w045": {
             "word": "w045",
@@ -9796,7 +11008,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w046": {
             "word": "w046",
@@ -9849,7 +11063,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 1768452480000
           },
           "w048": {
             "word": "w048",
@@ -9900,7 +11116,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w050": {
             "word": "w050",
@@ -9927,7 +11145,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768478400000
+            "mod": 1768478400000,
+            "fm": 1767700800000,
+            "sm": 1768478400000
           },
           "w051": {
             "word": "w051",
@@ -9953,7 +11173,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w052": {
             "word": "w052",
@@ -10006,7 +11228,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 1768504320000
           },
           "w054": {
             "word": "w054",
@@ -10057,7 +11281,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w056": {
             "word": "w056",
@@ -10084,7 +11310,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1768530240000
+            "mod": 1768530240000,
+            "fm": 1767804480000,
+            "sm": 1768530240000
           },
           "w057": {
             "word": "w057",
@@ -10110,7 +11338,9 @@
               "last": null,
               "step": 0
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 0
           },
           "w058": {
             "word": "w058",
@@ -10163,7 +11393,9 @@
               "S": 4.467,
               "D": 5.273
             },
-            "mod": 1772280000000
+            "mod": 1772280000000,
+            "fm": 1772280000000,
+            "sm": 1768556160000
           }
         },
         "deleted": {},
@@ -10251,6 +11483,8 @@
               "D": 4.5
             },
             "mod": 1769256000000,
+            "fm": 1768910400000,
+            "sm": 1769256000000,
             "L": 1
           }
         },
@@ -10364,6 +11598,8 @@
               "D": 5.273
             },
             "mod": 1769083200000,
+            "fm": 1768910400000,
+            "sm": 1769083200000,
             "L": 1
           }
         },
@@ -10451,6 +11687,8 @@
               "S": 19.746,
               "D": 4.5
             },
+            "fm": 1768910400000,
+            "sm": 1769256000000,
             "mod": 1769256000000,
             "L": 1
           }
@@ -10615,7 +11853,9 @@
                 "last": null,
                 "step": 0
               },
-              "mod": 1772107200000
+              "mod": 1772107200000,
+              "fm": 1772107200000,
+              "sm": 0
             }
           },
           "deleted": {},
@@ -10689,7 +11929,9 @@
                 "last": null,
                 "step": 0
               },
-              "mod": 1772107200000
+              "mod": 1772107200000,
+              "fm": 1772107200000,
+              "sm": 0
             }
           },
           "deleted": {},
@@ -10773,7 +12015,9 @@
                 "last": null,
                 "step": 0
               },
-              "mod": 1772107200000
+              "mod": 1772107200000,
+              "fm": 1772107200000,
+              "sm": 0
             }
           },
           "deleted": {},
@@ -10932,6 +12176,8 @@
                 "S": 3.173,
                 "D": 5.282
               },
+              "fm": 1771934400000,
+              "sm": 1771938000000,
               "mod": 1771938000000
             }
           },
@@ -11004,6 +12250,8 @@
                 "S": 3.173,
                 "D": 5.282
               },
+              "fm": 1771934400000,
+              "sm": 1771938000000,
               "mod": 1771938000000
             }
           },
@@ -11076,6 +12324,8 @@
                 "S": 3.173,
                 "D": 5.282
               },
+              "fm": 1771934400000,
+              "sm": 1771938000000,
               "mod": 1771938000000
             }
           },
@@ -11148,6 +12398,8 @@
                 "S": 3.173,
                 "D": 5.282
               },
+              "fm": 1771934400000,
+              "sm": 1771938000000,
               "mod": 1771938000000
             }
           },
@@ -11299,6 +12551,8 @@
                 "last": null,
                 "step": 0
               },
+              "fm": 1771855200000,
+              "sm": 0,
               "mod": 1771855200000
             }
           },
@@ -11367,6 +12621,8 @@
                 "last": null,
                 "step": 0
               },
+              "fm": 1771855200000,
+              "sm": 0,
               "mod": 1771855200000
             }
           },
@@ -11435,6 +12691,8 @@
                 "last": null,
                 "step": 0
               },
+              "fm": 1771855200000,
+              "sm": 0,
               "mod": 1771855200000
             }
           },
@@ -11503,6 +12761,8 @@
                 "last": null,
                 "step": 0
               },
+              "fm": 1771855200000,
+              "sm": 0,
               "mod": 1771855200000
             }
           },
@@ -11750,7 +13010,9 @@
                 "last": null,
                 "step": 0
               },
-              "mod": 1771675200000
+              "mod": 1771675200000,
+              "fm": 1771675200000,
+              "sm": 0
             },
             "pollution": {
               "word": "pollution",
@@ -11994,7 +13256,9 @@
                 "last": null,
                 "step": 0
               },
-              "mod": 1772107200000
+              "mod": 1772107200000,
+              "fm": 1772107200000,
+              "sm": 0
             }
           },
           "deleted": {
@@ -12064,7 +13328,9 @@
                 "last": null,
                 "step": 0
               },
-              "mod": 1772107200000
+              "mod": 1772107200000,
+              "fm": 1772107200000,
+              "sm": 0
             }
           },
           "deleted": {
@@ -12134,7 +13400,9 @@
                 "last": null,
                 "step": 0
               },
-              "mod": 1772107200000
+              "mod": 1772107200000,
+              "fm": 1772107200000,
+              "sm": 0
             }
           },
           "deleted": {
@@ -12250,7 +13518,9 @@
                 "step": 0
               },
               "tl": "ar",
-              "mod": 1771765200000
+              "mod": 1771765200000,
+              "fm": 1771765200000,
+              "sm": 0
             },
             "ja:食べる": {
               "word": "食べる",
@@ -12277,7 +13547,9 @@
                 "step": 0
               },
               "tl": "ja",
-              "mod": 1771761600000
+              "mod": 1771761600000,
+              "fm": 1771761600000,
+              "sm": 0
             }
           },
           "deleted": {},
@@ -12345,7 +13617,9 @@
                 "step": 0
               },
               "tl": "ar",
-              "mod": 1771765200000
+              "mod": 1771765200000,
+              "fm": 1771765200000,
+              "sm": 0
             },
             "ja:食べる": {
               "word": "食べる",
@@ -12372,7 +13646,9 @@
                 "step": 0
               },
               "tl": "ja",
-              "mod": 1771761600000
+              "mod": 1771761600000,
+              "fm": 1771761600000,
+              "sm": 0
             }
           },
           "deleted": {},
@@ -12440,7 +13716,9 @@
                 "step": 0
               },
               "tl": "ar",
-              "mod": 1771765200000
+              "mod": 1771765200000,
+              "fm": 1771765200000,
+              "sm": 0
             },
             "ja:食べる": {
               "word": "食べる",
@@ -12467,7 +13745,9 @@
                 "step": 0
               },
               "tl": "ja",
-              "mod": 1771761600000
+              "mod": 1771761600000,
+              "fm": 1771761600000,
+              "sm": 0
             }
           },
           "deleted": {},
@@ -12535,7 +13815,9 @@
                 "step": 0
               },
               "tl": "ar",
-              "mod": 1771765200000
+              "mod": 1771765200000,
+              "fm": 1771765200000,
+              "sm": 0
             },
             "ja:食べる": {
               "word": "食べる",
@@ -12562,7 +13844,9 @@
                 "step": 0
               },
               "tl": "ja",
-              "mod": 1771761600000
+              "mod": 1771761600000,
+              "fm": 1771761600000,
+              "sm": 0
             }
           },
           "deleted": {},

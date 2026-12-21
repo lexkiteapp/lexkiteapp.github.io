@@ -33,6 +33,7 @@ async function makeDoc(c, spec = {}) {
     for (let i = 1; i < ctx.length; i++) { c.at(x.at + i * M); await c.Core.Cards.add(entry, ctx[i]); }
     for (const [g, t] of x.reviews || []) { c.at(t); await c.Core.Cards.patch(word, cc => { cc.srs = c.Core.SRS.review(cc.srs, g, t, true); }, tl); }
     if (x.patch) { c.at(x.patchAt ?? x.at + M); const p = cl(x.patch); await c.Core.Cards.patch(word, cc => Object.assign(cc, p), tl); }
+    if (x.raw) { const p = cl(x.raw); await c.Core.Cards.mutate(m => { for (const cc of Object.values(m)) if (cc.word === word) Object.assign(cc, p); return m; }); } // ghi thẳng như bản app cũ (không qua stamp)
   }
   const S = c.Core.Store;
   if (spec.deleted) await S.set('deleted', spec.deleted);
@@ -61,6 +62,12 @@ function mergeSpecs() {
   add('same card: remote newer review wins', { cards: [c1('pollution', T(40), { lib: true, reviews: revs(T(40), [2, 2]) })] }, { cards: [c1('pollution', T(40), { lib: true, reviews: revs(T(40), [2, 2, 0, 2]) })] });
   add('same card: local newer edit wins', { cards: [c1('kerfuffle', T(20), { lib: false, patch: { note: 'local note' }, patchAt: T(1) })] }, { cards: [c1('kerfuffle', T(20), { lib: false, patch: { note: 'remote note' }, patchAt: T(5) })] });
   add('same card: equal activity → stable-string tie-break', { cards: [c1('brouhaha', T(9), { lib: false, patch: { note: 'aaa' }, patchAt: T(3) })] }, { cards: [c1('brouhaha', T(9), { lib: false, patch: { note: 'zzz' }, patchAt: T(3) })] });
+  // field-level merge (fm = last field edit, sm = last srs write – stamped by the real Cards.patch; stamped when mod === max(fm, sm)): the two registers win independently
+  add('same card (field-level): local reviewed, remote edited the note later → local srs + remote note', { cards: [c1('kerfuffle', T(20), { lib: false, reviews: [[2, T(3)], [2, T(2)]] })] }, { cards: [c1('kerfuffle', T(20), { lib: false, patch: { note: 'remote note' }, patchAt: T(1) })] });
+  add('same card (field-level): local edited the note, remote reviewed later → local note + remote srs', { cards: [c1('kerfuffle', T(20), { lib: false, patch: { note: 'local note' }, patchAt: T(3) })] }, { cards: [c1('kerfuffle', T(20), { lib: false, reviews: [[2, T(2)], [3, T(1)]] })] });
+  add('same card (field-level): card reset (srs.last null) written later beats an older review', { cards: [c1('brouhaha', T(20), { lib: false, reviews: [[2, T(6)]], patch: { srs: { ef: 2.5, interval: 0, reps: 0, lapses: 0, due: T(1), last: null, step: 0 } }, patchAt: T(1) })] }, { cards: [c1('brouhaha', T(20), { lib: false, reviews: [[2, T(6)], [2, T(4)]] })] });
+  add('same card (field-level): both clocks tie → stable-string tie-break per register', { cards: [c1('brouhaha', T(20), { lib: false, patch: { note: 'aaa', srs: { ef: 2.5, interval: 9, reps: 2, lapses: 0, due: T(-4), last: T(5), step: 0, S: 9, D: 5 } }, patchAt: T(5) })] }, { cards: [c1('brouhaha', T(20), { lib: false, patch: { note: 'zzz', srs: { ef: 2.5, interval: 3, reps: 1, lapses: 0, due: T(2), last: T(5), step: 0, S: 3, D: 5 } }, patchAt: T(5) })] });
+  add('same card (field-level): old app wrote over a stamped card (mod ≠ max(fm, sm)) → old activity rule for it', { cards: [c1('hullabaloo', T(20), { lib: false, reviews: [[2, T(6)]], patch: { note: 'web' }, patchAt: T(3) })] }, { cards: [c1('hullabaloo', T(20), { lib: false, reviews: [[2, T(9)]], raw: { note: 'old app', mod: T(1) } })] });
   add('same card: review log (rl) union across devices', { cards: [c1('pollution', T(40), { lib: true, patch: { rl: [100, 206, 311] }, patchAt: T(5) })] }, { cards: [c1('pollution', T(40), { lib: true, patch: { rl: [100, 250] }, patchAt: T(1) })] });
   add('same card: contexts union (winner first)', { cards: [c1('sustainable', T(25), { lib: true, ctx: ctxs(2, 'local') })] }, { cards: [c1('sustainable', T(25), { lib: true, ctx: ctxs(2, 'remote'), reviews: revs(T(20), [2]) })] });
   add('same card: contexts union capped at 5', { cards: [c1('well-being', T(25), { lib: true, ctx: ctxs(4, 'mine') })] }, { cards: [c1('well-being', T(26), { lib: true, ctx: ctxs(4, 'theirs') })] });

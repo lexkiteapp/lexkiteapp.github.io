@@ -30,6 +30,8 @@ const mkCard = (word, legacy) => {
   if (!legacy && rnd(2)) c.rl = Array.from({ length: rnd(5) }, () => (Math.floor(T0 / 1000) + rnd(30)) * 4 + rnd(4)).sort((x, y) => x - y); // SRS.log ghi theo thời gian → tăng dần
   if (rnd(3) === 0) c.mod = T0 + rnd(4) * 1000;
   if (rnd(2)) c.note = 'n' + rnd(3);
+  // gộp theo trường: ~1/2 thẻ mới mang đồng hồ fm/sm (mod = max → "có dấu"); 1/4 trong số đó bị bản app cũ ghi sau (mod lệch → mất dấu, rơi về luật cũ)
+  if (!legacy && rnd(2)) { c.fm = T0 + rnd(5) * 1000; c.sm = T0 + rnd(5) * 1000; c.mod = Math.max(c.fm, c.sm) + (rnd(4) ? 0 : 1000); }
   return c;
 };
 const cards = legacy => { const o = {}; for (let i = 0, k = rnd(7); i < k; i++) { const w0 = 'w' + rnd(9); o[w0] = mkCard(w0, legacy); } return o; };
