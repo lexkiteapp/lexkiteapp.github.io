@@ -21,6 +21,7 @@ for (const [name, f, re] of [
   ['thiếu lời giải', q => { delete q.explain; }, /lời giải cụt/], ['lời giải chép y trong câu', q => { q.explain.distractors = q.explain.distractors.map(() => 'Phương án này sai so với nội dung bài đọc.'); }, /chép y/],
   ['chữ giữ chỗ TODO', q => { q.explain.correct += ' TODO viết nốt.'; }, /giữ chỗ/], ['chữ giữ chỗ {answer}', q => { q.explain.correct += ' Xem {answer}.'; }, /giữ chỗ/], ['undefined trong phương án', q => other(q, 'It is undefined here'), /giữ chỗ/],
 ]) has(all(set(f)), re, `đột biến câu: ${name}`);
+assert.deepEqual(mcq('vi', { ...Q(1), explain: { ...Q(1).explain, correct: 'Bài nói đây là vấn đề nan giải của cả vùng, nên đáp án này đúng.' } }), [], 'chữ thật "nan" không phải chữ giữ chỗ');
 assert.deepEqual(mcq('p5', { ...Q(1), q: 'The manager ------- the report.' }), [], 'TOEIC Part 5 (ô trống -------) hợp lệ');
 assert.deepEqual(mcq('p6', { ...Q(1), q: undefined, blank: 2 }), [], 'TOEIC Part 6 (câu không có q, có blank) hợp lệ');
 

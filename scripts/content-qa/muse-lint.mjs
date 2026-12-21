@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const POS_MAX = 0.4, LONG_MAX = 0.3, BEST_LONG_MAX = 0.6, UNIQ_MIN = 0.96, SET_MIN = 20;
 const VI = /[ăâđêôơưàáạảãèéẹẻẽìíịỉĩòóọỏõùúụủũỳýỵỷỹẠ-ỹ]/i;
-const HOLD = /\b(?:TODO|TBD|FIXME|NaN)\b|lorem ipsum|\[object Object\]|\bundefined\b|\{\{?[a-z_]\w*\}?\}/i;
+const HOLD = /\b(?:TODO|TBD|FIXME)\b|\bNaN\b|[Ll]orem ipsum|\[object Object\]|\bundefined\b|\{\{?[a-z_]\w*\}?\}/; // phân biệt hoa-thường: "nan giải" (vi), "todo" (es/pt) là chữ thật
 const words = s => String(s ?? '').match(/[\p{L}\p{N}]+/gu) || [], key = s => String(s ?? '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const BASE_FILE = fileURLToPath(new URL('../../content/qa/muse-lint.baseline.json', import.meta.url));
 export const readBase = () => (fs.existsSync(BASE_FILE) ? JSON.parse(fs.readFileSync(BASE_FILE, 'utf8')) : {});
