@@ -56,6 +56,23 @@
     "tense": [
      1
     ]
+   },
+   "exTr": {
+    "ko": "간밤에 비가 왔어요.",
+    "en": "It rained last night.",
+    "vi": "Đêm qua trời đã mưa.",
+    "es": "Anoche llovió.",
+    "pt": "Choveu na noite passada.",
+    "fr": "Il a plu la nuit dernière.",
+    "de": "Letzte Nacht hat es geregnet.",
+    "id": "Tadi malam hujan turun.",
+    "th": "เมื่อคืนฝนตก",
+    "zh": "昨晚下雨了。",
+    "ja": "昨夜、雨が降りました。",
+    "hi": "कल रात बारिश हुई।",
+    "ar": "أمطرت الليلة الماضية.",
+    "ru": "Прошлой ночью шёл дождь.",
+    "tr": "Dün gece yağmur yağdı."
    }
   },
   {
@@ -98,7 +115,24 @@
      5
     ]
    },
-   "rank": 34978
+   "rank": 34978,
+   "exTr": {
+    "ko": "이 제품의 사용법은 매뉴얼을 참고하세요.",
+    "en": "Please refer to the manual for how to use this product.",
+    "vi": "Hãy tham khảo hướng dẫn sử dụng để biết cách dùng sản phẩm này.",
+    "es": "Consulte el manual para saber cómo usar este producto.",
+    "pt": "Consulte o manual para saber como usar este produto.",
+    "fr": "Veuillez consulter le manuel pour savoir comment utiliser ce produit.",
+    "de": "Bitte sehen Sie im Handbuch nach, wie dieses Produkt zu verwenden ist.",
+    "id": "Silakan lihat manual untuk cara menggunakan produk ini.",
+    "th": "กรุณาดูคู่มือสำหรับวิธีใช้ผลิตภัณฑ์นี้",
+    "zh": "请参阅手册了解如何使用本产品。",
+    "ja": "この製品の使い方はマニュアルを参照してください。",
+    "hi": "इस उत्पाद का उपयोग करने के तरीके के लिए कृपया मैनुअल देखें।",
+    "ar": "يرجى الرجوع إلى الدليل لمعرفة كيفية استخدام هذا المنتج.",
+    "ru": "Пожалуйста, обратитесь к руководству, чтобы узнать, как пользоваться этим продуктом.",
+    "tr": "Bu ürünü nasıl kullanacağınız için lütfen kılavuza bakın."
+   }
   },
   {
    "word": "대사",
@@ -141,7 +175,24 @@
      5
     ]
    },
-   "rank": 38188
+   "rank": 38188,
+   "exTr": {
+    "ko": "그는 대사예요.",
+    "en": "He is an ambassador.",
+    "vi": "Anh ấy là một đại sứ.",
+    "es": "Él es embajador.",
+    "pt": "Ele é embaixador.",
+    "fr": "Il est ambassadeur.",
+    "de": "Er ist Botschafter.",
+    "id": "Dia adalah seorang duta besar.",
+    "th": "เขาเป็นเอกอัครราชทูต",
+    "zh": "他是一位大使。",
+    "ja": "彼は大使です。",
+    "hi": "वह एक राजदूत है।",
+    "ar": "إنه سفير.",
+    "ru": "Он посол.",
+    "tr": "O bir büyükelçidir."
+   }
   },
   {
    "word": "아쿠아리움",
@@ -184,7 +235,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 41406
+   "rank": 41406,
+   "exTr": {
+    "ko": "아쿠아리움에 가고 싶어요.",
+    "en": "I want to go to the aquarium.",
+    "vi": "Tôi muốn đi thủy cung.",
+    "es": "Quiero ir al acuario.",
+    "pt": "Quero ir ao aquário.",
+    "fr": "Je veux aller à l'aquarium.",
+    "de": "Ich möchte ins Aquarium gehen.",
+    "id": "Saya ingin pergi ke akuarium.",
+    "th": "ฉันอยากไปพิพิธภัณฑ์สัตว์น้ำ",
+    "zh": "我想去水族馆。",
+    "ja": "水族館に行きたいです。",
+    "hi": "मैं मछलीघर जाना चाहता हूँ।",
+    "ar": "أريد الذهاب إلى حوض الأسماك.",
+    "ru": "Я хочу пойти в аквариум.",
+    "tr": "Akvaryuma gitmek istiyorum."
+   }
   },
   {
    "word": "질주",
@@ -228,7 +296,24 @@
      5
     ]
    },
-   "rank": 43922
+   "rank": 43922,
+   "exTr": {
+    "ko": "그는 결승선까지 질주했어요.",
+    "en": "He sprinted to the finish line.",
+    "vi": "Anh ấy đã chạy nước rút đến vạch đích.",
+    "es": "Corrió a toda velocidad hasta la línea de meta.",
+    "pt": "Ele correu em disparada até a linha de chegada.",
+    "fr": "Il a sprinté jusqu'à la ligne d'arrivée.",
+    "de": "Er sprintete bis zur Ziellinie.",
+    "id": "Dia berlari kencang sampai garis finis.",
+    "th": "เขาวิ่งเต็มฝีเท้าไปจนถึงเส้นชัย",
+    "zh": "他冲刺到了终点线。",
+    "ja": "彼はゴールラインまで全力で走りました。",
+    "hi": "वह फिनिश लाइन तक तेज़ दौड़ा।",
+    "ar": "ركض بسرعة قصوى حتى خط النهاية.",
+    "ru": "Он спринтом добежал до финишной черты.",
+    "tr": "Bitiş çizgisine kadar hızla koştu."
+   }
   },
   {
    "word": "벼락",
@@ -270,7 +355,24 @@
      5
     ]
    },
-   "rank": 44073
+   "rank": 44073,
+   "exTr": {
+    "ko": "벼락이 치고 나서 비가 왔어요.",
+    "en": "After the lightning struck, it rained.",
+    "vi": "Sau khi sét đánh, trời đã mưa.",
+    "es": "Después de que cayó un rayo, llovió.",
+    "pt": "Depois que o raio caiu, choveu.",
+    "fr": "Après le coup de foudre, il a plu.",
+    "de": "Nachdem der Blitz eingeschlagen war, regnete es.",
+    "id": "Setelah petir menyambar, hujan pun turun.",
+    "th": "หลังจากฟ้าผ่า ฝนก็ตก",
+    "zh": "闪电过后，下起了雨。",
+    "ja": "雷が落ちた後、雨が降りました。",
+    "hi": "बिजली गिरने के बाद बारिश हुई।",
+    "ar": "بعد أن ضرب البرق، هطل المطر.",
+    "ru": "После удара молнии пошёл дождь.",
+    "tr": "Şimşek çaktıktan sonra yağmur yağdı."
+   }
   },
   {
    "word": "화물선",
@@ -313,7 +415,24 @@
     ],
     "spot": true
    },
-   "rank": 44105
+   "rank": 44105,
+   "exTr": {
+    "ko": "그 화물선은 항구에 도착했어요.",
+    "en": "The cargo ship arrived at the port.",
+    "vi": "Con tàu chở hàng đó đã đến cảng.",
+    "es": "Ese buque de carga llegó al puerto.",
+    "pt": "Aquele navio cargueiro chegou ao porto.",
+    "fr": "Ce cargo est arrivé au port.",
+    "de": "Dieses Frachtschiff ist im Hafen angekommen.",
+    "id": "Kapal kargo itu telah tiba di pelabuhan.",
+    "th": "เรือบรรทุกสินค้าลำนั้นมาถึงท่าเรือแล้ว",
+    "zh": "那艘货船到达了港口。",
+    "ja": "その貨物船は港に到着しました。",
+    "hi": "वह मालवाहक जहाज बंदरगाह पर पहुँच गया।",
+    "ar": "وصلت سفينة الشحن تلك إلى الميناء.",
+    "ru": "Тот грузовой корабль прибыл в порт.",
+    "tr": "O yük gemisi limana vardı."
+   }
   },
   {
    "word": "반격",
@@ -357,7 +476,24 @@
      5
     ]
    },
-   "rank": 44141
+   "rank": 44141,
+   "exTr": {
+    "ko": "그는 반격을 했어요.",
+    "en": "He made a counterattack.",
+    "vi": "Anh ấy đã phản công.",
+    "es": "Él contraatacó.",
+    "pt": "Ele contra-atacou.",
+    "fr": "Il a contre-attaqué.",
+    "de": "Er hat einen Gegenangriff ausgeführt.",
+    "id": "Dia melakukan serangan balasan.",
+    "th": "เขาตอบโต้กลับ",
+    "zh": "他发起了反击。",
+    "ja": "彼は反撃しました。",
+    "hi": "उसने जवाबी हमला किया।",
+    "ar": "شنّ هجومًا مضادًا.",
+    "ru": "Он контратаковал.",
+    "tr": "Karşı saldırı yaptı."
+   }
   },
   {
    "word": "그리워하다",
@@ -402,7 +538,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 46794
+   "rank": 46794,
+   "exTr": {
+    "ko": "그리워하는 마음을 글로 적었어요.",
+    "en": "I wrote down my longing feelings.",
+    "vi": "Tôi đã viết ra cảm xúc nhớ nhung của mình.",
+    "es": "Escribí mis sentimientos de nostalgia.",
+    "pt": "Escrevi os meus sentimentos de saudade.",
+    "fr": "J'ai écrit mes sentiments de nostalgie.",
+    "de": "Ich habe meine Sehnsuchtsgefühle aufgeschrieben.",
+    "id": "Saya menuliskan perasaan rindu saya.",
+    "th": "ฉันเขียนความรู้สึกคิดถึงของฉันลงไป",
+    "zh": "我写下了自己思念的心情。",
+    "ja": "恋しい気持ちを書き留めました。",
+    "hi": "मैंने अपनी तड़प की भावनाओं को लिख लिया।",
+    "ar": "كتبت مشاعر الحنين التي أشعر بها.",
+    "ru": "Я записал свои чувства тоски.",
+    "tr": "Özlem duygularımı yazdım."
+   }
   },
   {
    "word": "차이다",
@@ -447,6 +600,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "그는 여자 친구에게 차였어요.",
+    "en": "He was dumped by his girlfriend.",
+    "vi": "Anh ấy bị bạn gái đá.",
+    "es": "Su novia lo dejó.",
+    "pt": "Ele foi dispensado pela namorada.",
+    "fr": "Il s'est fait larguer par sa copine.",
+    "de": "Er wurde von seiner Freundin verlassen.",
+    "id": "Dia diputuskan oleh pacarnya.",
+    "th": "เขาถูกแฟนสาวทิ้ง",
+    "zh": "他被女朋友甩了。",
+    "ja": "彼は彼女に振られました。",
+    "hi": "उसे उसकी प्रेमिका ने छोड़ दिया।",
+    "ar": "تركته صديقته.",
+    "ru": "Его бросила девушка.",
+    "tr": "Kız arkadaşı onu terk etti."
    }
   },
   {
@@ -490,7 +660,24 @@
      5
     ]
    },
-   "rank": 47560
+   "rank": 47560,
+   "exTr": {
+    "ko": "이 회로는 전기를 흐르게 해요.",
+    "en": "This circuit conducts electricity.",
+    "vi": "Mạch điện này dẫn điện.",
+    "es": "Este circuito conduce electricidad.",
+    "pt": "Este circuito conduz eletricidade.",
+    "fr": "Ce circuit conduit l'électricité.",
+    "de": "Dieser Stromkreis leitet Strom.",
+    "id": "Sirkuit ini menghantarkan listrik.",
+    "th": "วงจรนี้ส่งผ่านกระแสไฟฟ้า",
+    "zh": "这个电路可以导电。",
+    "ja": "この回路は電気を通します。",
+    "hi": "यह परिपथ बिजली का संचालन करता है।",
+    "ar": "هذه الدائرة توصل الكهرباء.",
+    "ru": "Эта цепь проводит электричество.",
+    "tr": "Bu devre elektriği iletir."
+   }
   },
   {
    "word": "부케",
@@ -532,7 +719,24 @@
      5
     ]
    },
-   "rank": 47572
+   "rank": 47572,
+   "exTr": {
+    "ko": "그녀에게 부케를 줬어요.",
+    "en": "I gave her a bouquet.",
+    "vi": "Tôi đã tặng cô ấy một bó hoa.",
+    "es": "Le di un ramo de flores.",
+    "pt": "Dei-lhe um buquê.",
+    "fr": "Je lui ai donné un bouquet.",
+    "de": "Ich habe ihr einen Blumenstrauß gegeben.",
+    "id": "Saya memberinya seikat bunga.",
+    "th": "ฉันให้ช่อดอกไม้แก่เธอ",
+    "zh": "我给了她一束花。",
+    "ja": "彼女に花束をあげました。",
+    "hi": "मैंने उसे एक गुलदस्ता दिया।",
+    "ar": "أعطيتها باقة زهور.",
+    "ru": "Я подарил ей букет.",
+    "tr": "Ona bir buket verdim."
+   }
   },
   {
    "word": "빈민가",
@@ -576,7 +780,24 @@
      5
     ]
    },
-   "rank": 50655
+   "rank": 50655,
+   "exTr": {
+    "ko": "빈민가에 살고 있어요.",
+    "en": "I live in a slum.",
+    "vi": "Tôi sống ở khu ổ chuột.",
+    "es": "Vivo en un barrio pobre.",
+    "pt": "Moro numa favela.",
+    "fr": "Je vis dans un bidonville.",
+    "de": "Ich lebe in einem Armenviertel.",
+    "id": "Saya tinggal di kawasan kumuh.",
+    "th": "ฉันอาศัยอยู่ในสลัม",
+    "zh": "我住在贫民窟里。",
+    "ja": "私はスラムに住んでいます。",
+    "hi": "मैं एक झुग्गी बस्ती में रहता हूँ।",
+    "ar": "أعيش في حي فقير.",
+    "ru": "Я живу в трущобах.",
+    "tr": "Bir gecekondu mahallesinde yaşıyorum."
+   }
   },
   {
    "word": "성전",
@@ -619,7 +840,24 @@
      5
     ]
    },
-   "rank": 51095
+   "rank": 51095,
+   "exTr": {
+    "ko": "그는 성전에 갔어요.",
+    "en": "He went to the temple.",
+    "vi": "Anh ấy đã đến đền thờ.",
+    "es": "Él fue al templo.",
+    "pt": "Ele foi ao templo.",
+    "fr": "Il est allé au temple.",
+    "de": "Er ging zum Tempel.",
+    "id": "Dia pergi ke kuil.",
+    "th": "เขาไปที่วิหาร",
+    "zh": "他去了神殿。",
+    "ja": "彼は神殿に行きました。",
+    "hi": "वह मंदिर गया।",
+    "ar": "ذهب إلى المعبد.",
+    "ru": "Он пошёл в храм.",
+    "tr": "Tapınağa gitti."
+   }
   },
   {
    "word": "광맥",
@@ -662,7 +900,24 @@
      5
     ]
    },
-   "rank": 51170
+   "rank": 51170,
+   "exTr": {
+    "ko": "그 지역에서 광맥을 찾았어요.",
+    "en": "They found an ore vein in that area.",
+    "vi": "Họ đã tìm thấy một mạch quặng ở khu vực đó.",
+    "es": "Encontraron una veta de mineral en esa zona.",
+    "pt": "Encontraram um veio de minério naquela região.",
+    "fr": "Ils ont trouvé un filon de minerai dans cette région.",
+    "de": "Sie fanden in dieser Gegend eine Erzader.",
+    "id": "Mereka menemukan urat bijih di daerah itu.",
+    "th": "พวกเขาพบสายแร่ในพื้นที่นั้น",
+    "zh": "他们在那个地区发现了一条矿脉。",
+    "ja": "その地域で鉱脈を見つけました。",
+    "hi": "उन्हें उस क्षेत्र में अयस्क की एक नस मिली।",
+    "ar": "وجدوا عرقًا من الخام في تلك المنطقة.",
+    "ru": "В том районе нашли рудную жилу.",
+    "tr": "O bölgede bir maden damarı buldular."
+   }
   },
   {
    "word": "북극",
@@ -705,7 +960,24 @@
      5
     ]
    },
-   "rank": 52318
+   "rank": 52318,
+   "exTr": {
+    "ko": "북극은 추워요.",
+    "en": "The North Pole is cold.",
+    "vi": "Bắc Cực lạnh.",
+    "es": "El Polo Norte es frío.",
+    "pt": "O Polo Norte é frio.",
+    "fr": "Le pôle Nord est froid.",
+    "de": "Der Nordpol ist kalt.",
+    "id": "Kutub Utara dingin.",
+    "th": "ขั้วโลกเหนือหนาว",
+    "zh": "北极很冷。",
+    "ja": "北極は寒いです。",
+    "hi": "उत्तरी ध्रुव ठंडा है।",
+    "ar": "القطب الشمالي بارد.",
+    "ru": "На Северном полюсе холодно.",
+    "tr": "Kuzey Kutbu soğuktur."
+   }
   },
   {
    "word": "마감",
@@ -747,6 +1019,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "ko": "마감이 내일이에요.",
+    "en": "The deadline is tomorrow.",
+    "vi": "Hạn chót là ngày mai.",
+    "es": "La fecha límite es mañana.",
+    "pt": "O prazo é amanhã.",
+    "fr": "La date limite est demain.",
+    "de": "Die Frist endet morgen.",
+    "id": "Tenggat waktunya besok.",
+    "th": "กำหนดส่งคือวันพรุ่งนี้",
+    "zh": "截止日期是明天。",
+    "ja": "締め切りは明日です。",
+    "hi": "समय सीमा कल है।",
+    "ar": "الموعد النهائي غدًا.",
+    "ru": "Крайний срок — завтра.",
+    "tr": "Son tarih yarın."
    }
   },
   {
@@ -790,7 +1079,24 @@
      5
     ]
    },
-   "rank": 52939
+   "rank": 52939,
+   "exTr": {
+    "ko": "그는 우리 팀의 멤버예요.",
+    "en": "He is a member of our team.",
+    "vi": "Anh ấy là thành viên của đội chúng tôi.",
+    "es": "Él es miembro de nuestro equipo.",
+    "pt": "Ele é membro da nossa equipe.",
+    "fr": "Il est membre de notre équipe.",
+    "de": "Er ist Mitglied unseres Teams.",
+    "id": "Dia adalah anggota tim kami.",
+    "th": "เขาเป็นสมาชิกในทีมของเรา",
+    "zh": "他是我们团队的一员。",
+    "ja": "彼は私たちのチームのメンバーです。",
+    "hi": "वह हमारी टीम का सदस्य है।",
+    "ar": "إنه عضو في فريقنا.",
+    "ru": "Он член нашей команды.",
+    "tr": "O, takımımızın bir üyesidir."
+   }
   },
   {
    "word": "레전드",
@@ -833,7 +1139,24 @@
      5
     ]
    },
-   "rank": 53000
+   "rank": 53000,
+   "exTr": {
+    "ko": "그 선수는 레전드예요.",
+    "en": "That player is a legend.",
+    "vi": "Cầu thủ đó là một huyền thoại.",
+    "es": "Ese jugador es una leyenda.",
+    "pt": "Aquele jogador é uma lenda.",
+    "fr": "Ce joueur est une légende.",
+    "de": "Dieser Spieler ist eine Legende.",
+    "id": "Pemain itu adalah legenda.",
+    "th": "นักกีฬาคนนั้นเป็นตำนาน",
+    "zh": "那位选手是个传奇。",
+    "ja": "あの選手は伝説です。",
+    "hi": "वह खिलाड़ी एक किंवदंती है।",
+    "ar": "ذلك اللاعب أسطورة.",
+    "ru": "Этот игрок — легенда.",
+    "tr": "O oyuncu bir efsanedir."
+   }
   },
   {
    "word": "번째",
@@ -876,6 +1199,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "오늘은 제 네 번째 생일이에요.",
+    "en": "Today is my fourth birthday.",
+    "vi": "Hôm nay là sinh nhật lần thứ tư của tôi.",
+    "es": "Hoy es mi cuarto cumpleaños.",
+    "pt": "Hoje é o meu quarto aniversário.",
+    "fr": "Aujourd'hui, c'est mon quatrième anniversaire.",
+    "de": "Heute ist mein vierter Geburtstag.",
+    "id": "Hari ini adalah ulang tahun saya yang keempat.",
+    "th": "วันนี้เป็นวันเกิดปีที่สี่ของฉัน",
+    "zh": "今天是我的四岁生日。",
+    "ja": "今日は私の四回目の誕生日です。",
+    "hi": "आज मेरा चौथा जन्मदिन है।",
+    "ar": "اليوم عيد ميلادي الرابع.",
+    "ru": "Сегодня мой четвёртый день рождения.",
+    "tr": "Bugün dördüncü doğum günüm."
    }
   }
  ]

@@ -50,7 +50,24 @@
         ],
         "fixed": "openai/gpt-oss-120b"
       },
-      "rank": 18
+      "rank": 18,
+      "exTr": {
+        "ko": "무슨 책을 읽고 있어요?",
+        "en": "What book are you reading?",
+        "vi": "Bạn đang đọc sách gì vậy?",
+        "es": "¿Qué libro estás leyendo?",
+        "pt": "Que livro você está lendo?",
+        "fr": "Quel livre lis-tu ?",
+        "de": "Welches Buch liest du gerade?",
+        "id": "Buku apa yang sedang kamu baca?",
+        "th": "เธอกำลังอ่านหนังสืออะไรอยู่",
+        "zh": "你在读什么书？",
+        "ja": "何の本を読んでいますか。",
+        "hi": "तुम कौन सी किताब पढ़ रहे हो?",
+        "ar": "ما الكتاب الذي تقرأه؟",
+        "ru": "Какую книгу ты читаешь?",
+        "tr": "Hangi kitabı okuyorsun?"
+      }
     },
     {
       "word": "방금",
@@ -93,6 +110,23 @@
           5
         ],
         "fixed": "openai/gpt-oss-120b"
+      },
+      "exTr": {
+        "ko": "방금 도착했어요.",
+        "en": "I just arrived.",
+        "vi": "Tôi vừa mới đến.",
+        "es": "Acabo de llegar.",
+        "pt": "Eu acabei de chegar.",
+        "fr": "Je viens d'arriver.",
+        "de": "Ich bin gerade angekommen.",
+        "id": "Saya baru saja tiba.",
+        "th": "ฉันเพิ่งมาถึง",
+        "zh": "我刚到。",
+        "ja": "今着いたばかりです。",
+        "hi": "मैं अभी-अभी पहुँचा हूँ।",
+        "ar": "لقد وصلت للتو.",
+        "ru": "Я только что прибыл.",
+        "tr": "Yeni geldim."
       }
     },
     {
@@ -136,6 +170,23 @@
           5
         ],
         "fixed": "openai/gpt-oss-120b"
+      },
+      "exTr": {
+        "ko": "오래 기다렸어요.",
+        "en": "I waited for a long time.",
+        "vi": "Tôi đã chờ rất lâu.",
+        "es": "Esperé mucho tiempo.",
+        "pt": "Eu esperei por muito tempo.",
+        "fr": "J'ai attendu longtemps.",
+        "de": "Ich habe lange gewartet.",
+        "id": "Saya menunggu lama.",
+        "th": "ฉันรอนานมาก",
+        "zh": "我等了很久。",
+        "ja": "長く待ちました。",
+        "hi": "मैंने लंबे समय तक इंतज़ार किया।",
+        "ar": "انتظرت طويلًا.",
+        "ru": "Я долго ждал.",
+        "tr": "Uzun süre bekledim."
       }
     },
     {
@@ -178,6 +229,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "ko": "스피드가 빨라요.",
+        "en": "The speed is fast.",
+        "vi": "Tốc độ rất nhanh.",
+        "es": "La velocidad es rápida.",
+        "pt": "A velocidade é rápida.",
+        "fr": "La vitesse est élevée.",
+        "de": "Die Geschwindigkeit ist hoch.",
+        "id": "Kecepatannya cepat.",
+        "th": "ความเร็วสูงมาก",
+        "zh": "速度很快。",
+        "ja": "スピードが速いです。",
+        "hi": "गति तेज़ है।",
+        "ar": "السرعة عالية.",
+        "ru": "Скорость высокая.",
+        "tr": "Hız çok yüksek."
       }
     },
     {
@@ -222,7 +290,24 @@
         ],
         "spot": true
       },
-      "rank": 20797
+      "rank": 20797,
+      "exTr": {
+        "ko": "기관이 설립됐어요.",
+        "en": "The institution was established.",
+        "vi": "Cơ quan đã được thành lập.",
+        "es": "La institución fue establecida.",
+        "pt": "A instituição foi estabelecida.",
+        "fr": "L'institution a été créée.",
+        "de": "Die Institution wurde gegründet.",
+        "id": "Lembaga itu didirikan.",
+        "th": "สถาบันถูกก่อตั้งขึ้นแล้ว",
+        "zh": "该机构已经成立。",
+        "ja": "機関が設立されました。",
+        "hi": "संस्थान की स्थापना हुई।",
+        "ar": "تم إنشاء المؤسسة.",
+        "ru": "Учреждение было основано.",
+        "tr": "Kurum kuruldu."
+      }
     },
     {
       "word": "구급차",
@@ -265,7 +350,24 @@
           5
         ]
       },
-      "rank": 20979
+      "rank": 20979,
+      "exTr": {
+        "ko": "구급차가 빨리 왔어요.",
+        "en": "The ambulance came quickly.",
+        "vi": "Xe cứu thương đến nhanh chóng.",
+        "es": "La ambulancia llegó rápidamente.",
+        "pt": "A ambulância chegou rapidamente.",
+        "fr": "L'ambulance est arrivée rapidement.",
+        "de": "Der Krankenwagen kam schnell.",
+        "id": "Ambulans datang dengan cepat.",
+        "th": "รถพยาบาลมาถึงอย่างรวดเร็ว",
+        "zh": "救护车很快就到了。",
+        "ja": "救急車が早く来ました。",
+        "hi": "एम्बुलेंस जल्दी आ गई।",
+        "ar": "جاءت سيارة الإسعاف بسرعة.",
+        "ru": "Скорая помощь приехала быстро.",
+        "tr": "Ambulans çabucak geldi."
+      }
     },
     {
       "word": "기준",
@@ -309,7 +411,24 @@
           5
         ]
       },
-      "rank": 21089
+      "rank": 21089,
+      "exTr": {
+        "ko": "이것이 기준이에요.",
+        "en": "This is the standard.",
+        "vi": "Đây là tiêu chuẩn.",
+        "es": "Este es el estándar.",
+        "pt": "Este é o padrão.",
+        "fr": "C'est la norme.",
+        "de": "Das ist der Standard.",
+        "id": "Ini adalah standarnya.",
+        "th": "นี่คือมาตรฐาน",
+        "zh": "这是标准。",
+        "ja": "これが基準です。",
+        "hi": "यही मानक है।",
+        "ar": "هذا هو المعيار.",
+        "ru": "Это стандарт.",
+        "tr": "Standart budur."
+      }
     },
     {
       "word": "지명",
@@ -353,7 +472,24 @@
         ]
       },
       "rank": 21850,
-      "exForm": "지명을"
+      "exForm": "지명을",
+      "exTr": {
+        "ko": "지도에서 지명을 찾아요.",
+        "en": "I look for the place name on the map.",
+        "vi": "Tôi tìm tên địa danh trên bản đồ.",
+        "es": "Busco el nombre del lugar en el mapa.",
+        "pt": "Eu procuro o nome do lugar no mapa.",
+        "fr": "Je cherche le nom du lieu sur la carte.",
+        "de": "Ich suche den Ortsnamen auf der Karte.",
+        "id": "Saya mencari nama tempat di peta.",
+        "th": "ฉันค้นหาชื่อสถานที่บนแผนที่",
+        "zh": "我在地图上找地名。",
+        "ja": "地図で地名を探します。",
+        "hi": "मैं मानचित्र पर स्थान का नाम खोजता हूँ।",
+        "ar": "أبحث عن اسم المكان على الخريطة.",
+        "ru": "Я ищу название места на карте.",
+        "tr": "Haritada yer adını arıyorum."
+      }
     },
     {
       "word": "고향",
@@ -395,7 +531,24 @@
           5
         ]
       },
-      "rank": 21922
+      "rank": 21922,
+      "exTr": {
+        "ko": "고향에 가고 싶어요.",
+        "en": "I want to go to my hometown.",
+        "vi": "Tôi muốn về quê.",
+        "es": "Quiero ir a mi pueblo natal.",
+        "pt": "Eu quero ir para minha cidade natal.",
+        "fr": "Je veux aller dans ma ville natale.",
+        "de": "Ich möchte in meine Heimatstadt gehen.",
+        "id": "Saya ingin pulang ke kampung halaman.",
+        "th": "ฉันอยากกลับบ้านเกิด",
+        "zh": "我想回故乡。",
+        "ja": "故郷に行きたいです。",
+        "hi": "मैं अपने गृहनगर जाना चाहता हूँ।",
+        "ar": "أريد الذهاب إلى مسقط رأسي.",
+        "ru": "Я хочу поехать в родной город.",
+        "tr": "Memleketime gitmek istiyorum."
+      }
     },
     {
       "word": "마무리",
@@ -439,7 +592,24 @@
         "fixed": "openai/gpt-oss-120b"
       },
       "rank": 21910,
-      "exForm": "마무리를"
+      "exForm": "마무리를",
+      "exTr": {
+        "ko": "마무리를 잘 해야 해요.",
+        "en": "You should finish well.",
+        "vi": "Bạn nên kết thúc cho tốt.",
+        "es": "Debes terminar bien.",
+        "pt": "Você deve terminar bem.",
+        "fr": "Tu dois bien terminer.",
+        "de": "Du solltest gut abschließen.",
+        "id": "Kamu harus menyelesaikannya dengan baik.",
+        "th": "เธอควรจบให้ดี",
+        "zh": "你应该好好收尾。",
+        "ja": "きちんと仕上げるべきです。",
+        "hi": "तुम्हें अच्छे से समाप्त करना चाहिए।",
+        "ar": "يجب أن تنهي بشكل جيد.",
+        "ru": "Тебе следует хорошо закончить.",
+        "tr": "İyi bitirmelisin."
+      }
     },
     {
       "word": "그만두다",
@@ -483,7 +653,24 @@
           5
         ]
       },
-      "rank": 21958
+      "rank": 21958,
+      "exTr": {
+        "ko": "그만두세요.",
+        "en": "Please stop (it).",
+        "vi": "Xin hãy dừng lại.",
+        "es": "Por favor, deténgase.",
+        "pt": "Por favor, pare.",
+        "fr": "Veuillez arrêter.",
+        "de": "Bitte hören Sie auf.",
+        "id": "Tolong berhenti.",
+        "th": "กรุณาหยุด",
+        "zh": "请停下来。",
+        "ja": "やめてください。",
+        "hi": "कृपया रुकिए।",
+        "ar": "من فضلك توقف.",
+        "ru": "Пожалуйста, прекратите.",
+        "tr": "Lütfen durun."
+      }
     },
     {
       "word": "무너지다",
@@ -528,6 +715,23 @@
           5
         ],
         "fixed": "openai/gpt-oss-120b"
+      },
+      "exTr": {
+        "ko": "다리가 무너졌어요.",
+        "en": "The bridge collapsed.",
+        "vi": "Cây cầu đã sập.",
+        "es": "El puente se derrumbó.",
+        "pt": "A ponte desabou.",
+        "fr": "Le pont s'est effondré.",
+        "de": "Die Brücke ist eingestürzt.",
+        "id": "Jembatan itu runtuh.",
+        "th": "สะพานถล่มแล้ว",
+        "zh": "桥塌了。",
+        "ja": "橋が崩れました。",
+        "hi": "पुल गिर गया।",
+        "ar": "انهار الجسر.",
+        "ru": "Мост обрушился.",
+        "tr": "Köprü çöktü."
       }
     },
     {
@@ -571,7 +775,24 @@
           5
         ]
       },
-      "rank": 24088
+      "rank": 24088,
+      "exTr": {
+        "ko": "아기 기저귀를 갈았어요.",
+        "en": "I changed the baby's diaper.",
+        "vi": "Tôi đã thay tã cho em bé.",
+        "es": "Cambié el pañal del bebé.",
+        "pt": "Eu troquei a fralda do bebê.",
+        "fr": "J'ai changé la couche du bébé.",
+        "de": "Ich habe dem Baby die Windel gewechselt.",
+        "id": "Saya mengganti popok bayi.",
+        "th": "ฉันเปลี่ยนผ้าอ้อมให้ทารกแล้ว",
+        "zh": "我给宝宝换了尿布。",
+        "ja": "赤ちゃんのおむつを替えました。",
+        "hi": "मैंने बच्चे का डायपर बदला।",
+        "ar": "غيرت حفاض الطفل.",
+        "ru": "Я сменил ребёнку подгузник.",
+        "tr": "Bebeğin bezini değiştirdim."
+      }
     },
     {
       "word": "고문",
@@ -614,7 +835,24 @@
           5
         ]
       },
-      "rank": 24903
+      "rank": 24903,
+      "exTr": {
+        "ko": "고문은 인간의 권리를 침해해요.",
+        "en": "Torture violates human rights.",
+        "vi": "Tra tấn vi phạm quyền con người.",
+        "es": "La tortura viola los derechos humanos.",
+        "pt": "A tortura viola os direitos humanos.",
+        "fr": "La torture viole les droits humains.",
+        "de": "Folter verletzt die Menschenrechte.",
+        "id": "Penyiksaan melanggar hak asasi manusia.",
+        "th": "การทรมานละเมิดสิทธิมนุษยชน",
+        "zh": "酷刑侵犯人权。",
+        "ja": "拷問は人権を侵害します。",
+        "hi": "यातना मानवाधिकारों का उल्लंघन करती है।",
+        "ar": "التعذيب ينتهك حقوق الإنسان.",
+        "ru": "Пытки нарушают права человека.",
+        "tr": "İşkence insan haklarını ihlal eder."
+      }
     },
     {
       "word": "경쟁",
@@ -657,6 +895,23 @@
           5,
           5
         ]
+      },
+      "exTr": {
+        "ko": "경쟁은 늘 치열해요.",
+        "en": "Competition is always fierce.",
+        "vi": "Cạnh tranh luôn khốc liệt.",
+        "es": "La competencia siempre es feroz.",
+        "pt": "A competição é sempre acirrada.",
+        "fr": "La concurrence est toujours féroce.",
+        "de": "Der Wettbewerb ist immer hart.",
+        "id": "Persaingan selalu sengit.",
+        "th": "การแข่งขันเข้มข้นเสมอ",
+        "zh": "竞争总是很激烈。",
+        "ja": "競争はいつも激しいです。",
+        "hi": "प्रतिस्पर्धा हमेशा कड़ी होती है।",
+        "ar": "المنافسة دائمًا شرسة.",
+        "ru": "Конкуренция всегда жёсткая.",
+        "tr": "Rekabet her zaman çetindir."
       }
     },
     {
@@ -702,7 +957,24 @@
         ],
         "fixed": "openai/gpt-oss-120b"
       },
-      "rank": 25159
+      "rank": 25159,
+      "exTr": {
+        "ko": "집에서 푹 쉬어요.",
+        "en": "I rest well at home.",
+        "vi": "Tôi nghỉ ngơi thoải mái ở nhà.",
+        "es": "Descanso bien en casa.",
+        "pt": "Eu descanso bem em casa.",
+        "fr": "Je me repose bien à la maison.",
+        "de": "Ich ruhe mich zu Hause gut aus.",
+        "id": "Saya beristirahat dengan baik di rumah.",
+        "th": "ฉันพักผ่อนสบาย ๆ ที่บ้าน",
+        "zh": "我在家好好休息。",
+        "ja": "家でゆっくり休みます。",
+        "hi": "मैं घर पर अच्छी तरह आराम करता हूँ।",
+        "ar": "أستريح جيدًا في المنزل.",
+        "ru": "Я хорошо отдыхаю дома.",
+        "tr": "Evde iyice dinleniyorum."
+      }
     },
     {
       "word": "텔레비전",
@@ -745,7 +1017,24 @@
           5
         ]
       },
-      "rank": 26884
+      "rank": 26884,
+      "exTr": {
+        "ko": "텔레비전을 봐요.",
+        "en": "I watch TV.",
+        "vi": "Tôi xem tivi.",
+        "es": "Veo la televisión.",
+        "pt": "Eu assisto televisão.",
+        "fr": "Je regarde la télévision.",
+        "de": "Ich sehe fern.",
+        "id": "Saya menonton televisi.",
+        "th": "ฉันดูโทรทัศน์",
+        "zh": "我看电视。",
+        "ja": "テレビを見ます。",
+        "hi": "मैं टेलीविज़न देखता हूँ।",
+        "ar": "أشاهد التلفاز.",
+        "ru": "Я смотрю телевизор.",
+        "tr": "Televizyon izliyorum."
+      }
     },
     {
       "word": "종교",
@@ -789,7 +1078,24 @@
           5
         ]
       },
-      "rank": 27140
+      "rank": 27140,
+      "exTr": {
+        "ko": "종교가 뭐예요?",
+        "en": "What is your religion?",
+        "vi": "Tôn giáo của bạn là gì?",
+        "es": "¿Cuál es tu religión?",
+        "pt": "Qual é a sua religião?",
+        "fr": "Quelle est ta religion ?",
+        "de": "Was ist deine Religion?",
+        "id": "Apa agamamu?",
+        "th": "ศาสนาของเธอคืออะไร",
+        "zh": "你的宗教信仰是什么？",
+        "ja": "あなたの宗教は何ですか。",
+        "hi": "तुम्हारा धर्म क्या है?",
+        "ar": "ما ديانتك؟",
+        "ru": "Какая у тебя религия?",
+        "tr": "Dinin nedir?"
+      }
     },
     {
       "word": "답변",
@@ -834,7 +1140,24 @@
         ],
         "fixed": "openai/gpt-oss-120b"
       },
-      "rank": 27164
+      "rank": 27164,
+      "exTr": {
+        "ko": "답변해 주세요.",
+        "en": "Please give an answer.",
+        "vi": "Xin hãy trả lời.",
+        "es": "Por favor, dé una respuesta.",
+        "pt": "Por favor, dê uma resposta.",
+        "fr": "Veuillez donner une réponse.",
+        "de": "Bitte geben Sie eine Antwort.",
+        "id": "Tolong berikan jawaban.",
+        "th": "กรุณาตอบ",
+        "zh": "请给出答复。",
+        "ja": "回答してください。",
+        "hi": "कृपया उत्तर दें।",
+        "ar": "من فضلك أعط إجابة.",
+        "ru": "Пожалуйста, дайте ответ.",
+        "tr": "Lütfen cevap verin."
+      }
     },
     {
       "word": "트로피",
@@ -876,7 +1199,24 @@
           5
         ]
       },
-      "rank": 27780
+      "rank": 27780,
+      "exTr": {
+        "ko": "그는 트로피를 받았어요.",
+        "en": "He received a trophy.",
+        "vi": "Anh ấy đã nhận một chiếc cúp.",
+        "es": "Él recibió un trofeo.",
+        "pt": "Ele recebeu um troféu.",
+        "fr": "Il a reçu un trophée.",
+        "de": "Er erhielt eine Trophäe.",
+        "id": "Dia menerima trofi.",
+        "th": "เขาได้รับถ้วยรางวัล",
+        "zh": "他获得了一个奖杯。",
+        "ja": "彼はトロフィーを受け取りました。",
+        "hi": "उसे एक ट्रॉफी मिली।",
+        "ar": "حصل على كأس.",
+        "ru": "Он получил трофей.",
+        "tr": "Bir kupa aldı."
+      }
     },
     {
       "word": "포기하다",
@@ -920,7 +1260,24 @@
           5
         ]
       },
-      "rank": 27816
+      "rank": 27816,
+      "exTr": {
+        "ko": "나는 포기했어요.",
+        "en": "I gave up.",
+        "vi": "Tôi đã bỏ cuộc.",
+        "es": "Me rendí.",
+        "pt": "Eu desisti.",
+        "fr": "J'ai abandonné.",
+        "de": "Ich habe aufgegeben.",
+        "id": "Saya menyerah.",
+        "th": "ฉันยอมแพ้แล้ว",
+        "zh": "我放弃了。",
+        "ja": "私は諦めました。",
+        "hi": "मैंने हार मान ली।",
+        "ar": "لقد استسلمت.",
+        "ru": "Я сдался.",
+        "tr": "Vazgeçtim."
+      }
     },
     {
       "word": "갈비뼈",
@@ -962,7 +1319,24 @@
           5
         ]
       },
-      "rank": 27840
+      "rank": 27840,
+      "exTr": {
+        "ko": "그는 갈비뼈가 부러졌어요.",
+        "en": "His rib was broken.",
+        "vi": "Xương sườn của anh ấy bị gãy.",
+        "es": "Su costilla estaba rota.",
+        "pt": "A costela dele estava quebrada.",
+        "fr": "Sa côte était cassée.",
+        "de": "Seine Rippe war gebrochen.",
+        "id": "Tulang rusuknya patah.",
+        "th": "กระดูกซี่โครงของเขาแตก",
+        "zh": "他的肋骨断了。",
+        "ja": "彼の肋骨が折れていました。",
+        "hi": "उसकी पसली टूट गई थी।",
+        "ar": "كان ضلعه مكسورًا.",
+        "ru": "У него было сломано ребро.",
+        "tr": "Kaburgası kırılmıştı."
+      }
     },
     {
       "word": "명성",
@@ -1004,7 +1378,24 @@
           5
         ]
       },
-      "rank": 27852
+      "rank": 27852,
+      "exTr": {
+        "ko": "그의 명성이 높아요.",
+        "en": "His reputation is high.",
+        "vi": "Danh tiếng của anh ấy rất cao.",
+        "es": "Su reputación es alta.",
+        "pt": "A reputação dele é alta.",
+        "fr": "Sa réputation est élevée.",
+        "de": "Sein Ansehen ist hoch.",
+        "id": "Reputasinya tinggi.",
+        "th": "ชื่อเสียงของเขาสูง",
+        "zh": "他的声誉很高。",
+        "ja": "彼の評判は高いです。",
+        "hi": "उसकी प्रतिष्ठा ऊँची है।",
+        "ar": "سمعته عالية.",
+        "ru": "Его репутация высока.",
+        "tr": "Ünü yüksektir."
+      }
     },
     {
       "word": "난장판",
@@ -1048,7 +1439,24 @@
           5
         ]
       },
-      "rank": 28788
+      "rank": 28788,
+      "exTr": {
+        "ko": "그 방은 난장판이 되었어요.",
+        "en": "The room became a mess.",
+        "vi": "Căn phòng trở nên bừa bộn.",
+        "es": "La habitación se convirtió en un desastre.",
+        "pt": "O quarto virou uma bagunça.",
+        "fr": "La pièce est devenue un désordre.",
+        "de": "Das Zimmer wurde zu einem Chaos.",
+        "id": "Kamar itu menjadi berantakan.",
+        "th": "ห้องกลายเป็นสภาพยุ่งเหยิง",
+        "zh": "房间变得一团糟。",
+        "ja": "部屋はめちゃくちゃになりました。",
+        "hi": "कमरा अस्त-व्यस्त हो गया।",
+        "ar": "أصبحت الغرفة في فوضى.",
+        "ru": "Комната превратилась в беспорядок.",
+        "tr": "Oda karmakarışık oldu."
+      }
     },
     {
       "word": "울다",

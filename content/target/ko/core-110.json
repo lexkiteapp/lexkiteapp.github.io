@@ -56,6 +56,23 @@
     "tense": [
      1
     ]
+   },
+   "exTr": {
+    "ko": "불길이 점점 커지고 있어요.",
+    "en": "The flames are growing.",
+    "vi": "Ngọn lửa đang ngày càng lớn.",
+    "es": "Las llamas están creciendo.",
+    "pt": "As chamas estão crescendo.",
+    "fr": "Les flammes grandissent.",
+    "de": "Die Flammen werden immer größer.",
+    "id": "Api semakin membesar.",
+    "th": "เปลวไฟกำลังใหญ่ขึ้นเรื่อย ๆ",
+    "zh": "火焰越来越大。",
+    "ja": "炎がだんだん大きくなっています。",
+    "hi": "लपटें बढ़ती जा रही हैं।",
+    "ar": "اللهب يكبر شيئاً فشيئاً.",
+    "ru": "Пламя постепенно растёт.",
+    "tr": "Alevler giderek büyüyor."
    }
   },
   {
@@ -99,7 +116,24 @@
      5
     ]
    },
-   "rank": 39541
+   "rank": 39541,
+   "exTr": {
+    "ko": "옷을 드라이클리닝해 주세요.",
+    "en": "Please dry clean the clothes.",
+    "vi": "Hãy giặt khô quần áo giúp tôi.",
+    "es": "Limpie la ropa en seco, por favor.",
+    "pt": "Lave as roupas a seco, por favor.",
+    "fr": "Nettoyez les vêtements à sec, s'il vous plaît.",
+    "de": "Bitte reinigen Sie die Kleidung chemisch.",
+    "id": "Tolong cuci kering pakaian ini.",
+    "th": "กรุณาซักแห้งเสื้อผ้า",
+    "zh": "请把衣服干洗一下。",
+    "ja": "服をドライクリーニングしてください。",
+    "hi": "कृपया कपड़ों की ड्राई क्लीनिंग कीजिए।",
+    "ar": "نظف الملابس تنظيفاً جافاً من فضلك.",
+    "ru": "Пожалуйста, почистите одежду в химчистке.",
+    "tr": "Lütfen kıyafetleri kuru temizlemeye verin."
+   }
   },
   {
    "word": "피지",
@@ -142,7 +176,24 @@
      5
     ]
    },
-   "rank": 39726
+   "rank": 39726,
+   "exTr": {
+    "ko": "피지는 피부를 보호해요.",
+    "en": "Sebum protects the skin.",
+    "vi": "Bã nhờn giúp bảo vệ da.",
+    "es": "El sebo protege la piel.",
+    "pt": "O sebo protege a pele.",
+    "fr": "Le sébum protège la peau.",
+    "de": "Talg schützt die Haut.",
+    "id": "Sebum melindungi kulit.",
+    "th": "ซีบัมช่วยปกป้องผิว",
+    "zh": "皮脂能保护皮肤。",
+    "ja": "皮脂は肌を守ります。",
+    "hi": "सीबम त्वचा की रक्षा करता है।",
+    "ar": "الزهم يحمي البشرة.",
+    "ru": "Кожное сало защищает кожу.",
+    "tr": "Sebum cildi korur."
+   }
   },
   {
    "word": "이주",
@@ -185,7 +236,24 @@
      5
     ]
    },
-   "rank": 39748
+   "rank": 39748,
+   "exTr": {
+    "ko": "그는 이주를 계획하고 있어요.",
+    "en": "He is planning to migrate.",
+    "vi": "Anh ấy đang lên kế hoạch di cư.",
+    "es": "Él está planeando emigrar.",
+    "pt": "Ele está planejando emigrar.",
+    "fr": "Il envisage d'émigrer.",
+    "de": "Er plant, auszuwandern.",
+    "id": "Dia berencana untuk bermigrasi.",
+    "th": "เขากำลังวางแผนย้ายถิ่นฐาน",
+    "zh": "他正在计划移民。",
+    "ja": "彼は移住を計画しています。",
+    "hi": "वह प्रवास करने की योजना बना रहा है।",
+    "ar": "إنه يخطط للهجرة.",
+    "ru": "Он планирует эмигрировать.",
+    "tr": "Göç etmeyi planlıyor."
+   }
   },
   {
    "word": "비상용",
@@ -228,7 +296,24 @@
      5
     ]
    },
-   "rank": 40102
+   "rank": 40102,
+   "exTr": {
+    "ko": "비상용 라이터를 준비했어요.",
+    "en": "I prepared an emergency lighter.",
+    "vi": "Tôi đã chuẩn bị một chiếc bật lửa dùng khi khẩn cấp.",
+    "es": "Preparé un encendedor de emergencia.",
+    "pt": "Preparei um isqueiro de emergência.",
+    "fr": "J'ai préparé un briquet de secours.",
+    "de": "Ich habe ein Notfallfeuerzeug vorbereitet.",
+    "id": "Saya sudah menyiapkan korek api darurat.",
+    "th": "ฉันเตรียมไฟแช็กฉุกเฉินไว้แล้ว",
+    "zh": "我准备了一个应急打火机。",
+    "ja": "緊急用のライターを用意しました。",
+    "hi": "मैंने आपातकालीन लाइटर तैयार किया है।",
+    "ar": "جهزت ولاعة للطوارئ.",
+    "ru": "Я подготовил аварийную зажигалку.",
+    "tr": "Acil durum çakmağı hazırladım."
+   }
   }
  ]
 }

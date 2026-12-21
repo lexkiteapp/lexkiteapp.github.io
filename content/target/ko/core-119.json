@@ -53,7 +53,24 @@
     "spot": true
    },
    "rank": 4527,
-   "exForm": "진동이"
+   "exForm": "진동이",
+   "exTr": {
+    "ko": "휴대폰에서 진동이 느껴졌어요.",
+    "en": "I felt the phone vibrate.",
+    "vi": "Tôi cảm thấy điện thoại rung.",
+    "es": "Sentí vibrar el teléfono.",
+    "pt": "Senti o celular vibrar.",
+    "fr": "J'ai senti le téléphone vibrer.",
+    "de": "Ich spürte, wie das Handy vibrierte.",
+    "id": "Saya merasakan ponsel bergetar.",
+    "th": "ฉันรู้สึกว่าโทรศัพท์สั่น",
+    "zh": "我感觉到手机在震动。",
+    "ja": "携帯電話の振動を感じました。",
+    "hi": "मुझे फ़ोन का कंपन महसूस हुआ।",
+    "ar": "شعرت باهتزاز الهاتف.",
+    "ru": "Я почувствовал вибрацию телефона.",
+    "tr": "Telefonun titreşimini hissettim."
+   }
   },
   {
    "word": "매매",
@@ -98,7 +115,24 @@
     ],
     "fixed": "review"
    },
-   "exForm": "매매해요"
+   "exForm": "매매해요",
+   "exTr": {
+    "ko": "이 가게는 중고차를 매매해요.",
+    "en": "This shop buys and sells used cars.",
+    "vi": "Cửa hàng này mua bán xe cũ.",
+    "es": "Esta tienda compra y vende coches usados.",
+    "pt": "Esta loja compra e vende carros usados.",
+    "fr": "Ce magasin achète et vend des voitures d'occasion.",
+    "de": "Dieses Geschäft kauft und verkauft Gebrauchtwagen.",
+    "id": "Toko ini membeli dan menjual mobil bekas.",
+    "th": "ร้านนี้ซื้อขายรถมือสอง",
+    "zh": "这家商店买卖二手车。",
+    "ja": "この店は中古車を売買しています。",
+    "hi": "यह दुकान पुरानी कारें खरीदती और बेचती है।",
+    "ar": "يشتري هذا المتجر السيارات المستعملة ويبيعها.",
+    "ru": "Этот магазин покупает и продаёт подержанные автомобили.",
+    "tr": "Bu mağaza ikinci el arabalar alıp satıyor."
+   }
   },
   {
    "word": "궁",
@@ -143,7 +177,24 @@
     "fixed": "review"
    },
    "exForm": "궁을",
-   "hanja": "宮"
+   "hanja": "宮",
+   "exTr": {
+    "ko": "주말에 궁을 구경했어요.",
+    "en": "I toured a palace on the weekend.",
+    "vi": "Cuối tuần tôi đã đi tham quan một cung điện.",
+    "es": "El fin de semana visité un palacio.",
+    "pt": "No fim de semana, visitei um palácio.",
+    "fr": "Le week-end, j'ai visité un palais.",
+    "de": "Am Wochenende habe ich einen Palast besichtigt.",
+    "id": "Pada akhir pekan, saya mengunjungi sebuah istana.",
+    "th": "เมื่อสุดสัปดาห์ที่ผ่านมา ฉันไปเที่ยวชมพระราชวัง",
+    "zh": "周末我参观了一座宫殿。",
+    "ja": "週末に宮殿を見学しました。",
+    "hi": "सप्ताहांत में मैंने एक महल का भ्रमण किया।",
+    "ar": "تجولت في قصر في عطلة نهاية الأسبوع.",
+    "ru": "В выходные у меня была экскурсия по дворцу.",
+    "tr": "Hafta sonu bir sarayı gezdim."
+   }
   },
   {
    "word": "감기약",
@@ -187,6 +238,23 @@
      5
     ],
     "fixed": "review"
+   },
+   "exTr": {
+    "ko": "감기약을 먹었어요.",
+    "en": "I took cold medicine.",
+    "vi": "Tôi đã uống thuốc cảm.",
+    "es": "Tomé un medicamento para el resfriado.",
+    "pt": "Tomei remédio para resfriado.",
+    "fr": "J'ai pris un médicament contre le rhume.",
+    "de": "Ich habe ein Erkältungsmittel genommen.",
+    "id": "Saya minum obat flu.",
+    "th": "ฉันกินยาแก้หวัด",
+    "zh": "我吃了感冒药。",
+    "ja": "風邪薬を飲みました。",
+    "hi": "मैंने सर्दी की दवा ली।",
+    "ar": "تناولت دواءً للزكام.",
+    "ru": "Я принял лекарство от простуды.",
+    "tr": "Soğuk algınlığı ilacı içtim."
    }
   }
  ]

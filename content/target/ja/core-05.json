@@ -53,6 +53,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "一日、東京に行きます。",
+    "en": "I will go to Tokyo for one day.",
+    "vi": "Tôi sẽ đi Tokyo trong một ngày.",
+    "es": "Iré a Tokio por un día.",
+    "pt": "Vou a Tóquio por um dia.",
+    "fr": "Je vais à Tokyo pour une journée.",
+    "de": "Ich fahre für einen Tag nach Tokio.",
+    "id": "Saya akan pergi ke Tokyo selama satu hari.",
+    "th": "ฉันจะไปโตเกียวหนึ่งวัน",
+    "zh": "我要去东京一天。",
+    "ko": "하루 동안 도쿄에 갑니다.",
+    "hi": "मैं एक दिन के लिए टोक्यो जाऊँगा।",
+    "ar": "سأذهب إلى طوكيو ليوم واحد.",
+    "ru": "Я поеду в Токио на один день.",
+    "tr": "Bir günlüğüne Tokyo'ya gideceğim."
    }
   },
   {
@@ -98,6 +115,23 @@
     ],
     "pitchSrc": "ojt",
     "wikt": "từ loại adv ↔ adj/noun"
+   },
+   "exTr": {
+    "ja": "友達と一緒に映画を見ます。",
+    "en": "I will watch a movie together with a friend.",
+    "vi": "Tôi sẽ xem phim cùng với một người bạn.",
+    "es": "Veré una película con un amigo.",
+    "pt": "Vou assistir a um filme com um amigo.",
+    "fr": "Je vais regarder un film avec un ami.",
+    "de": "Ich schaue mir mit einem Freund einen Film an.",
+    "id": "Saya akan menonton film bersama seorang teman.",
+    "th": "ฉันจะดูหนังกับเพื่อน",
+    "zh": "我要和朋友一起看电影。",
+    "ko": "친구와 함께 영화를 봅니다.",
+    "hi": "मैं एक दोस्त के साथ फिल्म देखूँगा।",
+    "ar": "سأشاهد فيلمًا مع صديق.",
+    "ru": "Я посмотрю фильм вместе с другом.",
+    "tr": "Bir arkadaşımla birlikte film izleyeceğim."
    }
   },
   {
@@ -143,6 +177,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "コーヒーをカップで飲みます。",
+    "en": "I drink coffee in a cup.",
+    "vi": "Tôi uống cà phê bằng cốc.",
+    "es": "Bebo café en una taza.",
+    "pt": "Bebo café em uma xícara.",
+    "fr": "Je bois du café dans une tasse.",
+    "de": "Ich trinke Kaffee aus einer Tasse.",
+    "id": "Saya minum kopi dengan cangkir.",
+    "th": "ฉันดื่มกาแฟในถ้วย",
+    "zh": "我用杯子喝咖啡。",
+    "ko": "컵으로 커피를 마십니다.",
+    "hi": "मैं कप में कॉफ़ी पीता हूँ।",
+    "ar": "أشرب القهوة في فنجان.",
+    "ru": "Я пью кофе из чашки.",
+    "tr": "Bir fincandan kahve içerim."
    }
   },
   {
@@ -189,6 +240,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "テーブルに花瓶があります。",
+    "en": "There is a vase on the table.",
+    "vi": "Trên bàn có một chiếc bình hoa.",
+    "es": "Hay un florero sobre la mesa.",
+    "pt": "Há um vaso sobre a mesa.",
+    "fr": "Il y a un vase sur la table.",
+    "de": "Auf dem Tisch steht eine Vase.",
+    "id": "Ada vas bunga di atas meja.",
+    "th": "มีแจกันอยู่บนโต๊ะ",
+    "zh": "桌子上有个花瓶。",
+    "ko": "테이블 위에 꽃병이 있습니다.",
+    "hi": "मेज़ पर एक फूलदान है।",
+    "ar": "توجد مزهرية على الطاولة.",
+    "ru": "На столе стоит ваза.",
+    "tr": "Masanın üzerinde bir vazo var."
    }
   },
   {
@@ -237,6 +305,23 @@
     "pitchAi": 1,
     "pitchSrc": "ojt",
     "wikt": "từ loại adj ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "部屋は暗いです。",
+    "en": "The room is dark.",
+    "vi": "Căn phòng tối.",
+    "es": "La habitación está oscura.",
+    "pt": "O quarto está escuro.",
+    "fr": "La pièce est sombre.",
+    "de": "Das Zimmer ist dunkel.",
+    "id": "Kamar itu gelap.",
+    "th": "ห้องมืด",
+    "zh": "房间很暗。",
+    "ko": "방이 어둡습니다.",
+    "hi": "कमरा अंधेरा है।",
+    "ar": "الغرفة مظلمة.",
+    "ru": "В комнате темно.",
+    "tr": "Oda karanlıktır."
    }
   },
   {
@@ -283,6 +368,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "今日は九日です。",
+    "en": "Today is the ninth day of the month.",
+    "vi": "Hôm nay là ngày mùng chín.",
+    "es": "Hoy es el día nueve.",
+    "pt": "Hoje é dia nove.",
+    "fr": "Aujourd'hui, c'est le neuf.",
+    "de": "Heute ist der Neunte.",
+    "id": "Hari ini tanggal sembilan.",
+    "th": "วันนี้เป็นวันที่เก้า",
+    "zh": "今天是九号。",
+    "ko": "오늘은 9일입니다.",
+    "hi": "आज महीने की नौ तारीख है।",
+    "ar": "اليوم هو التاسع من الشهر.",
+    "ru": "Сегодня девятое число.",
+    "tr": "Bugün ayın dokuzu."
    }
   },
   {
@@ -327,6 +429,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "仕事を探しています。",
+    "en": "I am looking for a job.",
+    "vi": "Tôi đang tìm việc.",
+    "es": "Estoy buscando trabajo.",
+    "pt": "Estou procurando um emprego.",
+    "fr": "Je cherche un emploi.",
+    "de": "Ich suche eine Arbeit.",
+    "id": "Saya sedang mencari pekerjaan.",
+    "th": "ฉันกำลังหางาน",
+    "zh": "我正在找工作。",
+    "ko": "일자리를 찾고 있습니다.",
+    "hi": "मैं नौकरी खोज रहा हूँ।",
+    "ar": "أبحث عن عمل.",
+    "ru": "Я ищу работу.",
+    "tr": "İş arıyorum."
    }
   },
   {
@@ -373,6 +492,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は死にます。",
+    "en": "He will die.",
+    "vi": "Anh ấy sẽ chết.",
+    "es": "Él morirá.",
+    "pt": "Ele morrerá.",
+    "fr": "Il va mourir.",
+    "de": "Er wird sterben.",
+    "id": "Dia akan meninggal.",
+    "th": "เขาจะตาย",
+    "zh": "他会死。",
+    "ko": "그는 죽을 것입니다.",
+    "hi": "वह मरेगा।",
+    "ar": "سيموت.",
+    "ru": "Он умрёт.",
+    "tr": "O ölecek."
    }
   },
   {
@@ -422,6 +558,23 @@
     "spot": true,
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "私はそのことを知っています。",
+    "en": "I know that.",
+    "vi": "Tôi biết việc đó.",
+    "es": "Lo sé.",
+    "pt": "Eu sei disso.",
+    "fr": "Je le sais.",
+    "de": "Ich weiß das.",
+    "id": "Saya tahu hal itu.",
+    "th": "ฉันรู้เรื่องนั้น",
+    "zh": "我知道那件事。",
+    "ko": "저는 그 일을 알고 있습니다.",
+    "hi": "मैं वह बात जानता हूँ।",
+    "ar": "أعرف ذلك.",
+    "ru": "Я знаю об этом.",
+    "tr": "Bunu biliyorum."
    }
   },
   {
@@ -468,6 +621,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt",
     "wikt": "từ loại adv ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "宿題はすぐに終わります。",
+    "en": "The homework will be finished immediately.",
+    "vi": "Bài tập về nhà sẽ xong ngay.",
+    "es": "La tarea terminará enseguida.",
+    "pt": "A lição de casa terminará logo.",
+    "fr": "Les devoirs seront bientôt terminés.",
+    "de": "Die Hausaufgaben sind bald fertig.",
+    "id": "Pekerjaan rumah akan segera selesai.",
+    "th": "การบ้านจะเสร็จในไม่ช้า",
+    "zh": "作业很快就会做完。",
+    "ko": "숙제는 곧 끝날 것입니다.",
+    "hi": "गृहकार्य जल्द ही समाप्त हो जाएगा।",
+    "ar": "سينتهي الواجب المنزلي قريبًا.",
+    "ru": "Домашнее задание скоро закончится.",
+    "tr": "Ödev yakında bitecek."
    }
   },
   {
@@ -514,6 +684,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "スプーンで食べます。",
+    "en": "I eat with a spoon.",
+    "vi": "Tôi ăn bằng thìa.",
+    "es": "Como con una cuchara.",
+    "pt": "Como com uma colher.",
+    "fr": "Je mange avec une cuillère.",
+    "de": "Ich esse mit einem Löffel.",
+    "id": "Saya makan dengan sendok.",
+    "th": "ฉันกินด้วยช้อน",
+    "zh": "我用勺子吃。",
+    "ko": "숟가락으로 먹습니다.",
+    "hi": "मैं चम्मच से खाता हूँ।",
+    "ar": "آكل بالملعقة.",
+    "ru": "Я ем ложкой.",
+    "tr": "Kaşıkla yerim."
    }
   },
   {
@@ -562,6 +749,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "毎朝ジョギングをします。",
+    "en": "I jog every morning.",
+    "vi": "Mỗi buổi sáng tôi chạy bộ.",
+    "es": "Salgo a correr cada mañana.",
+    "pt": "Faço corrida todas as manhãs.",
+    "fr": "Je fais du jogging chaque matin.",
+    "de": "Ich jogge jeden Morgen.",
+    "id": "Saya joging setiap pagi.",
+    "th": "ฉันวิ่งจ็อกกิ้งทุกเช้า",
+    "zh": "我每天早上慢跑。",
+    "ko": "매일 아침 조깅을 합니다.",
+    "hi": "मैं हर सुबह दौड़ता हूँ।",
+    "ar": "أركض كل صباح.",
+    "ru": "Каждое утро я бегаю.",
+    "tr": "Her sabah koşarım."
    }
   },
   {
@@ -607,6 +811,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "新しいセーターを買いました。",
+    "en": "I bought a new sweater.",
+    "vi": "Tôi đã mua một chiếc áo len mới.",
+    "es": "Compré un suéter nuevo.",
+    "pt": "Comprei um suéter novo.",
+    "fr": "J'ai acheté un nouveau pull.",
+    "de": "Ich habe einen neuen Pullover gekauft.",
+    "id": "Saya membeli sweter baru.",
+    "th": "ฉันซื้อเสื้อกันหนาวตัวใหม่",
+    "zh": "我买了一件新毛衣。",
+    "ko": "새 스웨터를 샀습니다.",
+    "hi": "मैंने एक नया स्वेटर खरीदा।",
+    "ar": "اشتريت سترة جديدة.",
+    "ru": "Я купил новый свитер.",
+    "tr": "Yeni bir kazak aldım."
    }
   },
   {
@@ -653,6 +874,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt",
     "wikt": "từ loại n ↔ num"
+   },
+   "exTr": {
+    "ja": "点数はゼロです。",
+    "en": "The score is zero.",
+    "vi": "Điểm số là không.",
+    "es": "La puntuación es cero.",
+    "pt": "A pontuação é zero.",
+    "fr": "Le score est de zéro.",
+    "de": "Die Punktzahl ist null.",
+    "id": "Skornya nol.",
+    "th": "คะแนนเป็นศูนย์",
+    "zh": "分数是零。",
+    "ko": "점수는 영점입니다.",
+    "hi": "अंक शून्य है।",
+    "ar": "النتيجة صفر.",
+    "ru": "Оценка — ноль.",
+    "tr": "Puan sıfırdır."
    }
   },
   {
@@ -699,6 +937,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "先生は優しいです。",
+    "en": "The teacher is kind.",
+    "vi": "Giáo viên rất tốt bụng.",
+    "es": "El profesor es amable.",
+    "pt": "O professor é gentil.",
+    "fr": "Le professeur est gentil.",
+    "de": "Der Lehrer ist freundlich.",
+    "id": "Gurunya baik hati.",
+    "th": "ครูใจดี",
+    "zh": "老师很和蔼。",
+    "ko": "선생님은 친절합니다.",
+    "hi": "शिक्षक दयालु हैं।",
+    "ar": "المعلم لطيف.",
+    "ru": "Учитель добрый.",
+    "tr": "Öğretmen naziktir."
    }
   },
   {
@@ -745,6 +1000,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "そこに本があります。",
+    "en": "There is a book there.",
+    "vi": "Ở đó có một cuốn sách.",
+    "es": "Hay un libro allí.",
+    "pt": "Há um livro ali.",
+    "fr": "Il y a un livre là-bas.",
+    "de": "Dort liegt ein Buch.",
+    "id": "Ada buku di sana.",
+    "th": "มีหนังสืออยู่ตรงนั้น",
+    "zh": "那里有一本书。",
+    "ko": "거기에 책이 있습니다.",
+    "hi": "वहाँ एक किताब है।",
+    "ar": "يوجد كتاب هناك.",
+    "ru": "Там лежит книга.",
+    "tr": "Orada bir kitap var."
    }
   },
   {
@@ -792,6 +1064,23 @@
     "pitchAi": 0,
     "pitchSrc": "ojt",
     "wikt": "cách đọc それでは ↔ それでわ"
+   },
+   "exTr": {
+    "ja": "それでは、始めましょう。",
+    "en": "Well then, let's begin.",
+    "vi": "Vậy thì, chúng ta hãy bắt đầu.",
+    "es": "Bien, empecemos.",
+    "pt": "Então, vamos começar.",
+    "fr": "Alors, commençons.",
+    "de": "Also, fangen wir an.",
+    "id": "Kalau begitu, mari kita mulai.",
+    "th": "ถ้าอย่างนั้น มาเริ่มกันเถอะ",
+    "zh": "那么，我们开始吧。",
+    "ko": "그럼 시작합시다.",
+    "hi": "तो चलिए शुरू करते हैं।",
+    "ar": "حسنًا، لنبدأ.",
+    "ru": "Итак, давайте начнём.",
+    "tr": "O hâlde başlayalım."
    }
   },
   {
@@ -838,6 +1127,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "私は音楽が大好きです。",
+    "en": "I love music.",
+    "vi": "Tôi rất thích âm nhạc.",
+    "es": "Me encanta la música.",
+    "pt": "Eu adoro música.",
+    "fr": "J'adore la musique.",
+    "de": "Ich liebe Musik.",
+    "id": "Saya sangat suka musik.",
+    "th": "ฉันรักดนตรีมาก",
+    "zh": "我非常喜欢音乐。",
+    "ko": "저는 음악을 아주 좋아합니다.",
+    "hi": "मुझे संगीत बहुत पसंद है।",
+    "ar": "أحب الموسيقى كثيرًا.",
+    "ru": "Я очень люблю музыку.",
+    "tr": "Müziği çok severim."
    }
   },
   {
@@ -883,6 +1189,23 @@
     ],
     "pitchSrc": "ojt",
     "wikt": "từ loại n ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "たばこは健康に悪いです。",
+    "en": "Cigarettes are bad for health.",
+    "vi": "Thuốc lá có hại cho sức khỏe.",
+    "es": "Los cigarrillos son malos para la salud.",
+    "pt": "Os cigarros fazem mal à saúde.",
+    "fr": "Les cigarettes sont mauvaises pour la santé.",
+    "de": "Zigaretten sind schlecht für die Gesundheit.",
+    "id": "Rokok buruk bagi kesehatan.",
+    "th": "บุหรี่ไม่ดีต่อสุขภาพ",
+    "zh": "香烟对健康有害。",
+    "ko": "담배는 건강에 나쁩니다.",
+    "hi": "सिगरेट स्वास्थ्य के लिए बुरी है।",
+    "ar": "السجائر مضرة بالصحة.",
+    "ru": "Сигареты вредны для здоровья.",
+    "tr": "Sigara sağlığa zararlıdır."
    }
   },
   {
@@ -928,6 +1251,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "誰が来ましたか？",
+    "en": "Who came?",
+    "vi": "Ai đã đến?",
+    "es": "¿Quién vino?",
+    "pt": "Quem veio?",
+    "fr": "Qui est venu ?",
+    "de": "Wer ist gekommen?",
+    "id": "Siapa yang datang?",
+    "th": "ใครมา?",
+    "zh": "谁来了？",
+    "ko": "누가 왔습니까?",
+    "hi": "कौन आया?",
+    "ar": "من جاء؟",
+    "ru": "Кто пришёл?",
+    "tr": "Kim geldi?"
    }
   },
   {
@@ -972,6 +1312,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "地下鉄で行きます。",
+    "en": "I will go by subway.",
+    "vi": "Tôi sẽ đi bằng tàu điện ngầm.",
+    "es": "Iré en metro.",
+    "pt": "Vou de metrô.",
+    "fr": "J'irai en métro.",
+    "de": "Ich fahre mit der U-Bahn.",
+    "id": "Saya akan pergi naik kereta bawah tanah.",
+    "th": "ฉันจะไปโดยรถไฟใต้ดิน",
+    "zh": "我坐地铁去。",
+    "ko": "지하철로 갑니다.",
+    "hi": "मैं मेट्रो से जाऊँगा।",
+    "ar": "سأذهب بالمترو.",
+    "ru": "Я поеду на метро.",
+    "tr": "Metro ile gideceğim."
    }
   },
   {
@@ -1018,6 +1375,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "りんごを沢山食べました。",
+    "en": "I ate many apples.",
+    "vi": "Tôi đã ăn rất nhiều táo.",
+    "es": "Comí muchas manzanas.",
+    "pt": "Comi muitas maçãs.",
+    "fr": "J'ai mangé beaucoup de pommes.",
+    "de": "Ich habe viele Äpfel gegessen.",
+    "id": "Saya makan banyak apel.",
+    "th": "ฉันกินแอปเปิลไปเยอะมาก",
+    "zh": "我吃了许多苹果。",
+    "ko": "사과를 많이 먹었습니다.",
+    "hi": "मैंने बहुत से सेब खाए।",
+    "ar": "أكلت الكثير من التفاح.",
+    "ru": "Я съел много яблок.",
+    "tr": "Birçok elma yedim."
    }
   },
   {
@@ -1065,6 +1439,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "今日はたくさん歩いて、疲れました。",
+    "en": "I walked a lot today and got tired.",
+    "vi": "Hôm nay tôi đi bộ nhiều nên mệt.",
+    "es": "Hoy caminé mucho y me cansé.",
+    "pt": "Hoje caminhei muito e fiquei cansado.",
+    "fr": "Aujourd'hui, j'ai beaucoup marché et je suis fatigué.",
+    "de": "Ich bin heute viel gelaufen und bin müde geworden.",
+    "id": "Hari ini saya banyak berjalan dan merasa lelah.",
+    "th": "วันนี้ฉันเดินเยอะมากและเหนื่อย",
+    "zh": "我今天走了很多路，累了。",
+    "ko": "오늘 많이 걸어서 피곤합니다.",
+    "hi": "आज मैं बहुत चला और थक गया।",
+    "ar": "مشيت كثيرًا اليوم وتعبت.",
+    "ru": "Сегодня я много ходил и устал.",
+    "tr": "Bugün çok yürüdüm ve yoruldum."
    }
   },
   {
@@ -1112,6 +1503,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "ケーキを作ります。",
+    "en": "I will make a cake.",
+    "vi": "Tôi sẽ làm bánh.",
+    "es": "Haré un pastel.",
+    "pt": "Vou fazer um bolo.",
+    "fr": "Je vais faire un gâteau.",
+    "de": "Ich backe einen Kuchen.",
+    "id": "Saya akan membuat kue.",
+    "th": "ฉันจะทำเค้ก",
+    "zh": "我要做蛋糕。",
+    "ko": "케이크를 만들겠습니다.",
+    "hi": "मैं केक बनाऊँगा।",
+    "ar": "سأصنع كعكة.",
+    "ru": "Я приготовлю торт.",
+    "tr": "Pasta yapacağım."
    }
   },
   {
@@ -1158,6 +1566,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この水は冷たいです。",
+    "en": "This water is cold.",
+    "vi": "Nước này lạnh.",
+    "es": "Esta agua está fría.",
+    "pt": "Esta água está fria.",
+    "fr": "Cette eau est froide.",
+    "de": "Dieses Wasser ist kalt.",
+    "id": "Air ini dingin.",
+    "th": "น้ำนี้เย็น",
+    "zh": "这水很凉。",
+    "ko": "이 물은 차갑습니다.",
+    "hi": "यह पानी ठंडा है।",
+    "ar": "هذا الماء بارد.",
+    "ru": "Эта вода холодная.",
+    "tr": "Bu su soğuktur."
    }
   },
   {
@@ -1203,6 +1628,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "テープレコーダーで音楽を録音します。",
+    "en": "I record music with a tape recorder.",
+    "vi": "Tôi ghi âm nhạc bằng máy ghi băng.",
+    "es": "Grabo música con una grabadora de cinta.",
+    "pt": "Gravo música com um gravador de fita.",
+    "fr": "J'enregistre de la musique avec un magnétophone.",
+    "de": "Ich nehme Musik mit einem Tonbandgerät auf.",
+    "id": "Saya merekam musik dengan perekam pita.",
+    "th": "ฉันบันทึกเพลงด้วยเครื่องบันทึกเทป",
+    "zh": "我用录音机录制音乐。",
+    "ko": "테이프 레코더로 음악을 녹음합니다.",
+    "hi": "मैं टेप रिकॉर्डर से संगीत रिकॉर्ड करता हूँ।",
+    "ar": "أسجل الموسيقى بمسجل شريط.",
+    "ru": "Я записываю музыку на магнитофон.",
+    "tr": "Teyp ile müzik kaydederim."
    }
   },
   {
@@ -1248,6 +1690,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "駅の出口は右です。",
+    "en": "The station exit is on the right.",
+    "vi": "Lối ra của nhà ga ở bên phải.",
+    "es": "La salida de la estación está a la derecha.",
+    "pt": "A saída da estação fica à direita.",
+    "fr": "La sortie de la gare est à droite.",
+    "de": "Der Bahnhofsausgang ist rechts.",
+    "id": "Pintu keluar stasiun ada di sebelah kanan.",
+    "th": "ทางออกของสถานีอยู่ทางขวา",
+    "zh": "车站出口在右边。",
+    "ko": "역 출구는 오른쪽에 있습니다.",
+    "hi": "स्टेशन का निकास दाईं ओर है।",
+    "ar": "مخرج المحطة على اليمين.",
+    "ru": "Выход со станции находится справа.",
+    "tr": "İstasyon çıkışı sağdadır."
    }
   },
   {
@@ -1293,6 +1752,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "電気を消してください。",
+    "en": "Please turn off the electricity.",
+    "vi": "Xin hãy tắt điện.",
+    "es": "Por favor, apaga la luz.",
+    "pt": "Por favor, apague a luz.",
+    "fr": "Veuillez éteindre la lumière.",
+    "de": "Bitte schalten Sie das Licht aus.",
+    "id": "Tolong matikan lampunya.",
+    "th": "กรุณาปิดไฟ",
+    "zh": "请关灯。",
+    "ko": "불을 꺼 주세요.",
+    "hi": "कृपया बिजली बंद कर दीजिए।",
+    "ar": "من فضلك أطفئ النور.",
+    "ru": "Пожалуйста, выключите свет.",
+    "tr": "Lütfen ışığı kapatın."
    }
   },
   {
@@ -1338,6 +1814,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "トイレはどこですか。",
+    "en": "Where is the bathroom?",
+    "vi": "Nhà vệ sinh ở đâu?",
+    "es": "¿Dónde está el baño?",
+    "pt": "Onde fica o banheiro?",
+    "fr": "Où sont les toilettes ?",
+    "de": "Wo ist die Toilette?",
+    "id": "Di mana toiletnya?",
+    "th": "ห้องน้ำอยู่ที่ไหน?",
+    "zh": "洗手间在哪里？",
+    "ko": "화장실은 어디입니까?",
+    "hi": "शौचालय कहाँ है?",
+    "ar": "أين الحمام؟",
+    "ru": "Где туалет?",
+    "tr": "Tuvalet nerede?"
    }
   },
   {
@@ -1382,6 +1875,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "動物が好きです。",
+    "en": "I like animals.",
+    "vi": "Tôi thích động vật.",
+    "es": "Me gustan los animales.",
+    "pt": "Gosto de animais.",
+    "fr": "J'aime les animaux.",
+    "de": "Ich mag Tiere.",
+    "id": "Saya suka hewan.",
+    "th": "ฉันชอบสัตว์",
+    "zh": "我喜欢动物。",
+    "ko": "동물을 좋아합니다.",
+    "hi": "मुझे जानवर पसंद हैं।",
+    "ar": "أحب الحيوانات.",
+    "ru": "Я люблю животных.",
+    "tr": "Hayvanları severim."
    }
   },
   {
@@ -1426,6 +1936,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "時々映画を見ます。",
+    "en": "I sometimes watch movies.",
+    "vi": "Thỉnh thoảng tôi xem phim.",
+    "es": "A veces veo películas.",
+    "pt": "Às vezes assisto a filmes.",
+    "fr": "Je regarde parfois des films.",
+    "de": "Manchmal schaue ich Filme.",
+    "id": "Kadang-kadang saya menonton film.",
+    "th": "บางครั้งฉันดูหนัง",
+    "zh": "我有时候看电影。",
+    "ko": "때때로 영화를 봅니다.",
+    "hi": "मैं कभी-कभी फिल्में देखता हूँ।",
+    "ar": "أشاهد الأفلام أحيانًا.",
+    "ru": "Я иногда смотрю фильмы.",
+    "tr": "Bazen film izlerim."
    }
   },
   {
@@ -1471,6 +1998,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "今年は二千二十年です。",
+    "en": "This year is 2020.",
+    "vi": "Năm nay là năm 2020.",
+    "es": "Este año es 2020.",
+    "pt": "Este ano é 2020.",
+    "fr": "Cette année, c'est 2020.",
+    "de": "Dieses Jahr ist 2020.",
+    "id": "Tahun ini adalah tahun 2020.",
+    "th": "ปีนี้คือปี 2020",
+    "zh": "今年是2020年。",
+    "ko": "올해는 2020년입니다.",
+    "hi": "यह वर्ष 2020 है।",
+    "ar": "هذا العام هو 2020.",
+    "ru": "Этот год — 2020.",
+    "tr": "Bu yıl 2020'dir."
    }
   },
   {
@@ -1515,6 +2059,23 @@
      5
     ],
     "pitchSrc": "ai"
+   },
+   "exTr": {
+    "ja": "晩御飯を食べました。",
+    "en": "I ate dinner.",
+    "vi": "Tôi đã ăn bữa tối.",
+    "es": "Ya cené.",
+    "pt": "Comi o jantar.",
+    "fr": "J'ai dîné.",
+    "de": "Ich habe zu Abend gegessen.",
+    "id": "Saya sudah makan malam.",
+    "th": "ฉันกินอาหารเย็นแล้ว",
+    "zh": "我吃了晚饭。",
+    "ko": "저녁을 먹었습니다.",
+    "hi": "मैंने रात का खाना खाया।",
+    "ar": "تناولت العشاء.",
+    "ru": "Я поужинал.",
+    "tr": "Akşam yemeği yedim."
    }
   },
   {
@@ -1560,6 +2121,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "フィルムを見ました。",
+    "en": "I watched a film.",
+    "vi": "Tôi đã xem một bộ phim.",
+    "es": "Vi una película.",
+    "pt": "Assisti a um filme.",
+    "fr": "J'ai regardé un film.",
+    "de": "Ich habe einen Film gesehen.",
+    "id": "Saya menonton sebuah film.",
+    "th": "ฉันดูหนังเรื่องหนึ่ง",
+    "zh": "我看了一部电影。",
+    "ko": "영화를 봤습니다.",
+    "hi": "मैंने एक फिल्म देखी।",
+    "ar": "شاهدت فيلمًا.",
+    "ru": "Я посмотрел фильм.",
+    "tr": "Bir film izledim."
    }
   },
   {
@@ -1607,6 +2185,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "風が吹きます。",
+    "en": "The wind blows.",
+    "vi": "Gió thổi.",
+    "es": "El viento sopla.",
+    "pt": "O vento sopra.",
+    "fr": "Le vent souffle.",
+    "de": "Der Wind weht.",
+    "id": "Angin bertiup.",
+    "th": "ลมพัด",
+    "zh": "风在吹。",
+    "ko": "바람이 붑니다.",
+    "hi": "हवा चलती है।",
+    "ar": "تهب الريح.",
+    "ru": "Дует ветер.",
+    "tr": "Rüzgâr esiyor."
    }
   },
   {
@@ -1652,6 +2247,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "二人で映画を見ました。",
+    "en": "We two watched a movie.",
+    "vi": "Hai chúng tôi đã xem một bộ phim.",
+    "es": "Los dos vimos una película.",
+    "pt": "Nós dois assistimos a um filme.",
+    "fr": "Nous avons regardé un film à deux.",
+    "de": "Wir beide haben einen Film gesehen.",
+    "id": "Kami berdua menonton sebuah film.",
+    "th": "เราสองคนดูหนังกัน",
+    "zh": "我们两个人看了一部电影。",
+    "ko": "둘이서 영화를 봤습니다.",
+    "hi": "हम दोनों ने एक फिल्म देखी।",
+    "ar": "شاهدنا نحن الاثنين فيلمًا.",
+    "ru": "Мы вдвоём посмотрели фильм.",
+    "tr": "İkimiz bir film izledik."
    }
   },
   {

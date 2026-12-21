@@ -51,7 +51,24 @@
     ],
     "spot": true
    },
-   "rank": 26433
+   "rank": 26433,
+   "exTr": {
+    "ko": "그는 정치계의 거물이에요.",
+    "en": "He is a big shot in the political world.",
+    "vi": "Anh ấy là một nhân vật có thế lực trong giới chính trị.",
+    "es": "Es un pez gordo del mundo político.",
+    "pt": "Ele é um figurão do mundo político.",
+    "fr": "C'est un poids lourd du monde politique.",
+    "de": "Er ist eine große Nummer in der Politik.",
+    "id": "Dia adalah tokoh besar di dunia politik.",
+    "th": "เขาเป็นบุคคลสำคัญในวงการการเมือง",
+    "zh": "他是政界的大人物。",
+    "ja": "彼は政界の大物です。",
+    "hi": "वह राजनीतिक दुनिया की एक बड़ी हस्ती है।",
+    "ar": "إنه شخصية كبيرة في عالم السياسة.",
+    "ru": "Он большая шишка в политическом мире.",
+    "tr": "Siyaset dünyasında nüfuzlu bir isimdir."
+   }
   },
   {
    "word": "역자",
@@ -94,7 +111,24 @@
      5
     ]
    },
-   "rank": 36574
+   "rank": 36574,
+   "exTr": {
+    "ko": "그 책의 역자는 유명해요.",
+    "en": "The translator of that book is famous.",
+    "vi": "Dịch giả của cuốn sách đó rất nổi tiếng.",
+    "es": "El traductor de ese libro es famoso.",
+    "pt": "O tradutor daquele livro é famoso.",
+    "fr": "Le traducteur de ce livre est célèbre.",
+    "de": "Der Übersetzer dieses Buches ist berühmt.",
+    "id": "Penerjemah buku itu terkenal.",
+    "th": "นักแปลของหนังสือเล่มนั้นมีชื่อเสียง",
+    "zh": "那本书的译者很有名。",
+    "ja": "その本の翻訳者は有名です。",
+    "hi": "उस किताब के अनुवादक प्रसिद्ध हैं।",
+    "ar": "مترجم ذلك الكتاب مشهور.",
+    "ru": "Переводчик этой книги знаменит.",
+    "tr": "O kitabın çevirmeni ünlüdür."
+   }
   },
   {
    "word": "수감",
@@ -137,7 +171,24 @@
      5
     ]
    },
-   "rank": 39355
+   "rank": 39355,
+   "exTr": {
+    "ko": "그는 수감 중이에요.",
+    "en": "He is in prison.",
+    "vi": "Anh ấy đang ở trong tù.",
+    "es": "Está en prisión.",
+    "pt": "Ele está na prisão.",
+    "fr": "Il est en prison.",
+    "de": "Er ist im Gefängnis.",
+    "id": "Dia sedang berada di penjara.",
+    "th": "เขากำลังอยู่ในคุก",
+    "zh": "他正在坐牢。",
+    "ja": "彼は刑務所に収監されています。",
+    "hi": "वह जेल में है।",
+    "ar": "إنه في السجن.",
+    "ru": "Он находится в тюрьме.",
+    "tr": "Hapiste."
+   }
   },
   {
    "word": "들판",
@@ -179,7 +230,24 @@
      5
     ]
    },
-   "rank": 39521
+   "rank": 39521,
+   "exTr": {
+    "ko": "들판에 꽃이 피었어요.",
+    "en": "Flowers bloomed in the field.",
+    "vi": "Hoa đã nở trên cánh đồng.",
+    "es": "Las flores florecieron en el campo.",
+    "pt": "As flores desabrocharam no campo.",
+    "fr": "Les fleurs ont éclos dans le champ.",
+    "de": "Auf dem Feld blühten Blumen.",
+    "id": "Bunga-bunga bermekaran di ladang.",
+    "th": "ดอกไม้บานในทุ่งแล้ว",
+    "zh": "田野里花开了。",
+    "ja": "野原に花が咲きました。",
+    "hi": "मैदान में फूल खिल गए।",
+    "ar": "تفتحت الأزهار في الحقل.",
+    "ru": "В поле расцвели цветы.",
+    "tr": "Tarlada çiçekler açtı."
+   }
   },
   {
    "word": "두목",
@@ -223,7 +291,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 39630
+   "rank": 39630,
+   "exTr": {
+    "ko": "그는 도둑들의 두목이에요.",
+    "en": "He is the boss of the thieves.",
+    "vi": "Anh ấy là thủ lĩnh của bọn trộm.",
+    "es": "Es el jefe de los ladrones.",
+    "pt": "Ele é o chefe dos ladrões.",
+    "fr": "C'est le chef des voleurs.",
+    "de": "Er ist der Anführer der Diebe.",
+    "id": "Dia adalah pemimpin para pencuri.",
+    "th": "เขาเป็นหัวหน้าของพวกโจร",
+    "zh": "他是小偷们的头目。",
+    "ja": "彼は盗賊たちの首領です。",
+    "hi": "वह चोरों का सरदार है।",
+    "ar": "إنه زعيم اللصوص.",
+    "ru": "Он главарь воров.",
+    "tr": "Hırsızların lideridir."
+   }
   },
   {
    "word": "스푼",
@@ -266,7 +351,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 39797
+   "rank": 39797,
+   "exTr": {
+    "ko": "스푼을 주세요.",
+    "en": "Please give me a spoon.",
+    "vi": "Cho tôi một chiếc thìa nhé.",
+    "es": "Por favor, deme una cuchara.",
+    "pt": "Por favor, me dê uma colher.",
+    "fr": "Donnez-moi une cuillère, s'il vous plaît.",
+    "de": "Geben Sie mir bitte einen Löffel.",
+    "id": "Tolong beri saya sendok.",
+    "th": "ขอช้อนหน่อยค่ะ",
+    "zh": "请给我一把勺子。",
+    "ja": "スプーンをください。",
+    "hi": "कृपया मुझे एक चम्मच दीजिए।",
+    "ar": "أعطني ملعقة من فضلك.",
+    "ru": "Дайте мне, пожалуйста, ложку.",
+    "tr": "Lütfen bana bir kaşık verin."
+   }
   },
   {
    "word": "처리하다",
@@ -310,7 +412,24 @@
      5
     ]
    },
-   "rank": 44489
+   "rank": 44489,
+   "exTr": {
+    "ko": "문제를 빨리 처리할게요.",
+    "en": "I will handle the problem quickly.",
+    "vi": "Tôi sẽ xử lý vấn đề này nhanh chóng.",
+    "es": "Me encargaré del problema rápidamente.",
+    "pt": "Vou resolver o problema rapidamente.",
+    "fr": "Je réglerai le problème rapidement.",
+    "de": "Ich werde das Problem schnell erledigen.",
+    "id": "Saya akan menangani masalah ini dengan cepat.",
+    "th": "ฉันจะจัดการปัญหานี้อย่างรวดเร็ว",
+    "zh": "我会尽快处理这个问题。",
+    "ja": "問題を早く処理します。",
+    "hi": "मैं इस समस्या को जल्दी निपटा दूँगा।",
+    "ar": "سأعالج المشكلة بسرعة.",
+    "ru": "Я быстро решу эту проблему.",
+    "tr": "Sorunu hızla halledeceğim."
+   }
   },
   {
    "word": "쿠션",
@@ -352,7 +471,24 @@
      5
     ]
    },
-   "rank": 45022
+   "rank": 45022,
+   "exTr": {
+    "ko": "소파에 쿠션을 놓았어요.",
+    "en": "I placed a cushion on the sofa.",
+    "vi": "Tôi đã đặt một chiếc đệm lên ghế sofa.",
+    "es": "Puse un cojín en el sofá.",
+    "pt": "Coloquei uma almofada no sofá.",
+    "fr": "J'ai mis un coussin sur le canapé.",
+    "de": "Ich habe ein Kissen auf das Sofa gelegt.",
+    "id": "Saya meletakkan bantal di sofa.",
+    "th": "ฉันวางหมอนอิงไว้บนโซฟา",
+    "zh": "我在沙发上放了一个靠垫。",
+    "ja": "ソファにクッションを置きました。",
+    "hi": "मैंने सोफे पर एक कुशन रखा।",
+    "ar": "وضعت وسادة على الأريكة.",
+    "ru": "Я положил подушку на диван.",
+    "tr": "Kanepeye bir yastık koydum."
+   }
   },
   {
    "word": "잘리다",
@@ -396,7 +532,24 @@
      5
     ]
    },
-   "rank": 45146
+   "rank": 45146,
+   "exTr": {
+    "ko": "그는 회사에서 잘리고 나서 힘들어했어요.",
+    "en": "He struggled after being fired from the company.",
+    "vi": "Anh ấy đã rất khó khăn sau khi bị công ty sa thải.",
+    "es": "Tuvo dificultades después de ser despedido de la empresa.",
+    "pt": "Ele passou por dificuldades depois de ser demitido da empresa.",
+    "fr": "Il a eu du mal après avoir été licencié de l'entreprise.",
+    "de": "Er hatte es schwer, nachdem er von der Firma entlassen worden war.",
+    "id": "Dia kesulitan setelah dipecat dari perusahaan.",
+    "th": "เขาลำบากหลังจากถูกบริษัทไล่ออก",
+    "zh": "他被公司解雇后过得很艰难。",
+    "ja": "彼は会社を解雇されてから苦労しました。",
+    "hi": "कंपनी से निकाले जाने के बाद उसे बहुत कठिनाई हुई।",
+    "ar": "عانى بعد أن فُصل من الشركة.",
+    "ru": "Ему было тяжело после увольнения из компании.",
+    "tr": "Şirketten kovulduktan sonra zorlandı."
+   }
   },
   {
    "word": "불화",
@@ -439,7 +592,24 @@
      5
     ]
    },
-   "rank": 46293
+   "rank": 46293,
+   "exTr": {
+    "ko": "그는 불화를 일으켰어요.",
+    "en": "He caused a conflict.",
+    "vi": "Anh ấy đã gây ra một cuộc xung đột.",
+    "es": "Él causó un conflicto.",
+    "pt": "Ele causou um conflito.",
+    "fr": "Il a provoqué un conflit.",
+    "de": "Er hat einen Konflikt verursacht.",
+    "id": "Dia menyebabkan konflik.",
+    "th": "เขาก่อให้เกิดความขัดแย้ง",
+    "zh": "他引起了一场冲突。",
+    "ja": "彼は争いを引き起こしました。",
+    "hi": "उसने एक संघर्ष पैदा किया।",
+    "ar": "لقد تسبب في نزاع.",
+    "ru": "Он вызвал конфликт.",
+    "tr": "Bir çatışmaya neden oldu."
+   }
   },
   {
    "word": "얌전하다",
@@ -483,7 +653,24 @@
      5
     ]
    },
-   "rank": 46347
+   "rank": 46347,
+   "exTr": {
+    "ko": "그 아이는 얌전한 편이에요.",
+    "en": "The child is rather well-behaved.",
+    "vi": "Đứa trẻ đó khá ngoan ngoãn.",
+    "es": "Ese niño es bastante bien portado.",
+    "pt": "Aquela criança é bastante bem-comportada.",
+    "fr": "Cet enfant est plutôt sage.",
+    "de": "Dieses Kind ist ziemlich brav.",
+    "id": "Anak itu cukup penurut.",
+    "th": "เด็กคนนั้นค่อนข้างเรียบร้อย",
+    "zh": "那个孩子比较乖巧。",
+    "ja": "その子はわりとおとなしいです。",
+    "hi": "वह बच्चा काफी शांत और सुशील है।",
+    "ar": "ذلك الطفل هادئ وحسن السلوك إلى حد ما.",
+    "ru": "Этот ребёнок довольно послушный.",
+    "tr": "O çocuk oldukça usludur."
+   }
   },
   {
    "word": "견학",
@@ -526,7 +713,24 @@
      5
     ]
    },
-   "rank": 46372
+   "rank": 46372,
+   "exTr": {
+    "ko": "우리는 견학을 갔어요.",
+    "en": "We went on a field trip.",
+    "vi": "Chúng tôi đã đi tham quan thực tế.",
+    "es": "Fuimos de excursión escolar.",
+    "pt": "Fomos a uma excursão de estudo.",
+    "fr": "Nous sommes allés en sortie pédagogique.",
+    "de": "Wir machten einen Ausflug zur Besichtigung.",
+    "id": "Kami pergi karyawisata.",
+    "th": "เราไปทัศนศึกษา",
+    "zh": "我们去参观学习了。",
+    "ja": "私たちは見学に行きました。",
+    "hi": "हम अध्ययन यात्रा पर गए।",
+    "ar": "ذهبنا في رحلة ميدانية.",
+    "ru": "Мы отправились на экскурсию.",
+    "tr": "Bir inceleme gezisine gittik."
+   }
   },
   {
    "word": "정보",
@@ -570,7 +774,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 47053
+   "rank": 47053,
+   "exTr": {
+    "ko": "새로운 정보가 있어요.",
+    "en": "There is new information.",
+    "vi": "Có thông tin mới.",
+    "es": "Hay información nueva.",
+    "pt": "Há informações novas.",
+    "fr": "Il y a de nouvelles informations.",
+    "de": "Es gibt neue Informationen.",
+    "id": "Ada informasi baru.",
+    "th": "มีข้อมูลใหม่",
+    "zh": "有新信息。",
+    "ja": "新しい情報があります。",
+    "hi": "नई जानकारी है।",
+    "ar": "هناك معلومات جديدة.",
+    "ru": "Есть новая информация.",
+    "tr": "Yeni bilgi var."
+   }
   },
   {
    "word": "탈선",
@@ -615,7 +836,24 @@
     "fixed": "openai/gpt-oss-120b",
     "spot": true
    },
-   "rank": 47449
+   "rank": 47449,
+   "exTr": {
+    "ko": "열차 탈선 사고가 났어요.",
+    "en": "There was a train derailment accident.",
+    "vi": "Đã xảy ra một vụ tai nạn trật bánh tàu.",
+    "es": "Hubo un accidente por descarrilamiento de tren.",
+    "pt": "Houve um acidente de descarrilamento de trem.",
+    "fr": "Il y a eu un accident de déraillement de train.",
+    "de": "Es gab einen Zugentgleisungsunfall.",
+    "id": "Terjadi kecelakaan kereta anjlok.",
+    "th": "เกิดอุบัติเหตุรถไฟตกราง",
+    "zh": "发生了一起火车脱轨事故。",
+    "ja": "列車の脱線事故がありました。",
+    "hi": "ट्रेन के पटरी से उतरने की दुर्घटना हुई।",
+    "ar": "وقع حادث خروج قطار عن السكة.",
+    "ru": "Произошла авария с сходом поезда с рельсов.",
+    "tr": "Tren raydan çıkma kazası oldu."
+   }
   },
   {
    "word": "학비",
@@ -658,7 +896,24 @@
      5
     ]
    },
-   "rank": 48162
+   "rank": 48162,
+   "exTr": {
+    "ko": "학비가 많이 들어요.",
+    "en": "Tuition is expensive.",
+    "vi": "Học phí tốn rất nhiều.",
+    "es": "La matrícula es muy cara.",
+    "pt": "A mensalidade é muito cara.",
+    "fr": "Les frais de scolarité sont élevés.",
+    "de": "Die Studiengebühren sind hoch.",
+    "id": "Biaya sekolahnya sangat mahal.",
+    "th": "ค่าเล่าเรียนแพงมาก",
+    "zh": "学费很贵。",
+    "ja": "学費がたくさんかかります。",
+    "hi": "पढ़ाई की फीस बहुत ज़्यादा है।",
+    "ar": "الرسوم الدراسية باهظة.",
+    "ru": "Плата за обучение очень высокая.",
+    "tr": "Eğitim ücreti çok pahalı."
+   }
   },
   {
    "word": "강연",
@@ -702,6 +957,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "ko": "오늘 강연을 들었어요.",
+    "en": "I attended a lecture today.",
+    "vi": "Hôm nay tôi đã nghe một bài giảng.",
+    "es": "Hoy asistí a una conferencia.",
+    "pt": "Hoje assisti a uma palestra.",
+    "fr": "Aujourd'hui, j'ai assisté à une conférence.",
+    "de": "Heute habe ich einen Vortrag gehört.",
+    "id": "Hari ini saya menghadiri kuliah umum.",
+    "th": "วันนี้ฉันเข้าฟังบรรยาย",
+    "zh": "我今天听了一场讲座。",
+    "ja": "今日、講演を聞きました。",
+    "hi": "आज मैंने एक व्याख्यान सुना।",
+    "ar": "حضرت محاضرة اليوم.",
+    "ru": "Сегодня я прослушал лекцию.",
+    "tr": "Bugün bir konferansa katıldım."
    }
   },
   {
@@ -745,7 +1017,24 @@
      5
     ]
    },
-   "rank": 49879
+   "rank": 49879,
+   "exTr": {
+    "ko": "탈출구는 어디에 있나요?",
+    "en": "Where is the escape route?",
+    "vi": "Lối thoát ở đâu vậy?",
+    "es": "¿Dónde está la ruta de escape?",
+    "pt": "Onde fica a rota de fuga?",
+    "fr": "Où est l'issue de secours ?",
+    "de": "Wo ist der Fluchtweg?",
+    "id": "Di mana jalur melarikan diri?",
+    "th": "ทางหนีอยู่ที่ไหน",
+    "zh": "逃生出口在哪里？",
+    "ja": "脱出口はどこにありますか？",
+    "hi": "बच निकलने का रास्ता कहाँ है?",
+    "ar": "أين طريق الهروب؟",
+    "ru": "Где находится выход для эвакуации?",
+    "tr": "Kaçış yolu nerede?"
+   }
   },
   {
    "word": "정당화",
@@ -788,7 +1077,24 @@
      5
     ]
    },
-   "rank": 49892
+   "rank": 49892,
+   "exTr": {
+    "ko": "그 행동은 정당화될 수 없어요.",
+    "en": "That action cannot be justified.",
+    "vi": "Hành động đó không thể biện minh được.",
+    "es": "Esa acción no puede justificarse.",
+    "pt": "Essa ação não pode ser justificada.",
+    "fr": "Cette action ne peut pas être justifiée.",
+    "de": "Diese Handlung kann nicht gerechtfertigt werden.",
+    "id": "Tindakan itu tidak dapat dibenarkan.",
+    "th": "การกระทำนั้นไม่สามารถให้เหตุผลชอบธรรมได้",
+    "zh": "那个行为无法被正当化。",
+    "ja": "その行動は正当化できません。",
+    "hi": "उस कार्य को उचित नहीं ठहराया जा सकता।",
+    "ar": "لا يمكن تبرير ذلك التصرف.",
+    "ru": "Это действие нельзя оправдать.",
+    "tr": "O davranış haklı gösterilemez."
+   }
   },
   {
    "word": "비법",
@@ -831,7 +1137,24 @@
      5
     ]
    },
-   "rank": 49904
+   "rank": 49904,
+   "exTr": {
+    "ko": "그 비법은 뭐예요?",
+    "en": "What is that secret method?",
+    "vi": "Bí quyết đó là gì vậy?",
+    "es": "¿Cuál es ese método secreto?",
+    "pt": "Qual é esse método secreto?",
+    "fr": "Quelle est cette méthode secrète ?",
+    "de": "Was ist diese geheime Methode?",
+    "id": "Apa metode rahasia itu?",
+    "th": "วิธีลับนั้นคืออะไร",
+    "zh": "那个秘诀是什么？",
+    "ja": "その秘訣は何ですか？",
+    "hi": "वह गुप्त तरीका क्या है?",
+    "ar": "ما هي تلك الطريقة السرية؟",
+    "ru": "Что это за секретный метод?",
+    "tr": "O gizli yöntem nedir?"
+   }
   },
   {
    "word": "탐사선",
@@ -875,7 +1198,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 51500
+   "rank": 51500,
+   "exTr": {
+    "ko": "우주 탐사선이 화성에 착륙했어요.",
+    "en": "The space exploration ship landed on Mars.",
+    "vi": "Tàu thăm dò vũ trụ đã hạ cánh xuống sao Hỏa.",
+    "es": "La nave de exploración espacial aterrizó en Marte.",
+    "pt": "A nave de exploração espacial pousou em Marte.",
+    "fr": "La sonde spatiale a atterri sur Mars.",
+    "de": "Die Raumsonde ist auf dem Mars gelandet.",
+    "id": "Wahana penjelajah luar angkasa mendarat di Mars.",
+    "th": "ยานสำรวจอวกาศลงจอดบนดาวอังคารแล้ว",
+    "zh": "太空探测器在火星上着陆了。",
+    "ja": "宇宙探査船が火星に着陸しました。",
+    "hi": "अंतरिक्ष अन्वेषण यान मंगल ग्रह पर उतरा।",
+    "ar": "هبطت مركبة استكشاف الفضاء على المريخ.",
+    "ru": "Космический исследовательский аппарат приземлился на Марсе.",
+    "tr": "Uzay keşif aracı Mars'a indi."
+   }
   },
   {
    "word": "섭취",
@@ -919,7 +1259,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 51536
+   "rank": 51536,
+   "exTr": {
+    "ko": "비타민을 충분히 섭취하는 것이 중요해요.",
+    "en": "It is important to take enough vitamins.",
+    "vi": "Việc bổ sung đủ vitamin là rất quan trọng.",
+    "es": "Es importante tomar suficientes vitaminas.",
+    "pt": "É importante consumir vitaminas suficientes.",
+    "fr": "Il est important de prendre suffisamment de vitamines.",
+    "de": "Es ist wichtig, genügend Vitamine zu sich zu nehmen.",
+    "id": "Penting untuk mengonsumsi cukup vitamin.",
+    "th": "การได้รับวิตามินอย่างเพียงพอเป็นสิ่งสำคัญ",
+    "zh": "摄取足够的维生素很重要。",
+    "ja": "ビタミンを十分に摂取することが大切です。",
+    "hi": "पर्याप्त विटामिन लेना महत्वपूर्ण है।",
+    "ar": "من المهم تناول ما يكفي من الفيتامينات.",
+    "ru": "Важно получать достаточно витаминов.",
+    "tr": "Yeterince vitamin almak önemlidir."
+   }
   },
   {
    "word": "승산",
@@ -962,6 +1319,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "ko": "이 일에 승산이 있을까요?",
+    "en": "Is there a chance of success in this work?",
+    "vi": "Việc này có cơ hội thành công không?",
+    "es": "¿Hay posibilidades de éxito en este trabajo?",
+    "pt": "Há chance de sucesso neste trabalho?",
+    "fr": "Y a-t-il une chance de réussir dans ce travail ?",
+    "de": "Gibt es bei dieser Arbeit eine Erfolgschance?",
+    "id": "Apakah ada peluang sukses dalam pekerjaan ini?",
+    "th": "งานนี้มีโอกาสสำเร็จไหม",
+    "zh": "这件事有成功的机会吗？",
+    "ja": "この仕事に勝算はありますか？",
+    "hi": "क्या इस काम में सफलता की संभावना है?",
+    "ar": "هل هناك فرصة للنجاح في هذا العمل؟",
+    "ru": "Есть ли шансы на успех в этом деле?",
+    "tr": "Bu işte başarı şansı var mı?"
    }
   },
   {
@@ -1004,7 +1378,24 @@
      5
     ]
    },
-   "rank": 53985
+   "rank": 53985,
+   "exTr": {
+    "ko": "세션이 시작됐어요.",
+    "en": "The session has started.",
+    "vi": "Phiên họp đã bắt đầu.",
+    "es": "La sesión ha comenzado.",
+    "pt": "A sessão começou.",
+    "fr": "La session a commencé.",
+    "de": "Die Sitzung hat begonnen.",
+    "id": "Sesi telah dimulai.",
+    "th": "เซสชันเริ่มแล้ว",
+    "zh": "会议已经开始了。",
+    "ja": "セッションが始まりました。",
+    "hi": "सत्र शुरू हो गया है।",
+    "ar": "بدأت الجلسة.",
+    "ru": "Сессия началась.",
+    "tr": "Oturum başladı."
+   }
   },
   {
    "word": "시상식",
@@ -1047,7 +1438,24 @@
      5
     ]
    },
-   "rank": 54033
+   "rank": 54033,
+   "exTr": {
+    "ko": "시상식에 참석했어요.",
+    "en": "I attended the award ceremony.",
+    "vi": "Tôi đã tham dự lễ trao giải.",
+    "es": "Asistí a la ceremonia de premiación.",
+    "pt": "Participei da cerimônia de premiação.",
+    "fr": "J'ai assisté à la cérémonie de remise des prix.",
+    "de": "Ich habe an der Preisverleihung teilgenommen.",
+    "id": "Saya menghadiri upacara penghargaan.",
+    "th": "ฉันเข้าร่วมพิธีมอบรางวัล",
+    "zh": "我参加了颁奖典礼。",
+    "ja": "授賞式に参加しました。",
+    "hi": "मैं पुरस्कार समारोह में शामिल हुआ।",
+    "ar": "حضرت حفل توزيع الجوائز.",
+    "ru": "Я присутствовал на церемонии награждения.",
+    "tr": "Ödül törenine katıldım."
+   }
   },
   {
    "word": "중서부",
@@ -1090,7 +1498,24 @@
      5
     ]
    },
-   "rank": 54825
+   "rank": 54825,
+   "exTr": {
+    "ko": "미국의 중서부는 겨울에 눈이 많이 와요.",
+    "en": "The Midwest of the US gets a lot of snow in winter.",
+    "vi": "Vùng Trung Tây của Mỹ có nhiều tuyết vào mùa đông.",
+    "es": "El Medio Oeste de Estados Unidos recibe mucha nieve en invierno.",
+    "pt": "O Meio-Oeste dos Estados Unidos recebe muita neve no inverno.",
+    "fr": "Le Midwest des États-Unis reçoit beaucoup de neige en hiver.",
+    "de": "Im Mittleren Westen der USA fällt im Winter viel Schnee.",
+    "id": "Wilayah Midwest Amerika Serikat mendapat banyak salju di musim dingin.",
+    "th": "ภาคกลางตะวันตกของสหรัฐอเมริกามีหิมะตกมากในฤดูหนาว",
+    "zh": "美国中西部冬天雪很多。",
+    "ja": "アメリカの中西部は冬に雪がたくさん降ります。",
+    "hi": "अमेरिका के मध्य-पश्चिम में सर्दियों में बहुत बर्फ़ पड़ती है।",
+    "ar": "يهطل الكثير من الثلج في الغرب الأوسط الأمريكي في الشتاء.",
+    "ru": "На Среднем Западе США зимой выпадает много снега.",
+    "tr": "ABD'nin Orta Batı bölgesine kışın çok kar yağar."
+   }
   },
   {
    "word": "만사",
@@ -1133,7 +1558,24 @@
      5
     ]
    },
-   "rank": 54885
+   "rank": 54885,
+   "exTr": {
+    "ko": "만사가 잘 풀려요.",
+    "en": "Everything is going well.",
+    "vi": "Mọi việc đều suôn sẻ.",
+    "es": "Todo va bien.",
+    "pt": "Tudo está indo bem.",
+    "fr": "Tout se passe bien.",
+    "de": "Alles läuft gut.",
+    "id": "Semuanya berjalan lancar.",
+    "th": "ทุกอย่างเป็นไปด้วยดี",
+    "zh": "一切都很顺利。",
+    "ja": "万事うまくいっています。",
+    "hi": "सब कुछ ठीक चल रहा है।",
+    "ar": "كل شيء يسير على ما يرام.",
+    "ru": "Всё идёт хорошо.",
+    "tr": "Her şey yolunda gidiyor."
+   }
   },
   {
    "word": "최소화",
@@ -1176,7 +1618,24 @@
      5
     ]
    },
-   "rank": 54970
+   "rank": 54970,
+   "exTr": {
+    "ko": "에너지 소비를 최소화하세요.",
+    "en": "Please minimize energy consumption.",
+    "vi": "Hãy giảm thiểu mức tiêu thụ năng lượng.",
+    "es": "Por favor, minimice el consumo de energía.",
+    "pt": "Por favor, minimize o consumo de energia.",
+    "fr": "Veuillez minimiser la consommation d'énergie.",
+    "de": "Bitte minimieren Sie den Energieverbrauch.",
+    "id": "Tolong minimalkan konsumsi energi.",
+    "th": "กรุณาลดการใช้พลังงานให้เหลือน้อยที่สุด",
+    "zh": "请尽量减少能源消耗。",
+    "ja": "エネルギー消費を最小限にしてください。",
+    "hi": "कृपया ऊर्जा की खपत कम से कम करें।",
+    "ar": "يرجى تقليل استهلاك الطاقة إلى أدنى حد.",
+    "ru": "Пожалуйста, сведите потребление энергии к минимуму.",
+    "tr": "Lütfen enerji tüketimini en aza indirin."
+   }
   },
   {
    "word": "보관함",
@@ -1219,7 +1678,24 @@
      5
     ]
    },
-   "rank": 55007
+   "rank": 55007,
+   "exTr": {
+    "ko": "파일을 보관함에 넣으세요.",
+    "en": "Put the file into the storage box.",
+    "vi": "Hãy đặt tệp vào hộp lưu trữ.",
+    "es": "Ponga el archivo en la caja de almacenamiento.",
+    "pt": "Coloque o arquivo na caixa de armazenamento.",
+    "fr": "Mettez le fichier dans la boîte de rangement.",
+    "de": "Legen Sie die Datei in die Aufbewahrungsbox.",
+    "id": "Masukkan berkas ke dalam kotak penyimpanan.",
+    "th": "กรุณาใส่ไฟล์ลงในกล่องเก็บของ",
+    "zh": "请把文件放进储物箱里。",
+    "ja": "ファイルを保管箱に入れてください。",
+    "hi": "कृपया फ़ाइल को भंडारण बॉक्स में रखें।",
+    "ar": "ضع الملف في صندوق التخزين.",
+    "ru": "Положите файл в ящик для хранения.",
+    "tr": "Dosyayı saklama kutusuna koyun."
+   }
   },
   {
    "word": "차단기",
@@ -1263,7 +1739,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 55483
+   "rank": 55483,
+   "exTr": {
+    "ko": "차단기가 고장났어요.",
+    "en": "The circuit breaker is broken.",
+    "vi": "Cầu dao đã bị hỏng.",
+    "es": "El disyuntor está averiado.",
+    "pt": "O disjuntor está quebrado.",
+    "fr": "Le disjoncteur est en panne.",
+    "de": "Der Schutzschalter ist kaputt.",
+    "id": "Pemutus arus listriknya rusak.",
+    "th": "เบรกเกอร์เสียแล้ว",
+    "zh": "断路器坏了。",
+    "ja": "ブレーカーが故障しました。",
+    "hi": "सर्किट ब्रेकर खराब हो गया है।",
+    "ar": "قاطع الدائرة معطل.",
+    "ru": "Автоматический выключатель сломался.",
+    "tr": "Devre kesici bozuldu."
+   }
   }
  ]
 }

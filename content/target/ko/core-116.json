@@ -52,7 +52,24 @@
     "fixed": "review",
     "spot": true
    },
-   "rank": 4810
+   "rank": 4810,
+   "exTr": {
+    "ko": "동화책을 읽어요.",
+    "en": "I read a children's book.",
+    "vi": "Tôi đọc sách truyện thiếu nhi.",
+    "es": "Leo un libro infantil.",
+    "pt": "Leio um livro infantil.",
+    "fr": "Je lis un livre pour enfants.",
+    "de": "Ich lese ein Kinderbuch.",
+    "id": "Saya membaca buku anak-anak.",
+    "th": "ฉันอ่านหนังสือเด็ก",
+    "zh": "我读儿童故事书。",
+    "ja": "童話の本を読みます。",
+    "hi": "मैं बच्चों की किताब पढ़ता हूँ।",
+    "ar": "أقرأ كتابًا للأطفال.",
+    "ru": "Я читаю детскую книгу.",
+    "tr": "Çocuk kitabı okuyorum."
+   }
   },
   {
    "word": "반말",
@@ -96,7 +113,24 @@
     "spot": true,
     "fixed": "review"
    },
-   "rank": 5295
+   "rank": 5295,
+   "exTr": {
+    "ko": "친구와 반말로 얘기해요.",
+    "en": "I talk informally with my friend.",
+    "vi": "Tôi nói chuyện thân mật với bạn mình.",
+    "es": "Hablo informalmente con mi amigo.",
+    "pt": "Falo informalmente com meu amigo.",
+    "fr": "Je parle de manière informelle avec mon ami.",
+    "de": "Ich spreche mit meinem Freund in informeller Sprache.",
+    "id": "Saya berbicara santai dengan teman saya.",
+    "th": "ฉันคุยกับเพื่อนแบบกันเอง",
+    "zh": "我和朋友说话很随意。",
+    "ja": "友達とため口で話します。",
+    "hi": "मैं अपने दोस्त से अनौपचारिक रूप से बात करता हूँ।",
+    "ar": "أتحدث مع صديقي بشكل غير رسمي.",
+    "ru": "Я общаюсь с другом неформально.",
+    "tr": "Arkadaşımla samimi bir şekilde konuşuyorum."
+   }
   },
   {
    "word": "토스트",
@@ -139,6 +173,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "아침에 토스트를 먹어요.",
+    "en": "I eat toast in the morning.",
+    "vi": "Tôi ăn bánh mì nướng vào buổi sáng.",
+    "es": "Como tostadas por la mañana.",
+    "pt": "Como torrada de manhã.",
+    "fr": "Je mange des toasts le matin.",
+    "de": "Ich esse morgens Toast.",
+    "id": "Saya makan roti panggang di pagi hari.",
+    "th": "ฉันกินขนมปังปิ้งในตอนเช้า",
+    "zh": "我早上吃吐司。",
+    "ja": "朝にトーストを食べます。",
+    "hi": "मैं सुबह टोस्ट खाता हूँ।",
+    "ar": "آكل الخبز المحمص في الصباح.",
+    "ru": "Я ем тосты утром.",
+    "tr": "Sabahları tost yerim."
    }
   }
  ]
