@@ -38,7 +38,7 @@ export function rules(row) {
   if (syn.split(/[|,;]/).map(lc).includes(word)) r.push('đồng-nghĩa-là-chính-nó');
   return r;
 }
-export function scan(entries) {
+function scan(entries) {
   const cnt = {}, sample = {};
   for (const { file, line, row } of entries) for (const rule of rules(row)) { const k = `${path.basename(file)}/${rule}`; cnt[k] = (cnt[k] || 0) + 1; (sample[k] ||= []).length < 3 && sample[k].push(`${row[0]} (dòng ${line + 1})`); }
   return { cnt, sample };
