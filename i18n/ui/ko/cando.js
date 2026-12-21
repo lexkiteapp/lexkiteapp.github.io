@@ -1,0 +1,27 @@
+/* UI ko – cando (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ko"] = Object.assign(D["ko"] || {}, {
+"10 câu ngắn mỗi tháng · nhận chứng nhận khi đạt 8/10":"매달 짧은 10문제 · 8/10 이상이면 인증서",
+"Bài Can-do hằng tháng đang được chuẩn bị. Trong lúc chờ, hãy đo nói + viết.":"월간 Can-do 테스트를 준비하고 있어요. 그동안 말하기와 쓰기를 측정해 보세요.",
+"Bài tiếp theo: còn {n} ngày":"다음 테스트: {n}일 후",
+"Bạn đã làm được:":"이제 할 수 있어요:",
+"Can-do hằng tháng":"월간 Can-do",
+"Chia sẻ chứng nhận":"인증서 공유",
+"Chưa mở được, thử lại sau nhé":"열 수 없어요. 잠시 후 다시 시도해 주세요",
+"Chưa tải được đề, kiểm tra mạng rồi thử lại.":"테스트를 불러오지 못했어요. 연결을 확인하고 다시 시도해 주세요.",
+"Các tháng trước":"지난달 기록",
+"Kết quả Can-do tháng này":"이번 달 Can-do 결과",
+"Làm bài Can-do tháng này":"이번 달 Can-do 테스트 보기",
+"Làm lại ngay":"지금 다시 보기",
+"Lần gần nhất: {date}":"지난 테스트: {date}",
+"Mỗi tháng 10 câu ngắn: xem bạn đã làm được những gì bằng tiếng Anh.":"매달 짧은 10문제로 영어로 실제 할 수 있는 일을 확인해 보세요.",
+"Tự đánh giá theo khung Can-do của Lexkite, không phải chứng chỉ.":"Lexkite Can-do 기준에 따른 자기 평가이며 공식 자격증이 아니에요.",
+"Xem kết quả tháng này":"이번 달 결과 보기",
+"Xóa từ cuối":"마지막 단어 지우기",
+"{n} câu sai đã vào sổ lỗi để ôn lại.":"틀린 {n}문제를 복습하도록 오답 노트에 넣었어요.",
+"Ôn câu sai":"오답 복습",
+"Đo nói + viết":"말하기 + 쓰기 측정",
+"Đáp án: {a}":"정답: {a}",
+"Đề tháng này · cấp {lv} · 10 câu ≈ 6 phút":"이번 달 테스트 · {lv} 레벨 · 10문제 ≈ 6분",
+"điều bạn làm được":"가지를 할 수 있어요",
+});
+})(typeof self !== 'undefined' ? self : this);

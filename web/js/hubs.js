@@ -91,6 +91,7 @@
   // ---------- Bản đồ điều hướng: trang → [mục chính, mục con] (đánh dấu menu, đường dẫn "Kỹ năng › Nghe") ----------
   const SKILL_OF = { listening: 'listening', listen: 'listening', dictation: 'listening', watch: 'listening', reading: 'reading', read: 'reading', rtype: 'reading', cbt: 'reading', 'toeic-r': 'reading', write: 'writing', task1: 'writing', letters: 'writing', ideas: 'writing', model: 'writing', models: 'writing', speaking: 'speaking', roleplay: 'speaking', call: 'speaking', fix: 'writing', mediate: 'writing' };
   SKILL_OF.diary = 'speaking'; // Nhật ký giọng nói: Kỹ năng › Nói (mục riêng một dòng – gen-guard)
+  SKILL_OF.longaudio = 'listening'; // Bài nghe dài giọng người thật: Kỹ năng › Nghe (docs/specs/long-audio-ingest.md)
   const TOEFL_SK = { cw: 'reading', daily: 'reading', academic: 'reading', response: 'listening', conversation: 'listening', announcement: 'listening', talk: 'listening', sentence: 'writing', email: 'writing', discussion: 'writing', repeat: 'speaking', interview: 'speaking' };
   App.navOf = (name, arg) => {
     if (!name || name === 'home' || name === 'tlprep') return ['home', 'home'];
@@ -106,7 +107,7 @@
     if (['skills', 'grammar', 'pron', 'toeic', 'toefl', 'score', 'confidence', 'course', 'courses', 'criteria', 'train', 'toeic-sw', 'speak', 'style'].includes(name)) return ['skills', name];
     if (name === 'irregular') return ['skills', 'grammar']; // bảng động từ bất quy tắc: mở từ hub Ngữ pháp
     if (['tests', 'mock', 'listen-test', 'toeic-test', 'cambridge', 'placement'].includes(name)) return ['tests', name === 'placement' ? 'placement' : 'tests'];
-    if (['me', 'goal', 'stats', 'league', 'class', 'mistakes', 'settings', 'method', 'resources', 'outcome', 'contact', 'handoff', 'qstats', 'report', 'streak', 'tracks'].includes(name)) return ['me', name];
+    if (['me', 'goal', 'stats', 'league', 'class', 'mistakes', 'settings', 'method', 'resources', 'outcome', 'cando', 'contact', 'handoff', 'qstats', 'report', 'streak', 'tracks'].includes(name)) return ['me', name];
     return [null, null];
   };
   const TAB = { vocab: [UI.icon('library'), () => t('Từ vựng')], skills: [UI.icon('target'), () => t('Kỹ năng')], tests: [UI.icon('flag'), () => t('Thi')], me: [UI.icon('user'), () => t('Tôi')] };

@@ -802,6 +802,10 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
   'Quen (4–20 ngày)': 'Familiar (4–20 days)',
   'Đã thuộc (≥ 21 ngày)': 'Mastered (≥ 21 days)',
   'Tuần này của bạn': 'Your week',
+  'Tuần này bạn đã nói {n} từ': 'You\'ve spoken {n} words this week',
+  'Tuần này chưa có lượt nói – thử nói to 1 câu nhé': 'No speaking yet this week – try saying one sentence out loud',
+  '30 ngày qua: {d} ngày học · {w} từ mới · {s} từ đã nói': 'Last 30 days: {d} study days · {w} new words · {s} words spoken',
+  'Can-do tháng này: {x}/10 · {lv}': 'This month\'s Can-do: {x}/10 · {lv}',
   'so với cả tuần trước': 'vs. all of last week',
   // ← en/streak.js
   'Ngày đóng băng (chuỗi được bảo toàn)': 'Streak freeze day (streak preserved)',
@@ -1152,6 +1156,8 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 "10 từ: xem ảnh, nghe, nói, chọn tranh": "10 words: see the picture, listen, say it, pick it",
 "Nghe liên tục": "Play continuously",
 "Hẹn giờ tắt": "Sleep timer",
+"Nghe đề thi giọng người thật": "Exam listening with real voices",
+"Nghe hội thoại giọng người thật": "Listen to dialogues with real voices",
   // ← en/writing.js
   // ← en/xcore.js
   'Dán đoạn văn – gạch chân lỗi, sửa 1 chạm': 'Paste a text – see mistakes underlined, fix them in one tap',
