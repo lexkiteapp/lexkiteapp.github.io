@@ -147,7 +147,7 @@
 "Speaking từ band 5.0 lên 6.5: nói dài, trôi chảy":"التحدث من النطاق 5.0 إلى 6.5: إجابات أطول وأكثر سلاسة",
 "Speaking từ band 6.5 lên 8.0: linh hoạt, chính xác":"التحدث من النطاق 6.5 إلى 8.0: مرن ودقيق",
 "Sơ suất nhỏ khi viết vội cuối giờ.":"زلات صغيرة عند التسرع في النهاية.",
-"Sẵn sàng áp dụng tiêu chí vào thực chiến?":"Ready to apply these criteria in real practice?",
+"Sẵn sàng áp dụng tiêu chí vào thực chiến?":"هل أنت مستعد لتطبيق المعايير عمليًا؟",
 "Sửa âm cuối /s/, /z/, /t/, /d/: lỗi phổ biến làm từ khó nhận ra.":"إصلاح الأصوات النهائية /s/، /z/، /t/، /d/: خطأ شائع يجعل من الصعب التعرف على الكلمات.",
 "Task 2: trả lời đủ mọi phần của đề, nêu lập trường rõ, phát triển và chứng minh ý. Task 1 (Task Achievement): có phần tổng quan, chọn và mô tả đúng các đặc điểm chính, số liệu chính xác.":"المهمة 2: تناول كل جزء من السؤال، وحدد موقفًا واضحًا، ثم قم بتطوير أفكارك ودعمها. المهمة 1 (إنجاز المهمة): تقديم نظرة عامة وتحديد الميزات الرئيسية والإبلاغ عنها باستخدام بيانات دقيقة.",
 "Thêm từ nối chỉ để \"trông học thuật\".":"إضافة كلمات ربط فقط لتبدو أكاديمية.",
