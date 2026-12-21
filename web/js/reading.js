@@ -109,8 +109,8 @@
       const saved = App.inDeck(e.word);
       const mText = App.meanOf ? App.meanOf(e) : e.vi;
       pop.innerHTML = `
-        <div class="row between nowrap"><div><span style="font-size:1.3rem;font-weight:800">${esc(e.word)}</span> ${posChip(e.pos)}${levelChip(e.level)}</div><button class="icon-btn sm" data-x>✕</button></div>
-        <div class="row">${UI.ipaHtml(e)}<button class="icon-btn sm" data-s>🔊</button></div>
+        <div class="row between nowrap"><div><span style="font-size:1.3rem;font-weight:800">${esc(e.word)}</span> ${posChip(e.pos)}${levelChip(e.level)}</div><button class="icon-btn sm" data-x aria-label="${t('Đóng')}">✕</button></div>
+        <div class="row">${UI.ipaHtml(e)}<button class="icon-btn sm" data-s aria-label="${t('Nghe')}">🔊</button></div>
         ${mText ? `<div class="vi" style="font-size:1.05rem">${esc(mText)}</div>` : ''}
         ${e.def && e.def !== mText ? `<div class="small" style="margin-top:.3rem">${esc(e.def)}</div>` : ''}
         ${UI.ctxBox(sentence, e.word === word ? word : e.word)}

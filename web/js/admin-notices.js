@@ -214,7 +214,7 @@
           </div>
           <div style="display:flex;align-items:center;gap:.5rem">
             <button type="button" class="btn ghost sm" id="nToggleTheme" style="color:#fff;border-color:rgba(255,255,255,.3)">🌓 ${L('Sáng/Tối')}</button>
-            <button type="button" class="btn ghost sm" id="nClosePreview" style="color:#fff;border-color:rgba(255,255,255,.3)">✕</button>
+            <button type="button" class="btn ghost sm" id="nClosePreview" aria-label="Đóng" style="color:#fff;border-color:rgba(255,255,255,.3)">✕</button>
           </div>
         </div>
         <div id="nPreviewSurface" style="padding:1.4rem;background:#fff;color:#1e293b;transition:all .2s ease">
