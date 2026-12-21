@@ -1,5 +1,6 @@
 /* UI id – goal (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["id"] = Object.assign(D["id"] || {}, {
+"Band {b}":"Band {b}",
 "Chưa có điểm ước tính":"Belum ada skor perkiraan",
 "Chẩn đoán từng kỹ năng":"Diagnosis per keterampilan",
 "Còn {n} ngày đến kỳ thi":"{n} hari lagi menuju ujian",

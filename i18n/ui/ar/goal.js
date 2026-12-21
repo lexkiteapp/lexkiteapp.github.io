@@ -1,5 +1,6 @@
 /* UI ar – goal (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ar"] = Object.assign(D["ar"] || {}, {
+"Band {b}":"Band {b}",
 "Chưa có điểm ước tính":"لا توجد درجة مقدّرة بعد",
 "Chẩn đoán từng kỹ năng":"تشخيص كل مهارة",
 "Còn {n} ngày đến kỳ thi":"متبقٍ {n} يومًا على الامتحان",

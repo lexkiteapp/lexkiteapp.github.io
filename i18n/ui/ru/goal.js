@@ -1,5 +1,6 @@
 /* UI ru – goal (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ru"] = Object.assign(D["ru"] || {}, {
+"Band {b}":"Band {b}",
 "Chưa có điểm ước tính":"Примерного балла пока нет",
 "Chẩn đoán từng kỹ năng":"Разбор по навыкам",
 "Còn {n} ngày đến kỳ thi":"До экзамена осталось дней: {n}",

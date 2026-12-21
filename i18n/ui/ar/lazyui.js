@@ -48,7 +48,7 @@
 "Anh – Anh (khuyên dùng cho IELTS)":"اللغة الإنجليزية البريطانية (موصى بها لامتحان IELTS)",
 "Band TOEFL mục tiêu?":"ما درجة TOEFL التي تستهدفها؟",
 "Band mục tiêu của bạn?":"ما هي الفرقة التي تستهدفها؟",
-"Band đầu vào {band}":"نطاق البداية {band}",
+"Band đầu vào {band}":"Band البداية {band}",
 "Band ước tính bởi AI":"الدرجة التقديرية بالذكاء الاصطناعي",
 "Beta":"بيتا",
 "Biết ngay trình độ để có lộ trình phù hợp":"ابحث عن مستواك واحصل على المسار الصحيح",

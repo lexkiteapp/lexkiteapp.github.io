@@ -48,7 +48,7 @@
 "Anh – Anh (khuyên dùng cho IELTS)":"ภาษาอังกฤษแบบอังกฤษ (แนะนำสำหรับ IELTS)",
 "Band TOEFL mục tiêu?":"วง TOEFL เป้าหมายของคุณ?",
 "Band mục tiêu của bạn?":"วงเป้าหมายของคุณคืออะไร?",
-"Band đầu vào {band}":"วงดนตรีเริ่มต้น {band}",
+"Band đầu vào {band}":"Band เริ่มต้น {band}",
 "Band ước tính bởi AI":"แบนด์ที่ AI ประเมิน",
 "Beta":"เบต้า",
 "Biết ngay trình độ để có lộ trình phù hợp":"ค้นหาระดับของคุณและรับเส้นทางที่ถูกต้อง",

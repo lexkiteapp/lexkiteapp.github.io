@@ -1,5 +1,6 @@
 /* English UI – goal (#/goal Mục tiêu & kế hoạch: khối Sẵn sàng thi – Tactile/Stitch; lazy group, LAZY in scripts/build-i18n.sh) */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D.en = Object.assign(D.en || {}, {
+"Band {b}": "Band {b}",
 "Điểm ước tính": "Estimated score",
 "{p}% sẵn sàng": "{p}% ready",
 "Chưa có điểm ước tính": "No estimated score yet",
