@@ -39,7 +39,7 @@
 "Trôi chảy":"Akıcılık",
 "Từ đã viết":"Yazılan kelimeler",
 "Từ/phút khi nói":"Dakikadaki kelime sayısı (konuşma)",
-"Viết bằng tiếng Anh, 80–150 từ. Không dùng công cụ dịch – bài đo là để so với chính bạn.":"İngilizce yaz, 80–150 kelime. Çeviri aracı kullanma – bu test seni kendinle kıyaslar.",
+"Viết bằng tiếng Anh, 80–150 từ. Không dùng công cụ dịch – bài đo là để so với chính bạn.":"İngilizce yazın, 80–150 kelime. Çeviri aracı kullanmayın – bu test sizi kendinizle kıyaslar.",
 "Viết một đoạn (10 phút)":"Bir paragraf yaz (10 dakika)",
 "Viết trong 10 phút":"10 dakika yaz",
 "Vốn từ":"Kelime dağarcığı",

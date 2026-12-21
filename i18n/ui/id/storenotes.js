@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["id"] = Object.assign(D["id"] || {}, {
 "App mở nhanh hơn và chạy mượt hơn, kể cả trên máy cấu hình thấp.":"Aplikasi terbuka lebih cepat dan berjalan lebih lancar, bahkan di ponsel lama.",
 "Bản dịch giao diện tự nhiên hơn ở cả 15 ngôn ngữ.":"Terjemahan lebih alami di ke-15 bahasa aplikasi.",
-"Chuỗi ngày học, phần thưởng và lời nhắc nhẹ nhàng, dễ chịu hơn.":"Runtutan belajar, hadiah, dan pengingat yang lebih ramah dan menyenangkan.",
+"Chuỗi ngày học, phần thưởng và lời nhắc nhẹ nhàng, dễ chịu hơn.":"Rentetan belajar, hadiah, dan pengingat yang lebih ramah dan menyenangkan.",
 "Cùng nhiều sửa lỗi nhỏ giúp app ổn định hơn. Cảm ơn bạn đã học cùng Lexkite!":"Plus banyak perbaikan kecil agar aplikasi lebih stabil. Terima kasih sudah belajar bersama Lexkite!",
 "Giao diện gọn gàng, dễ nhìn và dễ thao tác hơn.":"Tampilan lebih rapi, lebih mudah dibaca dan digunakan.",
 "Giáo viên AI trò chuyện tự nhiên và giải thích dễ hiểu hơn.":"Guru AI kamu mengobrol lebih alami dan menjelaskan lebih jelas.",

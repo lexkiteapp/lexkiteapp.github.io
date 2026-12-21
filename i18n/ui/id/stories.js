@@ -4,7 +4,7 @@
 "Chưa có nội dung cho cấp này.":"Belum ada cerita untuk level ini.",
 "Chương tiếp":"Bab berikutnya",
 "Chương {n}/{m}":"Bab {n}/{m}",
-"Chạm từ gạch chân để xem nghĩa và lưu vào thẻ ôn.":"Ketuk kata bergaris bawah untuk melihat artinya dan menyimpannya ke kartu ulasan Anda.",
+"Chạm từ gạch chân để xem nghĩa và lưu vào thẻ ôn.":"Ketuk kata bergaris bawah untuk melihat artinya dan menyimpannya ke kartu ulasanmu.",
 "Chọn tập":"Pilih episode",
 "Chọn đáp án":"Pilih jawaban",
 "Câu hỏi {n}/{m}":"Pertanyaan {n}/{m}",
@@ -21,7 +21,7 @@
 "Truyện tranh":"Komik",
 "Truyện đọc":"Bacaan",
 "Trình phát":"Pemutar",
-"Tuyệt vời! Bạn hiểu toàn bộ chương.":"Luar biasa! Anda memahami seluruh bab ini.",
+"Tuyệt vời! Bạn hiểu toàn bộ chương.":"Luar biasa! Kamu memahami seluruh bab ini.",
 "Tập tiếp theo":"Episode berikutnya",
 "Tập {n}":"Episode {n}",
 "Xem kết quả":"Lihat hasil",
@@ -33,8 +33,8 @@
 "Đã lưu vào thẻ ôn":"Disimpan ke kartu ulasan",
 "Đã trong sổ":"Sudah ada di buku",
 "Đã đọc hết":"Selesai",
-"Đến lượt bạn nói":"Giliran Anda berbicara",
+"Đến lượt bạn nói":"Giliranmu berbicara",
 "Đọc tiếp tập {n}":"Lanjutkan episode {n}",
-"Đọc và nghe truyện theo cấp độ; chạm từ mới để học.":"Baca dan dengarkan cerita sesuai level Anda; ketuk kata baru untuk mempelajarinya.",
+"Đọc và nghe truyện theo cấp độ; chạm từ mới để học.":"Baca dan dengarkan cerita sesuai levelmu; ketuk kata baru untuk mempelajarinya.",
 });
 })(typeof self !== 'undefined' ? self : this);
