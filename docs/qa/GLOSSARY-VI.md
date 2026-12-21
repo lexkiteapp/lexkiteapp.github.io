@@ -88,3 +88,6 @@ Chuỗi tiếng Việt thường là **khoá i18n** (`content/i18n/strings.json`
 
 ### Cụm 9 (21/12)
 Đọc 2.000 mục (giải thích đáp án ngữ pháp, giải thích cách dùng, mẹo nhớ, khoá es/fr/ja/ko/de/pt): 11 lỗi chắc chắn. «phân từ» trần khi nói quá khứ phân từ → ghi đủ «quá khứ phân từ»; «tính từ nguyên mẫu» → «tính từ ở dạng gốc» («nguyên mẫu» chỉ dùng cho động từ); «trợ từ» vẫn đúng cho tiểu từ tiếng Nhật/Hàn.
+
+### Cụm 10 (21/12)
+Đọc 2.700 mục (giải thích bài đọc/nghe, giải thích TOEIC, ghi chú lỗi theo từ): 6 lỗi mới (lặp «nên nên», «than phí cao», «tính cách khác» → «tìm cách khác», ghi chú Dear Sir or Madam tự mâu thuẫn). Tỉ lệ lỗi còn ~0,2% – các nhóm hay gặp đã bão hoà.
