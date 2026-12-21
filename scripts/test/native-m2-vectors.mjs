@@ -170,10 +170,10 @@ const RV = T1.vectorJson, RD = T1.rigJson;
   const map = JSON.parse(rd('native/shared/strings.json')), have = new Set(Object.values(map));
   const UNP = new Set(['“{w}” → {b}', 'V2 = V3', 'V1 = V3']); // not translated in ANY web language either (code-like labels) – native shows the key as is
   const R3 = {
-    'web/js/study.js': [[1, 10], [96, 420]],
+    'web/js/study.js': [[1, 8], ["t('Phản xạ 60 giây')", 10], [40, 41], [127, 451]], // ô chế độ (modeTiles) chuyển từ app.js sang đây (+31 dòng): cùng tập khoá
     'web/js/plan.js': [[10, 69]],
     'web/js/mistake-page.js': [[1, 47]],
-    'web/js/app.js': [["t('Phản xạ 60 giây')", 90]], // 345 → 234 → 101 → 90: khối sổ từ (#/deck) sang deck-page.js (B3 BA1), thư viện + chủ đề sang library-page.js (BA2), importData sang rare-actions.js (BA9), cùng tập khoá
+    'web/js/app.js': [["// ================= THƯ VIỆN + CHỦ ĐỀ: trang #/library", 76]], // … → 90 → 76 (modeTiles sang study.js): 345 → 234 → 101 → 90: khối sổ từ (#/deck) sang deck-page.js (B3 BA1), thư viện + chủ đề sang library-page.js (BA2), importData sang rare-actions.js (BA9), cùng tập khoá
     'web/js/rare-actions.js': [["async function importData(e)", 11]], // BA9: importData (Cài đặt/Sổ từ) – cùng khoá như khi còn trong app.js
     'web/js/deck-page.js': [[1, 400]],
     'web/js/library-page.js': [[1, 145]],

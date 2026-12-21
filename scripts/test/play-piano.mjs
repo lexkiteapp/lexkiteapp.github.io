@@ -66,7 +66,7 @@ w.localStorage.clear(); w.localStorage.setItem('vb.flag.piano', '0'); view.inner
 w.localStorage.clear(); w.localStorage.setItem('lk.cfg', '{"v":{"piano":"0"}}'); assert.equal(w.PlayPiano.on(), false, 'kill switch lk.cfg.v.piano=0');
 w.localStorage.clear(); assert.equal(w.PlayPiano.on(), true, 'mặc định bật');
 // nối dây
-const bu = read('web/js/bundles.js'), sg = read('web/js/study-games.js'), sd = read('web/js/study.js'), ap = read('web/js/app.js');
+const bu = read('web/js/bundles.js'), sg = read('web/js/study-games.js'), sd = read('web/js/study.js'), ap = read('web/js/app.js') + '\n' + sd; // ô chế độ (modeTiles) nằm ở study.js
 assert.ok(/ppn: \[[^\]]*'cpack\/play-app\/play-piano\.js'\]/.test(bu), 'gói lười ppn');
 assert.ok(/runPiano: src => App\.need\('ppn'\)/.test(sg) && /piano: \{ em: '🎹'/.test(sd) && /\['piano', '🎹'/.test(ap), 'có trong Luyện tập');
 assert.ok(!/[:\s(]#[0-9a-f]{3,8}\b/i.test(SRC.slice(SRC.indexOf('const CSS'), SRC.indexOf('const css ='))), 'CSS chỉ dùng token app');
