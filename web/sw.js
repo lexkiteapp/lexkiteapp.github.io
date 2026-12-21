@@ -116,7 +116,9 @@ self.addEventListener('fetch', e => {
     // Trang chủ index.html chỉ là phương án dự phòng khi MỞ TRANG (navigate) – không bao giờ trả HTML thay cho file JS/CSS/JSON
     // (mạng chậm > 2,5 s mà file chưa có trong bộ đệm → trước đây trả index.html → lỗi "MIME text/html", mất tính năng)
     const nav = e.request.mode === 'navigate';
-    const fallback = () => cmatch(e.request, { ignoreSearch: true }).then(r => r || (nav ? cmatch(APP) : null));
+    // Bản ĐÚNG cả chuỗi truy vấn trước; bỏ qua truy vấn (?v=, ?utm…) chỉ là dự phòng – và không bao giờ cho /api/ (truy vấn là tham số: ?c=A ≠ ?c=B, ?lang=vi ≠ ?lang=en)
+    const api = url.pathname.startsWith('/api/');
+    const fallback = () => cmatch(e.request).then(r => r || (api ? null : cmatch(e.request, { ignoreSearch: true }))).then(r => r || (nav ? cmatch(APP) : null));
     const t = setTimeout(() => { fallback().then(r => { if (!done && r) { done = true; resolve(r); } }); }, 2500);
     let req = e.request; try { req = new Request(e.request, { cache: 'no-cache' }); } catch (x) { /* giữ nguyên */ }
     fetch(req).then(r => {
