@@ -63,7 +63,7 @@ const EVIL = '<img src=x onerror="window.__pwn=1">';
   const line = (src.match(/^const safeUrl = .*$/m) || [''])[0];
   ok(line, 'build-blog: có safeUrl');
   const safeUrl = line ? vm.runInNewContext(line.replace(/^const safeUrl = /, '(').replace(/;\s*$/, '') + ')') : () => 'x';
-  for (const bad of ['javascript:alert(1)', 'JAVASCRIPT:alert(1)', 'data:text/html;base64,PHNjcmlwdD4=', 'vbscript:msgbox']) ok(!safeUrl(bad), 'build-blog: chặn ' + bad);
+  for (const bad of ['javascript:alert(1)', 'JAVASCRIPT:alert(1)', 'data:text/html;base64,PHNjcmlwdD4=', 'vbscript:msgbox', ' javascript:alert(1)', 'java\tscript:alert(1)', '\njavascript:alert(1)']) ok(!safeUrl(bad), 'build-blog: chặn ' + bad);
   for (const good of ['https://lexkite.com/', 'http://example.com/a', '/vi/blog/x/', '/#/review', '#faq', 'mailto:support@lexkite.com', 'relative/page']) ok(safeUrl(good) === good, 'build-blog: giữ ' + good);
   ok(/if \(!safeUrl\(h\)\) return t;/.test(src), 'build-blog: link Markdown dùng safeUrl');
   ok(/safeUrl\(src\) \? `<img/.test(src), 'build-blog: ảnh Markdown dùng safeUrl');

@@ -384,5 +384,39 @@ for (const f of [{ offset: 'abc' }, { offset: 'Infinity', limit: 'NaN' }, { offs
   ok(g.s === 403 && g.j.error === 'not-approved' && !leaks(g.text), 'social: đăng ngay bài chưa duyệt → 403 not-approved');
 }
 
+// ---------- [MUT] Bổ sung sau kiểm đột biến 21/12: các kiểm tra mà bỏ đi không cổng nào đỏ ----------
+{ // token: sub thiếu/rỗng/không phải chuỗi/quá dài → từ chối (sub là khóa mọi dòng dữ liệu của người dùng)
+  for (const sub of [undefined, '', 123, 'x'.repeat(129)]) ok(await S.claims(await tok({ sub }), undefined, getKeys) === null, 'sub ' + JSON.stringify(sub === undefined ? 'thiếu' : String(sub).slice(0, 8)) + ' → từ chối');
+  ok((await S.claims(await tok({ sub: 'x'.repeat(128) }), undefined, getKeys))?.sub.length === 128, 'sub 128 ký tự → nhận');
+  // CORS của /api/sync: chỉ nguồn của mình được đọc phản hồi
+  const acao = o => S.cors(new Request('https://lexkite.com/api/sync', { headers: o ? { Origin: o } : {} }))['Access-Control-Allow-Origin'];
+  ok(acao('https://lexkite.com') === 'https://lexkite.com' && acao('capacitor://localhost') === 'capacitor://localhost', 'sync CORS: nguồn của mình → được');
+  for (const o of ['https://evil.example', 'https://lexkitexcom', 'https://lexkite.com.evil.example', 'https://evil.example/?https://lexkite.com', 'http://lexkite.com', 'null', '']) ok(acao(o) === undefined, 'sync CORS: ' + JSON.stringify(o) + ' → không có Allow-Origin');
+  // Cổng quản trị: Origin gần giống, email chứa email admin
+  for (const o of ['https://lexkitexcom', 'https://lexkite.pagesxdev', 'https://lexkite.com.evil.example', 'http://lexkite.com']) ok((await run(ADMIN, req('/api/admin', { op: 'usage' }, { token: ADM, origin: o }))).j.error === 'origin', 'admin: Origin ' + o + ' → 403 origin');
+  for (const email of ['xboss@lexkite.com', 'boss@lexkite.com.evil.example', 'boss@lexkite.co']) ok((await run(ADMIN, req('/api/admin', { op: 'usage' }, { token: await tok({ sub: 'u-9', email }) }))).s === 403, 'admin: email ' + email + ' (gần giống admin) → 403');
+  // Giới hạn tốc độ của cổng quản trị theo IP: 10 lần bị từ chối/10 phút, 120 lệnh/phút
+  let last; for (let i = 0; i < 11; i++) last = await run(ADMIN, req('/api/admin', { op: 'usage' }, { headers: { 'CF-Connecting-IP': '10.77.0.1' } }));
+  ok(last.s === 429 && last.j.error === 'too-many-denied', 'admin: lần bị từ chối thứ 11 cùng IP → 429 too-many-denied');
+  for (let i = 0; i < 121; i++) last = await run(ADMIN, req('/api/admin', { op: 'khong-co' }, { token: ADM, headers: { 'CF-Connecting-IP': '10.77.0.2' } }));
+  ok(last.s === 429 && last.j.error === 'too-fast', 'admin: lệnh thứ 121 trong 1 phút cùng IP → 429 too-fast');
+  // /api/handoff: chỉ nhận từ trang của mình
+  const HO = await import(new URL('../../functions/api/handoff.js', import.meta.url));
+  for (const o of ['https://evil.example', '']) ok((await run(HO, req('/api/handoff', { op: 'put', blob: 'QUJD' }, { origin: o }))).j.error === 'origin', 'handoff: Origin ' + JSON.stringify(o) + ' → 403 origin');
+  // Link Drive ký: chữ ký ĐÚNG nhưng hết hạn vẫn bị từ chối (drive.mjs chỉ thử hết hạn + chữ ký sai)
+  const qs = u => Object.fromEntries(new URL('https://lexkite.com' + u).searchParams);
+  const f = 'FILE_abcdefghijk', okL = qs(await DRIVE.signLink(ENV, f)), oldL = qs(await DRIVE.signLink(ENV, f, Date.now() - 600e3));
+  ok(await DRIVE.verifyLink(ENV, f, okL.x, okL.s) === true, 'drive link: còn hạn + chữ ký đúng → nhận');
+  ok(await DRIVE.verifyLink(ENV, f, oldL.x, oldL.s) === false, 'drive link: chữ ký đúng nhưng hết hạn → từ chối');
+  const okT = qs(await DRIVE.signThumb(ENV, 1, f, 'v1')), oldT = qs(await DRIVE.signThumb(ENV, 1, f, 'v1', Date.now() - 10 * 3600e3));
+  ok(await DRIVE.verifyThumb(ENV, okT) === true, 'drive thumb: còn hạn + chữ ký đúng → nhận');
+  ok(await DRIVE.verifyThumb(ENV, oldT) === false, 'drive thumb: chữ ký đúng nhưng hết hạn → từ chối');
+  // Webhook GrabCast: khóa ngắn (< 24 ký tự) không bao giờ được coi là hợp lệ, kể cả khi chữ ký khớp
+  const { verifyWebhook } = await import(new URL('../../functions/api/_social_auto.js', import.meta.url)), { createHmac } = await import('node:crypto');
+  const wh = (k, ts = String(sec), body = '{}') => verifyWebhook(k, ts, 'sha256=' + createHmac('sha256', k).update(ts + '.' + body).digest('hex'), body);
+  ok(await wh('k'.repeat(24)) === true, 'webhook: khóa đủ dài + chữ ký đúng → nhận');
+  ok(await wh('k'.repeat(23)) === false, 'webhook: khóa 23 ký tự → từ chối dù chữ ký khớp');
+}
+
 console.log(`api-security: ${n - fails}/${n} ok`);
 if (fails) process.exit(1);
