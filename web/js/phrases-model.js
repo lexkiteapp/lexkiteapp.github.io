@@ -161,7 +161,7 @@
   function gapExercise(m, box, kind) {
     const re = kind === 'vocab' ? /\[\[([^|\]]+)\|[^\]]+\]\]/g : /\{\{([^}]+)\}\}/g;
     const answers = [];
-    const html = paras(m.text).map(p => '<p>' + esc(stripRole(p)).replace(kind === 'vocab' ? /\[\[([^|\]]+)\|([^\]]+)\]\]/g : /\{\{([^}]+)\}\}/g, (x, a, vi) => { const raw = a.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); const i = answers.push(raw) - 1; return `<input class="gap" data-i="${i}" size="${Math.max(6, raw.length)}" autocomplete="off" spellcheck="false">${kind === 'vocab' && vi ? `<span class="gap-vi" data-gi="${i}">${I18N.learnLang() === 'vi' ? vi : '…'}</span>` : ''}`; })
+    const html = paras(m.text).map(p => '<p>' + esc(stripRole(p)).replace(kind === 'vocab' ? /\[\[([^|\]]+)\|([^\]]+)\]\]/g : /\{\{([^}]+)\}\}/g, (x, a, vi) => { const raw = a.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); const i = answers.push(raw) - 1; return `<input class="gap" data-i="${i}" aria-label="${t('Điền từ')} ${i + 1}" size="${Math.max(6, raw.length)}" autocomplete="off" spellcheck="false">${kind === 'vocab' && vi ? `<span class="gap-vi" data-gi="${i}">${I18N.learnLang() === 'vi' ? vi : '…'}</span>` : ''}`; })
       .replace(kind === 'vocab' ? /\{\{([^}]+)\}\}/g : /\[\[([^|\]]+)\|[^\]]+\]\]/g, '$1') + '</p>').join('');
     const bank = UI.shuffle([...new Set(answers)]);
     box.innerHTML = `<div class="card"><p class="small muted">${kind === 'vocab' ? t('Điền các <b>cụm từ</b> vào chỗ trống. Bấm vào cụm trong ngân hàng để điền vào ô đang chọn.') : t('Điền <b>từ nối / cụm liên kết</b> phù hợp vào chỗ trống.')}</p>
@@ -201,7 +201,7 @@
       if (!f || picked >= 12 || Math.random() < 0.45) return esc(tok);
       picked++; const i = answers.push(mm[2]) - 1;
       const opts = UI.shuffle(f.slice()).map(o => mm[2][0] === mm[2][0].toUpperCase() ? o[0].toUpperCase() + o.slice(1) : o);
-      return `${esc(mm[1])}<select class="gap gsel" data-i="${i}"><option value="">…</option>${opts.map(o => `<option>${esc(o)}</option>`).join('')}</select>${esc(mm[3])}`;
+      return `${esc(mm[1])}<select class="gap gsel" data-i="${i}" aria-label="${t('Điền từ')} ${i + 1}"><option value="">…</option>${opts.map(o => `<option>${esc(o)}</option>`).join('')}</select>${esc(mm[3])}`;
     }).join('') + '</p>').join('');
     box.innerHTML = `<div class="card"><p class="small muted">${t('Chọn <b>dạng đúng</b> của từ ở mỗi ô (thì, số ít/số nhiều, so sánh, tính từ/trạng từ, mạo từ) cho phù hợp ngữ pháp.')}</p>
       <div class="annot" style="font-size:1rem;line-height:2.4">${html}</div>
@@ -271,8 +271,8 @@
     if (pick.length < 5) return gramExercise(m, box);
     const at = new Map(pick.map((c, k) => [c.i, { ...c, k }]));
     const html = toks.map((tok, i) => { const c = at.get(i); if (!c) return tok === '\n\n' ? '</p><p>' : /\n\n/.test(tok) ? '</p><p>' : esc(tok);
-      return c.wrong === '' ? `${esc(c.pre)}<input class="gap err-miss" data-k="${c.k}" size="4" placeholder="+" autocomplete="off" spellcheck="false">${esc(c.post)} ` + esc(c.post ? '' : '')
-        : `${esc(c.pre)}<u class="err-w">${esc(c.wrong)}</u><input class="gap" data-k="${c.k}" size="${Math.max(5, c.ans.length)}" autocomplete="off" spellcheck="false">${esc(c.post)}`; }).join('');
+      return c.wrong === '' ? `${esc(c.pre)}<input class="gap err-miss" data-k="${c.k}" aria-label="${t('Điền từ')} ${c.k + 1}" size="4" placeholder="+" autocomplete="off" spellcheck="false">${esc(c.post)} ` + esc(c.post ? '' : '')
+        : `${esc(c.pre)}<u class="err-w">${esc(c.wrong)}</u><input class="gap" data-k="${c.k}" aria-label="${t('Điền từ')} ${c.k + 1}" size="${Math.max(5, c.ans.length)}" autocomplete="off" spellcheck="false">${esc(c.post)}`; }).join('');
     box.innerHTML = `<div class="card"><p class="small muted">${t('Bài mẫu đã bị <b>gài {n} lỗi ngữ pháp</b>. Từ <u class="err-w">gạch chân</u> có thể sai dạng – gõ dạng đúng vào ô bên cạnh; ô trống không gạch chân là chỗ <b>thiếu từ</b> (thường là mạo từ).', { n: pick.length })}</p>
       <div class="annot" style="font-size:1rem;line-height:2.4"><p>${html}</p></div>
       <div class="row" style="margin-top:1rem"><button class="btn primary" id="chk">${t('Kiểm tra')}</button><button class="btn" id="show">${t('Đáp án')}</button><button class="btn ghost" id="redo">🔀 ${t('Bộ lỗi khác')}</button></div></div>`;
