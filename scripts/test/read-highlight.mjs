@@ -40,7 +40,7 @@ const el = (cls, w) => ({ classList: { contains: c => cls.includes(c) }, dataset
 ok(has(el([], 'photosynthesis'), 'new') && !has(el(['mine'], 'photosynthesis'), 'new') && !has(el(['known'], 'photosynthesis'), 'new') && !has(el([], 'people'), 'new'), 'từ mới: chưa trong sổ, không phổ biến');
 ok(LAYERS.indexOf('known') < LAYERS.indexOf('mine') && LAYERS.at(-1) === 'new', 'thứ tự lớp: đã thuộc > đang học > … > từ mới');
 const rd = W('js/reading.js');
-ok(/known: w => Core\.SRS\.mastery\(state\.cards\[String\(w\)\.toLowerCase\(\)\]\.srs\) === 3/.test(rd), 'đã thuộc dùng chung SRS.mastery (không hằng số riêng)');
+ok(/known: w => Core\.SRS\.mastery\(state\.cards\[Core\.keyOf\(w\)\]\.srs\) === 3/.test(rd), 'đã thuộc dùng chung SRS.mastery (không hằng số riêng)');
 ok(/\? 'kw mine known' :/.test(rd), 'mặc định bật tô đang học + đã thuộc');
 ok(/addEventListener\('click', e => \{ const t = e\.target\.closest\('\.tw'\); if \(t\) openPop\(t\); \}\)/.test(rd) && /data-save>/.test(rd) && /App\.addWord\(e,/.test(rd), 'chạm 1: mở tra từ · chạm 2: Lưu flashcard (vào SRS)');
 const en = fs.readdirSync(new URL('../../web/js/i18n/en/', import.meta.url)).map(f => W('js/i18n/en/' + f)).join('\n');
