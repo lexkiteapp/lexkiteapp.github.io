@@ -156,7 +156,7 @@ window.GRAMMAR_L1 = { lang: "vi", title: "Lỗi hay gặp của người Việt"
 ["How long do you learn English?","How long have you been learning English?","Trong «học tiếng Anh được bao lâu rồi» câu hỏi thời lượng vẫn dùng động từ «học» như thường. Tiếng Anh cần have you been learning để hỏi khoảng thời gian kéo dài đến nay.","Bạn học tiếng Anh được bao lâu rồi → \"You learn English how long already\""]
 ],
 "past-simple": [
-["Yesterday I not go to school.","Yesterday I did not go to school.","Trong «không đi học» phủ định chỉ cần «không», không có trợ từ quá khứ. Tiếng Anh phải dùng did not + động từ nguyên mẫu: I did not go.","Hôm qua tôi không đi học → \"Yesterday I not go to school\""],
+["Yesterday I not go to school.","Yesterday I did not go to school.","Trong «không đi học» phủ định chỉ cần «không», không có trợ động từ quá khứ. Tiếng Anh phải dùng did not + động từ nguyên mẫu: I did not go.","Hôm qua tôi không đi học → \"Yesterday I not go to school\""],
 ["I born in 1995.","I was born in 1995.","Trong «Tôi sinh năm» chỉ có động từ «sinh», không có từ nào như được hay bị. Tiếng Anh dùng dạng bị động: was born.","Tôi sinh năm 1995 → \"I born in 1995\""],
 ["I came here three years before.","I came here three years ago.","Trong «ba năm trước» chữ «trước» đặt sau cụm thời gian. Tiếng Anh dùng ago sau cụm thời gian, không dùng before: three years ago.","Tôi đến đây ba năm trước → \"I came here three years before\""]
 ],
@@ -180,7 +180,7 @@ window.GRAMMAR_L1 = { lang: "vi", title: "Lỗi hay gặp của người Việt"
 ["Next week I will can help you.","Next week I will be able to help you.","Trong «sẽ có thể» hai từ chỉ tương lai và khả năng đứng liền nhau. Tiếng Anh không dùng will cạnh can; phải nói will be able to.","Tuần sau tôi sẽ có thể giúp bạn → \"Next week I will can help you\""]
 ],
 "future-continuous-perfect": [
-["Next year we will have married for twenty years.","Next year we will have been married for twenty years.","Trong «cưới nhau được hai mươi năm» khoảng thời gian được nêu bằng «được», không có trợ từ nào như have been. Tiếng Anh cần will have been married.","Sang năm chúng tôi sẽ cưới nhau được hai mươi năm → \"Next year we will have married for twenty years\""],
+["Next year we will have married for twenty years.","Next year we will have been married for twenty years.","Trong «cưới nhau được hai mươi năm» khoảng thời gian được nêu bằng «được», không có trợ động từ nào như have been. Tiếng Anh cần will have been married.","Sang năm chúng tôi sẽ cưới nhau được hai mươi năm → \"Next year we will have married for twenty years\""],
 ["By the time you arrive, I will already cook dinner.","By the time you arrive, I will have cooked dinner.","Trong «tôi sẽ nấu xong cơm rồi» việc hoàn tất được diễn đạt bằng «xong cơm rồi», động từ «nấu» không đổi. Tiếng Anh cần will have cooked.","Đến lúc bạn tới, tôi sẽ nấu xong cơm rồi → \"By the time you arrive, I will already cook dinner\""]
 ],
 "used-to-would": [

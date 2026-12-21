@@ -1,6 +1,6 @@
 ---
 title: "Câu Hỏi Phỏng Vấn Tiếng Anh: Mẹo Trả Lời Chuẩn STAR Thực Chiến"
-description: "Tổng hợp các câu hỏi phỏng vấn tiếng anh thường gặp nhất cùng cấu trúc trả lời STAR chuẩn mực, từ vựng hành động đắt giá và câu hỏi ngược lại."
+description: "Tổng hợp các câu hỏi phỏng vấn tiếng Anh thường gặp nhất cùng cấu trúc trả lời STAR chuẩn mực, từ vựng hành động đắt giá và câu hỏi ngược lại."
 slug: cau-hoi-phong-van-tieng-anh-va-tra-loi
 lang: vi
 translationKey: phong-van-xin-viec-tieng-anh-star
@@ -18,7 +18,7 @@ qualityScore: 95
 
 Tham gia vòng phỏng vấn tuyển dụng tại các tập đoàn đa quốc gia luôn mang lại nhiều áp lực, đặc biệt là khi bạn phải đối đáp hoàn toàn bằng ngoại ngữ. Rất nhiều ứng viên có chuyên môn rất vững vàng nhưng lại trượt phỏng vấn trong tiếc nuối vì ấp úng, trả lời dàn trải hoặc dịch từng từ trong đầu khiến câu nói thiếu tự nhiên. Nếu làm trong ngành công nghệ, đọc thêm [tiếng Anh cho dân IT](/vi/blog/tieng-anh-cho-dan-it/).
 
-Chuẩn bị trước các **câu hỏi phỏng vấn tiếng anh** trọng tâm cùng mô hình tư duy logic sẽ giúp bạn tự tin làm chủ buổi đối thoại. Trong mắt nhà tuyển dụng quốc tế, phỏng vấn không phải là một kỳ thi ngữ pháp hàn lâm, mà là cơ hội để họ kiểm tra tư duy giải quyết vấn đề, độ chín chắn nghề nghiệp và khả năng truyền đạt thông điệp rành mạch. Để mở rộng thêm vốn từ vựng học thuật và công sở, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/tu-vung/) của chúng tôi.
+Chuẩn bị trước các **câu hỏi phỏng vấn tiếng Anh** trọng tâm cùng mô hình tư duy logic sẽ giúp bạn tự tin làm chủ buổi đối thoại. Trong mắt nhà tuyển dụng quốc tế, phỏng vấn không phải là một kỳ thi ngữ pháp hàn lâm, mà là cơ hội để họ kiểm tra tư duy giải quyết vấn đề, độ chín chắn nghề nghiệp và khả năng truyền đạt thông điệp rành mạch. Để mở rộng thêm vốn từ vựng học thuật và công sở, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/tu-vung/) của chúng tôi.
 
 ## Phương pháp STAR: Vũ khí vàng chinh phục mọi câu hỏi hành vi
 
@@ -31,7 +31,7 @@ Trong các cuộc phỏng vấn tiêu chuẩn quốc tế, hầu hết các câu
 
 ![Tra cứu từ vựng resilient trên Lexkite hiển thị phiên âm UK US và các cụm từ collocation đi kèm](media:dict "Tra cứu từ vựng và các cụm collocation đi kèm như từ resilient trên từ điển Lexkite giúp bạn dùng từ chuyên nghiệp hơn")
 
-## Tuyển tập câu hỏi phỏng vấn tiếng anh phổ biến và câu trả lời mẫu
+## Tuyển tập câu hỏi phỏng vấn tiếng Anh phổ biến và câu trả lời mẫu
 
 Dưới đây là 10 câu hỏi cốt lõi mà bất kỳ nhà tuyển dụng quốc tế nào cũng sẽ đặt ra cho bạn:
 
