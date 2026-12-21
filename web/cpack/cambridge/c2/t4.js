@@ -140,6 +140,7 @@
             "n": 11,
             "a": [
               "until",
+              "till",
               "before"
             ],
             "cue": "the invention of reliable clocks that navigators",
@@ -229,8 +230,7 @@
             "n": 20,
             "text": "(20) ___ (NOTICE)",
             "a": [
-              "noticeably",
-              "noticeable"
+              "noticeably"
             ],
             "cue": "different from a full one",
             "explain": "An adverb is needed to modify 'different'. 'Noticeably' means in a way that is easy to see or hear."
@@ -421,7 +421,7 @@
           },
           {
             "n": 35,
-            "q": "What point does the narrator make about knowing the score in the fourth paragraph?",
+            "q": "What point does the narrator make about knowing the score in the fifth paragraph?",
             "options": [
               "It gives a conductor all the authority that is needed.",
               "It is a skill that most conductors neglect.",
@@ -1263,7 +1263,7 @@
                 "text": "Speaker 2",
                 "a": "G",
                 "cue": "what really threw me was that nobody hurried",
-                "explain": "Nobody hurried, which threw him, so the slower pace was hardest."
+                "explain": "Nobody hurried, which threw her, so the slower pace was hardest."
               },
               {
                 "n": 23,
@@ -1284,7 +1284,7 @@
                 "text": "Speaker 5",
                 "a": "E",
                 "cue": "queued for three mornings to prove that I existed",
-                "explain": "She spent mornings queuing to prove her identity, so paperwork was her main problem."
+                "explain": "He spent mornings queuing to prove his identity, so paperwork was his main problem."
               }
             ]
           },
@@ -1385,7 +1385,7 @@
                 "text": "Speaker 2",
                 "a": "H",
                 "cue": "the arithmetic was what persuaded me",
-                "explain": "The government added to his gift, and the arithmetic persuaded him, so the financial advantage was the reason."
+                "explain": "The government added to her gift, and the arithmetic persuaded her, so the financial advantage was the reason."
               },
               {
                 "n": 28,
