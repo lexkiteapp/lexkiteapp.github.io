@@ -1,0 +1,20 @@
+{
+ "_note": "Chỗ chép tay có sẵn theo luật mở rộng của scripts/test/native-one-source.mjs (tệp|luật → số dòng). CHỈ GIẢM.",
+ "counts": {
+  "native/android/app/src/main/kotlin/com/lexkite/app/ui/TeacherView.kt|màu": 1,
+  "native/ios/LexkiteKit/Sources/LKCore/Teacher/LipFace.swift|màu": 1,
+  "native/ios/LexkiteKit/Sources/LKCore/Teacher/RigDefinition.swift|màu": 1,
+  "native/ios/LexkiteKit/Sources/LKFeatures/Call/CallRunViews.swift|chữ": 1,
+  "native/ios/LexkiteKit/Sources/LKFeatures/Skills/ListenViews.swift|chữ": 2,
+  "native/ios/LexkiteKit/Sources/LKFeatures/Speak/SayViews.swift|chữ": 1,
+  "native/ios/LexkiteKit/Sources/LKFeatures/TodayView.swift|chữ": 2,
+  "native/ios/LexkiteKit/Sources/LKFeatures/Vocab/VerbView.swift|chữ": 1,
+  "native/ios/LexkiteKit/Sources/LKFeatures/Vocab/WritingModelView.swift|chữ": 1,
+  "native/ios/LexkiteKit/Sources/LKFeatures/Watch/WatchViews.swift|chữ": 3,
+  "native/ios/LexkiteKit/Sources/LKFeatures/Write/ConfidenceViews.swift|chữ": 1,
+  "native/ios/LexkiteKit/Sources/LKFeatures/Write/EssayViews.swift|chữ": 1,
+  "native/ios/LexkiteKit/Sources/LKFeatures/Write/GrammarViews.swift|chữ": 1,
+  "native/ios/LexkiteKit/Sources/LKFeatures/Write/LearnViews.swift|chữ": 1,
+  "native/ios/LexkiteKit/Sources/LKFeatures/Write/WriteInfoViews.swift|chữ": 1
+ }
+}
