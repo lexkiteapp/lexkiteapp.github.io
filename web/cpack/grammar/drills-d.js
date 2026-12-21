@@ -406,7 +406,7 @@
     const ds = [].concat(RW[l.id] || [], FILL[l.id] || [], FORM[l.id] || [], ERR[l.id] || []);
     if (ds.length) l.drills = (l.drills || []).concat(ds);
     if (MC[l.id]) l.quiz = (l.quiz || []).concat(MC[l.id]);
-    // Bộ bổ sung vào kho "Luyện thêm" tùy chọn (l.extra) – không kéo dài bài lõi quá vòng 30′
+    // Bộ bổ sung vào kho tùy chọn (l.extra) – không kéo dài bài lõi quá vòng 30′
     const xd = [].concat(RW2[l.id] || [], FILL2[l.id] || [], FORM2[l.id] || []), xq = MC2[l.id] || [];
     if (xd.length || xq.length) { const e = l.extra || (l.extra = { quiz: [], drills: [] }); e.quiz = (e.quiz || []).concat(xq); e.drills = (e.drills || []).concat(xd); }
   });
