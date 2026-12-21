@@ -116,7 +116,7 @@
     const q = [...due];
     fresh.forEach((c, i) => q.splice(Math.min(q.length, i * 3 + 1), 0, c));
     const cap = +state.settings.sessionCap || 0;
-    return (cap ? q.slice(0, cap) : q).map(c => Core.keyOf(c.word)); // khoá kho thẻ (nháy cong, khoảng trắng thừa) – toLowerCase lệch khoá → thẻ bị bỏ qua mãi (review-queue.mjs)
+    return (cap ? q.slice(0, cap) : q).map(c => Core.keyOf(c.word)); // khóa kho thẻ (nháy cong, khoảng trắng thừa) – toLowerCase lệch khóa → thẻ bị bỏ qua mãi (review-queue.mjs)
   }
 
   routes.review = function (arg, query) {
