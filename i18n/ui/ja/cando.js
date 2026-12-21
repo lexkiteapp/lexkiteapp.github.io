@@ -1,0 +1,27 @@
+/* UI ja – cando (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ja"] = Object.assign(D["ja"] || {}, {
+"10 câu ngắn mỗi tháng · nhận chứng nhận khi đạt 8/10":"毎月 10 問 · 8/10 以上で修了証",
+"Bài Can-do hằng tháng đang được chuẩn bị. Trong lúc chờ, hãy đo nói + viết.":"毎月の Can-do チェックを準備中です。それまでスピーキングとライティングを測ってみましょう。",
+"Bài tiếp theo: còn {n} ngày":"次のチェック：あと {n} 日",
+"Bạn đã làm được:":"できるようになったこと：",
+"Can-do hằng tháng":"毎月の Can-do",
+"Chia sẻ chứng nhận":"修了証をシェア",
+"Chưa mở được, thử lại sau nhé":"開けませんでした。あとでもう一度お試しください",
+"Chưa tải được đề, kiểm tra mạng rồi thử lại.":"チェックを読み込めませんでした。接続を確認して、もう一度お試しください。",
+"Các tháng trước":"これまでの月",
+"Kết quả Can-do tháng này":"今月の Can-do 結果",
+"Làm bài Can-do tháng này":"今月の Can-do チェックを受ける",
+"Làm lại ngay":"今すぐもう一度",
+"Lần gần nhất: {date}":"前回のチェック：{date}",
+"Mỗi tháng 10 câu ngắn: xem bạn đã làm được những gì bằng tiếng Anh.":"毎月 10 問の短い問題で、英語で本当にできることを確かめましょう。",
+"Tự đánh giá theo khung Can-do của Lexkite, không phải chứng chỉ.":"Lexkite の Can-do フレームワークに基づく自己評価で、公的な資格ではありません。",
+"Xem kết quả tháng này":"今月の結果を見る",
+"Xóa từ cuối":"最後の単語を消す",
+"{n} câu sai đã vào sổ lỗi để ôn lại.":"間違えた {n} 問を復習用にミスノートへ追加しました。",
+"Ôn câu sai":"間違いを復習",
+"Đo nói + viết":"スピーキング + ライティングを測る",
+"Đáp án: {a}":"答え：{a}",
+"Đề tháng này · cấp {lv} · 10 câu ≈ 6 phút":"今月のチェック · レベル {lv} · 10 問 ≈ 6 分",
+"điều bạn làm được":"個のできること",
+});
+})(typeof self !== 'undefined' ? self : this);
