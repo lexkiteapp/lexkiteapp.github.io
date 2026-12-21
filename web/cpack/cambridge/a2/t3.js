@@ -74,7 +74,7 @@
           { n: 27, a: ["too"], cue: "it is … hot to walk around", explain: "'Too hot to walk' means that it is so hot that walking is not possible." },
           { n: 28, a: ["has"], cue: "Dad … never been to this city before", explain: "With 'been' and a singular subject (Dad), we use 'has': Dad has never been." },
           { n: 29, a: ["would"], cue: "… you like to come with us next year?", explain: "'Would you like to…?' is a polite way to invite someone." },
-          { n: 30, a: ["on"], cue: "See you … Sunday", explain: "We use 'on' with days of the week: on Sunday." },
+          { n: 30, a: ["on", "next", "this"], cue: "See you … Sunday", explain: "We use 'on' with days of the week: on Sunday." },
         ],
       },
       {
@@ -164,7 +164,7 @@
             items: [{ n: 18, q: "How does the girl feel about the test?", options: ["bored", "nervous", "happy"], a: 1, cue: "I still can't sleep", explain: "She cannot sleep and her heart is fast, so she is nervous. She is not bored or happy." }] },
           { speakers: { M: { name: "Ella", accent: "en-GB", gender: "f" }, B: { name: "Ben", accent: "en-GB", gender: "m" } },
             script: [{ say: "Nineteen. You will hear two friends talking on the phone. Where will they meet?" }, { s: "B", t: "Shall we meet in the café on Monday?" }, { s: "M", t: "It's closed on Mondays." }, { s: "B", t: "Then the bus stop?" }, { s: "M", t: "That's far from the shops. Let's meet outside the bookshop instead." }],
-            items: [{ n: 19, q: "Where will they meet?", options: ["at the public library", "near the cinema entrance", "outside the bookshop"], a: 2, cue: "Let's meet outside the bookshop instead", explain: "They decide to meet outside the bookshop because the café is closed on Mondays and the bus stop is far from the shops. Hence option 2 is correct, while the other locations are not suitable." }] },
+            items: [{ n: 19, q: "Where will they meet?", options: ["at the public library", "near the cinema entrance", "outside the bookshop"], a: 2, cue: "Let's meet outside the bookshop instead", explain: "They decide to meet outside the bookshop because the café is closed on Mondays and the bus stop is far from the shops." }] },
           { speakers: { W: { name: "Announcer", accent: "en-GB", gender: "f" } },
             script: [{ say: "Twenty. You will hear an announcement at a station. Which platform does the train leave from?" }, { s: "W", t: "Attention, please. The train to Oxford will leave from platform five, not platform three as we said before. Please do not go to platform two." }],
             items: [{ n: 20, q: "Which platform does the train to Oxford leave from?", options: ["platform 5", "platform 3", "platform 2"], a: 0, cue: "will leave from platform five", explain: "The new platform is five. Platform three was the old information, and platform two is wrong." }] },

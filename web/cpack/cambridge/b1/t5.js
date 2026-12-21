@@ -69,9 +69,9 @@
     ] },
     { n: 6, type: "open-gap", instr: "For each question, write the correct answer. Write ONE word for each gap.", title: "A message from Lucy", text: "Hello Mum and Dad,\nI've just finished my first week (27) the new café, and I'm really enjoying it. My manager, Mrs Reed, is very kind, and she (28) teaching me how to make coffee. Yesterday a customer said my cappuccino was the best he had ever tasted, (29) made me very proud! I have to start work at seven, so I get up (30) five thirty. Do you think you could lend me some money (31) I can buy a bike? It would be much quicker (32) walking.\nLove,\nLucy", items: [
       { n: 27, a: ["at", "in"], cue: "my first week … the new café", explain: "We say \"at the café\" or \"in the café\" for the place of work." },
-      { n: 28, a: ["is"], cue: "and she … teaching me how to make coffee", explain: "She is teaching Lucy at the moment, so the present continuous needs \"is\"." },
+      { n: 28, a: ["is", "started", "began", "enjoys", "loves", "likes"], cue: "and she … teaching me how to make coffee", explain: "She is teaching Lucy at the moment, so the present continuous needs \"is\"." },
       { n: 29, a: ["which"], cue: "the best he had ever tasted, … made me very proud", explain: "\"Which\" refers to the whole idea in the first part of the sentence." },
-      { n: 30, a: ["at"], cue: "so I get up … five thirty", explain: "We use \"at\" with clock times." },
+      { n: 30, a: ["at", "around", "about"], cue: "so I get up … five thirty", explain: "We use \"at\" with clock times." },
       { n: 31, a: ["so"], cue: "lend me some money … I can buy a bike", explain: "\"So (that) I can buy\" gives the purpose of borrowing the money." },
       { n: 32, a: ["than"], cue: "It would be much quicker … walking", explain: "After the comparative \"quicker\" we need \"than\"." },
     ] },

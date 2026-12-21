@@ -83,7 +83,7 @@
         { n: 12, q: "How much did the bike cost?", options: ["£120", "£300", "£12"], a: 0, cue: "It was a hundred and twenty pounds", explain: "Three hundred is the price of a new bike in a shop. Leo paid a hundred and twenty." },
         { n: 13, q: "What does Leo use the bike for?", options: ["going to school", "visiting his aunt", "getting to work"], a: 2, cue: "I ride it to my part-time job at the pizza place", explain: "He uses it for his part-time job, so he cycles to work. School is not mentioned." },
         { n: 14, q: "What is wrong with the bike?", options: ["The brakes are weak.", "The seat is uncomfortable.", "The tyres are old."], a: 0, cue: "the brakes are a bit weak", explain: "Leo says the seat is fine. The brakes are the problem, and his dad will fix them." },
-        { n: 15, q: "What is Leo doing on Saturday?", options: ["helping his dad fix the bike", "working at the pizza place", "cycling to a lake"], a: 2, cue: "on Saturday I'm cycling to the lake with my friends", explain: "Saturday is for a trip to the lake with friends. His dad will fix the brakes tomorrow, not on Saturday." },
+        { n: 15, q: "What is Leo doing on Saturday?", options: ["helping his dad fix the bike", "working at the pizza place", "cycling to a lake"], a: 2, cue: "on Saturday I'm cycling to the lake with my friends", explain: "Saturday is for a trip to the lake with friends. Leo does not say he will help his dad or work on Saturday." },
       ] },
     ] },
     { n: 4, type: "mcq", instr: "For each question, choose the correct answer. You will hear each recording twice.", units: [
