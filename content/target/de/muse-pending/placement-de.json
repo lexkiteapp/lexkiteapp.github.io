@@ -1,0 +1,525 @@
+{
+ "_doc": "Xếp lớp de (Muse đợt 22): khuôn như fi/zh placement.json (a = chữ đáp án).",
+ "items": [
+  {
+   "id": "de-pl-A1-01",
+   "level": "A1",
+   "q": "Meine Schwester ___ Lehrerin.",
+   "a": "ist",
+   "o": [
+    "ist",
+    "bin",
+    "bist",
+    "seid"
+   ],
+   "en": "Third person singular of sein is ist: Meine Schwester ist Lehrerin."
+  },
+  {
+   "id": "de-pl-A1-02",
+   "level": "A1",
+   "q": "Du ___ einen neuen Computer.",
+   "a": "hast",
+   "o": [
+    "habe",
+    "hast",
+    "hat",
+    "haben"
+   ],
+   "en": "With du, haben becomes hast: Du hast einen neuen Computer."
+  },
+  {
+   "id": "de-pl-A1-03",
+   "level": "A1",
+   "q": "Er ___ Deutsch und Englisch.",
+   "a": "spricht",
+   "o": [
+    "spreche",
+    "sprichst",
+    "spricht",
+    "sprecht"
+   ],
+   "en": "With er, sprechen changes e to i: er spricht."
+  },
+  {
+   "id": "de-pl-A1-04",
+   "level": "A1",
+   "q": "___ Buch liegt auf dem Tisch.",
+   "a": "Das",
+   "o": [
+    "Der",
+    "Die",
+    "Den",
+    "Das"
+   ],
+   "en": "Buch is neuter, so the nominative article is das."
+  },
+  {
+   "id": "de-pl-A1-05",
+   "level": "A1",
+   "q": "Ich habe ___ Kinder.",
+   "a": "zwei",
+   "o": [
+    "zwei",
+    "zweite",
+    "zweit",
+    "zweien"
+   ],
+   "en": "A plain number before a noun is zwei: zwei Kinder."
+  },
+  {
+   "id": "de-pl-A1-06",
+   "level": "A1",
+   "q": "Ich trinke ___ Kaffee.",
+   "a": "einen",
+   "o": [
+    "eine",
+    "einen",
+    "ein",
+    "einem"
+   ],
+   "en": "Kaffee is masculine accusative here, so einen Kaffee."
+  },
+  {
+   "id": "de-pl-A1-07",
+   "level": "A1",
+   "q": "Ihr ___ aus Österreich.",
+   "a": "kommt",
+   "o": [
+    "komme",
+    "kommst",
+    "kommt",
+    "kommen"
+   ],
+   "en": "With ihr, kommen takes the ending -t: ihr kommt."
+  },
+  {
+   "id": "de-pl-A1-08",
+   "level": "A1",
+   "q": "___ Name ist Lena.",
+   "a": "Mein",
+   "o": [
+    "Meine",
+    "Meinen",
+    "Meinem",
+    "Mein"
+   ],
+   "en": "Name is masculine nominative, so mein Name."
+  },
+  {
+   "id": "de-pl-A1-09",
+   "level": "A1",
+   "q": "Ich habe ___ Auto.",
+   "a": "kein",
+   "o": [
+    "kein",
+    "keine",
+    "keinen",
+    "keinem"
+   ],
+   "en": "Auto is neuter accusative, so kein Auto."
+  },
+  {
+   "id": "de-pl-A1-10",
+   "level": "A1",
+   "q": "___ heißt du?",
+   "a": "Wie",
+   "o": [
+    "Was",
+    "Wie",
+    "Wo",
+    "Wann"
+   ],
+   "en": "Asking someone's name uses Wie heißt du?"
+  },
+  {
+   "id": "de-pl-A2-01",
+   "level": "A2",
+   "q": "Sie ___ gestern nach Hause gefahren.",
+   "a": "ist",
+   "o": [
+    "hat",
+    "habt",
+    "ist",
+    "sind"
+   ],
+   "en": "fahren of movement forms the Perfekt with sein: sie ist gefahren."
+  },
+  {
+   "id": "de-pl-A2-02",
+   "level": "A2",
+   "q": "Wir haben gestern Fußball ___.",
+   "a": "gespielt",
+   "o": [
+    "spiele",
+    "spielt",
+    "spielte",
+    "gespielt"
+   ],
+   "en": "The Perfekt needs the participle gespielt after haben."
+  },
+  {
+   "id": "de-pl-A2-03",
+   "level": "A2",
+   "q": "Ich ___ heute arbeiten, mein Chef wartet.",
+   "a": "muss",
+   "o": [
+    "muss",
+    "musst",
+    "müssen",
+    "müsst"
+   ],
+   "en": "With ich, müssen becomes muss."
+  },
+  {
+   "id": "de-pl-A2-04",
+   "level": "A2",
+   "q": "Kannst du ___ bitte helfen?",
+   "a": "mir",
+   "o": [
+    "mich",
+    "mir",
+    "mein",
+    "ich"
+   ],
+   "en": "helfen takes the dative, so mir, not mich."
+  },
+  {
+   "id": "de-pl-A2-05",
+   "level": "A2",
+   "q": "Mach bitte das Licht ___!",
+   "a": "zu",
+   "o": [
+    "auf",
+    "an",
+    "zu",
+    "ein"
+   ],
+   "en": "Switching a light on is das Licht anmachen, so an."
+  },
+  {
+   "id": "de-pl-A2-06",
+   "level": "A2",
+   "q": "Ich gebe ___ Kind ein Buch.",
+   "a": "dem",
+   "o": [
+    "der",
+    "den",
+    "das",
+    "dem"
+   ],
+   "en": "Kind is neuter and the receiver is dative: dem Kind."
+  },
+  {
+   "id": "de-pl-A2-07",
+   "level": "A2",
+   "q": "Mein Bruder ist ___ als ich.",
+   "a": "älter",
+   "o": [
+    "älter",
+    "alt",
+    "älteste",
+    "am ältesten"
+   ],
+   "en": "als signals the comparative: älter als ich."
+  },
+  {
+   "id": "de-pl-A2-08",
+   "level": "A2",
+   "q": "Der Kurs beginnt ___ Montag.",
+   "a": "am",
+   "o": [
+    "in",
+    "am",
+    "um",
+    "bei"
+   ],
+   "en": "Days of the week take am: am Montag."
+  },
+  {
+   "id": "de-pl-A2-09",
+   "level": "A2",
+   "q": "Ich bleibe zu Hause, weil ich krank ___.",
+   "a": "bin",
+   "o": [
+    "ist",
+    "bist",
+    "bin",
+    "sind"
+   ],
+   "en": "With ich the form is bin, sent to the end after weil."
+  },
+  {
+   "id": "de-pl-A2-10",
+   "level": "A2",
+   "q": "Er freut ___ auf den Urlaub.",
+   "a": "sich",
+   "o": [
+    "mich",
+    "dich",
+    "uns",
+    "sich"
+   ],
+   "en": "sich freuen is reflexive; with er the pronoun is sich."
+  },
+  {
+   "id": "de-pl-B1-01",
+   "level": "B1",
+   "q": "Wenn ich reich ___, würde ich ein Haus kaufen.",
+   "a": "wäre",
+   "o": [
+    "wäre",
+    "bin",
+    "war ich",
+    "sein"
+   ],
+   "en": "An unreal condition uses Konjunktiv II: wäre."
+  },
+  {
+   "id": "de-pl-B1-02",
+   "level": "B1",
+   "q": "Die Tür muss ___ werden.",
+   "a": "geschlossen",
+   "o": [
+    "schließen",
+    "geschlossen",
+    "schloss",
+    "schließt"
+   ],
+   "en": "Modal passive: muss geschlossen werden."
+  },
+  {
+   "id": "de-pl-B1-03",
+   "level": "B1",
+   "q": "Der Mann, ___ dort steht, ist mein Lehrer.",
+   "a": "der",
+   "o": [
+    "den",
+    "dem",
+    "der",
+    "dessen"
+   ],
+   "en": "Masculine nominative relative pronoun: der Mann, der steht."
+  },
+  {
+   "id": "de-pl-B1-04",
+   "level": "B1",
+   "q": "Ich weiß, dass er morgen ___.",
+   "a": "kommt",
+   "o": [
+    "kommt er",
+    "kam er",
+    "kommen",
+    "kommt"
+   ],
+   "en": "After dass the verb goes last: dass er morgen kommt."
+  },
+  {
+   "id": "de-pl-B1-05",
+   "level": "B1",
+   "q": "Sie hat vergessen, den Schlüssel ___.",
+   "a": "mitzunehmen",
+   "o": [
+    "mitzunehmen",
+    "mitnehmen",
+    "nimmt mit",
+    "mitgenommen"
+   ],
+   "en": "vergessen takes zu + infinitive; separable: mitzunehmen."
+  },
+  {
+   "id": "de-pl-B1-06",
+   "level": "B1",
+   "q": "Das ist das Auto ___ Lehrers.",
+   "a": "des",
+   "o": [
+    "der",
+    "des",
+    "dem",
+    "den"
+   ],
+   "en": "Masculine genitive article is des: des Lehrers."
+  },
+  {
+   "id": "de-pl-B1-07",
+   "level": "B1",
+   "q": "Er lernt Deutsch, ___ in Berlin zu studieren.",
+   "a": "weil",
+   "o": [
+    "damit",
+    "um",
+    "weil",
+    "dass"
+   ],
+   "en": "Purpose with same subject uses um ... zu."
+  },
+  {
+   "id": "de-pl-B1-08",
+   "level": "B1",
+   "q": "Mit einem ___ Auto fährt er zur Arbeit.",
+   "a": "neuen",
+   "o": [
+    "neue",
+    "neu",
+    "neuem",
+    "neuen"
+   ],
+   "en": "After einem, the adjective ending is -en: einem neuen Auto."
+  },
+  {
+   "id": "de-pl-B1-09",
+   "level": "B1",
+   "q": "Ich ___ gern ein Glas Wasser.",
+   "a": "hätte",
+   "o": [
+    "hätte",
+    "habe",
+    "hatte ich",
+    "haben"
+   ],
+   "en": "A polite wish uses hätte gern."
+  },
+  {
+   "id": "de-pl-B1-10",
+   "level": "B1",
+   "q": "Die Frau, ___ ich geholfen habe, ist Ärztin.",
+   "a": "der",
+   "o": [
+    "die",
+    "der",
+    "den",
+    "deren"
+   ],
+   "en": "helfen takes dative; feminine dative relative pronoun is der."
+  },
+  {
+   "id": "de-pl-B2-01",
+   "level": "B2",
+   "q": "Indirekte Rede im Konjunktiv I: Sie sagt, sie ___ müde.",
+   "a": "sei",
+   "o": [
+    "ist",
+    "wäre",
+    "sei",
+    "sein"
+   ],
+   "en": "Konjunktiv I of sein for sie is sei in reported speech."
+  },
+  {
+   "id": "de-pl-B2-02",
+   "level": "B2",
+   "q": "Der ___ Zug kommt aus München.",
+   "a": "ankommende",
+   "o": [
+    "ankommenden",
+    "ankommendem",
+    "ankommender",
+    "ankommende"
+   ],
+   "en": "Masculine nominative after der takes -e: der ankommende Zug."
+  },
+  {
+   "id": "de-pl-B2-03",
+   "level": "B2",
+   "q": "Das ___ des Vertrags dauerte lange.",
+   "a": "Unterschreiben",
+   "o": [
+    "Unterschreiben",
+    "Unterschreibt",
+    "Unterschrieb",
+    "Unterschriebenen"
+   ],
+   "en": "A nominalised infinitive is neuter: das Unterschreiben."
+  },
+  {
+   "id": "de-pl-B2-04",
+   "level": "B2",
+   "q": "___ des Films schlief er ein.",
+   "a": "Während",
+   "o": [
+    "In",
+    "Während",
+    "Bei",
+    "Mit"
+   ],
+   "en": "während takes the genitive: während des Films."
+  },
+  {
+   "id": "de-pl-B2-05",
+   "level": "B2",
+   "q": "Das ___ Fenster ließ kalte Luft herein.",
+   "a": "geöffnete",
+   "o": [
+    "öffnende",
+    "geöffneten",
+    "geöffnete",
+    "geöffnetem"
+   ],
+   "en": "Neuter nominative after das: das geöffnete Fenster."
+  },
+  {
+   "id": "de-pl-B2-06",
+   "level": "B2",
+   "q": "Das ___ an der Geschichte ist das Ende.",
+   "a": "Interessante",
+   "o": [
+    "interessanten",
+    "interessanter",
+    "interessant",
+    "Interessante"
+   ],
+   "en": "A nominalised adjective is capitalised: das Interessante."
+  },
+  {
+   "id": "de-pl-B2-07",
+   "level": "B2",
+   "q": "___ des Jubiläums gab es ein Fest.",
+   "a": "Anlässlich",
+   "o": [
+    "Anlässlich",
+    "Trotz",
+    "Während",
+    "Innerhalb"
+   ],
+   "en": "anlässlich + genitive means on the occasion of."
+  },
+  {
+   "id": "de-pl-B2-08",
+   "level": "B2",
+   "q": "Er spricht ___ Deutsch als auch Englisch.",
+   "a": "sowohl",
+   "o": [
+    "entweder",
+    "sowohl",
+    "weder",
+    "nicht nur"
+   ],
+   "en": "The pair is sowohl ... als auch (both ... and)."
+  },
+  {
+   "id": "de-pl-B2-09",
+   "level": "B2",
+   "q": "Die seit Jahren in Berlin ___ Familie zieht jetzt um.",
+   "a": "lebende",
+   "o": [
+    "lebenden",
+    "lebendem",
+    "lebende",
+    "gelebte"
+   ],
+   "en": "Feminine nominative participle attribute: die lebende Familie."
+  },
+  {
+   "id": "de-pl-B2-10",
+   "level": "B2",
+   "q": "Die ___ der Technik verändert unseren Alltag.",
+   "a": "Entwicklung",
+   "o": [
+    "Entwickeln",
+    "Entwickelte",
+    "Entwickelt",
+    "Entwicklung"
+   ],
+   "en": "The feminine nominalisation is die Entwicklung."
+  }
+ ]
+}

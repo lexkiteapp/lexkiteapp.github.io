@@ -1,0 +1,2986 @@
+{
+ "_doc": "24 cuộc gọi de (Muse đợt 22), khuôn calls-NN.json.",
+ "calls": [
+  {
+   "id": "de-kaffee-bestellen",
+   "em": "☕",
+   "lv": "A1",
+   "kind": "role",
+   "who": "ama",
+   "title": "Einen Kaffee bestellen",
+   "tr": "Ordering a coffee",
+   "role": "a café waiter",
+   "words": [
+    "Kaffee",
+    "Tee",
+    "Milch",
+    "Zucker",
+    "Kuchen",
+    "zahlen",
+    "groß",
+    "klein"
+   ],
+   "phrases": [
+    [
+     "Einen Kaffee, bitte.",
+     "A coffee, please."
+    ],
+    [
+     "Mit Milch und Zucker.",
+     "With milk and sugar."
+    ],
+    [
+     "Ich möchte zahlen.",
+     "I would like to pay."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Guten Tag! Was möchten Sie trinken?",
+     "o": [
+      "Einen Kaffee, bitte.",
+      "Einen Tee, bitte.",
+      "Ein Wasser, bitte."
+     ],
+     "min": 2,
+     "kw": [
+      "Kaffee",
+      "Tee",
+      "Wasser"
+     ],
+     "br": [
+      [
+       "Kaffee|Tee|Wasser",
+       "Gern. Groß oder klein?",
+       "b"
+      ]
+     ],
+     "re": "Sagen Sie einfach: Einen Kaffee, bitte. Groß oder klein?",
+     "next": "b"
+    },
+    "b": {
+     "m": "Groß oder klein?",
+     "o": [
+      "Groß, bitte.",
+      "Klein, bitte.",
+      "Einen großen Kaffee, bitte."
+     ],
+     "min": 2,
+     "kw": [
+      "groß",
+      "klein"
+     ],
+     "br": [
+      [
+       "groß|klein",
+       "Gut. Mit Milch und Zucker?",
+       "c"
+      ]
+     ],
+     "re": "Antworten Sie kurz: Groß, bitte. Mit Milch und Zucker?",
+     "next": "c"
+    },
+    "c": {
+     "m": "Mit Milch und Zucker?",
+     "o": [
+      "Mit Milch, bitte.",
+      "Ohne Zucker, danke.",
+      "Mit Milch und Zucker, bitte."
+     ],
+     "min": 2,
+     "kw": [
+      "Milch",
+      "Zucker",
+      "ohne"
+     ],
+     "br": [
+      [
+       "Milch|Zucker|ohne",
+       "Sehr gern. Möchten Sie auch Kuchen?",
+       "d"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Mit Milch, bitte. Möchten Sie auch Kuchen?",
+     "next": "d"
+    },
+    "d": {
+     "m": "Möchten Sie auch ein Stück Kuchen?",
+     "o": [
+      "Ja, gern.",
+      "Nein, danke.",
+      "Ja, ein Stück Kuchen, bitte."
+     ],
+     "min": 2,
+     "kw": [
+      "Kuchen",
+      "gern",
+      "danke"
+     ],
+     "br": [
+      [
+       "Kuchen|gern|danke",
+       "Alles klar. Das macht sechs Euro.",
+       "end"
+      ]
+     ],
+     "re": "Antworten Sie einfach: Ja, gern. Oder: Nein, danke.",
+     "next": "end"
+    }
+   },
+   "end": "Vielen Dank und einen schönen Tag!"
+  },
+  {
+   "id": "de-im-supermarkt",
+   "em": "🛒",
+   "lv": "A1",
+   "kind": "role",
+   "who": "carlos",
+   "title": "Im Supermarkt einkaufen",
+   "tr": "Shopping at the supermarket",
+   "role": "a supermarket assistant",
+   "words": [
+    "Brot",
+    "Käse",
+    "Apfel",
+    "Milch",
+    "kosten",
+    "suchen",
+    "Regal",
+    "Kasse"
+   ],
+   "phrases": [
+    [
+     "Wo finde ich das Brot?",
+     "Where do I find the bread?"
+    ],
+    [
+     "Wie viel kostet der Käse?",
+     "How much does the cheese cost?"
+    ],
+    [
+     "Ich suche Äpfel.",
+     "I am looking for apples."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Guten Tag! Kann ich Ihnen helfen?",
+     "o": [
+      "Ja, ich suche Brot.",
+      "Ich suche Äpfel.",
+      "Wo finde ich die Milch?"
+     ],
+     "min": 3,
+     "kw": [
+      "suche",
+      "Brot",
+      "Milch"
+     ],
+     "br": [
+      [
+       "suche|Brot|Milch|Äpfel",
+       "Das Brot steht hinten links im Regal.",
+       "b"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ich suche Brot.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Suchen Sie noch etwas?",
+     "o": [
+      "Ja, Käse, bitte.",
+      "Nein, danke, das reicht.",
+      "Ich brauche auch Eier."
+     ],
+     "min": 3,
+     "kw": [
+      "Käse",
+      "Eier",
+      "danke"
+     ],
+     "br": [
+      [
+       "Käse|Eier|danke",
+       "Der Käse steht neben der Milch.",
+       "c"
+      ]
+     ],
+     "re": "Antworten Sie kurz: Ja, Käse, bitte.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Der Käse steht neben der Milch. Haben Sie alles?",
+     "o": [
+      "Ja, ich habe alles.",
+      "Wie viel kostet der Käse?",
+      "Wo ist die Kasse?"
+     ],
+     "min": 3,
+     "kw": [
+      "alles",
+      "kostet",
+      "Kasse"
+     ],
+     "br": [
+      [
+       "alles|kostet|Kasse",
+       "Die Kasse ist vorne am Eingang.",
+       "end"
+      ]
+     ],
+     "re": "Fragen Sie zum Beispiel: Wo ist die Kasse?",
+     "next": "end"
+    }
+   },
+   "end": "Gern geschehen. Auf Wiedersehen!"
+  },
+  {
+   "id": "de-wetter-heute",
+   "em": "🌦️",
+   "lv": "A1",
+   "kind": "chat",
+   "who": "ama",
+   "title": "Über das Wetter sprechen",
+   "tr": "Talking about the weather",
+   "role": "a friendly neighbour",
+   "words": [
+    "Sonne",
+    "Regen",
+    "kalt",
+    "warm",
+    "Wind",
+    "Schnee",
+    "heute",
+    "morgen"
+   ],
+   "phrases": [
+    [
+     "Heute scheint die Sonne.",
+     "The sun is shining today."
+    ],
+    [
+     "Es ist kalt und windig.",
+     "It is cold and windy."
+    ],
+    [
+     "Morgen regnet es.",
+     "It will rain tomorrow."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Hallo! Wie ist das Wetter heute bei dir?",
+     "o": [
+      "Heute scheint die Sonne.",
+      "Es regnet heute.",
+      "Es ist kalt und windig."
+     ],
+     "min": 3,
+     "kw": [
+      "Sonne",
+      "regnet",
+      "kalt"
+     ],
+     "br": [
+      [
+       "Sonne|regnet|kalt|windig",
+       "Bei uns ist es auch ziemlich kalt.",
+       "b"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Heute scheint die Sonne.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Magst du kaltes Wetter?",
+     "o": [
+      "Nein, ich mag warmes Wetter.",
+      "Ja, ich mag Schnee.",
+      "Ich mag den Sommer lieber."
+     ],
+     "min": 3,
+     "kw": [
+      "mag",
+      "warm",
+      "Schnee"
+     ],
+     "br": [
+      [
+       "mag|Sommer|Schnee",
+       "Ich auch. Der Sommer ist am schönsten.",
+       "c"
+      ]
+     ],
+     "re": "Antworten Sie einfach: Nein, ich mag warmes Wetter.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Was machst du bei Regen?",
+     "o": [
+      "Ich bleibe zu Hause.",
+      "Ich lese ein Buch.",
+      "Ich trinke heißen Tee."
+     ],
+     "min": 3,
+     "kw": [
+      "Hause",
+      "Buch",
+      "Tee"
+     ],
+     "br": [
+      [
+       "Hause|Buch|Tee",
+       "Das klingt gemütlich.",
+       "end"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ich bleibe zu Hause.",
+     "next": "end"
+    }
+   },
+   "end": "Dann hoffen wir auf Sonne morgen. Bis bald!"
+  },
+  {
+   "id": "de-meine-familie",
+   "em": "👨‍👩‍👧",
+   "lv": "A1",
+   "kind": "chat",
+   "who": "carlos",
+   "title": "Von der Familie erzählen",
+   "tr": "Talking about family",
+   "role": "a new friend",
+   "words": [
+    "Mutter",
+    "Vater",
+    "Schwester",
+    "Bruder",
+    "Kind",
+    "wohnen",
+    "alt",
+    "Hund"
+   ],
+   "phrases": [
+    [
+     "Ich habe eine Schwester.",
+     "I have a sister."
+    ],
+    [
+     "Meine Eltern wohnen in Berlin.",
+     "My parents live in Berlin."
+    ],
+    [
+     "Wir haben einen Hund.",
+     "We have a dog."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Erzähl mir von deiner Familie. Hast du Geschwister?",
+     "o": [
+      "Ich habe eine Schwester.",
+      "Ich habe zwei Brüder.",
+      "Nein, ich bin Einzelkind."
+     ],
+     "min": 3,
+     "kw": [
+      "Schwester",
+      "Bruder",
+      "Einzelkind"
+     ],
+     "br": [
+      [
+       "Schwester|Brüder|Einzelkind",
+       "Schön! Und wo wohnen deine Eltern?",
+       "b"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ich habe eine Schwester.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Wo wohnen deine Eltern?",
+     "o": [
+      "Meine Eltern wohnen in Berlin.",
+      "Sie wohnen in München.",
+      "Meine Mutter wohnt in Hamburg."
+     ],
+     "min": 3,
+     "kw": [
+      "Eltern",
+      "wohnen",
+      "Mutter"
+     ],
+     "br": [
+      [
+       "Eltern|wohnen|Mutter",
+       "Berlin ist eine tolle Stadt.",
+       "c"
+      ]
+     ],
+     "re": "Antworten Sie einfach: Meine Eltern wohnen in Berlin.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Habt ihr auch ein Haustier?",
+     "o": [
+      "Ja, wir haben einen Hund.",
+      "Wir haben eine Katze.",
+      "Nein, wir haben kein Haustier."
+     ],
+     "min": 3,
+     "kw": [
+      "Hund",
+      "Katze",
+      "Haustier"
+     ],
+     "br": [
+      [
+       "Hund|Katze|Haustier",
+       "Wie süß! Ich liebe Tiere.",
+       "end"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ja, wir haben einen Hund.",
+     "next": "end"
+    }
+   },
+   "end": "Danke fürs Erzählen. Bis zum nächsten Mal!"
+  },
+  {
+   "id": "de-mein-tag",
+   "em": "⏰",
+   "lv": "A1",
+   "kind": "chat",
+   "who": "ama",
+   "title": "Mein Tagesablauf",
+   "tr": "My daily routine",
+   "role": "a language partner",
+   "words": [
+    "aufstehen",
+    "Frühstück",
+    "arbeiten",
+    "lernen",
+    "Abend",
+    "schlafen",
+    "Uhr",
+    "Sport"
+   ],
+   "phrases": [
+    [
+     "Ich stehe um sieben Uhr auf.",
+     "I get up at seven o'clock."
+    ],
+    [
+     "Ich frühstücke zu Hause.",
+     "I have breakfast at home."
+    ],
+    [
+     "Am Abend lerne ich Deutsch.",
+     "In the evening I learn German."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Um wie viel Uhr stehst du morgens auf?",
+     "o": [
+      "Ich stehe um sieben Uhr auf.",
+      "Ich stehe um sechs Uhr auf.",
+      "Meistens um halb acht."
+     ],
+     "min": 3,
+     "kw": [
+      "stehe",
+      "Uhr",
+      "auf"
+     ],
+     "br": [
+      [
+       "stehe|Uhr|auf",
+       "Das ist früh! Und dann frühstückst du?",
+       "b"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ich stehe um sieben Uhr auf.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Was isst du zum Frühstück?",
+     "o": [
+      "Ich esse Brot mit Käse.",
+      "Ich trinke Kaffee und esse Obst.",
+      "Meistens nur ein Brötchen."
+     ],
+     "min": 3,
+     "kw": [
+      "esse",
+      "Brot",
+      "Kaffee"
+     ],
+     "br": [
+      [
+       "esse|Brot|Kaffee|Brötchen",
+       "Lecker. Was machst du danach?",
+       "c"
+      ]
+     ],
+     "re": "Antworten Sie einfach: Ich esse Brot mit Käse.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Was machst du am Abend?",
+     "o": [
+      "Am Abend lerne ich Deutsch.",
+      "Ich mache Sport im Park.",
+      "Ich sehe fern und entspanne mich."
+     ],
+     "min": 3,
+     "kw": [
+      "Abend",
+      "lerne",
+      "Sport"
+     ],
+     "br": [
+      [
+       "Abend|lerne|Sport|fern",
+       "Ein schöner Tagesablauf!",
+       "end"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Am Abend lerne ich Deutsch.",
+     "next": "end"
+    }
+   },
+   "end": "Danke! Dein Tag klingt gut organisiert."
+  },
+  {
+   "id": "de-beim-arzt",
+   "em": "🩺",
+   "lv": "A2",
+   "kind": "role",
+   "who": "ama",
+   "title": "Beim Arzt",
+   "tr": "At the doctor's",
+   "role": "a doctor",
+   "words": [
+    "Schmerzen",
+    "Fieber",
+    "Husten",
+    "Rezept",
+    "Tablette",
+    "krank",
+    "Ruhe",
+    "Termin"
+   ],
+   "phrases": [
+    [
+     "Ich habe seit gestern Fieber.",
+     "I have had a fever since yesterday."
+    ],
+    [
+     "Mein Hals tut weh.",
+     "My throat hurts."
+    ],
+    [
+     "Brauche ich ein Rezept?",
+     "Do I need a prescription?"
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Guten Tag, was fehlt Ihnen denn?",
+     "o": [
+      "Ich habe seit gestern Fieber.",
+      "Mein Hals tut sehr weh.",
+      "Ich huste die ganze Nacht."
+     ],
+     "min": 3,
+     "kw": [
+      "Fieber",
+      "Hals",
+      "huste"
+     ],
+     "br": [
+      [
+       "Fieber|Hals|huste",
+       "Das klingt nach einer Erkältung. Haben Sie auch Kopfschmerzen?",
+       "b"
+      ]
+     ],
+     "re": "Beschreiben Sie kurz: Ich habe seit gestern Fieber.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Haben Sie auch Kopfschmerzen oder Schnupfen?",
+     "o": [
+      "Ja, mein Kopf tut weh.",
+      "Ich habe starken Schnupfen.",
+      "Nein, nur Husten und Fieber."
+     ],
+     "min": 3,
+     "kw": [
+      "Kopf",
+      "Schnupfen",
+      "Husten"
+     ],
+     "br": [
+      [
+       "Kopf|Schnupfen|Husten",
+       "Ich verschreibe Ihnen Tabletten gegen das Fieber.",
+       "c"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Ja, mein Kopf tut weh.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Ich verschreibe Ihnen Tabletten. Können Sie sich zu Hause ausruhen?",
+     "o": [
+      "Ja, ich bleibe drei Tage zu Hause.",
+      "Ich muss leider arbeiten.",
+      "Ja, ich ruhe mich aus."
+     ],
+     "min": 3,
+     "kw": [
+      "Hause",
+      "arbeiten",
+      "ruhe"
+     ],
+     "br": [
+      [
+       "Hause|arbeiten|ruhe",
+       "Gut. Trinken Sie viel Wasser und schlafen Sie genug.",
+       "d"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ja, ich ruhe mich aus.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Wenn es in drei Tagen nicht besser wird, kommen Sie bitte wieder.",
+     "o": [
+      "In Ordnung, vielen Dank.",
+      "Brauche ich noch ein Rezept?",
+      "Gut, ich komme am Freitag wieder."
+     ],
+     "min": 3,
+     "kw": [
+      "Ordnung",
+      "Rezept",
+      "wieder"
+     ],
+     "br": [
+      [
+       "Ordnung|Rezept|wieder",
+       "Das Rezept bekommen Sie vorne am Empfang.",
+       "end"
+      ]
+     ],
+     "re": "Antworten Sie einfach: In Ordnung, vielen Dank.",
+     "next": "end"
+    }
+   },
+   "end": "Gute Besserung! Ruhen Sie sich gut aus."
+  },
+  {
+   "id": "de-fahrkarte-bahnhof",
+   "em": "🚆",
+   "lv": "A2",
+   "kind": "role",
+   "who": "carlos",
+   "title": "Eine Fahrkarte kaufen",
+   "tr": "Buying a train ticket",
+   "role": "a ticket clerk at the station",
+   "words": [
+    "Fahrkarte",
+    "Zug",
+    "Abfahrt",
+    "Gleis",
+    "einfach",
+    "hin und zurück",
+    "Verspätung",
+    "Sitzplatz"
+   ],
+   "phrases": [
+    [
+     "Eine Fahrkarte nach Hamburg, bitte.",
+     "A ticket to Hamburg, please."
+    ],
+    [
+     "Wann fährt der nächste Zug?",
+     "When does the next train leave?"
+    ],
+    [
+     "Von welchem Gleis fährt der Zug?",
+     "From which platform does the train leave?"
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Guten Tag, wohin möchten Sie fahren?",
+     "o": [
+      "Eine Fahrkarte nach Hamburg, bitte.",
+      "Ich möchte nach München fahren.",
+      "Nach Köln, bitte, hin und zurück."
+     ],
+     "min": 3,
+     "kw": [
+      "Fahrkarte",
+      "fahren",
+      "zurück"
+     ],
+     "br": [
+      [
+       "Fahrkarte|fahren|zurück",
+       "Gern. Wann möchten Sie losfahren?",
+       "b"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Eine Fahrkarte nach Hamburg, bitte.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Wann möchten Sie losfahren?",
+     "o": [
+      "Heute Nachmittag um drei Uhr.",
+      "Morgen früh um acht Uhr.",
+      "Mit dem nächsten Zug, bitte."
+     ],
+     "min": 3,
+     "kw": [
+      "Nachmittag",
+      "morgen",
+      "nächsten"
+     ],
+     "br": [
+      [
+       "Nachmittag|morgen|nächsten",
+       "Der Zug um 15 Uhr fährt von Gleis fünf.",
+       "c"
+      ]
+     ],
+     "re": "Antworten Sie einfach: Heute Nachmittag um drei Uhr.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Möchten Sie auch einen Sitzplatz reservieren?",
+     "o": [
+      "Ja, am Fenster, bitte.",
+      "Nein, das ist nicht nötig.",
+      "Ja, einen ruhigen Platz, bitte."
+     ],
+     "min": 3,
+     "kw": [
+      "Fenster",
+      "nötig",
+      "Platz"
+     ],
+     "br": [
+      [
+       "Fenster|nötig|Platz",
+       "Alles klar, Fensterplatz in Wagen sieben.",
+       "d"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ja, am Fenster, bitte.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Das macht insgesamt 49 Euro. Zahlen Sie bar oder mit Karte?",
+     "o": [
+      "Ich zahle mit Karte.",
+      "Ich zahle bar, bitte.",
+      "Mit Karte, vielen Dank."
+     ],
+     "min": 3,
+     "kw": [
+      "Karte",
+      "bar",
+      "zahle"
+     ],
+     "br": [
+      [
+       "Karte|bar|zahle",
+       "Vielen Dank. Hier ist Ihre Fahrkarte.",
+       "end"
+      ]
+     ],
+     "re": "Antworten Sie kurz: Ich zahle mit Karte.",
+     "next": "end"
+    }
+   },
+   "end": "Gute Fahrt und kommen Sie gut an!"
+  },
+  {
+   "id": "de-wohnung-besichtigen",
+   "em": "🏠",
+   "lv": "A2",
+   "kind": "role",
+   "who": "ama",
+   "title": "Eine Wohnung besichtigen",
+   "tr": "Viewing a flat",
+   "role": "a landlord showing a flat",
+   "words": [
+    "Miete",
+    "Zimmer",
+    "Küche",
+    "Balkon",
+    "Nebenkosten",
+    "Kaution",
+    "ruhig",
+    "hell"
+   ],
+   "phrases": [
+    [
+     "Wie hoch ist die Miete?",
+     "How high is the rent?"
+    ],
+    [
+     "Gibt es einen Balkon?",
+     "Is there a balcony?"
+    ],
+    [
+     "Sind die Nebenkosten inklusive?",
+     "Are the utilities included?"
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Willkommen! Das ist die Wohnung. Wie gefällt sie Ihnen?",
+     "o": [
+      "Die Wohnung ist schön hell.",
+      "Das Wohnzimmer gefällt mir gut.",
+      "Die Küche ist etwas klein."
+     ],
+     "min": 3,
+     "kw": [
+      "hell",
+      "Wohnzimmer",
+      "Küche"
+     ],
+     "br": [
+      [
+       "hell|Wohnzimmer|Küche",
+       "Ja, die großen Fenster sind ein Vorteil.",
+       "b"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Die Wohnung ist schön hell.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Haben Sie Fragen zur Wohnung?",
+     "o": [
+      "Wie hoch ist die Miete?",
+      "Gibt es einen Balkon?",
+      "Ist die Straße nachts ruhig?"
+     ],
+     "min": 3,
+     "kw": [
+      "Miete",
+      "Balkon",
+      "ruhig"
+     ],
+     "br": [
+      [
+       "Miete|Balkon|ruhig",
+       "Die Miete beträgt 750 Euro plus Nebenkosten.",
+       "c"
+      ]
+     ],
+     "re": "Fragen Sie zum Beispiel: Wie hoch ist die Miete?",
+     "next": "c"
+    },
+    "c": {
+     "m": "Sind Haustiere bei Ihnen erlaubt, falls Sie welche haben?",
+     "o": [
+      "Ich habe keine Haustiere.",
+      "Ist eine Katze erlaubt?",
+      "Nein, das ist kein Problem."
+     ],
+     "min": 3,
+     "kw": [
+      "Haustiere",
+      "Katze",
+      "Problem"
+     ],
+     "br": [
+      [
+       "Haustiere|Katze|Problem",
+       "Eine Katze wäre in Ordnung.",
+       "d"
+      ]
+     ],
+     "re": "Antworten Sie einfach: Ich habe keine Haustiere.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Wann könnten Sie einziehen?",
+     "o": [
+      "Ab dem ersten Mai.",
+      "Ich brauche noch etwas Zeit.",
+      "Ab nächsten Monat wäre gut."
+     ],
+     "min": 3,
+     "kw": [
+      "Mai",
+      "Zeit",
+      "Monat"
+     ],
+     "br": [
+      [
+       "Mai|Zeit|Monat",
+       "Gut, ich schicke Ihnen den Vertrag per E-Mail.",
+       "end"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ab dem ersten Mai.",
+     "next": "end"
+    }
+   },
+   "end": "Vielen Dank für Ihren Besuch. Bis bald!"
+  },
+  {
+   "id": "de-geburtstag-einladung",
+   "em": "🎂",
+   "lv": "A2",
+   "kind": "chat",
+   "who": "carlos",
+   "title": "Eine Geburtstagseinladung",
+   "tr": "A birthday invitation",
+   "role": "a good friend",
+   "words": [
+    "Geburtstag",
+    "einladen",
+    "Party",
+    "Geschenk",
+    "Kuchen",
+    "Samstag",
+    "mitbringen",
+    "feiern"
+   ],
+   "phrases": [
+    [
+     "Ich lade dich zu meiner Party ein.",
+     "I am inviting you to my party."
+    ],
+    [
+     "Die Party ist am Samstag.",
+     "The party is on Saturday."
+    ],
+    [
+     "Kann ich etwas mitbringen?",
+     "Can I bring something?"
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Hallo! Ich habe am Samstag Geburtstag und lade dich zu meiner Party ein. Kommst du?",
+     "o": [
+      "Ja, sehr gern! Danke für die Einladung.",
+      "Am Samstag habe ich leider keine Zeit.",
+      "Natürlich, ich freue mich schon."
+     ],
+     "min": 3,
+     "kw": [
+      "gern",
+      "Zeit",
+      "freue"
+     ],
+     "br": [
+      [
+       "gern|Zeit|freue",
+       "Super! Die Party beginnt um sieben Uhr abends.",
+       "b"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Ja, sehr gern!",
+     "next": "b"
+    },
+    "b": {
+     "m": "Die Party beginnt um sieben. Kannst du etwas mitbringen?",
+     "o": [
+      "Ich bringe einen Kuchen mit.",
+      "Soll ich Getränke mitbringen?",
+      "Ich mache einen Salat für alle."
+     ],
+     "min": 3,
+     "kw": [
+      "Kuchen",
+      "Getränke",
+      "Salat"
+     ],
+     "br": [
+      [
+       "Kuchen|Getränke|Salat",
+       "Ein Kuchen wäre wunderbar.",
+       "c"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ich bringe einen Kuchen mit.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Wünschst du dir etwas Bestimmtes zum Geburtstag?",
+     "o": [
+      "Ein Buch würde mich freuen.",
+      "Ich wünsche mir nichts Besonderes.",
+      "Vielleicht Blumen für den Balkon."
+     ],
+     "min": 3,
+     "kw": [
+      "Buch",
+      "nichts",
+      "Blumen"
+     ],
+     "br": [
+      [
+       "Buch|nichts|Blumen",
+       "Alles klar, ich lasse mich überraschen.",
+       "end"
+      ]
+     ],
+     "re": "Antworten Sie einfach: Ein Buch würde mich freuen.",
+     "next": "end"
+    }
+   },
+   "end": "Ich freue mich auf Samstag. Bis dann!"
+  },
+  {
+   "id": "de-im-restaurant",
+   "em": "🍽️",
+   "lv": "A2",
+   "kind": "role",
+   "who": "ama",
+   "title": "Im Restaurant bestellen",
+   "tr": "Ordering at a restaurant",
+   "role": "a waiter",
+   "words": [
+    "Speisekarte",
+    "Vorspeise",
+    "Hauptgericht",
+    "vegetarisch",
+    "Rechnung",
+    "empfehlen",
+    "scharf",
+    "lecker"
+   ],
+   "phrases": [
+    [
+     "Können Sie etwas empfehlen?",
+     "Can you recommend something?"
+    ],
+    [
+     "Ich hätte gern die Suppe.",
+     "I would like the soup."
+    ],
+    [
+     "Die Rechnung, bitte.",
+     "The bill, please."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Guten Abend, hier ist die Speisekarte. Möchten Sie schon etwas trinken?",
+     "o": [
+      "Ein Glas Wasser, bitte.",
+      "Einen Orangensaft, bitte.",
+      "Ich schaue erst in die Karte."
+     ],
+     "min": 3,
+     "kw": [
+      "Wasser",
+      "Orangensaft",
+      "Karte"
+     ],
+     "br": [
+      [
+       "Wasser|Orangensaft|Karte",
+       "Gern. Wissen Sie schon, was Sie essen möchten?",
+       "b"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ein Glas Wasser, bitte.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Wissen Sie schon, was Sie essen möchten?",
+     "o": [
+      "Können Sie etwas empfehlen?",
+      "Ich hätte gern die Gemüsesuppe.",
+      "Gibt es ein vegetarisches Gericht?"
+     ],
+     "min": 3,
+     "kw": [
+      "empfehlen",
+      "Suppe",
+      "vegetarisches"
+     ],
+     "br": [
+      [
+       "empfehlen|Suppe|vegetarisches",
+       "Die Gemüsesuppe und die Pasta sind heute besonders gut.",
+       "c"
+      ]
+     ],
+     "re": "Fragen Sie zum Beispiel: Können Sie etwas empfehlen?",
+     "next": "c"
+    },
+    "c": {
+     "m": "Und als Hauptgericht?",
+     "o": [
+      "Die Pasta mit Tomaten, bitte.",
+      "Ich nehme den Fisch mit Reis.",
+      "Das Hähnchen, aber nicht scharf."
+     ],
+     "min": 3,
+     "kw": [
+      "Pasta",
+      "Fisch",
+      "Hähnchen"
+     ],
+     "br": [
+      [
+       "Pasta|Fisch|Hähnchen",
+       "Sehr gute Wahl. Guten Appetit!",
+       "d"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Die Pasta mit Tomaten, bitte.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Hat es Ihnen geschmeckt?",
+     "o": [
+      "Ja, es war sehr lecker.",
+      "Die Suppe war wunderbar.",
+      "Alles gut, die Rechnung bitte."
+     ],
+     "min": 3,
+     "kw": [
+      "lecker",
+      "wunderbar",
+      "Rechnung"
+     ],
+     "br": [
+      [
+       "lecker|wunderbar|Rechnung",
+       "Das freut mich. Ich bringe die Rechnung.",
+       "end"
+      ]
+     ],
+     "re": "Antworten Sie einfach: Ja, es war sehr lecker.",
+     "next": "end"
+    }
+   },
+   "end": "Vielen Dank für Ihren Besuch. Auf Wiedersehen!"
+  },
+  {
+   "id": "de-handy-kaufen",
+   "em": "📱",
+   "lv": "A2",
+   "kind": "role",
+   "who": "carlos",
+   "title": "Ein Handy kaufen",
+   "tr": "Buying a phone",
+   "role": "a shop assistant",
+   "words": [
+    "Handy",
+    "Bildschirm",
+    "Akku",
+    "Kamera",
+    "Preis",
+    "Garantie",
+    "Vertrag",
+    "günstig"
+   ],
+   "phrases": [
+    [
+     "Ich suche ein günstiges Handy.",
+     "I am looking for an affordable phone."
+    ],
+    [
+     "Wie lange hält der Akku?",
+     "How long does the battery last?"
+    ],
+    [
+     "Gibt es eine Garantie?",
+     "Is there a warranty?"
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Guten Tag, suchen Sie ein bestimmtes Handy?",
+     "o": [
+      "Ich suche ein günstiges Handy.",
+      "Ich brauche ein Handy mit guter Kamera.",
+      "Mein altes Handy ist kaputt."
+     ],
+     "min": 3,
+     "kw": [
+      "günstiges",
+      "Kamera",
+      "kaputt"
+     ],
+     "br": [
+      [
+       "günstiges|Kamera|kaputt",
+       "Dieses Modell hier hat eine sehr gute Kamera.",
+       "b"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ich suche ein günstiges Handy.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Dieses Modell kostet 299 Euro. Ist das in Ihrem Budget?",
+     "o": [
+      "Ja, das passt gut.",
+      "Das ist mir etwas zu teuer.",
+      "Gibt es ein günstigeres Modell?"
+     ],
+     "min": 3,
+     "kw": [
+      "passt",
+      "teuer",
+      "günstigeres"
+     ],
+     "br": [
+      [
+       "passt|teuer|günstigeres",
+       "Das günstigere Modell hat einen kleineren Bildschirm.",
+       "c"
+      ]
+     ],
+     "re": "Antworten Sie einfach: Ja, das passt gut.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Wie wichtig ist Ihnen die Akkulaufzeit?",
+     "o": [
+      "Der Akku soll lange halten.",
+      "Sehr wichtig, ich reise viel.",
+      "Normal reicht mir völlig."
+     ],
+     "min": 3,
+     "kw": [
+      "Akku",
+      "wichtig",
+      "reicht"
+     ],
+     "br": [
+      [
+       "Akku|wichtig|reicht",
+       "Dann empfehle ich das größere Modell.",
+       "d"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Der Akku soll lange halten.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Möchten Sie es mit Vertrag oder ohne kaufen?",
+     "o": [
+      "Ohne Vertrag, bitte.",
+      "Mit Vertrag wäre günstiger, oder?",
+      "Ich zahle lieber sofort alles."
+     ],
+     "min": 3,
+     "kw": [
+      "Vertrag",
+      "günstiger",
+      "sofort"
+     ],
+     "br": [
+      [
+       "Vertrag|günstiger|sofort",
+       "Alles klar, ich packe es Ihnen ein.",
+       "end"
+      ]
+     ],
+     "re": "Antworten Sie kurz: Ohne Vertrag, bitte.",
+     "next": "end"
+    }
+   },
+   "end": "Viel Freude mit dem neuen Handy!"
+  },
+  {
+   "id": "de-bewerbungsgespraech",
+   "em": "💼",
+   "lv": "B1",
+   "kind": "role",
+   "who": "ama",
+   "title": "Ein Bewerbungsgespräch",
+   "tr": "A job interview",
+   "role": "a hiring manager",
+   "words": [
+    "Erfahrung",
+    "Stelle",
+    "Team",
+    "Aufgaben",
+    "Stärken",
+    "Gehalt",
+    "Arbeitszeit",
+    "Anfang"
+   ],
+   "phrases": [
+    [
+     "Ich habe drei Jahre Erfahrung in diesem Bereich.",
+     "I have three years of experience in this field."
+    ],
+    [
+     "Ich arbeite gern im Team.",
+     "I enjoy working in a team."
+    ],
+    [
+     "Wann könnte ich anfangen?",
+     "When could I start?"
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Guten Tag, schön, dass Sie da sind. Erzählen Sie mir kurz etwas über sich.",
+     "o": [
+      "Ich habe drei Jahre Erfahrung in diesem Bereich.",
+      "Ich arbeite seit zwei Jahren als Verkäuferin.",
+      "Nach meinem Studium habe ich in einer Agentur gearbeitet."
+     ],
+     "min": 4,
+     "kw": [
+      "Erfahrung",
+      "arbeite",
+      "Studium"
+     ],
+     "br": [
+      [
+       "Erfahrung|arbeite|Studium",
+       "Interessant. Warum möchten Sie bei uns arbeiten?",
+       "b"
+      ]
+     ],
+     "re": "Beginnen Sie zum Beispiel: Ich habe drei Jahre Erfahrung in diesem Bereich.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Warum möchten Sie gerade bei uns arbeiten?",
+     "o": [
+      "Ihre Firma ist bekannt für gute Teamarbeit.",
+      "Mich interessieren die Aufgaben sehr.",
+      "Ich suche eine neue Herausforderung."
+     ],
+     "min": 4,
+     "kw": [
+      "Firma",
+      "Aufgaben",
+      "Herausforderung"
+     ],
+     "br": [
+      [
+       "Firma|Aufgaben|Herausforderung",
+       "Das hört man gern. Was sind Ihre größten Stärken?",
+       "c"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Mich interessieren die Aufgaben sehr.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Was sind Ihre größten Stärken?",
+     "o": [
+      "Ich bin zuverlässig und arbeite gern im Team.",
+      "Ich lerne neue Dinge sehr schnell.",
+      "Ich bleibe auch unter Druck ruhig."
+     ],
+     "min": 4,
+     "kw": [
+      "zuverlässig",
+      "schnell",
+      "ruhig"
+     ],
+     "br": [
+      [
+       "zuverlässig|schnell|ruhig",
+       "Und gibt es etwas, woran Sie noch arbeiten?",
+       "d"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Ich bin zuverlässig und arbeite gern im Team.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Haben Sie noch Fragen an uns?",
+     "o": [
+      "Wann könnte ich bei Ihnen anfangen?",
+      "Wie sind die Arbeitszeiten im Team?",
+      "Gibt es Möglichkeiten zur Weiterbildung?"
+     ],
+     "min": 4,
+     "kw": [
+      "anfangen",
+      "Arbeitszeiten",
+      "Weiterbildung"
+     ],
+     "br": [
+      [
+       "anfangen|Arbeitszeiten|Weiterbildung",
+       "Sie könnten schon nächsten Monat beginnen.",
+       "end"
+      ]
+     ],
+     "re": "Fragen Sie zum Beispiel: Wann könnte ich bei Ihnen anfangen?",
+     "next": "end"
+    }
+   },
+   "end": "Vielen Dank für das Gespräch. Wir melden uns bald bei Ihnen."
+  },
+  {
+   "id": "de-urlaub-planen",
+   "em": "🏖️",
+   "lv": "B1",
+   "kind": "chat",
+   "who": "carlos",
+   "title": "Einen Urlaub planen",
+   "tr": "Planning a holiday",
+   "role": "a travel companion",
+   "words": [
+    "Reise",
+    "Flug",
+    "Hotel",
+    "Strand",
+    "mieten",
+    "buchen",
+    "Wetter",
+    "Budget"
+   ],
+   "phrases": [
+    [
+     "Wir könnten ein Auto mieten.",
+     "We could rent a car."
+    ],
+    [
+     "Ich möchte lieber ans Meer fahren.",
+     "I would rather go to the sea."
+    ],
+    [
+     "Lass uns früh buchen, dann ist es günstiger.",
+     "Let us book early, then it is cheaper."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Endlich Urlaub! Wohin sollen wir dieses Jahr fahren?",
+     "o": [
+      "Ich möchte lieber ans Meer fahren.",
+      "Wie wäre es mit den Bergen in Österreich?",
+      "Lass uns eine Stadt in Italien besuchen."
+     ],
+     "min": 4,
+     "kw": [
+      "Meer",
+      "Bergen",
+      "Italien"
+     ],
+     "br": [
+      [
+       "Meer|Bergen|Italien",
+       "Ans Meer klingt gut. Fliegen wir oder fahren wir mit dem Zug?",
+       "b"
+      ]
+     ],
+     "re": "Schlagen Sie vor: Ich möchte lieber ans Meer fahren.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Fliegen wir oder nehmen wir den Zug?",
+     "o": [
+      "Mit dem Zug ist es entspannter.",
+      "Ein Flug wäre schneller und günstig.",
+      "Wir könnten auch ein Auto mieten."
+     ],
+     "min": 4,
+     "kw": [
+      "Zug",
+      "Flug",
+      "Auto"
+     ],
+     "br": [
+      [
+       "Zug|Flug|Auto",
+       "Ein Auto gibt uns mehr Freiheit vor Ort.",
+       "c"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Mit dem Zug ist es entspannter.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Und wo übernachten wir? Hotel oder Ferienwohnung?",
+     "o": [
+      "Eine Ferienwohnung ist meist günstiger.",
+      "Ich mag Hotels mit Frühstück.",
+      "Hauptsache nah am Strand."
+     ],
+     "min": 4,
+     "kw": [
+      "Ferienwohnung",
+      "Hotels",
+      "Strand"
+     ],
+     "br": [
+      [
+       "Ferienwohnung|Hotels|Strand",
+       "Dann suchen wir eine Wohnung nah am Strand.",
+       "d"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Eine Ferienwohnung ist meist günstiger.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Wie viel Geld wollen wir ungefähr ausgeben?",
+     "o": [
+      "Nicht mehr als achthundert Euro pro Person.",
+      "Lass uns früh buchen, dann ist es günstiger.",
+      "Für gutes Essen gebe ich gern mehr aus."
+     ],
+     "min": 4,
+     "kw": [
+      "Euro",
+      "buchen",
+      "Essen"
+     ],
+     "br": [
+      [
+       "Euro|buchen|Essen",
+       "Einverstanden, ich schaue heute Abend nach Angeboten.",
+       "end"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Lass uns früh buchen, dann ist es günstiger.",
+     "next": "end"
+    }
+   },
+   "end": "Super, dann steht unser Plan. Ich freue mich schon!"
+  },
+  {
+   "id": "de-fahrrad-reparatur",
+   "em": "🚲",
+   "lv": "B1",
+   "kind": "role",
+   "who": "ama",
+   "title": "Das Fahrrad reparieren lassen",
+   "tr": "Getting a bicycle repaired",
+   "role": "a bike mechanic",
+   "words": [
+    "Reifen",
+    "Bremse",
+    "Kette",
+    "kaputt",
+    "reparieren",
+    "Kosten",
+    "abholen",
+    "Licht"
+   ],
+   "phrases": [
+    [
+     "Der hintere Reifen ist platt.",
+     "The rear tyre is flat."
+    ],
+    [
+     "Die Bremse funktioniert nicht richtig.",
+     "The brake does not work properly."
+    ],
+    [
+     "Wann kann ich das Fahrrad abholen?",
+     "When can I pick up the bicycle?"
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Hallo, was ist mit Ihrem Fahrrad los?",
+     "o": [
+      "Der hintere Reifen ist platt.",
+      "Die Bremse funktioniert nicht richtig.",
+      "Die Kette springt ständig herunter."
+     ],
+     "min": 4,
+     "kw": [
+      "Reifen",
+      "Bremse",
+      "Kette"
+     ],
+     "br": [
+      [
+       "Reifen|Bremse|Kette",
+       "Das schaue ich mir an. Seit wann ist das so?",
+       "b"
+      ]
+     ],
+     "re": "Beschreiben Sie das Problem: Der hintere Reifen ist platt.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Seit wann haben Sie das Problem?",
+     "o": [
+      "Seit gestern Abend, nach der Arbeit.",
+      "Schon seit einer Woche ungefähr.",
+      "Es wurde in letzter Zeit immer schlimmer."
+     ],
+     "min": 4,
+     "kw": [
+      "gestern",
+      "Woche",
+      "schlimmer"
+     ],
+     "br": [
+      [
+       "gestern|Woche|schlimmer",
+       "Ich prüfe auch gleich das Licht und die Bremsen.",
+       "c"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Seit gestern Abend, nach der Arbeit.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Die Reparatur kostet ungefähr 45 Euro. Ist das in Ordnung?",
+     "o": [
+      "Ja, das ist in Ordnung.",
+      "Können Sie mir den Preis genauer sagen?",
+      "Gut, Hauptsache es fährt wieder."
+     ],
+     "min": 4,
+     "kw": [
+      "Ordnung",
+      "Preis",
+      "fährt"
+     ],
+     "br": [
+      [
+       "Ordnung|Preis|fährt",
+       "Morgen Nachmittag ist alles fertig.",
+       "d"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ja, das ist in Ordnung.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Morgen Nachmittag können Sie es abholen. Passt Ihnen das?",
+     "o": [
+      "Ja, ich komme gegen fünf Uhr.",
+      "Kann ich es auch am Samstag holen?",
+      "Perfekt, vielen Dank für die schnelle Hilfe."
+     ],
+     "min": 4,
+     "kw": [
+      "fünf",
+      "Samstag",
+      "Hilfe"
+     ],
+     "br": [
+      [
+       "fünf|Samstag|Hilfe",
+       "Alles klar, bis morgen dann.",
+       "end"
+      ]
+     ],
+     "re": "Antworten Sie einfach: Ja, ich komme gegen fünf Uhr.",
+     "next": "end"
+    }
+   },
+   "end": "Bis morgen, und gute Fahrt danach!"
+  },
+  {
+   "id": "de-kurs-anmelden",
+   "em": "🎨",
+   "lv": "B1",
+   "kind": "role",
+   "who": "carlos",
+   "title": "Sich für einen Kurs anmelden",
+   "tr": "Signing up for a course",
+   "role": "a course office employee",
+   "words": [
+    "Kurs",
+    "anmelden",
+    "Gebühr",
+    "Anfänger",
+    "Abendkurs",
+    "Material",
+    "Platz",
+    "Beginn"
+   ],
+   "phrases": [
+    [
+     "Ich möchte mich für den Malkurs anmelden.",
+     "I would like to sign up for the painting course."
+    ],
+    [
+     "Gibt es noch freie Plätze?",
+     "Are there still places available?"
+    ],
+    [
+     "Was muss ich zum Kurs mitbringen?",
+     "What do I need to bring to the course?"
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Guten Tag, für welchen Kurs interessieren Sie sich?",
+     "o": [
+      "Ich möchte mich für den Malkurs anmelden.",
+      "Ich interessiere mich für den Yogakurs.",
+      "Gibt es einen Kochkurs für Anfänger?"
+     ],
+     "min": 4,
+     "kw": [
+      "Malkurs",
+      "Yogakurs",
+      "Kochkurs"
+     ],
+     "br": [
+      [
+       "Malkurs|Yogakurs|Kochkurs",
+       "Der Malkurs beginnt nächste Woche am Dienstag.",
+       "b"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ich möchte mich für den Malkurs anmelden.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Der Kurs findet dienstags abends statt. Passt Ihnen das?",
+     "o": [
+      "Ja, abends passt mir gut.",
+      "Dienstags arbeite ich leider lange.",
+      "Gibt es auch einen Kurs am Wochenende?"
+     ],
+     "min": 4,
+     "kw": [
+      "abends",
+      "arbeite",
+      "Wochenende"
+     ],
+     "br": [
+      [
+       "abends|arbeite|Wochenende",
+       "Am Samstag gibt es noch einen zweiten Kurs.",
+       "c"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Ja, abends passt mir gut.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Die Gebühr beträgt 80 Euro für acht Termine.",
+     "o": [
+      "Kann ich mit Karte zahlen?",
+      "Ist das Material im Preis enthalten?",
+      "Das ist ein fairer Preis."
+     ],
+     "min": 4,
+     "kw": [
+      "Karte",
+      "Material",
+      "Preis"
+     ],
+     "br": [
+      [
+       "Karte|Material|Preis",
+       "Das Material bringen Sie bitte selbst mit.",
+       "d"
+      ]
+     ],
+     "re": "Fragen Sie zum Beispiel: Ist das Material im Preis enthalten?",
+     "next": "d"
+    },
+    "d": {
+     "m": "Was muss ich zum ersten Termin mitbringen?",
+     "o": [
+      "Das frage ich mich auch gerade.",
+      "Brauche ich eigene Farben und Pinsel?",
+      "Ich bringe einfach alles mit, was ich habe."
+     ],
+     "min": 4,
+     "kw": [
+      "frage",
+      "Farben",
+      "bringe"
+     ],
+     "br": [
+      [
+       "frage|Farben|bringe",
+       "Farben und Pinsel reichen für den Anfang.",
+       "end"
+      ]
+     ],
+     "re": "Fragen Sie zum Beispiel: Brauche ich eigene Farben und Pinsel?",
+     "next": "end"
+    }
+   },
+   "end": "Willkommen im Kurs, wir sehen uns am Dienstag!"
+  },
+  {
+   "id": "de-nachbarn-laerm",
+   "em": "🔊",
+   "lv": "B1",
+   "kind": "role",
+   "who": "ama",
+   "title": "Höflich mit Nachbarn sprechen",
+   "tr": "Speaking politely with neighbours",
+   "role": "a neighbour",
+   "words": [
+    "Lärm",
+    "Musik",
+    "nachts",
+    "Ruhe",
+    "Verständnis",
+    "Beschwerde",
+    "höflich",
+    "Lösung"
+   ],
+   "phrases": [
+    [
+     "Die Musik ist nachts ziemlich laut.",
+     "The music is quite loud at night."
+    ],
+    [
+     "Ich muss früh aufstehen.",
+     "I have to get up early."
+    ],
+    [
+     "Könnten wir eine Lösung finden?",
+     "Could we find a solution?"
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Hallo, schön Sie zu sehen. Sie wollten mit mir sprechen?",
+     "o": [
+      "Ja, es geht um die laute Musik nachts.",
+      "Ich möchte kurz über den Lärm sprechen.",
+      "Haben Sie einen Moment Zeit für mich?"
+     ],
+     "min": 4,
+     "kw": [
+      "Musik",
+      "Lärm",
+      "Moment"
+     ],
+     "br": [
+      [
+       "Musik|Lärm|Moment",
+       "Oh, das tut mir leid. Ist es wirklich so laut?",
+       "b"
+      ]
+     ],
+     "re": "Beginnen Sie höflich: Es geht um die laute Musik nachts.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Ist die Musik wirklich so laut bei Ihnen?",
+     "o": [
+      "Ja, besonders nach elf Uhr abends.",
+      "Die Wände sind leider sehr dünn.",
+      "Ich höre jeden Bass durch die Wand."
+     ],
+     "min": 4,
+     "kw": [
+      "abends",
+      "Wände",
+      "Bass"
+     ],
+     "br": [
+      [
+       "abends|Wände|Bass",
+       "Verstehe, ich drehe sie abends leiser.",
+       "c"
+      ]
+     ],
+     "re": "Erklären Sie zum Beispiel: Die Wände sind leider sehr dünn.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Ich drehe die Musik abends leiser. Wäre das eine Lösung?",
+     "o": [
+      "Das wäre sehr nett, vielen Dank.",
+      "Ich muss früh aufstehen und brauche Ruhe.",
+      "Ab zehn Uhr leiser wäre perfekt."
+     ],
+     "min": 4,
+     "kw": [
+      "nett",
+      "Ruhe",
+      "zehn"
+     ],
+     "br": [
+      [
+       "nett|Ruhe|zehn",
+       "Ab zehn Uhr mache ich sie leiser, versprochen.",
+       "end"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Das wäre sehr nett, vielen Dank.",
+     "next": "end"
+    }
+   },
+   "end": "Danke fürs Bescheid sagen. Einen schönen Abend noch!"
+  },
+  {
+   "id": "de-bank-konto",
+   "em": "🏦",
+   "lv": "B1",
+   "kind": "role",
+   "who": "carlos",
+   "title": "Ein Bankkonto eröffnen",
+   "tr": "Opening a bank account",
+   "role": "a bank adviser",
+   "words": [
+    "Konto",
+    "Gebühren",
+    "Karte",
+    "Überweisung",
+    "Ausweis",
+    "online",
+    "Sparen",
+    "Zinsen"
+   ],
+   "phrases": [
+    [
+     "Ich möchte ein Konto eröffnen.",
+     "I would like to open an account."
+    ],
+    [
+     "Wie hoch sind die monatlichen Gebühren?",
+     "How high are the monthly fees?"
+    ],
+    [
+     "Kann ich alles online erledigen?",
+     "Can I do everything online?"
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Guten Tag, wie kann ich Ihnen helfen?",
+     "o": [
+      "Ich möchte ein Konto eröffnen.",
+      "Ich brauche ein Konto für mein Gehalt.",
+      "Können Sie mir Ihre Konten erklären?"
+     ],
+     "min": 4,
+     "kw": [
+      "Konto",
+      "Gehalt",
+      "Konten"
+     ],
+     "br": [
+      [
+       "Konto|Gehalt|Konten",
+       "Gern. Haben Sie Ihren Ausweis dabei?",
+       "b"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ich möchte ein Konto eröffnen.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Haben Sie Ihren Ausweis und Ihre Adresse dabei?",
+     "o": [
+      "Ja, hier ist mein Ausweis.",
+      "Meine Adresse steht auf dem Dokument.",
+      "Ich habe alles mitgebracht."
+     ],
+     "min": 4,
+     "kw": [
+      "Ausweis",
+      "Adresse",
+      "mitgebracht"
+     ],
+     "br": [
+      [
+       "Ausweis|Adresse|mitgebracht",
+       "Perfekt. Unser Basiskonto kostet fünf Euro im Monat.",
+       "c"
+      ]
+     ],
+     "re": "Antworten Sie einfach: Ja, hier ist mein Ausweis.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Das Basiskonto kostet fünf Euro monatlich. Haben Sie Fragen dazu?",
+     "o": [
+      "Wie hoch sind die Gebühren für Überweisungen?",
+      "Kann ich alles online erledigen?",
+      "Bekomme ich auch eine Karte dazu?"
+     ],
+     "min": 4,
+     "kw": [
+      "Gebühren",
+      "online",
+      "Karte"
+     ],
+     "br": [
+      [
+       "Gebühren|online|Karte",
+       "Überweisungen online sind kostenlos.",
+       "d"
+      ]
+     ],
+     "re": "Fragen Sie zum Beispiel: Kann ich alles online erledigen?",
+     "next": "d"
+    },
+    "d": {
+     "m": "Möchten Sie zusätzlich ein Sparkonto eröffnen?",
+     "o": [
+      "Ja, ich spare für eine Reise.",
+      "Im Moment noch nicht, danke.",
+      "Wie hoch sind die Zinsen beim Sparen?"
+     ],
+     "min": 4,
+     "kw": [
+      "spare",
+      "Moment",
+      "Zinsen"
+     ],
+     "br": [
+      [
+       "spare|Moment|Zinsen",
+       "Die Zinsen liegen aktuell bei zwei Prozent.",
+       "end"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Ja, ich spare für eine Reise.",
+     "next": "end"
+    }
+   },
+   "end": "Ihr Konto ist eröffnet. Willkommen bei uns!"
+  },
+  {
+   "id": "de-projekt-besprechung",
+   "em": "📊",
+   "lv": "B2",
+   "kind": "role",
+   "who": "ama",
+   "title": "Eine Projektbesprechung leiten",
+   "tr": "Leading a project meeting",
+   "role": "a project colleague",
+   "words": [
+    "Frist",
+    "Ergebnis",
+    "Verantwortung",
+    "Fortschritt",
+    "Problem",
+    "Lösung",
+    "Termin",
+    "Bericht"
+   ],
+   "phrases": [
+    [
+     "Wir liegen zwei Wochen hinter dem Zeitplan.",
+     "We are two weeks behind schedule."
+    ],
+    [
+     "Wer übernimmt die Verantwortung für diesen Teil?",
+     "Who takes responsibility for this part?"
+    ],
+    [
+     "Lassen Sie uns die nächsten Schritte festlegen.",
+     "Let us define the next steps."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Guten Morgen zusammen. Wo stehen wir aktuell mit dem Projekt?",
+     "o": [
+      "Wir liegen zwei Wochen hinter dem Zeitplan.",
+      "Der erste Teil ist bereits abgeschlossen.",
+      "Es gibt ein Problem mit dem Lieferanten."
+     ],
+     "min": 4,
+     "kw": [
+      "Zeitplan",
+      "abgeschlossen",
+      "Lieferanten"
+     ],
+     "br": [
+      [
+       "Zeitplan|abgeschlossen|Lieferanten",
+       "Zwei Wochen Verzug sind ernst. Woran liegt es genau?",
+       "b"
+      ]
+     ],
+     "re": "Berichten Sie zum Beispiel: Wir liegen zwei Wochen hinter dem Zeitplan.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Woran liegt die Verzögerung genau?",
+     "o": [
+      "Der Lieferant hat die Teile zu spät geschickt.",
+      "Uns fehlten zwei Mitarbeiter im Team.",
+      "Die Anforderungen haben sich mehrfach geändert."
+     ],
+     "min": 4,
+     "kw": [
+      "Lieferant",
+      "Mitarbeiter",
+      "Anforderungen"
+     ],
+     "br": [
+      [
+       "Lieferant|Mitarbeiter|Anforderungen",
+       "Dann müssen wir den Plan anpassen.",
+       "c"
+      ]
+     ],
+     "re": "Erklären Sie zum Beispiel: Der Lieferant hat die Teile zu spät geschickt.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Wie holen wir die verlorene Zeit wieder auf?",
+     "o": [
+      "Wir könnten die Aufgaben neu verteilen.",
+      "Vielleicht hilft ein zusätzlicher Mitarbeiter.",
+      "Wir sollten unwichtige Funktionen streichen."
+     ],
+     "min": 4,
+     "kw": [
+      "Aufgaben",
+      "Mitarbeiter",
+      "Funktionen"
+     ],
+     "br": [
+      [
+       "Aufgaben|Mitarbeiter|Funktionen",
+       "Aufgaben neu verteilen klingt sinnvoll.",
+       "d"
+      ]
+     ],
+     "re": "Schlagen Sie vor: Wir könnten die Aufgaben neu verteilen.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Wer übernimmt die Verantwortung für den neuen Plan?",
+     "o": [
+      "Ich übernehme das und schicke morgen einen Bericht.",
+      "Das Team von Frau Berger könnte das übernehmen.",
+      "Lassen Sie uns die nächsten Schritte festlegen."
+     ],
+     "min": 4,
+     "kw": [
+      "übernehme",
+      "Team",
+      "Schritte"
+     ],
+     "br": [
+      [
+       "übernehme|Team|Schritte",
+       "Einverstanden. Nächste Besprechung ist am Freitag.",
+       "end"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Ich übernehme das und schicke morgen einen Bericht.",
+     "next": "end"
+    }
+   },
+   "end": "Danke für die offene Diskussion. Bis Freitag!"
+  },
+  {
+   "id": "de-umwelt-diskussion",
+   "em": "🌍",
+   "lv": "B2",
+   "kind": "chat",
+   "who": "carlos",
+   "title": "Über die Umwelt diskutieren",
+   "tr": "Discussing the environment",
+   "role": "a thoughtful friend",
+   "words": [
+    "Klima",
+    "Energie",
+    "Verkehr",
+    "Müll",
+    "nachhaltig",
+    "Verzicht",
+    "Politik",
+    "Zukunft"
+   ],
+   "phrases": [
+    [
+     "Jeder kann im Alltag etwas beitragen.",
+     "Everyone can contribute something in everyday life."
+    ],
+    [
+     "Der Verkehr verursacht viele Emissionen.",
+     "Transport causes many emissions."
+    ],
+    [
+     "Wir brauchen bessere öffentliche Verkehrsmittel.",
+     "We need better public transport."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Findest du, dass wir genug für die Umwelt tun?",
+     "o": [
+      "Ehrlich gesagt könnten wir deutlich mehr tun.",
+      "Es wird besser, aber viel zu langsam.",
+      "Jeder kann im Alltag etwas beitragen."
+     ],
+     "min": 4,
+     "kw": [
+      "mehr",
+      "langsam",
+      "Alltag"
+     ],
+     "br": [
+      [
+       "mehr|langsam|Alltag",
+       "Was machst du persönlich im Alltag anders?",
+       "b"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Jeder kann im Alltag etwas beitragen.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Was änderst du persönlich in deinem Alltag?",
+     "o": [
+      "Ich fahre fast nur noch Fahrrad.",
+      "Ich kaufe regionale Produkte auf dem Markt.",
+      "Ich fliege nur noch selten in den Urlaub."
+     ],
+     "min": 4,
+     "kw": [
+      "Fahrrad",
+      "regionale",
+      "fliege"
+     ],
+     "br": [
+      [
+       "Fahrrad|regionale|fliege",
+       "Das ist vorbildlich. Aber reicht das allein?",
+       "c"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ich fahre fast nur noch Fahrrad.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Reicht persönlicher Verzicht, oder muss die Politik handeln?",
+     "o": [
+      "Die Politik muss klare Regeln schaffen.",
+      "Beides ist nötig, denke ich.",
+      "Ohne gute Alternativen fällt Verzicht schwer."
+     ],
+     "min": 4,
+     "kw": [
+      "Politik",
+      "Beides",
+      "Alternativen"
+     ],
+     "br": [
+      [
+       "Politik|Beides|Alternativen",
+       "Gute Alternativen sind der Schlüssel, finde ich.",
+       "d"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Beides ist nötig, denke ich.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Was wäre für dich die wichtigste Veränderung?",
+     "o": [
+      "Wir brauchen bessere öffentliche Verkehrsmittel.",
+      "Erneuerbare Energie sollte viel günstiger werden.",
+      "Weniger Plastik in allen Geschäften."
+     ],
+     "min": 4,
+     "kw": [
+      "Verkehrsmittel",
+      "Energie",
+      "Plastik"
+     ],
+     "br": [
+      [
+       "Verkehrsmittel|Energie|Plastik",
+       "Da sind wir uns einig.",
+       "end"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Wir brauchen bessere öffentliche Verkehrsmittel.",
+     "next": "end"
+    }
+   },
+   "end": "Ein gutes Gespräch. Lass uns bald weiterdiskutieren."
+  },
+  {
+   "id": "de-fernarbeit",
+   "em": "🏡",
+   "lv": "B2",
+   "kind": "chat",
+   "who": "ama",
+   "title": "Vor- und Nachteile der Fernarbeit",
+   "tr": "Pros and cons of remote work",
+   "role": "a colleague",
+   "words": [
+    "Homeoffice",
+    "Büro",
+    "Konzentration",
+    "Austausch",
+    "Pendeln",
+    "Grenzen",
+    "Flexibilität",
+    "Team"
+   ],
+   "phrases": [
+    [
+     "Zu Hause kann ich mich besser konzentrieren.",
+     "At home I can concentrate better."
+    ],
+    [
+     "Mir fehlt der Austausch mit den Kollegen.",
+     "I miss exchanging ideas with colleagues."
+    ],
+    [
+     "Die Grenzen zwischen Arbeit und Freizeit verschwimmen.",
+     "The boundaries between work and leisure blur."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Arbeitest du lieber zu Hause oder im Büro?",
+     "o": [
+      "Zu Hause kann ich mich besser konzentrieren.",
+      "Im Büro bin ich deutlich produktiver.",
+      "Eine Mischung aus beidem ist ideal."
+     ],
+     "min": 4,
+     "kw": [
+      "konzentrieren",
+      "produktiver",
+      "Mischung"
+     ],
+     "br": [
+      [
+       "konzentrieren|produktiver|Mischung",
+       "Eine Mischung klingt vernünftig. Was fehlt dir zu Hause?",
+       "b"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Zu Hause kann ich mich besser konzentrieren.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Was fehlt dir bei der Arbeit zu Hause am meisten?",
+     "o": [
+      "Mir fehlt der Austausch mit den Kollegen.",
+      "Die kurzen Gespräche in der Küche fehlen mir.",
+      "Manchmal fühle ich mich ziemlich isoliert."
+     ],
+     "min": 4,
+     "kw": [
+      "Austausch",
+      "Gespräche",
+      "isoliert"
+     ],
+     "br": [
+      [
+       "Austausch|Gespräche|isoliert",
+       "Das geht vielen so, besonders am Anfang.",
+       "c"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Mir fehlt der Austausch mit den Kollegen.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Und wie gehst du mit den Grenzen zwischen Arbeit und Freizeit um?",
+     "o": [
+      "Ich habe feste Arbeitszeiten und schalte abends ab.",
+      "Ehrlich gesagt verschwimmen die Grenzen oft.",
+      "Ein eigenes Arbeitszimmer hilft mir sehr."
+     ],
+     "min": 4,
+     "kw": [
+      "Arbeitszeiten",
+      "Grenzen",
+      "Arbeitszimmer"
+     ],
+     "br": [
+      [
+       "Arbeitszeiten|Grenzen|Arbeitszimmer",
+       "Feste Zeiten sind wirklich wichtig.",
+       "d"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Ich habe feste Arbeitszeiten und schalte abends ab.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Würdest du ganz auf Fernarbeit umsteigen, wenn du könntest?",
+     "o": [
+      "Nein, zwei Bürotage pro Woche brauche ich.",
+      "Ja, die Flexibilität ist einfach unschlagbar.",
+      "Nur wenn das Team sich regelmäßig trifft."
+     ],
+     "min": 4,
+     "kw": [
+      "Bürotage",
+      "Flexibilität",
+      "Team"
+     ],
+     "br": [
+      [
+       "Bürotage|Flexibilität|Team",
+       "Das sehe ich ganz ähnlich.",
+       "end"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Nein, zwei Bürotage pro Woche brauche ich.",
+     "next": "end"
+    }
+   },
+   "end": "Danke für den Austausch, bis morgen im Büro!"
+  },
+  {
+   "id": "de-wg-zimmer",
+   "em": "🛋️",
+   "lv": "B2",
+   "kind": "role",
+   "who": "carlos",
+   "title": "Ein WG-Zimmer besichtigen",
+   "tr": "Viewing a room in a shared flat",
+   "role": "a flatmate",
+   "words": [
+    "Mitbewohner",
+    "Küche",
+    "Bad",
+    "Miete",
+    "Ruhe",
+    "Putzen",
+    "Besuch",
+    "Gemeinschaft"
+   ],
+   "phrases": [
+    [
+     "Wie ist das Zusammenleben hier organisiert?",
+     "How is living together organised here?"
+    ],
+    [
+     "Ich lege Wert auf eine saubere Küche.",
+     "I value a clean kitchen."
+    ],
+    [
+     "Abends brauche ich meist meine Ruhe.",
+     "In the evenings I usually need my peace."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Hallo, komm gern rein. Erzähl mal, was machst du beruflich?",
+     "o": [
+      "Ich studiere Medizin im dritten Semester.",
+      "Ich arbeite als Designerin in einer Agentur.",
+      "Ich mache gerade eine Ausbildung zur Erzieherin."
+     ],
+     "min": 4,
+     "kw": [
+      "studiere",
+      "arbeite",
+      "Ausbildung"
+     ],
+     "br": [
+      [
+       "studiere|arbeite|Ausbildung",
+       "Spannend. Und wie stellst du dir das Zusammenleben vor?",
+       "b"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Ich studiere Medizin im dritten Semester.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Wie stellst du dir das Zusammenleben in der WG vor?",
+     "o": [
+      "Ich mag gemeinsame Abende, brauche aber auch Ruhe.",
+      "Mir ist eine saubere Küche sehr wichtig.",
+      "Ich bin eher ruhig und rücksichtsvoll."
+     ],
+     "min": 4,
+     "kw": [
+      "gemeinsame",
+      "saubere",
+      "rücksichtsvoll"
+     ],
+     "br": [
+      [
+       "gemeinsame|saubere|rücksichtsvoll",
+       "Das passt gut zu uns, wir kochen oft zusammen.",
+       "c"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Ich mag gemeinsame Abende, brauche aber auch Ruhe.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Wir teilen uns die Kosten für Lebensmittel. Wäre das okay für dich?",
+     "o": [
+      "Ja, das finde ich fair und praktisch.",
+      "Lieber kaufe ich meine Sachen selbst.",
+      "Wie regelt ihr das mit dem Putzen?"
+     ],
+     "min": 4,
+     "kw": [
+      "fair",
+      "selbst",
+      "Putzen"
+     ],
+     "br": [
+      [
+       "fair|selbst|Putzen",
+       "Fürs Putzen haben wir einen festen Plan.",
+       "d"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Ja, das finde ich fair und praktisch.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Hast du noch Fragen an uns?",
+     "o": [
+      "Ab wann wäre das Zimmer frei?",
+      "Wie hoch sind die Nebenkosten ungefähr?",
+      "Darf mein Partner gelegentlich übernachten?"
+     ],
+     "min": 4,
+     "kw": [
+      "frei",
+      "Nebenkosten",
+      "Partner"
+     ],
+     "br": [
+      [
+       "frei|Nebenkosten|Partner",
+       "Das Zimmer ist ab nächsten Monat frei.",
+       "end"
+      ]
+     ],
+     "re": "Fragen Sie zum Beispiel: Ab wann wäre das Zimmer frei?",
+     "next": "end"
+    }
+   },
+   "end": "Danke fürs Vorbeikommen. Wir melden uns diese Woche."
+  },
+  {
+   "id": "de-klimapolitik-debatte",
+   "em": "🌡️",
+   "lv": "C1",
+   "kind": "chat",
+   "who": "ama",
+   "title": "Debatte über Klimapolitik",
+   "tr": "Debate on climate policy",
+   "role": "a debate partner",
+   "words": [
+    "Emissionen",
+    "Wandel",
+    "Maßnahmen",
+    "Wirtschaft",
+    "Verantwortung",
+    "Generation",
+    "Kompromiss",
+    "Ziel"
+   ],
+   "phrases": [
+    [
+     "Die Reduktion der Emissionen duldet keinen Aufschub.",
+     "Reducing emissions allows no delay."
+    ],
+    [
+     "Wirtschaftliche Interessen stehen dem Wandel oft entgegen.",
+     "Economic interests often stand in the way of change."
+    ],
+    [
+     "Es bedarf eines gesellschaftlichen Konsenses.",
+     "A societal consensus is needed."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Glaubst du, dass die bisherigen Maßnahmen ausreichen, um die Klimaziele zu erreichen?",
+     "o": [
+      "Keineswegs, die Reduktion der Emissionen duldet keinen Aufschub.",
+      "Die Ziele sind ambitioniert, ihre Umsetzung jedoch schleppend.",
+      "Ohne verbindliche Vorgaben wird sich wenig ändern."
+     ],
+     "min": 4,
+     "kw": [
+      "Emissionen",
+      "Umsetzung",
+      "Vorgaben"
+     ],
+     "br": [
+      [
+       "Emissionen|Umsetzung|Vorgaben",
+       "Ein berechtigter Einwand. Worin siehst du das Haupthindernis?",
+       "b"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Die Reduktion der Emissionen duldet keinen Aufschub.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Worin siehst du das Haupthindernis für schnelleren Wandel?",
+     "o": [
+      "Wirtschaftliche Interessen stehen dem Wandel oft entgegen.",
+      "Es fehlt an politischer Entschlossenheit.",
+      "Die Kosten des Übergangs schrecken viele ab."
+     ],
+     "min": 4,
+     "kw": [
+      "Interessen",
+      "Entschlossenheit",
+      "Kosten"
+     ],
+     "br": [
+      [
+       "Interessen|Entschlossenheit|Kosten",
+       "Dennoch darf die Verantwortung nicht auf kommende Generationen abgewälzt werden.",
+       "c"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Wirtschaftliche Interessen stehen dem Wandel oft entgegen.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Wie ließe sich ein tragfähiger Kompromiss zwischen Wirtschaft und Klimaschutz gestalten?",
+     "o": [
+      "Durch gezielte Förderung nachhaltiger Technologien.",
+      "Es bedarf eines gesellschaftlichen Konsenses.",
+      "Wer Emissionen verursacht, sollte dafür zahlen."
+     ],
+     "min": 4,
+     "kw": [
+      "Förderung",
+      "Konsenses",
+      "verursacht"
+     ],
+     "br": [
+      [
+       "Förderung|Konsenses|verursacht",
+       "Ein Konsens wäre in der Tat die Voraussetzung.",
+       "d"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Es bedarf eines gesellschaftlichen Konsenses.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Bist du trotz allem zuversichtlich, was die Zukunft angeht?",
+     "o": [
+      "Verhalten zuversichtlich, sofern wir jetzt handeln.",
+      "Die junge Generation gibt mir durchaus Hoffnung.",
+      "Skepsis ist angebracht, Resignation hingegen nicht."
+     ],
+     "min": 4,
+     "kw": [
+      "zuversichtlich",
+      "Generation",
+      "Resignation"
+     ],
+     "br": [
+      [
+       "zuversichtlich|Generation|Resignation",
+       "Das ist eine Haltung, die ich teile.",
+       "end"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Verhalten zuversichtlich, sofern wir jetzt handeln.",
+     "next": "end"
+    }
+   },
+   "end": "Eine bereichernde Debatte. Vielen Dank dafür."
+  },
+  {
+   "id": "de-ki-berufswelt",
+   "em": "🤖",
+   "lv": "C1",
+   "kind": "chat",
+   "who": "carlos",
+   "title": "Künstliche Intelligenz in der Berufswelt",
+   "tr": "Artificial intelligence in the world of work",
+   "role": "a discussion partner",
+   "words": [
+    "Automatisierung",
+    "Berufe",
+    "Kompetenz",
+    "Veränderung",
+    "Risiko",
+    "Chance",
+    "Kreativität",
+    "Bildung"
+   ],
+   "phrases": [
+    [
+     "Routineaufgaben werden zunehmend automatisiert.",
+     "Routine tasks are increasingly being automated."
+    ],
+    [
+     "Menschliche Kreativität bleibt schwer ersetzbar.",
+     "Human creativity remains hard to replace."
+    ],
+    [
+     "Weiterbildung wird zur entscheidenden Kompetenz.",
+     "Further training is becoming the decisive skill."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Wie wird künstliche Intelligenz unsere Berufswelt deiner Einschätzung nach verändern?",
+     "o": [
+      "Routineaufgaben werden zunehmend automatisiert werden.",
+      "Viele Berufe werden sich grundlegend wandeln.",
+      "Entscheidend ist, wie wir den Wandel gestalten."
+     ],
+     "min": 4,
+     "kw": [
+      "Routineaufgaben",
+      "Berufe",
+      "Wandel"
+     ],
+     "br": [
+      [
+       "Routineaufgaben|Berufe|Wandel",
+       "Und welche Tätigkeiten hältst du für kaum ersetzbar?",
+       "b"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Routineaufgaben werden zunehmend automatisiert.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Welche menschlichen Fähigkeiten bleiben deiner Meinung nach unersetzlich?",
+     "o": [
+      "Menschliche Kreativität bleibt schwer ersetzbar.",
+      "Empathie lässt sich nicht programmieren.",
+      "Kritisches Urteilsvermögen bleibt unverzichtbar."
+     ],
+     "min": 4,
+     "kw": [
+      "Kreativität",
+      "Empathie",
+      "Urteilsvermögen"
+     ],
+     "br": [
+      [
+       "Kreativität|Empathie|Urteilsvermögen",
+       "Dem stimme ich zu. Siehst du eher Risiken oder Chancen?",
+       "c"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Menschliche Kreativität bleibt schwer ersetzbar.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Überwiegen für dich die Risiken oder die Chancen dieser Entwicklung?",
+     "o": [
+      "Die Chancen überwiegen, sofern Bildung mithält.",
+      "Das Risiko wachsender Ungleichheit ist erheblich.",
+      "Es kommt darauf an, wer von der Technik profitiert."
+     ],
+     "min": 4,
+     "kw": [
+      "Chancen",
+      "Risiko",
+      "profitiert"
+     ],
+     "br": [
+      [
+       "Chancen|Risiko|profitiert",
+       "Bildung ist in der Tat der entscheidende Faktor.",
+       "d"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Die Chancen überwiegen, sofern Bildung mithält.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Wie sollten sich Beschäftigte auf diese Veränderungen vorbereiten?",
+     "o": [
+      "Weiterbildung wird zur entscheidenden Kompetenz.",
+      "Offenheit gegenüber neuen Werkzeugen ist unerlässlich.",
+      "Man sollte sich auf Stärken konzentrieren, die Maschinen fehlen."
+     ],
+     "min": 4,
+     "kw": [
+      "Weiterbildung",
+      "Offenheit",
+      "Stärken"
+     ],
+     "br": [
+      [
+       "Weiterbildung|Offenheit|Stärken",
+       "Ein kluger Schlusspunkt für unser Gespräch.",
+       "end"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Weiterbildung wird zur entscheidenden Kompetenz.",
+     "next": "end"
+    }
+   },
+   "end": "Vielen Dank für diese differenzierte Diskussion."
+  },
+  {
+   "id": "de-bildungsreform",
+   "em": "🎓",
+   "lv": "C1",
+   "kind": "chat",
+   "who": "ama",
+   "title": "Reform des Bildungssystems",
+   "tr": "Reforming the education system",
+   "role": "an education expert",
+   "words": [
+    "Schule",
+    "Chancengleichheit",
+    "Lehrkräfte",
+    "Digitalisierung",
+    "Förderung",
+    "Curriculum",
+    "Leistung",
+    "Zukunft"
+   ],
+   "phrases": [
+    [
+     "Chancengleichheit beginnt bereits in der Grundschule.",
+     "Equal opportunity begins as early as primary school."
+    ],
+    [
+     "Der Mangel an Lehrkräften verschärft die Lage.",
+     "The shortage of teachers is worsening the situation."
+    ],
+    [
+     "Digitalisierung allein löst keine strukturellen Probleme.",
+     "Digitalisation alone does not solve structural problems."
+    ]
+   ],
+   "start": "a",
+   "nodes": {
+    "a": {
+     "m": "Wo siehst du den dringendsten Reformbedarf im Bildungssystem?",
+     "o": [
+      "Chancengleichheit beginnt bereits in der Grundschule.",
+      "Der Mangel an Lehrkräften verschärft die Lage zusehends.",
+      "Die Lehrpläne sind vielerorts nicht mehr zeitgemäß."
+     ],
+     "min": 4,
+     "kw": [
+      "Chancengleichheit",
+      "Lehrkräften",
+      "Lehrpläne"
+     ],
+     "br": [
+      [
+       "Chancengleichheit|Lehrkräften|Lehrpläne",
+       "Ein zentraler Punkt. Welche Rolle spielt dabei die Digitalisierung?",
+       "b"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Chancengleichheit beginnt bereits in der Grundschule.",
+     "next": "b"
+    },
+    "b": {
+     "m": "Welche Rolle sollte die Digitalisierung in Schulen spielen?",
+     "o": [
+      "Digitalisierung allein löst keine strukturellen Probleme.",
+      "Digitale Werkzeuge können individuelles Lernen fördern.",
+      "Entscheidend ist die pädagogische Einbettung der Technik."
+     ],
+     "min": 4,
+     "kw": [
+      "strukturellen",
+      "Werkzeuge",
+      "Einbettung"
+     ],
+     "br": [
+      [
+       "strukturellen|Werkzeuge|Einbettung",
+       "Genau, Technik ist Mittel, nicht Zweck.",
+       "c"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Digitalisierung allein löst keine strukturellen Probleme.",
+     "next": "c"
+    },
+    "c": {
+     "m": "Wie ließe sich der Lehrkräftemangel nachhaltig beheben?",
+     "o": [
+      "Durch bessere Bezahlung und attraktivere Arbeitsbedingungen.",
+      "Die Ausbildung müsste praxisnäher gestaltet werden.",
+      "Wertschätzung für den Beruf ist ebenso wichtig wie Gehalt."
+     ],
+     "min": 4,
+     "kw": [
+      "Bezahlung",
+      "Ausbildung",
+      "Wertschätzung"
+     ],
+     "br": [
+      [
+       "Bezahlung|Ausbildung|Wertschätzung",
+       "Alle drei Aspekte gehören wohl zusammen.",
+       "d"
+      ]
+     ],
+     "re": "Antworten Sie zum Beispiel: Durch bessere Bezahlung und attraktivere Arbeitsbedingungen.",
+     "next": "d"
+    },
+    "d": {
+     "m": "Was müsste sich ändern, damit Bildung wirklich gerechter wird?",
+     "o": [
+      "Frühförderung müsste flächendeckend ausgebaut werden.",
+      "Die Herkunft dürfte den Bildungserfolg nicht bestimmen.",
+      "Kleinere Klassen ermöglichten individuellere Förderung."
+     ],
+     "min": 4,
+     "kw": [
+      "Frühförderung",
+      "Herkunft",
+      "Klassen"
+     ],
+     "br": [
+      [
+       "Frühförderung|Herkunft|Klassen",
+       "Ein anspruchsvolles, aber notwendiges Ziel.",
+       "end"
+      ]
+     ],
+     "re": "Sagen Sie zum Beispiel: Frühförderung müsste flächendeckend ausgebaut werden.",
+     "next": "end"
+    }
+   },
+   "end": "Vielen Dank für dieses aufschlussreiche Gespräch."
+  }
+ ]
+}
