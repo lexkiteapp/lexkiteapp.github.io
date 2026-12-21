@@ -158,7 +158,7 @@ add('ngsl10', 'Từ cốt lõi 2530–2809', '🧱', 'Nhóm cuối NGSL – từ
 ['hurry', '/ˈhʌri/', 'v', 'vội vàng', 'to move quickly', 'Hurry up, or we\'ll be late!', '', 'speed', 'B1', '🏃', '/ˈhɜːri/'],
 ['logic', '/ˈlɒdʒɪk/', 'n', 'lô-gíc, lập luận; lý lẽ', 'a way of thinking by using facts and reasoning', 'I don\'t understand the logic of this decision.', '', 'reasoning', 'C1', '🧠', '/ˈlɑːdʒɪk/'],
 ['controversial', '/ˌkɒntrəˈvɜːʃl/', 'adj', 'gây tranh cãi', 'causing a great deal of argument, discussion, or conflict', 'The new law is very controversial.', '', 'contentious|disputed', 'B2', '🗯️', '/ˌkɑːntrəˈvɜːrʃl/'],
-['raw', '/rɔː/', 'adj', 'sống, thô', 'uncooked', 'Some vegetables can be eaten raw.', '', 'uncooked|unprocessed', 'B2', '🥩', '/rɑː/'],
+['raw', '/rɔː/', 'adj', 'sống, thô', 'not cooked; in its natural state', 'Some vegetables can be eaten raw.', '', 'uncooked|unprocessed', 'B2', '🥩', '/rɑː/'],
 ['grammar', '/ˈɡræmə/', 'n', 'ngữ pháp', 'rules that explain how words are used in a language', 'Good grammar is important in formal writing.', '', 'syntax', 'A1', '📘', '/ˈɡræmər/'],
 ['revise', '/rɪˈvaɪz/', 'v', 'sửa đổi, điều chỉnh; ôn tập (bài)', 'to change something to improve or correct it; (UK) to study again for an exam', 'I need to revise for my history exam.', '', 'amend|edit|alter', 'B1', '📝'],
 ['hint', '/hɪnt/', 'n', 'gợi ý', 'information that helps you understand or do something more easily', 'Can you give me a hint?', '', 'clue|tip', 'C1', '💡'],

@@ -29,9 +29,11 @@ export function rules(row) {
   const single = !/\s/.test(word) && !/^[A-Z0-9][A-Z0-9/&.-]+s?$/.test(w.trim());
   if (!ipa.trim() && single) r.push('thiếu-ipa'); else if (ipa.trim() && !/^\/.+\/$|^\[.+\]$/.test(ipa.trim())) r.push('ipa-sai-khuôn');
   if (!def.trim()) r.push('thiếu-định-nghĩa'); else if (lc(def).replace(/[.\s]+$/, '') === word) r.push('định-nghĩa-vòng-tròn');
+  else if (single && toks(def).length < 2) r.push('định-nghĩa-một-từ'); // "big: large" chỉ là từ đồng nghĩa, không giải thích nghĩa
   if (!ex.trim()) r.push('thiếu-ví-dụ');
   else {
     if (toks(ex).length < 3) r.push('ví-dụ-cụt');
+    if (/\s{2,}|\s[,.;!?](?:\s|$)/.test(ex.trim())) r.push('ví-dụ-lỗi-khoảng-trắng'); // câu nguồn bị rụng công thức/ký hiệu: "that   is a  -vector space", "looks like ?"
     const w1 = w.trim().split(/[\s\/(]/)[0], k = bare(w1).replace(/[^a-z-']/g, '').slice(0, Math.max(3, w.trim().length - 3));
     if (k.length >= 3 && !bare(ex).includes(k) && !has(w1, ex)) r.push('ví-dụ-không-chứa-từ');
   }
@@ -52,8 +54,9 @@ export function rules(row) {
 // Luật theo tệp: mục từ viết tay (web/cpack/…) phải có cụm hay gặp; mục mở rộng 20k (content/lexicon/expand) do máy sinh, col.json lấp dần
 export const fileRules = (file, row) => (/(?:^|\/)web\/cpack\//.test(String(file).replace(/\\/g, '/')) && !String(row[6] ?? '').trim() ? ['thiếu-cụm'] : []);
 function scan(entries) {
-  const cnt = {}, sample = {};
-  for (const { file, line, row } of entries) for (const rule of [...rules(row), ...fileRules(file, row)]) { const k = `${path.basename(file)}/${rule}`; cnt[k] = (cnt[k] || 0) + 1; (sample[k] ||= []).length < 3 && sample[k].push(`${row[0]} (dòng ${line + 1})`); }
+  const cnt = {}, sample = {}, exOf = new Map(); // ví dụ (đã chuẩn hoá) → từ đầu mục đầu tiên dùng nó
+  const dupEx = row => { const k = lc(row[5]).replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' '), w = lc(row[0]); if (k.split(' ').length < 4) return []; if (exOf.has(k) && exOf.get(k) !== w) return ['ví-dụ-trùng-mục-khác']; exOf.set(k, w); return []; };
+  for (const { file, line, row } of entries) for (const rule of [...rules(row), ...fileRules(file, row), ...dupEx(row)]) { const k = `${path.basename(file)}/${rule}`; cnt[k] = (cnt[k] || 0) + 1; (sample[k] ||= []).length < 3 && sample[k].push(`${row[0]} (dòng ${line + 1})`); }
   return { cnt, sample };
 }
 export function check(entries, base = {}) {

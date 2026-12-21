@@ -251,7 +251,7 @@ add('toeic2', 'TOEIC 126–250', '🧾', 'Kho hàng, đồ uống, kiểm tra, s
 ['baseball', '/ˈbeɪsbɔːl/', 'n', 'bóng chày', 'a bat-and-ball game played by two teams', 'The company bought baseball tickets for the team.', 'baseball game|baseball cap', '', 'A2', '⚾'],
 ['dock', '/dɒk/', 'n', 'bến tàu, cập bến', 'a place where ships load and unload', 'The ship will dock at the port tomorrow.', 'loading dock|dock worker', 'pier|wharf|quay|jetty', 'B2', '⚓', '/dɑːk/'],
 ['lamp', '/læmp/', 'n', 'đèn', 'a device that gives light', 'Turn off the desk lamp when you leave.', 'desk lamp|floor lamp', 'light', 'A2', '💡'],
-['lately', '/ˈleɪtli/', 'adv', 'gần đây', 'recently', 'Sales of our new products have been increasing steadily lately.', 'lately busy|until lately', 'recently|of late', 'B2', '🆕'],
+['lately', '/ˈleɪtli/', 'adv', 'gần đây', 'in the recent period of time', 'Sales of our new products have been increasing steadily lately.', 'lately busy|until lately', 'recently|of late', 'B2', '🆕'],
 ['machinery', '/məˈʃiːnəri/', 'n', 'máy móc (nói chung)', 'machines as a group', 'The factory bought new machinery last year to increase production.', 'heavy machinery|operate machinery', '', 'C1', '⚙️'],
 ['presenter', '/prɪˈzentə/', 'n', 'người thuyết trình', 'a person who gives a talk or presentation', 'The presenter answered several questions from the audience after her talk.', 'guest presenter|keynote presenter', '', 'B1', '🎙️', '/prɪˈzentər/'],
 ], 'toeic');
@@ -468,7 +468,7 @@ add('toeic4', 'TOEIC 376–500', '📊', 'Thiết bị văn phòng, hợp đồn
 ['brake', '/breɪk/', 'n', 'phanh', 'a device for slowing or stopping a vehicle', 'The mechanic checked the brakes on the van.', 'brake pads|hit the brakes', '', 'B2', '🛑'],
 ['calculation', '/ˌkælkjuˈleɪʃn/', 'n', 'phép tính, sự tính toán', 'the process of working out numbers', 'By my calculation, we are ten percent over budget.', 'make a calculation|rough calculation', 'computation|reckoning', 'C1', '➗', '/ˌkælkjəˈleɪʃn/'],
 ['coordinator', '/kəʊˈɔːdɪneɪtə/', 'n', 'điều phối viên', 'a person who organizes people or events', 'The event coordinator booked the hotel rooms for all the speakers.', 'project coordinator|event coordinator', 'organiser|manager|organizer', 'C1', '📋', '/koʊˈɔːrdɪneɪtər/'],
-['costly', '/ˈkɒstli/', 'adj', 'tốn kém', 'expensive', 'Mistakes in shipping addresses can be very costly for a small company.', 'costly mistake|costly repairs', 'expensive|pricey|dear', 'C1', '💰', '/ˈkɑːstli/'],
+['costly', '/ˈkɒstli/', 'adj', 'tốn kém', 'costing a lot of money', 'Mistakes in shipping addresses can be very costly for a small company.', 'costly mistake|costly repairs', 'expensive|pricey|dear', 'C1', '💰', '/ˈkɑːstli/'],
 ['equip', '/ɪˈkwɪp/', 'v', 'trang bị', 'to provide the tools needed', 'All meeting rooms are equipped with projectors and video phones.', 'fully equipped|equip with', '', 'B2', '🧰'],
 ['excursion', '/ɪkˈskɜːʃn/', 'n', 'chuyến tham quan ngắn', 'a short trip for pleasure', 'The conference includes an excursion to the old town.', 'day excursion|go on an excursion', '', 'B2', '🚌', '/ɪkˈskɜːrʒn/'],
 ['graphic', '/ˈɡræfɪk/', 'adj', 'đồ họa', 'relating to drawing or design; an image', 'She works as a graphic designer for an advertising agency.', 'graphic design|computer graphics', 'visual|pictorial|vivid', 'B2', '🎨'],

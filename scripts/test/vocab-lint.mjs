@@ -39,6 +39,17 @@ assert.deepEqual(fileRules('web/cpack/lib/x.js', good()), [], 'mục viết tay 
 assert.deepEqual(fileRules('content/lexicon/expand/20261201.json', mut(6, '')), [], 'mục mở rộng do máy sinh: col.json lấp dần, không chặn');
 assert.ok(check([{ file: 'web/cpack/lib/x.js', line: 0, row: mut(6, '') }], {}).errs[0].startsWith('x.js/thiếu-cụm'), 'thiếu-cụm đi qua check() theo tệp');
 
+// ---- Ví dụ / định nghĩa – đột biến 22/12 (đợt 2): câu nguồn rụng ký hiệu, định nghĩa chỉ là một từ đồng nghĩa, hai mục dùng chung một ví dụ ----
+for (const [rule, bad] of Object.entries({
+  'ví-dụ-lỗi-khoảng-trắng': [mut(5, 'The harvest  was good this year.'), mut(5, 'Was the harvest good this year ?'), mut(5, 'The harvest , we think, was good.')],
+  'định-nghĩa-một-từ': [mut(4, 'crop'), mut(4, 'Gathering.')],
+})) for (const [k, row] of bad.entries()) assert.ok(rules(row).includes(rule), `đột biến ${rule}#${k + 1} phải bị bắt – nhận: ${rules(row).join(', ') || '(sạch)'}`);
+assert.deepEqual(rules((() => { const r = good('raise awareness'); r[1] = ''; r[2] = 'collocation'; r[4] = 'publicise'; r[5] = 'We must raise awareness of this issue.'; return r; })()), [], 'cụm từ: định nghĩa một từ không bị xét (luật chỉ cho từ đơn)');
+{ const two = [{ file: 'web/cpack/lib/x.js', line: 0, row: good() }, { file: 'web/cpack/lib/y.js', line: 0, row: (() => { const r = good('season'); r[5] = good()[5]; r[6] = 'dry season|season ticket'; return r; })() }];
+  assert.ok(check(two, {}).errs.some(e => e.startsWith('y.js/ví-dụ-trùng-mục-khác') || e.startsWith('y.js/ví-dụ-không-chứa-từ')), 'hai mục dùng chung một câu ví dụ → đỏ');
+  assert.ok(check(two, {}).errs.some(e => e.startsWith('y.js/ví-dụ-trùng-mục-khác')), 'luật ví-dụ-trùng-mục-khác ghi ở mục đến sau');
+  assert.deepEqual(check([two[0], { ...two[0], line: 1 }], {}).errs, [], 'cùng một từ lặp ví dụ (hai nghĩa/loại từ) không tính là trùng mục khác'); }
+
 // baseline chỉ giảm (đếm theo tệp × luật)
 const E = rows => rows.map((row, line) => ({ file: 'web/js/lib/x.js', line, row })), nine = E([good(), ...Array.from({ length: 9 }, () => mut(8, ''))]), k = 'x.js/thiếu-cấp';
 assert.deepEqual(check(E([good(), good('season')]), {}).errs, [], 'kho sạch, baseline rỗng → qua');
