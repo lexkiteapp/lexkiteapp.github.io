@@ -55,5 +55,43 @@ if (!adm.some(([k, v]) => k === 'x-robots-tag' && /noindex/.test(v))) errs.push(
 }
 // Tốc độ: ảnh/clip/font/âm thanh tĩnh phải được trình duyệt giữ lại (mặc định Pages max-age=0 → hỏi lại máy chủ từng file mỗi lượt xem; lỗi live tới 31/10)
 for (const p of ['/audio/*', '/icons/*', '/teach/*', '/fonts/*', '/img/*', '/sfx/*']) { const cc = ((rules.get(p) || []).find(([k]) => k === 'cache-control') || [])[1] || ''; const m = cc.match(/max-age=(\d+)/); if (!m || +m[1] < 3600 || /no-(cache|store)/.test(cc)) errs.push(`${p}: Cache-Control cần max-age ≥ 3600 (đang: ${cc || 'không khai'})`); }
+// Kiểm đột biến 21/12: các lần nới CSP dưới đây từng lọt mọi cổng (chỉ kiểm "có directive", không kiểm giá trị) → ghim giá trị, chỉ siết.
+{
+  const dir = (c, n) => ((c || '').split(';').map(x => x.trim()).find(x => x.startsWith(n + ' ')) || '').split(/\s+/).slice(1);
+  const LOOSE = s => s === '*' || /^(https?|data|blob|filesystem|wss?):$/.test(s) || /^https?:\/\/\*$/.test(s);
+  if (csp) {
+    for (const [d, want] of [['default-src', "'self'"], ['base-uri', "'self'"], ['form-action', "'self'"], ['frame-ancestors', "'self'"], ['object-src', "'none'"]]) { const v = dir(csp, d).join(' '); if (v !== want) errs.push(`/* CSP ${d} phải đúng ${want} (đang: ${v || 'không khai'})`); }
+    const ss = dir(csp, 'script-src');
+    for (const s of ss) if (LOOSE(s) || s === "'unsafe-eval'" || s === "'strict-dynamic'" || s === "'unsafe-hashes'") errs.push(`/* script-src có nguồn nới lỏng: ${s}`);
+    // Thêm host script = mở thêm đường chạy mã trên mọi trang → phải sửa danh sách này có chủ đích (bớt thì cứ bớt)
+    const HOSTS = ['https://connect.facebook.net', 'https://www.youtube.com', 'https://www.gstatic.com', 'https://apis.google.com', 'https://challenges.cloudflare.com', 'https://cdn.jsdelivr.net', 'https://pagead2.googlesyndication.com', 'https://*.googlesyndication.com', 'https://googleads.g.doubleclick.net', 'https://partner.googleadservices.com', 'https://www.googletagservices.com', 'https://adservice.google.com', 'https://static.cloudflareinsights.com'];
+    for (const s of ss) if (/^https?:/.test(s) && !HOSTS.includes(s)) errs.push(`/* script-src có host mới ngoài danh sách đã duyệt: ${s}`);
+    for (const d of ['connect-src', 'frame-src', 'worker-src', 'style-src', 'font-src', 'media-src', 'manifest-src']) for (const s of dir(csp, d)) if (LOOSE(s) && !(d === 'worker-src' && s === 'blob:') && !(d === 'font-src' && s === 'data:') && !(d === 'media-src' && /^(data|blob):$/.test(s))) errs.push(`/* ${d} có nguồn nới lỏng: ${s}`);
+  }
+  // Khung nhúng chéo nguồn (Turnstile /human*, Kokoro add-on /kl*): chỉ các trang mẹ đã biết được nhúng; vé Turnstile/âm thanh chỉ gửi về origin trong danh sách
+  for (const p of ['/human*', '/kl*']) {
+    const c = ((rules.get(p) || []).find(([k]) => k === 'content-security-policy') || [])[1] || '';
+    if (dir(c, 'default-src').join(' ') !== "'none'" || dir(c, 'base-uri').join(' ') !== "'none'") errs.push(`${p}: CSP cần default-src 'none' + base-uri 'none'`);
+    const fa = dir(c, 'frame-ancestors');
+    if (!fa.length) errs.push(`${p}: CSP thiếu frame-ancestors`);
+    for (const s of fa) if (!(s === "'self'" || /^https:\/\/(www\.)?lexkite\.com$/.test(s) || s === 'https://*.lexkite.pages.dev' || /^https?:\/\/localhost(:\*)?$/.test(s) || s === 'capacitor://localhost' || s === 'chrome-extension:' || s === 'moz-extension:')) errs.push(`${p}: frame-ancestors có trang mẹ lạ: ${s}`);
+  }
+  const YES = ['https://lexkite.com', 'https://www.lexkite.com', 'https://pr-12.lexkite.pages.dev', 'http://localhost:8788', 'chrome-extension://' + 'abcdefghijklmnop'.repeat(2), 'moz-extension://0f8fad5b-d9cb-469f-a165-70867728950e'];
+  const NO = ['', '*', 'null', 'https://evil.example', 'https://lexkite.com.evil.example', 'https://evillexkite.com', 'https://lexkitexcom', 'https://wwwxlexkite.com', 'https://pr-1.lexkitexpagesxdev', 'https://lexkite.com@evil.example', 'http://lexkite.com', 'https://lexkite.com/x', 'https://evil.example/?https://lexkite.com', 'https://x.lexkite.pages.dev.evil.example', 'https://a.b.lexkite.pages.dev', 'chrome-extension://short', 'javascript:alert(1)', 'data:text/html,x', 'https://localhost.evil.example', 'https://lexkite.com\nhttps://evil.example'];
+  for (const f of ['human.html', 'kl.html']) {
+    const h = fs.readFileSync(new URL('../../web/' + f, import.meta.url), 'utf8'), m = h.match(/var OK = (\/.+\/);\n/);
+    if (!m) { errs.push(`${f}: không thấy danh sách origin (var OK = /…/)`); continue; }
+    const OK = new RegExp(m[1].slice(1, -1));
+    for (const o of YES) if (!OK.test(o)) errs.push(`${f}: origin hợp lệ bị từ chối: ${o}`);
+    for (const o of NO) if (OK.test(o)) errs.push(`${f}: nhận origin lạ ${JSON.stringify(o)} → trang đó nhúng khung và nhận dữ liệu`);
+    if (!/if \(!OK\.test\(o\) \|\| window\.parent === window/.test(h)) errs.push(`${f}: phải dừng khi origin ngoài danh sách hoặc không được nhúng`);
+    const posts = [...h.matchAll(/parent\.postMessage\(([^;]*)\);/g)].map(x => x[1]);
+    if (!posts.length || posts.some(a => !/,\s*o(,|$)/.test(a))) errs.push(`${f}: mọi parent.postMessage phải gửi đúng origin o (không '*')`);
+  }
+  if (!/e\.source !== window\.parent \|\| e\.origin !== o/.test(fs.readFileSync(new URL('../../web/kl.html', import.meta.url), 'utf8'))) errs.push('kl.html: tin nhắn vào phải kiểm e.source + e.origin');
+  const hj = fs.readFileSync(new URL('../../web/js/human.js', import.meta.url), 'utf8');
+  if (!/e\.source !== f\.contentWindow \|\| e\.origin !== new URL\(FRAME\)\.origin/.test(hj)) errs.push('human.js: vé Turnstile chỉ nhận từ đúng khung (e.source) và đúng origin của FRAME');
+  if (!/const FRAME = [^;]*'https:\/\/lexkite\.com\/human\.html'|FRAME = [^;]*\/human\.html/.test(hj)) errs.push('human.js: FRAME phải trỏ /human.html');
+}
 if (errs.length) { console.error('✗ headers:\n  - ' + errs.join('\n  - ')); process.exit(1); }
 console.log(`✓ headers: ${rules.size} khối, /* đủ ${Object.keys(need).length + 1} header bảo mật`);
