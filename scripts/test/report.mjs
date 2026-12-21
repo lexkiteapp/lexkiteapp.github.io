@@ -540,5 +540,21 @@ ok(R.smartH(72, 0, 0) === 72 && R.smartH(24, 0, 5) === 36 && R.smartH(72, 100, 0
   ok((await call({ op: 'xlate', id: 'LX-1001', text: 'x' })).s === 401 || (await call({ op: 'xlate', id: 'LX-1001', text: 'x' })).s === 403, 'xlate: chỉ quản trị');
 }
 
+// Rà bảo mật 21/12: khách (không Origin, không đăng nhập) không dùng được /api/report để bắn thư cảm ơn tới địa chỉ bất kỳ / làm cạn cầu dao thư
+{
+  mailOk = true; mails.length = 0;
+  const thanks = () => mails.filter(m => m.path === '/user' && /^\[Lexkite\]/.test(m.body.subject || ''));
+  const say = i => good({ notify: true, msg: 'Different honest problem number ' + i + ': the audio button does nothing on lesson ' + i + '.' });
+  for (let i = 0; i < 5; i++) { store.clear(); /* qua phút mới: burst theo phút không phải thứ chặn */ await call({ ...say(i), email: `victim${i}@example.org` }, { ip: '10.9.9.1', origin: '' }); }
+  ok(thanks().length === R.THANKS_IP, `một IP khách: tối đa ${R.THANKS_IP} thư cảm ơn/ngày tới địa chỉ chưa xác minh (đã gửi ${thanks().length}/5)`);
+  ok(sql.prepare("SELECT COUNT(*) AS n FROM report_events WHERE act = 'mail-skipped' AND note = 'limit'").get().n >= 1, 'thư bị giữ lại được ghi mail-skipped · limit (phiếu vẫn lưu)');
+  mails.length = 0;
+  for (let i = 0; i < 3; i++) { store.clear(); await call({ ...say(10 + i), email: 'one.victim@example.org' }, { ip: '10.9.9.' + (10 + i), origin: '' }); }
+  ok(thanks().length === 1 && thanks()[0].body.to === 'one.victim@example.org', `nhiều IP cùng nhắm 1 địa chỉ chưa xác minh: 1 thư/ngày (đã gửi ${thanks().length}/3)`);
+  mails.length = 0; const ME = await idt('u-own-mail', 'own.mail@gmail.com');
+  for (let i = 0; i < 3; i++) { store.clear(); await call(say(20 + i), { ip: '10.9.9.30', token: ME }); }
+  ok(thanks().length === 3 && thanks().every(m => m.body.to === 'own.mail@gmail.com'), `người đăng nhập nhận thư ở email ĐÃ XÁC MINH của chính mình: không bị giới hạn này (${thanks().length}/3)`);
+}
+
 if (fails) { console.error(`✗ report: ${fails}/${n} lỗi`); process.exit(1); }
 console.log(`✓ report: ${n} kiểm tra – tạo, giới hạn tốc độ, mã riêng, quyền quản trị, thư, không lộ dữ liệu cá nhân, gộp trùng, CSV, thống kê, người thật (fail closed)`);

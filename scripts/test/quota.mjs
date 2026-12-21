@@ -292,5 +292,19 @@ const shapeOk = j => JSON.stringify(Object.keys(j).sort()) === JSON.stringify([.
   ok(/X-Lexkite-Human/.test(pre.headers.get('Access-Control-Allow-Headers') || ''), 'contact: CORS cho phép header X-Lexkite-Human (app gốc)');
 }
 
+// Rà bảo mật 21/12: MỘT IP (xoay mã thiết bị, không Origin) không được tự mình đẩy gói neuron dùng chung qua ngưỡng cầu dao – người khác vẫn phải chấm được
+{
+  keepBreaker = true; clearEdge(); sql.exec("DELETE FROM quota_count WHERE k LIKE 'p:%' OR k LIKE 'ps:%'");
+  const ip = freshIp(); let okN = 0, last;
+  for (let i = 0; i < 90; i++) { if (i % 5 === 0) clearEdge(); last = await ai({ dev: dev('hog' + Math.floor(i / 10)), ip, origin: '' }); if (last.s === 200) okN++; }
+  const used = (sql.prepare("SELECT n FROM quota_count WHERE k = 'p:ai'").get() || {}).n || 0;
+  ok(used < Q.BREAKER * Q.PROVIDERS.ai.day, `một IP không chạm được ngưỡng cầu dao AI (đã tiêu ${used}/${Q.BREAKER * Q.PROVIDERS.ai.day} neuron, ${okN} lượt qua)`);
+  ok(okN <= Math.ceil(Q.SHARE * Q.BREAKER * Q.PROVIDERS.ai.day / 120) && last.s === 429 && last.j.msg === 'quota.daily' && shapeOk(last.j), `IP đó bị chặn ở phần của mình (quota.daily), ${okN} lượt`);
+  clearEdge(); const v = await ai({ tk: await tok('victim-share-1', 'victim.share@gmail.com'), ip: freshIp() });
+  ok(v.s === 200, 'người học khác (IP khác) vẫn chấm được sau khi 1 IP dùng hết phần: ' + v.s + ' ' + (v.j.msg || ''));
+  clearEdge(); const boss = await ai({ tk: await tok('admin1', 'boss@lexkite.com'), ip });
+  ok(boss.s === 200, 'tài khoản không giới hạn không bị tính phần theo IP');
+  sql.exec("DELETE FROM quota_count WHERE k LIKE 'p:%' OR k LIKE 'ps:%'"); keepBreaker = false;
+}
 console.log(fails ? `✗ quota: ${fails}/${n} kiểm tra lỗi` : `✓ quota: ${n} kiểm tra – người thật (vé/cờ/contact fail closed), bậc, danh sách không giới hạn, burst/ngày, chặn theo IP, cầu dao, dạng 429, quản trị, khóa tự động`);
 process.exit(fails ? 1 : 0);

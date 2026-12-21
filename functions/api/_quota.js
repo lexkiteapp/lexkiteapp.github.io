@@ -40,6 +40,9 @@ export const PROVIDERS = {
   mail: { infra: 'mail', day: 100, unit: 'mail' },
 };
 export const BREAKER = 0.8;
+// Phần tối đa của ngưỡng cầu dao mà MỘT IP được tiêu mỗi ngày (rà bảo mật 21/12): trước đây 1 IP xoay mã thiết bị chấm 90 bài × 120 = 10.800 neuron > ngưỡng 8.000
+// → tắt AI của MỌI người tới 0h UTC. Đếm ở khóa 'ps:<nhà cung cấp>|<ip>' (take() cộng `cost` của tính năng, cùng batch); vượt → 429 quota.daily cho riêng IP đó.
+export const SHARE = 0.5;
 export const STRIKE = { denies: 20, windowSec: 600, strikes: 3, baseMin: 15, maxMin: 7 * 1440 };
 const STATE_TTL = 60e3, MARK_MAX = 600;
 const MSG_KEYS = ['quota.daily', 'quota.burst', 'quota.busy', 'quota.blocked'];
@@ -185,11 +188,13 @@ export async function gate(request, env, feature, opt = {}) {
     // Tính lượt ngày (store 'd1') + đọc bộ đếm nhà cung cấp trong CÙNG 1 batch D1. Vượt → q.res = 429.
     async take(n = 1) {
       if (!db) return q;
-      const pk = (c.providers || []).map(p => 'p:' + p), counted = !unlimited && c.store === 'd1';
-      let res; try {
+      const pk = (c.providers || []).map(p => 'p:' + p), counted = !unlimited && c.store === 'd1', mine = unlimited ? [] : c.providers || [];
+      let res, at = 0; try {
         await setupQuota(db); const stm = [];
         if (counted) { stm.push(db.prepare(UP).bind(feature + '|' + id, day, n)); if (ip !== id) stm.push(db.prepare(UP).bind(feature + '|' + ip, day, n)); }
+        at = stm.length;
         if (pk.length) stm.push(db.prepare(`SELECT k, n FROM quota_count WHERE day = ? AND k IN (${pk.map(() => '?').join(', ')})`).bind(day, ...pk));
+        for (const p of mine) stm.push(db.prepare(UP).bind('ps:' + p + '|' + ip, day, c.cost || 1)); // phần của IP này trong gói dùng chung (SHARE)
         if (counted && Math.random() < 0.005) stm.push(db.prepare('DELETE FROM quota_count WHERE day < ?').bind(dayKey(now - 8 * DAY))); // dọn lười
         if (!stm.length) return q;
         res = await db.batch(stm);
@@ -201,6 +206,7 @@ export async function gate(request, env, feature, opt = {}) {
         if (ipN > ipDay) { await mark(`qx:${feature}:${ip}`, ttl, String(reset)); return q.deny('quota.daily', reset); }
         q.left = Math.max(0, perDay - idN);
       }
+      for (let i = 0; i < mine.length; i++) if (((rows(res[at + 1 + i])[0] || {}).n || 0) > SHARE * BREAKER * PROVIDERS[mine[i]].day) return q.deny('quota.daily', reset); // IP này đã tiêu hết phần của mình trong gói dùng chung
       return q;
     },
     // Nhà cung cấp p đã dùng ≥ 80% gói miễn phí hôm nay? (keys: số khóa khi trần tính theo khóa)

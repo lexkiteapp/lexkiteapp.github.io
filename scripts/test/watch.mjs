@@ -104,5 +104,14 @@ r = await get('op=nope'); ok(r.s === 400, 'op lạ → 400');
 for (let i = 0; i < 21; i++) r = await get('op=search&q=spam' + i, env, '9.9.9.9');
 ok(r.j.why === 'rate' && r.j.fallback, 'giới hạn tốc độ tìm theo IP');
 
+// Rà bảo mật 21/12: một IP không tự tiêu hết trần tìm kiếm YouTube của cả site – qua nhiều cửa sổ 10 phút vẫn chỉ được SEARCH_IP_DAY lượt gọi API/ngày
+{
+  const big = { ...env, WATCH_SEARCH_UNITS: '999999' }, c0 = calls.filter(u => u.includes('/youtube/v3/search')).length; let rr;
+  for (let i = 0; i < 60; i++) { if (i % 20 === 0) for (const k of [...store.keys()]) if (String(k).includes('watch-search%3A')) store.delete(k); /* sang cửa sổ 10 phút mới */ rr = await get('op=search&q=hog%20topic%20' + i, big, '7.7.7.7'); }
+  const used = calls.filter(u => u.includes('/youtube/v3/search')).length - c0;
+  ok(used <= A.SEARCH_IP_DAY && rr.j.why === 'rate' && rr.j.fallback, `một IP: tối đa ${A.SEARCH_IP_DAY} lượt gọi YouTube/ngày (đã gọi ${used}/60)`);
+  const v = await get('op=search&q=another%20learner%20query', big, '7.7.7.8'); ok(!v.j.fallback && v.j.items.length === 1, 'IP khác vẫn tìm được');
+}
+
 console.log(fails ? `✗ watch: ${fails}/${n} lỗi` : `✓ watch: ${n} kiểm tra`);
 process.exit(fails ? 1 : 0);

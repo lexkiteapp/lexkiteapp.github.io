@@ -40,6 +40,7 @@ Không đi qua module: file tĩnh, dữ liệu từ điển, bài học, ôn t�
 
 - **id**: `u:<uid>` (Firebase ID token hợp lệ) → `d:<mã thiết bị>` (header `X-Lexkite-Device`, 16–64 ký tự ngẫu nhiên, `UI.dev()` sinh và lưu ở `localStorage['lk.dev']`) → `i:<IP băm>`.
 - **IP**: luôn đếm thêm theo IP đã băm SHA-256 (không lưu IP gốc; IPv6 gộp theo /64). Trần IP = `ipx × mức cao nhất của các bậc` → xoay mã thiết bị không lách được.
+- **Phần của một IP trong gói dùng chung** (21/12): mỗi IP tiêu tối đa `SHARE` = 50% ngưỡng cầu dao của nhà cung cấp mỗi ngày (khóa `ps:<nhà cung cấp>|<ip>`, cộng `cost` ở `take()`); vượt → `quota.daily` cho riêng IP đó, người khác không bị "bận". Thư cảm ơn báo lỗi tới địa chỉ chưa xác minh: `THANKS_IP` = 2/IP/ngày, 1/địa chỉ/ngày (`report.js`). Tìm YouTube trượt đệm: `SEARCH_IP_DAY` = 20/IP/ngày (`watch.js`).
 - **Bậc**: `anon` (khách) < `free` (đã đăng nhập) < `unlimited`.
   `unlimited` = email đã xác minh trong `ADMIN_EMAILS` hoặc `UNLIMITED_EMAILS` (biến môi trường Pages, danh sách email cách nhau bởi dấu phẩy) hoặc id trong bảng `quota_allow` (`e:email`, `u:uid`, `d:thiết bị`, `i:IP băm`).
   Không giới hạn = bỏ qua hạn mức theo người/IP và khóa; cầu dao nhà cung cấp vẫn áp dụng (không thể vượt gói miễn phí).
