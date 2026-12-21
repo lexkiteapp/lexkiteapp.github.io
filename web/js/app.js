@@ -1118,6 +1118,8 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
   })();
   // Các module khác (study.js, reading.js) đăng ký route rồi mới vẽ trang đầu tiên
   // Chỉ vẽ trang khi mọi module (study, grammar, pron, plan…) đã tải xong
+  // Vào từ trang đích /go (đã xem giới thiệu + làm quiz + bấm CTA, build-go.mjs gắn src=go): bỏ màn Welcome lặp lại, vào thẳng thiết lập (Back ở bước đầu vẫn về Welcome; Đăng nhập có ở bước đầu). Tắt: config go_skip '0' hoặc lk.goSkip '0'
+  const goSkip = () => { try { return /[?&]src=go\b/.test(location.search) && localStorage.getItem('lk.goSkip') !== '0' && !ux1Off(ux1Cfg().go_skip); } catch (e) { return false; } };
   const boot = async () => {
     await Promise.all([App.ready, I18N.whenReady && I18N.whenReady()]); // từ điển ngôn ngữ nạp xong rồi mới vẽ (không lẫn tiếng Việt)
     clearTimeout(bootDog);
@@ -1125,7 +1127,7 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
     const fresh = !hasData();
     if (!Store.sandbox) try { fresh ? localStorage.removeItem('lk.onb') : localStorage.setItem('lk.onb', '1'); } catch (e) { /* bỏ qua */ } // sandbox: dữ liệu thử tách riêng → không ghi gợi ý (lk.onb… APP-NOTES §84
     if (!fresh) document.body.classList.remove('bare');
-    if (fresh && /^(#\/?(home)?)?$/.test(location.hash)) { App.replaceHash('#/welcome'); addEventListener('pointerdown', App.prefetchAll, { once: true }); return; }
+    if (fresh && /^(#\/?(home)?)?$/.test(location.hash)) { goSkip() ? App.replaceHash('#/welcome/setup') : App.replaceHash('#/welcome'); addEventListener('pointerdown', App.prefetchAll, { once: true }); return; }
     // Đang trong phiên học → vẽ lại sẽ mất phiên (App.routeHeld)
     if (!routeSeq || !App.routeHeld()) route();
     App.prefetchAll();

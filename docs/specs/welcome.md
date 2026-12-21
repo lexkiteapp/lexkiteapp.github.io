@@ -13,6 +13,7 @@
 
 Thay bằng `location.replace`, để nút Back không kẹt vòng lặp. Đổi kế hoạch sau này vẫn ở Cài đặt và Hôm nay, không dùng lại thiết lập.
 
+- **Vào từ trang đích `/go` (21/12):** CTA của `/go/<lang>/` gắn `src=go`; máy mới mở `/app/?…src=go` (không hash hoặc `#/home`) được thay thẳng bằng `#/welcome/setup` – họ vừa xem giới thiệu, làm quiz và bấm CTA, không lặp màn Welcome (bớt 1 màn + 1 chạm). Back ở bước đầu vẫn về Welcome; Đăng nhập và đổi ngôn ngữ có ở bước đầu. Tắt: config `go_skip` `'0'` (áp khi máy đã có `lk.cfg` – trang tĩnh có quảng cáo nạp sẵn; máy chưa có thì hiệu lực từ lượt sau) hoặc `lk.goSkip` `'0'`. Test `go-skip-welcome`.
 - **Deep link:** người mới mở `#/dict/x`, `#/tests`, `#/review`… thì thấy đúng trang đó. Chỉ `/`, `#/home`, `#/welcome` mới dẫn về Welcome (giữ phép boot ở `app.js`).
 - **Đổi ngôn ngữ giữa chừng:** `I18N.set` tải lại trang. Lựa chọn và bước hiện tại nằm ở `sessionStorage` `lk.onbPick`, nên quay lại đúng bước với đủ lựa chọn. Thẻ thử nhanh về mặt trước. Xoá khoá khi xong thiết lập.
 - **Đăng nhập giữa thiết lập:** sau khi gộp, nếu tài khoản có dữ liệu thì về `#/home`, không hỏi tiếp. Nếu tài khoản trống thì ở lại đúng bước, không đánh dấu `onboarded` (bản cũ bỏ qua cả thiết lập). Huỷ đăng nhập: giữ nguyên màn.
