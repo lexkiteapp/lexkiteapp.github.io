@@ -55,7 +55,7 @@ export function rules(row) {
 export const fileRules = (file, row) => (/(?:^|\/)web\/cpack\//.test(String(file).replace(/\\/g, '/')) && !String(row[6] ?? '').trim() ? ['thiếu-cụm'] : []);
 function scan(entries) {
   const cnt = {}, sample = {}, exOf = new Map(); // ví dụ (đã chuẩn hoá) → từ đầu mục đầu tiên dùng nó
-  const dupEx = row => { const k = lc(row[5]).replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' '), w = lc(row[0]); if (k.split(' ').length < 4) return []; if (exOf.has(k) && exOf.get(k) !== w) return ['ví-dụ-trùng-mục-khác']; exOf.set(k, w); return []; };
+  const dupEx = row => { const k = lc(row[5]).replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' '), w = lc(row[0]); if (k.split(' ').length < 4) return []; const o = exOf.get(k); if (o === undefined) { exOf.set(k, w); return []; } return o === w || ` ${w} `.includes(` ${o} `) || ` ${o} `.includes(` ${w} `) ? [] : ['ví-dụ-trùng-mục-khác']; }; // cụm chứa chính từ đầu mục (pose / pose a threat) được chung ví dụ
   for (const { file, line, row } of entries) for (const rule of [...rules(row), ...fileRules(file, row), ...dupEx(row)]) { const k = `${path.basename(file)}/${rule}`; cnt[k] = (cnt[k] || 0) + 1; (sample[k] ||= []).length < 3 && sample[k].push(`${row[0]} (dòng ${line + 1})`); }
   return { cnt, sample };
 }

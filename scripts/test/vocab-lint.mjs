@@ -48,7 +48,9 @@ assert.deepEqual(rules((() => { const r = good('raise awareness'); r[1] = ''; r[
 { const two = [{ file: 'web/cpack/lib/x.js', line: 0, row: good() }, { file: 'web/cpack/lib/y.js', line: 0, row: (() => { const r = good('season'); r[5] = good()[5]; r[6] = 'dry season|season ticket'; return r; })() }];
   assert.ok(check(two, {}).errs.some(e => e.startsWith('y.js/ví-dụ-trùng-mục-khác') || e.startsWith('y.js/ví-dụ-không-chứa-từ')), 'hai mục dùng chung một câu ví dụ → đỏ');
   assert.ok(check(two, {}).errs.some(e => e.startsWith('y.js/ví-dụ-trùng-mục-khác')), 'luật ví-dụ-trùng-mục-khác ghi ở mục đến sau');
-  assert.deepEqual(check([two[0], { ...two[0], line: 1 }], {}).errs, [], 'cùng một từ lặp ví dụ (hai nghĩa/loại từ) không tính là trùng mục khác'); }
+  assert.deepEqual(check([two[0], { ...two[0], line: 1 }], {}).errs, [], 'cùng một từ lặp ví dụ (hai nghĩa/loại từ) không tính là trùng mục khác');
+  const col = good('good harvest'); col[1] = ''; col[2] = 'collocation'; col[5] = good()[5]; col[6] = 'a good harvest|good harvest year';
+  assert.ok(!check([two[0], { file: 'web/cpack/lib/y.js', line: 0, row: col }], {}).errs.some(e => e.includes('ví-dụ-trùng-mục-khác')), 'cụm chứa chính từ đầu mục được dùng chung ví dụ với từ đó'); }
 
 // baseline chỉ giảm (đếm theo tệp × luật)
 const E = rows => rows.map((row, line) => ({ file: 'web/js/lib/x.js', line, row })), nine = E([good(), ...Array.from({ length: 9 }, () => mut(8, ''))]), k = 'x.js/thiếu-cấp';

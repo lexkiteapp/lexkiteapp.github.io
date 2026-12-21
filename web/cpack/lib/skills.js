@@ -222,7 +222,7 @@ add('linking', 'Từ nối & liên kết câu', '🧷', 'Cohesive devices cho Wr
 ], 'writing');
 
 add('collocations', 'Collocation band 7+', '🧩', 'Cụm từ học thuật kết hợp tự nhiên – nâng điểm Lexical Resource trong Writing Task 2', [
-['pose a threat', '/pəʊz ə θret/', 'collocation', 'gây ra mối đe dọa', 'to be a possible danger to someone or something; usually "pose a threat to"', 'Invasive species pose a threat to native wildlife on the islands.', 'pose a serious threat to', 'endanger|threaten', 'C1', '⚠️', '/poʊz ə θret/'],
+['pose a threat', '/pəʊz ə θret/', 'collocation', 'gây ra mối đe dọa', 'to be a possible danger to someone or something; usually "pose a threat to"', 'Rising sea levels pose a serious threat to coastal cities.', 'pose a serious threat to', 'endanger|threaten', 'C1', '⚠️', '/poʊz ə θret/'],
 ['play a pivotal role', '/ˌpleɪ ə ˌpɪvətl ˈrəʊl/', 'collocation', 'đóng vai trò then chốt', 'to be extremely important in making something happen; "in + noun/-ing"', 'Teachers play a pivotal role in shaping young people\'s values.', 'play a pivotal role in', 'be crucial to|be central to', 'C1', '🎭', '/ˌpleɪ ə ˌpɪvətl ˈroʊl/'],
 ['raise awareness', '/reɪz əˈweənəs/', 'collocation', 'nâng cao nhận thức', 'to make more people know about a problem or issue; often "of/about"', 'Campaigns on social media can raise awareness of mental health issues.', 'raise public awareness of', 'educate the public|draw attention to', 'B2', '📢', '/reɪz əˈwernəs/'],
 ['address the issue', '/əˈdres ðə ˈɪʃuː/', 'collocation', 'giải quyết vấn đề', 'to start dealing with a problem in a serious way', 'Governments must address the issue of youth unemployment urgently.', 'address the issue of', 'deal with|tackle', 'C1', '🛠️', '/ˈædres ðə ˈɪʃuː/'],
