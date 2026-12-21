@@ -3,7 +3,8 @@
     "tools": "Alat bahasa Inggris gratis",
     "levelTest": "Tes level bahasa Inggris",
     "toeic": "Latihan TOEIC Part 5",
-    "band": "Kalkulator Band IELTS"
+    "band": "Kalkulator Band IELTS",
+    "toefl": "Latihan TOEFL Reading"
   },
   "test": {
     "title": "Tes level bahasa Inggris gratis (CEFR A1–C2) – 15 menit, hasil instan",
@@ -156,5 +157,20 @@
     "honestH": "Yang bisa dan tidak bisa ditunjukkan kalkulator ini",
     "honest": "Kalkulator ini menunjukkan perkiraan hasil latihanmu, bukan skor resmi. Band Writing dan Speaking butuh penguji atau guru berpengalaman. Pakai hasilnya untuk menentukan apa yang perlu dilatih berikutnya, lalu pastikan levelmu dengan tes simulasi penuh berwaktu.",
     "otherTool": "Cari tahu level bahasa Inggrismu (A1–C2) lewat tes level gratis"
+  },
+  "toefl": {
+    "title": "Latihan TOEFL iBT Reading online gratis, dengan pembahasan",
+    "desc": "Latihan gratis TOEFL iBT Reading (Read in Daily Life dan Academic Passage): {n} soal orisinal dari {u} bacaan, penilaian langsung, dan pembahasan setiap jawaban. Tanpa daftar.",
+    "h1": "Latihan TOEFL Reading: teks sehari-hari dan bacaan akademik",
+    "lead": "Setiap sesi berisi satu bacaan pendek bergaya bagian Reading TOEFL iBT yang baru (format Januari 2026) beserta soal pilihan gandanya. Baca teks, jawab, lalu baca pembahasannya.",
+    "facts": ["Satu bacaan per sesi", "{n} soal dari {u} bacaan", "Pembahasan setiap jawaban", "Gratis · tanpa daftar"],
+    "passage": "Bacaan",
+    "tipsH": "Cara membaca teks TOEFL lebih cepat",
+    "tips": ["Baca soal dulu, lalu pindai teks untuk mencari jawabannya. Pada soal NOT atau EXCEPT, coret setiap pilihan yang disebut dalam teks.", "Pada soal kosakata dalam konteks, baca ulang kalimat di sekitar kata itu dan coba setiap pilihan sebagai penggantinya; makna yang cocok dengan seluruh kalimat adalah jawabannya.", "Jangan memilih jawaban hanya karena menyalin kata dari teks; jawaban yang benar biasanya <i>memparafrasekan</i> teks."],
+    "aboutH": "Tentang soal-soal ini",
+    "about": "Semua bacaan dan soal adalah karya orisinal tim Lexkite dengan gaya bagian Reading TOEFL iBT. TOEFL dan TOEFL iBT adalah merek dagang terdaftar milik ETS; latihan ini tidak didukung oleh ETS.",
+    "fullH": "Ingin latihan TOEFL yang lengkap?",
+    "full": "Aplikasi Lexkite juga punya tugas Listening, Writing, dan Speaking serta latihan Complete the Words, semuanya dalam format TOEFL baru.",
+    "openApp": "Latihan TOEFL di aplikasi"
   }
 }

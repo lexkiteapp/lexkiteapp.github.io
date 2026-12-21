@@ -3,7 +3,8 @@
     "tools": "Ferramentas grátis de inglês",
     "levelTest": "Teste de nível de inglês",
     "toeic": "Prática TOEIC Part 5",
-    "band": "Calculadora de nota IELTS"
+    "band": "Calculadora de nota IELTS",
+    "toefl": "Simulado TOEFL Reading"
   },
   "test": {
     "title": "Teste de nível de inglês grátis (CEFR A1–C2) – 15 min, resultado na hora",
@@ -156,5 +157,20 @@
     "honestH": "O que esta calculadora pode e não pode dizer",
     "honest": "Ela mostra onde um resultado de treino provavelmente ficaria, não é uma nota oficial. As bandas de Writing e Speaking precisam de um examinador ou de um professor experiente. Use o resultado para decidir o que praticar e confirme seu nível com um simulado completo e cronometrado.",
     "otherTool": "Descubra seu nível de inglês (A1–C2) com o teste de nível gratuito"
+  },
+  "toefl": {
+    "title": "Simulado TOEFL iBT Reading online – grátis, com explicações",
+    "desc": "Simulado grátis de TOEFL iBT Reading (Read in Daily Life e Academic Passage): {n} questões originais em {u} textos, correção na hora e explicação de cada resposta. Sem cadastro.",
+    "h1": "Simulado TOEFL Reading: textos do dia a dia e textos acadêmicos",
+    "lead": "Cada série é um texto curto no estilo da nova seção Reading do TOEFL iBT (formato de janeiro de 2026), com suas questões de múltipla escolha. Leia o texto, responda e leia a explicação.",
+    "facts": ["Um texto por série", "{n} questões em {u} textos", "Explicação de cada resposta", "Grátis · sem cadastro"],
+    "passage": "Texto",
+    "tipsH": "Como ler os textos do TOEFL mais rápido",
+    "tips": ["Leia primeiro as perguntas e depois passe os olhos pelo texto atrás das respostas. Nas perguntas NOT ou EXCEPT, risque cada opção que o texto menciona.", "Nas perguntas de vocabulário em contexto, releia a frase em volta da palavra e teste cada opção no lugar dela; vale o sentido que combina com a frase inteira.", "Não escolha uma opção só porque ela repete palavras do texto; a resposta certa costuma <i>parafrasear</i> o texto."],
+    "aboutH": "Sobre estas questões",
+    "about": "Todos os textos e questões são originais e foram escritos pela equipe Lexkite no estilo da seção Reading do TOEFL iBT. TOEFL e TOEFL iBT são marcas registradas da ETS; este simulado não tem o aval da ETS.",
+    "fullH": "Quer o treino completo de TOEFL?",
+    "full": "O app Lexkite também tem tarefas de Listening, Writing e Speaking e treino de Complete the Words, tudo no novo formato do TOEFL.",
+    "openApp": "Treine TOEFL no app"
   }
 }

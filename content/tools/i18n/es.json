@@ -3,7 +3,8 @@
     "tools": "Herramientas gratis de inglés",
     "levelTest": "Test de nivel de inglés",
     "toeic": "Práctica TOEIC Part 5",
-    "band": "Calculadora de nota IELTS"
+    "band": "Calculadora de nota IELTS",
+    "toefl": "Práctica TOEFL Reading"
   },
   "test": {
     "title": "Test de nivel de inglés gratis (CEFR A1–C2) – 15 min, al instante",
@@ -156,5 +157,20 @@
     "honestH": "Qué puede y qué no puede decirte esta calculadora",
     "honest": "Te muestra dónde caería probablemente un resultado de práctica, no es una nota oficial. Las bandas de Writing y Speaking necesitan un examinador o un profesor con experiencia. Usa el resultado para decidir qué practicar y confirma tu nivel con un simulacro completo con tiempo.",
     "otherTool": "Descubre tu nivel de inglés (A1–C2) con el test de nivel gratuito"
+  },
+  "toefl": {
+    "title": "Test de práctica TOEFL iBT Reading online – gratis, con explicaciones",
+    "desc": "Práctica gratis de TOEFL iBT Reading (Read in Daily Life y Academic Passage): {n} preguntas originales sobre {u} textos, corrección al instante y una explicación para cada respuesta. Sin registro.",
+    "h1": "Práctica TOEFL Reading: textos cotidianos y pasajes académicos",
+    "lead": "Cada serie es un texto breve al estilo de la nueva sección Reading del TOEFL iBT (formato de enero de 2026), con sus preguntas de opción múltiple. Lee el texto, responde y lee la explicación.",
+    "facts": ["Un texto por serie", "{n} preguntas sobre {u} textos", "Explicación de cada respuesta", "Gratis · sin registro"],
+    "passage": "Texto",
+    "tipsH": "Cómo leer más rápido los textos del TOEFL",
+    "tips": ["Lee primero las preguntas y luego recorre el texto en busca de las respuestas. En las preguntas NOT o EXCEPT, tacha cada opción que el texto menciona.", "En las preguntas de vocabulario en contexto, relee la frase que rodea la palabra y prueba cada opción en su lugar; gana el significado que encaja en toda la frase.", "No elijas una opción solo porque repite palabras del texto; la respuesta correcta suele <i>parafrasear</i> el texto."],
+    "aboutH": "Sobre estas preguntas",
+    "about": "Todos los textos y preguntas son originales y los escribió el equipo de Lexkite al estilo de la sección Reading del TOEFL iBT. TOEFL y TOEFL iBT son marcas registradas de ETS; esta práctica no cuenta con el respaldo de ETS.",
+    "fullH": "¿Quieres la práctica completa de TOEFL?",
+    "full": "La app de Lexkite también tiene tareas de Listening, Writing y Speaking y práctica de Complete the Words, todo en el nuevo formato del TOEFL.",
+    "openApp": "Practica TOEFL en la app"
   }
 }

@@ -24,6 +24,11 @@
 ## 3. Quiz TOEIC Part 5
 - 210 câu Part 5 tự soạn của app (`web/js/toeic/reading*.js`) + lời giải theo ngôn ngữ (`web/i18n/explain/<lang>.json`, vi = gốc) → `dist/data/tools/toeic5-<lang>.json`. Lượt 10 câu, ưu tiên câu chưa gặp.
 
+## 3b. Quiz TOEFL iBT Reading (SEO #10)
+- `/<lang>/<toefl-reading-practice>/` (slug trong `tools-links.mjs`, TOOL_SLUGS.toefl): 60 bài đọc (Read in Daily Life + Academic Passage) × 5 câu = 300 câu tự soạn của app (`web/cpack/toefl/data*.js`, bỏ Complete the Words) + lời giải đã dịch cùng bảng `web/i18n/explain/<lang>.json` → `dist/data/tools/toefl-<lang>.json` (units). Một lượt = 1 bài đọc + 5 câu của nó.
+- Dùng lại `web/js/tools/toeic5.js` (khóa `ks`/`hit` + `units` trong dữ liệu trang), khối chuỗi `toefl` + `nav.toefl` trong `content/tools/i18n/<lang>.json`; trang mẫu có bài đọc + 3 câu + lời giải (Quiz JSON-LD). Listening (470 câu) cần âm thanh → chưa làm công cụ web.
+- `TOEFL_COUNT` (tools-links.mjs) = số câu/bài hiển thị ở hộp blog; test kiểm khớp dữ liệu thật.
+
 ## 4. SEO
 - JSON-LD: bài test = WebApplication + Quiz (educationalAlignment CEFR); cấp độ = WebPage + DefinedTerm; TOEIC = Quiz (3 câu mẫu, acceptedAnswer + giải thích) + WebApplication; mọi trang BreadcrumbList. Không FAQPage (SEO-ARCH §2).
 - hreflang 15 + x-default (en) hai chiều; `sitemap-tools.xml` (tự vào sitemap index).

@@ -3,7 +3,8 @@
     "tools": "Công cụ tiếng Anh miễn phí",
     "levelTest": "Kiểm tra trình độ tiếng Anh",
     "toeic": "Luyện TOEIC Part 5",
-    "band": "Tính điểm IELTS"
+    "band": "Tính điểm IELTS",
+    "toefl": "Luyện TOEFL Reading"
   },
   "test": {
     "title": "Kiểm tra trình độ tiếng Anh miễn phí (CEFR A1–C2) – 15 phút, có kết quả ngay",
@@ -156,5 +157,20 @@
     "honestH": "Công cụ này làm được và không làm được gì",
     "honest": "Công cụ cho biết kết quả luyện tập của bạn có thể rơi vào mức nào, không phải điểm chính thức. Band Writing và Speaking cần giám khảo hoặc giáo viên có kinh nghiệm chấm. Hãy dùng kết quả để chọn nội dung cần luyện tiếp, rồi kiểm tra lại trình độ bằng một bài thi thử đầy đủ có bấm giờ.",
     "otherTool": "Tìm trình độ tiếng Anh (A1–C2) với bài kiểm tra trình độ miễn phí"
+  },
+  "toefl": {
+    "title": "Luyện TOEFL iBT Reading online miễn phí, có giải thích đáp án",
+    "desc": "Luyện miễn phí TOEFL iBT Reading (Read in Daily Life và Academic Passage): {n} câu tự biên soạn trên {u} bài đọc, chấm điểm ngay và giải thích từng đáp án. Không cần đăng ký.",
+    "h1": "Luyện TOEFL Reading: văn bản đời thường và bài đọc học thuật",
+    "lead": "Mỗi lượt là một bài đọc ngắn theo dạng phần Reading mới của TOEFL iBT (định dạng từ tháng 1/2026), kèm các câu trắc nghiệm. Đọc bài, trả lời rồi xem phần giải thích.",
+    "facts": ["Mỗi lượt một bài đọc", "{n} câu trên {u} bài đọc", "Giải thích mọi đáp án", "Miễn phí · không đăng ký"],
+    "passage": "Bài đọc",
+    "tipsH": "Cách đọc bài TOEFL nhanh hơn",
+    "tips": ["Đọc câu hỏi trước, rồi lướt bài đọc để tìm đáp án. Với câu NOT hoặc EXCEPT, hãy gạch mọi phương án được nhắc trong bài.", "Với câu từ vựng trong ngữ cảnh, đọc lại câu chứa từ đó và thử thay bằng từng phương án; nghĩa hợp với cả câu là đáp án.", "Đừng chọn phương án chỉ vì nó lặp lại từ trong bài; đáp án đúng thường <i>diễn đạt lại</i> nội dung của bài."],
+    "aboutH": "Về bộ câu hỏi này",
+    "about": "Mọi bài đọc và câu hỏi đều do đội ngũ Lexkite tự biên soạn theo dạng phần TOEFL iBT Reading. TOEFL và TOEFL iBT là nhãn hiệu đã đăng ký của ETS; bài luyện này không được ETS bảo trợ.",
+    "fullH": "Muốn luyện TOEFL đầy đủ?",
+    "full": "App Lexkite còn có bài Listening, Writing, Speaking và Complete the Words, tất cả theo định dạng TOEFL mới.",
+    "openApp": "Luyện TOEFL trong app"
   }
 }
