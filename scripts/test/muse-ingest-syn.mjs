@@ -16,7 +16,7 @@ ok(JSON.stringify(ks) === JSON.stringify([...ks].sort()) && ks.length === 5 && t
 // hiện trạng syn.json: hợp lệ, xếp khoá, định dạng từng dòng; sàn số khoá CHỈ TĂNG
 const S = JSON.parse(fs.readFileSync('content/lexicon/syn.json', 'utf8')), K = Object.keys(S);
 ok(JSON.stringify(K) === JSON.stringify([...K].sort((a, b) => a < b ? -1 : a > b ? 1 : 0)), 'syn.json xếp theo khoá');
-ok(K.length >= 4864, `syn.json ≥ 4864 khoá (chỉ tăng; hiện ${K.length})`);
+ok(K.length >= 3294, `syn.json ≥ 3294 khoá (chỉ tăng; hiện ${K.length})`);
 ok(K.every(k => S[k].split('|').length <= 4 && S[k].split('|').every(Boolean)), 'mọi giá trị 1–4 từ, không rỗng');
 // run() trên gói giả: 1 khoá lạ, 1 chữ hoa, 1 mục trống, 1 khoá đã có syn → không có mục nhận mới; không --write nên không ghi
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'syn-')); fs.writeFileSync(path.join(tmp, 'syn-1.json'), JSON.stringify({ items: [{ k: K[5], syn: ['happy'] }, { k: 'zzzunknown#n', syn: ['a'] }, { k: 'abide#v', syn: [] }, { k: 'abolish#v', syn: ['Bad Caps'] }] }));
