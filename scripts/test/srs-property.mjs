@@ -81,5 +81,68 @@ for (let i = 0; i < 100; i++) { const r = seeded(i + 99), c = { ef: 1.3 + r() * 
   for (let k = 0; k < 6; k++) { c = SRS.review({ ...c }, 2, now, true); if (c.reps > 0) got.push(c.interval); now = c.reps > 0 ? now + c.interval * DAY : now + 10 * MIN; }
   if (got.join() !== '4,14,44,125,328') fail(`FSRS-5 vector tham chiếu: khoảng ôn Nhớ×6 = ${got.join()} (đặc tả 4,14,44,125,328)`);
 }
+// Tham chiếu FSRS-5 cho MỌI nhánh của SRS.review (Quên/Khó/Nhớ/Dễ × thẻ mới · bước học · ôn theo ngày · quên · học lại; ôn sớm/đúng hạn/trễ; r = 0,8/0,9/0,95).
+// (a) máy trạng thái tham chiếu viết độc lập, cấu hình bước của py-fsrs (học 1 → 10 phút, học lại 10 phút) phải ra đúng vector công bố có nhánh Quên:
+//     Nhớ×6, Quên×2, Nhớ×5 → 0,4,14,44,125,328,0,0,7,16,34,71,142 – tức công thức quên + ngắn hạn của bản tham chiếu đúng đặc tả;
+// (b) lõi so từng bước với bản tham chiếu theo cấu hình bước của app (học và học lại đều 1 → 10 phút; Khó 6/10 phút; Dễ ra ngay ≥ 2 ngày; Khó ≤ Nhớ < Dễ; trần 3650 ngày).
+{
+  const w = [0.40255, 1.18385, 3.173, 15.69105, 7.1949, 0.5345, 1.4604, 0.0046, 1.54575, 0.1192, 1.01925, 1.9395, 0.11, 0.29605, 2.2698, 0.2315, 2.9898, 0.51655, 0.6621];
+  const cl = d => Math.min(10, Math.max(1, d)), R = (t, S) => 1 / Math.sqrt(1 + 19 / 81 * t / S), I = (S, r) => S * 81 / 19 * (1 / (r * r) - 1);
+  const D0 = G => cl(w[4] - Math.exp(w[5] * (G - 1)) + 1), nD = (D, G) => cl(w[7] * D0(4) + (1 - w[7]) * (D - w[6] * (G - 3) * (10 - D) / 9));
+  const Sr = (D, S, r, G) => S * (1 + Math.exp(w[8]) * (11 - D) * S ** -w[9] * (Math.exp(w[10] * (1 - r)) - 1) * (G === 2 ? w[15] : 1) * (G === 4 ? w[16] : 1));
+  const Sf = (D, S, r) => Math.min(S, w[11] * D ** -w[12] * ((S + 1) ** w[13] - 1) * Math.exp(w[14] * (1 - r))), Ss = (S, G) => S * Math.exp(w[17] * (G - 3 + w[18]));
+  // (a) vector công bố – cấu hình bước py-fsrs, ôn đúng hạn
+  { let st = 0, step = 0, S, D, ivl = 0; const hist = [];
+    for (const G of [3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 3]) {
+      if (st === 0) { S = w[G - 1]; D = D0(G); st = 1; step = 1; }
+      else if (st === 1 || st === 3) { S = Ss(S, G); D = nD(D, G); if (G === 1) step = 0; else if (step >= (st === 1 ? 1 : 0)) { st = 2; ivl = Math.max(1, Math.round(I(S, 0.9))); } else step++; }
+      else if (G === 1) { S = Sf(D, S, R(ivl, S)); D = nD(D, G); st = 3; step = 0; ivl = 0; }
+      else { S = Sr(D, S, R(ivl, S), G); D = nD(D, G); ivl = Math.max(1, Math.round(I(S, 0.9))); }
+      hist.push(st === 2 ? ivl : 0);
+    }
+    if (hist.join() !== '0,4,14,44,125,328,0,0,7,16,34,71,142') fail(`bản tham chiếu FSRS-5 lệch vector công bố (có Quên): ${hist.join()}`); }
+  // (b) lõi so từng bước với tham chiếu, cấu hình bước của app
+  const r3 = x => Math.round(x * 1000) / 1000, at4 = now => { const d = new Date(now); d.setHours(4, 0, 0, 0); return d.getTime(); };
+  const edge = x => Math.abs(x - Math.floor(x) - 0.5) < 1e-6; // sát mốc làm tròn → cho lệch 1 ngày
+  const refStep = (c, grade, now, r) => {
+    const G = grade + 1, n = { reps: c.reps, lapses: c.lapses, step: c.step || 0, interval: c.interval }; let S = c.S, D = c.D, raw = null;
+    const day = days => { n.interval = Math.min(3650, Math.max(1, days)); n.due = at4(now) + n.interval * DAY; };
+    if (c.reps === 0) {
+      if (S == null) { S = w[G - 1]; D = D0(G); } else if (c.last) { S = Math.max(0.1, Ss(S, G)); D = nD(D, G); }
+      if (grade === 0) { n.step = 0; n.due = now + MIN; }
+      else if (grade === 1) n.due = now + (n.step === 0 ? 6 : 10) * MIN;
+      else if (grade === 2 && n.step === 0) { n.step = 1; n.due = now + 10 * MIN; }
+      else { n.reps = 1; n.step = 0; raw = I(S, r); day(Math.max(grade === 3 ? 2 : 1, Math.round(raw))); }
+    } else {
+      const ret = R(Math.max(0, (now - c.last) / DAY), S);
+      if (grade === 0) { S = Math.max(0.1, Sf(D, S, ret)); D = nD(D, G); n.lapses++; n.reps = 0; n.step = 0; n.interval = 0; n.due = now + MIN; }
+      else {
+        const rawOf = g => I(Sr(D, S, ret, g), r), iv = g => Math.min(3650, Math.max(1, Math.round(rawOf(g))));
+        const good0 = iv(3), hard = Math.min(iv(2), good0), good = Math.max(good0, hard + 1), easy = Math.max(iv(4), good + 1);
+        raw = [2, 3, 4].some(g => edge(rawOf(g))) ? 0.5 : 0; S = Sr(D, S, ret, G); D = nD(D, G); day(G === 2 ? hard : G === 3 ? good : easy); n.reps++;
+      }
+    }
+    n.S = r3(S); n.D = r3(D); n.soft = raw != null && edge(raw); return n;
+  };
+  let steps = 0; const seen = new Set();
+  for (let i = 0; i < 400 && bad < 20; i++) {
+    const rnd = seeded(7000 + i), r = [0.8, 0.9, 0.95][i % 3]; SRS.retentionTarget = r;
+    let c = { ...SRS.newState(), due: NOW0 }, now = NOW0;
+    for (let k = 0; k < 40; k++) {
+      const u = rnd(), grade = u < 0.18 ? 0 : u < 0.36 ? 1 : u < 0.82 ? 2 : 3, want = refStep(c, grade, now, r), kind = `${c.reps === 0 ? (c.S == null ? 'mới' : c.lapses ? 'học lại' : 'học') : 'ôn'}/${grade}`;
+      const n = SRS.review({ ...c }, grade, now, true); steps++; seen.add(kind);
+      const where = `tham chiếu FSRS-5 [chuỗi ${i}, bước ${k}, ${kind}, r=${r}]`;
+      if (Math.abs(n.S - want.S) > 0.0011 || Math.abs(n.D - want.D) > 0.0011) fail(`${where}: S/D = ${n.S}/${n.D}, đặc tả ${want.S}/${want.D}`);
+      if (n.reps !== want.reps || n.lapses !== want.lapses || (n.step || 0) !== want.step) fail(`${where}: reps/lapses/step = ${n.reps}/${n.lapses}/${n.step}, đặc tả ${want.reps}/${want.lapses}/${want.step}`);
+      if (want.soft ? Math.abs(n.interval - want.interval) > 1 : n.interval !== want.interval || n.due !== want.due) fail(`${where}: interval/due = ${n.interval}/${n.due}, đặc tả ${want.interval}/${want.due}`);
+      if (n.last !== now) fail(`${where}: last ≠ thời điểm ôn`);
+      c = n; const v = rnd(), gap = c.due - now; // lần ôn kế: sớm · đúng hạn · trễ · trễ rất lâu
+      now += c.reps === 0 ? (v < 0.7 ? gap : v < 0.9 ? gap + Math.floor(rnd() * 3 * 3600e3) : gap + Math.floor(rnd() * 5 * DAY)) : Math.max(MIN, Math.floor(gap * (v < 0.15 ? 0.3 + rnd() * 0.6 : v < 0.6 ? 1 : v < 0.93 ? 1 + rnd() * 2 : 5 + rnd() * 20)));
+    }
+  }
+  SRS.retentionTarget = 0.9;
+  for (const k of ['mới', 'học', 'học lại', 'ôn']) for (let g = 0; g < 4; g++) if (!seen.has(`${k}/${g}`)) fail(`tham chiếu FSRS-5: chưa đi qua nhánh ${k}/${g}`);
+  if (!bad) console.log(`  tham chiếu FSRS-5: ${steps} bước khớp, đủ 16 nhánh (mới/học/học lại/ôn × 4 điểm) + vector công bố có Quên`);
+}
 console.log(`srs-property: ${N} chuỗi (+200 có giãn, +100 thẻ cũ) – ${bad ? bad + ' vi phạm' : 'đạt'}`);
 process.exit(bad ? 1 : 0);
