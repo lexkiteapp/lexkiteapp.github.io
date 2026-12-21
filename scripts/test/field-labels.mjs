@@ -2,8 +2,8 @@
 // nằm trong <label>, hoặc có <label for="id">. Trước đây ô điền đáp án của đề đọc/nghe (qengine.js) và bài mẫu câu (phrases-model.js) chỉ đọc là "ô nhập" –
 // không biết đang ở câu số mấy. Cổng tĩnh trên mẫu HTML trong web/js (bỏ admin, vendor, i18n); axe.js chỉ chạy vài màn và không tới các đề thi.
 // KNOWN: chỗ đã có nhãn theo cách máy quét không thấy (hàm dựng hàng bọc <label>) – chỉ được GIẢM. Chạy: node scripts/test/field-labels.mjs
-import fs from 'node:fs'; import path from 'node:path';
-const ROOT = new URL('../../web/js/', import.meta.url).pathname;
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+const ROOT = fileURLToPath(new URL('../../web/js/', import.meta.url));
 const KNOWN = { // file → số ô máy quét chưa thấy nhãn
   'settings.js': 11,     // row()/slide() tự gắn aria-label + <label for> / bọc <label class="set-row"> lúc dựng hàng
   'goal.js': 5,          // fld() và <label id="gTargetF"> bọc ô (nhãn nằm ở hàm dựng)
@@ -11,11 +11,13 @@ const KNOWN = { // file → số ô máy quét chưa thấy nhãn
   'phrases-model.js': 1, // ô chữ cái (slot) của bài ghép chữ
 };
 const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? (/^(vendor|i18n)$/.test(e.name) ? [] : walk(path.join(d, e.name))) : /\.js$/.test(e.name) && !/^admin/.test(e.name) ? [path.join(d, e.name)] : []);
-const TAG = /<(input|select|textarea)\b((?:[^>$]|\$\{(?:[^{}]|\{[^{}]*\})*\}|\$)*)>/g;
+const OPEN = /<(input|select|textarea)\b/g;
+// Thuộc tính của thẻ mở: quét tay tới dấu ">" đầu tiên nằm NGOÀI mọi ${…} (regex lồng nhau cho việc này dễ quay lui theo cấp số nhân)
+const attrsAt = (src, i) => { let depth = 0; for (let j = i; j < src.length && j < i + 4000; j++) { const c = src[j]; if (c === '$' && src[j + 1] === '{') { depth++; j++; } else if (depth && c === '{') depth++; else if (depth && c === '}') depth--; else if (!depth && c === '>') return src.slice(i, j); } return null; };
 export function unlabeled(src) {
   const out = [];
-  for (const m of src.matchAll(TAG)) {
-    const a = m[2];
+  for (const m of src.matchAll(OPEN)) {
+    const a = attrsAt(src, m.index + m[0].length); if (a == null) continue;
     if (/type="(hidden|checkbox|radio|submit|button)"/.test(a) || /tabindex="-1"/.test(a)) continue; // ô chọn nằm trong <label>; bẫy bot ẩn
     if (/aria-label|aria-labelledby|\btitle=|placeholder=/.test(a)) continue;
     const id = (/\bid="([^"]+)"/.exec(a) || [])[1];
