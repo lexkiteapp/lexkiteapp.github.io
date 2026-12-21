@@ -52,6 +52,8 @@ class SpeakEnv(
     val random: () -> Double = { Math.random() },
     /** The call pack (P08, `#/call`): downloaded `call-pack.json`, then the cache, then the bundled starter. */
     private val loadCall: suspend () -> CallPack? = { null },
+    /** C12: Gemini Nano first, the proxy when it is missing/fails (null = cloud only). */
+    private val onDevice: com.lexkite.app.core.ai.OnDeviceModel? = null,
 ) {
     @Volatile private var callMemo: CallPack? = null
     suspend fun callPack(): CallPack? = callMemo ?: loadCall()?.also { callMemo = it }
@@ -102,7 +104,8 @@ class SpeakEnv(
 
     // ---------- Lexkite AI proxy (/api/ai, kind "rp") ----------
     private suspend fun deviceId(): String = kvStr("lk.dev") ?: java.util.UUID.randomUUID().toString().also { putKv("lk.dev", JsonPrimitive(it)) }
-    suspend fun ai(sys: String, prompt: String): AiResult {
+    suspend fun ai(sys: String, prompt: String): AiResult = com.lexkite.app.core.ai.AiTier.route(onDevice, sys, prompt, { AiResult.Ok(it) }, { cloudAi(sys, prompt) })
+    private suspend fun cloudAi(sys: String, prompt: String): AiResult {
         val headers = LinkedHashMap<String, String>(); headers["Content-Type"] = "application/json"; headers["X-Lexkite-Device"] = deviceId()
         runCatching { idToken() }.getOrNull()?.let { headers["Authorization"] = "Bearer $it" }
         val body = JsonObject(mapOf("prompt" to JsonPrimitive(prompt), "sys" to JsonPrimitive(sys), "kind" to JsonPrimitive("rp"))).toString().toByteArray()

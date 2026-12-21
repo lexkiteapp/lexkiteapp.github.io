@@ -76,6 +76,7 @@ dependencies {
     implementation(project(":feature-skills"))
     implementation(project(":feature-speak"))
     implementation(project(":feature-interpret"))
+    implementation("com.google.mlkit:genai-prompt:1.0.0-beta1") // C12 Gemini Nano (AICore); tier 1 of the AI proxy
     implementation("androidx.core:core-splashscreen:1.0.1") // C17 system splash (brand colour, then Compose brand screen)
 
     val bom = platform("androidx.compose:compose-bom:2025.06.00")

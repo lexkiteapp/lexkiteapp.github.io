@@ -257,7 +257,8 @@ class MainActivity : ComponentActivity() {
                 loadSkills = { SkillsEnv.fetchPack(UrlHttp, cacheDir, starter = { assets.open("content-pack/skills-starter.json").bufferedReader().use { it.readText() } }) },
                 loadLibrary = { StudyWords.load(UrlHttp, cacheDir) },
                 signedIn = { app.auth.user.value != null }, idToken = { app.auth.idToken() }, online = { isOnline() }, screenOff = { !power.isInteractive },
-                loadCall = { SpeakEnv.fetchCached(UrlHttp, cacheDir, "call-pack.json", SpeakEnv.CALL_URL, starter = { assets.open("content-pack/call-starter.json").bufferedReader().use { it.readText() } }) { CallPack.parse(it) } })
+                loadCall = { SpeakEnv.fetchCached(UrlHttp, cacheDir, "call-pack.json", SpeakEnv.CALL_URL, starter = { assets.open("content-pack/call-starter.json").bufferedReader().use { it.readText() } }) { CallPack.parse(it) } },
+                onDevice = if (android.os.Build.VERSION.SDK_INT >= 31) com.lexkite.app.platform.GeminiNano() else null)
         }
     }
     private fun isOnline(): Boolean { val cm = getSystemService(android.content.Context.CONNECTIVITY_SERVICE) as android.net.ConnectivityManager; val n = cm.activeNetwork ?: return false; return cm.getNetworkCapabilities(n)?.hasCapability(android.net.NetworkCapabilities.NET_CAPABILITY_INTERNET) == true }
