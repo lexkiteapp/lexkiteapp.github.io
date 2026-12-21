@@ -107,5 +107,16 @@ assert.equal(s3.filter(l => l === 'node dup').length, 1, 'union sạch vẫn ph�
   assert.deepEqual(holdForQueue(L, 61, gate).map(p => p.number), [1], 'hàng đợi 61 > 60: chỉ PR xanh');
   assert.deepEqual(holdForQueue(L, 60, gate).map(p => p.number), [1, 2, 3], 'hàng đợi 60: như thường');
   assert.deepEqual(holdForQueue(L, 332, () => undefined), [], 'hàng đợi 332, không PR nào xanh: hoãn hết'); }
+// 21/12: chỉ mục khóa audio (hợp khóa) + sổ trượt audio-v3 (gộp 3 bên) – gốc PR #4787/#4790/#4732 kẹt needs-rebase
+{ const { mergeKeysetText, mergeFailTsv, KEYSET, FAIL_TSV } = await import('../pr-unconflict.mjs'), KS = await import('../sentence-audio/keyset.mjs');
+  const lit = ks => { const e = KS.encode(ks); return `"${e.s}",${e.k},${e.n})`; }, mk = (hd, ks) => `/* ${hd} */\n(function (g) { var D = 1; D(${lit(ks)}; })(this);\n`;
+  const rd = t => new Set([...t.matchAll(/"([A-Za-z0-9+/]*)",(\d+),(\d+)\)/g)].flatMap(m => [...KS.decode({ s: m[1], k: +m[2], n: +m[3] })]));
+  const mm = mergeKeysetText(mk('PR', ['a1', 'b2', 'c3']), mk('main', ['b2', 'c3', 'd4', 'e5']), KS);
+  assert.deepEqual([...rd(mm)].sort(), ['a1', 'b2', 'c3', 'd4', 'e5'], 'hợp khóa hai phía'); assert.match(mm, /\/\* main \*\//, 'giữ cấu trúc/chú thích của main');
+  assert.equal(mergeKeysetText(mk('PR', ['a1']) + lit(['x1']), mk('main', ['b2']), KS), null, 'số literal khác nhau → null (người gỡ)');
+  assert.deepEqual(plan(['web/cpack/audio/audio-index-1.js', 'web/cpack/audio/s3-index.js', FAIL_TSV]).map(x => x.how), ['keyset', 'keyset', 'fail3']);
+  assert.ok(KEYSET.test('web/cpack/audio/s3-index-3.js') && !KEYSET.test('web/cpack/audio/other.js') && plan(['web/cpack/audio/other.js']) === null);
+  const H = 'khóa\tlý do\n', b = H + 'k1\tx\nk2\ty\n', o = H + 'k1\tx\nk3\tz\n' /* PR: bỏ k2, thêm k3 */, t = H + 'k1\tx2\nk2\ty\nk4\tw\n' /* main: sửa k1, thêm k4 */;
+  assert.equal(mergeFailTsv(b, o, t), H + 'k1\tx2\nk3\tz\nk4\tw\n', 'sổ trượt: main + PR thêm k3 − PR bỏ k2'); }
 fs.rmSync(d, { recursive: true, force: true });
 console.log('✓ pr-unconflict: chỉ tự gỡ tệp tự sinh, CODEMAP lấy main, suite.txt union không trùng, tệp người viết để nguyên');
