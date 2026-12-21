@@ -225,7 +225,7 @@ blocks: [
 { type: 'tip', text: '\'s đọc /s/, /z/ hoặc /ɪz/ như số nhiều: Tom\'s, Lan\'s, James\'s. Tiếng Việt đặt chủ sở hữu SAU ("điện thoại của Tom"), tiếng Anh đặt TRƯỚC: Tom\'s phone. Với vật, dùng of: the door of the room.' },
 { type: 'mistake', wrong: 'This are my friends.', right: 'These are my friends.', why: 'Friends là số nhiều → these / those, và đi với are.' },
 { type: 'mistake', wrong: 'Those is my book.', right: 'That is my book.', why: 'Book số ít; those là số nhiều. Dùng that / this với is.' },
-{ type: 'mistake', wrong: 'This is the phone of Tom.', right: 'This is Tom\'s phone.', why: 'Với người, tiếng Anh dùng \'s và đặt tên người trước danh từ.' },
+{ type: 'mistake', wrong: 'This is the phone of Tom.', right: 'This is Tom\'s phone.', why: 'Với người, tiếng Anh thường dùng \'s và đặt tên người trước danh từ (the phone of Tom nghe không tự nhiên).' },
 { type: 'mistake', wrong: 'This is Tom phone.', right: 'This is Tom\'s phone.', why: 'Thiếu \'s thì chưa chỉ ra Tom là chủ sở hữu.' },
 { type: 'ielts', text: 'Trong Speaking Part 2, mô tả ảnh hay đồ vật: this / that giúp bạn chỉ rõ vật nào, và \'s giúp nói ai sở hữu.', ex: '[[This is]] my grandfather\'s watch. [[These are]] my cousins\' toys.' }
 ],

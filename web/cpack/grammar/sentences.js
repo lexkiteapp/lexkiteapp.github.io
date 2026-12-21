@@ -47,7 +47,7 @@ blocks: [
 ],
 quiz: [
 { q: 'She wants to become ___ architect.', options: ['a', 'an', 'the', 'Ø'], answer: 1, explain: 'Nghề nghiệp dùng a/an; “architect” bắt đầu bằng nguyên âm nên dùng an. a đứng trước phụ âm; the chỉ một kiến trúc sư xác định; bỏ mạo từ (Ø) sai vì architect đếm được số ít.' },
-{ q: '___ pie chart illustrates how households spent their income in 2020.', options: ['A', 'An', 'Ø', 'The'], answer: 3, explain: 'Biểu đồ trong đề đã xác định với người đọc nên dùng The. A/An dùng khi nhắc lần đầu một biểu đồ bất kỳ; bỏ mạo từ sai vì pie chart đếm được số ít.' },
+{ q: '___ pie chart below illustrates how households spent their income in 2020.', options: ['A', 'An', 'Ø', 'The'], answer: 3, explain: 'Biểu đồ trong đề đã xác định với người đọc nên dùng The. A/An dùng khi nhắc lần đầu một biểu đồ bất kỳ; bỏ mạo từ sai vì pie chart đếm được số ít.' },
 { q: '___ education is the key to reducing poverty.', options: ['A', 'An', 'The', 'Ø'], answer: 3, explain: 'Nói về giáo dục nói chung (không đếm được, trừu tượng) nên không dùng mạo từ. A/An không dùng với danh từ không đếm được; The chỉ một nền giáo dục cụ thể, không hợp ý chung.' },
 { q: 'He studied at ___ university in Manchester.', options: ['a', 'an', 'the', 'Ø'], answer: 0, explain: 'university phát âm bắt đầu bằng âm /j/ (phụ âm) nên dùng a, không dùng an. the không phù hợp vì đây là một trường bất kỳ ở Manchester lần đầu được nhắc; bỏ mạo từ (Ø) thì sai vì university đếm được số ít.' },
 { q: 'Many students travel to ___ United States to study.', options: ['a', 'an', 'the', 'Ø'], answer: 2, explain: 'Tên nước có danh từ chung như States, Kingdom, Republic dùng the → the United States. a/an không dùng với tên riêng; Ø sai với tên dạng này.' },
@@ -263,7 +263,7 @@ blocks: [
 ['V + from', 'benefit from, suffer from, prevent sb from'],
 ['N + in / of / to / on', 'a rise in, a cause of, a solution to, an impact on']
 ] },
-{ type: 'tip', text: 'Học giới từ theo cả cụm, đừng học riêng lẻ. Sau giới từ, động từ luôn ở dạng V-ing: interested in learning, capable of solving.' },
+{ type: 'tip', text: 'Học giới từ theo cả cụm, đừng học riêng lẻ. Sau giới từ, động từ thường ở dạng V-ing: interested in learning, capable of solving.' },
 { type: 'tip', text: 'Không dùng giới từ trước next/last/this/every: next week, last year, every Sunday.' },
 { type: 'mistake', wrong: 'Children can benefit a lot by playing sports.', right: 'Children can benefit a lot from playing sports.', why: '“benefit” đi với from.' },
 { type: 'mistake', wrong: 'This trend has a big influence to young people.', right: 'This trend has a big influence on young people.', why: 'influence/impact/effect + on.' },
@@ -274,7 +274,7 @@ quiz: [
 { q: 'The conference will take place ___ 14 March.', options: ['on', 'in', 'at', 'by'], answer: 0, explain: 'Ngày cụ thể dùng on → on 14 March. in dùng cho tháng/năm; at dùng cho giờ; by nghĩa là "trước/không muộn hơn", sai nghĩa.' },
 { q: 'The figure rose ___ 20% to 30%.', options: ['by', 'at', 'from', 'in'], answer: 2, explain: 'Mô tả thay đổi số liệu: rise from A to B → from 20% to 30%. by chỉ mức chênh lệch (rose by 10%); at và in không đi với to trong cấu trúc này.' },
 { q: 'Governments should be responsible ___ protecting the environment.', options: ['for', 'of', 'in', 'to'], answer: 0, explain: 'be responsible FOR + V-ing (chịu trách nhiệm) → for. of, in và to không đi với responsible theo nghĩa chịu trách nhiệm.' },
-{ q: 'Smoking is harmful ___ your health.', options: ['for', 'with', 'at', 'to'], answer: 3, explain: 'be harmful to sb/sth (có hại cho) → to. for, with và at không đi với harmful.' },
+{ q: 'Smoking is harmful ___ your health.', options: ['of', 'with', 'at', 'to'], answer: 3, explain: 'be harmful to sb/sth (có hại cho) → to. of, with và at không đi với harmful.' },
 { q: 'I usually study ___ night when it is quiet.', options: ['in', 'on', 'at', 'during'], answer: 2, explain: 'Cụm cố định: at night. in, on và during không dùng với night trong cụm này (in the night ít dùng hơn và chỉ một đêm cụ thể).' },
 { q: _ds[1], options: ['She is interested on art.', 'She is aware of the risks.', 'She is good in math.', 'She is capable to win.'], answer: 1, explain: 'aware of đúng; các câu khác cần good at, interested in, capable of winning. good đi với at (good at math), interested với in, capable với of + V-ing.' },
 { q: _ds[0], options: ['The meeting is in Monday at 10 a.m.', 'The meeting is on Monday at 10 a.m.', 'The meeting is on Monday in 10 a.m.', 'The meeting is at Monday on 10 a.m.'], answer: 1, explain: 'on + thứ/ngày, at + giờ → on Monday at 10 a.m. Các câu khác dùng sai giới từ cho thứ hoặc giờ.' },

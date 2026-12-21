@@ -35,7 +35,7 @@ blocks: [
 ['Trạng từ', 'bổ nghĩa cho động từ, tính từ, cả câu', 'grow rapidly / extremely rapid']
 ] },
 { type: 'tip', text: 'Động từ nối (be, become, seem, look, sound, feel, taste, remain, get) đi với TÍNH TỪ, không đi với trạng từ: look happy, remain stable, sound interesting.' },
-{ type: 'tip', text: 'Câu tiếng Anh luôn cần chủ ngữ và động từ chia. Tiếng Việt có thể nói "Ở Hà Nội có nhiều hồ", nhưng tiếng Anh phải là "There are many lakes in Hanoi" hoặc "Hanoi has many lakes".' },
+{ type: 'tip', text: 'Câu trần thuật tiếng Anh luôn cần chủ ngữ và động từ chia. Tiếng Việt có thể nói "Ở Hà Nội có nhiều hồ", nhưng tiếng Anh phải là "There are many lakes in Hanoi" hoặc "Hanoi has many lakes".' },
 { type: 'mistake', wrong: 'In my hometown has a famous market.', right: 'My hometown has a famous market. / There is a famous market in my hometown.', why: 'Cụm giới từ (In my hometown) không làm chủ ngữ được; câu thiếu chủ ngữ thật.' },
 { type: 'mistake', wrong: 'She explained me the answer.', right: 'She explained the answer to me.', why: 'Explain, describe, suggest không theo mẫu S + V + O + O; phải dùng to + người.' },
 { type: 'mistake', wrong: 'The air in big cities is very pollution.', right: 'The air in big cities is very polluted.', why: 'Sau be + very cần tính từ (polluted), không phải danh từ (pollution).' },
@@ -461,7 +461,7 @@ quiz: [
 { q: 'The doctor suggested ___ less salt.', options: ['eating', 'me to eat', 'to eat', 'eat'], answer: 0, explain: 'suggest + V-ing (gợi ý làm gì); không dùng suggest sb to V → eating. "to eat", "me to eat" và "eat" đều sai cấu trúc với suggest.' },
 { q: 'Let\'s ___ about the results until they are published.', options: ['don\'t worry', 'not worry', 'not to worry', 'no worry'], answer: 1, explain: 'Phủ định của Let\'s là Let\'s not + V → Let\'s not worry. "don\'t worry", "not to worry", "no worry" đều sai sau Let\'s.' },
 { q: 'Câu nào đúng?', options: ['What about to visit the old quarter?', 'What about visiting the old quarter?', 'What about visit the old quarter?', 'What about we visiting the old quarter?'], answer: 1, explain: 'What about + V-ing? dùng để gợi ý → What about visiting the old quarter? "to visit", "visit" và "we visiting" đều sai sau What about.' },
-{ q: 'Câu nào đúng?', options: ['I recommend you to book early.', 'I recommend to book early.', 'I recommend book early.', 'I recommend booking early.'], answer: 3, explain: 'recommend + V-ing (hoặc recommend that you book) → I recommend booking early. "recommend you to book" và "recommend to book" sai cấu trúc; "recommend book" thiếu -ing.' },
+{ q: 'Câu nào đúng?', options: ['I recommend you booking early.', 'I recommend to book early.', 'I recommend book early.', 'I recommend booking early.'], answer: 3, explain: 'recommend + V-ing (hoặc recommend that you book) → I recommend booking early. "recommend you booking" và "recommend to book" sai cấu trúc; "recommend book" thiếu -ing.' },
 { q: 'Câu nào đúng?', options: ['Would you mind opening the window?', 'Would you mind open the window?', 'Would you mind if open the window?', 'Would you mind to open the window?'], answer: 0, explain: 'Would you mind + V-ing? (phiền bạn… được không) → Would you mind opening the window? "mind to open", "mind open" và "if open" (thiếu chủ ngữ) đều sai.' },
 { q: 'Phần nào sai? "Please (A) to fill in (B) the form (C) before the interview (D)."', options: ['Please', 'to fill in', 'the form', 'before the interview'], answer: 1, explain: 'Câu mệnh lệnh dùng V nguyên mẫu không to → Please fill in…, nên phần sai là (B). Please, the form, before the interview đều đúng.' },
 { q: 'Phần nào sai? "She suggested (A) that I (B) to take (C) a gap year (D)."', options: ['She suggested', 'that I', 'to take', 'a gap year'], answer: 2, explain: 'Suggest (that) + S + V nguyên mẫu: She suggested that I take a gap year, nên phần sai là (C) to take. She suggested, that I, a gap year đều đúng.' },
@@ -558,7 +558,7 @@ blocks: [
 { type: 'tip', text: 'Mẹo nhanh: hỏi "ai/cái gì GÂY RA cảm xúc?" → -ing. "Ai CẢM THẤY?" → -ed. Một người có thể là -ing nếu họ khiến người khác cảm thấy vậy: He is boring (anh ta nhạt nhẽo) ≠ He is bored (anh ta đang chán).' },
 { type: 'tip', text: 'Sau giới từ, động từ phải ở dạng V-ing: good at managing, interested in learning, responsible for keeping.' },
 { type: 'mistake', wrong: 'I am very interesting in history.', right: 'I am very interested in history.', why: 'Người cảm thấy hứng thú → interested; "I am interesting" = tôi là người thú vị.' },
-{ type: 'mistake', wrong: 'Smoking is harmful for your lungs.', right: 'Smoking is harmful to your lungs.', why: 'Harmful đi với to.' },
+{ type: 'mistake', wrong: 'Smoking is harmful for your lungs.', right: 'Smoking is harmful to your lungs.', why: 'Harmful thường đi với to; harmful for cũng gặp nhưng kém chuẩn trong văn viết.' },
 { type: 'mistake', wrong: 'She is good in solving problems.', right: 'She is good at solving problems.', why: 'Good đi với at khi nói về kỹ năng.' },
 { type: 'ielts', text: 'Speaking Part 1 hỏi rất nhiều về sở thích và cảm xúc – nhầm -ing/-ed là lỗi giám khảo dễ nhận ra. Trong Task 2, các cụm be aware of, be responsible for, be harmful to, be addicted to xuất hiện thường xuyên.', ex: 'Young people are increasingly [[addicted to]] their phones, which is quite [[worrying]].' }
 ],

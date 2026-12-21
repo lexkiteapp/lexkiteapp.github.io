@@ -430,7 +430,7 @@
           "type": "tfng",
           "q": "A named city has solved its flooding permanently.",
           "answer": "NOT GIVEN",
-          "explain": "Không thành phố cụ thể nào được nêu và bài lập luận ngược lại rằng sông luôn trở lại, nên không đủ căn cứ cho khẳng định này → NOT GIVEN."
+          "explain": "Bài không nêu tên thành phố nào đã chấm dứt ngập vĩnh viễn (chỉ nói chung rằng sông có thể trở lại), nên không đủ căn cứ cho khẳng định này → NOT GIVEN."
         },
         {
           "type": "mcq",

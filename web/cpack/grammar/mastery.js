@@ -31,7 +31,7 @@ blocks: [
 ['Bổ ngữ đặt lên đầu', 'be hoặc động từ ở trạng thái, hòa hợp với S đứng SAU', 'Present were the minister and his aides.']
 ] },
 { type: 'tip', text: 'Khi đảo ngữ, động từ hòa hợp với chủ ngữ đứng SAU nó, không phải với bổ ngữ ở đầu câu: Among the guests were two prime ministers (số nhiều), nhưng Among the guests was a prime minister. Đây là chỗ người học trình độ cao hay sai.' },
-{ type: 'tip', text: 'Chỉ đảo với chủ ngữ là danh từ. Với đại từ, giữ trật tự thường: Here he comes! Away they went! Off I go! (không nói Here comes he). Văn kể có thể đảo đủ, nhưng đảo quá nhiều làm văn phong giả tạo.' },
+{ type: 'tip', text: 'Với đảo nơi chốn/hướng (Here, Away, Off…), chỉ đảo khi chủ ngữ là danh từ. Với đại từ, giữ trật tự thường: Here he comes! Away they went! Off I go! (không nói Here comes he). Văn kể có thể đảo đủ, nhưng đảo quá nhiều làm văn phong giả tạo.' },
 { type: 'mistake', wrong: 'Into the room did walk a stranger.', right: 'Into the room walked a stranger.', why: 'Đảo nơi chốn là đảo động từ chính (không có do). Do chỉ xuất hiện với trạng từ phủ định: Never did he return.' },
 { type: 'mistake', wrong: 'Here comes he!', right: 'Here he comes!', why: 'Chủ ngữ đại từ không đảo trong cấu trúc Here / There / Away / Off.' },
 { type: 'mistake', wrong: 'Particularly worrying are the lack of funds.', right: 'Particularly worrying is the lack of funds.', why: 'Chủ ngữ thật là the lack (số ít), nên động từ là is, dù funds đứng gần.' },
@@ -57,7 +57,7 @@ drills: [
 { t: 'fill', q: "Such ___ his anger that he left the room. (be)", a: ["was"], ex: 'Such was his anger… (be trước S).' },
 { t: 'fill', q: "Output rose more slowly than ___ demand. (do, quá khứ)", a: ["did"], ex: 'than did demand (quá khứ). Câu hoàn chỉnh: Output rose more slowly than did demand.' },
 { t: 'fill', q: "On the wall ___ a portrait of the founder. (hang)", a: ["hung"], ex: 'Nơi chốn + động từ chính quá khứ hung + S.' },
-{ t: 'fill', q: "Nowhere ___ there more evidence of this than in Asia. (be)", a: ["is"], ex: 'Nowhere + is there + S; hiện tại.' },
+{ t: 'fill', q: "Nowhere ___ there more evidence of this than in Asia. (be)", a: ["is", "was"], ex: 'Nowhere + is there + S; hiện tại.' },
 { t: 'verb', q: "Present at the meeting ___ (be) the director and her two deputies.", a: ["were"], ex: 'Chủ ngữ thật số nhiều (the director and her two deputies) → were.' },
 { t: 'rewrite', q: "The silence was so deep that you could hear a pin drop.", start: "So", a: ["So deep was the silence that you could hear a pin drop."], ex: 'Cấu trúc: So + tính từ + was + chủ ngữ + that… → So deep was the silence that you could hear a pin drop.' },
 { t: 'rewrite', q: "A stranger walked into the room.", start: "Into", a: ["Into the room walked a stranger."], ex: 'Hướng + động từ chính + S. Câu hoàn chỉnh: Into the room walked a stranger.' },
@@ -110,7 +110,7 @@ quiz: [
 { q: 'I find ___ hard to believe that he resigned.', options: ['it', 'that', 'this', 'he'], answer: 0, explain: 'Tân ngữ giả it bắt buộc: find it hard to believe that… that, this, he không thay được.' },
 { q: 'It is hardly surprising ___ so few people turned up.', options: ['which', 'what', 'that', 'when'], answer: 2, explain: 'It is + adj + that-clause. what / which / when không dùng sau tính từ trong cấu trúc extraposition.' },
 { q: 'It was John ___ broke the window, not Peter.', options: ['which', 'where', 'whom', 'who'], answer: 3, explain: 'Chủ ngữ là người → who (hoặc that). whom là tân ngữ; where và which không phù hợp.' },
-{ q: 'Câu nào tự nhiên nhất theo nguyên tắc end-weight?', options: ['They gave to the committee the long report that the consultants had prepared.', 'They gave the committee the long report that the consultants had prepared.', 'They gave the long report that the consultants had prepared the committee.', 'They the committee gave the long report that the consultants had prepared.'], answer: 1, explain: 'Cụm ngắn the committee đứng trước, cụm nặng (the long report that…) đứng cuối. Các câu khác đặt cụm nặng ở giữa hoặc sai trật tự. → câu đúng: They gave the committee the long report that the consultants had prepared.' },
+{ q: 'Câu nào tự nhiên nhất theo nguyên tắc end-weight?', options: ['They gave the long report that the consultants had prepared to the committee.', 'They gave the committee the long report that the consultants had prepared.', 'They gave the long report that the consultants had prepared the committee.', 'They the committee gave the long report that the consultants had prepared.'], answer: 1, explain: 'Cụm ngắn the committee đứng trước, cụm nặng (the long report that…) đứng cuối. Các câu khác đặt cụm nặng ở giữa hoặc sai trật tự. → câu đúng: They gave the committee the long report that the consultants had prepared.' },
 { q: 'Điều tôi cần là thời gian: "___ I need is time."', options: ['It', 'That', 'What', 'Which'], answer: 2, explain: 'Wh-cleft: What I need is time. It / That / Which không tạo cấu trúc chẻ.' },
 { q: 'Câu nào dùng extraposition đúng?', options: ['It annoyed me that nobody told us.', 'That annoyed me nobody told us.', 'It annoyed that nobody told us me.', 'Nobody told us it annoyed me that.'], answer: 0, explain: 'It + V + tân ngữ + that-clause ở cuối. Các câu khác thiếu it hoặc sai trật tự. → câu đúng: It annoyed me that nobody told us.' },
 { q: 'Phần nào sai? "It was in 1998 (A) when (B) the company (C) was founded (D)."', options: ['It was in 1998', 'when', 'the company', 'was founded'], answer: 1, explain: 'It-cleft dùng that: It was in 1998 that… Phần sai là (B).' },
@@ -189,7 +189,7 @@ drills: [
 { t: 'fill', q: "Be that ___ it may, the rule stands.", a: ["as"], ex: 'Be that as it may. Câu hoàn chỉnh: Be that as it may, the rule stands.' },
 { t: 'fill', q: "Come what ___, we will go ahead.", a: ["may"], ex: 'come what may. Câu hoàn chỉnh: Come what may, we will go ahead.' },
 { t: 'fill', q: "It is essential that every student ___ the form. (complete)", a: ["complete"], ex: 'Mandative: complete (không -s).' },
-{ t: 'fill', q: "She suggested that he ___ the report earlier. (submit)", a: ["submit"], ex: 'Giả định mệnh lệnh sau suggest: submit.' },
+{ t: 'fill', q: "She suggested that he ___ the report earlier. (submit)", a: ["submit", "should submit"], ex: 'Giả định mệnh lệnh sau suggest: submit.' },
 { t: 'fill', q: "___ it not for the rain, we would have a picnic. (Were / Had)", a: ["Were"], ex: 'Hiện tại giả định: Were it not for…' },
 { t: 'verb', q: "The council demanded that the road ___ (be) repaired at once.", a: ["be"], ex: 'Mandative với bị động: be repaired.' },
 { t: 'verb', q: "He behaves as if he ___ (be) the owner.", a: ["were"], ex: 'As if + were. Câu hoàn chỉnh: He behaves as if he were the owner.' },
@@ -330,7 +330,7 @@ drills: [
 { t: 'combine', q: "Tom can't swim. Mai can't swim.", hint: "nor", a: ["Tom can't swim, nor can Mai.", "Tom can't swim, and nor can Mai.", "Tom can't swim, and neither can Mai.", "Tom can't swim, neither can Mai."], ex: 'nor / neither + can + S. Câu hoàn chỉnh: Tom can\'t swim, nor can Mai.' },
 { t: 'error', parts: ["Will they come?", "I hope", "it."], w: 2, fix: "so.", ex: 'Thay bằng so. Câu đúng: Will they come? I hope so' },
 { t: 'error', parts: ["He has left,", "and", "so I have."], w: 2, fix: "so have I.", ex: 'so + trợ động từ + S. Câu đúng: He has left, and so have I' },
-{ t: 'error', parts: ["I'd like to go,", "but I can't to."], w: 1, fix: "but I can't.", ex: 'Sau can\'t không có to; chỉ giữ to sau want / like / love.' }
+{ t: 'error', parts: ["I'd like to go,", "but I can't to."], w: 1, fix: "but I can't.", ex: 'Sau can\'t không có to; chỉ giữ to sau động từ đòi to-V (want, like, need, have…).' }
 ]
 });
 
@@ -384,7 +384,7 @@ quiz: [
 drills: [
 { t: 'rewrite', q: "I want to ask a favour. (ngập ngừng hơn, was wondering)", start: "I was wondering", a: ["I was wondering if I could ask a favour.","I was wondering whether I could ask a favour.","I was wondering if I might ask a favour."], ex: "Quá khứ tiếp diễn + could / might tăng khoảng cách lịch sự." },
 { t: 'rewrite', q: "She claims to be the author. (purports)", start: "She", a: ["She purports to be the author."], ex: "Purports to + V giữ khoảng cách như claims to." },
-{ t: 'fill', q: "She ___ that the plan had failed, which surprised nobody. (admitted / claimed)", a: ["admitted"], ex: 'Thừa nhận điều đúng: admitted.' },
+{ t: 'fill', q: "She finally ___ that her own plan had failed, however hard it was to say. (admitted / claimed)", a: ["admitted"], ex: 'Thừa nhận điều đúng: admitted.' },
 { t: 'fill', q: "He ___ that he was innocent, but nobody believed him. (claimed / confirmed)", a: ["claimed"], ex: 'Giữ khoảng cách: claimed. Câu hoàn chỉnh: He claimed that he was innocent, but nobody believed him.' },
 { t: 'fill', q: "The document ___ to be an official record. (purports)", a: ["purports"], ex: 'purports to be. Câu hoàn chỉnh: The document purports to be an official record.' },
 { t: 'fill', q: "On the ___ of it, the offer looks generous.", a: ["face"], ex: 'on the face of it. Câu hoàn chỉnh: On the face of it, the offer looks generous.' },
