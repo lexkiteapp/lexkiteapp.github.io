@@ -107,16 +107,16 @@
     const tryAt = i => {
       if (my !== seq) return;
       if (i >= urls.length) return fail('all');
-      const el = h.el = borrow(); let ok = false, timer = 0;
-      const next = why => { if (ok || el._lkDone) return; el._lkDone = 1; clearTimeout(timer); el.onerror = el.onended = null; try { el.pause(); el.removeAttribute('src'); el.load(); } catch (e) { /* bỏ qua */ } if (why === 'timeout') note('timeout', urls[i]); if (o.onBase) o.onBase(i, why); if (i + 1 < urls.length) note('cdn', why + ' ' + urls[i]); tryAt(i + 1); };
+      const el = h.el = borrow(); let ok = false, timer = 0, fin = false; // fin: lượt thử NÀY đã xong → không đụng phần tử nữa (borrow() có thể đã cho lượt khác mượn lại)
+      const next = why => { if (ok || fin || el._lkDone) return; fin = true; clearTimeout(timer); if (my !== seq) return; /* đã stop()/bị lượt mới thay: không ghi lỗi giả, không tắt phần tử đang phát lượt khác */ el._lkDone = 1; el.onerror = el.onended = el.onplaying = null; try { el.pause(); el.removeAttribute('src'); el.load(); } catch (e) { /* bỏ qua */ } if (why === 'timeout') note('timeout', urls[i]); if (o.onBase) o.onBase(i, why); if (i + 1 < urls.length) note('cdn', why + ' ' + urls[i]); tryAt(i + 1); };
       el.preload = 'auto'; el.preservesPitch = true; if (o.cross) el.crossOrigin = 'anonymous'; el.src = urls[i]; if (o.onEl) o.onEl(el); el.playbackRate = o.rate || 1; // cross: Web Audio đo tiếng (mặt vẽ live) · onEl: mặt vẽ bám phần tử đang thử
-      el.onerror = () => next('error');
-      el.onplaying = () => { el.onplaying = null; if (ok || my !== seq) return; ok = true; clearTimeout(timer); if (o.onStart) o.onStart(urls[i], i); };
-      el.onended = () => { el.onended = null; if (my === seq && o.onEnd) o.onEnd(); };
+      el.onerror = () => { if (fin) return; if (!ok) return next('error'); fin = true; el.onerror = el.onended = null; if (my !== seq) return; note('midplay', urls[i]); fail('error'); }; // mạng rớt GIỮA CHỪNG: báo onFail (nơi gọi rơi về giọng máy) – im lặng thì bài học chờ onEnd mãi
+      el.onplaying = () => { el.onplaying = null; if (ok || fin || my !== seq) return; ok = true; clearTimeout(timer); if (o.onStart) o.onStart(urls[i], i); };
+      el.onended = () => { el.onended = null; if (fin) return; fin = true; el.onerror = null; if (my === seq && o.onEnd) o.onEnd(); };
       timer = setTimeout(() => next('timeout'), o.timeout || TIMEOUT);
       try {
         const p = el.play();
-        if (p && p.catch) p.catch(err => { if (ok || el._lkDone) return; if (err && err.name === 'NotAllowedError') { el._lkDone = 1; clearTimeout(timer); blocked('play'); return fail('blocked'); } if (err && err.name === 'AbortError') return; /* bị giọng khác dừng – không thử gốc khác */ next('reject'); });
+        if (p && p.catch) p.catch(err => { if (ok || fin || el._lkDone) return; if (my !== seq) { fin = true; clearTimeout(timer); return; } if (err && err.name === 'NotAllowedError') { fin = true; el._lkDone = 1; clearTimeout(timer); blocked('play'); return fail('blocked'); } if (err && err.name === 'AbortError') { fin = true; clearTimeout(timer); return; } /* bị giọng khác dừng – không thử gốc khác; tắt luôn đồng hồ quá giờ (không thì 7 giây sau tự phát lại đè lên giọng mới) */ next('reject'); });
       } catch (e) { next('throw'); }
     };
     tryAt(0);
