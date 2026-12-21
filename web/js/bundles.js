@@ -17,6 +17,7 @@
     pas: ['js/i18n/en/v2.js', 'js/i18n/en/speak.js', 'js/st/common.js', 'js/st/v2/runtime.js', 'js/st/v2/pas-sit.js', 'js/st/v2/pas-drill.js', 'js/characters.js', 'js/speak/data.js', 'js/speak/score.js', 'js/speak/app.js'], // 🎙️ Play & Speak (cờ speak_pack, docs/specs/play-and-speak.md)
     pron: ['js/i18n/en/pron.js', 'cpack/pron/sounds.js', 'cpack/pron/skills.js', 'js/pron/pairs.js', 'js/pron/sayit.js', 'js/pron/coach.js', 'js/pron/rhythm.js', 'js/st/v2/runtime.js', 'js/st/v2/pron-hub.js', 'js/pron.js'],
     score30: ['js/i18n/en/score30.js', 'js/speak/score.js', 'cpack/score-app/score30.js'], // 🎤 Thử thách nói 30 giây + thẻ điểm + link /c/<id> (docs/specs/score-card.md)
+    longaudio: ['js/i18n/en/longaudio.js', 'cpack/longaudio/data.js', 'cpack/longaudio/keys.js', 'cpack/longaudio/app.js'], // 🎧 Bài nghe dài giọng người thật (nghe thi + hội thoại; docs/specs/long-audio-ingest.md), nạp khi vào #/longaudio
     diary: ['js/i18n/en/score30.js', 'js/i18n/en/diary.js', 'js/speak/score.js', 'cpack/score-app/score30.js', 'cpack/diary-app/diary.js'], // 🎙️ Nhật ký giọng nói: thu 1 câu ở mốc 0/7/14/30/60/90 ngày, chấm bằng Speak.score+Score30.grade, lưu IndexedDB trên máy (docs/specs/voice-diary.md)
     diaryvid: ['js/lib/save-file.js', 'js/characters.js', 'cpack/diary-app/diary-video.js'], // 🎬 dựng video 9:16 trước/sau trên máy – chỉ khi bấm Chia sẻ
     shadow: ['js/speak/score.js', 'js/pron/shadow.js'], // Nói đuổi liên tục (nút trong pron/rhythm.js)
@@ -135,9 +136,11 @@
     frl: ['js/i18n/en/espr.js', 'js/tlpl.js', 'cpack/tl-placement/fr.js'], // 🧭 xếp lớp khóa fr (tlpl.js, docs/specs/target-placement.md)
     ptl: ['js/i18n/en/espr.js', 'js/tlpl.js', 'cpack/tl-placement/pt.js'], // 🧭 xếp lớp khóa pt (tlpl.js, docs/specs/target-placement.md)
     placement: ['js/placement.js'], // 🧭 Kiểm tra đầu vào thích ứng (ước tính band + khoảng tin cậy)
-    outcome: ['js/i18n/en/outcomes.js', 'js/writecheck-rules.js', 'cpack/outcomes/forms.js', 'cpack/outcomes-app/outcomes-core.js', 'cpack/outcomes-app/outcomes.js'],
+    outcome: ['js/i18n/en/outcomes.js', 'js/i18n/en/cando.js', 'js/writecheck-rules.js', 'cpack/outcomes/forms.js', 'cpack/outcomes-app/outcomes-core.js', 'cpack/cando/index.js', 'cpack/outcomes-app/outcomes.js'],
+    cando: ['js/i18n/en/cando.js', 'cpack/outcomes-app/outcomes-core.js', 'cpack/cando/index.js', 'cpack/cando-app/cando-core.js', 'cpack/cando-app/cando.js'], // 🏅 bài Can-do hằng tháng (docs/specs/cando-monthly.md); đề theo cấp cpack/cando/<LV>.js nạp khi làm
     // 🇪🇸 Luyện tiếng TBN (spanish-course.md W2b); dữ liệu cpack/es
     espr: ['js/i18n/en/espr.js', 'js/i18n/en/lesson.js', 'js/i18n/en/v2.js', 'js/st/common.js', 'js/st/lesson.js', 'js/st/v2/runtime.js', 'js/st/v2/lesson-question.js', 'cpack/st/v2/ex-frame.js', 'cpack/st/v2/ex-match.js', 'cpack/st/v2/word-intro.js', 'cpack/wordintro/wi.js', 'cpack/speakwrite/sw.js', 'js/st/v2/feedback-correct.js', 'js/st/v2/feedback-wrong.js', 'js/st/v2/lesson-complete.js', 'js/qengine.js', 'js/skill-acc.js', 'js/i18n/en/arrange.js', 'js/i18n/en/lcardui.js', 'js/word-arrange.js', 'cpack/es/dr.js', 'cpack/es/px.js', 'js/espr.js', 'cpack/es-app/pron-ui.js'],
+    pronL1: ['cpack/pron-l1/ar.js', 'cpack/pron-l1/de.js', 'cpack/pron-l1/es.js', 'cpack/pron-l1/fr.js', 'cpack/pron-l1/hi.js', 'cpack/pron-l1/id.js', 'cpack/pron-l1/it.js', 'cpack/pron-l1/ja.js', 'cpack/pron-l1/ko.js', 'cpack/pron-l1/pt.js', 'cpack/pron-l1/ru.js', 'cpack/pron-l1/th.js', 'cpack/pron-l1/tr.js', 'cpack/pron-l1/vi.js', 'cpack/pron-l1/zh.js'], // 🎯 15 gói âm khó theo tiếng mẹ đẻ (content/pron/l1-hard) – pron/wrong.js tải ĐÚNG MỘT gói theo ngôn ngữ qua <script> (không nạp cả bộ); khai ở đây để cổng cpack/build-cpack thấy
     frpx: ['cpack/fr/px.js'], // chủ đề + cặp tối thiểu + IPA phát âm tiếng Pháp (cpack/es-app/pron-ui.js chung engine es; french-course.md W3)
     ptpx: ['packs/tl/pt/px.js'], // phát âm pt-BR (pron-ui.js bảng TLX; portuguese-course.md W3), ngoài cpack
     ptpr: ['packs/tl/pt/drill/dr.js'], // câu luyện ngữ pháp pt-BR A1–B2 (js/espr.js bảng TLC; portuguese-course.md W2), ngoài cpack
@@ -188,6 +191,7 @@
     rmodes: ['js/i18n/en/rmodes.js', 'js/study-modes.js'], // 🔁 Ôn tập đa chế độ (Gõ phản xạ · Nghe chọn nghĩa) + ✍️ thẻ "Câu của bạn" [P2-1.2/P2-1.1-UI]
     swipe: ['js/study-swipe.js'], // ⚡ Ghép thẻ + 🎙️ Phát âm · 👆 vuốt thẻ + 🐦 Kit mini (G2)
     det: ['js/i18n/en/det.js', 'cpack/det/rs.js', 'cpack/det/lt.js', 'js/det.js'], // 🎧 Luyện Duolingo English Test (#/det, cờ lk.det; docs/specs/det-practice.md)
+    xplan: ['js/i18n/en/xplan.js', 'js/xplan.js'], // 🗓️ "3 việc tuần này" sau bài thi thử (mock/toeic/toefl/cambridge nạp khi xong bài)
     wfeed: ['js/i18n/en/wfeed.js', 'js/widget-feed.js'], // 📱 widget "Từ mỗi giờ" (chỉ app gốc – native.js nạp)
     firstlesson: ['js/i18n/en/firstlesson.js', 'js/firstlesson.js'], // 🌱 bài đầu 60 giây trước thiết lập (người mới); kill switch vb.noFirstLesson
     lfx: ['js/i18n/en/lfx.js', 'js/choice-kit.js', 'js/lesson-fx.js'],

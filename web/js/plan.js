@@ -112,8 +112,14 @@
     if (mistakes) { const mv = await App.lazy('mvar').then(() => MVar.todayTask()).catch(() => null); if (mv) tasks.push(mv); }
     const sk = await skillTask(ex, dow, d);
     if (sk && !tasks.some(x => x.href === sk.href)) tasks.push(sk);
+    try { // 🗓️ "3 việc tuần này" sau bài thi thử (xplan.js): việc chưa làm đầu tiên vào kế hoạch Hôm nay (≤7 ngày)
+      const xp = await Store.get('xplan', null), xt = xp && Date.now() - xp.at < 7 * Core.DAY && (xp.tasks || []).find(x => !x.done);
+      if (xt && !tasks.some(x => x.href === xt.href)) tasks.splice(Math.min(1, tasks.length), 0, { em: xt.em, t: xt.t, sub: xt.sub, href: xt.href, mins: xt.mins, done: false });
+    } catch (e) { /* bỏ qua */ }
     return tasks.slice(0, 5);
   };
+  // Mở việc của "3 việc tuần này" từ kế hoạch Hôm nay → đánh dấu xong + đếm exam_plan_open
+  window.addEventListener('hashchange', async () => { try { const xp = await Store.get('xplan', null), x = xp && (xp.tasks || []).find(y => !y.done && y.href === location.hash); if (!x) return; x.done = 1; await Store.set('xplan', xp); if (App.habTrack) App.habTrack('exam_plan_open'); } catch (e) { /* bỏ qua */ } });
   const TOEFL_ROT = [['response', UI.icon('headphones'), 'Listen and Choose a Response'], ['cw', UI.icon('puzzle'), 'Complete the Words'], ['email', UI.icon('mail'), 'Write an Email'], ['repeat', UI.icon('repeat'), 'Listen and Repeat'], ['conversation', UI.icon('users'), 'Listen to a Conversation'], ['daily', UI.icon('smartphone'), 'Read in Daily Life'], ['sentence', UI.icon('brick-wall'), 'Build a Sentence'], ['interview', UI.icon('mic'), 'Take an Interview'], ['announcement', '📢', 'Listen to an Announcement'], ['academic', UI.icon('library'), 'Read an Academic Passage'], ['discussion', UI.icon('message-circle'), 'Write for an Academic Discussion'], ['talk', UI.icon('graduation-cap'), 'Listen to an Academic Talk']];
   async function skillTask(ex, dow, d) {
     const g = state.game;

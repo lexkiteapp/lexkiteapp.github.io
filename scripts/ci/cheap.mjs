@@ -44,7 +44,9 @@ export function firstBad(n, isBad) {
  *  Chịu lệch ≤ TOLERANCE commit (main đổi liên tục – đòi đúng đầu main sẽ đuổi mãi); merge-window-pr.sh thì đo lại đúng đầu main ngay trước khi gộp. */
 export const TOLERANCE = 5;
 /** Tệp do bot ghi vào main mà KHÔNG check rẻ nào (size/docs/content-qa/fmt) đọc → commit chỉ đụng các tệp này không làm kết quả đo hết hạn. */
-export const BOT_FILES = [/^infra\/backups\//, /^docs\/CODEMAP\.md$/, /^docs\/codemap\.json$/, /^reports\//];
+export const BOT_FILES = [/^infra\/backups\//, /^docs\/CODEMAP\.md$/, /^docs\/codemap\.json$/, /^reports\//,
+  // 19/12 (ROADMAP-17-12 #5a): thêm sổ bot ghi lên main mà 5 check rẻ KHÔNG đọc (chứng minh bằng test main-guards: tên tệp không xuất hiện trong mã check; content-qa chỉ liệt kê TÊN thư mục content/*)
+  /^content\/protection\/(ots|ots-orphan|tsa)\//, /^content\/protection\/registry\.jsonl$/, /^web\/free-tier-state\.json$/, /^infra\/city-keys\.txt$/, /^content\/seo\/lastmod\.json$/];
 //   KHÔNG có scripts/test/cpack-floor.json dù bot cũng ghi: size-budget (check rẻ) đọc nó làm trần → mốc mới có thể làm PR ghép đỏ; bỏ qua = nới cổng.
 export const isBotFile = f => BOT_FILES.some(r => r.test(f));
 /** Hàm thuần: danh sách tệp của một commit → có ý nghĩa (đụng ít nhất 1 tệp NGOÀI danh sách bot; commit không rõ tệp = có ý nghĩa). */
