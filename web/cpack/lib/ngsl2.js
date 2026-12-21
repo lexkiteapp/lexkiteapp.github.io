@@ -46,7 +46,7 @@ add('ngsl10', 'Từ cốt lõi 2530–2809', '🧱', 'Nhóm cuối NGSL – từ
 ['damn', '/dæm/', 'excl', 'chết tiệt', 'a word used to show you are angry or annoyed (impolite)', 'Damn, I left my umbrella on the bus!', '', 'darn|dang', 'B2', '😤'],
 ['distinct', '/dɪˈstɪŋkt/', 'adj', 'riêng biệt, khác biệt', 'clearly different in nature from something else', 'There are two distinct groups of students.', '', 'different|separate|individual', 'B2', '🔍'],
 ['humor', '/ˈhjuːmə/', 'n', 'sự hài hước', 'quality of being funny', 'He has a great sense of humor.', '', 'comedy|funniness|wit', 'B1', '😄', '/ˈhjuːmər/'],
-['limitation', '/lɪmɪˈteɪʃən/', 'n', 'sự hạn chế; hạn chế (của nghiên cứu)', 'act of controlling or reducing the size of something', 'Every method has its limitations.', '', 'restriction|restraint', 'B2', '🚧', '/ˌlɪmɪˈteɪʃn/'],
+['limitation', '/lɪmɪˈteɪʃən/', 'n', 'sự hạn chế, điểm hạn chế (của nghiên cứu)', 'act of controlling or reducing the size of something', 'Every method has its limitations.', '', 'restriction|restraint', 'B2', '🚧', '/ˌlɪmɪˈteɪʃn/'],
 ['indication', '/ɪndɪˈkeɪʃən/', 'n', 'dấu hiệu', 'something that signals that something else exists or will happen', 'There is no indication that the weather will improve.', '', 'sign|signal|hint|clue', 'B2', '👉', '/ˌɪndəˈkeɪʃn/'],
 ['stability', '/stəˈbɪlɪti/', 'n', 'sự ổn định', 'quality of not being easily moved or changed', 'The country needs political stability.', '', 'steadiness|balance', 'C1', '⚖️'],
 ['wise', '/waɪz/', 'adj', 'khôn ngoan', 'knowledgeable about life; having good judgment', 'It would be wise to book early.', '', 'sensible|prudent', 'B2', '🦉'],

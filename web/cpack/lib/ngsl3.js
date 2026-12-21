@@ -5,7 +5,7 @@ add('ngsl9', 'Từ cốt lõi 2249–2529', '🧱', 'Từ học thuật nhẹ �
 ['loud', '/laʊd/', 'adj', 'ồn ào, (tiếng) to', 'making a lot of noise', 'The music was too loud.', '', 'noisy', 'A2', '📢'],
 ['dimension', '/daɪˈmenʃn/', 'n', 'kích thước, khía cạnh', 'measurement of length, width, or height', 'What are the dimensions of the room?', '', '', 'C1', '📐', '/dɪˈmenʃn/'],
 ['subsequent', '/ˈsʌbsɪkwənt/', 'adj', 'tiếp theo; sau đó', 'happening after', 'The first test was hard, but subsequent tests were easier.', '', '', 'B2', '⏭️', '/ˈsʌbsəkwənt/'],
-['infection', '/ɪnˈfekʃən/', 'n', 'sự nhiễm trùng; nhiễm khuẩn', 'act or state of becoming infected with a disease', 'Wash the cut to prevent infection.', '', '', 'B2', '🦠', '/ɪnˈfekʃn/'],
+['infection', '/ɪnˈfekʃən/', 'n', 'sự nhiễm trùng, nhiễm khuẩn', 'act or state of becoming infected with a disease', 'Wash the cut to prevent infection.', '', '', 'B2', '🦠', '/ɪnˈfekʃn/'],
 ['jacket', '/ˈdʒækɪt/', 'n', 'áo khoác', 'a light, thin coat', 'Take a jacket in case it gets cold.', '', 'coat', 'A1', '🧥', '/ˈdʒækət/'],
 ['efficiency', '/ɪˈfɪʃnsi/', 'n', 'hiệu suất; sự hiệu quả', 'working well; producing something without waste', 'The new machines improved efficiency at the factory.', '', '', 'C1', '⚙️', '/ɪˈfɪʃənsi/'],
 ['dirty', '/ˈdɜːti/', 'adj', 'bẩn', 'not clean', 'My shoes are dirty after the walk.', '', 'filthy', 'A1', '💩', '/ˈdɜːrti/'],
