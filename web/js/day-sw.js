@@ -46,7 +46,27 @@
     return { ok: uses && n >= MINW && !errs.length, usesWord: uses, enough: n >= MINW, n, errs: errs.length, items };
   }
 
-  g.DaySW = { pickSay, gradeSay, sayOff, pickWrite, gradeWrite, PASS };
+  /** fixedText(text, findings) → câu đã sửa: áp phần sửa đầu tiên của từng lỗi chính tả/ngữ pháp (không chồng nhau); không có lỗi → null */
+  function fixedText(text, findings) {
+    text = String(text || '');
+    const errs = (findings || []).filter(f => f && (f.type === 'spelling' || f.type === 'grammar') && (f.reps || [])[0] != null && f.e > f.s).sort((a, b) => b.s - a.s);
+    if (!errs.length) return null;
+    let out = text, lim = Infinity;
+    for (const f of errs) { if (f.e > lim) continue; out = out.slice(0, f.s) + f.reps[0] + out.slice(f.e); lim = f.s; }
+    return out.trim() && out !== text ? out : null;
+  }
+
+  /** mistakeRow(card, fixed, now) → chỉnh THẺ của từ (hàng SRS đã có): thêm câu đã sửa vào ngữ cảnh + đến hạn ôn ngay. Không đổi gì khi thẻ không có (null) */
+  function mistakeRow(card, fixed, now) {
+    if (!card || !fixed) return false;
+    now = now || Date.now();
+    card.contexts = Array.isArray(card.contexts) ? card.contexts : [];
+    if (!card.contexts.some(c => c.text === fixed)) { card.contexts.unshift({ text: fixed, source: '', title: 'Viết 1 câu', at: now }); card.contexts = card.contexts.slice(0, 5); }
+    card.srs = card.srs || {}; card.srs.due = Math.min(card.srs.due || now, now);
+    return true;
+  }
+
+  g.DaySW = { pickSay, gradeSay, sayOff, pickWrite, gradeWrite, fixedText, mistakeRow, PASS };
   if (!g.App || !g.App.routes) return;
 
   // ---------- Giao diện ----------
@@ -120,8 +140,11 @@
       const ta = view.querySelector('#dswT'), chk = view.querySelector('#dswChk');
       if (chk) chk.onclick = () => {
         last = ta.value.trim(); if (!last) return; tries++;
-        const res = gradeWrite(last, pick.word, W.check(last)); paint(res);
+        const found = W.check(last), res = gradeWrite(last, pick.word, found); paint(res);
         if (res.ok || tries >= 2) App.reward({ writes: 1, xp: res.ok ? 5 : 2 });
+        // câu còn lỗi sau lần cuối → câu đã sửa thành ngữ cảnh của thẻ từ + thẻ đến hạn ôn ngay (vào hàng ôn tập SRS sẵn có)
+        const fx = !res.ok && tries >= 2 && fixedText(last, found), C = g.Core && g.Core.Cards;
+        if (fx && C) C.patch(pick.word, c => { mistakeRow(c, fx); }).then(c => { if (c && App.state && App.state.cards) App.state.cards[pick.word.toLowerCase()] = c; }).catch(() => {});
       };
       const dn = view.querySelector('#dswDone'); if (dn) dn.onclick = () => back(d.n);
     };
