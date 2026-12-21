@@ -32,6 +32,7 @@ for (const [rule, muts] of Object.entries(PER)) for (const [k, f] of muts.entrie
 }
 assert.deepEqual(rules({ ...good(1), q: '', ctx: 'Number 1. Where is the station?' }), [], 'câu nghe/điền chỗ trống có ngữ cảnh: q rỗng là hợp lệ');
 assert.deepEqual(rules({ ...good(1), q: 'She ___ (check) the report every week.' }), [], 'gợi ý dạng nguyên mẫu trong ngoặc ≠ đáp án → sạch');
+assert.deepEqual(rules({ ...good(1), explain: `${good(1).explain} Đây là vấn đề nan giải; todo nghĩa là tất cả trong tiếng Tây Ban Nha.` }), [], 'chữ thật "nan", "todo" (thường) không phải chữ giữ chỗ');
 assert.deepEqual(rules({ ...good(1), q: 'Câu nào ĐÚNG?' }), [], 'câu hỏi tiếng Việt ngắn vẫn đủ 2 từ');
 assert.deepEqual(rules({ ...good(2), explain: `${good(2).explain} Đáp án C đúng.` }), [], 'lời giải trỏ ĐÚNG chữ → sạch');
 assert.deepEqual(rules({ ...good(2), explain: `${good(2).explain} Đáp án A sai vì thiếu -s.` }), [], '“đáp án A sai vì…” không phải khẳng định đáp án');

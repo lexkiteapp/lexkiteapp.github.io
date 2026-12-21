@@ -16,7 +16,7 @@ import { auditBank } from './bank-audit.mjs';
 const UNIT_MIN = 12, POS_MAX = 0.5, LONG_MAX = 0.5, LEAD_MAX = 0.5, SHORT = 40;
 const words = s => String(s || '').match(/\p{L}{2,}/gu) || [];
 const lc = o => String(o).toLowerCase().replace(/\s+/g, ' ').trim();
-const HOLD = /\b(?:TODO|TBD|FIXME|NaN)\b|lorem ipsum|\[object Object\]|\bundefined\b|\{\{?[a-z_]\w*\}?\}/i;
+const HOLD = /\b(?:TODO|TBD|FIXME)\b|\bNaN\b|[Ll]orem ipsum|\[object Object\]|\bundefined\b|\{\{?[a-z_]\w*\}?\}/; // phân biệt hoa-thường: "nan giải" (vi), "todo" (es/pt) là chữ thật
 // Lời giải KHẲNG ĐỊNH chữ đáp án ở bất kỳ đâu: “đáp án (B) đúng”, “Đáp án B.” cuối lời giải (content-check chỉ bắt ở đầu lời giải)
 const CLAIM = /[Đđ]áp án(?: đúng)?(?: là)?:?\s*\(?([A-E])\)?\s*(?:(?:là )?đúng(?![\p{L}])|\.?\s*$)/gu;
 // Luật theo câu → tên luật (mảng rỗng = sạch). `it` = một mục của auditBank().items
