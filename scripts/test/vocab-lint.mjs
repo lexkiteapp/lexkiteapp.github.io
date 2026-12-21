@@ -31,4 +31,4 @@ assert.deepEqual(check(nine, { counts: { [k]: 9 } }).errs, [], 'bằng baseline 
 assert.ok(check(nine, { counts: { [k]: 8 } }).errs[0].startsWith(k), 'thêm 1 mục xấu so với baseline → đỏ');
 assert.ok(/hạ baseline/.test(check(nine, { counts: { [k]: 10 } }).errs[0]), 'đã sửa bớt mà chưa hạ baseline → đỏ (chỉ giảm)');
 console.log('✓ vocab-lint: đối chứng + 8 ca hợp lệ sạch · 14 luật / 24 đột biến bị bắt · baseline chỉ giảm');
-run([]);
+await run([]);

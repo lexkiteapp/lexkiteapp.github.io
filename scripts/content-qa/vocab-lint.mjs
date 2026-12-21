@@ -8,7 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadAll } from '../lexicon/lib.mjs';
+import { loadAllPlus } from '../lexicon/lib.mjs';
 import { has } from '../lib/irregular.mjs';
 
 const VIS = /[ăđĩũơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹàáâãèéêìíòóôõùúý]/i;
@@ -49,8 +49,8 @@ export function check(entries, base = {}) {
   for (const [k, n] of Object.entries(bc)) if ((cnt[k] || 0) < n) errs.push(`${k}: còn ${cnt[k] || 0} < baseline ${n} – hạ baseline (chỉ giảm): node scripts/content-qa/vocab-lint.mjs --write`);
   return { errs, cnt };
 }
-export function run(argv) {
-  const BASE = fileURLToPath(new URL('../../content/qa/vocab-lint.baseline.json', import.meta.url)), base = fs.existsSync(BASE) ? JSON.parse(fs.readFileSync(BASE, 'utf8')) : {}, entries = loadAll();
+export async function run(argv) {
+  const BASE = fileURLToPath(new URL('../../content/qa/vocab-lint.baseline.json', import.meta.url)), base = fs.existsSync(BASE) ? JSON.parse(fs.readFileSync(BASE, 'utf8')) : {}, entries = await loadAllPlus(); // kể cả mục mở rộng 20k (infra/lexicon-consumers.json)
   const sum = c => Object.values(c).reduce((a, x) => a + x, 0);
   if (argv.includes('--write')) {
     const { cnt } = scan(entries), bc = base.counts || {}, up = Object.keys(bc).length ? Object.keys(cnt).filter(k => cnt[k] > (bc[k] || 0)) : [];
