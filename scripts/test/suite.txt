@@ -284,6 +284,7 @@ node scripts/test/api-security.mjs
 node scripts/test/watch.mjs
 node scripts/test/dictlookup.mjs
 node scripts/test/client-security.mjs
+node scripts/test/card-srs-sanitize.mjs
 node scripts/test/headers.mjs
 node scripts/test/app-csp.mjs
 node scripts/test/functions-headers.mjs

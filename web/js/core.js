@@ -257,7 +257,9 @@
       c.col = Array.isArray(c.col) ? c.col : [];
       c.syn = Array.isArray(c.syn) ? c.syn : [];
       c.sentences = Array.isArray(c.sentences) ? c.sentences : [];
-      c.srs = { ...SRS.newState(), ...(c.srs || {}) };
+      c.srs = { ...SRS.newState(), ...(c.srs && typeof c.srs === 'object' ? c.srs : {}) };
+      // Thẻ đến từ ngoài (link chuyển máy, file sao lưu, đồng bộ): trạng thái SRS chỉ là số hữu hạn hoặc null – chuỗi/đối tượng lạ về mặc định (scripts/test/card-srs-sanitize.mjs)
+      for (const f of Object.keys(c.srs)) { const v = c.srs[f]; if (v != null && !(typeof v === 'number' && isFinite(v))) { const d = SRS.newState()[f]; if (d === undefined) delete c.srs[f]; else c.srs[f] = d; } }
       if (!c.added) c.added = Date.now();
       // Ảnh cũ từ Wikipedia không rõ giấy phép → bỏ, dùng emoji cho tới khi tra lại ảnh có giấy phép
       if (c.image && !c.imageCredit && /wikipedia|wikimedia/.test(c.image)) c.image = '';
