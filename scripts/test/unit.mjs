@@ -197,4 +197,5 @@ ok((await call(B, { op: 'pull', have: {} })).s === 200, 'mở khóa → đồng 
   ok(/src === 'due'\) list = Cards\.dueList\(state\.cards, \{ practicable: true \}\)/.test(sy), 'due: nguồn luyện due dùng cùng dueList');
 }
 
+await import('./idb-migrate.mjs'); // migration kho dữ liệu (IndexedDB giả): vocaband→lexkite, localStorage→IndexedDB
 console.log(fails ? `✗ unit: ${fails} lỗi`: '✓ unit: FSRS, API đồng bộ & xuất Excel – tất cả đạt'); process.exit(fails ? 1 : 0);
