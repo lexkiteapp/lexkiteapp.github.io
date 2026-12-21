@@ -155,7 +155,7 @@
 "Chrome đang tải AI trên máy lần đầu ({pct}%) – chỉ tải một lần…":"Chrome загружает AI на устройство ({pct}%) – однократная загрузка…",
 "Chuyển sang Task 1 (biểu đồ) →":"Перейти к Заданию 1 (графики) →",
 "Chuyển ý từ nguồn tiếng Anh cho đúng người cần":"Передайте главное из английских источников",
-"Chuỗi ngày học đã được giải cứu thành công!":"Ваша успеваемость сохранена!",
+"Chuỗi ngày học đã được giải cứu thành công!":"Ваша серия занятий сохранена!",
 "Chuỗi ngày, XP, nhiệm vụ & huy hiệu; <b>thời điểm vàng</b> nhắc đúng lúc; kế hoạch hôm nay cá nhân hóa.":"Серии, опыт, квесты и значки; <b>оптимальное время</b> напоминаний в нужный момент; индивидуальный план дня.",
 "Chuỗi {n} ngày · {xp} XP":"Серия {n} дн. · {xp} опыта",
 "Chuỗi đã được cứu 🧊":"Серия сохранена 🧊",

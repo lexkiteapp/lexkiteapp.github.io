@@ -161,7 +161,7 @@
 "Mẹo làm bài Listening":"Consejos de Listening",
 "Mẹo thi trên máy":"Consejos para el examen en computadora",
 "Một câu hoàn chỉnh (≥ 5 từ)":"Una oración completa (5+ palabras)",
-"Mở lời thoại bên cạnh, bấm “Nghe đoạn có đáp án” để nghe lại chỗ sai. Câu sai đã vào Sổ lỗi sai.":"Abre la transcripción al lado y toca \"Reproducir la respuesta\" para reproducir lo que se perdió. Se agregaron respuestas incorrectas a tu registro de errores.",
+"Mở lời thoại bên cạnh, bấm “Nghe đoạn có đáp án” để nghe lại chỗ sai. Câu sai đã vào Sổ lỗi sai.":"Abre la transcripción al lado y toca \"Reproducir la respuesta\" para volver a escuchar lo que te perdiste. Las respuestas incorrectas se agregaron a tu registro de errores.",
 "Mở đề trong Phòng viết":"Abrir mensaje en la sala de escritura",
 "Mục tiêu 75%":"Meta: 75%",
 "Nghe 1 lần":"Escuchar una vez",

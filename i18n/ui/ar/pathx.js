@@ -34,7 +34,7 @@
 "Học đều mỗi ngày dễ hơn khi có lời nhắc nhẹ nhàng.":"تذكير يومي لطيف يجعل التعلّم كل يوم أسهل.",
 "Hội thoại ngắn":"حوار قصير",
 "Kiểm tra vượt":"اختبار التخطي",
-"Luyện Part 1–7, từ vựng công sở TSL và các bẫy hay gặp":"تدرّب على Part 1–7 ومفردات الأعمال TSL والفخاخ الشائعة",
+"Luyện Part 1–7, từ vựng công sở TSL và các bẫy hay gặp":"تدرّب على الأجزاء 1–7 ومفردات الأعمال TSL والأخطاء الشائعة",
 "Luyện nói tự tin":"تحدّث بثقة",
 "Lưu tiến độ của bạn":"احفظ تقدّمك",
 "Lộ trình của bạn":"خطتك",

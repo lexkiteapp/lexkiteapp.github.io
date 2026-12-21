@@ -3,7 +3,7 @@
 "Bị động tường thuật":"Reportando pasivo",
 "Bổ nghĩa cho danh từ đứng trước. Có dấu phẩy = mệnh đề không xác định (không dùng “that”).":"Describe el sustantivo anterior. Con comas = cláusula no definitoria (no uses “that”).",
 "Chỉ mục đích":"Propósito",
-"Chủ ngữ giả “it” thay cho cụm to-V dài phía sau: “It is essential for governments to invest…”.":"El \"it\" ficticio reemplaza una frase larga a infinitiva que sigue: \"It is essential for governments to invest…\".",
+"Chủ ngữ giả “it” thay cho cụm to-V dài phía sau: “It is essential for governments to invest…”.":"El “it” ficticio sustituye a una frase larga con infinitivo (to) que viene después: “It is essential for governments to invest…”.",
 "Càng… càng… (The + so sánh hơn, the + so sánh hơn)":"Cuanto más…, más… (doble comparativo)",
 "Câu bị động (be + V3)":"Voz pasiva (be + participio pasado)",
 "Câu mở đầu đoạn tổng quan Task 1 hoặc nêu nhận định khách quan; “it” là chủ ngữ giả.":"Abre una descripción general de la Tarea 1 o establece una afirmación objetiva; “it” es un asunto ficticio.",
