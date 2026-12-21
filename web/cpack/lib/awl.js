@@ -571,7 +571,7 @@ add('awl9', 'AWL Sublist 9', '9️⃣', 'Từ học thuật ít gặp hơn – g
 
 add('awl10', 'AWL Sublist 10', '🔟', 'Nhóm từ học thuật cuối cùng – ít gặp nhưng ghi điểm cao trong Writing', [
 ['adjacent', '/əˈdʒeɪsnt/', 'adj', 'liền kề', 'next to or near something', 'The hospital is adjacent to the main railway station.', 'adjacent to|adjacent areas', 'neighbouring|next to', 'C1', '🏘️', '/əˈdʒeɪsənt/'],
-['albeit', '/ˌɔːlˈbiːɪt/', 'conj', 'mặc dù', 'although', 'Sales increased, albeit at a slower rate than expected.', 'albeit slowly|albeit briefly', 'although|though', 'C1', '🤏', '/ɔːlˈbiːɪt/'],
+['albeit', '/ˌɔːlˈbiːɪt/', 'conj', 'mặc dù', 'although; used to add a fact that weakens what was just said', 'Sales increased, albeit at a slower rate than expected.', 'albeit slowly|albeit briefly', 'although|though', 'C1', '🤏', '/ɔːlˈbiːɪt/'],
 ['assemble', '/əˈsembl/', 'v', 'lắp ráp; tập hợp', 'to put parts together, or to gather in one place', 'Cars are assembled in factories using robots.', 'assemble a team|assemble parts', 'build|gather', 'C1', '🔩'],
 ['collapse', '/kəˈlæps/', 'v', 'sụp đổ', 'to fall down suddenly, or to fail completely', 'Several banks collapsed during the financial crisis.', 'economic collapse|collapse suddenly', 'fail|break down', 'B2', '🏚️'],
 ['colleague', '/ˈkɒliːɡ/', 'n', 'đồng nghiệp', 'a person you work with', 'Employees often learn new skills from their colleagues.', 'work colleague|former colleague', 'co-worker|associate', 'A2', '🧑‍💼', '/ˈkɑːliːɡ/'],
