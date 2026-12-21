@@ -281,7 +281,8 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
     diary: 'diary', // 🎙️ Nhật ký giọng nói ngày 1 vs ngày 30 (docs/specs/voice-diary.md)
     dict: ['vcore', 'uidx', 'dictp'],
     dictation: ['listening', 'toeic'],
-    dsay: ['words', 'dsw'], // 🗣️ 1 câu nói trong buổi học ngày (js/day-sw.js, cờ dsw)
+    dsay: ['words', 'dsw'],
+    dwrite: ['words', 'dsw'], // ✍️ 1 câu viết (dsay = 🗣️ 1 câu nói) trong buổi học ngày – js/day-sw.js, cờ dsw
     fix: ['fixer', 'uidx'],
     goal: 'goal',
     grammar: ['ghub', 'grammar', 'lfx'],

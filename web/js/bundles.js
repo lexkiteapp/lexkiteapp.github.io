@@ -122,7 +122,7 @@
     verbv2: ['cpack/verbs/page.js'], // 🔤 Chia động từ (Stitch v2, cờ ux1): verbs.js gọi App.verbV2 khi có gói, CSS css/st-v2-verb.css tải theo màn
     irregular: ['js/i18n/en/v2.js', 'js/characters.js', 'js/st/v2/runtime.js', 'js/st/v2/shell.js', 'cpack/irregular/table.js'],
     irvdrill: ['cpack/irregular/drill.js'],
-    dsw: ['js/i18n/en/dsw.js', 'js/speak/score.js', 'js/day-sw.js'], // 🗣️ Vòng ngày: 1 câu nói chấm ngay (cờ dsw, docs/METHODS.md; ROADMAP-17-12 #2)
+    dsw: ['js/i18n/en/dsw.js', 'js/i18n/en/writecheck.js', 'js/writecheck-rules.js', 'js/speak/score.js', 'js/day-sw.js'], // 🗣️ Vòng ngày: 1 câu nói chấm ngay (cờ dsw, docs/METHODS.md; ROADMAP-17-12 #2)
     fixer: ['js/writecheck-rules.js', 'js/fixer.js'],
     // 📘 Cách dùng từ (dữ liệu theo nhóm, usage.js tự gọi App.need)
     uidx: ['js/usage-index.js'],
