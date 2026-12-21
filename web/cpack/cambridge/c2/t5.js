@@ -18,14 +18,14 @@
      {
       "n": 1,
       "options": [
-       "harbour",
+       "cherish",
        "foster",
        "sustain",
        "embrace"
       ],
       "a": 2,
       "cue": "anything of consequence",
-      "explain": "'Sustain' means to keep something alive or in existence, which is what the old view said the deep ocean could not do. 'Harbour' and 'foster' are used for feelings or hopes, and 'embrace' does not fit."
+      "explain": "'Sustain' means to keep something alive or in existence, which is what the old view said the deep ocean could not do. 'Cherish' and 'foster' are used for feelings or hopes, and 'embrace' does not fit."
      },
      {
       "n": 2,

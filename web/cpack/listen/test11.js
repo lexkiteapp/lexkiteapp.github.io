@@ -510,7 +510,7 @@ script: [
 groups: [
 { type: 'mcq', instr: g.LTI[0],
 items: [
-{ n: 21, q: 'Why do the students choose Tarn Valley rather than Cliffmoor?', options: ['It lies within a ten‑minute bus ride.', 'It has three kinds of rock close together.', 'It appears in the course\'s field guide.'], a: 1, cue: 'you can see sedimentary, igneous and metamorphic rocks all within a couple of kilometres', explain: 'Sinh viên chọn thung lũng Tarn vì ở đó có ba loại đá (trầm tích, igneous, metamorphic) trong vòng vài km; lựa chọn dựa trên khoảng cách (A) hoặc đề xuất trong sách giáo trình (C) không được nhắc tới.' },
+{ n: 21, q: 'Why do the students choose Tarn Valley rather than Cliffmoor?', options: ['It lies within a ten‑minute bus ride.', 'It has three kinds of rock close together.', 'It appears in the course\'s field guide.'], a: 1, cue: 'you can see sedimentary, igneous and metamorphic rocks all within a couple of kilometres', explain: 'Sinh viên chọn thung lũng Tarn vì ở đó có ba loại đá (trầm tích, magma, biến chất) trong vòng vài km; khoảng cách (A) sai vì Tarn Valley xa hơn, còn đề xuất trong sách giáo trình (C) không được nhắc tới.' },
 { n: 22, q: 'How will the group travel to the site?', options: ['by train', 'in private cars', 'by minibus'], a: 2, cue: 'The department has a minibus that we can borrow for the weekend.', explain: 'Ý định ban đầu là đi tàu nhưng ga cách địa điểm đầu tiên 8 km nên đổi sang xe buýt nhỏ của khoa.' },
 { n: 23, q: 'What is Dr Hall’s opinion of the students’ decision to stay in the youth hostel?', options: ['She thinks it is a sensible choice.', 'She is worried about the cost.', 'She would still prefer a campsite.'], a: 0, cue: 'That sounds wise.', explain: 'Cô Hall đồng tình: “That sounds wise.” Cắm trại bị loại vì dự báo mưa to và lạnh; chỉ B&B mới bị cô cho là quá đắt.' },
 { n: 24, q: 'How does Dr Hall regard the risk assessment?', options: ['as a formality that can wait', 'as the most important requirement', 'as something the department will complete'], a: 1, cue: "It's the most important thing, actually.", explain: 'Cô nói thẳng đây là điều quan trọng nhất: “It’s the most important thing, actually.” Bảo hiểm và xe do khoa lo, sinh viên chỉ cần nộp bản đánh giá rủi ro trước cuối tuần sau.' },
@@ -902,7 +902,7 @@ items: [
 items: [
 { n: 36, text: 'Salty waste harms the seabed – the outlet pipe has many tiny ___', a: ['nozzles'], cue: 'a long pipe with many small nozzles', explain: 'Thay vì 1 cửa xả lớn, kỹ sư dùng ống dài có nhiều vòi phun nhỏ để nước muối đậm đặc hòa loãng nhanh hơn.' },
 { n: 37, text: 'Marine animals sucked in – cover the intake pipes with fine ___', a: ['screens'], cue: 'fit fine screens over the intake pipes', explain: 'Các nhà máy lắp lưới lọc mịn trên ống hút và làm chậm dòng nước để sinh vật kịp bơi đi.' },
-{ n: 38, text: 'Carbon dioxide emissions – more plants now run on ___ power', a: ['solar'], cue: 'using solar energy', explain: 'Nhà máy chạy bằng than hoặc khí thải CO2; nhiều nơi nắng chuyển sang dùng năng lượng mặt trời.' },
+{ n: 38, text: 'Carbon dioxide emissions – more plants now run on ___ power', a: ['solar'], cue: 'using solar energy', explain: 'Nhà máy chạy bằng than hoặc khí đốt sẽ thải CO2; nhiều nơi nắng chuyển sang dùng năng lượng mặt trời.' },
 ] },
 { type: 'summary', title: 'The future of desalination', instr: g.LTI[8], limit: 1,
 items: [
@@ -2499,7 +2499,7 @@ items: [
 options: ['A main hall', 'B Room Twelve', 'C library', 'D gymnasium', 'E courtyard', 'F design studio', 'G science block'],
 items: [
 { n: 16, text: 'Orchestra concert', a: 'A', cue: 'That will be in the main hall', explain: 'Buổi hòa nhạc của dàn nhạc trường diễn ra ở hội trường chính. Câu nghe được: “That will be in the main hall.” → A' },
-{ n: 17, text: 'Robot display', a: 'F', cue: 'You will find them in the design studio', explain: 'Các robot do học sinh chế tạo được trưng bày ở phòng thiết kế trên tầng 1 của tòa nhà mới. Câu nghe được: “You will find them in the design studio.” → F' },
+{ n: 17, text: 'Robot display', a: 'F', cue: 'You will find them in the design studio', explain: 'Các robot do học sinh chế tạo được trưng bày ở phòng thiết kế trên tầng 2 (first floor) của tòa nhà mới. Câu nghe được: “You will find them in the design studio.” → F' },
 { n: 18, text: 'Language taster sessions', a: 'B', cue: 'we are running short taster sessions in Room Twelve', explain: 'Các buổi học thử ngoại ngữ diễn ra ở phòng 12. Câu nghe được: “we are running short taster sessions in Room Twelve.” → B' },
 { n: 19, text: 'Chemistry experiments', a: 'G', cue: 'our chemistry teachers will do some experiments in the science block', explain: 'Thí nghiệm hóa học được làm tại khu khoa học. Câu nghe được: “our chemistry teachers will do some experiments in the science block.” → G' },
 { n: 20, text: 'Sports demonstration', a: 'E', cue: 'it will take place in the courtyard instead', explain: 'Bẫy: chương trình in sẵn ghi nhà thể chất (D) nhưng sàn đang được sơn lại nên buổi trình diễn chuyển ra sân trong. Câu nghe được: “it will take place in the courtyard instead.” → E' },
@@ -2665,7 +2665,7 @@ vocab: [
 { w: 'satellite', vi: 'vệ tinh' },
 { w: 'magnetic field', vi: 'từ trường' },
 { w: 'stranded', vi: 'mắc cạn' },
-{ w: 'sonar', vi: 'sóng siêu âm dưới nước' },
+{ w: 'sonar', vi: 'hệ thống định vị bằng sóng âm' },
 { w: 'conservation', vi: 'sự bảo tồn' },
 ],
 });
@@ -2804,7 +2804,7 @@ vocab: [
 { w: 'break-in', vi: 'vụ đột nhập' },
 { w: 'deterrent', vi: 'biện pháp răn đe' },
 { w: 'deadlock', vi: 'ổ khóa chết' },
-{ w: 'neighbourhood watch', vi: 'nhóm tuần tra khu phố' },
+{ w: 'neighbourhood watch', vi: 'nhóm cư dân canh chừng khu phố' },
 { w: 'ground anchor', vi: 'mấu neo gắn xuống sàn' },
 { w: 'padlock', vi: 'khóa móc' },
 { w: 'latch', vi: 'chốt cửa' },

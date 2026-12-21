@@ -103,13 +103,13 @@
             "n": 8,
             "options": [
               "Opposite",
-              "Counter",
+              "Reverse",
               "Contrary",
               "Adverse"
             ],
             "a": 2,
             "cue": "to popular belief, the audience",
-            "explain": "'Contrary to popular belief' is a fixed phrase. 'Opposite', 'counter' and 'adverse' cannot be followed by 'to' in this way."
+            "explain": "'Contrary to popular belief' is a fixed phrase. 'Opposite', 'reverse' and 'adverse' cannot be followed by 'to' in this way."
           }
         ]
       },

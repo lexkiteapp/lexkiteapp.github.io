@@ -71,7 +71,7 @@ h: ['Yes, please. I want a T-shirt.', 'Yes, please. I\'m looking for a T-shirt.'
 br: [['t-shirt|shirt|looking for|want|buy', 'Of course, our T-shirts are right over here.'], ['just looking|browse|no thanks', 'No problem, let me know if you need any help.'], ['pardon|sorry|again|repeat|\\?', 'Can I help you find something today?']] },
 { a: ['What size are you?', 'Sure. What size are you?', 'Of course. What size do you usually take?'],
 h: ['Medium, please.', 'I\'m a medium, I think.', 'Usually a medium, but it depends on the brand.'], tip: 'Nói cỡ của bạn (S, M, L…)',
-br: [['small|medium|large|extra|s|m|l|\\d', 'Got it, let me pull that size for you.'], ['not sure|check|depend', 'We can try a medium first to see.'], ['pardon|sorry|again|repeat|\\?', 'What clothing size do you wear?']] },
+br: [['small|medium|large|extra|(?:^|\\s)[sml](?![\\w\'’])|\\d', 'Got it, let me pull that size for you.'], ['not sure|check|depend', 'We can try a medium first to see.'], ['pardon|sorry|again|repeat|\\?', 'What clothing size do you wear?']] },
 { a: ['What colour do you like?', 'We have white, black and blue. Which colour would you like?', 'It comes in white, black and navy. Do you have a colour in mind?'],
 h: ['Blue, please. Can I try it?', 'Could I try the blue one, please?', 'I\'d like to try the navy one, please. Where are the changing rooms?'], tip: 'Chọn màu và xin thử đồ',
 br: [['blue|navy|black|white|grey|red|green', 'Great colour. Changing rooms are right in the back.'], ['try|fit|where', 'The fitting rooms are straight ahead on the left.'], ['pardon|sorry|again|repeat|\\?', 'Which colour would you like to try?']] },
