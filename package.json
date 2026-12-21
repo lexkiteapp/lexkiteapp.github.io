@@ -14,6 +14,7 @@
     "test:docs": "node scripts/test/docs-budget.mjs",
     "test:unit": "node scripts/test/unit.mjs",
     "dialog:build-pack": "node scripts/dialog/build-pack.mjs",
+    "pron:build-l1-pack": "node scripts/pron/build-l1-pack.mjs",
     "test:blog-images": "node scripts/test/blog-images.mjs",
     "test:blog-captions": "node scripts/test/blog-captions.mjs",
     "blog:captions": "node scripts/blog-captions.mjs",

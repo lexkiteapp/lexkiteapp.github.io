@@ -247,6 +247,7 @@ App.cpackI18n.qtips = { es: 'cpack/i18n/qtips-es.js', pt: 'cpack/i18n/qtips-pt.j
 App.cpackI18n.tlui = { es: 'cpack/i18n/tlui-es.js', pt: 'cpack/i18n/tlui-pt.js', fr: 'cpack/i18n/tlui-fr.js', de: 'cpack/i18n/tlui-de.js', id: 'cpack/i18n/tlui-id.js', th: 'cpack/i18n/tlui-th.js', zh: 'cpack/i18n/tlui-zh.js', ja: 'cpack/i18n/tlui-ja.js', ko: 'cpack/i18n/tlui-ko.js', ru: 'cpack/i18n/tlui-ru.js', tr: 'cpack/i18n/tlui-tr.js', ar: 'cpack/i18n/tlui-ar.js', hi: 'cpack/i18n/tlui-hi.js' };
 App.cpackI18n.lcardui = { es: 'cpack/i18n/lcardui-es.js', pt: 'cpack/i18n/lcardui-pt.js', fr: 'cpack/i18n/lcardui-fr.js', de: 'cpack/i18n/lcardui-de.js', id: 'cpack/i18n/lcardui-id.js', th: 'cpack/i18n/lcardui-th.js', zh: 'cpack/i18n/lcardui-zh.js', ja: 'cpack/i18n/lcardui-ja.js', ko: 'cpack/i18n/lcardui-ko.js', hi: 'cpack/i18n/lcardui-hi.js', ar: 'cpack/i18n/lcardui-ar.js', ru: 'cpack/i18n/lcardui-ru.js', tr: 'cpack/i18n/lcardui-tr.js' }; // thẻ kết quả + "Vì sao?" · APP-NOTES §16
 App.cpackI18n.diary = { es: 'cpack/i18n/diary-es.js', pt: 'cpack/i18n/diary-pt.js', fr: 'cpack/i18n/diary-fr.js', de: 'cpack/i18n/diary-de.js', id: 'cpack/i18n/diary-id.js', th: 'cpack/i18n/diary-th.js', zh: 'cpack/i18n/diary-zh.js', ja: 'cpack/i18n/diary-ja.js', ko: 'cpack/i18n/diary-ko.js', hi: 'cpack/i18n/diary-hi.js', ar: 'cpack/i18n/diary-ar.js', ru: 'cpack/i18n/diary-ru.js', tr: 'cpack/i18n/diary-tr.js' }; // 🎙️ Nhật ký giọng nói
+App.cpackI18n.longaudio = { es: 'cpack/i18n/longaudio-es.js', pt: 'cpack/i18n/longaudio-pt.js', fr: 'cpack/i18n/longaudio-fr.js', de: 'cpack/i18n/longaudio-de.js', id: 'cpack/i18n/longaudio-id.js', th: 'cpack/i18n/longaudio-th.js', zh: 'cpack/i18n/longaudio-zh.js', ja: 'cpack/i18n/longaudio-ja.js', ko: 'cpack/i18n/longaudio-ko.js', hi: 'cpack/i18n/longaudio-hi.js', ar: 'cpack/i18n/longaudio-ar.js', ru: 'cpack/i18n/longaudio-ru.js', tr: 'cpack/i18n/longaudio-tr.js' }; // 🎙️ Nhật ký giọng nói
 App.cpackI18n.exams = { es: 'cpack/i18n/exams-es.js', pt: 'cpack/i18n/exams-pt.js', fr: 'cpack/i18n/exams-fr.js', de: 'cpack/i18n/exams-de.js', id: 'cpack/i18n/exams-id.js', th: 'cpack/i18n/exams-th.js', zh: 'cpack/i18n/exams-zh.js', ja: 'cpack/i18n/exams-ja.js', ko: 'cpack/i18n/exams-ko.js', hi: 'cpack/i18n/exams-hi.js', ar: 'cpack/i18n/exams-ar.js', ru: 'cpack/i18n/exams-ru.js', tr: 'cpack/i18n/exams-tr.js' };
 App.cpackI18n.rpbasic = { es: 'cpack/i18n/rpbasic-es.js', pt: 'cpack/i18n/rpbasic-pt.js', fr: 'cpack/i18n/rpbasic-fr.js', de: 'cpack/i18n/rpbasic-de.js', id: 'cpack/i18n/rpbasic-id.js', th: 'cpack/i18n/rpbasic-th.js', zh: 'cpack/i18n/rpbasic-zh.js', ja: 'cpack/i18n/rpbasic-ja.js', ko: 'cpack/i18n/rpbasic-ko.js', hi: 'cpack/i18n/rpbasic-hi.js', ar: 'cpack/i18n/rpbasic-ar.js', ru: 'cpack/i18n/rpbasic-ru.js', tr: 'cpack/i18n/rpbasic-tr.js' };
 App.cpackI18n.verbs = { es: 'cpack/i18n/verbs-es.js', pt: 'cpack/i18n/verbs-pt.js', fr: 'cpack/i18n/verbs-fr.js', de: 'cpack/i18n/verbs-de.js', id: 'cpack/i18n/verbs-id.js', th: 'cpack/i18n/verbs-th.js', zh: 'cpack/i18n/verbs-zh.js', ja: 'cpack/i18n/verbs-ja.js', ko: 'cpack/i18n/verbs-ko.js', hi: 'cpack/i18n/verbs-hi.js', ar: 'cpack/i18n/verbs-ar.js', ru: 'cpack/i18n/verbs-ru.js', tr: 'cpack/i18n/verbs-tr.js' };
@@ -267,6 +268,7 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
   const ROUTE_BUNDLE = {
     call: 'call',
     cambridge: ['listening', 'cambridge'],
+    cando: 'cando',
     cbt: 'readings',
     class: 'classroom',
     confidence: ['roleplay', 'confidence'],
@@ -296,6 +298,7 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
     listen: ['listening', 'toeic'],
     'listen-test': 'listening',
     listening: 'listening',
+    longaudio: 'longaudio', // 🎧 bài nghe dài giọng người thật (docs/specs/long-audio-ingest.md)
     mediate: 'mediate',
     method: 'readings',
     mock: ['listening', 'writing', 'speak', 'mock'],
