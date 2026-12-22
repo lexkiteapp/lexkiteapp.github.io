@@ -173,7 +173,7 @@ const imgUrl = (id, w = 1440) => { const m = MEDIA[id]; if (!m) return `${SITE}/
 // Chỉ cho phép link/ảnh tương đối hoặc http(s)/mailto – chặn javascript:/data:/vbscript: trong Markdown (XSS)
 // Liên kết vào app trong bài (viết kiểu cũ /#/…, lexkite.com/#/…, /?hl=xx#/…) → app học ở /app/#/… (trang / giờ là trang giới thiệu)
 export const toApp = h => String(h).replace(/^(?:https:\/\/lexkite\.com)?\/(\?hl=[a-z]{2})?#\//, '/app/$1#/');
-const safeUrl = u => { const m = /^([a-z][a-z0-9+.-]*):/i.exec(u); return !m || /^(https?|mailto)$/i.test(m[1]) ? u : ''; };
+const safeUrl = u => { const m = /^([a-z][a-z0-9+.-]*):/i.exec(String(u).replace(/[\u0000-\u0020]/g, '')); /* trình duyệt bỏ khoảng trắng/ký tự điều khiển trước và trong scheme */ return !m || /^(https?|mailto)$/i.test(m[1]) ? u : ''; };
 function inline(s) {
   const codes = [];
   s = esc(s).replace(/`([^`]+)`/g, (m, c) => `\u0000${codes.push(c) - 1}\u0000`);
