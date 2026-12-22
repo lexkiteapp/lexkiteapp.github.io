@@ -4,6 +4,46 @@
  "db": "lexkite-sync",
  "items": [
   {
+   "name": "lexkite-d1-main-20261222.bak.ndjson",
+   "day": "2026-12-22",
+   "week": "2026-W52",
+   "at": "2026-12-22T06:45:38.245Z",
+   "sha256": "75934e5e7aae4ae40deeb3c87d519fcf0bbc6652468fd146206aff7b48f838c4",
+   "size": 5849529,
+   "rows": 1612,
+   "counts": {
+    "users": 376,
+    "docs": 517,
+    "league_member": 28,
+    "league_week": 70,
+    "classes": 0,
+    "class_member": 0,
+    "class_task": 0,
+    "class_progress": 0,
+    "notices": 0,
+    "notice_reads": 0,
+    "vid_uid": 530,
+    "reports": 16,
+    "report_events": 51,
+    "config": 22,
+    "quota_config": 0,
+    "quota_allow": 0,
+    "quota_block": 0,
+    "quota_flag": 1,
+    "api_keys": 1
+   },
+   "copies": [
+    {
+     "driveId": 45,
+     "fileId": "1Go8SuLoQViXybwaGgsR6-bsGXGFk7CZc"
+    },
+    {
+     "driveId": 46,
+     "fileId": "1wDH0xh8UZ8Jn3c6Hn9O9dCJQ6faLqTse"
+    }
+   ]
+  },
+  {
    "name": "lexkite-d1-main-20261221.bak.ndjson",
    "day": "2026-12-21",
    "week": "2026-W52",
@@ -524,46 +564,6 @@
    ]
   },
   {
-   "name": "lexkite-d1-main-20261207.bak.ndjson",
-   "day": "2026-12-07",
-   "week": "2026-W50",
-   "at": "2026-12-07T08:13:35.445Z",
-   "sha256": "7acd1cf7be64dec0af0ff22823931be5551aaf8308f80b0052c2b8a99bf842be",
-   "size": 4580185,
-   "rows": 1478,
-   "counts": {
-    "users": 292,
-    "docs": 432,
-    "league_member": 22,
-    "league_week": 47,
-    "classes": 0,
-    "class_member": 0,
-    "class_task": 0,
-    "class_progress": 0,
-    "notices": 0,
-    "notice_reads": 0,
-    "vid_uid": 402,
-    "reports": 15,
-    "report_events": 49,
-    "config": 23,
-    "quota_config": 0,
-    "quota_allow": 0,
-    "quota_block": 0,
-    "quota_flag": 0,
-    "api_keys": 196
-   },
-   "copies": [
-    {
-     "driveId": 16,
-     "fileId": "1xpKsSmpLdD8WRdBiR6yqthD1H8tNmEfh"
-    },
-    {
-     "driveId": 19,
-     "fileId": "1sJrKR2NDfZq5cxq7qkVEiTahBx7QfZcc"
-    }
-   ]
-  },
-  {
    "name": "lexkite-d1-main-20261205.bak.ndjson",
    "day": "2026-12-05",
    "week": "2026-W49",
@@ -760,5 +760,5 @@
    ]
   }
  ],
- "updated": "2026-12-21T05:47:29.160Z"
+ "updated": "2026-12-22T06:45:38.245Z"
 }
