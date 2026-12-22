@@ -1474,17 +1474,33 @@ james/zoohpv.mp3	loi	I lied to him about my age.	lỗi ValueError: độ to khô
 leo/13oj4fv.mp3	thu-lai	My confidence is higher than this ferry's roof.	ASR thứ hai cũng không khớp: WER 0.11: "My confidence is higher than this fairy's roof."
 nora/7psuna.mp3	thu-lai	Look at this old flowerpot.	ASR thứ hai cũng không khớp: WER 0.40: "Look at this old flower pot!"
 olivia/r4ybcu.mp3	thu-lai	This flowerpot looks like a bell.	ASR thứ hai cũng không khớp: WER 0.33: "This flower pot looks like a bell."
-w/bade.wav	thu-lai	bade	ASR thứ hai cũng không khớp: WER 1.00: "Bait."
+w/b2t15-p2u01l02.wav	loi	Hello. My name is Nina, and I run a homework club at our neighbourhood library. The idea came to me one rainy afternoon when I saw three teenagers trying to finish an essay on the library steps because there was no room inside. I asked the librarian if we could use the small back room, and she agreed to a trial. We now meet on two evenings a week, Tuesdays and Thursdays, from four until six.	độ dài 30.35s
 w/bale.wav	thu-lai	bale	ASR thứ hai cũng không khớp: WER 1.00: "Bail."
-w/bat.wav	thu-lai	bat	ASR thứ hai cũng không khớp: WER 1.00: "that."
+w/bat.wav	thu-lai	bat	ASR thứ hai cũng không khớp: WER 1.00: "That."
 w/been.wav	thu-lai	been	ASR thứ hai cũng không khớp: WER 1.00: "Bean"
-w/berry.wav	thu-lai	berry	ASR thứ hai cũng không khớp: WER 1.00: "Very."
-w/buck.wav	loi	buck	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-w/carp.wav	thu-lai	carp	ASR thứ hai cũng không khớp: WER 1.00: "cop"
+w/buck.wav	thu-lai	buck	ASR thứ hai cũng không khớp: WER 1.00: "Fuck."
 w/clothe.wav	thu-lai	clothe	ASR thứ hai cũng không khớp: WER 1.00: "Clothes"
-w/far.wav	thu-lai	far	ASR thứ hai cũng không khớp: WER 1.00: "FALL"
+w/goi043.wav	thu-lai	You should check out the farmers market. It's great.	ASR thứ hai cũng không khớp: WER 0.20: "You should check out the farmer's market. It's great!"
+w/goi100.wav	thu-lai	We have 3:15 p.m. tomorrow. Is that better?	ASR thứ hai cũng không khớp: WER 0.22: "We have 3.15 PM tomorrow. Is that better?"
+w/goi118.wav	thu-lai	How long would you like the lease to be?	ASR thứ hai cũng không khớp: WER 0.11: "How long would you like the least to be?"
+w/goi179.wav	thu-lai	Monday morning… we have ten o’clock free.	ASR thứ hai cũng không khớp: WER 0.12: "Monday morning, we have 10 o'clock free."
+w/goi180.wav	thu-lai	Let me see… that should be possible.	ASR thứ hai cũng không khớp: WER 0.12: "Let me see. That should be possible."
+w/gr1090.wav	loi	Who should be responsible for protecting endangered species?	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gr2027.wav	thu-lai	The elderly need better access to healthcare.	ASR thứ hai cũng không khớp: WER 0.29: "The elderly need better access to health care."
+w/gr3018.wav	thu-lai	(cô ấy rời đi:	ASR thứ hai cũng không khớp: WER 0.75: "Go aye, zhoy di."
+w/gr3019.wav	thu-lai	trọn hành động)	ASR thứ hai cũng không khớp: WER 0.67: "dong han dong"
+w/gr3021.wav	thu-lai	(cô ấy rời đi:	ASR thứ hai cũng không khớp: WER 1.00: "kou ai zho i di."
+w/gr3022.wav	thu-lai	trọn hành động)	ASR thứ hai cũng không khớp: WER 1.00: "John Handel"
+w/gr3070.wav	thu-lai	Nonetheless, it was worth doing.	ASR thứ hai cũng không khớp: WER 0.20: "Nonetheless, it was worth doings."
+w/gr3135.wav	thu-lai	Two thirds of the budget was spent on healthcare.	ASR thứ hai cũng không khớp: WER 0.22: "Two thirds of the budget was spent on health care."
+w/gr3193.wav	thu-lai	The data suggest that obesity is rising.	ASR thứ hai cũng không khớp: WER 0.14: "The data suggests that obesity is rising."
+w/gr3194.wav	thu-lai	/ The data suggests…	ASR thứ hai cũng không khớp: WER 0.25: "The data suggests..."
+w/gr3195.wav	thu-lai	The data suggest that obesity is rising.	ASR thứ hai cũng không khớp: WER 0.14: "The data suggests that obesity is rising."
+w/gr3196.wav	thu-lai	/ The data suggests…	ASR thứ hai cũng không khớp: WER 0.25: "The data suggests?"
+w/gr3199.wav	thu-lai	The staff are unhappy about the new rota.	ASR thứ hai cũng không khớp: WER 0.12: "The staff are unhappy about the new rotor."
+w/gr3257.wav	thu-lai	My tutor suggested that I (should) read more editorials.	ASR thứ hai cũng không khớp: WER 0.12: "My tutor suggested that I should read more editorials."
+w/gr3258.wav	thu-lai	My tutor suggested that I (should) read more editorials.	ASR thứ hai cũng không khớp: WER 0.12: "My tutor suggested that I should read more editorials."
 w/graze.wav	thu-lai	graze	ASR thứ hai cũng không khớp: WER 1.00: "Greys"
-w/guess.wav	thu-lai	guess	ASR thứ hai cũng không khớp: WER 1.00: "I guess."
 w/gx1-092.flac	loi	She sings in addition to dancing.	lỗi ValueError: nhiễu nền SNR 23 dB
 w/gx1-125.flac	loi	My teacher's advice was very useful.	lỗi ValueError: nhiễu nền SNR 23 dB
 w/gx1-178.flac	loi	My boss allowed me to leave early.	lỗi ValueError: nhiễu nền SNR 21 dB
@@ -1496,11 +1512,31 @@ w/gx2-151.flac	loi	I beg you to listen.	lỗi ValueError: độ to không đạt
 w/gx2-178.flac	loi	Her bicycle is red.	lỗi ValueError: nhiễu nền SNR 18 dB
 w/gx2-277.flac	thu-lai	I bought a gift for my mum.	ASR thứ hai cũng không khớp: WER 0.14: "I bought a gift for my mom."
 w/hire.wav	thu-lai	hire	ASR thứ hai cũng không khớp: WER 1.00: "Higher."
-w/hiss.wav	thu-lai	hiss	ASR thứ hai cũng không khớp: WER 1.00: "hisssssssssss"
 w/hum.wav	thu-lai	hum	ASR thứ hai cũng không khớp: WER 1.00: "Hmm..."
 w/jar.wav	thu-lai	jar	ASR thứ hai cũng không khớp: WER 1.00: "jaw"
 w/jeer.wav	thu-lai	jeer	ASR thứ hai cũng không khớp: WER 1.00: "GEA"
 w/led.wav	thu-lai	led	ASR thứ hai cũng không khớp: WER 1.00: "Lead"
+w/ls1010.wav	thu-lai	My home phone doesn't really get used any more, so my mobile is best.	ASR thứ hai cũng không khớp: WER 0.13: "My home phone doesn't really get used anymore, so my mobile "
+w/ls1011.wav	thu-lai	It's 0, 7, 7, 3, 4 – 5, 9, 2, 6, 1, 8.	ASR thứ hai cũng không khớp: WER 0.60: "It's 07734592618."
+w/ls1012.wav	thu-lai	Let me read that back to you. 0, 7, 7, 3, 4 – 5, 9, 2, 6, 1, 8?	ASR thứ hai cũng không khớp: WER 0.30: "Let me read that back to you 07734592618"
+w/ls1078.wav	thu-lai	Oh, that's true. The evening crowd is mostly postgraduates, and they tend to eat bigger meals.	ASR thứ hai cũng không khớp: WER 0.12: "Oh, that's true. The evening crowd is mostly post graduates "
+w/ls1138.wav	thu-lai	It's Rachel Thornbury.	ASR thứ hai cũng không khớp: WER 0.25: "It's Rachel Thornberry."
+w/ls1142.wav	thu-lai	My mobile's best. It's 0, 7, 9, 1, 2 – 4, 4, 6, 3, 0, 8.	ASR thứ hai cũng không khớp: WER 0.33: "My mobile's best. It's 07912446308."
+w/ls1185.wav	thu-lai	So, a lot of people assume Shore Keepers began because tourists complained about the state of the beaches.	ASR thứ hai cũng không khớp: WER 0.11: "So a lot of people assume shorekeepers began because tourist"
+w/ls1247.wav	thu-lai	OK. Should I put in more maps?	ASR thứ hai cũng không khớp: WER 0.14: "Okay, should I put in more maps?"
+w/ls2041.wav	thu-lai	Brilliant. Thanks so much for your help, Bree.	ASR thứ hai cũng không khớp: WER 0.12: "Brilliant. Thanks so much for your help, Brie."
+w/ls2074.wav	loi	Part 3. You will hear two students, Priya and Leo, discussing their case study with their lecturer, Dr Halvorsen. First, you have some time to look at questions 21 to 25.	độ dài 15.79s
+w/ls2110.wav	thu-lai	OK, that all makes sense. Thanks, Dr Halvorsen.	ASR thứ hai cũng không khớp: WER 0.25: "Okay, that all makes sense. Thanks, Dr. Halverson."
+w/ls2154.wav	thu-lai	My mobile is 0, 7, 8, 4, 5 – 3, 1, 6, 0, 9, 2.	ASR thứ hai cũng không khớp: WER 0.50: "My mobile is 0784-531-6092"
+w/ls2178.wav	thu-lai	OK, I'll probably come on Saturday, then.	ASR thứ hai cũng không khớp: WER 0.12: "Okay, I'll probably come on Saturday then."
+w/ls3072.wav	thu-lai	That's really clear, Nadia. Thanks for joining us.	ASR thứ hai cũng không khớp: WER 0.22: "That's really clear now dear. Thanks for joining us."
+w/ls3073.wav	loi	Part 3. You will hear two postgraduate students, Lachlan and Fiona, discussing their seminar presentation, and then talking to their tutor. First, you have some time to look at questions 21 to 25.	độ dài 15.85s
+w/ls3090.wav	thu-lai	I did wonder about including the damage to coral reefs from the ships' anchors.	ASR thứ hai cũng không khớp: WER 0.14: "I did wonder about including the damage to coral reefs from "
+w/ls3109.wav	thu-lai	OK. And the solutions at the end?	ASR thứ hai cũng không khớp: WER 0.14: "Okay, and the solutions at the end?"
+w/ls3142.wav	loi	Interestingly, the same dance language is used in a quite different situation: when a colony splits and a swarm needs a new home, scout bees dance to advertise possible nest sites.	độ dài 16.24s
+w/ls3161.wav	thu-lai	My mobile's best. It's 0, 7, 9, 1, 2 – 6, 4, 8, 3, 3, 0.	ASR thứ hai cũng không khớp: WER 0.33: "My mobile's best. It's 07912648330."
+w/ls3214.wav	loi	Part 3. You will hear two students, Hannah and Marcus, discussing their assignment on urban noise pollution with their tutor, Dr Whitcombe. First, you have some time to look at questions 21 to 26.	độ dài 18.23s
+w/ls3268.wav	loi	In one study, volunteers chose a new daily behaviour and reported each day how automatic it felt. The average was over two months, but the range was enormous.	độ dài 15.14s
 w/lt1-002.flac	loi	Perfect!	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/lt1-005.flac	thu-lai	ad-ver-TISE-ment	ASR thứ hai cũng không khớp: WER 1.00: "advertisement"
 w/lt1-008.flac	thu-lai	an-es-THE-sia	ASR thứ hai cũng không khớp: WER 1.00: "Anne S. Theia."
@@ -1517,15 +1553,73 @@ w/lt1-257.flac	thu-lai	com-pe-TI-tion	đánh vần thay vì đọc từ
 w/lt1-258.flac	thu-lai	com-pe-TI-tion	ASR thứ hai cũng không khớp: WER 1.00: "kam-pi-taishin"
 w/lt1-293.flac	loi	People often confuse me with my twin.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/mat.wav	thu-lai	mat	ASR thứ hai cũng không khớp: WER 1.00: "Matte"
-w/pack.wav	thu-lai	pack	ASR thứ hai cũng không khớp: WER 1.00: "Puck!"
-w/peck.wav	thu-lai	peck	ASR thứ hai cũng không khớp: WER 1.00: "Pick."
-w/rake.wav	loi	rake	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-w/rate.wav	thu-lai	rate	ASR thứ hai cũng không khớp: WER 1.00: "Great!"
-w/reef.wav	thu-lai	reef	ASR thứ hai cũng không khớp: WER 1.00: "Wreath"
+w/p001.wav	thu-lai	I start with the decision I want players to face, not with the theme. The theme may come later and can even change completely; a game about trading spices might end up being about exploring islands, provided the underlying decisions still make sense to players. I make a rough prototype from cardboard and borrowed pieces, because spending money on attractive artwork too early makes me reluctant to throw away rules that don't work. A good game, for me, gives players interesting choices without forcing them to remember endless exceptions,	ASR thứ hai cũng không khớp: WER 0.72: "I start with away rules that don't work. A good game for me "
+w/p002.wav	loi	Essential, but you have to watch rather than explain. If I sit there correcting players, I learn nothing about whether the rules are clear. I keep a notebook beside me and note where people hesitate, where they look bored, and whether one strategy always wins. Friends are encouraging, which is lovely, but strangers at conventions are far more honest, so their reactions are usually more useful. They have no reason to protect my feelings, and if the first ten minutes confuse them, they say so immediately.	độ dài 38.13s
+w/p003.wav	loi	A cooperative game about restoring a nature reserve, where players win or lose together. It's a change from my competitive games, and I'm still unsure whether the ending creates enough tension, because cooperative games can become too easy once players discover a reliable strategy that works every time. After that, I'd like to run workshops for teenagers, not necessarily to produce designers, but to show how much maths, writing and negotiation goes into something that looks like simple fun.	độ dài 38.02s
+w/p004.wav	loi	People assume I learned as a child and just got rusty, but the truth is I couldn't swim a stroke until I was forty-two. I'd spent years inventing excuses at the beach. What finally changed my mind wasn't embarrassment, though there was plenty of that. It was my daughter. She started lessons, and I realised I wanted to be in the water with her, not watching from the side with a book. The first month was humiliating — I clung to the rail like a limpet. But my instructor never once made me feel foolish, and by Christmas I could manage a length. I'm still slow, and I still hate putting my face in, but last summer I swam in the sea with my daughter for the first time. That was worth every awkward lesson.	độ dài 56.89s
+w/p007.wav	thu-lai	Today, resale apps have turned second-hand shopping into a normal, even fashionable, habit.	ASR thứ hai cũng không khớp: WER 0.14: "Today, resale apps have turned secondhand shopping into a no"
+w/p009.wav	thu-lai	Others are incentivised:	ASR thứ hai cũng không khớp: WER 0.33: "Others are incentivized."
+w/p010.wav	thu-lai	queues and any concerns raised by parents.	ASR thứ hai cũng không khớp: WER 0.14: "Qs and any concerns raised by parents."
+w/p014.wav	thu-lai	Judged for reliability rather than entertainment, the regular's review is plainly the strongest, not because it is the most positive but because it shows its working.	ASR thứ hai cũng không khớp: WER 0.15: "Judged for reliability rather than entertainment, the regula"
+w/p016.wav	thu-lai	She has long blond hair.	ASR thứ hai cũng không khớp: WER 0.20: "She has long blonde hair."
+w/p017.wav	thu-lai	She has long blond hair.	ASR thứ hai cũng không khớp: WER 0.20: "She has long blonde hair."
+w/p018.wav	thu-lai	He has blond hair.	ASR thứ hai cũng không khớp: WER 0.25: "He has blonde hair."
+w/p019.wav	thu-lai	He has blond hair.	ASR thứ hai cũng không khớp: WER 0.25: "He has blonde hair."
+w/p022.wav	thu-lai	The data suggest that obesity is rising.	ASR thứ hai cũng không khớp: WER 0.14: "The data suggests that obesity is rising."
+w/p023.wav	thu-lai	Some experts have suggested introducing a tax on sugary drinks.	ASR thứ hai cũng không khớp: WER 0.20: "Some experts have suggested introducing attacks on sugary dr"
+w/p026.wav	thu-lai	Mai is the tallest in our class.	ASR thứ hai cũng không khớp: WER 0.14: "My is the tallest in our class."
+w/p027.wav	thu-lai	Mai is the tallest in our class.	ASR thứ hai cũng không khớp: WER 0.14: "My is the tallest in our class."
+w/p028.wav	thu-lai	Minh might not know the new address.	ASR thứ hai cũng không khớp: WER 0.14: "Men might not know the new address."
+w/p030.wav	thu-lai	The university established a research centre in Hue.	ASR thứ hai cũng không khớp: WER 0.12: "The university established a research centre in Hui."
+w/p031.wav	thu-lai	Hue is nowhere near as busy as Hanoi.	ASR thứ hai cũng không khớp: WER 0.12: "Hugh is nowhere near as busy as Hanoi."
+w/p032.wav	thu-lai	A certain Mr Hai phoned you this morning.	ASR thứ hai cũng không khớp: WER 0.12: "A certain Mr. High phoned you this morning."
+w/p034.wav	thu-lai	These are my cousins' toys.	ASR thứ hai cũng không khớp: WER 0.40: "These are my cousin's toys."
+w/p035.wav	thu-lai	These are my cousins' toys.	ASR thứ hai cũng không khớp: WER 0.40: "These are my cousin's toys."
+w/p038.wav	thu-lai	My dad takes me to the barbershop every month.	ASR thứ hai cũng không khớp: WER 0.22: "My dad takes me to the barber shop every month."
+w/p041.wav	thu-lai	My dad takes me to the barbershop every month.	ASR thứ hai cũng không khớp: WER 0.22: "My dad takes me to the barber shop every month."
+w/p042.wav	thu-lai	She keeps a purple orchid on the kitchen windowsill.	ASR thứ hai cũng không khớp: WER 0.22: "She keeps a purple orchid on the kitchen window sill."
+w/p043.wav	thu-lai	He handed the cashier a banknote and waited for his change.	ASR thứ hai cũng không khớp: WER 0.18: "He handed the cashier a bank note and waited for his change."
+w/p048.wav	thu-lai	esturgeon	ASR thứ hai cũng không khớp: WER 1.00: "ESTHIRSION"
+w/p053.wav	thu-lai	jar	ASR thứ hai cũng không khớp: WER 1.00: "jaw"
+w/p060.wav	thu-lai	mare	ASR thứ hai cũng không khớp: WER 1.00: "Mayor"
+w/p070.wav	thu-lai	oar	ASR thứ hai cũng không khớp: WER 1.00: "or"
+w/p071.wav	thu-lai	hare	ASR thứ hai cũng không khớp: WER 1.00: "Hair."
+w/p072.wav	thu-lai	tart	ASR thứ hai cũng không khớp: WER 1.00: "taut"
+w/p073.wav	thu-lai	flea	ASR thứ hai cũng không khớp: WER 1.00: "Flee."
+w/pack.wav	thu-lai	pack	ASR thứ hai cũng không khớp: WER 1.00: "Fuck!"
+w/peck.wav	thu-lai	peck	ASR thứ hai cũng không khớp: WER 1.00: "Pink."
+w/rd1176.wav	thu-lai	Efforts at revitalisation have produced mixed outcomes.	ASR thứ hai cũng không khớp: WER 0.14: "Efforts at revitalization have produced mixed outcomes."
+w/rd2013.wav	thu-lai	Touch screens, audio guides and smartphone apps provide extra information about each object.	ASR thứ hai cũng không khớp: WER 0.15: "Touchscreens, audio guides and smartphone apps provide extra"
+w/rd3007.wav	loi	As technology makes it easier to divide labour into small, separate tasks, societies must decide how to balance economic efficiency with security for the people who perform those tasks.	độ dài 16.29s
+w/rd3109.wav	loi	In some regions, groundwater is being pumped out far faster than rain can replace it, causing water tables to fall and, in certain cities, the ground itself to sink.	độ dài 15.13s
+w/rd3125.wav	loi	Coastal countries are also investing in desalination, which removes salt from seawater, although the process requires a great deal of energy and produces a salty by-product that must be disposed of carefully.	độ dài 17.98s
+w/rd3126.wav	loi	Coastal countries are also investing in desalination, which removes salt from seawater, although the process requires a great deal of energy and produces a salty by-product that must be disposed of carefully.	độ dài 15.89s
+w/rd3137.wav	loi	Imagine a city where streetlights dim automatically when no one is around, where bins send a message when they need emptying, and where traffic signals adjust to the flow of cars in real time.	độ dài 15.74s
+w/rd3205.wav	loi	Some large studies have failed to find any advantage in executive function, and critics argue that earlier research involved small samples or did not fully account for other factors, such as education,	độ dài 17.15s
+w/rd3206.wav	loi	Some large studies have failed to find any advantage in executive function, and critics argue that earlier research involved small samples or did not fully account for other factors, such as education,	độ dài 16.95s
+w/rd3267.wav	loi	The term "overtourism" is now used to describe situations in which tourism damages the quality of life of local people or the very places that attract visitors in the first place.	độ dài 15.48s
+w/rd4026.wav	loi	Systems that perform well in the hospital where they were developed have, in several documented cases, deteriorated markedly when introduced elsewhere, owing to differences in equipment or patient populations.	độ dài 15.49s
+w/rd4053.wav	loi	Rather than a single road, it was a shifting network of overland and maritime routes that, over roughly fifteen centuries, linked China with Central Asia, India, the Middle East and the Mediterranean.	độ dài 17.61s
+w/rd4054.wav	loi	Rather than a single road, it was a shifting network of overland and maritime routes that, over roughly fifteen centuries, linked China with Central Asia, India, the Middle East and the Mediterranean.	độ dài 16.38s
+w/rd4083.wav	loi	The decline of the overland routes is often attributed to the expansion of European sea voyages from the late fifteenth century, which allowed goods to be transported in bulk more cheaply by ship.	độ dài 16.94s
+w/rd4084.wav	loi	The decline of the overland routes is often attributed to the expansion of European sea voyages from the late fifteenth century, which allowed goods to be transported in bulk more cheaply by ship.	độ dài 15.05s
+w/rd4085.wav	loi	Yet scholars increasingly emphasise that maritime trade across the Indian Ocean had long been substantial, and that political fragmentation and conflict in Central Asia also played a role.	độ dài 15.46s
+w/rd4111.wav	loi	Variable rewards, such as the uncertain prospect of a new message or a burst of approval, are known to be particularly compelling, a principle long familiar to designers of gambling machines.	độ dài 16.92s
+w/rd4112.wav	loi	Variable rewards, such as the uncertain prospect of a new message or a burst of approval, are known to be particularly compelling, a principle long familiar to designers of gambling machines.	độ dài 15.40s
+w/rd4139.wav	loi	A more durable solution may require rethinking the underlying business models, so that the commercial success of digital services is aligned with, rather than opposed to, the wellbeing of the people who use them.	độ dài 17.80s
+w/rd4140.wav	loi	A more durable solution may require rethinking the underlying business models, so that the commercial success of digital services is aligned with, rather than opposed to, the wellbeing of the people who use them.	độ dài 16.49s
+w/rd4151.wav	loi	The beaver, for instance, builds dams that slow the flow of rivers, creating wetlands that store water, reduce downstream flooding and support a remarkable diversity of insects, birds and amphibians.	độ dài 15.13s
+w/rd4152.wav	loi	The beaver, for instance, builds dams that slow the flow of rivers, creating wetlands that store water, reduce downstream flooding and support a remarkable diversity of insects, birds and amphibians.	độ dài 15.69s
+w/rd4192.wav	loi	Brain-imaging studies have shown that when patients expect pain relief, regions associated with the body's own pain-control system become more active, and the release of natural painkilling chemicals can increase.	độ dài 16.57s
+w/rd4199.wav	loi	Experiments have found that injections tend to produce stronger placebo responses than pills, that two pills can outperform one, and that branded or more expensive-looking tablets may be more effective than plain ones.	độ dài 18.28s
+w/rd4200.wav	loi	Experiments have found that injections tend to produce stronger placebo responses than pills, that two pills can outperform one, and that branded or more expensive-looking tablets may be more effective than plain ones.	độ dài 17.13s
+w/rd4237.wav	loi	First, because the payment is unconditional, it eliminates the bureaucracy involved in assessing eligibility, as well as the stigma that sometimes deters people from claiming support to which they are entitled.	độ dài 16.46s
+w/rd4238.wav	loi	First, because the payment is unconditional, it eliminates the bureaucracy involved in assessing eligibility, as well as the stigma that sometimes deters people from claiming support to which they are entitled.	độ dài 15.40s
+w/rd4251.wav	loi	If, conversely, the payment is set at a modest level, it may be insufficient to replace targeted benefits for people with disabilities or high housing costs, potentially leaving the most vulnerable worse off.	độ dài 18.25s
+w/rd4252.wav	loi	If, conversely, the payment is set at a modest level, it may be insufficient to replace targeted benefits for people with disabilities or high housing costs, potentially leaving the most vulnerable worse off.	độ dài 15.59s
 w/seem.wav	thu-lai	seem	ASR thứ hai cũng không khớp: WER 1.00: "Seam"
-w/sew.wav	thu-lai	sew	ASR thứ hai cũng không khớp: WER 2.00: "So..."
+w/sew.wav	thu-lai	sew	ASR thứ hai cũng không khớp: WER 1.00: "so"
 w/shore.wav	thu-lai	shore	ASR thứ hai cũng không khớp: WER 1.00: "Sure."
-w/stalk.wav	thu-lai	stalk	ASR thứ hai cũng không khớp: WER 1.00: "stork"
 w/t10p1-l08.wav	thu-lai	It's 07945 318 662.	ASR thứ hai cũng không khớp: WER 0.40: "It's 07945 318662."
 w/t1p1-l14.wav	thu-lai	My home phone doesn't really get used any more, so my mobile is best.	ASR thứ hai cũng không khớp: WER 0.13: "My home phone doesn't really get used anymore so my mobile i"
 w/t1p1-l15.wav	thu-lai	It's 0, 7, 7, 3, 4 – 5, 9, 2, 6, 1, 8.	ASR thứ hai cũng không khớp: WER 0.40: "It's 07734 592618."
@@ -1535,8 +1629,7 @@ w/t1p3-l22.wav	thu-lai	Oh, that's true. The evening crowd is mostly postgraduate
 w/t9p1-l07.wav	thu-lai	Thank you, Ms Lindqvist. And is the group a company, or a school, or…?	ASR thứ hai cũng không khớp: WER 0.13: "Thank you Ms Lindquist and is the group a company or a schoo"
 w/teethe.wav	thu-lai	teethe	ASR thứ hai cũng không khớp: WER 1.00: "Teeth"
 w/tf5-lc2-l04.wav	thu-lai	OK. What's happened?	ASR thứ hai cũng không khớp: WER 0.25: "Okay, what's happened?"
-w/thick.wav	thu-lai	thick	ASR thứ hai cũng không khớp: WER 1.00: "Sick!"
-w/thin.wav	thu-lai	thin	ASR thứ hai cũng không khớp: WER 1.00: "Thinned"
+w/thick.wav	thu-lai	thick	ASR thứ hai cũng không khớp: WER 1.00: "SICK!"
 w/tl1p1-l05.wav	thu-lai	(A) The women are shaking hands.	ASR thứ hai cũng không khớp: WER 0.20: "A. The women are shaking hands."
 w/tl1p1-l06.wav	thu-lai	(B) One of the women is opening a window.	ASR thứ hai cũng không khớp: WER 0.12: "B. One of the women is opening a window."
 w/tl1p1-l08.wav	thu-lai	(D) They're setting the table for lunch.	ASR thứ hai cũng không khớp: WER 0.14: "D. They're setting the table for lunch."
@@ -1566,10 +1659,9 @@ w/tl1p2-l73.wav	thu-lai	C. They're dark blue.	ASR thứ hai cũng không khớp:
 w/tl1p2-l79.wav	thu-lai	C. They're being delivered this afternoon.	ASR thứ hai cũng không khớp: WER 0.14: "See, they're being delivered this afternoon."
 w/tl1p3-l127.wav	thu-lai	Hi, I'm calling about an order I placed on your Web site. It was supposed to arrive yesterday.	ASR thứ hai cũng không khớp: WER 0.11: "Hi, I'm calling about an order I placed on your website. It "
 w/tl1p3-l134.wav	thu-lai	You're welcome. I'll e-mail you a new tracking number within the hour.	ASR thứ hai cũng không khớp: WER 0.13: "You're welcome. I'll email you a new tracking number within "
-w/udder.wav	thu-lai	udder	ASR thứ hai cũng không khớp: WER 1.00: "Adah!"
 w/vary.wav	thu-lai	vary	ASR thứ hai cũng không khớp: WER 1.00: "Very."
-w/vat.wav	thu-lai	vat	ASR thứ hai cũng không khớp: WER 1.00: "that"
-w/veer.wav	thu-lai	veer	ASR thứ hai cũng không khớp: WER 1.00: "via"
+w/vat.wav	thu-lai	vat	ASR thứ hai cũng không khớp: WER 1.00: "That."
+w/vd-297.wav	thu-lai	We reached the top of the mountain at sunrise.	ASR thứ hai cũng không khớp: WER 0.11: "We reach the top of the mountain at sunrise."
 w/vk2-127.flac	loi	Breakfast is served from seven to ten.	lỗi ValueError: nhiễu nền SNR 22 dB
 w/vk2-166.flac	thu-lai	The castle was built in the fifteenth century.	ASR thứ hai cũng không khớp: WER 0.12: "The castle was built in the 15th century."
 w/vk2-251.flac	loi	I met an old friend yesterday.	lỗi ValueError: nhiễu nền SNR 22 dB
@@ -1593,5 +1685,4 @@ w/vu2-148.flac	loi	My new phone is similar to my old one.	lỗi ValueError: nhi�
 w/vu2-257.flac	loi	It's cold.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/vu2-264.flac	thu-lai	We spent our summer holiday in Da Lat.	ASR thứ hai cũng không khớp: WER 0.25: "We spent our summer holiday in Dalat."
 w/which.wav	thu-lai	which	ASR thứ hai cũng không khớp: WER 1.00: "witch."
-w/whod.wav	thu-lai	who’d	ASR thứ hai cũng không khớp: WER 1.00: "hooed"
-w/yacht.wav	thu-lai	yacht	ASR thứ hai cũng không khớp: WER 1.00: "yoked"
+w/whod.wav	thu-lai	who’d	ASR thứ hai cũng không khớp: WER 0.50: "Who'd..."
