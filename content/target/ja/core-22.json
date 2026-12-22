@@ -52,6 +52,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "新しい法案が提出されました。",
+    "en": "A new bill has been submitted.",
+    "vi": "Một dự luật mới đã được trình.",
+    "es": "Se ha presentado un nuevo proyecto de ley.",
+    "pt": "Um novo projeto de lei foi apresentado.",
+    "fr": "Un nouveau projet de loi a été déposé.",
+    "de": "Ein neuer Gesetzentwurf wurde eingereicht.",
+    "id": "Rancangan undang-undang baru telah diajukan.",
+    "th": "ร่างกฎหมายใหม่ถูกยื่นแล้ว",
+    "zh": "新法案已提交。",
+    "ko": "새로운 법안이 제출됐어요.",
+    "hi": "नया विधेयक पेश किया गया है।",
+    "ar": "تم تقديم مشروع قانون جديد.",
+    "ru": "Был внесён новый законопроект.",
+    "tr": "Yeni bir yasa tasarısı sunuldu."
    }
   },
   {
@@ -98,6 +115,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "暴風が近づいています。",
+    "en": "A storm is approaching.",
+    "vi": "Một cơn bão đang đến gần.",
+    "es": "Se acerca una tormenta.",
+    "pt": "Uma tempestade está se aproximando.",
+    "fr": "Une tempête approche.",
+    "de": "Ein Sturm nähert sich.",
+    "id": "Badai sedang mendekat.",
+    "th": "พายุกำลังใกล้เข้ามา",
+    "zh": "暴风正在逼近。",
+    "ko": "폭풍이 다가오고 있어요.",
+    "hi": "तूफ़ान आ रहा है।",
+    "ar": "تقترب عاصفة.",
+    "ru": "Приближается шторм.",
+    "tr": "Bir fırtına yaklaşıyor."
    }
   },
   {
@@ -144,6 +178,23 @@
     "spot": true,
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "口座の残高は千円です。",
+    "en": "The account balance is 1,000 yen.",
+    "vi": "Số dư tài khoản là 1.000 yên.",
+    "es": "El saldo de la cuenta es de 1.000 yenes.",
+    "pt": "O saldo da conta é de 1.000 ienes.",
+    "fr": "Le solde du compte est de 1 000 yens.",
+    "de": "Der Kontostand beträgt 1.000 Yen.",
+    "id": "Saldo rekeningnya 1.000 yen.",
+    "th": "ยอดคงเหลือในบัญชีคือ 1,000 เยน",
+    "zh": "账户余额是1000日元。",
+    "ko": "계좌 잔액은 1,000엔이에요.",
+    "hi": "खाते का शेष 1,000 येन है।",
+    "ar": "رصيد الحساب 1000 ين.",
+    "ru": "Баланс счёта — 1 000 иен.",
+    "tr": "Hesap bakiyesi 1.000 yen."
    }
   },
   {
@@ -188,6 +239,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "結婚式は式場で行われます。",
+    "en": "The wedding ceremony is held at the hall.",
+    "vi": "Lễ cưới được tổ chức tại hội trường.",
+    "es": "La ceremonia de boda se celebra en el salón.",
+    "pt": "A cerimônia de casamento é realizada no salão.",
+    "fr": "La cérémonie de mariage a lieu dans la salle.",
+    "de": "Die Hochzeitsfeier findet im Saal statt.",
+    "id": "Upacara pernikahan diadakan di aula.",
+    "th": "พิธีแต่งงานจัดขึ้นที่ห้องจัดงาน",
+    "zh": "婚礼在礼堂举行。",
+    "ko": "결혼식은 식장에서 열려요.",
+    "hi": "विवाह समारोह हॉल में होता है।",
+    "ar": "يقام حفل الزفاف في القاعة.",
+    "ru": "Свадебная церемония проходит в зале.",
+    "tr": "Düğün töreni salonda yapılıyor."
    }
   },
   {
@@ -233,6 +301,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "どうにか間に合いました。",
+    "en": "I somehow made it in time.",
+    "vi": "Tôi đã kịp giờ một cách nào đó.",
+    "es": "De alguna manera llegué a tiempo.",
+    "pt": "De algum jeito, cheguei a tempo.",
+    "fr": "Je suis arrivé à temps tant bien que mal.",
+    "de": "Ich habe es irgendwie rechtzeitig geschafft.",
+    "id": "Entah bagaimana saya berhasil tepat waktu.",
+    "th": "ฉันมาทันเวลาอย่างใดอย่างหนึ่ง",
+    "zh": "我总算赶上了。",
+    "ko": "어떻게든 시간에 맞췄어요.",
+    "hi": "मैं किसी तरह समय पर पहुँच गया।",
+    "ar": "وصلت في الوقت بطريقة ما.",
+    "ru": "Я каким-то образом успел вовремя.",
+    "tr": "Bir şekilde zamanında yetiştim."
    }
   },
   {
@@ -280,6 +365,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "事故は大きな損害を伴います。",
+    "en": "The accident brings great damage.",
+    "vi": "Vụ tai nạn gây thiệt hại lớn.",
+    "es": "El accidente causa grandes daños.",
+    "pt": "O acidente causa grandes danos.",
+    "fr": "L'accident entraîne de gros dégâts.",
+    "de": "Der Unfall bringt großen Schaden mit sich.",
+    "id": "Kecelakaan itu menimbulkan kerusakan besar.",
+    "th": "อุบัติเหตุก่อให้เกิดความเสียหายใหญ่",
+    "zh": "事故带来巨大损失。",
+    "ko": "사고는 큰 피해를 동반해요.",
+    "hi": "दुर्घटना से भारी नुकसान होता है।",
+    "ar": "يسبب الحادث ضررًا كبيرًا.",
+    "ru": "Авария приносит большой ущерб.",
+    "tr": "Kaza büyük zarara yol açıyor."
    }
   },
   {
@@ -328,6 +430,23 @@
     "readOjt": "イダク",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "犬が私に懐きます。",
+    "en": "The dog becomes attached to me.",
+    "vi": "Con chó trở nên quấn tôi.",
+    "es": "El perro se encariña conmigo.",
+    "pt": "O cachorro fica apegado a mim.",
+    "fr": "Le chien s'attache à moi.",
+    "de": "Der Hund wird anhänglich mir gegenüber.",
+    "id": "Anjing itu menjadi akrab dengan saya.",
+    "th": "สุนัขติดฉัน",
+    "zh": "狗变得很亲近我。",
+    "ko": "개가 저를 따르게 돼요.",
+    "hi": "कुत्ता मुझसे घुल-मिल जाता है।",
+    "ar": "يصبح الكلب متعلقًا بي.",
+    "ru": "Собака привязывается ко мне.",
+    "tr": "Köpek bana bağlanıyor."
    }
   },
   {
@@ -374,6 +493,23 @@
     "pitchAi": 0,
     "pitchSrc": "ojt",
     "wikt": "từ loại n ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "にきびができました。",
+    "en": "I got a pimple.",
+    "vi": "Tôi bị nổi mụn.",
+    "es": "Me salió un grano.",
+    "pt": "Apareceu uma espinha em mim.",
+    "fr": "J'ai eu un bouton.",
+    "de": "Ich habe einen Pickel bekommen.",
+    "id": "Saya jerawatan.",
+    "th": "ฉันเป็นสิว",
+    "zh": "我长了痘痘。",
+    "ko": "여드름이 났어요.",
+    "hi": "मुझे मुंहासा हो गया।",
+    "ar": "ظهرت لي بثرة.",
+    "ru": "У меня появился прыщ.",
+    "tr": "Sivilcem çıktı."
    }
   },
   {
@@ -418,6 +554,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "このピアノの音色が好きです。",
+    "en": "I like the tone color of this piano.",
+    "vi": "Tôi thích âm sắc của cây đàn piano này.",
+    "es": "Me gusta el timbre de este piano.",
+    "pt": "Gosto do timbre deste piano.",
+    "fr": "J'aime le timbre de ce piano.",
+    "de": "Ich mag die Klangfarbe dieses Klaviers.",
+    "id": "Saya suka warna nada piano ini.",
+    "th": "ฉันชอบเสียงของเปียโนหลังนี้",
+    "zh": "我喜欢这架钢琴的音色。",
+    "ko": "이 피아노의 음색을 좋아해요.",
+    "hi": "मुझे इस पियानो की ध्वनि पसंद है।",
+    "ar": "يعجبني صوت هذا البيانو.",
+    "ru": "Мне нравится тембр этого пианино.",
+    "tr": "Bu piyanonun tınısını seviyorum."
    }
   },
   {
@@ -462,6 +615,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "机の配置を変えました。",
+    "en": "I changed the desk arrangement.",
+    "vi": "Tôi đã thay đổi cách bố trí bàn.",
+    "es": "Cambié la disposición de los escritorios.",
+    "pt": "Mudei a disposição das mesas.",
+    "fr": "J'ai changé la disposition des bureaux.",
+    "de": "Ich habe die Anordnung der Schreibtische geändert.",
+    "id": "Saya mengubah tata letak meja.",
+    "th": "ฉันเปลี่ยนการจัดวางโต๊ะ",
+    "zh": "我改变了桌子的布置。",
+    "ko": "책상 배치를 바꿨어요.",
+    "hi": "मैंने मेज़ों की व्यवस्था बदल दी।",
+    "ar": "غيّرت ترتيب المكاتب.",
+    "ru": "Я изменил расстановку столов.",
+    "tr": "Masaların düzenini değiştirdim."
    }
   },
   {
@@ -508,6 +678,23 @@
     "pitchAi": 0,
     "pitchSrc": "ojt",
     "wikt": "từ loại n ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "彼はいびきをかきます。",
+    "en": "He snores.",
+    "vi": "Anh ấy ngáy.",
+    "es": "Él ronca.",
+    "pt": "Ele ronca.",
+    "fr": "Il ronfle.",
+    "de": "Er schnarcht.",
+    "id": "Dia mendengkur.",
+    "th": "เขานอนกรน",
+    "zh": "他打呼噜。",
+    "ko": "그는 코를 골아요.",
+    "hi": "वह खर्राटे लेता है।",
+    "ar": "إنه يشخر.",
+    "ru": "Он храпит.",
+    "tr": "O horluyor."
    }
   },
   {
@@ -553,6 +740,23 @@
     ],
     "pitchSrc": "ojt",
     "wikt": "từ loại n ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "受身の文を作ります。",
+    "en": "I make a passive sentence.",
+    "vi": "Tôi tạo một câu bị động.",
+    "es": "Hago una oración pasiva.",
+    "pt": "Faço uma frase na voz passiva.",
+    "fr": "Je fais une phrase à la voix passive.",
+    "de": "Ich bilde einen Passivsatz.",
+    "id": "Saya membuat kalimat pasif.",
+    "th": "ฉันสร้างประโยคกรรมวาจก",
+    "zh": "我造一个被动句。",
+    "ko": "수동태 문장을 만들어요.",
+    "hi": "मैं कर्मवाच्य का वाक्य बनाता हूँ।",
+    "ar": "أكوّن جملة في المبني للمجهول.",
+    "ru": "Я составляю предложение в страдательном залоге.",
+    "tr": "Edilgen bir cümle kuruyorum."
    }
   },
   {
@@ -597,6 +801,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "このソフトを運用しています。",
+    "en": "I am using this software.",
+    "vi": "Tôi đang sử dụng phần mềm này.",
+    "es": "Estoy usando este software.",
+    "pt": "Estou usando este software.",
+    "fr": "J'utilise ce logiciel.",
+    "de": "Ich verwende diese Software.",
+    "id": "Saya menggunakan perangkat lunak ini.",
+    "th": "ฉันกำลังใช้ซอฟต์แวร์นี้",
+    "zh": "我正在使用这个软件。",
+    "ko": "이 소프트웨어를 운용하고 있어요.",
+    "hi": "मैं इस सॉफ़्टवेयर का उपयोग कर रहा हूँ।",
+    "ar": "أستخدم هذا البرنامج.",
+    "ru": "Я использую это программное обеспечение.",
+    "tr": "Bu yazılımı kullanıyorum."
    }
   },
   {
@@ -644,6 +865,23 @@
     "pitchAi": 0,
     "pitchSrc": "ojt",
     "wikt": "từ loại adj ↔ noun"
+   },
+   "exTr": {
+    "ja": "オートマチックな車です。",
+    "en": "It is an automatic car.",
+    "vi": "Đây là xe tự động.",
+    "es": "Es un coche automático.",
+    "pt": "É um carro automático.",
+    "fr": "C'est une voiture automatique.",
+    "de": "Es ist ein Automatikauto.",
+    "id": "Ini mobil otomatis.",
+    "th": "นี่คือรถอัตโนมัติ",
+    "zh": "这是一辆自动挡汽车。",
+    "ko": "자동 변속기 자동차예요.",
+    "hi": "यह एक स्वचालित कार है।",
+    "ar": "هذه سيارة أوتوماتيكية.",
+    "ru": "Это автомобиль с автоматической коробкой передач.",
+    "tr": "Bu otomatik bir araba."
    }
   },
   {
@@ -691,6 +929,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "画像を文に埋め込むことができます。",
+    "en": "You can embed an image in the sentence.",
+    "vi": "Bạn có thể nhúng hình ảnh vào câu.",
+    "es": "Puedes insertar una imagen en la frase.",
+    "pt": "Você pode inserir uma imagem na frase.",
+    "fr": "Vous pouvez intégrer une image dans la phrase.",
+    "de": "Sie können ein Bild in den Satz einbetten.",
+    "id": "Anda dapat menyematkan gambar ke dalam kalimat.",
+    "th": "คุณสามารถฝังรูปภาพลงในประโยคได้",
+    "zh": "您可以把图片嵌入句子中。",
+    "ko": "문장에 이미지를 삽입할 수 있어요.",
+    "hi": "आप वाक्य में छवि डाल सकते हैं।",
+    "ar": "يمكنك تضمين صورة في الجملة.",
+    "ru": "Вы можете встроить изображение в предложение.",
+    "tr": "Cümleye bir görüntü gömebilirsiniz."
    }
   },
   {
@@ -737,6 +992,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この部屋にスペースはありますか。",
+    "en": "Is there space in this room?",
+    "vi": "Phòng này có chỗ trống không?",
+    "es": "¿Hay espacio en esta habitación?",
+    "pt": "Há espaço neste quarto?",
+    "fr": "Y a-t-il de la place dans cette pièce ?",
+    "de": "Gibt es Platz in diesem Zimmer?",
+    "id": "Apakah ada ruang di kamar ini?",
+    "th": "ห้องนี้มีที่ว่างไหม",
+    "zh": "这个房间有空间吗？",
+    "ko": "이 방에 공간이 있나요?",
+    "hi": "क्या इस कमरे में जगह है?",
+    "ar": "هل توجد مساحة في هذه الغرفة؟",
+    "ru": "Есть ли место в этой комнате?",
+    "tr": "Bu odada yer var mı?"
    }
   },
   {
@@ -783,6 +1055,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "それは私の責務です。",
+    "en": "That is my duty.",
+    "vi": "Đó là trách nhiệm của tôi.",
+    "es": "Ese es mi deber.",
+    "pt": "Esse é o meu dever.",
+    "fr": "C'est mon devoir.",
+    "de": "Das ist meine Pflicht.",
+    "id": "Itu adalah kewajiban saya.",
+    "th": "นั่นคือหน้าที่ของฉัน",
+    "zh": "那是我的职责。",
+    "ko": "그것은 제 의무예요.",
+    "hi": "यह मेरा कर्तव्य है।",
+    "ar": "هذا واجبي.",
+    "ru": "Это моя обязанность.",
+    "tr": "Bu benim görevim."
    }
   },
   {
@@ -829,6 +1118,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "デザートにゼリーを食べました。",
+    "en": "I ate jelly for dessert.",
+    "vi": "Tôi đã ăn thạch làm món tráng miệng.",
+    "es": "Comí gelatina de postre.",
+    "pt": "Comi gelatina de sobremesa.",
+    "fr": "J'ai mangé de la gelée en dessert.",
+    "de": "Ich habe zum Nachtisch Wackelpudding gegessen.",
+    "id": "Saya makan jeli sebagai pencuci mulut.",
+    "th": "ฉันกินเยลลี่เป็นของหวาน",
+    "zh": "我吃了果冻当甜点。",
+    "ko": "디저트로 젤리를 먹었어요.",
+    "hi": "मैंने मिठास में जेली खाई।",
+    "ar": "أكلت الهلام للتحلية.",
+    "ru": "Я съел желе на десерт.",
+    "tr": "Tatlı olarak jöle yedim."
    }
   },
   {
@@ -875,6 +1181,23 @@
     "fixed": "openai/gpt-oss-120b",
     "spot": true,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "その前提は正しいですか。",
+    "en": "Is that premise correct?",
+    "vi": "Tiền đề đó có đúng không?",
+    "es": "¿Es correcta esa premisa?",
+    "pt": "Essa premissa está correta?",
+    "fr": "Cette prémisse est-elle correcte ?",
+    "de": "Ist diese Prämisse richtig?",
+    "id": "Apakah premis itu benar?",
+    "th": "ข้อตั้งต้นนั้นถูกต้องไหม",
+    "zh": "那个前提正确吗？",
+    "ko": "그 전제는 맞나요?",
+    "hi": "क्या वह आधार सही है?",
+    "ar": "هل تلك الفرضية صحيحة؟",
+    "ru": "Верно ли это предположение?",
+    "tr": "O önerme doğru mu?"
    }
   },
   {
@@ -923,6 +1246,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt",
     "wikt": "cách đọc そうきゅう ↔ さっきゅー"
+   },
+   "exTr": {
+    "ja": "早急に対応してください。",
+    "en": "Please respond urgently.",
+    "vi": "Xin hãy xử lý ngay lập tức.",
+    "es": "Por favor, responda urgentemente.",
+    "pt": "Por favor, responda com urgência.",
+    "fr": "Veuillez répondre de toute urgence.",
+    "de": "Bitte reagieren Sie umgehend.",
+    "id": "Tolong segera tangani.",
+    "th": "กรุณาตอบกลับอย่างเร่งด่วน",
+    "zh": "请尽快处理。",
+    "ko": "긴급히 대응해 주세요.",
+    "hi": "कृपया तत्काल जवाब दीजिए।",
+    "ar": "يرجى الرد على وجه السرعة.",
+    "ru": "Пожалуйста, отреагируйте срочно.",
+    "tr": "Lütfen acilen yanıt verin."
    }
   },
   {
@@ -970,6 +1310,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "サラダにドレッシングを添えます。",
+    "en": "I add dressing to the salad.",
+    "vi": "Tôi thêm nước sốt vào món salad.",
+    "es": "Añado aderezo a la ensalada.",
+    "pt": "Adiciono molho à salada.",
+    "fr": "J'ajoute de la vinaigrette à la salade.",
+    "de": "Ich gebe Dressing zum Salat.",
+    "id": "Saya menambahkan saus ke salad.",
+    "th": "ฉันเติมน้ำสลัดลงในสลัด",
+    "zh": "我往沙拉里加调料汁。",
+    "ko": "샐러드에 드레싱을 곁들여요.",
+    "hi": "मैं सलाद में ड्रेसिंग डालता हूँ।",
+    "ar": "أضيف الصلصة إلى السلطة.",
+    "ru": "Я добавляю заправку в салат.",
+    "tr": "Salataya sos ekliyorum."
    }
   },
   {
@@ -1016,6 +1373,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "このダースの卵をください。",
+    "en": "Please give me a dozen eggs.",
+    "vi": "Cho tôi một tá trứng này.",
+    "es": "Deme una docena de huevos.",
+    "pt": "Me dê uma dúzia de ovos.",
+    "fr": "Donnez-moi une douzaine d'œufs.",
+    "de": "Geben Sie mir ein Dutzend Eier.",
+    "id": "Tolong beri saya selusin telur ini.",
+    "th": "ขอไข่หนึ่งโหลนี้หน่อย",
+    "zh": "请给我一打鸡蛋。",
+    "ko": "계란 한 다스 주세요.",
+    "hi": "मुझे एक दर्जन अंडे दीजिए।",
+    "ar": "أعطني دزينة من البيض من فضلك.",
+    "ru": "Дайте мне, пожалуйста, дюжину яиц.",
+    "tr": "Bana bir düzine yumurta verin lütfen."
    }
   }
  ],

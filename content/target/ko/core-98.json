@@ -49,6 +49,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "ko": "식당에서 카운터 자리에 앉아요.",
+    "en": "I sit at a counter seat in the restaurant.",
+    "vi": "Tôi ngồi ở ghế quầy trong nhà hàng.",
+    "es": "Me siento en la barra del restaurante.",
+    "pt": "Sento-me no balcão do restaurante.",
+    "fr": "Je m'assois au comptoir du restaurant.",
+    "de": "Ich sitze im Restaurant am Tresen.",
+    "id": "Saya duduk di kursi konter di restoran.",
+    "th": "ฉันนั่งที่ที่นั่งเคาน์เตอร์ในร้านอาหาร",
+    "zh": "我在餐厅坐在吧台座位上。",
+    "ja": "レストランでカウンター席に座ります。",
+    "hi": "मैं रेस्तरां में काउंटर सीट पर बैठता हूँ।",
+    "ar": "أجلس على مقعد المنضدة في المطعم.",
+    "ru": "Я сижу за стойкой в ресторане.",
+    "tr": "Restoranda tezgâh koltuğuna oturuyorum."
    }
   },
   {
@@ -92,7 +109,24 @@
      5
     ]
    },
-   "rank": 3529
+   "rank": 3529,
+   "exTr": {
+    "ko": "나는 정치학을 공부해요.",
+    "en": "I study political science.",
+    "vi": "Tôi học khoa học chính trị.",
+    "es": "Estudio ciencias políticas.",
+    "pt": "Estudo ciência política.",
+    "fr": "J'étudie les sciences politiques.",
+    "de": "Ich studiere Politikwissenschaft.",
+    "id": "Saya belajar ilmu politik.",
+    "th": "ฉันเรียนรัฐศาสตร์",
+    "zh": "我学习政治学。",
+    "ja": "私は政治学を勉強しています。",
+    "hi": "मैं राजनीति विज्ञान पढ़ता हूँ।",
+    "ar": "أدرس العلوم السياسية.",
+    "ru": "Я изучаю политологию.",
+    "tr": "Siyaset bilimi okuyorum."
+   }
   },
   {
    "word": "성별",
@@ -136,6 +170,23 @@
      5
     ],
     "fixed": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+   },
+   "exTr": {
+    "ko": "성별에 따라 차이가 있어요.",
+    "en": "There are differences according to gender.",
+    "vi": "Có sự khác biệt tùy theo giới tính.",
+    "es": "Hay diferencias según el género.",
+    "pt": "Há diferenças de acordo com o gênero.",
+    "fr": "Il y a des différences selon le sexe.",
+    "de": "Es gibt Unterschiede je nach Geschlecht.",
+    "id": "Ada perbedaan menurut jenis kelamin.",
+    "th": "มีความแตกต่างตามเพศ",
+    "zh": "根据性别有差异。",
+    "ja": "性別によって違いがあります。",
+    "hi": "लिंग के अनुसार अंतर होते हैं।",
+    "ar": "توجد اختلافات حسب الجنس.",
+    "ru": "Есть различия в зависимости от пола.",
+    "tr": "Cinsiyete göre farklılıklar vardır."
    }
   },
   {
@@ -181,6 +232,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "규칙을 어기면 안 돼요.",
+    "en": "You must not break the rules.",
+    "vi": "Bạn không được vi phạm quy tắc.",
+    "es": "No debes romper las reglas.",
+    "pt": "Você não deve quebrar as regras.",
+    "fr": "Il ne faut pas enfreindre les règles.",
+    "de": "Man darf die Regeln nicht brechen.",
+    "id": "Anda tidak boleh melanggar aturan.",
+    "th": "ห้ามฝ่าฝืนกฎ",
+    "zh": "你不能违反规则。",
+    "ja": "ルールを破ってはいけません。",
+    "hi": "आपको नियम नहीं तोड़ने चाहिए।",
+    "ar": "لا يجب أن تكسر القواعد.",
+    "ru": "Нельзя нарушать правила.",
+    "tr": "Kuralları çiğnememelisin."
    }
   },
   {
@@ -224,6 +292,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "팔꿈치를 다쳤어요.",
+    "en": "I hurt my elbow.",
+    "vi": "Tôi bị đau khuỷu tay.",
+    "es": "Me lastimé el codo.",
+    "pt": "Machuquei o cotovelo.",
+    "fr": "Je me suis blessé au coude.",
+    "de": "Ich habe mir den Ellbogen verletzt.",
+    "id": "Siku saya terluka.",
+    "th": "ฉันเจ็บข้อศอก",
+    "zh": "我弄伤了胳膊肘。",
+    "ja": "肘をけがしました。",
+    "hi": "मेरी कोहनी में चोट लग गई।",
+    "ar": "أصبت في مرفقي.",
+    "ru": "Я повредил локоть.",
+    "tr": "Dirseğimi incittim."
    }
   },
   {
@@ -267,7 +352,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 35051
+   "rank": 35051,
+   "exTr": {
+    "ko": "그는 밴드에서 드러머예요.",
+    "en": "He is the drummer in the band.",
+    "vi": "Anh ấy là tay trống trong ban nhạc.",
+    "es": "Él es el baterista de la banda.",
+    "pt": "Ele é o baterista da banda.",
+    "fr": "Il est le batteur du groupe.",
+    "de": "Er ist der Schlagzeuger der Band.",
+    "id": "Dia adalah pemain drum di band itu.",
+    "th": "เขาเป็นมือกลองในวง",
+    "zh": "他是乐队里的鼓手。",
+    "ja": "彼はバンドのドラマーです。",
+    "hi": "वह बैंड में ड्रमर है।",
+    "ar": "إنه عازف الطبول في الفرقة.",
+    "ru": "Он барабанщик в группе.",
+    "tr": "O, gruptaki davulcu."
+   }
   },
   {
    "word": "파산",
@@ -310,7 +412,24 @@
      5
     ]
    },
-   "rank": 35277
+   "rank": 35277,
+   "exTr": {
+    "ko": "그 회사는 파산했어요.",
+    "en": "That company went bankrupt.",
+    "vi": "Công ty đó đã phá sản.",
+    "es": "Esa empresa quebró.",
+    "pt": "Essa empresa faliu.",
+    "fr": "Cette entreprise a fait faillite.",
+    "de": "Dieses Unternehmen ist bankrottgegangen.",
+    "id": "Perusahaan itu bangkrut.",
+    "th": "บริษัทนั้นล้มละลาย",
+    "zh": "那家公司破产了。",
+    "ja": "その会社は倒産しました。",
+    "hi": "वह कंपनी दिवालिया हो गई।",
+    "ar": "أفلست تلك الشركة.",
+    "ru": "Та компания обанкротилась.",
+    "tr": "O şirket iflas etti."
+   }
   },
   {
    "word": "청소부",
@@ -353,7 +472,24 @@
      5
     ]
    },
-   "rank": 36264
+   "rank": 36264,
+   "exTr": {
+    "ko": "청소부 아저씨는 아주 친절해요.",
+    "en": "The cleaner is very kind.",
+    "vi": "Bác lao công rất tốt bụng.",
+    "es": "El limpiador es muy amable.",
+    "pt": "O faxineiro é muito gentil.",
+    "fr": "L'agent d'entretien est très gentil.",
+    "de": "Die Reinigungskraft ist sehr freundlich.",
+    "id": "Petugas kebersihan itu sangat baik.",
+    "th": "คุณลุงพนักงานทำความสะอาดใจดีมาก",
+    "zh": "清洁工叔叔非常亲切。",
+    "ja": "清掃員のおじさんはとても親切です。",
+    "hi": "सफ़ाई कर्मचारी बहुत दयालु है।",
+    "ar": "عامل النظافة لطيف جدًا.",
+    "ru": "Уборщик очень добрый.",
+    "tr": "Temizlik görevlisi çok nazik."
+   }
   },
   {
    "word": "의제",
@@ -396,7 +532,24 @@
      5
     ]
    },
-   "rank": 36274
+   "rank": 36274,
+   "exTr": {
+    "ko": "회의에서 새로운 의제를 제안했어요.",
+    "en": "I suggested a new agenda at the meeting.",
+    "vi": "Tôi đã đề xuất một chương trình nghị sự mới tại cuộc họp.",
+    "es": "Propuse un nuevo tema para el orden del día en la reunión.",
+    "pt": "Sugeri uma nova pauta na reunião.",
+    "fr": "J'ai proposé un nouvel ordre du jour lors de la réunion.",
+    "de": "Ich habe bei der Besprechung einen neuen Tagesordnungspunkt vorgeschlagen.",
+    "id": "Saya mengusulkan agenda baru dalam rapat.",
+    "th": "ฉันเสนอวาระใหม่ในการประชุม",
+    "zh": "我在会议上提出了一个新议程。",
+    "ja": "会議で新しい議題を提案しました。",
+    "hi": "मैंने बैठक में एक नया एजेंडा सुझाया।",
+    "ar": "اقترحت جدول أعمال جديدًا في الاجتماع.",
+    "ru": "Я предложил новый пункт повестки на совещании.",
+    "tr": "Toplantıda yeni bir gündem önerdim."
+   }
   },
   {
    "word": "우주비행사",
@@ -439,7 +592,24 @@
      5
     ]
    },
-   "rank": 36310
+   "rank": 36310,
+   "exTr": {
+    "ko": "우주비행사는 힘든 훈련을 받아요.",
+    "en": "Astronauts go through tough training.",
+    "vi": "Các phi hành gia trải qua quá trình huấn luyện khắc nghiệt.",
+    "es": "Los astronautas pasan por un entrenamiento duro.",
+    "pt": "Os astronautas passam por um treinamento rigoroso.",
+    "fr": "Les astronautes suivent un entraînement difficile.",
+    "de": "Astronauten durchlaufen ein hartes Training.",
+    "id": "Para astronaut menjalani pelatihan yang berat.",
+    "th": "นักบินอวกาศต้องฝึกอย่างหนัก",
+    "zh": "宇航员要接受艰苦的训练。",
+    "ja": "宇宙飛行士は厳しい訓練を受けます。",
+    "hi": "अंतरिक्ष यात्री कठिन प्रशिक्षण से गुजरते हैं।",
+    "ar": "يخضع رواد الفضاء لتدريب صعب.",
+    "ru": "Космонавты проходят тяжёлую подготовку.",
+    "tr": "Astronotlar zorlu bir eğitimden geçer."
+   }
   },
   {
    "word": "결합",
@@ -483,7 +653,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 37785
+   "rank": 37785,
+   "exTr": {
+    "ko": "두 물질이 결합해요.",
+    "en": "Two substances combine.",
+    "vi": "Hai chất lại kết hợp với nhau.",
+    "es": "Dos sustancias se combinan.",
+    "pt": "Duas substâncias se combinam.",
+    "fr": "Deux substances se combinent.",
+    "de": "Zwei Stoffe verbinden sich.",
+    "id": "Dua zat bergabung.",
+    "th": "สารสองชนิดรวมตัวกัน",
+    "zh": "两种物质结合在一起。",
+    "ja": "二つの物質が結合します。",
+    "hi": "दो पदार्थ आपस में मिलते हैं।",
+    "ar": "تتحد مادتان معًا.",
+    "ru": "Два вещества соединяются.",
+    "tr": "İki madde birleşiyor."
+   }
   },
   {
    "word": "콕",
@@ -527,7 +714,24 @@
     "spot": true,
     "wikt": "từ loại adv ↔ intj"
    },
-   "rank": 38052
+   "rank": 38052,
+   "exTr": {
+    "ko": "그는 문제를 콕 집어 말했어요.",
+    "en": "He pinpointed the problem exactly.",
+    "vi": "Anh ấy đã chỉ đúng vấn đề một cách chính xác.",
+    "es": "Señaló el problema con exactitud.",
+    "pt": "Ele apontou o problema com precisão.",
+    "fr": "Il a cerné le problème avec précision.",
+    "de": "Er hat das Problem genau auf den Punkt gebracht.",
+    "id": "Dia menunjukkan masalahnya dengan tepat.",
+    "th": "เขาชี้ปัญหาอย่างตรงจุด",
+    "zh": "他准确地指出了问题。",
+    "ja": "彼は問題を的確に指摘しました。",
+    "hi": "उसने समस्या को बिल्कुल सही ढंग से बताया।",
+    "ar": "لقد حدّد المشكلة بدقة.",
+    "ru": "Он точно указал на проблему.",
+    "tr": "Sorunu tam olarak işaret etti."
+   }
   },
   {
    "word": "가설",
@@ -570,7 +774,24 @@
      5
     ]
    },
-   "rank": 38062
+   "rank": 38062,
+   "exTr": {
+    "ko": "이 가설은 아직 증명되지 않았어요.",
+    "en": "This hypothesis has not yet been proven.",
+    "vi": "Giả thuyết này vẫn chưa được chứng minh.",
+    "es": "Esta hipótesis aún no se ha demostrado.",
+    "pt": "Esta hipótese ainda não foi comprovada.",
+    "fr": "Cette hypothèse n'a pas encore été prouvée.",
+    "de": "Diese Hypothese wurde noch nicht bewiesen.",
+    "id": "Hipotesis ini belum terbukti.",
+    "th": "สมมติฐานนี้ยังไม่ได้รับการพิสูจน์",
+    "zh": "这个假设还没有被证明。",
+    "ja": "この仮説はまだ証明されていません。",
+    "hi": "यह परिकल्पना अभी तक सिद्ध नहीं हुई है।",
+    "ar": "لم تُثبت هذه الفرضية بعد.",
+    "ru": "Эта гипотеза ещё не доказана.",
+    "tr": "Bu hipotez henüz kanıtlanmadı."
+   }
   },
   {
    "word": "양아치",
@@ -612,7 +833,24 @@
      5
     ]
    },
-   "rank": 38149
+   "rank": 38149,
+   "exTr": {
+    "ko": "그는 양아치가 아니에요.",
+    "en": "He is not a thug.",
+    "vi": "Anh ấy không phải là kẻ côn đồ.",
+    "es": "Él no es un matón.",
+    "pt": "Ele não é um valentão.",
+    "fr": "Ce n'est pas un voyou.",
+    "de": "Er ist kein Schläger.",
+    "id": "Dia bukan preman.",
+    "th": "เขาไม่ใช่พวกอันธพาล",
+    "zh": "他不是流氓。",
+    "ja": "彼はチンピラではありません。",
+    "hi": "वह गुंडा नहीं है।",
+    "ar": "إنه ليس بلطجيًا.",
+    "ru": "Он не хулиган.",
+    "tr": "O bir serseri değil."
+   }
   },
   {
    "word": "설교",
@@ -655,7 +893,24 @@
      5
     ]
    },
-   "rank": 38175
+   "rank": 38175,
+   "exTr": {
+    "ko": "목사님이 설교를 하셨어요.",
+    "en": "The pastor gave a sermon.",
+    "vi": "Mục sư đã giảng một bài giảng.",
+    "es": "El pastor dio un sermón.",
+    "pt": "O pastor fez um sermão.",
+    "fr": "Le pasteur a prononcé un sermon.",
+    "de": "Der Pastor hielt eine Predigt.",
+    "id": "Pendeta itu menyampaikan khotbah.",
+    "th": "ศิษยาภิบาลเทศน์",
+    "zh": "牧师讲了一篇道。",
+    "ja": "牧師が説教をしました。",
+    "hi": "पादरी ने उपदेश दिया।",
+    "ar": "ألقى القس عظة.",
+    "ru": "Пастор произнёс проповедь.",
+    "tr": "Papaz bir vaaz verdi."
+   }
   }
  ]
 }

@@ -51,7 +51,24 @@
      5
     ]
    },
-   "rank": 1633
+   "rank": 1633,
+   "exTr": {
+    "ko": "산이 마을을 둘러싸고 있어요.",
+    "en": "The mountains surround the village.",
+    "vi": "Những ngọn núi bao quanh ngôi làng.",
+    "es": "Las montañas rodean el pueblo.",
+    "pt": "As montanhas cercam a aldeia.",
+    "fr": "Les montagnes entourent le village.",
+    "de": "Die Berge umgeben das Dorf.",
+    "id": "Pegunungan mengelilingi desa itu.",
+    "th": "ภูเขาล้อมรอบหมู่บ้าน",
+    "zh": "群山环绕着村庄。",
+    "ja": "山が村を囲んでいます。",
+    "hi": "पहाड़ गाँव को घेरे हुए हैं।",
+    "ar": "الجبال تحيط بالقرية.",
+    "ru": "Горы окружают деревню.",
+    "tr": "Dağlar köyü çevreliyor."
+   }
   },
   {
    "word": "철학",
@@ -95,6 +112,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "철학은 인간 존재에 대해 탐구해요.",
+    "en": "Philosophy explores human existence.",
+    "vi": "Triết học khám phá sự tồn tại của con người.",
+    "es": "La filosofía explora la existencia humana.",
+    "pt": "A filosofia explora a existência humana.",
+    "fr": "La philosophie explore l'existence humaine.",
+    "de": "Die Philosophie erforscht die menschliche Existenz.",
+    "id": "Filsafat mengeksplorasi keberadaan manusia.",
+    "th": "ปรัชญาสำรวจการดำรงอยู่ของมนุษย์",
+    "zh": "哲学探究人类的存在。",
+    "ja": "哲学は人間の存在を探求します。",
+    "hi": "दर्शनशास्त्र मानव अस्तित्व की खोज करता है।",
+    "ar": "الفلسفة تستكشف الوجود الإنساني.",
+    "ru": "Философия исследует человеческое существование.",
+    "tr": "Felsefe, insan varoluşunu araştırır."
    }
   },
   {
@@ -140,6 +174,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "spot": true
+   },
+   "exTr": {
+    "ko": "그는 높은 소득을 가지고 있어요.",
+    "en": "He has a high income.",
+    "vi": "Anh ấy có thu nhập cao.",
+    "es": "Él tiene ingresos altos.",
+    "pt": "Ele tem uma renda alta.",
+    "fr": "Il a un revenu élevé.",
+    "de": "Er hat ein hohes Einkommen.",
+    "id": "Dia memiliki penghasilan tinggi.",
+    "th": "เขามีรายได้สูง",
+    "zh": "他收入很高。",
+    "ja": "彼は収入が高いです。",
+    "hi": "उसकी आय अधिक है।",
+    "ar": "لديه دخل مرتفع.",
+    "ru": "У него высокий доход.",
+    "tr": "Yüksek bir geliri var."
    }
   },
   {
@@ -183,7 +234,24 @@
      5
     ]
    },
-   "rank": 2154
+   "rank": 2154,
+   "exTr": {
+    "ko": "창밖을 보니 눈이 많이 왔어요.",
+    "en": "Looking out the window, a lot of snow has fallen.",
+    "vi": "Nhìn ra ngoài cửa sổ, tuyết đã rơi rất nhiều.",
+    "es": "Al mirar por la ventana, había caído mucha nieve.",
+    "pt": "Olhando pela janela, tinha nevado muito.",
+    "fr": "En regardant par la fenêtre, il avait beaucoup neigé.",
+    "de": "Als ich aus dem Fenster schaute, war viel Schnee gefallen.",
+    "id": "Melihat ke luar jendela, salju turun banyak sekali.",
+    "th": "มองออกไปนอกหน้าต่าง หิมะตกหนักมาก",
+    "zh": "望向窗外，雪下得很大。",
+    "ja": "窓の外を見ると、雪がたくさん降っていました。",
+    "hi": "खिड़की से बाहर देखने पर बहुत बर्फ़ गिरी थी।",
+    "ar": "عندما نظرت من النافذة، كان الثلج قد تساقط كثيرًا.",
+    "ru": "Посмотрев в окно, я увидел, что выпало много снега.",
+    "tr": "Pencereden dışarı bakınca çok kar yağmıştı."
+   }
   },
   {
    "word": "기기",
@@ -226,7 +294,24 @@
      5
     ]
    },
-   "rank": 2768
+   "rank": 2768,
+   "exTr": {
+    "ko": "새로운 기기를 구입했어요.",
+    "en": "I bought a new device.",
+    "vi": "Tôi đã mua một thiết bị mới.",
+    "es": "Compré un dispositivo nuevo.",
+    "pt": "Comprei um aparelho novo.",
+    "fr": "J'ai acheté un nouvel appareil.",
+    "de": "Ich habe ein neues Gerät gekauft.",
+    "id": "Saya membeli perangkat baru.",
+    "th": "ฉันซื้ออุปกรณ์ใหม่",
+    "zh": "我买了一台新设备。",
+    "ja": "新しい機器を買いました。",
+    "hi": "मैंने एक नया उपकरण खरीदा।",
+    "ar": "اشتريت جهازًا جديدًا.",
+    "ru": "Я купил новое устройство.",
+    "tr": "Yeni bir cihaz aldım."
+   }
   },
   {
    "word": "오랜만",
@@ -270,6 +355,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "오랜만에 뵙게 되어 기뻐요.",
+    "en": "I am glad to meet you after a long time.",
+    "vi": "Tôi rất vui được gặp bạn sau một thời gian dài.",
+    "es": "Me alegra verte después de tanto tiempo.",
+    "pt": "Fico feliz em te ver depois de tanto tempo.",
+    "fr": "Je suis heureux de vous revoir après si longtemps.",
+    "de": "Ich freue mich, Sie nach langer Zeit zu sehen.",
+    "id": "Saya senang bertemu Anda setelah sekian lama.",
+    "th": "ดีใจที่ได้พบคุณหลังจากไม่ได้เจอกันนาน",
+    "zh": "好久不见，很高兴见到你。",
+    "ja": "久しぶりにお会いできてうれしいです。",
+    "hi": "लंबे समय बाद आपसे मिलकर खुशी हुई।",
+    "ar": "سعيد بلقائك بعد وقت طويل.",
+    "ru": "Рад встретить вас после долгого времени.",
+    "tr": "Uzun zaman sonra sizi gördüğüme sevindim."
    }
   },
   {
@@ -314,6 +416,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "프로젝트가 순조롭게 전개돼요.",
+    "en": "The project is progressing smoothly.",
+    "vi": "Dự án đang tiến triển suôn sẻ.",
+    "es": "El proyecto avanza sin problemas.",
+    "pt": "O projeto está progredindo bem.",
+    "fr": "Le projet avance bien.",
+    "de": "Das Projekt verläuft reibungslos.",
+    "id": "Proyek itu berjalan lancar.",
+    "th": "โครงการดำเนินไปอย่างราบรื่น",
+    "zh": "项目进展顺利。",
+    "ja": "プロジェクトは順調に進んでいます。",
+    "hi": "परियोजना सुचारू रूप से आगे बढ़ रही है।",
+    "ar": "المشروع يتقدم بسلاسة.",
+    "ru": "Проект развивается гладко.",
+    "tr": "Proje sorunsuz ilerliyor."
    }
   },
   {
@@ -358,7 +477,24 @@
      5
     ]
    },
-   "rank": 3683
+   "rank": 3683,
+   "exTr": {
+    "ko": "새해에 큰 결심을 했어요.",
+    "en": "I made a big resolution for the new year.",
+    "vi": "Tôi đã đưa ra một quyết tâm lớn cho năm mới.",
+    "es": "Tomé una gran resolución para el año nuevo.",
+    "pt": "Fiz uma grande resolução para o ano novo.",
+    "fr": "J'ai pris une grande résolution pour la nouvelle année.",
+    "de": "Ich habe einen großen Vorsatz für das neue Jahr gefasst.",
+    "id": "Saya membuat tekad besar untuk tahun baru.",
+    "th": "ฉันตั้งปณิธานใหญ่สำหรับปีใหม่",
+    "zh": "我为新年下了一个很大的决心。",
+    "ja": "新年に大きな決心をしました。",
+    "hi": "मैंने नए साल के लिए एक बड़ा संकल्प लिया।",
+    "ar": "اتخذت قرارًا كبيرًا للعام الجديد.",
+    "ru": "Я принял важное решение на новый год.",
+    "tr": "Yeni yıl için büyük bir karar aldım."
+   }
   },
   {
    "word": "연구원",
@@ -401,7 +537,24 @@
      5
     ]
    },
-   "rank": 3713
+   "rank": 3713,
+   "exTr": {
+    "ko": "그는 연구원이에요.",
+    "en": "He is a researcher.",
+    "vi": "Anh ấy là một nhà nghiên cứu.",
+    "es": "Él es investigador.",
+    "pt": "Ele é pesquisador.",
+    "fr": "Il est chercheur.",
+    "de": "Er ist Forscher.",
+    "id": "Dia adalah seorang peneliti.",
+    "th": "เขาเป็นนักวิจัย",
+    "zh": "他是研究员。",
+    "ja": "彼は研究員です。",
+    "hi": "वह एक शोधकर्ता है।",
+    "ar": "إنه باحث.",
+    "ru": "Он исследователь.",
+    "tr": "O bir araştırmacı."
+   }
   },
   {
    "word": "돌멩이",
@@ -444,7 +597,24 @@
      5
     ]
    },
-   "rank": 3851
+   "rank": 3851,
+   "exTr": {
+    "ko": "돌멩이를 주워요.",
+    "en": "I pick up a pebble.",
+    "vi": "Tôi nhặt một viên sỏi.",
+    "es": "Recojo una piedrecita.",
+    "pt": "Pego uma pedrinha.",
+    "fr": "Je ramasse un caillou.",
+    "de": "Ich hebe einen Kieselstein auf.",
+    "id": "Saya memungut kerikil.",
+    "th": "ฉันเก็บก้อนกรวด",
+    "zh": "我捡起一块小石子。",
+    "ja": "小石を拾います。",
+    "hi": "मैं एक कंकड़ उठाता हूँ।",
+    "ar": "ألتقط حصاة.",
+    "ru": "Я поднимаю камешек.",
+    "tr": "Bir çakıl taşı alıyorum."
+   }
   },
   {
    "word": "소망",
@@ -488,7 +658,24 @@
      5
     ]
    },
-   "rank": 4073
+   "rank": 4073,
+   "exTr": {
+    "ko": "소망이 이루어졌어요.",
+    "en": "My wish came true.",
+    "vi": "Điều ước của tôi đã thành hiện thực.",
+    "es": "Mi deseo se hizo realidad.",
+    "pt": "Meu desejo se realizou.",
+    "fr": "Mon souhait s'est réalisé.",
+    "de": "Mein Wunsch ist in Erfüllung gegangen.",
+    "id": "Keinginan saya terwujud.",
+    "th": "ความปรารถนาของฉันเป็นจริง",
+    "zh": "我的愿望实现了。",
+    "ja": "願いが叶いました。",
+    "hi": "मेरी इच्छा पूरी हो गई।",
+    "ar": "تحققت أمنيتي.",
+    "ru": "Моё желание сбылось.",
+    "tr": "Dileğim gerçekleşti."
+   }
   },
   {
    "word": "소지품",
@@ -532,7 +719,24 @@
      4
     ]
    },
-   "rank": 4355
+   "rank": 4355,
+   "exTr": {
+    "ko": "여행할 때 소지품을 챙기세요.",
+    "en": "Please pack your belongings when traveling.",
+    "vi": "Xin hãy chuẩn bị đồ dùng cá nhân khi đi du lịch.",
+    "es": "Empaca tus pertenencias cuando viajes, por favor.",
+    "pt": "Arrume seus pertences quando viajar, por favor.",
+    "fr": "Préparez vos affaires quand vous voyagez, s'il vous plaît.",
+    "de": "Packen Sie bitte Ihre Sachen, wenn Sie reisen.",
+    "id": "Tolong siapkan barang bawaan Anda saat bepergian.",
+    "th": "กรุณาเตรียมของใช้ส่วนตัวเมื่อเดินทาง",
+    "zh": "旅行时请带好随身物品。",
+    "ja": "旅行のときは持ち物を準備してください。",
+    "hi": "यात्रा करते समय कृपया अपना सामान रख लीजिए।",
+    "ar": "من فضلك جهّز أغراضك عند السفر.",
+    "ru": "Пожалуйста, соберите свои вещи в путешествие.",
+    "tr": "Seyahat ederken lütfen eşyalarınızı hazırlayın."
+   }
   },
   {
    "word": "친절",
@@ -576,7 +780,24 @@
      4
     ]
    },
-   "rank": 4448
+   "rank": 4448,
+   "exTr": {
+    "ko": "친절에 감사해요.",
+    "en": "Thank you for your kindness.",
+    "vi": "Cảm ơn sự tốt bụng của bạn.",
+    "es": "Gracias por tu amabilidad.",
+    "pt": "Obrigado pela sua gentileza.",
+    "fr": "Merci pour votre gentillesse.",
+    "de": "Danke für Ihre Freundlichkeit.",
+    "id": "Terima kasih atas kebaikan Anda.",
+    "th": "ขอบคุณสำหรับความใจดีของคุณ",
+    "zh": "谢谢你的好意。",
+    "ja": "親切にありがとうございます。",
+    "hi": "आपकी दया के लिए धन्यवाद।",
+    "ar": "شكرًا لك على لطفك.",
+    "ru": "Спасибо за вашу доброту.",
+    "tr": "Nezaketiniz için teşekkür ederim."
+   }
   },
   {
    "word": "기도",
@@ -620,7 +841,24 @@
      4
     ]
    },
-   "rank": 4539
+   "rank": 4539,
+   "exTr": {
+    "ko": "아침에 기도를 해요.",
+    "en": "I pray in the morning.",
+    "vi": "Tôi cầu nguyện vào buổi sáng.",
+    "es": "Rezo por la mañana.",
+    "pt": "Rezo de manhã.",
+    "fr": "Je prie le matin.",
+    "de": "Ich bete morgens.",
+    "id": "Saya berdoa di pagi hari.",
+    "th": "ฉันสวดมนต์ตอนเช้า",
+    "zh": "我早上祈祷。",
+    "ja": "朝に祈ります。",
+    "hi": "मैं सुबह प्रार्थना करता हूँ।",
+    "ar": "أصلي في الصباح.",
+    "ru": "Я молюсь утром.",
+    "tr": "Sabah dua ederim."
+   }
   },
   {
    "word": "지폐",
@@ -664,7 +902,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 4986
+   "rank": 4986,
+   "exTr": {
+    "ko": "새 지폐를 받았어요.",
+    "en": "I received a new banknote.",
+    "vi": "Tôi đã nhận một tờ tiền mới.",
+    "es": "Recibí un billete nuevo.",
+    "pt": "Recebi uma cédula nova.",
+    "fr": "J'ai reçu un nouveau billet.",
+    "de": "Ich habe einen neuen Geldschein erhalten.",
+    "id": "Saya menerima uang kertas baru.",
+    "th": "ฉันได้รับธนบัตรใหม่",
+    "zh": "我收到了一张新钞票。",
+    "ja": "新しい紙幣を受け取りました。",
+    "hi": "मुझे एक नया नोट मिला।",
+    "ar": "تلقيت ورقة نقدية جديدة.",
+    "ru": "Я получил новую банкноту.",
+    "tr": "Yeni bir banknot aldım."
+   }
   },
   {
    "word": "사생활",
@@ -708,6 +963,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "그는 사생활을 보호해요.",
+    "en": "He protects his private life.",
+    "vi": "Anh ấy bảo vệ đời sống riêng tư của mình.",
+    "es": "Él protege su vida privada.",
+    "pt": "Ele protege sua vida privada.",
+    "fr": "Il protège sa vie privée.",
+    "de": "Er schützt sein Privatleben.",
+    "id": "Dia melindungi kehidupan pribadinya.",
+    "th": "เขาปกป้องชีวิตส่วนตัวของเขา",
+    "zh": "他保护自己的私生活。",
+    "ja": "彼はプライベートを守っています。",
+    "hi": "वह अपने निजी जीवन की रक्षा करता है।",
+    "ar": "يحمي حياته الخاصة.",
+    "ru": "Он защищает свою частную жизнь.",
+    "tr": "Özel hayatını koruyor."
    }
   },
   {
@@ -751,6 +1023,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "위아래가 뒤바뀌었어요.",
+    "en": "The top and bottom got switched.",
+    "vi": "Trên và dưới đã bị đảo ngược.",
+    "es": "La parte superior e inferior se intercambiaron.",
+    "pt": "O de cima e o de baixo se inverteram.",
+    "fr": "Le haut et le bas ont été inversés.",
+    "de": "Oben und unten wurden vertauscht.",
+    "id": "Bagian atas dan bawah tertukar.",
+    "th": "บนกับล่างสลับกัน",
+    "zh": "上下颠倒了。",
+    "ja": "上下が逆になりました。",
+    "hi": "ऊपर और नीचे बदल गए।",
+    "ar": "تبدل الأعلى والأسفل.",
+    "ru": "Верх и низ поменялись местами.",
+    "tr": "Üst ve alt yer değiştirdi."
    }
   }
  ]

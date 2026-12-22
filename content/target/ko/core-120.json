@@ -53,7 +53,24 @@
     "spot": true,
     "fixed": "review"
    },
-   "rank": 4581
+   "rank": 4581,
+   "exTr": {
+    "ko": "감자를 튀겨요.",
+    "en": "I fry potatoes.",
+    "vi": "Tôi chiên khoai tây.",
+    "es": "Frío patatas.",
+    "pt": "Frito batatas.",
+    "fr": "Je fais frire des pommes de terre.",
+    "de": "Ich brate Kartoffeln.",
+    "id": "Saya menggoreng kentang.",
+    "th": "ฉันทอดมันฝรั่ง",
+    "zh": "我炸土豆。",
+    "ja": "じゃがいもを揚げます。",
+    "hi": "मैं आलू तलता हूँ।",
+    "ar": "أقلي البطاطس.",
+    "ru": "Я жарю картофель.",
+    "tr": "Patates kızartıyorum."
+   }
   },
   {
    "word": "컨디션",
@@ -95,7 +112,24 @@
      5
     ]
    },
-   "rank": 5161
+   "rank": 5161,
+   "exTr": {
+    "ko": "컨디션이 좋아요.",
+    "en": "My condition is good.",
+    "vi": "Tôi cảm thấy khỏe.",
+    "es": "Estoy en buena forma.",
+    "pt": "Estou me sentindo bem.",
+    "fr": "Je me sens bien.",
+    "de": "Mir geht es gut.",
+    "id": "Kondisi saya baik.",
+    "th": "สภาพร่างกายของฉันดี",
+    "zh": "我的状态很好。",
+    "ja": "体調がいいです。",
+    "hi": "मेरी तबीयत अच्छी है।",
+    "ar": "حالتي جيدة.",
+    "ru": "Я чувствую себя хорошо.",
+    "tr": "Kendimi iyi hissediyorum."
+   }
   },
   {
    "word": "속다",
@@ -140,7 +174,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 33236
+   "rank": 33236,
+   "exTr": {
+    "ko": "거짓말에 속았어요.",
+    "en": "I was fooled by a lie.",
+    "vi": "Tôi đã bị lừa bởi một lời nói dối.",
+    "es": "Me engañó una mentira.",
+    "pt": "Uma mentira me enganou.",
+    "fr": "Je me suis fait tromper par un mensonge.",
+    "de": "Ich wurde von einer Lüge getäuscht.",
+    "id": "Saya tertipu oleh kebohongan.",
+    "th": "ฉันถูกหลอกด้วยคำโกหก",
+    "zh": "我被一个谎言骗了。",
+    "ja": "嘘にだまされました。",
+    "hi": "एक झूठ ने मुझे धोखा दिया।",
+    "ar": "خُدعت بكذبة.",
+    "ru": "Меня обманула ложь.",
+    "tr": "Bir yalanla kandırıldım."
+   }
   }
  ]
 }

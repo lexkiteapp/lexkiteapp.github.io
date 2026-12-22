@@ -47,6 +47,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "A temperatura mínima hoje é 15 graus.",
+    "en": "The minimum temperature today is 15 degrees.",
+    "vi": "Nhiệt độ thấp nhất hôm nay là 15 độ.",
+    "es": "La temperatura mínima hoy es de 15 grados.",
+    "fr": "La température minimale aujourd'hui est de 15 degrés.",
+    "de": "Die Mindesttemperatur beträgt heute 15 Grad.",
+    "id": "Suhu terendah hari ini 15 derajat.",
+    "th": "อุณหภูมิต่ำสุดวันนี้คือ 15 องศา",
+    "zh": "今天最低温度是15度。",
+    "ja": "今日の最低気温は15度です。",
+    "ko": "오늘 최저 기온은 15도입니다.",
+    "hi": "आज न्यूनतम तापमान 15 डिग्री है।",
+    "ar": "درجة الحرارة الدنيا اليوم 15 درجة.",
+    "ru": "Минимальная температура сегодня 15 градусов.",
+    "tr": "Bugün en düşük sıcaklık 15 derece."
    }
   },
   {
@@ -88,6 +105,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "A página anterior está vazia.",
+    "en": "The previous page is blank.",
+    "vi": "Trang trước trống.",
+    "es": "La página anterior está en blanco.",
+    "fr": "La page précédente est vide.",
+    "de": "Die vorherige Seite ist leer.",
+    "id": "Halaman sebelumnya kosong.",
+    "th": "หน้าก่อนหน้าว่างเปล่า",
+    "zh": "上一页是空白的。",
+    "ja": "前のページは空白です。",
+    "ko": "이전 페이지는 비어 있습니다.",
+    "hi": "पिछला पृष्ठ खाली है।",
+    "ar": "الصفحة السابقة فارغة.",
+    "ru": "Предыдущая страница пуста.",
+    "tr": "Önceki sayfa boş."
    }
   },
   {
@@ -128,6 +162,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "O resultado foi negativo.",
+    "en": "The result was negative.",
+    "vi": "Kết quả là tiêu cực.",
+    "es": "El resultado fue negativo.",
+    "fr": "Le résultat était négatif.",
+    "de": "Das Ergebnis war negativ.",
+    "id": "Hasilnya negatif.",
+    "th": "ผลลัพธ์เป็นลบ",
+    "zh": "结果是负面的。",
+    "ja": "結果は否定的でした。",
+    "ko": "결과는 부정적이었습니다.",
+    "hi": "परिणाम नकारात्मक था।",
+    "ar": "كانت النتيجة سلبية.",
+    "ru": "Результат был отрицательным.",
+    "tr": "Sonuç olumsuzdu."
    }
   },
   {
@@ -168,6 +219,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele trabalha em uma empresa comercial.",
+    "en": "He works in a commercial company.",
+    "vi": "Anh ấy làm việc trong một công ty thương mại.",
+    "es": "Trabaja en una empresa comercial.",
+    "fr": "Il travaille dans une entreprise commerciale.",
+    "de": "Er arbeitet in einem Handelsunternehmen.",
+    "id": "Dia bekerja di perusahaan komersial.",
+    "th": "เขาทำงานในบริษัทการค้า",
+    "zh": "他在一家商业公司工作。",
+    "ja": "彼は商業会社で働いています。",
+    "ko": "그는 상업 회사에서 일합니다.",
+    "hi": "वह एक वाणिज्यिक कंपनी में काम करता है।",
+    "ar": "يعمل في شركة تجارية.",
+    "ru": "Он работает в торговой компании.",
+    "tr": "Ticari bir şirkette çalışıyor."
    }
   },
   {
@@ -208,6 +276,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Não devemos julgar as pessoas.",
+    "en": "We should not judge people.",
+    "vi": "Chúng ta không nên phán xét người khác.",
+    "es": "No debemos juzgar a las personas.",
+    "fr": "Nous ne devons pas juger les gens.",
+    "de": "Wir sollten Menschen nicht verurteilen.",
+    "id": "Kita tidak boleh menghakimi orang lain.",
+    "th": "เราไม่ควรตัดสินผู้อื่น",
+    "zh": "我们不应该评判别人。",
+    "ja": "人を裁いてはいけません。",
+    "ko": "사람들을 판단해서는 안 됩니다.",
+    "hi": "हमें लोगों का न्याय नहीं करना चाहिए।",
+    "ar": "يجب ألا نحكم على الناس.",
+    "ru": "Мы не должны судить людей.",
+    "tr": "İnsanları yargılamamalıyız."
    }
   },
   {
@@ -249,6 +334,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Eu quero experimentar o prato típico.",
+    "en": "I want to try the typical dish.",
+    "vi": "Tôi muốn thử món ăn đặc sản.",
+    "es": "Quiero probar el plato típico.",
+    "fr": "Je veux goûter le plat typique.",
+    "de": "Ich möchte das typische Gericht probieren.",
+    "id": "Saya ingin mencoba hidangan khas itu.",
+    "th": "ฉันอยากลองอาหารพื้นเมือง",
+    "zh": "我想尝尝特色菜。",
+    "ja": "郷土料理を試してみたいです。",
+    "ko": "전통 음식을 맛보고 싶습니다.",
+    "hi": "मैं पारंपरिक व्यंजन चखना चाहता हूँ।",
+    "ar": "أريد تجربة الطبق التقليدي.",
+    "ru": "Я хочу попробовать традиционное блюдо.",
+    "tr": "Yöresel yemeği denemek istiyorum."
    }
   },
   {
@@ -289,6 +391,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Precisamos equipar a equipe com novos computadores.",
+    "en": "We need to equip the team with new computers.",
+    "vi": "Chúng ta cần trang bị máy tính mới cho đội.",
+    "es": "Necesitamos equipar al equipo con computadoras nuevas.",
+    "fr": "Nous devons équiper l'équipe de nouveaux ordinateurs.",
+    "de": "Wir müssen das Team mit neuen Computern ausstatten.",
+    "id": "Kita perlu melengkapi tim dengan komputer baru.",
+    "th": "เราต้องจัดคอมพิวเตอร์ใหม่ให้ทีม",
+    "zh": "我们需要为团队配备新电脑。",
+    "ja": "チームに新しいコンピューターを装備する必要があります。",
+    "ko": "팀에 새 컴퓨터를 갖춰야 합니다.",
+    "hi": "हमें टीम को नए कंप्यूटरों से सुसज्जित करना होगा।",
+    "ar": "نحتاج إلى تجهيز الفريق بأجهزة كمبيوتر جديدة.",
+    "ru": "Нам нужно оснастить команду новыми компьютерами.",
+    "tr": "Ekibi yeni bilgisayarlarla donatmamız gerekiyor."
    }
   },
   {
@@ -329,6 +448,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "A crise global afeta todos os países.",
+    "en": "The global crisis affects all countries.",
+    "vi": "Khủng hoảng toàn cầu ảnh hưởng đến mọi quốc gia.",
+    "es": "La crisis global afecta a todos los países.",
+    "fr": "La crise mondiale touche tous les pays.",
+    "de": "Die globale Krise betrifft alle Länder.",
+    "id": "Krisis global memengaruhi semua negara.",
+    "th": "วิกฤตโลกส่งผลกระทบต่อทุกประเทศ",
+    "zh": "全球危机影响所有国家。",
+    "ja": "世界的な危機はすべての国に影響を与えます。",
+    "ko": "세계 위기는 모든 나라에 영향을 미칩니다.",
+    "hi": "वैश्विक संकट सभी देशों को प्रभावित करता है।",
+    "ar": "الأزمة العالمية تؤثر على جميع البلدان.",
+    "ru": "Глобальный кризис затрагивает все страны.",
+    "tr": "Küresel kriz tüm ülkeleri etkiliyor."
    }
   },
   {
@@ -369,6 +505,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele tem um carro privado.",
+    "en": "He has a private car.",
+    "vi": "Anh ấy có một chiếc xe riêng.",
+    "es": "Tiene un coche privado.",
+    "fr": "Il a une voiture privée.",
+    "de": "Er hat ein eigenes Auto.",
+    "id": "Dia memiliki mobil pribadi.",
+    "th": "เขามีรถส่วนตัว",
+    "zh": "他有一辆私家车。",
+    "ja": "彼は自家用車を持っています。",
+    "ko": "그는 개인 자동차를 가지고 있습니다.",
+    "hi": "उसके पास एक निजी कार है।",
+    "ar": "لديه سيارة خاصة.",
+    "ru": "У него есть личный автомобиль.",
+    "tr": "Onun özel bir arabası var."
    }
   },
   {
@@ -409,6 +562,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele fez um trabalho extraordinário.",
+    "en": "He did an extraordinary work.",
+    "vi": "Anh ấy đã làm một công việc phi thường.",
+    "es": "Hizo un trabajo extraordinario.",
+    "fr": "Il a fait un travail extraordinaire.",
+    "de": "Er leistete außergewöhnliche Arbeit.",
+    "id": "Dia melakukan pekerjaan yang luar biasa.",
+    "th": "เขาทำงานได้อย่างยอดเยี่ยม",
+    "zh": "他做了一项非凡的工作。",
+    "ja": "彼は素晴らしい仕事をしました。",
+    "ko": "그는 뛰어난 일을 했습니다.",
+    "hi": "उसने असाधारण काम किया।",
+    "ar": "قام بعمل استثنائي.",
+    "ru": "Он выполнил выдающуюся работу.",
+    "tr": "Olağanüstü bir iş yaptı."
    }
   },
   {
@@ -449,6 +619,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele é um homem muito procurado.",
+    "en": "He is a very sought man.",
+    "vi": "Anh ấy là một người rất được săn đón.",
+    "es": "Es un hombre muy buscado.",
+    "fr": "C'est un homme très recherché.",
+    "de": "Er ist ein sehr gefragter Mann.",
+    "id": "Dia adalah pria yang sangat dicari.",
+    "th": "เขาเป็นชายที่เป็นที่ต้องการมาก",
+    "zh": "他是一个备受追捧的人。",
+    "ja": "彼はとても求められている男性です。",
+    "ko": "그는 매우 인기가 많은 남자입니다.",
+    "hi": "वह बहुत मांग वाला आदमी है।",
+    "ar": "إنه رجل مطلوب جدا.",
+    "ru": "Он очень востребованный человек.",
+    "tr": "O çok aranan bir adam."
    }
   },
   {
@@ -491,6 +678,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele ousa falar na frente da classe.",
+    "en": "He dares to speak in front of the class.",
+    "vi": "Anh ấy dám nói trước lớp.",
+    "es": "Se atreve a hablar frente a la clase.",
+    "fr": "Il ose parler devant la classe.",
+    "de": "Er wagt es, vor der Klasse zu sprechen.",
+    "id": "Dia berani berbicara di depan kelas.",
+    "th": "เขากล้าพูดหน้าชั้นเรียน",
+    "zh": "他敢在全班面前讲话。",
+    "ja": "彼はクラスの前で話す勇気があります。",
+    "ko": "그는 반 앞에서 말할 용기가 있습니다.",
+    "hi": "वह कक्षा के सामने बोलने का साहस करता है।",
+    "ar": "يجرؤ على التحدث أمام الفصل.",
+    "ru": "Он осмеливается говорить перед классом.",
+    "tr": "Sınıfın önünde konuşmaya cesaret ediyor."
    }
   },
   {
@@ -533,6 +737,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele ameaçou sair da reunião.",
+    "en": "He threatened to leave the meeting.",
+    "vi": "Anh ấy đe dọa rời khỏi cuộc họp.",
+    "es": "Amenazó con salir de la reunión.",
+    "fr": "Il a menacé de quitter la réunion.",
+    "de": "Er drohte, die Besprechung zu verlassen.",
+    "id": "Dia mengancam akan meninggalkan rapat.",
+    "th": "เขาขู่ว่าจะออกจากที่ประชุม",
+    "zh": "他威胁要离开会议。",
+    "ja": "彼は会議を去ると脅しました。",
+    "ko": "그는 회의를 떠나겠다고 위협했습니다.",
+    "hi": "उसने बैठक छोड़ने की धमकी दी।",
+    "ar": "هدد بمغادرة الاجتماع.",
+    "ru": "Он пригрозил уйти с собрания.",
+    "tr": "Toplantıdan ayrılmakla tehdit etti."
    }
   },
   {
@@ -574,6 +795,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "O prédio está abandonado.",
+    "en": "The building is abandoned.",
+    "vi": "Tòa nhà bị bỏ hoang.",
+    "es": "El edificio está abandonado.",
+    "fr": "Le bâtiment est abandonné.",
+    "de": "Das Gebäude ist verlassen.",
+    "id": "Gedung itu terbengkalai.",
+    "th": "อาคารถูกทิ้งร้าง",
+    "zh": "这栋建筑被遗弃了。",
+    "ja": "建物は放置されています。",
+    "ko": "건물은 버려져 있습니다.",
+    "hi": "इमारत परित्यक्त है।",
+    "ar": "المبنى مهجور.",
+    "ru": "Здание заброшено.",
+    "tr": "Bina terk edilmiş durumda."
    }
   },
   {
@@ -615,6 +853,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "O carro é elétrico.",
+    "en": "The car is electric.",
+    "vi": "Chiếc xe là xe điện.",
+    "es": "El coche es eléctrico.",
+    "fr": "La voiture est électrique.",
+    "de": "Das Auto ist elektrisch.",
+    "id": "Mobil itu listrik.",
+    "th": "รถคันนั้นเป็นรถไฟฟ้า",
+    "zh": "这辆车是电动的。",
+    "ja": "その車は電気自動車です。",
+    "ko": "그 자동차는 전기차입니다.",
+    "hi": "कार इलेक्ट्रिक है।",
+    "ar": "السيارة كهربائية.",
+    "ru": "Автомобиль электрический.",
+    "tr": "Araba elektrikli."
    }
   },
   {
@@ -655,6 +910,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele é macho.",
+    "en": "He is male.",
+    "vi": "Anh ấy là nam giới.",
+    "es": "Él es varón.",
+    "fr": "C'est un mâle.",
+    "de": "Er ist männlich.",
+    "id": "Dia laki-laki.",
+    "th": "เขาเป็นผู้ชาย",
+    "zh": "他是男性。",
+    "ja": "彼は男性です。",
+    "ko": "그는 남성입니다.",
+    "hi": "वह पुरुष है।",
+    "ar": "إنه ذكر.",
+    "ru": "Он мужчина.",
+    "tr": "O erkek."
    }
   },
   {
@@ -695,6 +967,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele é generoso com os amigos.",
+    "en": "He is generous with his friends.",
+    "vi": "Anh ấy hào phóng với bạn bè.",
+    "es": "Es generoso con sus amigos.",
+    "fr": "Il est généreux avec ses amis.",
+    "de": "Er ist großzügig zu seinen Freunden.",
+    "id": "Dia murah hati kepada teman-temannya.",
+    "th": "เขาใจกว้างกับเพื่อนๆ",
+    "zh": "他对朋友很慷慨。",
+    "ja": "彼は友達に寛大です。",
+    "ko": "그는 친구들에게 관대합니다.",
+    "hi": "वह दोस्तों के प्रति उदार है।",
+    "ar": "إنه كريم مع أصدقائه.",
+    "ru": "Он щедр к друзьям.",
+    "tr": "Arkadaşlarına karşı cömert."
    }
   },
   {
@@ -735,6 +1024,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele tem um sorriso amigável.",
+    "en": "He has a friendly smile.",
+    "vi": "Anh ấy có nụ cười thân thiện.",
+    "es": "Tiene una sonrisa amable.",
+    "fr": "Il a un sourire amical.",
+    "de": "Er hat ein freundliches Lächeln.",
+    "id": "Dia memiliki senyuman yang ramah.",
+    "th": "เขามีรอยยิ้มที่เป็นมิตร",
+    "zh": "他有着友好的微笑。",
+    "ja": "彼は親しみやすい笑顔をしています。",
+    "ko": "그는 친근한 미소를 짓고 있습니다.",
+    "hi": "उसकी मुस्कान मित्रतापूर्ण है।",
+    "ar": "لديه ابتسامة ودودة.",
+    "ru": "У него дружелюбная улыбка.",
+    "tr": "Onun dostane bir gülümsemesi var."
    }
   },
   {
@@ -777,6 +1083,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "spot": true
+   },
+   "exTr": {
+    "pt": "É preciso remover a capa do livro.",
+    "en": "It is necessary to remove the book's cover.",
+    "vi": "Cần tháo bìa sách ra.",
+    "es": "Hay que quitar la cubierta del libro.",
+    "fr": "Il faut retirer la couverture du livre.",
+    "de": "Man muss den Buchumschlag entfernen.",
+    "id": "Perlu melepas sampul buku itu.",
+    "th": "ต้องถอดปกหนังสือออก",
+    "zh": "需要取下书的封面。",
+    "ja": "本のカバーを外す必要があります。",
+    "ko": "책 표지를 제거해야 합니다.",
+    "hi": "किताब का कवर हटाना आवश्यक है।",
+    "ar": "من الضروري إزالة غلاف الكتاب.",
+    "ru": "Необходимо снять обложку книги.",
+    "tr": "Kitabın kapağını çıkarmak gerekir."
    }
   },
   {
@@ -818,6 +1141,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele está acostumado a acordar cedo.",
+    "en": "He is used to waking up early.",
+    "vi": "Anh ấy quen dậy sớm.",
+    "es": "Está acostumbrado a despertarse temprano.",
+    "fr": "Il est habitué à se lever tôt.",
+    "de": "Er ist daran gewöhnt, früh aufzustehen.",
+    "id": "Dia terbiasa bangun pagi.",
+    "th": "เขาคุ้นเคยกับการตื่นเช้า",
+    "zh": "他习惯早起。",
+    "ja": "彼は早起きに慣れています。",
+    "ko": "그는 일찍 일어나는 데 익숙합니다.",
+    "hi": "उसे जल्दी उठने की आदत है।",
+    "ar": "إنه معتاد على الاستيقاظ مبكرا.",
+    "ru": "Он привык рано вставать.",
+    "tr": "Erken kalkmaya alışkın."
    }
   }
  ]

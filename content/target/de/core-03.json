@@ -46,6 +46,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Wir gehen nach Hause.",
+    "en": "We go home.",
+    "vi": "Chúng ta về nhà.",
+    "es": "Vamos a casa.",
+    "pt": "Vamos para casa.",
+    "fr": "Nous rentrons à la maison.",
+    "id": "Kita pulang ke rumah.",
+    "th": "เรากลับบ้านกัน",
+    "zh": "我们回家。",
+    "ja": "私たちは家に帰ります。",
+    "ko": "우리는 집에 가요.",
+    "hi": "हम घर जाते हैं।",
+    "ar": "نذهب إلى البيت.",
+    "ru": "Мы идём домой.",
+    "tr": "Eve gidiyoruz."
    }
   },
   {
@@ -85,6 +102,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Das Geschenk ist für dich.",
+    "en": "The gift is for you.",
+    "vi": "Món quà này dành cho bạn.",
+    "es": "El regalo es para ti.",
+    "pt": "O presente é para você.",
+    "fr": "Le cadeau est pour toi.",
+    "id": "Hadiah ini untukmu.",
+    "th": "ของขวัญชิ้นนี้สำหรับคุณ",
+    "zh": "这份礼物是给你的。",
+    "ja": "プレゼントはあなたへのものです。",
+    "ko": "선물은 당신 거예요.",
+    "hi": "उपहार तुम्हारे लिए है।",
+    "ar": "الهدية لك.",
+    "ru": "Подарок для тебя.",
+    "tr": "Hediye senin için."
    }
   },
   {
@@ -124,6 +158,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Wenn es regnet, bleiben wir zu Hause.",
+    "en": "If it rains, we stay at home.",
+    "vi": "Nếu trời mưa, chúng ta ở nhà.",
+    "es": "Si llueve, nos quedamos en casa.",
+    "pt": "Se chover, ficamos em casa.",
+    "fr": "S'il pleut, nous restons à la maison.",
+    "id": "Jika hujan, kita tinggal di rumah.",
+    "th": "ถ้าฝนตก เราจะอยู่บ้าน",
+    "zh": "如果下雨，我们就待在家里。",
+    "ja": "雨が降ったら、家にいます。",
+    "ko": "비가 오면 집에 있어요.",
+    "hi": "अगर बारिश होती है, तो हम घर पर रहते हैं।",
+    "ar": "إذا أمطرت، نبقى في البيت.",
+    "ru": "Если пойдёт дождь, мы останемся дома.",
+    "tr": "Yağmur yağarsa evde kalırız."
    }
   },
   {
@@ -164,6 +215,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Ich gehe mit dir.",
+    "en": "I go with you.",
+    "vi": "Tôi đi cùng bạn.",
+    "es": "Voy contigo.",
+    "pt": "Vou com você.",
+    "fr": "Je vais avec toi.",
+    "id": "Saya pergi bersamamu.",
+    "th": "ฉันไปกับคุณ",
+    "zh": "我和你一起去。",
+    "ja": "私はあなたと一緒に行きます。",
+    "ko": "저는 당신과 함께 가요.",
+    "hi": "मैं तुम्हारे साथ जाता हूँ।",
+    "ar": "أذهب معك.",
+    "ru": "Я иду с тобой.",
+    "tr": "Seninle gidiyorum."
    }
   },
   {
@@ -204,6 +272,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Das Buch liegt auf dem Tisch.",
+    "en": "The book lies on the table.",
+    "vi": "Cuốn sách nằm trên bàn.",
+    "es": "El libro está sobre la mesa.",
+    "pt": "O livro está sobre a mesa.",
+    "fr": "Le livre est sur la table.",
+    "id": "Buku itu ada di atas meja.",
+    "th": "หนังสืออยู่บนโต๊ะ",
+    "zh": "书在桌子上。",
+    "ja": "本はテーブルの上にあります。",
+    "ko": "책은 탁자 위에 있어요.",
+    "hi": "किताब मेज़ पर है।",
+    "ar": "الكتاب على الطاولة.",
+    "ru": "Книга лежит на столе.",
+    "tr": "Kitap masanın üzerinde."
    }
   },
   {
@@ -244,6 +329,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Es ist so kalt.",
+    "en": "It is so cold.",
+    "vi": "Trời lạnh quá.",
+    "es": "Hace tanto frío.",
+    "pt": "Está tão frio.",
+    "fr": "Il fait si froid.",
+    "id": "Cuacanya sangat dingin.",
+    "th": "อากาศหนาวมาก",
+    "zh": "天气这么冷。",
+    "ja": "とても寒いです。",
+    "ko": "너무 추워요.",
+    "hi": "बहुत ठंड है।",
+    "ar": "الجو بارد جدًا.",
+    "ru": "Так холодно.",
+    "tr": "Hava çok soğuk."
    }
   },
   {
@@ -284,6 +386,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "de": "Ich habe nur ein Buch.",
+    "en": "I have only one book.",
+    "vi": "Tôi chỉ có một cuốn sách.",
+    "es": "Solo tengo un libro.",
+    "pt": "Só tenho um livro.",
+    "fr": "Je n'ai qu'un seul livre.",
+    "id": "Saya hanya punya satu buku.",
+    "th": "ฉันมีหนังสือเพียงเล่มเดียว",
+    "zh": "我只有一本书。",
+    "ja": "私は本を一冊しか持っていません。",
+    "ko": "저는 책이 한 권밖에 없어요.",
+    "hi": "मेरे पास सिर्फ़ एक किताब है।",
+    "ar": "لدي كتاب واحد فقط.",
+    "ru": "У меня только одна книга.",
+    "tr": "Sadece bir kitabım var."
    }
   },
   {
@@ -323,6 +442,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Als ich jung war, spielte ich Fußball.",
+    "en": "When I was young, I played football.",
+    "vi": "Khi tôi còn trẻ, tôi chơi bóng đá.",
+    "es": "Cuando era joven, jugaba al fútbol.",
+    "pt": "Quando eu era jovem, jogava futebol.",
+    "fr": "Quand j'étais jeune, je jouais au football.",
+    "id": "Ketika saya muda, saya bermain sepak bola.",
+    "th": "ตอนฉันยังเด็ก ฉันเล่นฟุตบอล",
+    "zh": "我年轻时踢足球。",
+    "ja": "若い頃、私はサッカーをしていました。",
+    "ko": "젊었을 때 저는 축구를 했어요.",
+    "hi": "जब मैं जवान था, मैं फुटबॉल खेलता था।",
+    "ar": "عندما كنت صغيرًا، كنت ألعب كرة القدم.",
+    "ru": "Когда я был молодым, я играл в футбол.",
+    "tr": "Gençken futbol oynardım."
    }
   },
   {
@@ -362,6 +498,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Wir gehen um die Ecke.",
+    "en": "We go around the corner.",
+    "vi": "Chúng ta đi vòng qua góc đường.",
+    "es": "Doblamos la esquina.",
+    "pt": "Viramos a esquina.",
+    "fr": "Nous tournons au coin.",
+    "id": "Kita berbelok di tikungan.",
+    "th": "เราเดินอ้อมมุมถนน",
+    "zh": "我们绕过拐角。",
+    "ja": "私たちは角を曲がります。",
+    "ko": "우리는 모퉁이를 돌아요.",
+    "hi": "हम कोने से मुड़ते हैं।",
+    "ar": "نمشي حول الزاوية.",
+    "ru": "Мы идём за угол.",
+    "tr": "Köşeyi dönüyoruz."
    }
   },
   {
@@ -401,6 +554,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Man sagt, das Wetter ist schön.",
+    "en": "One says that the weather is nice.",
+    "vi": "Người ta nói thời tiết đẹp.",
+    "es": "Dicen que hace buen tiempo.",
+    "pt": "Dizem que o tempo está bonito.",
+    "fr": "On dit qu'il fait beau.",
+    "id": "Orang bilang cuacanya bagus.",
+    "th": "เขาว่ากันว่าอากาศดี",
+    "zh": "人们说天气很好。",
+    "ja": "天気がいいと言われています。",
+    "ko": "날씨가 좋다고 해요.",
+    "hi": "लोग कहते हैं कि मौसम अच्छा है।",
+    "ar": "يقول الناس إن الطقس جميل.",
+    "ru": "Говорят, погода хорошая.",
+    "tr": "Havanın güzel olduğu söyleniyor."
    }
   },
   {
@@ -442,6 +612,23 @@
     ],
     "fixed": "@cf/openai/gpt-oss-120b",
     "spot": true
+   },
+   "exTr": {
+    "de": "Ich sehe ihn.",
+    "en": "I see him.",
+    "vi": "Tôi nhìn thấy anh ấy.",
+    "es": "Lo veo.",
+    "pt": "Eu o vejo.",
+    "fr": "Je le vois.",
+    "id": "Saya melihatnya.",
+    "th": "ฉันเห็นเขา",
+    "zh": "我看见他了。",
+    "ja": "私は彼が見えます。",
+    "ko": "저는 그가 보여요.",
+    "hi": "मुझे वह दिख रहा है।",
+    "ar": "أراه.",
+    "ru": "Я вижу его.",
+    "tr": "Onu görüyorum."
    }
   },
   {
@@ -483,6 +670,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Ich bin müde.",
+    "en": "I am tired.",
+    "vi": "Tôi mệt rồi.",
+    "es": "Estoy cansado.",
+    "pt": "Estou cansado.",
+    "fr": "Je suis fatigué.",
+    "id": "Saya lelah.",
+    "th": "ฉันเหนื่อย",
+    "zh": "我累了。",
+    "ja": "私は疲れています。",
+    "ko": "저는 피곤해요.",
+    "hi": "मैं थका हुआ हूँ।",
+    "ar": "أنا متعب.",
+    "ru": "Я устал.",
+    "tr": "Yorgunum."
    }
   },
   {
@@ -523,6 +727,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Bitte, setzen Sie sich.",
+    "en": "Please, have a seat.",
+    "vi": "Xin mời bạn ngồi xuống.",
+    "es": "Por favor, siéntese.",
+    "pt": "Por favor, sente-se.",
+    "fr": "Veuillez vous asseoir.",
+    "id": "Silakan duduk.",
+    "th": "เชิญนั่งครับ",
+    "zh": "请坐。",
+    "ja": "どうぞお座りください。",
+    "ko": "앉으세요.",
+    "hi": "कृपया बैठिए।",
+    "ar": "تفضل بالجلوس.",
+    "ru": "Пожалуйста, садитесь.",
+    "tr": "Lütfen oturun."
    }
   },
   {
@@ -563,6 +784,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Ich warte vor dem Haus.",
+    "en": "I am waiting in front of the house.",
+    "vi": "Tôi đang đợi trước nhà.",
+    "es": "Estoy esperando frente a la casa.",
+    "pt": "Estou esperando em frente à casa.",
+    "fr": "J'attends devant la maison.",
+    "id": "Saya menunggu di depan rumah.",
+    "th": "ฉันรออยู่หน้าบ้าน",
+    "zh": "我在房子前面等。",
+    "ja": "私は家の前で待っています。",
+    "ko": "저는 집 앞에서 기다리고 있어요.",
+    "hi": "मैं घर के सामने इंतज़ार कर रहा हूँ।",
+    "ar": "أنتظر أمام البيت.",
+    "ru": "Я жду перед домом.",
+    "tr": "Evin önünde bekliyorum."
    }
   },
   {
@@ -603,6 +841,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Alle kommen zur Party.",
+    "en": "Everyone is coming to the party.",
+    "vi": "Mọi người đều đến bữa tiệc.",
+    "es": "Todos vienen a la fiesta.",
+    "pt": "Todos vêm para a festa.",
+    "fr": "Tout le monde vient à la fête.",
+    "id": "Semua orang datang ke pesta.",
+    "th": "ทุกคนจะมางานปาร์ตี้",
+    "zh": "大家都来参加派对。",
+    "ja": "みんなパーティーに来ます。",
+    "ko": "모두가 파티에 와요.",
+    "hi": "सब पार्टी में आ रहे हैं।",
+    "ar": "الجميع قادم إلى الحفلة.",
+    "ru": "Все приходят на вечеринку.",
+    "tr": "Herkes partiye geliyor."
    }
   },
   {
@@ -643,6 +898,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Einer hat das Buch genommen.",
+    "en": "One took the book.",
+    "vi": "Một người đã lấy cuốn sách.",
+    "es": "Uno tomó el libro.",
+    "pt": "Alguém pegou o livro.",
+    "fr": "Quelqu'un a pris le livre.",
+    "id": "Seseorang mengambil buku itu.",
+    "th": "มีคนหนึ่งหยิบหนังสือไป",
+    "zh": "有人拿走了那本书。",
+    "ja": "誰かが本を持っていきました。",
+    "ko": "누군가 책을 가져갔어요.",
+    "hi": "किसी ने किताब ले ली।",
+    "ar": "أخذ أحدهم الكتاب.",
+    "ru": "Кто-то взял книгу.",
+    "tr": "Biri kitabı aldı."
    }
   },
   {
@@ -682,6 +954,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Das ist wirklich interessant.",
+    "en": "That is really interesting.",
+    "vi": "Điều đó thật sự thú vị.",
+    "es": "Eso es realmente interesante.",
+    "pt": "Isso é realmente interessante.",
+    "fr": "C'est vraiment intéressant.",
+    "id": "Itu benar-benar menarik.",
+    "th": "นั่นน่าสนใจจริง ๆ",
+    "zh": "那真的很有趣。",
+    "ja": "それは本当に面白いです。",
+    "ko": "그건 정말 흥미로워요.",
+    "hi": "वह सच में दिलचस्प है।",
+    "ar": "هذا مثير للاهتمام حقًا.",
+    "ru": "Это действительно интересно.",
+    "tr": "Bu gerçekten ilginç."
    }
   },
   {
@@ -723,6 +1012,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ich habe keine Zeit.",
+    "en": "I have no time.",
+    "vi": "Tôi không có thời gian.",
+    "es": "No tengo tiempo.",
+    "pt": "Não tenho tempo.",
+    "fr": "Je n'ai pas le temps.",
+    "id": "Saya tidak punya waktu.",
+    "th": "ฉันไม่มีเวลา",
+    "zh": "我没有时间。",
+    "ja": "私は時間がありません。",
+    "ko": "저는 시간이 없어요.",
+    "hi": "मेरे पास समय नहीं है।",
+    "ar": "ليس لدي وقت.",
+    "ru": "У меня нет времени.",
+    "tr": "Zamanım yok."
    }
   },
   {
@@ -762,6 +1068,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ist das dein Buch?",
+    "en": "Is that your book?",
+    "vi": "Đó có phải sách của bạn không?",
+    "es": "¿Es ese tu libro?",
+    "pt": "Esse é o seu livro?",
+    "fr": "Est-ce ton livre ?",
+    "id": "Apakah itu bukumu?",
+    "th": "นั่นหนังสือของคุณใช่ไหม",
+    "zh": "那是你的书吗？",
+    "ja": "それはあなたの本ですか。",
+    "ko": "그건 당신 책이에요?",
+    "hi": "क्या वह तुम्हारी किताब है?",
+    "ar": "هل هذا كتابك؟",
+    "ru": "Это твоя книга?",
+    "tr": "Bu senin kitabın mı?"
    }
   },
   {
@@ -801,6 +1124,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ich bin ganz müde.",
+    "en": "I am completely tired.",
+    "vi": "Tôi mệt hoàn toàn.",
+    "es": "Estoy completamente cansado.",
+    "pt": "Estou completamente cansado.",
+    "fr": "Je suis complètement fatigué.",
+    "id": "Saya benar-benar lelah.",
+    "th": "ฉันเหนื่อยมาก ๆ",
+    "zh": "我累坏了。",
+    "ja": "私はすっかり疲れています。",
+    "ko": "저는 완전히 지쳤어요.",
+    "hi": "मैं पूरी तरह थका हुआ हूँ।",
+    "ar": "أنا متعب تمامًا.",
+    "ru": "Я совершенно устал.",
+    "tr": "Tamamen yorgunum."
    }
   },
   {
@@ -840,6 +1180,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Nun gehe ich nach Hause.",
+    "en": "Now I go home.",
+    "vi": "Bây giờ tôi về nhà.",
+    "es": "Ahora voy a casa.",
+    "pt": "Agora vou para casa.",
+    "fr": "Maintenant, je rentre à la maison.",
+    "id": "Sekarang saya pulang ke rumah.",
+    "th": "ตอนนี้ฉันกลับบ้าน",
+    "zh": "现在我回家。",
+    "ja": "今、私は家に帰ります。",
+    "ko": "지금 저는 집에 가요.",
+    "hi": "अब मैं घर जाता हूँ।",
+    "ar": "الآن أذهب إلى البيت.",
+    "ru": "Теперь я иду домой.",
+    "tr": "Şimdi eve gidiyorum."
    }
   }
  ]

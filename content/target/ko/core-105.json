@@ -52,7 +52,24 @@
     "fixed": "openai/gpt-oss-120b",
     "spot": true
    },
-   "rank": 38872
+   "rank": 38872,
+   "exTr": {
+    "ko": "타인을 배려하세요.",
+    "en": "Please consider others.",
+    "vi": "Hãy quan tâm đến người khác.",
+    "es": "Por favor, ten en cuenta a los demás.",
+    "pt": "Por favor, considere os outros.",
+    "fr": "S'il vous plaît, pensez aux autres.",
+    "de": "Bitte nehmen Sie Rücksicht auf andere.",
+    "id": "Tolong perhatikan orang lain.",
+    "th": "กรุณาคำนึงถึงผู้อื่น",
+    "zh": "请为他人着想。",
+    "ja": "他人のことを考えてください。",
+    "hi": "कृपया दूसरों का ध्यान रखें।",
+    "ar": "من فضلك راعِ الآخرين.",
+    "ru": "Пожалуйста, учитывайте других.",
+    "tr": "Lütfen başkalarını düşünün."
+   }
   },
   {
    "word": "유언장",
@@ -95,7 +112,24 @@
      5
     ]
    },
-   "rank": 39432
+   "rank": 39432,
+   "exTr": {
+    "ko": "유언장을 작성했어요.",
+    "en": "I wrote a will.",
+    "vi": "Tôi đã lập di chúc.",
+    "es": "Escribí un testamento.",
+    "pt": "Escrevi um testamento.",
+    "fr": "J'ai rédigé un testament.",
+    "de": "Ich habe ein Testament geschrieben.",
+    "id": "Saya menulis surat wasiat.",
+    "th": "ฉันเขียนพินัยกรรมแล้ว",
+    "zh": "我写了遗嘱。",
+    "ja": "遺言書を書きました。",
+    "hi": "मैंने वसीयत लिखी।",
+    "ar": "كتبت وصية.",
+    "ru": "Я написал завещание.",
+    "tr": "Bir vasiyetname yazdım."
+   }
   },
   {
    "word": "이름표",
@@ -138,6 +172,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "학생들은 이름표를 달았어요.",
+    "en": "The students wore name tags.",
+    "vi": "Các học sinh đeo bảng tên.",
+    "es": "Los estudiantes llevaban etiquetas con su nombre.",
+    "pt": "Os alunos usavam crachás com o nome.",
+    "fr": "Les élèves portaient des badges avec leur nom.",
+    "de": "Die Schüler trugen Namensschilder.",
+    "id": "Para siswa memakai tanda nama.",
+    "th": "นักเรียนติดป้ายชื่อ",
+    "zh": "学生们戴着姓名牌。",
+    "ja": "生徒たちは名札を付けていました。",
+    "hi": "छात्रों ने नाम के टैग पहने थे।",
+    "ar": "ارتدى الطلاب بطاقات أسماء.",
+    "ru": "Ученики носили именные таблички.",
+    "tr": "Öğrenciler isim etiketleri takıyordu."
    }
   },
   {
@@ -183,6 +234,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "연고를 발라 주세요.",
+    "en": "Please apply the ointment.",
+    "vi": "Vui lòng bôi thuốc mỡ.",
+    "es": "Por favor, aplica la pomada.",
+    "pt": "Por favor, aplique a pomada.",
+    "fr": "Veuillez appliquer la pommade.",
+    "de": "Bitte tragen Sie die Salbe auf.",
+    "id": "Tolong oleskan salepnya.",
+    "th": "กรุณาทายาขี้ผึ้ง",
+    "zh": "请涂上药膏。",
+    "ja": "軟膏を塗ってください。",
+    "hi": "कृपया मलहम लगाएं।",
+    "ar": "من فضلك ضع المرهم.",
+    "ru": "Пожалуйста, нанесите мазь.",
+    "tr": "Lütfen merhemi sürün."
    }
   },
   {
@@ -225,7 +293,24 @@
      5
     ]
    },
-   "rank": 51577
+   "rank": 51577,
+   "exTr": {
+    "ko": "태풍이 나무를 송두리째 뽑았어요.",
+    "en": "The typhoon uprooted the tree completely.",
+    "vi": "Bão đã nhổ bật gốc cây.",
+    "es": "El tifón arrancó el árbol de raíz.",
+    "pt": "O tufão arrancou a árvore pela raiz.",
+    "fr": "Le typhon a déraciné l'arbre.",
+    "de": "Der Taifun riss den Baum mit der Wurzel aus.",
+    "id": "Topan mencabut pohon itu hingga ke akarnya.",
+    "th": "พายุไต้ฝุ่นถอนต้นไม้ทั้งราก",
+    "zh": "台风把树连根拔起。",
+    "ja": "台風が木を根こそぎ倒しました。",
+    "hi": "तूफ़ान ने पेड़ को जड़ से उखाड़ दिया।",
+    "ar": "اقتلع الإعصار الشجرة من جذورها.",
+    "ru": "Тайфун вырвал дерево с корнем.",
+    "tr": "Tayfun ağacı kökünden söktü."
+   }
   },
   {
    "word": "공상",
@@ -268,6 +353,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "ko": "그는 공상에 자주 빠져요.",
+    "en": "He often gets lost in daydreams.",
+    "vi": "Anh ấy thường chìm trong mơ mộng.",
+    "es": "Él suele perderse en ensoñaciones.",
+    "pt": "Ele costuma se perder em devaneios.",
+    "fr": "Il se perd souvent dans ses rêveries.",
+    "de": "Er verliert sich oft in Tagträumen.",
+    "id": "Dia sering tenggelam dalam lamunan.",
+    "th": "เขามักจมอยู่ในความฝันกลางวัน",
+    "zh": "他经常沉浸在白日梦中。",
+    "ja": "彼はよく空想にふけります。",
+    "hi": "वह अक्सर दिवास्वप्नों में खो जाता है।",
+    "ar": "غالبًا ما يغرق في أحلام اليقظة.",
+    "ru": "Он часто погружается в мечты.",
+    "tr": "O sık sık hayallere dalar."
    }
   },
   {
@@ -310,7 +412,24 @@
      5
     ]
    },
-   "rank": 51602
+   "rank": 51602,
+   "exTr": {
+    "ko": "저는 레이싱을 좋아해요.",
+    "en": "I like racing.",
+    "vi": "Tôi thích đua xe.",
+    "es": "Me gustan las carreras.",
+    "pt": "Gosto de corridas.",
+    "fr": "J'aime la course.",
+    "de": "Ich mag Rennen.",
+    "id": "Saya suka balapan.",
+    "th": "ฉันชอบการแข่งรถ",
+    "zh": "我喜欢赛车。",
+    "ja": "レースが好きです。",
+    "hi": "मुझे रेसिंग पसंद है।",
+    "ar": "أحب السباقات.",
+    "ru": "Я люблю гонки.",
+    "tr": "Yarışları severim."
+   }
   },
   {
    "word": "전지",
@@ -353,7 +472,24 @@
      5
     ]
    },
-   "rank": 51614
+   "rank": 51614,
+   "exTr": {
+    "ko": "새 전지를 샀어요.",
+    "en": "I bought a new battery.",
+    "vi": "Tôi đã mua pin mới.",
+    "es": "Compré una batería nueva.",
+    "pt": "Comprei uma bateria nova.",
+    "fr": "J'ai acheté une nouvelle batterie.",
+    "de": "Ich habe eine neue Batterie gekauft.",
+    "id": "Saya membeli baterai baru.",
+    "th": "ฉันซื้อแบตเตอรี่ใหม่",
+    "zh": "我买了新电池。",
+    "ja": "新しい電池を買いました。",
+    "hi": "मैंने नई बैटरी खरीदी।",
+    "ar": "اشتريت بطارية جديدة.",
+    "ru": "Я купил новую батарею.",
+    "tr": "Yeni bir pil aldım."
+   }
   },
   {
    "word": "포위",
@@ -397,7 +533,24 @@
      5
     ]
    },
-   "rank": 51737
+   "rank": 51737,
+   "exTr": {
+    "ko": "포위가 시작됐어요.",
+    "en": "The siege has started.",
+    "vi": "Cuộc vây hãm đã bắt đầu.",
+    "es": "El asedio ha comenzado.",
+    "pt": "O cerco começou.",
+    "fr": "Le siège a commencé.",
+    "de": "Die Belagerung hat begonnen.",
+    "id": "Pengepungan telah dimulai.",
+    "th": "การปิดล้อมเริ่มต้นแล้ว",
+    "zh": "围攻已经开始。",
+    "ja": "包囲が始まりました。",
+    "hi": "घेराबंदी शुरू हो गई है।",
+    "ar": "بدأ الحصار.",
+    "ru": "Осада началась.",
+    "tr": "Kuşatma başladı."
+   }
   },
   {
    "word": "거부하다",
@@ -441,7 +594,24 @@
      5
     ]
    },
-   "rank": 51749
+   "rank": 51749,
+   "exTr": {
+    "ko": "그는 제안을 거부했어요.",
+    "en": "He refused the proposal.",
+    "vi": "Anh ấy đã từ chối đề xuất.",
+    "es": "Él rechazó la propuesta.",
+    "pt": "Ele recusou a proposta.",
+    "fr": "Il a refusé la proposition.",
+    "de": "Er lehnte den Vorschlag ab.",
+    "id": "Dia menolak usulan itu.",
+    "th": "เขาปฏิเสธข้อเสนอ",
+    "zh": "他拒绝了这个提议。",
+    "ja": "彼は提案を断りました。",
+    "hi": "उसने प्रस्ताव ठुकरा दिया।",
+    "ar": "رفض الاقتراح.",
+    "ru": "Он отказался от предложения.",
+    "tr": "Teklifi reddetti."
+   }
   },
   {
    "word": "근방",
@@ -485,7 +655,24 @@
      5
     ]
    },
-   "rank": 53942
+   "rank": 53942,
+   "exTr": {
+    "ko": "근방에서 식당을 찾았어요.",
+    "en": "I found a restaurant nearby.",
+    "vi": "Tôi đã tìm thấy một nhà hàng gần đây.",
+    "es": "Encontré un restaurante cerca.",
+    "pt": "Encontrei um restaurante nas proximidades.",
+    "fr": "J'ai trouvé un restaurant à proximité.",
+    "de": "Ich habe in der Nähe ein Restaurant gefunden.",
+    "id": "Saya menemukan restoran di dekat sini.",
+    "th": "ฉันเจอร้านอาหารใกล้ ๆ",
+    "zh": "我在附近找到了一家餐厅。",
+    "ja": "近くでレストランを見つけました。",
+    "hi": "मुझे पास में एक रेस्तरां मिला।",
+    "ar": "وجدت مطعمًا قريبًا.",
+    "ru": "Я нашёл ресторан поблизости.",
+    "tr": "Yakınlarda bir restoran buldum."
+   }
   }
  ]
 }

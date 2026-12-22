@@ -47,6 +47,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Uau, que vista linda!",
+    "en": "Wow, what a beautiful view!",
+    "vi": "Ồ, cảnh đẹp quá!",
+    "es": "¡Guau, qué vista tan hermosa!",
+    "fr": "Waouh, quelle belle vue !",
+    "de": "Wow, was für eine schöne Aussicht!",
+    "id": "Wah, pemandangannya indah sekali!",
+    "th": "ว้าว วิวสวยจังเลย",
+    "zh": "哇，多美的景色啊！",
+    "ja": "わあ、なんて美しい景色でしょう！",
+    "ko": "와, 정말 아름다운 경치네요!",
+    "hi": "वाह, कितना सुंदर दृश्य है!",
+    "ar": "واو، يا له من منظر جميل!",
+    "ru": "Вау, какой красивый вид!",
+    "tr": "Vay, ne güzel bir manzara!"
    }
   },
   {
@@ -87,6 +104,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "A parte interior da casa é grande.",
+    "en": "The interior part of the house is big.",
+    "vi": "Phần bên trong ngôi nhà rất lớn.",
+    "es": "La parte interior de la casa es grande.",
+    "fr": "La partie intérieure de la maison est grande.",
+    "de": "Der innere Teil des Hauses ist groß.",
+    "id": "Bagian dalam rumah itu besar.",
+    "th": "ส่วนภายในของบ้านมีขนาดใหญ่",
+    "zh": "房子的内部很大。",
+    "ja": "家の内部は広いです。",
+    "ko": "집 내부는 큽니다.",
+    "hi": "घर का अंदरूनी हिस्सा बड़ा है।",
+    "ar": "الجزء الداخلي من المنزل كبير.",
+    "ru": "Внутренняя часть дома большая.",
+    "tr": "Evin iç kısmı büyük."
    }
   },
   {
@@ -127,6 +161,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Vou assinar o contrato.",
+    "en": "I will sign the contract.",
+    "vi": "Tôi sẽ ký hợp đồng.",
+    "es": "Voy a firmar el contrato.",
+    "fr": "Je vais signer le contrat.",
+    "de": "Ich werde den Vertrag unterschreiben.",
+    "id": "Saya akan menandatangani kontrak itu.",
+    "th": "ฉันจะเซ็นสัญญา",
+    "zh": "我将签署合同。",
+    "ja": "契約書に署名します。",
+    "ko": "계약서에 서명할 것입니다.",
+    "hi": "मैं अनुबंध पर हस्ताक्षर करूँगा।",
+    "ar": "سأوقع العقد.",
+    "ru": "Я подпишу договор.",
+    "tr": "Sözleşmeyi imzalayacağım."
    }
   },
   {
@@ -168,6 +219,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "pt": "O filme é muito animado.",
+    "en": "The movie is very lively.",
+    "vi": "Bộ phim rất sôi động.",
+    "es": "La película es muy animada.",
+    "fr": "Le film est très animé.",
+    "de": "Der Film ist sehr lebhaft.",
+    "id": "Film itu sangat hidup.",
+    "th": "หนังเรื่องนั้นมีชีวิตชีวามาก",
+    "zh": "这部电影非常生动。",
+    "ja": "その映画はとても活気があります。",
+    "ko": "그 영화는 매우 활기찹니다.",
+    "hi": "फिल्म बहुत जीवंत है।",
+    "ar": "الفيلم حيوي جدا.",
+    "ru": "Фильм очень оживлённый.",
+    "tr": "Film çok canlı."
    }
   },
   {
@@ -208,6 +276,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele tentou afastar o cachorro.",
+    "en": "He tried to move the dog away.",
+    "vi": "Anh ấy cố gắng đuổi con chó đi.",
+    "es": "Intentó alejar al perro.",
+    "fr": "Il a essayé d'éloigner le chien.",
+    "de": "Er versuchte, den Hund wegzuschicken.",
+    "id": "Dia mencoba menjauhkan anjing itu.",
+    "th": "เขาพยายามไล่หมาไป",
+    "zh": "他试图把狗赶走。",
+    "ja": "彼は犬を遠ざけようとしました。",
+    "ko": "그는 개를 멀리 보내려고 했습니다.",
+    "hi": "उसने कुत्ते को दूर करने की कोशिश की।",
+    "ar": "حاول إبعاد الكلب.",
+    "ru": "Он пытался отогнать собаку.",
+    "tr": "Köpeği uzaklaştırmaya çalıştı."
    }
   },
   {
@@ -249,6 +334,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele está solitário.",
+    "en": "He is lonely.",
+    "vi": "Anh ấy cảm thấy cô đơn.",
+    "es": "Está solitario.",
+    "fr": "Il se sent seul.",
+    "de": "Er fühlt sich einsam.",
+    "id": "Dia merasa kesepian.",
+    "th": "เขารู้สึกเหงา",
+    "zh": "他感到孤独。",
+    "ja": "彼は孤独です。",
+    "ko": "그는 외롭습니다.",
+    "hi": "वह अकेला महसूस कर रहा है।",
+    "ar": "إنه يشعر بالوحدة.",
+    "ru": "Он чувствует себя одиноким.",
+    "tr": "O kendini yalnız hissediyor."
    }
   },
   {
@@ -290,6 +392,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele tentou resistir ao frio.",
+    "en": "He tried to resist the cold.",
+    "vi": "Anh ấy cố gắng chống lại cái lạnh.",
+    "es": "Intentó resistir el frío.",
+    "fr": "Il a essayé de résister au froid.",
+    "de": "Er versuchte, der Kälte zu widerstehen.",
+    "id": "Dia mencoba menahan dingin.",
+    "th": "เขาพยายามทนความหนาว",
+    "zh": "他试图抵御寒冷。",
+    "ja": "彼は寒さに耐えようとしました。",
+    "ko": "그는 추위를 견디려고 했습니다.",
+    "hi": "उसने ठंड का सामना करने की कोशिश की।",
+    "ar": "حاول مقاومة البرد.",
+    "ru": "Он пытался противостоять холоду.",
+    "tr": "Soğuğa dayanmaya çalıştı."
    }
   },
   {
@@ -330,6 +449,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Vou substituir o professor hoje.",
+    "en": "I will replace the teacher today.",
+    "vi": "Tôi sẽ thay thế giáo viên hôm nay.",
+    "es": "Voy a sustituir al profesor hoy.",
+    "fr": "Je vais remplacer le professeur aujourd'hui.",
+    "de": "Ich werde heute den Lehrer vertreten.",
+    "id": "Saya akan menggantikan guru hari ini.",
+    "th": "ฉันจะสอนแทนครูวันนี้",
+    "zh": "我今天将代替老师。",
+    "ja": "今日は先生の代わりをします。",
+    "ko": "오늘 선생님을 대신할 것입니다.",
+    "hi": "मैं आज शिक्षक की जगह लूँगा।",
+    "ar": "سأحل محل المعلم اليوم.",
+    "ru": "Я заменю учителя сегодня.",
+    "tr": "Bugün öğretmenin yerine geçeceğim."
    }
   },
   {
@@ -371,6 +507,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Você pode sair, contanto que volte cedo.",
+    "en": "You may go out, provided that you come back early.",
+    "vi": "Bạn có thể ra ngoài, miễn là bạn về sớm.",
+    "es": "Puedes salir, siempre que vuelvas temprano.",
+    "fr": "Tu peux sortir, à condition de rentrer tôt.",
+    "de": "Du kannst ausgehen, solange du früh zurückkommst.",
+    "id": "Kamu boleh keluar, asalkan pulang lebih awal.",
+    "th": "คุณออกไปได้ ตราบใดที่กลับมาเร็ว",
+    "zh": "你可以出去，只要你早点回来。",
+    "ja": "早く帰るなら出かけてもいいです。",
+    "ko": "일찍 돌아온다면 나가도 됩니다.",
+    "hi": "तुम बाहर जा सकते हो, बशर्ते तुम जल्दी वापस आओ।",
+    "ar": "يمكنك الخروج بشرط أن تعود مبكرا.",
+    "ru": "Ты можешь выйти, при условии что вернёшься рано.",
+    "tr": "Erken dönmek şartıyla dışarı çıkabilirsin."
    }
   },
   {
@@ -412,6 +565,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Não devemos presumir nada.",
+    "en": "We should not presume anything.",
+    "vi": "Chúng ta không nên giả định điều gì.",
+    "es": "No debemos presumir nada.",
+    "fr": "Nous ne devons rien présumer.",
+    "de": "Wir sollten nichts annehmen.",
+    "id": "Kita tidak boleh mengandaikan apa pun.",
+    "th": "เราไม่ควรสันนิษฐานอะไร",
+    "zh": "我们不应该假设任何事情。",
+    "ja": "何も決めつけてはいけません。",
+    "ko": "아무것도 추정해서는 안 됩니다.",
+    "hi": "हमें कुछ भी मान नहीं लेना चाहिए।",
+    "ar": "يجب ألا نفترض شيئا.",
+    "ru": "Мы не должны ничего предполагать.",
+    "tr": "Hiçbir şeyi varsaymamalıyız."
    }
   }
  ]

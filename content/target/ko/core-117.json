@@ -51,7 +51,24 @@
     "fixed": "review",
     "spot": true
    },
-   "rank": 18007
+   "rank": 18007,
+   "exTr": {
+    "ko": "젤리를 먹어요.",
+    "en": "I eat jelly.",
+    "vi": "Tôi ăn thạch.",
+    "es": "Como gelatina.",
+    "pt": "Como gelatina.",
+    "fr": "Je mange de la gelée.",
+    "de": "Ich esse Gelee.",
+    "id": "Saya makan jeli.",
+    "th": "ฉันกินเยลลี่",
+    "zh": "我吃果冻。",
+    "ja": "ゼリーを食べます。",
+    "hi": "मैं जेली खाता हूँ।",
+    "ar": "آكل الجيلي.",
+    "ru": "Я ем желе.",
+    "tr": "Jöle yerim."
+   }
   },
   {
    "word": "주류",
@@ -95,7 +112,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 35217
+   "rank": 35217,
+   "exTr": {
+    "ko": "요즘은 온라인 수업이 주류예요.",
+    "en": "These days, online classes are the mainstream.",
+    "vi": "Ngày nay, học trực tuyến là xu hướng chính.",
+    "es": "Hoy en día, las clases en línea son la tendencia principal.",
+    "pt": "Hoje em dia, as aulas online são a tendência principal.",
+    "fr": "De nos jours, les cours en ligne sont la norme.",
+    "de": "Heutzutage sind Onlinekurse der Mainstream.",
+    "id": "Saat ini, kelas daring adalah arus utama.",
+    "th": "ทุกวันนี้ การเรียนออนไลน์เป็นกระแสหลัก",
+    "zh": "如今，线上课程是主流。",
+    "ja": "最近はオンライン授業が主流です。",
+    "hi": "आजकल ऑनलाइन कक्षाएँ मुख्यधारा हैं।",
+    "ar": "في هذه الأيام، الدروس عبر الإنترنت هي السائدة.",
+    "ru": "В наши дни онлайн-занятия — это мейнстрим.",
+    "tr": "Günümüzde çevrimiçi dersler ana akımdır."
+   }
   },
   {
    "word": "클래스",
@@ -139,7 +173,24 @@
     "fixed": "review"
    },
    "rank": 48964,
-   "exForm": "클래스를"
+   "exForm": "클래스를",
+   "exTr": {
+    "ko": "저는 요리 클래스를 들어요.",
+    "en": "I take a cooking class.",
+    "vi": "Tôi học lớp nấu ăn.",
+    "es": "Tomo una clase de cocina.",
+    "pt": "Faço uma aula de culinária.",
+    "fr": "Je suis un cours de cuisine.",
+    "de": "Ich besuche einen Kochkurs.",
+    "id": "Saya mengikuti kelas memasak.",
+    "th": "ฉันเรียนคลาสทำอาหาร",
+    "zh": "我上烹饪课。",
+    "ja": "料理教室に通っています。",
+    "hi": "मैं खाना पकाने की कक्षा लेता हूँ।",
+    "ar": "آخذ درسًا في الطبخ.",
+    "ru": "Я хожу на кулинарные курсы.",
+    "tr": "Yemek pişirme dersine gidiyorum."
+   }
   },
   {
    "word": "수심",
@@ -184,7 +235,24 @@
     "spot": true,
     "fixed": "review"
    },
-   "rank": 48996
+   "rank": 48996,
+   "exTr": {
+    "ko": "수심이 깊어요.",
+    "en": "The water depth is deep.",
+    "vi": "Độ sâu của nước rất sâu.",
+    "es": "La profundidad del agua es grande.",
+    "pt": "A profundidade da água é grande.",
+    "fr": "La profondeur de l'eau est grande.",
+    "de": "Die Wassertiefe ist groß.",
+    "id": "Kedalaman airnya dalam.",
+    "th": "น้ำลึกมาก",
+    "zh": "水深很深。",
+    "ja": "水深が深いです。",
+    "hi": "पानी की गहराई अधिक है।",
+    "ar": "عمق الماء كبير.",
+    "ru": "Глубина воды большая.",
+    "tr": "Su derinliği fazladır."
+   }
   },
   {
    "word": "플러그",
@@ -227,7 +295,24 @@
     ],
     "fixed": "review"
    },
-   "rank": 49753
+   "rank": 49753,
+   "exTr": {
+    "ko": "플러그를 꽂아 주세요.",
+    "en": "Please plug it in.",
+    "vi": "Vui lòng cắm phích vào.",
+    "es": "Por favor, enchúfalo.",
+    "pt": "Por favor, ligue na tomada.",
+    "fr": "Veuillez le brancher.",
+    "de": "Bitte stecken Sie den Stecker ein.",
+    "id": "Silakan colokkan.",
+    "th": "กรุณาเสียบปลั๊ก",
+    "zh": "请插上插头。",
+    "ja": "プラグを差し込んでください。",
+    "hi": "कृपया प्लग लगाएँ।",
+    "ar": "يرجى توصيل القابس.",
+    "ru": "Пожалуйста, включите вилку в розетку.",
+    "tr": "Lütfen fişi takın."
+   }
   }
  ]
 }

@@ -51,7 +51,24 @@
     ],
     "spot": true
    },
-   "rank": 2233
+   "rank": 2233,
+   "exTr": {
+    "ko": "그는 버스 운전사예요.",
+    "en": "He is a bus driver.",
+    "vi": "Anh ấy là tài xế xe buýt.",
+    "es": "Él es conductor de autobús.",
+    "pt": "Ele é motorista de ônibus.",
+    "fr": "Il est chauffeur de bus.",
+    "de": "Er ist Busfahrer.",
+    "id": "Dia adalah sopir bus.",
+    "th": "เขาเป็นคนขับรถบัส",
+    "zh": "他是公交车司机。",
+    "ja": "彼はバスの運転手です。",
+    "hi": "वह बस चालक है।",
+    "ar": "إنه سائق حافلة.",
+    "ru": "Он водитель автобуса.",
+    "tr": "O bir otobüs şoförü."
+   }
   },
   {
    "word": "반하다",
@@ -95,7 +112,24 @@
      5
     ]
    },
-   "rank": 2536
+   "rank": 2536,
+   "exTr": {
+    "ko": "그는 그녀에게 반했어요.",
+    "en": "He fell for her.",
+    "vi": "Anh ấy đã phải lòng cô ấy.",
+    "es": "Él se enamoró de ella.",
+    "pt": "Ele se apaixonou por ela.",
+    "fr": "Il est tombé amoureux d'elle.",
+    "de": "Er hat sich in sie verliebt.",
+    "id": "Dia jatuh cinta padanya.",
+    "th": "เขาหลงรักเธอ",
+    "zh": "他爱上了她。",
+    "ja": "彼は彼女に恋をしました。",
+    "hi": "वह उससे प्यार करने लगा।",
+    "ar": "لقد وقع في حبها.",
+    "ru": "Он влюбился в неё.",
+    "tr": "Ona âşık oldu."
+   }
   },
   {
    "word": "예외",
@@ -138,7 +172,24 @@
      5
     ]
    },
-   "rank": 2750
+   "rank": 2750,
+   "exTr": {
+    "ko": "이 규칙에는 예외가 있어요.",
+    "en": "There is an exception to this rule.",
+    "vi": "Quy tắc này có ngoại lệ.",
+    "es": "Esta regla tiene una excepción.",
+    "pt": "Esta regra tem uma exceção.",
+    "fr": "Cette règle a une exception.",
+    "de": "Für diese Regel gibt es eine Ausnahme.",
+    "id": "Aturan ini memiliki pengecualian.",
+    "th": "กฎนี้มีข้อยกเว้น",
+    "zh": "这条规则有例外。",
+    "ja": "このルールには例外があります。",
+    "hi": "इस नियम में एक अपवाद है।",
+    "ar": "لهذه القاعدة استثناء.",
+    "ru": "У этого правила есть исключение.",
+    "tr": "Bu kuralın bir istisnası var."
+   }
   }
  ]
 }

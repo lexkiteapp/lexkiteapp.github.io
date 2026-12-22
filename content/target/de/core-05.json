@@ -47,6 +47,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Ich bin in Berlin.",
+    "en": "I am in Berlin.",
+    "vi": "Tôi đang ở Berlin.",
+    "es": "Estoy en Berlín.",
+    "pt": "Estou em Berlim.",
+    "fr": "Je suis à Berlin.",
+    "id": "Saya di Berlin.",
+    "th": "ฉันอยู่ในเบอร์ลิน",
+    "zh": "我在柏林。",
+    "ja": "私はベルリンにいます。",
+    "ko": "저는 베를린에 있어요.",
+    "hi": "मैं बर्लिन में हूँ।",
+    "ar": "أنا في برلين.",
+    "ru": "Я в Берлине.",
+    "tr": "Berlin'deyim."
    }
   },
   {
@@ -87,6 +104,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Wir reden über das Buch.",
+    "en": "We talk about the book.",
+    "vi": "Chúng ta nói về cuốn sách.",
+    "es": "Hablamos del libro.",
+    "pt": "Falamos sobre o livro.",
+    "fr": "Nous parlons du livre.",
+    "id": "Kita membicarakan buku itu.",
+    "th": "เราคุยกันเรื่องหนังสือ",
+    "zh": "我们谈论这本书。",
+    "ja": "私たちは本について話します。",
+    "ko": "우리는 책에 대해 이야기해요.",
+    "hi": "हम किताब के बारे में बात करते हैं।",
+    "ar": "نتحدث عن الكتاب.",
+    "ru": "Мы говорим о книге.",
+    "tr": "Kitap hakkında konuşuyoruz."
    }
   },
   {
@@ -127,6 +161,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "de": "Ich weiß nicht, ob er kommt.",
+    "en": "I don't know whether he is coming.",
+    "vi": "Tôi không biết liệu anh ấy có đến không.",
+    "es": "No sé si él viene.",
+    "pt": "Não sei se ele vem.",
+    "fr": "Je ne sais pas s'il vient.",
+    "id": "Saya tidak tahu apakah dia datang.",
+    "th": "ฉันไม่รู้ว่าเขาจะมาหรือเปล่า",
+    "zh": "我不知道他是否会来。",
+    "ja": "彼が来るかどうか分かりません。",
+    "ko": "그가 올지 모르겠어요.",
+    "hi": "मुझे नहीं पता कि वह आएगा या नहीं।",
+    "ar": "لا أعرف ما إذا كان سيأتي.",
+    "ru": "Я не знаю, придёт ли он.",
+    "tr": "Onun gelip gelmeyeceğini bilmiyorum."
    }
   },
   {
@@ -167,6 +218,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ich denke oft an meine Familie.",
+    "en": "I often think about my family.",
+    "vi": "Tôi thường nghĩ về gia đình.",
+    "es": "A menudo pienso en mi familia.",
+    "pt": "Penso muitas vezes na minha família.",
+    "fr": "Je pense souvent à ma famille.",
+    "id": "Saya sering memikirkan keluarga saya.",
+    "th": "ฉันคิดถึงครอบครัวบ่อย ๆ",
+    "zh": "我经常想起我的家人。",
+    "ja": "私はよく家族のことを考えます。",
+    "ko": "저는 자주 가족을 생각해요.",
+    "hi": "मैं अक्सर अपने परिवार के बारे में सोचता हूँ।",
+    "ar": "أفكر كثيرًا في عائلتي.",
+    "ru": "Я часто думаю о своей семье.",
+    "tr": "Sık sık ailemi düşünürüm."
    }
   },
   {
@@ -206,6 +274,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Komm bitte her!",
+    "en": "Please come here!",
+    "vi": "Xin hãy đến đây!",
+    "es": "¡Ven aquí, por favor!",
+    "pt": "Venha aqui, por favor!",
+    "fr": "Viens ici, s'il te plaît !",
+    "id": "Tolong datang ke sini!",
+    "th": "กรุณามาที่นี่",
+    "zh": "请到这里来！",
+    "ja": "こちらに来てください。",
+    "ko": "여기로 와 주세요!",
+    "hi": "कृपया यहाँ आओ!",
+    "ar": "تعال إلى هنا من فضلك!",
+    "ru": "Пожалуйста, иди сюда!",
+    "tr": "Lütfen buraya gel!"
    }
   },
   {
@@ -247,6 +332,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "In der Nacht ist es ruhig.",
+    "en": "It is quiet at night.",
+    "vi": "Ban đêm yên tĩnh.",
+    "es": "Por la noche hay silencio.",
+    "pt": "À noite é silencioso.",
+    "fr": "La nuit, c'est calme.",
+    "id": "Pada malam hari suasananya tenang.",
+    "th": "ตอนกลางคืนเงียบสงบ",
+    "zh": "夜里很安静。",
+    "ja": "夜は静かです。",
+    "ko": "밤에는 조용해요.",
+    "hi": "रात में शांति होती है।",
+    "ar": "في الليل يكون الجو هادئًا.",
+    "ru": "Ночью тихо.",
+    "tr": "Gece sessizdir."
    }
   },
   {
@@ -286,6 +388,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ach, das tut mir leid!",
+    "en": "Oh, I'm sorry!",
+    "vi": "Ôi, tôi xin lỗi!",
+    "es": "¡Ay, lo siento!",
+    "pt": "Ah, sinto muito!",
+    "fr": "Oh, je suis désolé !",
+    "id": "Oh, maafkan saya!",
+    "th": "โอ้ ฉันขอโทษ",
+    "zh": "哦，对不起！",
+    "ja": "ああ、ごめんなさい。",
+    "ko": "아, 미안해요!",
+    "hi": "अरे, मुझे माफ़ करना!",
+    "ar": "أوه، أنا آسف!",
+    "ru": "Ох, мне жаль!",
+    "tr": "Ah, üzgünüm!"
    }
   },
   {
@@ -325,6 +444,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Wir gehen weiter.",
+    "en": "We go on.",
+    "vi": "Chúng ta đi tiếp.",
+    "es": "Seguimos adelante.",
+    "pt": "Continuamos.",
+    "fr": "Nous continuons.",
+    "id": "Kita lanjutkan.",
+    "th": "เราไปต่อกัน",
+    "zh": "我们继续走。",
+    "ja": "私たちは進みます。",
+    "ko": "우리는 계속 가요.",
+    "hi": "हम आगे बढ़ते हैं।",
+    "ar": "نواصل السير.",
+    "ru": "Мы идём дальше.",
+    "tr": "Devam ediyoruz."
    }
   },
   {
@@ -365,6 +501,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Das ist richtig.",
+    "en": "That is correct.",
+    "vi": "Điều đó đúng.",
+    "es": "Eso es correcto.",
+    "pt": "Isso está correto.",
+    "fr": "C'est correct.",
+    "id": "Itu benar.",
+    "th": "นั่นถูกต้อง",
+    "zh": "那是对的。",
+    "ja": "それは正しいです。",
+    "ko": "그건 맞아요.",
+    "hi": "वह सही है।",
+    "ar": "هذا صحيح.",
+    "ru": "Это правильно.",
+    "tr": "Bu doğru."
    }
   },
   {
@@ -407,6 +560,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Das Mädchen spielt im Park.",
+    "en": "The girl is playing in the park.",
+    "vi": "Cô bé chơi trong công viên.",
+    "es": "La niña juega en el parque.",
+    "pt": "A menina brinca no parque.",
+    "fr": "La fille joue dans le parc.",
+    "id": "Gadis itu bermain di taman.",
+    "th": "เด็กผู้หญิงเล่นอยู่ในสวน",
+    "zh": "女孩在公园里玩。",
+    "ja": "女の子は公園で遊んでいます。",
+    "ko": "소녀는 공원에서 놀고 있어요.",
+    "hi": "लड़की पार्क में खेल रही है।",
+    "ar": "الفتاة تلعب في الحديقة.",
+    "ru": "Девочка играет в парке.",
+    "tr": "Kız parkta oynuyor."
    }
   },
   {
@@ -447,6 +617,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Ich habe drei Äpfel.",
+    "en": "I have three apples.",
+    "vi": "Tôi có ba quả táo.",
+    "es": "Tengo tres manzanas.",
+    "pt": "Tenho três maçãs.",
+    "fr": "J'ai trois pommes.",
+    "id": "Saya punya tiga apel.",
+    "th": "ฉันมีแอปเปิลสามลูก",
+    "zh": "我有三个苹果。",
+    "ja": "私はりんごを三つ持っています。",
+    "ko": "저는 사과 세 개가 있어요.",
+    "hi": "मेरे पास तीन सेब हैं।",
+    "ar": "لدي ثلاث تفاحات.",
+    "ru": "У меня три яблока.",
+    "tr": "Üç elmam var."
    }
   },
   {
@@ -488,6 +675,23 @@
     ],
     "fixed": "@cf/openai/gpt-oss-120b",
     "spot": true
+   },
+   "exTr": {
+    "de": "Wir bleiben zu Hause.",
+    "en": "We stay at home.",
+    "vi": "Chúng ta ở nhà.",
+    "es": "Nos quedamos en casa.",
+    "pt": "Ficamos em casa.",
+    "fr": "Nous restons à la maison.",
+    "id": "Kita tinggal di rumah.",
+    "th": "เราอยู่บ้าน",
+    "zh": "我们待在家里。",
+    "ja": "私たちは家にいます。",
+    "ko": "우리는 집에 있어요.",
+    "hi": "हम घर पर रहते हैं।",
+    "ar": "نبقى في البيت.",
+    "ru": "Мы остаёмся дома.",
+    "tr": "Evde kalıyoruz."
    }
   },
   {
@@ -530,6 +734,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Die Welt ist groß.",
+    "en": "The world is big.",
+    "vi": "Thế giới này rộng lớn.",
+    "es": "El mundo es grande.",
+    "pt": "O mundo é grande.",
+    "fr": "Le monde est grand.",
+    "id": "Dunia ini besar.",
+    "th": "โลกใบนี้กว้างใหญ่",
+    "zh": "世界很大。",
+    "ja": "世界は大きいです。",
+    "ko": "세상은 커요.",
+    "hi": "दुनिया बड़ी है।",
+    "ar": "العالم كبير.",
+    "ru": "Мир большой.",
+    "tr": "Dünya büyüktür."
    }
   },
   {
@@ -570,6 +791,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Der Zug ist schnell.",
+    "en": "The train is fast.",
+    "vi": "Tàu chạy nhanh.",
+    "es": "El tren es rápido.",
+    "pt": "O trem é rápido.",
+    "fr": "Le train est rapide.",
+    "id": "Kereta itu cepat.",
+    "th": "รถไฟเร็ว",
+    "zh": "火车很快。",
+    "ja": "電車は速いです。",
+    "ko": "기차는 빨라요.",
+    "hi": "ट्रेन तेज़ है।",
+    "ar": "القطار سريع.",
+    "ru": "Поезд быстрый.",
+    "tr": "Tren hızlıdır."
    }
   },
   {
@@ -610,6 +848,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Der Vogel ist tot.",
+    "en": "The bird is dead.",
+    "vi": "Con chim đã chết.",
+    "es": "El pájaro está muerto.",
+    "pt": "O pássaro está morto.",
+    "fr": "L'oiseau est mort.",
+    "id": "Burung itu mati.",
+    "th": "นกตายแล้ว",
+    "zh": "鸟死了。",
+    "ja": "鳥は死んでいます。",
+    "ko": "새는 죽었어요.",
+    "hi": "पक्षी मर गया है।",
+    "ar": "الطائر ميت.",
+    "ru": "Птица мертва.",
+    "tr": "Kuş ölü."
    }
   },
   {
@@ -650,6 +905,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Das Wasser ist rein.",
+    "en": "The water is clean.",
+    "vi": "Nước sạch.",
+    "es": "El agua está limpia.",
+    "pt": "A água está limpa.",
+    "fr": "L'eau est pure.",
+    "id": "Airnya bersih.",
+    "th": "น้ำสะอาด",
+    "zh": "水很干净。",
+    "ja": "水はきれいです。",
+    "ko": "물이 깨끗해요.",
+    "hi": "पानी साफ़ है।",
+    "ar": "الماء نظيف.",
+    "ru": "Вода чистая.",
+    "tr": "Su temizdir."
    }
   },
   {
@@ -690,6 +962,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ich nehme den Bus.",
+    "en": "I take the bus.",
+    "vi": "Tôi đi xe buýt.",
+    "es": "Tomo el autobús.",
+    "pt": "Pego o ônibus.",
+    "fr": "Je prends le bus.",
+    "id": "Saya naik bus.",
+    "th": "ฉันนั่งรถบัส",
+    "zh": "我坐公交车。",
+    "ja": "私はバスに乗ります。",
+    "ko": "저는 버스를 타요.",
+    "hi": "मैं बस लेता हूँ।",
+    "ar": "أركب الحافلة.",
+    "ru": "Я еду на автобусе.",
+    "tr": "Otobüse biniyorum."
    }
   },
   {
@@ -729,6 +1018,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Kannst du das Buch bringen?",
+    "en": "Can you bring the book?",
+    "vi": "Bạn có thể mang cuốn sách không?",
+    "es": "¿Puedes traer el libro?",
+    "pt": "Você pode trazer o livro?",
+    "fr": "Peux-tu apporter le livre ?",
+    "id": "Bisakah kamu membawa buku itu?",
+    "th": "คุณช่วยเอาหนังสือมาได้ไหม",
+    "zh": "你能把书带来吗？",
+    "ja": "本を持ってきてくれますか。",
+    "ko": "책을 가져다줄 수 있어요?",
+    "hi": "क्या तुम किताब ला सकते हो?",
+    "ar": "هل يمكنك إحضار الكتاب؟",
+    "ru": "Можешь принести книгу?",
+    "tr": "Kitabı getirebilir misin?"
    }
   },
   {
@@ -769,6 +1075,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ich brauche Hilfe.",
+    "en": "I need help.",
+    "vi": "Tôi cần giúp đỡ.",
+    "es": "Necesito ayuda.",
+    "pt": "Preciso de ajuda.",
+    "fr": "J'ai besoin d'aide.",
+    "id": "Saya butuh bantuan.",
+    "th": "ฉันต้องการความช่วยเหลือ",
+    "zh": "我需要帮助。",
+    "ja": "助けが必要です。",
+    "ko": "도움이 필요해요.",
+    "hi": "मुझे मदद चाहिए।",
+    "ar": "أحتاج إلى مساعدة.",
+    "ru": "Мне нужна помощь.",
+    "tr": "Yardıma ihtiyacım var."
    }
   },
   {
@@ -809,6 +1132,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Er steht vor der Tür.",
+    "en": "He stands in front of the door.",
+    "vi": "Anh ấy đứng trước cửa.",
+    "es": "Él está de pie frente a la puerta.",
+    "pt": "Ele está em pé na frente da porta.",
+    "fr": "Il se tient devant la porte.",
+    "id": "Dia berdiri di depan pintu.",
+    "th": "เขายืนอยู่หน้าประตู",
+    "zh": "他站在门前。",
+    "ja": "彼はドアの前に立っています。",
+    "ko": "그는 문 앞에 서 있어요.",
+    "hi": "वह दरवाज़े के सामने खड़ा है।",
+    "ar": "هو يقف أمام الباب.",
+    "ru": "Он стоит перед дверью.",
+    "tr": "Kapının önünde duruyor."
    }
   },
   {
@@ -848,6 +1188,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Kann ich dich etwas fragen?",
+    "en": "Can I ask you something?",
+    "vi": "Tôi có thể hỏi bạn điều gì đó không?",
+    "es": "¿Puedo preguntarte algo?",
+    "pt": "Posso te perguntar uma coisa?",
+    "fr": "Puis-je te demander quelque chose ?",
+    "id": "Bolehkah saya bertanya sesuatu kepadamu?",
+    "th": "ฉันถามอะไรคุณหน่อยได้ไหม",
+    "zh": "我可以问你一件事吗？",
+    "ja": "何か聞いてもいいですか。",
+    "ko": "뭔가 물어봐도 돼요?",
+    "hi": "क्या मैं तुमसे कुछ पूछ सकता हूँ?",
+    "ar": "هل يمكنني أن أسألك شيئًا؟",
+    "ru": "Можно спросить тебя кое о чём?",
+    "tr": "Sana bir şey sorabilir miyim?"
    }
   }
  ]

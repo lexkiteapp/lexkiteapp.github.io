@@ -51,7 +51,24 @@
     ],
     "spot": true
    },
-   "rank": 1694
+   "rank": 1694,
+   "exTr": {
+    "ko": "새로운 화장품을 샀어요.",
+    "en": "I bought new cosmetics.",
+    "vi": "Tôi đã mua mỹ phẩm mới.",
+    "es": "Compré cosméticos nuevos.",
+    "pt": "Comprei cosméticos novos.",
+    "fr": "J'ai acheté de nouveaux cosmétiques.",
+    "de": "Ich habe neue Kosmetik gekauft.",
+    "id": "Saya membeli kosmetik baru.",
+    "th": "ฉันซื้อเครื่องสำอางใหม่",
+    "zh": "我买了新化妆品。",
+    "ja": "新しい化粧品を買いました。",
+    "hi": "मैंने नए सौंदर्य प्रसाधन खरीदे।",
+    "ar": "اشتريت مستحضرات تجميل جديدة.",
+    "ru": "Я купил новую косметику.",
+    "tr": "Yeni kozmetik ürünleri aldım."
+   }
   },
   {
    "word": "중소기업",
@@ -94,7 +111,24 @@
      5
     ]
    },
-   "rank": 1783
+   "rank": 1783,
+   "exTr": {
+    "ko": "그 회사는 중소기업이에요.",
+    "en": "The company is a small and medium-sized enterprise.",
+    "vi": "Công ty đó là doanh nghiệp vừa và nhỏ.",
+    "es": "Esa empresa es una pequeña y mediana empresa.",
+    "pt": "Essa empresa é uma pequena e média empresa.",
+    "fr": "Cette entreprise est une petite et moyenne entreprise.",
+    "de": "Dieses Unternehmen ist ein kleines und mittleres Unternehmen.",
+    "id": "Perusahaan itu adalah usaha kecil dan menengah.",
+    "th": "บริษัทนั้นเป็นธุรกิจขนาดกลางและขนาดย่อม",
+    "zh": "那家公司是中小企业。",
+    "ja": "その会社は中小企業です。",
+    "hi": "वह कंपनी एक छोटा और मध्यम उद्यम है।",
+    "ar": "تلك الشركة مؤسسة صغيرة ومتوسطة.",
+    "ru": "Эта компания — малое и среднее предприятие.",
+    "tr": "O şirket küçük ve orta ölçekli bir işletmedir."
+   }
   },
   {
    "word": "부근",
@@ -137,7 +171,24 @@
      5
     ]
    },
-   "rank": 2017
+   "rank": 2017,
+   "exTr": {
+    "ko": "학교 부근에 카페가 있어요.",
+    "en": "There is a cafe near the school.",
+    "vi": "Gần trường có một quán cà phê.",
+    "es": "Hay una cafetería cerca de la escuela.",
+    "pt": "Há um café perto da escola.",
+    "fr": "Il y a un café près de l'école.",
+    "de": "In der Nähe der Schule gibt es ein Café.",
+    "id": "Ada kafe di dekat sekolah.",
+    "th": "มีคาเฟ่ใกล้โรงเรียน",
+    "zh": "学校附近有一家咖啡馆。",
+    "ja": "学校の近くにカフェがあります。",
+    "hi": "स्कूल के पास एक कैफ़े है।",
+    "ar": "يوجد مقهى قرب المدرسة.",
+    "ru": "Возле школы есть кафе.",
+    "tr": "Okulun yakınında bir kafe var."
+   }
   },
   {
    "word": "방학",
@@ -182,6 +233,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "spot": true
+   },
+   "exTr": {
+    "ko": "이번 여름 방학은 8월에 시작해요.",
+    "en": "This year's summer vacation starts in August.",
+    "vi": "Kỳ nghỉ hè năm nay bắt đầu vào tháng Tám.",
+    "es": "Las vacaciones de verano de este año empiezan en agosto.",
+    "pt": "As férias de verão deste ano começam em agosto.",
+    "fr": "Les vacances d'été de cette année commencent en août.",
+    "de": "Die Sommerferien dieses Jahres beginnen im August.",
+    "id": "Liburan musim panas tahun ini dimulai pada bulan Agustus.",
+    "th": "ปิดเทอมฤดูร้อนปีนี้เริ่มในเดือนสิงหาคม",
+    "zh": "今年暑假八月开始。",
+    "ja": "今年の夏休みは八月に始まります。",
+    "hi": "इस साल की गर्मी की छुट्टियाँ अगस्त में शुरू होती हैं।",
+    "ar": "تبدأ عطلة الصيف هذا العام في أغسطس.",
+    "ru": "Летние каникулы в этом году начинаются в августе.",
+    "tr": "Bu yılın yaz tatili ağustosta başlıyor."
    }
   },
   {
@@ -230,6 +298,23 @@
     "tense": [
      1
     ]
+   },
+   "exTr": {
+    "ko": "우리는 산속에서 캠핑을 했어요.",
+    "en": "We camped in the mountains.",
+    "vi": "Chúng tôi đã cắm trại trong núi.",
+    "es": "Acampamos en las montañas.",
+    "pt": "Acampamos nas montanhas.",
+    "fr": "Nous avons campé dans les montagnes.",
+    "de": "Wir haben in den Bergen gezeltet.",
+    "id": "Kami berkemah di pegunungan.",
+    "th": "เราไปตั้งแคมป์ในภูเขา",
+    "zh": "我们在山里露营。",
+    "ja": "私たちは山の中でキャンプしました。",
+    "hi": "हमने पहाड़ों में शिविर लगाया।",
+    "ar": "خيّمنا في الجبال.",
+    "ru": "Мы разбили лагерь в горах.",
+    "tr": "Dağlarda kamp yaptık."
    }
   },
   {
@@ -274,6 +359,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "정부는 세수를 늘리려고 해요.",
+    "en": "The government wants to increase tax revenue.",
+    "vi": "Chính phủ muốn tăng nguồn thu thuế.",
+    "es": "El gobierno quiere aumentar los ingresos fiscales.",
+    "pt": "O governo quer aumentar a receita tributária.",
+    "fr": "Le gouvernement veut augmenter les recettes fiscales.",
+    "de": "Die Regierung will die Steuereinnahmen erhöhen.",
+    "id": "Pemerintah ingin meningkatkan penerimaan pajak.",
+    "th": "รัฐบาลต้องการเพิ่มรายได้จากภาษี",
+    "zh": "政府想增加税收。",
+    "ja": "政府は税収を増やそうとしています。",
+    "hi": "सरकार कर राजस्व बढ़ाना चाहती है।",
+    "ar": "تريد الحكومة زيادة الإيرادات الضريبية.",
+    "ru": "Правительство хочет увеличить налоговые поступления.",
+    "tr": "Hükümet vergi gelirlerini artırmak istiyor."
    }
   },
   {
@@ -316,7 +418,24 @@
      5
     ]
    },
-   "rank": 5456
+   "rank": 5456,
+   "exTr": {
+    "ko": "버거에 케첩을 뿌렸어요.",
+    "en": "I put ketchup on the burger.",
+    "vi": "Tôi đã cho tương cà lên bánh burger.",
+    "es": "Puse kétchup en la hamburguesa.",
+    "pt": "Coloquei ketchup no hambúrguer.",
+    "fr": "J'ai mis du ketchup sur le burger.",
+    "de": "Ich habe Ketchup auf den Burger getan.",
+    "id": "Saya menaruh saus tomat di burger.",
+    "th": "ฉันใส่ซอสมะเขือเทศบนเบอร์เกอร์",
+    "zh": "我在汉堡上放了番茄酱。",
+    "ja": "バーガーにケチャップをかけました。",
+    "hi": "मैंने बर्गर पर केचप डाला।",
+    "ar": "وضعت الكاتشب على البرغر.",
+    "ru": "Я положил кетчуп на бургер.",
+    "tr": "Burgere ketçap koydum."
+   }
   },
   {
    "word": "하여간",
@@ -360,6 +479,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "wikt": "từ loại conj ↔ adv"
+   },
+   "exTr": {
+    "ko": "하여간, 우리는 빨리 가야 해요.",
+    "en": "Anyway, we have to go quickly.",
+    "vi": "Dù sao đi nữa, chúng ta phải đi nhanh.",
+    "es": "De todos modos, tenemos que irnos rápido.",
+    "pt": "De qualquer forma, precisamos ir rápido.",
+    "fr": "De toute façon, nous devons partir vite.",
+    "de": "Jedenfalls müssen wir schnell gehen.",
+    "id": "Bagaimanapun, kita harus pergi cepat.",
+    "th": "อย่างไรก็ตาม เราต้องรีบไป",
+    "zh": "不管怎样，我们得快点走。",
+    "ja": "とにかく、私たちは早く行かなければなりません。",
+    "hi": "वैसे भी, हमें जल्दी जाना होगा।",
+    "ar": "على أي حال، يجب أن نذهب بسرعة.",
+    "ru": "В любом случае, нам нужно быстро идти.",
+    "tr": "Her neyse, hızlı gitmeliyiz."
    }
   },
   {
@@ -404,7 +540,24 @@
      5
     ]
    },
-   "rank": 19646
+   "rank": 19646,
+   "exTr": {
+    "ko": "문이 잠긴 상태예요.",
+    "en": "The door is locked.",
+    "vi": "Cửa đang khóa.",
+    "es": "La puerta está cerrada con llave.",
+    "pt": "A porta está trancada.",
+    "fr": "La porte est verrouillée.",
+    "de": "Die Tür ist abgeschlossen.",
+    "id": "Pintunya terkunci.",
+    "th": "ประตูถูกล็อกอยู่",
+    "zh": "门锁着。",
+    "ja": "ドアが鍵のかかった状態です。",
+    "hi": "दरवाज़ा बंद है।",
+    "ar": "الباب مقفل.",
+    "ru": "Дверь заперта.",
+    "tr": "Kapı kilitli."
+   }
   },
   {
    "word": "사이렌",
@@ -446,7 +599,24 @@
      5
     ]
    },
-   "rank": 20531
+   "rank": 20531,
+   "exTr": {
+    "ko": "경찰차에서 사이렌이 울렸어요.",
+    "en": "The siren sounded from the police car.",
+    "vi": "Còi báo động vang lên từ xe cảnh sát.",
+    "es": "La sirena sonó desde el coche de policía.",
+    "pt": "A sirene tocou do carro de polícia.",
+    "fr": "La sirène a retenti depuis la voiture de police.",
+    "de": "Die Sirene ertönte aus dem Polizeiauto.",
+    "id": "Sirene berbunyi dari mobil polisi.",
+    "th": "เสียงไซเรนดังมาจากรถตำรวจ",
+    "zh": "警车传来了警笛声。",
+    "ja": "パトカーからサイレンが鳴りました。",
+    "hi": "पुलिस की गाड़ी से सायरन बजा।",
+    "ar": "دوّت صفارة الإنذار من سيارة الشرطة.",
+    "ru": "Из полицейской машины завыла сирена.",
+    "tr": "Polis arabasından siren sesi geldi."
+   }
   },
   {
    "word": "일으키다",
@@ -490,7 +660,24 @@
      5
     ]
    },
-   "rank": 20856
+   "rank": 20856,
+   "exTr": {
+    "ko": "문제를 일으키지 마세요.",
+    "en": "Please do not cause problems.",
+    "vi": "Xin đừng gây ra vấn đề.",
+    "es": "Por favor, no causes problemas.",
+    "pt": "Por favor, não cause problemas.",
+    "fr": "Ne causez pas de problèmes, s'il vous plaît.",
+    "de": "Bitte verursachen Sie keine Probleme.",
+    "id": "Tolong jangan menimbulkan masalah.",
+    "th": "กรุณาอย่าสร้างปัญหา",
+    "zh": "请不要惹麻烦。",
+    "ja": "問題を起こさないでください。",
+    "hi": "कृपया समस्याएँ पैदा न करें।",
+    "ar": "من فضلك لا تسبب مشاكل.",
+    "ru": "Пожалуйста, не создавайте проблем.",
+    "tr": "Lütfen sorun çıkarmayın."
+   }
   },
   {
    "word": "도청",
@@ -533,7 +720,24 @@
      5
     ]
    },
-   "rank": 22959
+   "rank": 22959,
+   "exTr": {
+    "ko": "그는 도청을 당했어요.",
+    "en": "He was wiretapped.",
+    "vi": "Anh ấy đã bị nghe lén.",
+    "es": "Fue espiado con micrófonos ocultos.",
+    "pt": "Ele foi grampeado.",
+    "fr": "Il a été mis sur écoute.",
+    "de": "Er wurde abgehört.",
+    "id": "Dia disadap.",
+    "th": "เขาถูกดักฟัง",
+    "zh": "他被窃听了。",
+    "ja": "彼は盗聴されました。",
+    "hi": "उसकी जासूसी की गई।",
+    "ar": "تم التنصت عليه.",
+    "ru": "Его прослушивали.",
+    "tr": "Telefonu dinlendi."
+   }
   },
   {
    "word": "규제",
@@ -576,7 +780,24 @@
      5
     ]
    },
-   "rank": 26891
+   "rank": 26891,
+   "exTr": {
+    "ko": "새로운 규제가 필요해요.",
+    "en": "A new regulation is needed.",
+    "vi": "Cần có quy định mới.",
+    "es": "Se necesita una nueva regulación.",
+    "pt": "É necessária uma nova regulamentação.",
+    "fr": "Une nouvelle réglementation est nécessaire.",
+    "de": "Eine neue Regelung ist nötig.",
+    "id": "Diperlukan peraturan baru.",
+    "th": "จำเป็นต้องมีกฎระเบียบใหม่",
+    "zh": "需要新的规定。",
+    "ja": "新しい規制が必要です。",
+    "hi": "नए नियमन की आवश्यकता है।",
+    "ar": "هناك حاجة إلى تنظيم جديد.",
+    "ru": "Нужны новые правила.",
+    "tr": "Yeni bir düzenlemeye ihtiyaç var."
+   }
   },
   {
    "word": "추후",
@@ -621,6 +842,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "추후에 다시 연락드릴게요.",
+    "en": "I will contact you later.",
+    "vi": "Tôi sẽ liên lạc lại với bạn sau.",
+    "es": "Me pondré en contacto contigo más tarde.",
+    "pt": "Entrarei em contato com você depois.",
+    "fr": "Je vous contacterai plus tard.",
+    "de": "Ich melde mich später bei Ihnen.",
+    "id": "Saya akan menghubungi Anda nanti.",
+    "th": "ฉันจะติดต่อคุณภายหลัง",
+    "zh": "我稍后再联系你。",
+    "ja": "後ほどご連絡します。",
+    "hi": "मैं बाद में आपसे संपर्क करूँगा।",
+    "ar": "سأتواصل معك لاحقًا.",
+    "ru": "Я свяжусь с вами позже.",
+    "tr": "Daha sonra sizinle iletişime geçeceğim."
    }
   },
   {
@@ -665,6 +903,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "심폐소생술을 배워야 해요.",
+    "en": "I need to learn CPR.",
+    "vi": "Tôi cần học hồi sức tim phổi.",
+    "es": "Necesito aprender reanimación cardiopulmonar.",
+    "pt": "Preciso aprender ressuscitação cardiopulmonar.",
+    "fr": "Je dois apprendre la réanimation cardio-pulmonaire.",
+    "de": "Ich muss Herz-Lungen-Wiederbelebung lernen.",
+    "id": "Saya perlu belajar resusitasi jantung paru.",
+    "th": "ฉันต้องเรียนรู้การช่วยฟื้นคืนชีพ",
+    "zh": "我需要学习心肺复苏。",
+    "ja": "心肺蘇生法を学ぶ必要があります。",
+    "hi": "मुझे सीपीआर सीखना होगा।",
+    "ar": "أحتاج إلى تعلم الإنعاش القلبي الرئوي.",
+    "ru": "Мне нужно научиться сердечно-лёгочной реанимации.",
+    "tr": "Kalp masajı ve suni solunumu öğrenmem gerekiyor."
    }
   },
   {
@@ -709,7 +964,24 @@
      5
     ]
    },
-   "rank": 36850
+   "rank": 36850,
+   "exTr": {
+    "ko": "나는 쇼핑하러 갈 거예요.",
+    "en": "I will go shopping.",
+    "vi": "Tôi sẽ đi mua sắm.",
+    "es": "Iré de compras.",
+    "pt": "Vou fazer compras.",
+    "fr": "Je vais faire du shopping.",
+    "de": "Ich gehe einkaufen.",
+    "id": "Saya akan pergi berbelanja.",
+    "th": "ฉันจะไปช้อปปิ้ง",
+    "zh": "我去购物。",
+    "ja": "私は買い物に行きます。",
+    "hi": "मैं खरीदारी करने जाऊँगा।",
+    "ar": "سأذهب للتسوق.",
+    "ru": "Я пойду за покупками.",
+    "tr": "Alışverişe gideceğim."
+   }
   },
   {
    "word": "결심하다",
@@ -753,7 +1025,24 @@
      5
     ]
    },
-   "rank": 36875
+   "rank": 36875,
+   "exTr": {
+    "ko": "담배를 끊기로 결심했어요.",
+    "en": "I resolved to quit smoking.",
+    "vi": "Tôi đã quyết tâm bỏ thuốc lá.",
+    "es": "Decidí dejar de fumar.",
+    "pt": "Decidi parar de fumar.",
+    "fr": "J'ai décidé d'arrêter de fumer.",
+    "de": "Ich habe beschlossen, mit dem Rauchen aufzuhören.",
+    "id": "Saya bertekad berhenti merokok.",
+    "th": "ฉันตัดสินใจเลิกบุหรี่",
+    "zh": "我下决心戒烟。",
+    "ja": "たばこをやめることに決めました。",
+    "hi": "मैंने धूम्रपान छोड़ने का संकल्प लिया।",
+    "ar": "قررت الإقلاع عن التدخين.",
+    "ru": "Я решил бросить курить.",
+    "tr": "Sigarayı bırakmaya karar verdim."
+   }
   },
   {
    "word": "정복",
@@ -796,7 +1085,24 @@
      5
     ]
    },
-   "rank": 37673
+   "rank": 37673,
+   "exTr": {
+    "ko": "그는 나라를 정복했어요.",
+    "en": "He conquered the country.",
+    "vi": "Anh ấy đã chinh phục đất nước.",
+    "es": "Conquistó el país.",
+    "pt": "Ele conquistou o país.",
+    "fr": "Il a conquis le pays.",
+    "de": "Er hat das Land erobert.",
+    "id": "Dia menaklukkan negara itu.",
+    "th": "เขาพิชิตประเทศ",
+    "zh": "他征服了这个国家。",
+    "ja": "彼は国を征服しました。",
+    "hi": "उसने देश पर विजय प्राप्त की।",
+    "ar": "لقد غزا البلاد.",
+    "ru": "Он завоевал страну.",
+    "tr": "Ülkeyi fethetti."
+   }
   },
   {
    "word": "구매자",
@@ -839,7 +1145,24 @@
      5
     ]
    },
-   "rank": 38081
+   "rank": 38081,
+   "exTr": {
+    "ko": "구매자가 아직 결정되지 않았어요.",
+    "en": "The buyer hasn't been decided yet.",
+    "vi": "Người mua vẫn chưa được quyết định.",
+    "es": "El comprador aún no se ha decidido.",
+    "pt": "O comprador ainda não foi decidido.",
+    "fr": "L'acheteur n'a pas encore été décidé.",
+    "de": "Der Käufer steht noch nicht fest.",
+    "id": "Pembelinya belum ditentukan.",
+    "th": "ผู้ซื้อยังไม่ถูกกำหนด",
+    "zh": "买家还没有确定。",
+    "ja": "購入者はまだ決まっていません。",
+    "hi": "खरीदार अभी तय नहीं हुआ है।",
+    "ar": "لم يُحدَّد المشتري بعد.",
+    "ru": "Покупатель ещё не определён.",
+    "tr": "Alıcı henüz belirlenmedi."
+   }
   },
   {
    "word": "세일",
@@ -881,7 +1204,24 @@
      5
     ]
    },
-   "rank": 38090
+   "rank": 38090,
+   "exTr": {
+    "ko": "오늘 세일이 있어요.",
+    "en": "There is a sale today.",
+    "vi": "Hôm nay có đợt giảm giá.",
+    "es": "Hoy hay una rebaja.",
+    "pt": "Hoje tem promoção.",
+    "fr": "Il y a des soldes aujourd'hui.",
+    "de": "Heute ist Ausverkauf.",
+    "id": "Hari ini ada obral.",
+    "th": "วันนี้มีการลดราคา",
+    "zh": "今天有促销。",
+    "ja": "今日はセールがあります。",
+    "hi": "आज सेल है।",
+    "ar": "يوجد تخفيض اليوم.",
+    "ru": "Сегодня распродажа.",
+    "tr": "Bugün indirim var."
+   }
   },
   {
    "word": "스크린",
@@ -923,7 +1263,24 @@
      5
     ]
    },
-   "rank": 38548
+   "rank": 38548,
+   "exTr": {
+    "ko": "스크린을 켰어요.",
+    "en": "I turned on the screen.",
+    "vi": "Tôi đã bật màn hình.",
+    "es": "Encendí la pantalla.",
+    "pt": "Liguei a tela.",
+    "fr": "J'ai allumé l'écran.",
+    "de": "Ich habe den Bildschirm eingeschaltet.",
+    "id": "Saya menyalakan layar.",
+    "th": "ฉันเปิดหน้าจอ",
+    "zh": "我打开了屏幕。",
+    "ja": "スクリーンをつけました。",
+    "hi": "मैंने स्क्रीन चालू की।",
+    "ar": "شغّلت الشاشة.",
+    "ru": "Я включил экран.",
+    "tr": "Ekranı açtım."
+   }
   },
   {
    "word": "기증",
@@ -966,7 +1323,24 @@
      5
     ]
    },
-   "rank": 38889
+   "rank": 38889,
+   "exTr": {
+    "ko": "그는 책을 기증했어요.",
+    "en": "He donated books.",
+    "vi": "Anh ấy đã quyên tặng sách.",
+    "es": "Donó libros.",
+    "pt": "Ele doou livros.",
+    "fr": "Il a fait don de livres.",
+    "de": "Er hat Bücher gespendet.",
+    "id": "Dia menyumbangkan buku.",
+    "th": "เขาบริจาคหนังสือ",
+    "zh": "他捐赠了图书。",
+    "ja": "彼は本を寄贈しました。",
+    "hi": "उसने किताबें दान कीं।",
+    "ar": "تبرع بالكتب.",
+    "ru": "Он пожертвовал книги.",
+    "tr": "Kitap bağışladı."
+   }
   },
   {
    "word": "바느질",
@@ -1009,7 +1383,24 @@
      5
     ]
    },
-   "rank": 40725
+   "rank": 40725,
+   "exTr": {
+    "ko": "바느질을 해요.",
+    "en": "I do sewing.",
+    "vi": "Tôi may vá.",
+    "es": "Yo coso.",
+    "pt": "Eu costuro.",
+    "fr": "Je fais de la couture.",
+    "de": "Ich nähe.",
+    "id": "Saya menjahit.",
+    "th": "ฉันเย็บผ้า",
+    "zh": "我做针线活。",
+    "ja": "私は裁縫をします。",
+    "hi": "मैं सिलाई करता हूँ।",
+    "ar": "أنا أخيط.",
+    "ru": "Я занимаюсь шитьём.",
+    "tr": "Dikiş dikiyorum."
+   }
   },
   {
    "word": "서버",
@@ -1052,7 +1443,24 @@
     ],
     "spot": true
    },
-   "rank": 41576
+   "rank": 41576,
+   "exTr": {
+    "ko": "서버가 고장났어요.",
+    "en": "The server is broken.",
+    "vi": "Máy chủ bị hỏng.",
+    "es": "El servidor está averiado.",
+    "pt": "O servidor está com defeito.",
+    "fr": "Le serveur est en panne.",
+    "de": "Der Server ist kaputt.",
+    "id": "Servernya rusak.",
+    "th": "เซิร์ฟเวอร์เสีย",
+    "zh": "服务器坏了。",
+    "ja": "サーバーが故障しました。",
+    "hi": "सर्वर खराब हो गया है।",
+    "ar": "الخادم معطّل.",
+    "ru": "Сервер сломался.",
+    "tr": "Sunucu bozuldu."
+   }
   },
   {
    "word": "점",
@@ -1096,7 +1504,24 @@
      5
     ]
    },
-   "rank": 41643
+   "rank": 41643,
+   "exTr": {
+    "ko": "점수는 오 점이에요.",
+    "en": "The score is five points.",
+    "vi": "Điểm số là năm điểm.",
+    "es": "La puntuación es de cinco puntos.",
+    "pt": "A pontuação é de cinco pontos.",
+    "fr": "Le score est de cinq points.",
+    "de": "Die Punktzahl beträgt fünf Punkte.",
+    "id": "Skornya lima poin.",
+    "th": "คะแนนคือห้าคะแนน",
+    "zh": "分数是五分。",
+    "ja": "点数は五点です。",
+    "hi": "अंक पाँच हैं।",
+    "ar": "النتيجة خمس نقاط.",
+    "ru": "Счёт — пять очков.",
+    "tr": "Puan beş."
+   }
   },
   {
    "word": "참전",
@@ -1139,7 +1564,24 @@
      5
     ]
    },
-   "rank": 42564
+   "rank": 42564,
+   "exTr": {
+    "ko": "그는 전쟁에 참전했어요.",
+    "en": "He participated in the war.",
+    "vi": "Anh ấy đã tham gia chiến tranh.",
+    "es": "Participó en la guerra.",
+    "pt": "Ele participou da guerra.",
+    "fr": "Il a participé à la guerre.",
+    "de": "Er nahm am Krieg teil.",
+    "id": "Dia ikut serta dalam perang.",
+    "th": "เขาเข้าร่วมสงคราม",
+    "zh": "他参加了战争。",
+    "ja": "彼は戦争に参加しました。",
+    "hi": "उसने युद्ध में भाग लिया।",
+    "ar": "شارك في الحرب.",
+    "ru": "Он участвовал в войне.",
+    "tr": "Savaşa katıldı."
+   }
   },
   {
    "word": "우주복",
@@ -1182,7 +1624,24 @@
      5
     ]
    },
-   "rank": 42636
+   "rank": 42636,
+   "exTr": {
+    "ko": "우주복을 입고 우주에 나갔어요.",
+    "en": "He wore a spacesuit and went into space.",
+    "vi": "Anh ấy mặc bộ đồ vũ trụ và đi ra ngoài không gian.",
+    "es": "Se puso un traje espacial y salió al espacio.",
+    "pt": "Ele vestiu um traje espacial e foi para o espaço.",
+    "fr": "Il a enfilé une combinaison spatiale et est allé dans l'espace.",
+    "de": "Er zog einen Raumanzug an und ging ins All.",
+    "id": "Dia memakai pakaian antariksa dan pergi ke luar angkasa.",
+    "th": "เขาสวมชุดอวกาศและออกไปในอวกาศ",
+    "zh": "他穿上宇航服去了太空。",
+    "ja": "彼は宇宙服を着て宇宙へ行きました。",
+    "hi": "उसने अंतरिक्ष सूट पहना और अंतरिक्ष में गया।",
+    "ar": "ارتدى بدلة فضاء وذهب إلى الفضاء.",
+    "ru": "Он надел скафандр и вышел в космос.",
+    "tr": "Uzay kıyafeti giyip uzaya gitti."
+   }
   },
   {
    "word": "겨드랑이",
@@ -1224,7 +1683,24 @@
      5
     ]
    },
-   "rank": 43270
+   "rank": 43270,
+   "exTr": {
+    "ko": "겨드랑이가 땀으로 젖었어요.",
+    "en": "My armpit got wet with sweat.",
+    "vi": "Nách tôi ướt đẫm mồ hôi.",
+    "es": "Mi axila se mojó de sudor.",
+    "pt": "Minha axila ficou molhada de suor.",
+    "fr": "Mon aisselle était mouillée de sueur.",
+    "de": "Meine Achselhöhle war vom Schweiß nass.",
+    "id": "Ketiak saya basah oleh keringat.",
+    "th": "รักแร้ของฉันเปียกเหงื่อ",
+    "zh": "我的腋下被汗浸湿了。",
+    "ja": "脇が汗で濡れました。",
+    "hi": "मेरी बगल पसीने से भीग गई।",
+    "ar": "ابتل إبطي بالعرق.",
+    "ru": "Моя подмышка промокла от пота.",
+    "tr": "Koltuk altım terle ıslandı."
+   }
   },
   {
    "word": "샴푸",
@@ -1267,6 +1743,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "샴푸를 사용하면 머리카락이 부드러워요.",
+    "en": "Your hair becomes soft when you use shampoo.",
+    "vi": "Khi dùng dầu gội, tóc sẽ mềm mượt.",
+    "es": "Tu cabello se vuelve suave cuando usas champú.",
+    "pt": "Seu cabelo fica macio quando você usa xampu.",
+    "fr": "Vos cheveux deviennent doux quand vous utilisez du shampoing.",
+    "de": "Ihre Haare werden weich, wenn Sie Shampoo benutzen.",
+    "id": "Rambut Anda menjadi lembut saat menggunakan sampo.",
+    "th": "ผมจะนุ่มเมื่อใช้แชมพู",
+    "zh": "使用洗发水时头发会变柔软。",
+    "ja": "シャンプーを使うと髪が柔らかくなります。",
+    "hi": "शैम्पू इस्तेमाल करने से बाल मुलायम हो जाते हैं।",
+    "ar": "يصبح شعرك ناعمًا عند استخدام الشامبو.",
+    "ru": "Волосы становятся мягкими, когда пользуешься шампунем.",
+    "tr": "Şampuan kullandığınızda saçınız yumuşar."
    }
   }
  ]
