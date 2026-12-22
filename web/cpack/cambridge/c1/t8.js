@@ -11,7 +11,7 @@
     "type": "mcq-gap",
     "instr": "For each question, choose the correct answer.",
     "title": "Dice, counters and empires",
-    "text": "Long before video games, people were (1) their evenings around boards of wood and stone. The oldest board game yet discovered, found in a royal tomb and dating back some 4,500 years, consisted of a chequered board, carved counters and knucklebones used as dice. Its rules were lost for millennia, and for centuries nobody could make (2) or tail of the carved pieces. Why, archaeologists wondered, would anyone bury a game with a king? The answer, it seems, is that such games were never merely pastimes. In many early societies, moving counters across a board was thought to mirror the journey of the soul, and a lucky throw might put a player in (3) with the gods. As trade routes expanded, games travelled with merchants and soldiers, being (4) to local tastes along the way: a race game from one region might acquire new squares, new pieces and an entirely new mythology in another. By the medieval period, chess had (5) across continents, its pieces renamed to reflect the courts of their adopted homes. What fascinates historians is how (6) these games proved. Regimes collapsed and languages died out, yet the boards survived, handed down by generations who often no longer understood the beliefs that had (7) them. To study a board game, then, is to handle a small, durable piece of the past, one that still invites us to sit down, take up the counters and (8) our luck.",
+    "text": "Long before video games, people were (1) their evenings around boards of wood and stone. One of the oldest board games yet discovered, found in a royal tomb and dating back some 4,500 years, consisted of a chequered board, carved counters and knucklebones used as dice. Its rules were lost for millennia, and for centuries nobody could make (2) or tail of the carved pieces. Why, archaeologists wondered, would anyone bury a game with a king? The answer, it seems, is that such games were never merely pastimes. In many early societies, moving counters across a board was thought to mirror the journey of the soul, and a lucky throw might put a player in (3) with the gods. As trade routes expanded, games travelled with merchants and soldiers, being (4) to local tastes along the way: a race game from one region might acquire new squares, new pieces and an entirely new mythology in another. By the medieval period, chess had (5) across continents, its pieces renamed to reflect the courts of their adopted homes. What fascinates historians is how (6) these games proved. Regimes collapsed and languages died out, yet the boards survived, handed down by generations who often no longer understood the beliefs that had (7) them. To study a board game, then, is to handle a small, durable piece of the past, one that still invites us to sit down, take up the counters and (8) our luck.",
     "items": [
      {
       "n": 1,
@@ -76,14 +76,14 @@
      {
       "n": 6,
       "options": [
-       "durable",
+       "rigid",
        "robust",
        "strong",
        "resilient"
       ],
       "a": 3,
       "cue": "these games proved",
-      "explain": "\"Resilient\" describes something that survives upheaval and keeps going, which is exactly the point about regimes collapsing. \"Sturdy\" and \"robust\" refer mainly to physical strength."
+      "explain": "\"Resilient\" describes something that survives upheaval and keeps going, which is exactly the point about regimes collapsing. \"Strong\" and \"robust\" refer mainly to physical strength, and \"rigid\" contradicts the way the games adapted to local tastes."
      },
      {
       "n": 7,
@@ -122,7 +122,10 @@
       "n": 9,
       "a": [
        "yet",
-       "but"
+       "but",
+       "although",
+       "though",
+       "whereas"
       ],
       "cue": "most of what we call taste is smell",
       "explain": "A contrast linker is needed, because crediting the tongue turns out to be misleading. \"So\" would wrongly present smell as a result of the tongue."
@@ -132,7 +135,8 @@
       "a": [
        "whereas",
        "while",
-       "whilst"
+       "whilst",
+       "but"
       ],
       "cue": "the nose can distinguish thousands of different aromas",
       "explain": "The gap contrasts the tongue's few qualities with the nose's thousands of aromas, so \"whereas\" or \"while\" fits. \"Because\" would claim a cause that the sentence does not make."
@@ -172,7 +176,9 @@
      {
       "n": 15,
       "a": [
-       "detects"
+       "detects",
+       "registers",
+       "senses"
       ],
       "cue": "not something the mouth merely",
       "explain": "The verb must parallel \"constructs\" and refer back to the tongue's basic qualities, so \"detects\" fits. A noun such as \"detection\" would break the grammar of \"merely\"."
@@ -341,7 +347,7 @@
      "The anonymous letter was, on the surface, unremarkable: two typed pages, no signature, and a string of complaints about a local building project. What caught Helen Marlowe's eye was not what the writer said but how he said it. Three times he placed a comma before the word \"and\" in a list, twice he wrote \"whilst\" where most people would write \"while\", and throughout the letter he referred to the council not as \"they\" but as \"the council\", as if the institution were a single person. Within a week, Marlowe had narrowed the authorship down to one of four suspects, and the police did the rest.",
      "Marlowe is a forensic linguist, one of a small and growing band of specialists who treat language as evidence. Her caseload is varied: threatening messages, disputed wills, forged references and, increasingly, fraud-case emails. Clients imagine that she hunts for dramatic clues, a misspelling here or a catchphrase there. In reality, she says, the telling features are usually the dull ones: how often a writer uses contractions, whether they favour short sentences or long ones, the small grammatical words — \"of\", \"to\", \"and\" — that nobody thinks about when they write. She compares the process to recognising a friend's walk from behind: no single detail gives it away, but the overall pattern is unmistakable. \"People can disguise their handwriting,\" she explains. \"They can even change their vocabulary if they try hard enough. What they almost never manage to change is the underlying machinery of their sentences.\"",
      "That machinery is what linguists call idiolect: the personal variety of a language that each of us develops, shaped by where we grew up, what we read and who we talk to. Marlowe builds a profile of a suspect's idiolect from undisputed samples — old emails, application forms, social media posts — and then asks whether the questioned text could plausibly have come from the same hand. The method sounds straightforward, but she is quick to stress its limits. A sample of fifty words may contain too little machinery to judge. A clever writer may imitate somebody else. And people do not write in one fixed style: the same person produces very different prose in a love letter and a tax return.",
-     "For that reason, Marlowe refuses to use the word \"fingerprint\", a term beloved of journalists. \"A fingerprint either matches or it doesn't,\" she says. \"Language is behaviour, not biology. I can tell a court that a text is consistent with a person's writing, or that it is very unlikely to be theirs. I cannot point at a sentence and name its author with certainty, and anyone who claims otherwise is selling something.\" This caution has occasionally frustrated the lawyers who hire her, but it has also made her a trusted witness. Judges, she notes, are far more persuaded by an expert who admits uncertainty than by one who performs it away.",
+     "For that reason, Marlowe refuses to use the word \"fingerprint\", a term beloved of journalists. \"A fingerprint either matches or it doesn't,\" she says. \"Language is behaviour, not biology. I can tell a court that a text is consistent with a person's writing, or that it is very unlikely to be theirs. I cannot point at a sentence and name its author with certainty, and anyone who claims otherwise is selling something.\" This caution has occasionally frustrated the lawyers who hire her, but it has also made her a trusted witness. Judges, she notes, are far more persuaded by an expert who admits uncertainty than by one who explains it away.",
      "She came to the work by an indirect route. After a degree in English literature, she spent a decade as an editor of academic journals, quietly correcting other people's prose. The turning point was a dispute over a will, in which a former colleague asked her, half as a joke, whether the document \"sounded\" like the man who had supposedly written it. It did not: the will was full of legal phrases the man had never used in forty years of letters, and its sentences were far longer than anything in his correspondence. The will was later shown to be a forgery, and Marlowe found she had a taste for the work. She retrained, took a master's degree in forensic linguistics, and set up her own practice. Word of mouth did the rest; solicitors began to telephone before taking on cases, and a trickle of work became a steady stream.",
      "These days, a new complication is arriving on her desk: text produced or polished by artificial intelligence. A suspect who once betrayed himself with a stray \"whilst\" can now ask a machine to smooth his prose into anonymity. Marlowe is not unduly worried. Machine-polished text has its own regularities, she points out, and people rarely surrender their habits completely; they edit, they add a sentence of their own, they revert under pressure. \"Everyone leaves traces,\" she says, closing the file on the anonymous letter. \"The trick is knowing which traces matter, and having the honesty to say when they don't.\""
     ],

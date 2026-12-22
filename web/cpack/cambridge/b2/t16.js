@@ -53,13 +53,13 @@
       "n": 4,
       "options": [
        "expense",
-       "price",
+       "payment",
        "loss",
        "charge"
       ],
       "a": 0,
       "cue": "at the",
-      "explain": "'At the expense of' means that one thing is helped while another suffers. 'At the price of' would need a different sentence structure here."
+      "explain": "'At the expense of' means that one thing is helped while another suffers. 'At the payment of' is not an English phrase."
      },
      {
       "n": 5,
@@ -83,7 +83,7 @@
       ],
       "a": 2,
       "cue": "Feelings often run",
-      "explain": "When people feel strongly about an issue, we say feelings 'run high'. Feelings do not 'run deep' in this pattern."
+      "explain": "When people feel strongly about an issue, we say feelings 'run high'. 'Feelings run deep' describes long-held emotions, not the excitement of a public debate."
      },
      {
       "n": 7,
@@ -121,10 +121,11 @@
      {
       "n": 9,
       "a": [
-       "to"
+       "to",
+       "with"
       ],
       "cue": "links a situation",
-      "explain": "We 'link' one thing 'to' another, so the preposition after 'situation' is 'to'. 'Link with' would suggest joining two equal things together."
+      "explain": "We 'link' one thing 'to' or 'with' another, so either preposition fits after 'situation'."
      },
      {
       "n": 10,
@@ -277,14 +278,16 @@
        "last time I visited",
        "last time I went into",
        "last time I entered",
-       "last time I was in"
+       "last time I was in",
+       "last time I went to",
+       "last time I was inside"
       ],
       "cue": "I have not been inside a bookshop for months",
       "explain": "'The last time I visited a bookshop was months ago' matches 'have not been ... for months'. 'Last time I have visited' mixes the tenses wrongly."
      },
      {
       "n": 26,
-      "text": "Marco began his training three years ago and he is still training.\nKEY WORD: BEEN\nCarlos ___ for three years.",
+      "text": "Marco began his training three years ago and he is still training.\nKEY WORD: BEEN\nMarco ___ for three years.",
       "a": [
        "has been training",
        "'s been training"

@@ -42,7 +42,7 @@
        "eat",
        "graze",
        "feed",
-       "dine"
+       "nourish"
       ]
      },
      {
@@ -128,7 +128,7 @@
        "when"
       ],
       "cue": "readers were expected to work out (10) ___ one word ended and the next began",
-      "explain": "Where introduces the place in the line at which one word ended and the next began, forming the object of work out. When would refer to time rather than position in the text, so it cannot fit.",
+      "explain": "Where introduces the place in the line at which one word ended and the next began, forming the object of work out. When is also accepted, treating the boundary as a moment in reading aloud rather than a position on the line.",
       "n": 10
      },
      {
@@ -155,7 +155,8 @@
        "though",
        "but",
        "while",
-       "whilst"
+       "whilst",
+       "yet"
       ],
       "cue": "different symbols were being used, (13) ___ their meanings were far from consistent",
       "explain": "The second clause contrasts with the spread of symbols, so a concessive or contrasting linker such as although, though or but is required. Because would present the inconsistency as the reason symbols were used, which reverses the logic.",
@@ -493,7 +494,7 @@
       ],
       "a": 3,
       "cue": "Selecting one favoured decade and rebuilding the garden around it is therefore an act of invention, however scholarly the research behind it.",
-      "explain": "B questions which past is being honoured and calls the choice of one decade an invention, so humility towards a single design would seem misplaced. B still wants layouts and old trees protected, which rules out the last option."
+      "explain": "B questions which past is being honoured and calls the choice of one decade an invention, so humility towards a single design would seem misplaced. B still wants layouts and old trees protected, which rules out the claim that historic layouts deserve no special protection."
      },
      {
       "n": 40,
@@ -1413,7 +1414,7 @@
         "text": "Speaker 4",
         "a": "G",
         "cue": "That ability to focus has carried over into my work",
-        "explain": "The clarinet demands simultaneous listening, counting, breathing and reading, and Speaker 4 most appreciates the resulting improvement in concentration. Playing favourite tunes was enjoyable, but she presents it as secondary to the effect on her mind."
+        "explain": "The clarinet demands simultaneous listening, counting, breathing and reading, and Speaker 4 most appreciates the resulting improvement in concentration. Playing favourite tunes was enjoyable, but he presents it as secondary to the effect on his mind."
        },
        {
         "n": 25,
@@ -1521,7 +1522,7 @@
         "text": "Speaker 2",
         "a": "H",
         "cue": "Lack of storage has been the real headache",
-        "explain": "The small flat has almost no cupboards or shelves, leaving boxes stacked behind the sofa, so storage space is the central difficulty. Packing was tiring but manageable, and she presents it as a lesser issue."
+        "explain": "The small flat has almost no cupboards or shelves, leaving boxes stacked behind the sofa, so storage space is the central difficulty. Packing was tiring but manageable, and he presents it as a lesser issue."
        },
        {
         "n": 28,
