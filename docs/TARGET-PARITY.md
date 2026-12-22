@@ -179,8 +179,6 @@ Thứ tự lấp (khoảng cách lớn nhất trước): (1) kho từ zh/de qua 
 
 **zh/fi Muse đợt 1 (17/12/2026), nhập dữ liệu thô:** xếp lớp 40 câu (A1–B2 × 10) + cuộc gọi AI 12 (A1/A2/B1 × 4) mỗi ngôn ngữ vào `content/target/<tl>/{placement.json,calls/}`; cổng `placement-pack` (TLS có zh/fi, chưa dựng gói web) và `calls-check --tl zh|fi` (cấu trúc; chỉ còn lỗi "cần ≥ 24 cuộc, thiếu B2/C1" – chưa nối CI tới khi đủ). Chưa có màn/giọng/bản dịch 13 ngôn ngữ. AI-assisted, chưa có giáo viên bản ngữ xác minh độc lập.
 
-**zh/fi Muse đợt 1 – từ + truyện (20/12/2026):** +150 từ/ngôn ngữ vào `muse-pending/<tl>-tu-vung.json` (zh/fi 750 từ chờ CI điền gl 15 ngôn ngữ) và 8 truyện B1/B2/ngôn ngữ vào `muse-pending/<tl>-truyen.json` (chờ dịch tr 13 ngôn ngữ rồi nạp stories.json qua stories-check). Dữ liệu chờ, app/test chưa nạp. AI-assisted, chưa có người bản ngữ kiểm độc lập.
-
 ### 6c. Lời giải đề thi dịch sang tiếng Đức (`web/i18n/explain/de.json`, 15/12/2026)
 ChatGPT rà 7011/7011 mục (checkpoint `language_review_complete_source_limitations`, 5973 mục đổi), lô theo zip 1–7. Áp vào repo sau kiểm cơ học (`{x}`, số, trích dẫn EN, ô [đáp án]) và Opus giải mù từng mục đối chiếu nguồn; mục làm mất nghĩa/số/`{x}` giữ bản cũ (id ghi trong từng PR). Giới hạn nguồn: 463 mục thiếu bản ghi nguồn (zip 6: 52, zip 7: 411) và ~150 mục ChatGPT gắn cờ "cần đối chiếu câu hỏi gốc" – KHÔNG áp, giữ bản cũ. **Rà bằng AI (ChatGPT + Opus), chưa có giáo viên bản ngữ xác minh độc lập.**
 
@@ -198,6 +196,19 @@ ChatGPT rà 7011/7011 mục (checkpoint `language_review_complete_source_limitat
 **DE nội dung zip 6:** áp 388 mục; không áp (nguồn có vấn đề, ChatGPT cờ): 5273, 5351, 5398, 5411, 5445, 5502, 5519, 5633, 5644, 5650, 5655, 5656, 5700, 5742, 5758. Rà bằng AI, chưa có giáo viên bản ngữ xác minh độc lập.
 
 **DE cloze B1/B2:** +563 câu cho 90 điểm (Sonnet viết 7/điểm, kiểm cơ học: một ___, đáp án trong 4 phương án, why chứa đáp án; Opus giải mù từng câu: nhận 567/584, bỏ 17; bỏ thêm 4 theo drill-quality c/e). Xáo vị trí đáp án đều 25%. AI-assisted, chưa có giáo viên bản ngữ xác minh độc lập.
+
+## 6c. Khoảng cách Ngang EN theo ngôn ngữ (đo 19/12/2026, `node scripts/target/parity-gap.mjs --md`, đọc `content/pipeline/SCORE.md`)
+Mục tiêu #16 ROADMAP-17-12: ja/ko ≥ 85, es/fr/pt ≥ 92. Điểm mất = trọng số × (1 − %) (xấp xỉ, lệch ≤ 4 so với điểm thật).
+
+| | điểm | mất nhiều nhất |
+|---|---:|---|
+| es | 87,5 | ví dụ dịch 15 ngữ −9,3 · truyện (24/30) −2 |
+| fr | 83,7 | ví dụ dịch −8,9 · từ qua cổng (3.063/5.000) −5,8 |
+| pt | 82,6 | ví dụ dịch −9,7 · truyện (16/30) −4,7 · từ −1,3 |
+| ja | 70,4 | ví dụ dịch −10 · **truyện (0/30) −10** · từ (3.649) −4,1 · phát âm (8/12), cuộc gọi (44/48) |
+| ko | 67,8 | ví dụ dịch −10 · **truyện (0/30) −10** · từ (2.908) −6,3 · phát âm (8/12), cuộc gọi (45/48) |
+
+**Đòn bẩy**: truyện 30/ngôn ngữ cho ja/ko = +10 điểm mỗi bên (80,4 / 77,8) – việc chữ nhỏ nhất, có sẵn cổng `stories-check.mjs --min 30` (gói Muse `MUSE-CHU_lang-ja-30`, `-ko-30`). "Ví dụ dịch 15 ngôn ngữ" (5.000 câu/ngôn ngữ, hiện 0–569) là mục lớn nhất của cả 5 nhưng cần dịch hàng loạt qua CI (không phải việc Muse chữ); từ qua cổng (core-NN) cần đợt từ riêng. Chỉ báo cáo – không đổi sàn/ngưỡng.
 
 ## 7. Tuyến Claude cho kho từ (06/12, khi hạn mức Gemini/Groq nghẽn: 24 từ/100 phút)
 `gen.mjs --ext-out f` dựng lô ứng viên (lemma qua kaikki, chống trùng, kèm lời nhắc soạn/chấm/dịch ngược của bảng `tl-gen.mjs`), không gọi AI. Phiên Claude: Sonnet soạn mục (lô 50–100), hai phiên chấm mù tách biệt (khác phiên, ưu tiên khác mô hình) + một phiên dịch ngược, ghi vào `content/target/<tl>/ext/in-NN.json` (`drafts`, `auditA`, `auditB`, `bt`, `models`). Dispatch `target-content` với `ext=<đường tệp>` chạy `gen.mjs --ext-in`: ĐÚNG cổng cũ (LanguageTool 0 lỗi → ngưỡng giám khảo ≥ 4 cả hai → dịch ngược đủ 13 ngôn ngữ → `validate` → trùng lemma → IPA espeak → Wiktionary), không vòng sửa, không nới ngưỡng. `qa.judges` ghi tên mô hình thật. Tệp thiếu `auditA/auditB/bt` → ai-pool chấm (giám khảo khác họ người soạn: cf2/gemini; chế độ "chỉ có bản soạn"). Giám khảo cùng họ với người soạn là điểm yếu so với đường ai-pool → bù bằng LanguageTool + Wiktionary tự kiểm (de) và mẫu soát ≥ 5 %. Tệp `ext/` chỉ nằm ở nhánh dispatch, không vào PR dữ liệu.
