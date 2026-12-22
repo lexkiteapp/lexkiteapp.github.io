@@ -255,6 +255,16 @@ const diskA = {}, extA = extOf({ seed: card('seed', T - 9) });
   Y.close();
 }
 
+// ---------- 8) Dấu xóa lấy mốc MỚI NHẤT của hai bên: add-on còn giữ dấu xóa cũ hơn không được hạ mốc của máy (thẻ sửa giữa hai mốc sẽ hồi sinh) ----------
+{
+  const disk = { store: { deleted: { stale: T + 50 } } }, ext = extOf({ stale: card('stale', T + 30, { added: T + 30 }) }); ext.store.deleted = { stale: T + 5 };
+  const M = await device('max', disk, { ext }); await M.signIn();
+  ok(disk.store.deleted.stale === T + 50, 'dấu xóa của máy (mới hơn) không bị dấu cũ của add-on hạ xuống: ' + (disk.store.deleted.stale - T));
+  ok(!disk.cards.stale && !(await driveSnap('max')).cards.stale, 'thẻ hoạt động giữa hai mốc xóa không hồi sinh trên máy/Drive');
+  ok(!ext.store.cards.stale && ext.store.deleted.stale === T + 50, 'add-on nhận mốc xóa mới hơn và bỏ thẻ');
+  M.close();
+}
+
 if (fails) { console.log(`✗ sync-ext-drive: ${fails}/${n} kiểm tra trượt`); process.exit(1); }
 console.log(`✓ sync-ext-drive: ${n} kiểm tra đạt`);
 process.exit(0);
