@@ -221,7 +221,7 @@ E.rt20 = {
 34: { why: "Đoạn D: khảo sát cố định có báo cả khi không thấy gì thì hữu ích hơn → B.", para: "D", keys: [["finding nothing", "saw nothing"]] },
 35: { why: "Đoạn F: thu thập nhiều năm mà không trả lại gì là coi người như công cụ → D.", para: "F", keys: [["tools", "instruments"]] },
 36: { why: "Đoạn G: cộng đồng có thể biết nên xem ở đâu, khi nào hơn nhà nghiên cứu → E.", para: "G", keys: [["outsiders", "visiting researcher"]] },
-37: { why: "Đoạn A: cái mới là quy mô → A.", para: "A", keys: [["size", "scale"]] },
+37: { why: "Đoạn A: người nghiệp dư ghi chép thời tiết, mùa hoa đã có từ lâu; \"What is new is the scale\" – cái mới là quy mô → A.", para: "A", keys: [["size", "scale"]] },
 38: { why: "Đoạn C: giới hạn có được hiểu đủ rõ cho mục đích không → B.", para: "C", keys: [["weaknesses", "limits"]] },
 39: { why: "Đoạn D: hai mục tiêu cần hướng dẫn khác nhau → C.", para: "D", keys: [["different goals", "Both are worthy"]] },
 40: { why: "Đoạn G: tác giả thừa nhận không phải ngành nào cũng hợp → D.", para: "G", keys: [["only some fields", "will not suit every field"]] },
