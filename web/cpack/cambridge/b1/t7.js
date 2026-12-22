@@ -38,7 +38,7 @@
       ],
       "a": 0,
       "cue": "I can do your Sunday afternoon shift instead",
-      "explain": "Emma offers her Sunday shift in exchange for Saturday morning, so she wants to swap. She has not taken the exam yet."
+      "explain": "Emma offers to do Marco's Sunday afternoon shift in exchange for her Saturday morning shift, so she wants to swap. She has not taken the exam yet."
      },
      {
       "n": 3,
@@ -387,7 +387,7 @@
     "type": "open-gap",
     "instr": "For each question, write the correct answer. Write ONE word for each gap.",
     "title": "A message from Nina",
-    "text": "Hi Emma,\nThanks (27) your message. I started my Saturday job at the bookshop last week. I was nervous at first, (28) the other workers were very friendly. My manager showed me (29) to use the till, and by lunchtime I felt more confident. The best part is talking (30) customers about books they enjoy. I earn a little money, (31) I am saving for a new bike. The shop is near the station, so I can walk there from home. Would you like to meet after work (32) Saturday?\nWrite soon,\nAma",
+    "text": "Hi Emma,\nThanks (27) your message. I started my Saturday job at the bookshop last week. I was nervous at first, (28) the other workers were very friendly. My manager showed me (29) to use the till, and by lunchtime I felt more confident. The best part is talking (30) customers about books they enjoy. I earn a little money, (31) I am saving for a new bike. The shop is near the station, so I can walk there from home. Would you like to meet after work (32) Saturday?\nWrite soon,\nNina",
     "items": [
      {
       "n": 27,
@@ -425,7 +425,9 @@
      {
       "n": 31,
       "a": [
-       "which"
+       "which",
+       "and",
+       "so"
       ],
       "cue": "I earn a little money, … I am saving",
       "explain": "Which refers back to the money Nina earns and is saving for a bike."

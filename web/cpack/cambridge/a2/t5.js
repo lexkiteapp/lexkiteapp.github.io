@@ -46,9 +46,9 @@
       { n: 24, options: ["does", "makes", "gets"], a: 1, cue: "Most people say tea … them feel calm", explain: "\"Make someone feel\" is the pattern. \"Does\" and \"gets\" cannot be followed by \"them feel\"." },
     ] },
     { n: 5, type: "open-gap", instr: "For each question, write the correct answer. Write ONE word for each gap.", title: "Postcard from Pia", text: "Hi Grandma,\nWe are having a great time (25) the seaside. The hotel is right next (26) the beach, so we go swimming every morning. Yesterday we (27) a boat trip to a small island. Dad took lots of photos (28) the sea birds. Tomorrow we are going to visit a castle, but only (29) it doesn't rain. I miss you (30) lot!\nLove,\nPia", items: [
-      { n: 25, a: ["at", "by", "on"], cue: "We are having a great time … the seaside", explain: "\"At the seaside\", \"by the seaside\" and \"on the seaside\" all describe the place." },
+      { n: 25, a: ["at", "by"], cue: "We are having a great time … the seaside", explain: "\"At the seaside\" and \"by the seaside\" both describe the place." },
       { n: 26, a: ["to"], cue: "The hotel is right next … the beach", explain: "\"Next to\" means very near. It is a fixed phrase." },
-      { n: 27, a: ["took", "had"], cue: "Yesterday we … a boat trip", explain: "\"Took a boat trip\" or \"had a boat trip\" – both use the past simple after \"yesterday\"." },
+      { n: 27, a: ["took", "had", "did", "enjoyed"], cue: "Yesterday we … a boat trip", explain: "\"Took a boat trip\" or \"had a boat trip\" – both use the past simple after \"yesterday\"." },
       { n: 28, a: ["of"], cue: "Dad took lots of photos … the sea birds", explain: "We take a photo \"of\" something – here, the sea birds." },
       { n: 29, a: ["if"], cue: "but only … it doesn't rain", explain: "\"Only if\" gives a condition: the trip depends on the weather." },
       { n: 30, a: ["a"], cue: "I miss you … lot", explain: "\"A lot\" means very much." },
