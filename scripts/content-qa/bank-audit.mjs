@@ -42,7 +42,7 @@ function walk(v, path, lvl, anc = []) {
   const level = String(v.level || v.cefr || lvl || '').toUpperCase() || '—';
   if (Array.isArray(v.options) && v.options.length >= 2 && (Number.isInteger(v.a) || Number.isInteger(v.answer))) {
     const g = G(path), a = Number.isInteger(v.a) ? v.a : v.answer, opts = v.options.map(String);
-    g.n++; items.push({ group: path, level, q: String(v.q || v.text || ''), options: opts, a, explain: Array.isArray(v.explain) ? v.explain.join(' ') : String(v.explain || v.why || v.exp || sideExplain(v, anc)), id: v.id || v.n || '', ctx: contextOf(v, anc) });
+    g.n++; items.push({ group: path, level, q: String(v.q || v.text || ''), options: opts, a, explain: Array.isArray(v.explain) ? v.explain.join(' ') : String(v.explain || v.why || v.exp || sideExplain(v, anc)), id: v.id || v.n || '', ctx: contextOf(v, anc), unit: String((anc.find(x => typeof x.id === 'string' && x.id) || {}).id || '') }); // unit = chương/đề gần gốc nhất (bank-lint soi theo bài)
     g.pos[Math.min(a, 5)]++; ((g.posN ||= {})[opts.length] ||= new Array(opts.length).fill(0))[Math.min(a, opts.length - 1)]++; g.nOpt[opts.length] = (g.nOpt[opts.length] || 0) + 1;
     g.level[level] = (g.level[level] || 0) + 1; const kind = v.kind || v.type || '—'; g.kind[kind] = (g.kind[kind] || 0) + 1;
     const lens = opts.map(o => o.length), mx = Math.max(...lens);
