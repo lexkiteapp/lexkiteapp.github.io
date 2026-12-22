@@ -3,7 +3,8 @@
     "tools": "Outils d'anglais gratuits",
     "levelTest": "Test de niveau d'anglais",
     "toeic": "Entraînement TOEIC Part 5",
-    "band": "Calculateur de note IELTS"
+    "band": "Calculateur de note IELTS",
+    "toefl": "Entraînement TOEFL Reading"
   },
   "test": {
     "title": "Test de niveau d'anglais gratuit (CEFR A1–C2) – 15 min, résultat immédiat",
@@ -156,5 +157,20 @@
     "honestH": "Ce que ce calculateur peut et ne peut pas vous dire",
     "honest": "Il montre où se situerait probablement un résultat d'entraînement, pas une note officielle. Les bandes de Writing et Speaking demandent un examinateur ou un professeur expérimenté. Servez-vous du résultat pour choisir quoi travailler, puis confirmez votre niveau avec un test blanc complet chronométré.",
     "otherTool": "Trouvez votre niveau d'anglais (A1–C2) avec le test de niveau gratuit"
+  },
+  "toefl": {
+    "title": "Entraînement TOEFL iBT Reading en ligne – gratuit, avec explications",
+    "desc": "Entraînement gratuit au TOEFL iBT Reading (Read in Daily Life et Academic Passage) : {n} questions originales sur {u} textes, correction immédiate et explication de chaque réponse. Sans inscription.",
+    "h1": "Entraînement TOEFL Reading : textes du quotidien et textes académiques",
+    "lead": "Chaque série est un court texte dans le style de la nouvelle section Reading du TOEFL iBT (format de janvier 2026), suivi de ses questions à choix multiples. Lisez le texte, répondez, puis lisez l’explication.",
+    "facts": ["Un texte par série", "{n} questions sur {u} textes", "Explication de chaque réponse", "Gratuit · sans inscription"],
+    "passage": "Texte",
+    "tipsH": "Comment lire plus vite les textes du TOEFL",
+    "tips": ["Lisez d’abord les questions, puis parcourez le texte pour trouver les réponses. Pour les questions NOT ou EXCEPT, barrez chaque option que le texte mentionne.", "Pour les questions de vocabulaire en contexte, relisez la phrase autour du mot et essayez chaque option à sa place ; le sens qui convient à toute la phrase l’emporte.", "Ne choisissez pas une option simplement parce qu’elle reprend des mots du texte ; la bonne réponse <i>reformule</i> généralement le texte."],
+    "aboutH": "À propos de ces questions",
+    "about": "Tous les textes et questions sont originaux et rédigés par l’équipe Lexkite dans le style de la section Reading du TOEFL iBT. TOEFL et TOEFL iBT sont des marques déposées d’ETS ; cet entraînement n’est pas approuvé par ETS.",
+    "fullH": "Envie de l’entraînement TOEFL complet ?",
+    "full": "L’appli Lexkite propose aussi des tâches de Listening, Writing et Speaking et un entraînement Complete the Words, le tout au nouveau format du TOEFL.",
+    "openApp": "S’entraîner au TOEFL dans l’appli"
   }
 }

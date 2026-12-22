@@ -1,13 +1,13 @@
 # ci-policy: heavy-gate – việc nặng trên PR chờ npm test xanh (job `gate`, luật 11)
-# 🧰 Công cụ miễn phí (docs/SEO-TOOLS.md): dựng 120 trang công cụ 15 ngôn ngữ, cổng tools-pages, Lighthouse điện thoại trên bản xem thử (máy chủ tĩnh
+# 🧰 Công cụ miễn phí (docs/SEO-TOOLS.md): dựng 150 trang công cụ 15 ngôn ngữ, cổng tools-pages, Lighthouse điện thoại trên bản xem thử (máy chủ tĩnh
 # cục bộ trong runner, median 3 lần/URL), ảnh chụp, artifact. Miễn phí (GitHub Actions), không deploy – deploy theo luồng Pages thường của main.
 name: Công cụ miễn phí (tools pages)
 on:
   pull_request:
-    paths: ['content/tools/**', 'scripts/build-tools.mjs', 'scripts/lib/tools-links.mjs', 'scripts/test/tools-pages.mjs', 'web/js/tools/**', 'web/img/tools/**', 'scripts/lib/site-layout.mjs', '.github/workflows/tools-pages.yml']
+    paths: ['content/tools/**', 'scripts/build-tools.mjs', 'scripts/lib/tools-links.mjs', 'scripts/test/tools-pages.mjs', 'web/js/tools/**', 'web/cpack/toefl/**', 'web/img/tools/**', 'scripts/lib/site-layout.mjs', '.github/workflows/tools-pages.yml']
   push:
     branches: [main]
-    paths: ['content/tools/**', 'scripts/build-tools.mjs', 'web/js/tools/**', '.github/workflows/tools-pages.yml']
+    paths: ['content/tools/**', 'scripts/build-tools.mjs', 'web/js/tools/**', 'web/cpack/toefl/**', '.github/workflows/tools-pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -66,7 +66,7 @@ jobs:
           (cd preview && python3 -m http.server 8080 >/dev/null 2>&1 &) ; sleep 2
           mkdir -p reports/tools shots
           fail=0
-          for p in vi/kiem-tra-trinh-do-tieng-anh/ en/english-level-test/ en/english-level-test/b2/ ja/english-level-test/ ar/english-level-test/ en/toeic-part-5-practice/ vi/luyen-toeic-part-5/; do
+          for p in vi/kiem-tra-trinh-do-tieng-anh/ en/english-level-test/ en/english-level-test/b2/ ja/english-level-test/ ar/english-level-test/ en/toeic-part-5-practice/ vi/luyen-toeic-part-5/ en/toefl-reading-practice/ vi/luyen-toefl-reading/; do
             id=$(echo "$p" | tr '/' '_')
             for i in 1 2 3; do npx -y lighthouse@12.2.1 "http://localhost:8080/$p" --form-factor=mobile --only-categories=performance,accessibility,best-practices,seo --chrome-flags="--headless=new --no-sandbox --disable-dev-shm-usage --disable-gpu" --output=json --output-path="reports/tools/$id-$i.json" --quiet || { sleep 8; npx -y lighthouse@12.2.1 "http://localhost:8080/$p" --form-factor=mobile --only-categories=performance,accessibility,best-practices,seo --chrome-flags="--headless=new --no-sandbox --disable-dev-shm-usage --disable-gpu" --output=json --output-path="reports/tools/$id-$i.json" --quiet || true; }; done   # 18/11: Chrome đôi khi không mở được cổng gỡ lỗi (log #1543 build) → thử lại 1 lần, vẫn cần ≥1 lượt đo thật
             node -e "

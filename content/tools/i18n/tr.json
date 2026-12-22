@@ -3,7 +3,8 @@
     "tools": "Ücretsiz İngilizce araçları",
     "levelTest": "İngilizce seviye testi",
     "toeic": "TOEIC Part 5 pratiği",
-    "band": "IELTS puan hesaplama"
+    "band": "IELTS puan hesaplama",
+    "toefl": "TOEFL Reading alıştırması"
   },
   "test": {
     "title": "Ücretsiz İngilizce seviye testi (CEFR A1–C2) – 15 dk, anında sonuç",
@@ -156,5 +157,20 @@
     "honestH": "Bu hesaplama aracı neyi gösterir, neyi göstermez",
     "honest": "Bir deneme sonucunun hangi banda denk gelebileceğini gösterir; resmî bir puan değildir. Writing ve Speaking bandları için bir sınav görevlisi ya da deneyimli bir öğretmen gerekir. Sonucu sıradaki çalışma hedefinizi belirlemek için kullanın, seviyenizi ise süreli ve tam bir deneme sınavıyla doğrulayın.",
     "otherTool": "Ücretsiz seviye testiyle İngilizce seviyenizi (A1–C2) öğrenin"
+  },
+  "toefl": {
+    "title": "TOEFL iBT Reading alıştırma testi online – ücretsiz, açıklamalı",
+    "desc": "Ücretsiz TOEFL iBT Reading alıştırması (Read in Daily Life ve Academic Passage): {u} metin üzerinde {n} özgün soru, anında puanlama ve her cevap için açıklama. Kayıt gerekmez.",
+    "h1": "TOEFL Reading alıştırması: günlük yaşam metinleri ve akademik parçalar",
+    "lead": "Her set, yeni TOEFL iBT Reading bölümü tarzında (Ocak 2026 formatı) kısa bir metin ve çoktan seçmeli soruları içerir. Metni okuyun, cevaplayın, sonra açıklamayı okuyun.",
+    "facts": ["Her sette bir metin", "{u} metinde {n} soru", "Her cevap için açıklama", "Ücretsiz · kayıt yok"],
+    "passage": "Metin",
+    "tipsH": "TOEFL metinlerini daha hızlı okuma",
+    "tips": ["Önce soruları okuyun, sonra cevapları bulmak için metne göz gezdirin. NOT veya EXCEPT sorularında metnin andığı her seçeneği çizin.", "Bağlamda kelime sorularında kelimenin etrafındaki cümleyi yeniden okuyun ve her seçeneği yerine koyun; cümlenin tamamına uyan anlam kazanır.", "Bir seçeneği sırf metindeki sözcükleri tekrar ettiği için seçmeyin; doğru cevap genellikle metni <i>başka sözcüklerle ifade eder</i>."],
+    "aboutH": "Bu sorular hakkında",
+    "about": "Tüm metinler ve sorular özgündür; Lexkite ekibi tarafından TOEFL iBT Reading bölümü tarzında yazılmıştır. TOEFL ve TOEFL iBT, ETS’nin tescilli ticari markalarıdır; bu alıştırma ETS tarafından onaylanmamıştır.",
+    "fullH": "Tam TOEFL alıştırmasını ister misiniz?",
+    "full": "Lexkite uygulamasında ayrıca Listening, Writing ve Speaking görevleri ile Complete the Words alıştırması da var; hepsi yeni TOEFL formatında.",
+    "openApp": "TOEFL’ı uygulamada çalışın"
   }
 }

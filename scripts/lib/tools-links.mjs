@@ -7,8 +7,11 @@ export const TOOL_SLUGS = {
   test: { vi: 'kiem-tra-trinh-do-tieng-anh', en: 'english-level-test', es: 'test-de-nivel-de-ingles', pt: 'teste-de-nivel-de-ingles', fr: 'test-de-niveau-anglais', de: 'englisch-einstufungstest', id: 'tes-level-bahasa-inggris', tr: 'ingilizce-seviye-testi', ru: 'test-na-uroven-angliyskogo' },
   toeic: { vi: 'luyen-toeic-part-5', en: 'toeic-part-5-practice', es: 'practica-toeic-part-5', pt: 'simulado-toeic-part-5', fr: 'entrainement-toeic-part-5', de: 'toeic-part-5-uebungen', id: 'latihan-toeic-part-5', tr: 'toeic-part-5-alistirmalari', ru: 'toeic-part-5-praktika' },
   band: { vi: 'tinh-diem-ielts', en: 'ielts-band-score-calculator', es: 'calculadora-nota-ielts', pt: 'calculadora-nota-ielts', fr: 'calculateur-score-ielts', de: 'ielts-band-rechner', id: 'kalkulator-skor-ielts', tr: 'ielts-puan-hesaplama', ru: 'kalkulyator-ielts', th: 'ielts-band-calculator', zh: 'ielts-band-calculator', ja: 'ielts-band-calculator', ko: 'ielts-band-calculator', hi: 'ielts-band-calculator', ar: 'ielts-band-calculator' },
+  toefl: { vi: 'luyen-toefl-reading', en: 'toefl-reading-practice', es: 'practica-toefl-reading', pt: 'simulado-toefl-reading', fr: 'entrainement-toefl-reading', de: 'toefl-reading-uebungen', id: 'latihan-toefl-reading', tr: 'toefl-reading-alistirmalari', ru: 'toefl-reading-praktika' },
 };
-const DEF = { test: 'english-level-test', toeic: 'toeic-part-5-practice', band: 'ielts-band-score-calculator' };
+const DEF = { test: 'english-level-test', toeic: 'toeic-part-5-practice', band: 'ielts-band-score-calculator', toefl: 'toefl-reading-practice' };
+// Số câu / bài đọc TOEFL Reading (daily + academic, bỏ Complete the Words) hiển thị ở hộp blog – test tools-pages kiểm đúng bằng dữ liệu thật
+export const TOEFL_COUNT = { n: 300, u: 60 };
 export const toolPath = (lang, kind, lv) => `/${lang}/${TOOL_SLUGS[kind][lang] || DEF[kind]}/${lv ? lv.toLowerCase() + '/' : ''}`;
 const cache = {};
 export const toolStrings = lang => {
@@ -21,7 +24,7 @@ const hasTools = lang => TOOL_LANGS.includes(lang) && !!toolStrings(lang);
 export const toolFoot = lang => (hasTools(lang) ? [[toolPath(lang, 'test'), toolStrings(lang).nav.levelTest], [toolPath(lang, 'toeic'), toolStrings(lang).nav.toeic]] : []);
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // Bài blog cùng chủ đề → hộp liên kết công cụ (không sửa nội dung bài: chèn lúc dựng). TOEIC → quiz Part 5 (+ test); trình độ/CEFR/thi → test.
-const RE_TOEIC = /toeic/i;
+const RE_TOEIC = /toeic/i, RE_TOEFL = /toefl/i;
 const RE_LEVEL = /cefr|\b[abc][12]\b|level|trình độ|band|placement|niveau|nivel|seviye|уровень|レベル|레벨|水平|ระดับ|स्तर|مستوى|ielts|toefl|grammar|ngữ pháp|vocabular|từ vựng/i;
 export const blogToolBox = p => {
   const l = p.lang; if (!hasTools(l)) return '';
@@ -29,6 +32,7 @@ export const blogToolBox = p => {
   const out = [];
   if (RE_TOEIC.test(hay)) out.push([toolPath(l, 'toeic'), s.nav.toeic, s.toeic.desc.replace('{n}', '210')]);
   if (RE_TOEIC.test(hay) || RE_LEVEL.test(hay)) out.push([toolPath(l, 'test'), s.nav.levelTest, s.test.desc]);
+  if (s.toefl && RE_TOEFL.test(hay)) out.push([toolPath(l, 'toefl'), s.nav.toefl, s.toefl.desc.replace('{n}', TOEFL_COUNT.n).replace('{u}', TOEFL_COUNT.u)]);
   if (s.band && /ielts|band/i.test(hay)) out.push([toolPath(l, 'band'), s.nav.band, s.band.desc]);
   if (!out.length) return '';
   return `<aside class="tool-links" aria-label="${esc(s.nav.tools)}"><p class="tl-h">${esc(s.nav.tools)}</p><ul>${out.map(([u, n, d]) => `<li><a href="${u}">${esc(n)}</a><br><small>${esc(d)}</small></li>`).join('')}</ul></aside>`;

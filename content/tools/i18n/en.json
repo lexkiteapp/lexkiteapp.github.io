@@ -4,7 +4,8 @@
     "tools": "Free English tools",
     "levelTest": "English level test",
     "toeic": "TOEIC Part 5 practice",
-    "band": "IELTS band calculator"
+    "band": "IELTS band calculator",
+    "toefl": "TOEFL Reading practice"
   },
   "test": {
     "title": "Free English Level Test (CEFR A1–C2) – 15 minutes, instant result",
@@ -157,5 +158,20 @@
       "honestH": "What this calculator can and cannot tell you",
       "honest": "It shows where a practice result would likely fall, not an official score. Writing and Speaking bands need an examiner or an experienced teacher. Use the result to decide what to practise next, then confirm your level with a full timed mock test.",
       "otherTool": "Find your English level (A1–C2) with the free level test"
+  },
+  "toefl": {
+    "title": "TOEFL iBT Reading practice test online – free, with explanations",
+    "desc": "Free TOEFL iBT Reading practice (Read in Daily Life and Academic Passage): {n} original questions on {u} passages, instant scoring and an explanation for every answer. No sign-up.",
+    "h1": "TOEFL Reading practice: daily-life texts and academic passages",
+    "lead": "Each set is one short passage in the style of the new TOEFL iBT Reading section (format from January 2026), followed by its multiple-choice questions. Read the passage, answer, then read the explanation.",
+    "facts": ["One passage per set", "{n} questions on {u} passages", "Explanation for every answer", "Free · no sign-up"],
+    "passage": "Passage",
+    "tipsH": "How to read TOEFL passages faster",
+    "tips": ["Read the questions first, then skim the passage for the answers. For NOT or EXCEPT questions, cross out every option that the passage mentions.", "For vocabulary-in-context questions, reread the sentence around the word and try each option in its place; the meaning that fits the whole sentence wins.", "Do not pick an option just because it copies words from the passage; the correct answer usually <i>paraphrases</i> the text."],
+    "aboutH": "About these questions",
+    "about": "All passages and questions are original and written by the Lexkite team in the style of the TOEFL iBT Reading section. TOEFL and TOEFL iBT are registered trademarks of ETS; this practice is not endorsed by ETS.",
+    "fullH": "Want the full TOEFL practice?",
+    "full": "The Lexkite app also has Listening, Writing and Speaking tasks and Complete the Words practice, all in the new TOEFL format.",
+    "openApp": "Practise TOEFL in the app"
   }
 }

@@ -3,7 +3,8 @@
     "tools": "Kostenlose Englisch-Tools",
     "levelTest": "Englisch-Einstufungstest",
     "toeic": "TOEIC Part 5 üben",
-    "band": "IELTS Band Rechner"
+    "band": "IELTS Band Rechner",
+    "toefl": "TOEFL-Reading-Übungen"
   },
   "test": {
     "title": "Englisch-Einstufungstest kostenlos (CEFR A1–C2) – 15 Min., sofort",
@@ -156,5 +157,20 @@
     "honestH": "Was dieser Rechner kann und was nicht",
     "honest": "Er zeigt, wo ein Übungsergebnis wahrscheinlich liegt, ist aber kein offizieller Score. Writing- und Speaking-Bands brauchen eine Prüferin oder eine erfahrene Lehrkraft. Nutze das Ergebnis, um zu entscheiden, was du als Nächstes übst, und prüfe dein Niveau dann mit einem vollständigen Probetest unter Zeitdruck.",
     "otherTool": "Finde dein Englischniveau (A1–C2) mit dem kostenlosen Einstufungstest"
+  },
+  "toefl": {
+    "title": "TOEFL iBT Reading online üben – kostenlos, mit Erklärungen",
+    "desc": "Kostenlose Übungen für TOEFL iBT Reading (Read in Daily Life und Academic Passage): {n} Originalfragen zu {u} Texten, sofortige Auswertung und eine Erklärung zu jeder Antwort. Ohne Anmeldung.",
+    "h1": "TOEFL-Reading-Übungen: Alltagstexte und akademische Texte",
+    "lead": "Jeder Durchgang ist ein kurzer Text im Stil des neuen TOEFL-iBT-Reading-Teils (Format ab Januar 2026) mit den zugehörigen Multiple-Choice-Fragen. Lesen Sie den Text, antworten Sie und lesen Sie dann die Erklärung.",
+    "facts": ["Ein Text pro Durchgang", "{n} Fragen zu {u} Texten", "Erklärung zu jeder Antwort", "Kostenlos · ohne Anmeldung"],
+    "passage": "Text",
+    "tipsH": "So lesen Sie TOEFL-Texte schneller",
+    "tips": ["Lesen Sie zuerst die Fragen und überfliegen Sie dann den Text nach den Antworten. Streichen Sie bei NOT- oder EXCEPT-Fragen jede Option, die der Text nennt.", "Lesen Sie bei Vokabelfragen im Kontext den Satz um das Wort noch einmal und setzen Sie jede Option ein; die Bedeutung, die zum ganzen Satz passt, gewinnt.", "Wählen Sie keine Option nur, weil sie Wörter aus dem Text übernimmt; die richtige Antwort <i>umschreibt</i> den Text meist."],
+    "aboutH": "Zu diesen Fragen",
+    "about": "Alle Texte und Fragen sind Originale des Lexkite-Teams im Stil des TOEFL-iBT-Reading-Teils. TOEFL und TOEFL iBT sind eingetragene Marken von ETS; diese Übung wird nicht von ETS unterstützt.",
+    "fullH": "Sie möchten das komplette TOEFL-Training?",
+    "full": "Die Lexkite-App enthält außerdem Aufgaben zu Listening, Writing und Speaking sowie Complete-the-Words-Training, alles im neuen TOEFL-Format.",
+    "openApp": "TOEFL in der App üben"
   }
 }
