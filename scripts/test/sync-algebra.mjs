@@ -75,6 +75,13 @@ for (let i = 0; i < N; i++) {
     if (ga.ret || gb.ret) { const ra = ga.ret, rb = gb.ret; const rm = m.mergeRet(ra, rb); ok(S(rm) === S(m.mergeRet(rb, ra)) && S(m.mergeRet(rm, rm)) === S(rm), `#${i} ret: không giao hoán/luỹ đẳng`); }
   } catch (e) { ok(false, `#${i} gộp văng lỗi: ${String(e && e.message).slice(0, 120)}`); }
 }
+{ // từ trùng tên thuộc tính của Object.prototype vẫn là thẻ bình thường (kết quả gộp không kế thừa prototype): không mất, không biến thành prototype
+  const names = ['__proto__', 'constructor', 'toString', 'hasOwnProperty'], side = v => JSON.parse('{' + names.map(k => `${JSON.stringify(k)}:{"word":${JSON.stringify(k)},"vi":"${v}","added":${T0}}`).join(',') + '}');
+  for (const [a, b, why] of [[{}, side('x'), 'máy trống nhận'], [side('x'), {}, 'máy có gửi'], [side('x'), side('y'), 'hai máy cùng có']]) {
+    const r = m.mergeCards(a, b);
+    ok(names.every(k => Object.keys(r).includes(k) && r[k] && r[k].word === k) && Object.keys(r).length === names.length, `thẻ tên ${names.join('/')} (${why}) → còn đủ ${names.length} thẻ`);
+  }
+}
 for (const k of KNOWN) ok(knownSeen[k] > 0, `KNOWN "${k}" không còn phụ thuộc thứ tự trong ${N} ca → lỗi đã sửa, xoá "${k}" khỏi KNOWN`);
 console.log(fails ? `✗ sync-algebra: ${fails}/${n} kiểm lỗi` : `✓ sync-algebra: ${N} ca (${n} kiểm) – giao hoán, luỹ đẳng, kết hợp, không mất thẻ, gói cũ đọc được`);
 w.close(); process.exit(fails ? 1 : 0);
