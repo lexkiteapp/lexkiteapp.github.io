@@ -60,7 +60,7 @@ const page = (lang, name, body, translated, draft) => {
 </head>
 <body>
   <main class="doc"${draft && lang !== 'en' ? ' lang="en" dir="ltr"' : ''}>
-    <div class="lg"><a class="brand" href="${landingHref(draft ? 'en' : lang)}" style="padding:0"><img class="logo" src="/icons/icon.svg?v=3" alt=""><span class="wordmark">lex<b>kite</b></span></a>
+    <div class="lg"><a class="brand" href="${landingHref(draft ? 'en' : lang)}" style="padding:0"><img class="logo" src="/icons/icon.svg?v=3" width="32" height="32" alt=""><span class="wordmark">lex<b>kite</b></span></a>
       <div class="tbx">${themeSwitch(draft ? 'en' : lang)}${langSwitch({ lang, langHref: twin, label: FOOT[draft ? 'en' : lang][16] })}</div></div>
 ${translated ? `    <p class="tnote">${translated}</p>\n` : ''}${body.replace(/<table>/g, '<table tabindex="0">').split('\n').filter(Boolean).map(l => '    ' + l).join('\n')}
   </main>
