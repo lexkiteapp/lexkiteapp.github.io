@@ -215,7 +215,7 @@
   "mcq:comparing-a2#1": 2,
   "mcq:adjective-order-adverbs-b1#1": 2,
   "mcq:want-to-purpose-a2#2": 1,
-  "mcq:cleft-sentences-b2#1": 1,
+  "mcq:cleft-sentences-b2#1": 2,
   "mcq:literary-relative-comparison-c2#2": 2,
   "mcq:formal-linkers-c1#2": 1,
   "mcq:quantity-advanced#2": 1,
@@ -224,7 +224,7 @@
   "mcq:articles-generic-names-c2#2": 1,
   "mcq:questions#1": 1,
   "mcq:verb-complementation-c1#0": 1,
-  "mcq:phrasal-verbs-grammar#0": 1,
+  "mcq:phrasal-verbs-grammar#0": 2,
   "mcq:ellipsis-punctuation-parallel-c1#1": 2,
   "mcq:rhetoric-style-ambiguity-c2#1": 2,
   "mcq:ellipsis-punctuation-parallel-c1#3": 2,
@@ -232,8 +232,8 @@
   "mcq:future-forms#1": 1,
   "mcq:participle-clauses#1": 1,
   "mcq:rhetoric-style-ambiguity-c2#2": 2,
-  "mcq:participle-absolute-c1#1": 1,
-  "mcq:passive-advanced-c1#0": 1,
+  "mcq:participle-absolute-c1#1": 2,
+  "mcq:passive-advanced-c1#0": 2,
   "mcq:hedging#0": 1,
   "mcq:literary-relative-comparison-c2#1": 1,
   "mcq:narrative-voice-c2#1": 1,
@@ -241,7 +241,20 @@
   "mcq:compound-possessive-a2#1": 1,
   "mcq:there-is-empty-it#1": 1,
   "mcq:numbers-data-a2#2": 1,
-  "mcq:complex-sentences#2": 1
+  "mcq:complex-sentences#2": 2,
+  "mcq:sentences-word-order-a1#1": 1,
+  "mcq:subjunctive#2": 1,
+  "mcq:want-to-purpose-a2#0": 1,
+  "mcq:subject-verb-agreement#1": 1,
+  "mcq:ing-ed-adjectives-prepositions#2": 1,
+  "mcq:passive-advanced-c1#1": 1,
+  "mcq:conditionals-nuance-c2#2": 1,
+  "mcq:wh-questions-a1#2": 1,
+  "mcq:articles-generic-names-c2#1": 1,
+  "mcq:modals-obligation-advice#0": 1,
+  "mcq:linking-events-a2#1": 1,
+  "mcq:ed-s-endings#1": 1,
+  "mcq:noun-plurals#1": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -375,6 +388,12 @@
   },
   {
    "at": "2026-12-20",
+   "accepted": {
+    "grammar/mcq": 0
+   }
+  },
+  {
+   "at": "2026-12-22",
    "accepted": {
     "grammar/mcq": 0
    }
