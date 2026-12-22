@@ -335,7 +335,7 @@ items: [
 { type: 'table', title: 'Evidence about sleep patterns',
 instr: g.RTI[14], limit: 2,
 items: [
-{ n: 36, text: 'Laboratory experiment – the volunteers\' daily supply of ___ was restricted to ten hours', a: ['light'], cue: 'artificial light was limited to ten hours a day' },
+{ n: 36, text: 'Laboratory experiment – the volunteers\' daily supply of ___ was restricted to ten hours', a: ['light', 'artificial light'], cue: 'artificial light was limited to ten hours a day' },
 { n: 37, text: 'Laboratory experiment – during calm periods the body released a chemical connected with ___', a: ['relaxation'], cue: 'a hormone associated with relaxation' },
 { n: 38, text: 'Villages without electricity – a single night-time sleep, supplemented by a ___ in the daytime', a: ['nap'], cue: 'also nap during the day' },
 ] },
