@@ -7,7 +7,7 @@
     { part: 5, title: 'Incomplete Sentences', instr: g.TQR[2],
       groups: [ { type: 'mcq', instr: '', items: [
         { n: 101, q: 'Dr. Alvarez reviewed the clinical data ------- before approving the final report.', options: ['cautious', 'cautiousness', 'to care', 'carefully'], a: 3, cue: 'reviewed the clinical data',
-          explain: 'Cần trạng từ bổ nghĩa cho động từ "reviewed" → "carefully" (một cách cẩn thận). "careful" là tính từ, "care/carefulness" là danh từ.' },
+          explain: 'Cần trạng từ bổ nghĩa cho động từ "reviewed" → "carefully" (một cách cẩn thận). "cautious" là tính từ, "cautiousness" là danh từ, "to care" là động từ nguyên mẫu và sai nghĩa.' },
         { n: 102, q: 'Silverline Airways ------- three new routes to Southeast Asia last quarter.', options: ['launched', 'will launch', 'launches', 'is launching'], a: 0, cue: 'last quarter',
           explain: '"last quarter" (quý trước) chỉ quá khứ → quá khứ đơn "launched".' },
         { n: 103, q: 'Please forward any questions about the new travel policy ------- Ms. Delacroix in Human Resources.', options: ['at', 'to', 'from', 'with'], a: 1, cue: 'forward any questions',
@@ -123,8 +123,8 @@ Account Executive`,
 
 Orders placed before noon are delivered the same day within Da Lat and the next day to Ho Chi Minh City. -----(141)-----. The company also plans to offer weekly flower subscriptions -----(142)----- the end of the year.`,
           groups: [ { type: 'mcq', instr: g.TQR[6], items: [
-            { n: 139, q: '(139)', options: ['occasionally', 'exclusively', 'primarily', 'generally'], a: 1, cue: 'had sold its roses and lilies',
-              explain: 'Động từ “had sold” cần một trạng từ, đáp án đúng là “exclusively” (chỉ bán cho...). Các đáp án khác là trạng từ nhưng mang nghĩa không phù hợp: “occasionally” (thỉnh thoảng), “primarily” (chủ yếu), “generally” (nhìn chung).' },
+            { n: 139, q: '(139)', options: ['occasionally', 'exclusively', 'rarely', 'generally'], a: 1, cue: 'had sold its roses and lilies',
+              explain: 'Động từ “had sold” cần một trạng từ, đáp án đúng là “exclusively” (chỉ bán cho...). Các đáp án khác là trạng từ nhưng mang nghĩa không phù hợp: “occasionally” (thỉnh thoảng), “rarely” (hiếm khi), “generally” (nhìn chung).' },
             { n: 140, q: '(140)', options: ['possibility', 'possible', 'possibly', 'possibilities'], a: 1, cue: 'The online store makes that',
               explain: 'Cấu trúc "make + tân ngữ + tính từ" → "makes that possible" (biến điều đó thành có thể).' },
             { n: 141, q: '(141)', options: ['The company sources its roses from farms located in the highlands of Da Lat.', 'The online store allows customers to schedule same‑day delivery for orders placed before noon.', 'During the annual flower festival, local hotels report full occupancy, limiting event venue options.', 'Each bouquet is packed in a special box that keeps the flowers fresh for up to 48 hours.'], a: 3, cue: 'the next day to Ho Chi Minh City',
@@ -268,9 +268,9 @@ To address these concerns, Swiftline has provided its riders with waterproof gea
             { n: 158, q: g.TQR[3], options: ['A recent zoning amendment in Metro Manila', 'The inauguration of a bicycle manufacturing plant', 'The use of an alternative delivery vehicle', 'An increase in traditional retail shopping'], a: 2, cue: 'replacing small vans with electric cargo bikes',
               explain: 'Bài viết nói về việc các công ty giao hàng thay xe tải nhỏ bằng xe đạp chở hàng điện → phương tiện giao hàng thay thế.' },
             { n: 159, q: 'According to Mr. Santos, what is an advantage of cargo bikes?', options: ['They can transport hazardous materials safely.', 'They can make more deliveries in congested areas.', 'They are favored by teenage commuters.', 'They are assembled in overseas factories.'], a: 1, cue: 'In heavy traffic, a cargo bike can complete almost twice as many deliveries per day as a van',
-              explain: 'Khi kẹt xe, xe đạp chở hàng giao được gần gấp đôi số đơn so với xe tải. (A) ngược lại – chỉ chở được khoảng 150 kg.' },
+              explain: 'Khi kẹt xe, xe đạp chở hàng giao được gần gấp đôi số đơn so với xe tải. Bài không nhắc đến việc chở hàng nguy hiểm.' },
             { n: 160, q: 'What has Swiftline done to respond to concerns about its riders?', options: ['It has shortened their regular working hours.', 'It has built additional protected bike lanes.', 'It has increased their monthly salaries significantly.', 'It has required them to receive safety training.'], a: 3, cue: 'requires them to complete a two-day safety course',
-              explain: 'Công ty yêu cầu tài xế hoàn thành khóa đào tạo an toàn, vì vậy đáp án đúng là “It has required them to receive safety training.” Các lựa chọn khác mô tả các biện pháp khác (rút ngắn giờ làm, xây làn xe đạp, tăng lương) không được đề cập trong đoạn văn.' }
+              explain: 'Công ty yêu cầu tài xế hoàn thành khóa đào tạo an toàn, vì vậy đáp án đúng là “It has required them to receive safety training.” Các lựa chọn khác mô tả các biện pháp khác (rút ngắn giờ làm, tăng lương) không được đề cập; làn xe đạp được bảo vệ mới chỉ là kế hoạch đến 2028, chưa được xây.' }
           ] } ] },
         { title: 'Online chat discussion', text:
 `Celeste Moreau [10:02 A.M.]: Good morning, everyone. Just a reminder that the Ortega Hotels presentation has been moved up to Thursday.
@@ -437,7 +437,7 @@ Wednesday, June 26 | 1:00 P.M.–5:00 P.M. | Aiko Tanaka | 6`,
             { n: 183, q: 'A night-shift employee who has not registered yet wants to take the course with Ms. Tanaka. On which date will he most likely attend?', options: ['June 10', 'June 14', 'June 26', 'June 18'], a: 2, cue: 'Employees on the night shift should choose an afternoon session',
               explain: 'Buổi chiều do Aiko Tanaka dạy chỉ có vào ngày 26/6; các ngày 10/6, 14/6 và 18/6 không phải buổi chiều của cô ấy.' },
             { n: 184, q: 'What is suggested about the June 11 session?', options: ['It will be taught by Ms. Lee.', 'It will be moved to a later week.', 'Eight employees have signed up for it.', 'It is intended for night‑shift workers.'], a: 2, cue: 'Sessions are limited to eight participants',
-              explain: 'Câu trả lời đúng vì bảng lịch cho ngày 11/6 còn 0 chỗ, nghĩa là đã có 8 người đăng ký. Lựa chọn A sai vì buổi học do Marcus Bell giảng dạy, không phải ông Anderson.' },
+              explain: 'Câu trả lời đúng vì bảng lịch cho ngày 11/6 còn 0 chỗ, nghĩa là đã có 8 người đăng ký. Lựa chọn A sai vì buổi học do Marcus Bell giảng dạy, không phải Ms. Lee.' },
             { n: 185, q: 'According to the memo, what will happen to employees who do not complete recertification by June 30?', options: ['They will be given different tasks for a period of time.', 'They will need to cover the training fees personally.', 'They will forfeit their safety insurance benefits.', 'They will be obliged to sit a written test.'], a: 0, cue: 'will be temporarily reassigned to duties that do not involve operating a forklift',
               explain: '"temporarily reassigned to duties that do not involve operating a forklift" = tạm thời chuyển sang công việc không lái xe nâng → được giao nhiệm vụ khác một thời gian. Memo không nhắc đến tự trả phí, mất bảo hiểm hay thi viết.' }
           ] } ] },
@@ -531,7 +531,7 @@ Customer Accounts`,
             { n: 191, q: "Which plan does Mr. Brandt offer to switch Ms. Zhou's order to?", options: ['Standard', 'Premium', 'Deluxe', 'Advanced'], a: 1, cue: 'Large floor plants (over 1.5 meters tall) are available only with the Premium plan',
               explain: 'Kết hợp ba văn bản: phiếu đặt hàng xin thêm hai cây cọ cao khoảng 2 mét; bảng giá ghi cây lớn trên 1,5 mét "available only with the Premium plan"; email nói các cây này chỉ có ở gói cao hơn → gói Premium. Standard là gói cô đang chọn.' },
             { n: 192, q: 'If Ms. Zhou keeps her current plan, how much will she pay for the first year of the agreement?', options: ['$1,560', '$1,760', '$2,000', '$3,200'], a: 1, cue: 'Customers who sign a twelve-month agreement receive one month free',
-              explain: 'Hợp đồng 12 tháng có ưu đãi một tháng miễn phí, vì vậy khách chỉ trả 11 tháng × $160 = $1,760. Các mức giá khác là tổng cho 12 tháng hoặc cho gói Premium, vì vậy chúng không đúng.' },
+              explain: 'Hợp đồng 12 tháng có ưu đãi một tháng miễn phí, vì vậy khách chỉ trả 11 tháng × $160 = $1,760. Nếu trả đủ 12 tháng sẽ là $1,920; các mức còn lại không khớp với gói Standard.' },
             { n: 193, q: 'What is suggested about Leafline Office Plants?', options: ['It changes its delivery schedule at certain times of the year.', 'It charges extra for decorative pots.', 'It replaces unhealthy plants for a small fee.', 'It has recently moved to Ridgeway Avenue.'], a: 0, cue: 'does not work on Mondays in September because of our seasonal stock deliveries',
               explain: 'Email cho biết đội giao hàng "does not work on Mondays in September" vì nhận hàng theo mùa → lịch giao hàng thay đổi vào một số thời điểm trong năm. Chậu trang trí và thay cây yếu đều miễn phí; Ridgeway Avenue là địa chỉ của khách hàng.' },
             { n: 194, q: 'In the e-mail, the word "suit" in paragraph 1, line 5, is closest in meaning to', options: ['dress', 'request', 'follow', 'fit'], a: 3, cue: 'that would suit the space under your current plan',
@@ -589,7 +589,7 @@ Note: Departure from Pier 4, Old Town. Boarding begins 30 minutes before departu
             { n: 197, q: 'In the e-mail, the word "provided" in paragraph 1, line 2, is closest in meaning to', options: ['predicted', 'allowed', 'supplied', 'returned'], a: 2, cue: 'we would like dinner to be provided for everyone',
               explain: '"dinner to be provided for everyone" = bữa tối được cung cấp cho mọi người → "supplied". Nghĩa "provided (that)" = với điều kiện, hay "allowed" (cho phép) không hợp; "predicted", "returned" sai nghĩa.' },
             { n: 198, q: 'Why was the Osprey most likely chosen for the Solis Analytics event?', options: ['It has the highest hourly rate among the boats.', 'It offers a private cabin for the organizer.', 'It can hold all of the expected guests.', 'It departs from a pier located in the city center.'], a: 2, cue: 'We expect about 45 employees',
-              explain: 'Câu trả lời đúng vì Osprey có sức chứa 60 khách, đáp ứng đủ 45 nhân viên dự kiến; các đặc điểm khác như giá thấp hơn, có sàn dốc hoặc cảng gần Linwood không được nêu là tiêu chí chọn.' },
+              explain: 'Câu trả lời đúng vì Osprey có sức chứa 60 khách, đáp ứng đủ 45 nhân viên dự kiến; Osprey không phải thuyền đắt nhất (Albatross $600/giờ), bài không nhắc phòng riêng, và mọi chuyến đều khởi hành từ Pier 4.' },
             { n: 199, q: "What is suggested about Ms. Duarte's request to be picked up closer to her office?", options: ['It could not be accommodated.', 'It was approved with a discount.', 'It was forwarded to the shipping department.', 'It caused a change in the payment terms.'], a: 0, cue: 'Note: Departure from Pier 4, Old Town.',
               explain: 'Kết hợp ba văn bản: email xin đón gần Linwood; tờ quảng cáo nói "All charters depart from Pier 4 in the Old Town district"; biên lai vẫn ghi khởi hành từ Pier 4, Old Town và không có phí đón thêm → yêu cầu không được đáp ứng. Ngày sự kiện vẫn là 20/6.' },
             { n: 200, q: 'At what time can the Solis Analytics guests begin boarding on June 20?', options: ['6:45 P.M.', '5:15 P.M.', '6:15 P.M.', '5:30 P.M.'], a: 3, cue: 'Boarding begins 30 minutes before departure',

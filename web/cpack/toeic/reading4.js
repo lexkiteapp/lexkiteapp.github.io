@@ -21,7 +21,7 @@
         { n: 107, q: 'Please ------- the attached form and return it to the payroll department by Friday.', options: ['completion', 'completely', 'complete', 'completing'], a: 2, cue: 'Please ------- the attached form',
           explain: 'Câu mệnh lệnh lịch sự "Please + V nguyên mẫu" và song song với "return" → "complete" (điền đầy đủ). "completion" là danh từ; "completely" là trạng từ; "completing" không đứng sau "Please" trong câu mệnh lệnh.' },
         { n: 108, q: 'The board of directors will vote on the proposed merger ------- its next meeting.', options: ['in', 'at', 'on', 'for'], a: 1, cue: 'its next meeting',
-          explain: 'Với các sự kiện như cuộc họp, hội nghị, ta dùng "at" → "at its next meeting" (tại cuộc họp tới). "in", "on", "for" không đi với "meeting" theo nghĩa "tại sự kiện".' },
+          explain: 'Với các sự kiện như cuộc họp, hội nghị, ta dùng "at" → "at its next meeting" (tại cuộc họp tới). "on" và "for" không hợp; "in" thường dùng khi nói ở bên trong cuộc họp (be in a meeting), ít tự nhiên hơn ở đây.' },
         { n: 109, q: 'Due to high demand, the limited-edition sneakers sold out ------- two hours of their release.', options: ['within', 'among', 'since', 'toward'], a: 0, cue: 'two hours of their release',
           explain: '"within + khoảng thời gian (+ of + mốc)" = trong vòng → bán hết trong vòng hai giờ kể từ khi phát hành. "among" dùng cho nhóm đối tượng; "since" đi với mốc thời gian và thì hoàn thành; "toward" chỉ phương hướng.' },
         { n: 110, q: 'Each department head is required to submit a ------- budget by the end of October.', options: ['revise', 'revises', 'revised', 'revision'], a: 2, cue: 'a ------- budget',
@@ -37,7 +37,7 @@
         { n: 115, q: 'All new equipment must be ------- by a qualified technician before it is used.', options: ['inspecting', 'inspection', 'inspects', 'inspected'], a: 3, cue: 'must be ------- by a qualified technician',
           explain: 'Thiết bị "được kiểm tra" bởi kỹ thuật viên ("by" chỉ tác nhân) → bị động "must be inspected". "inspecting" mang nghĩa chủ động; "inspection" là danh từ; "inspects" không đứng sau "be".' },
         { n: 116, q: 'The company\'s profits rose ------- after it began selling its products online.', options: ['important', 'importance', 'significantly', 'indicate'], a: 2, cue: 'profits rose',
-          explain: 'Cần trạng từ bổ nghĩa cho động từ "rose" (tăng) → "significantly" (đáng kể). "significant" là tính từ; "significance" là danh từ; "signify" là động từ.' },
+          explain: 'Cần trạng từ bổ nghĩa cho động từ "rose" (tăng) → "significantly" (đáng kể). "important" là tính từ; "importance" là danh từ; "indicate" là động từ – không bổ nghĩa cho "rose".' },
         { n: 117, q: 'Thornbury Bank offers ------- interest rates on savings accounts for first-time customers.', options: ['competitive', 'competition', 'compete', 'competitively'], a: 0, cue: '------- interest rates',
           explain: 'Trước cụm danh từ "interest rates" cần tính từ → "competitive" (cạnh tranh, hấp dẫn). "competition" là danh từ; "compete" là động từ; "competitively" là trạng từ, không bổ nghĩa cho danh từ.' },
         { n: 118, q: 'Mr. Park has agreed to ------- the client dinner in place of the regional manager.', options: ['hosted', 'host', 'hosting', 'hosts'], a: 1, cue: 'has agreed to',
@@ -257,7 +257,7 @@ Lena Hoffmann [3:31 P.M.]: Good news. The ballroom is free on the 14th, and they
 Nadia Farouk [3:32 P.M.]: Perfect. I'll send them the deposit today.`,
           groups: [ { type: 'mcq', instr: g.TQR[4], items: [
             { n: 161, q: 'What problem does Ms. Farouk report?', options: ['Some invitations were sent twice.', 'A product demonstration was postponed.', 'An event space is no longer available.', 'A hotel increased its room rates.'], a: 2, cue: 'The venue for our product demo in Tucson just canceled.',
-              explain: 'Địa điểm tổ chức buổi giới thiệu sản phẩm hủy vì đặt trùng hội trường ngày 14 → không còn địa điểm sự kiện. Thư mời đã được gửi từ tuần trước (nên "not sent" sai); buổi giới thiệu chưa diễn ra nên không thể "failed".' },
+              explain: 'Địa điểm tổ chức buổi giới thiệu sản phẩm hủy vì đặt trùng hội trường ngày 14 → không còn địa điểm sự kiện. Thư mời được gửi tuần trước, không có chuyện gửi hai lần; buổi giới thiệu không bị hoãn; không nhắc đến giá phòng khách sạn.' },
             { n: 162, q: 'At 3:16 P.M., what does Ms. Hoffmann mean when she writes, "I\'m on it"?', options: ['She will contact the hotel.', 'She is attending the event.', 'She is in the ballroom.', 'She has already sent an e-mail.'], a: 0, cue: 'Could you call her?',
               explain: 'Nadia vừa hỏi "Could you call her?" (gọi cho quản lý sự kiện của khách sạn được không?) → "I\'m on it" nghĩa là "tôi làm ngay đây", tức cô sẽ liên hệ khách sạn; lúc 3:31 cô báo lại kết quả. Câu này không có nghĩa đen là đang ở trong phòng tiệc; người đề nghị soạn email là Gustavo.' },
             { n: 163, q: 'What does Mr. Reyes offer to do?', options: ['Visit the hotel', 'Pay a deposit', 'Reduce the guest list', 'Write to the guests'], a: 3, cue: 'I can draft an e-mail with the new address',
@@ -318,7 +318,7 @@ Shredtrail Services will collect the contents of the bins every other Wednesday,
 The small desk shredders currently in use will be retired at the end of February. If you have a large volume of files to discard, such as when closing a case, please contact me in advance so that additional bins can be arranged.`,
           groups: [ { type: 'mcq', instr: 'Questions 170-171 refer to the following memo.', items: [
             { n: 170, q: g.TQR[11], options: ['To ask employees to submit expense reports', 'To announce a new way of disposing of documents', 'To request maintenance for the office coffee machine', 'To inform staff about upcoming holiday schedule'], a: 1, cue: 'Starting next month, Brannock Legal Group will use a professional shredding service',
-              explain: 'Bản ghi nhớ thông báo công ty sẽ dùng dịch vụ hủy tài liệu chuyên nghiệp, vì vậy mục đích là công bố cách mới để tiêu hủy tài liệu; các đáp án khác đề cập đến nhắc nhở tái chế, giới thiệu quản lý mới hoặc sửa máy cắt giấy, không phù hợp.' },
+              explain: 'Bản ghi nhớ thông báo công ty sẽ dùng dịch vụ hủy tài liệu chuyên nghiệp, vì vậy mục đích là công bố cách mới để tiêu hủy tài liệu; các đáp án khác đề cập đến báo cáo chi phí, sửa máy pha cà phê hoặc lịch nghỉ lễ, không phù hợp.' },
             { n: 171, q: 'In the memo, the word "retired" in paragraph 3, line 1, is closest in meaning to', options: ['stored', 'returned', 'withdrawn from service', 'rested'], a: 2, cue: 'will be retired at the end of February',
               explain: '"The small desk shredders… will be retired" nghĩa là các máy hủy để bàn sẽ bị loại bỏ, ngừng sử dụng → "withdrawn from service". Nghĩa "nghỉ hưu/nghỉ ngơi" chỉ dùng cho người; máy không được cất đi hay trả lại theo nội dung bản ghi nhớ.' }
           ] } ] },
@@ -383,7 +383,7 @@ Customer Support Manager, Larchmont Insurance`,
             { n: 179, q: 'In the e-mail, the word "entitles" in paragraph 2 is closest in meaning to', options: ['describes', 'names', 'requires', 'allows'], a: 3, cue: 'booking this far ahead entitles us to a discount',
               explain: '"entitle sb to sth" = cho ai quyền được hưởng cái gì → "booking this far ahead entitles us to a discount" (đặt sớm như vậy cho chúng tôi quyền được giảm giá) ≈ "allows". "names" (đặt tên) là nghĩa khác của "entitle" (đặt tiêu đề) nhưng không hợp ngữ cảnh; "requires" và "describes" sai nghĩa.' },
             { n: 180, q: 'What does Mr. Baek ask about one of his team members?', options: ['Whether she can postpone her participation', 'Whether she can work from home on that day', 'Whether she can join a different activity', 'Whether she can get a medical exemption'], a: 2, cue: 'Is there an alternative activity she could take part in at the same location?',
-              explain: 'Trong thư, ông Baek hỏi về một hoạt động thay thế cho thành viên bị thương; vì vậy câu hỏi đúng là liệu cô ấy có thể tham gia hoạt động khác. Các đáp án còn lại hỏi về việc đưa người thân, đến muộn hoặc nhận hoàn tiền, không liên quan tới nội dung câu hỏi.' }
+              explain: 'Trong thư, ông Baek hỏi về một hoạt động thay thế cho thành viên bị thương; vì vậy câu hỏi đúng là liệu cô ấy có thể tham gia hoạt động khác. Các đáp án còn lại hỏi về việc hoãn tham gia, làm việc ở nhà hoặc xin miễn vì lý do y tế, không liên quan tới nội dung câu hỏi.' }
           ] } ] },
         { title: 'Brochure and E-mail', text:
 `Thistlecombe Maritime Museum
@@ -425,7 +425,7 @@ Events Coordinator, Varrow Foundation`,
             { n: 184, q: "How will the museum most likely respond to Ms. Okafor-Lindqvist's second question?", options: ['Photography is not permitted in the Harbor Gallery.', 'All event bookings require a deposit of twenty percent.', 'Board members must submit a written proposal for the dinner.', 'Only Driftwood Kitchen may cater events.'], a: 3, cue: 'Catering is provided exclusively by our partner, Driftwood Kitchen.',
               explain: 'Đáp án đúng là “Only Driftwood Kitchen may cater events” vì tài liệu cho biết dịch vụ ăn uống chỉ do đối tác Driftwood Kitchen cung cấp. Các đáp án khác (cấm ảnh, yêu cầu đặt cọc, yêu cầu đề xuất) không phản ánh chính sách này.' },
             { n: 185, q: 'What is suggested about the tour Ms. Okafor-Lindqvist asks about?', options: ['It can take place at no extra cost.', 'It must be reserved by a board member.', 'It is available only on weekday mornings.', 'It must start before the dinner begins.'], a: 0, cue: "Event guests may tour the museum's main exhibition halls free of charge until 8:00 P.M.",
-              explain: 'Câu đúng khẳng định chuyến tham quan có thể diễn ra mà không tính phí thêm, dựa trên thông tin “free of charge until 8:00 P.M.” trong văn bản. Các câu còn lại đưa ra yêu cầu đặt chỗ, thời gian giới hạn hoặc thời điểm sau bữa tối, những thông tin không có trong đoạn, vì vậy chúng sai.' }
+              explain: 'Câu đúng khẳng định chuyến tham quan có thể diễn ra mà không tính phí thêm, dựa trên thông tin “free of charge until 8:00 P.M.” trong văn bản. Các câu còn lại đưa ra yêu cầu thành viên hội đồng phải đặt, chỉ có buổi sáng ngày thường hoặc bắt buộc bắt đầu trước bữa tối, những thông tin không có trong đoạn, vì vậy chúng sai.' }
           ] } ] },
         { title: 'Notice, Form and E-mail', text:
 `Ashgrove Community Centre – Room Rentals
@@ -595,7 +595,7 @@ Payment due by October 15`,
             { n: 199, q: 'In the e-mail, the word "issue" in paragraph 2, line 4, is closest in meaning to', options: ['discuss', 'raise', 'send out', 'examine'], a: 2, cue: 'Could you please issue a corrected invoice?',
               explain: '"issue a corrected invoice" nghĩa là lập và gửi hóa đơn đã chỉnh sửa → "send out". Nghĩa "thảo luận", "nêu ra (vấn đề)" hay "xem xét" không hợp với tân ngữ "invoice".' },
             { n: 200, q: 'What is suggested about the plant Mr. Jang mentions near the kitchen?', options: ['It arrived in July.', 'It is one of six of its kind in the office.', 'It is the smallest plant in the office.', 'It will be charged extra on the invoice.'], a: 1, cue: 'Peace lily | 6 | $9 | $54',
-              explain: 'Kết hợp e-mail và hóa đơn: cây bị rụng lá là một cây lan ý ("one of the peace lilies"); hóa đơn cho thấy công ty thuê 6 cây lan ý → đây là một trong sáu cây cùng loại. Cây thêm vào tháng 8 là cọ Kentia; lan ý cỡ trung, không phải lớn nhất; không có thông tin sẽ xóa khỏi hóa đơn.' }
+              explain: 'Kết hợp e-mail và hóa đơn: cây bị rụng lá là một cây lan ý ("one of the peace lilies"); hóa đơn cho thấy công ty thuê 6 cây lan ý → đây là một trong sáu cây cùng loại. Cây thêm vào tháng 8 là cọ Kentia; không có thông tin cây nào đến vào tháng 7; lan ý cỡ trung, không phải cây nhỏ nhất; không có thông tin sẽ tính thêm phí.' }
           ] } ] }
       ] }
   ] });

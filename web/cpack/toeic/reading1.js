@@ -170,7 +170,7 @@ If you have any questions, please contact Ms. Ingrid Sauer, who will -----(146)-
               explain: '"more + trạng từ" bổ nghĩa cho động từ "respond" → "more efficiently" (hiệu quả hơn).' },
             { n: 144, q: '(144)', options: ['so that', 'whereas', 'before', 'despite'], a: 2, cue: 'they begin using the system',
               explain: 'Phải dự đào tạo TRƯỚC KHI bắt đầu dùng hệ thống → "before". "despite" không đi với mệnh đề; "so that", "whereas" sai nghĩa.' },
-            { n: 145, q: '(145)', options: ['Please review the new ticketing guidelines on the intranet by March 28.', 'Please sign up for one of these sessions on the shared calendar by March 28.', 'Please update your contact information in the system before the training begins.', 'Please confirm your attendance by replying to this memo no later than March 28.'], a: 1, cue: 'Sessions will be held on April 2 and April 3',
+            { n: 145, q: '(145)', options: ['Please review the new ticketing guidelines on the intranet by March 28.', 'Please sign up for one of these sessions on the shared calendar by March 28.', 'Please update your contact information in the system before the training begins.', 'Please return your old headsets to the IT desk by March 28.'], a: 1, cue: 'Sessions will be held on April 2 and April 3',
               explain: 'Câu trước nêu hai buổi đào tạo; câu (B) hướng dẫn đăng ký "one of these sessions" → nối tiếp tự nhiên.' },
             { n: 146, q: '(146)', options: ['achieve', 'consist', 'appeal', 'oversee'], a: 3, cue: 'the transition',
               explain: '"oversee the transition" = giám sát quá trình chuyển đổi. "consist" và "appeal" là nội động từ; "achieve the transition" không hợp nghĩa.' }
@@ -267,7 +267,7 @@ Questions may be directed to Ahmed Farouk, Building Manager, at extension 201.`,
             { n: 160, q: 'What is indicated about the fire alarm test?', options: ['It will last about an hour.', 'It will take place in the morning.', 'Tenants may remain inside the building.', 'It is held every month.'], a: 2, cue: 'Tenants do NOT need to leave the building',
               explain: 'Người thuê KHÔNG cần rời tòa nhà → được ở lại bên trong. Còi kêu khoảng 10 phút, lúc 14h (buổi chiều).' },
             { n: 161, q: 'What will happen to suites that fail the inspection?', options: ['They will be required to submit a compliance report within 30 days.', 'They will be given a list of required repairs.', 'They will receive a notice of violation and a penalty charge.', 'Their access cards will be deactivated until the issues are resolved.'], a: 1, cue: 'a written report listing the items that must be corrected',
-              explain: 'Văn phòng không đạt sẽ nhận báo cáo liệt kê các hạng mục phải khắc phục trong 30 ngày. "30 days" là hạn sửa chữa, không phải đóng cửa.' }
+              explain: 'Văn phòng không đạt sẽ nhận báo cáo liệt kê các hạng mục phải khắc phục trong 30 ngày. "30 days" là hạn sửa các hạng mục, không phải hạn nộp báo cáo tuân thủ.' }
           ] } ] },
         { title: 'Article', text:
 `Riverside Bookshop Turns a New Page
@@ -389,7 +389,7 @@ Operations Manager, Bluewater Travel`,
             { n: 178, q: 'How much will Ms. Haddad most likely pay for the October 5 workshop before any refund is applied?', options: ['$144', '$180', '$200', '$162'], a: 1, cue: 'receive a 10% discount',
               explain: 'Lớp 5/10 (Leading Remote Teams) giá $200; cô là thành viên Alumni Network nên giảm 10% → $200 − $20 = $180.' },
             { n: 179, q: 'Why does Ms. Haddad want to cancel a registration?', options: ['She is moving to a new city.', 'She believes the workshop is too short.', 'The workshop is fully booked.', 'She has a conflict with a business event.'], a: 3, cue: 'attending a trade fair in Osaka',
-              explain: 'Cô hủy đăng ký vì tuần đó phải tham dự hội chợ thương mại ở Osaka, nên đáp án (D) đúng. Đáp án (C) sai vì hội thảo không bị hủy.' },
+              explain: 'Cô hủy đăng ký vì tuần đó phải tham dự hội chợ thương mại ở Osaka, nên đáp án (D) đúng. Đáp án (C) sai vì không có thông tin lớp đã kín chỗ.' },
             { n: 180, q: "What is suggested about Ms. Haddad's cancellation?", options: ["It meets the institute's deadline for a full refund.", 'It will be denied a refund under the institute\'s cancellation rules.', 'It refers to the September 21 workshop on business writing.', 'It was mailed directly to Ms. Petrenko by the registration office.'], a: 0, cue: 'at least seven days before a workshop',
               explain: 'Email gửi ngày 30/9, lớp Budgeting diễn ra 12/10 (trước 12 ngày) → thỏa điều kiện hủy trước ít nhất 7 ngày để được hoàn tiền đầy đủ.' }
           ] } ] },
@@ -419,7 +419,7 @@ The space was spotless, and the natural light from the large windows was excelle
               explain: '"All rentals include basic lighting kits" → mọi phòng đều có bộ đèn cơ bản. Chỉ Studio C có bếp; phòng thay đồ chỉ miễn phí khi thuê từ cả ngày trở lên; có thể thuê theo giờ hoặc nửa ngày.' },
             { n: 182, q: "How much did Ms. Benavides' team most likely pay for the studio rental?", options: ['$340', '$500', '$560', '$680'], a: 2, cue: 'We booked the space for a half day',
               explain: 'Kết hợp hai văn bản: nhóm cần bếp → Studio C (trang web: "with kitchen set"); thuê nửa ngày $440 + thêm 1 giờ theo giá giờ $120 = $560. $800 là giá cả ngày mà quản lý đã không tính.' },
-            { n: 183, q: "What is suggested about Ms. Benavides' team?", options: ['They were billed for the studio’s sound system.', 'They did not receive free use of the dressing room.', 'They had to pay an additional charge for the lighting kit.', 'They did not conduct a podcast interview in the studio.'], a: 1, cue: 'Bookings of a full day or more receive free use of our dressing room',
+            { n: 183, q: "What is suggested about Ms. Benavides' team?", options: ['They were billed for the studio’s sound system.', 'They did not receive free use of the dressing room.', 'They had to pay an additional charge for the lighting kit.', 'They rented camera equipment from the front desk.'], a: 1, cue: 'Bookings of a full day or more receive free use of our dressing room',
               explain: 'Kết hợp hai văn bản: trang web cho dùng phòng thay đồ miễn phí khi thuê "a full day or more", còn bài đánh giá cho biết nhóm chỉ thuê nửa ngày (cộng thêm 1 giờ) → không được miễn phí phòng thay đồ. Thiết bị máy ảnh cho thuê đã hết nên họ không thuê được.' },
             { n: 184, q: 'In the online review, the word "ran" in paragraph 1 is closest in meaning to', options: ['continued', 'hurried', 'operated', 'managed'], a: 0, cue: 'the session ran long',
               explain: '"the session ran long" = buổi chụp kéo dài hơn dự kiến → "continued". "operated/managed" (vận hành, quản lý) và "hurried" (chạy vội) là các nghĩa khác của "run", không hợp ngữ cảnh thời gian.' },
@@ -592,7 +592,7 @@ Total paid | $291.00`,
             { n: 199, q: 'In the e-mail, the word "regular" in paragraph 1 is closest in meaning to', options: ['usual', 'balanced', 'frequent', 'standard-sized'], a: 0, cue: 'Our regular van is being repaired',
               explain: '"Our regular van" = chiếc xe tải công ty vẫn thường dùng → "usual". "frequent" (thường xuyên xảy ra), "balanced" (cân đối) hay "standard-sized" (cỡ tiêu chuẩn) không hợp với ngữ cảnh.' },
             { n: 200, q: 'What is suggested about Mr. Volkov?', options: ['He was the event coordinator for the catering firm.', 'He drove the van only on July 19.', 'He returned the van early in the morning on the 19th.', 'He requested a larger vehicle for the following week.'], a: 1, cue: 'Additional driver (1 day)',
-              explain: 'Kết hợp hai văn bản: e-mail cho biết Mr. Volkov lái xe "on the second day" (19/7), và biên lai chỉ tính "Additional driver (1 day)" → ông chỉ lái ngày 19/7. Xe được trả lúc 8:40 tối, và e-mail cho thấy ông là bếp trưởng, không phải chủ công ty.' }
+              explain: 'Kết hợp hai văn bản: e-mail cho biết Mr. Volkov lái xe "on the second day" (19/7), và biên lai chỉ tính "Additional driver (1 day)" → ông chỉ lái ngày 19/7. Xe được trả lúc 8:40 tối, và e-mail cho thấy ông là bếp trưởng, không phải điều phối viên sự kiện.' }
           ] } ] }
       ] }
   ] });
