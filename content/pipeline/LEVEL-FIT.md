@@ -7,6 +7,7 @@
 | read | 146 | 19 | 99.3 % |
 | readtest | 90 | 36 | 97.5 % |
 | listen | 80 | 15 | 99.2 % |
+| cam | 72 | 28 | 99.2 % |
 
 ## Bài đỏ (xếp theo % trong cấp tăng dần)
 
@@ -40,45 +41,73 @@
 | readtest:gt5#1 | B1 | 96.7 % | allowance, beneath, closure, instalments |
 | listen:t11p1 | B1 | 96.8 % | confirmation |
 | listen:t14p1 | B1 | 96.8 % | staffing |
+| cam:a2-t6#listen | a2 | 96.9 % | cardboard, delay, delayed, excuse, minutes |
 | read:street-food | A2 | 96.9 % | enjoyable, minutes, stalls |
+| cam:a2-t3#listen | a2 | 97.0 % | chess, excuse, helmet, lakeside, minutes, pharmacy, ruby, strike |
 | listen:t20p1 | B1 | 97.1 % | confirmation, slot |
 | readtest:gt2#1 | B1 | 97.1 % | broadband |
+| cam:a2-t5#rw | a2 | 97.1 % | backward, cancelled, chess, ruby, sensor |
 | readtest:rt11#1 | B2 | 97.2 % | cocoons, wearers |
 | read:fast-fashion | B1 | 97.2 % | dyeing, sheds, synthetic |
+| cam:a2-t4#listen | a2 | 97.2 % | brakes, fee, found |
 | readtest:rt3#1 | B1-B2 | 97.3 % | botanists, ephemerals |
 | listen:t15p1 | B1 | 97.3 % | convictions, renew |
 | readtest:rt6#2 | B2 | 97.3 % | hydrologist |
 | read:interview-prep | B1 | 97.4 % | interviewer, interviewers |
 | readtest:rt9#2 | B2 | 97.4 % | biologically, cholera |
+| cam:a2-t1#rw | a2 | 97.4 % | grant, minutes, renew, stalls, strict |
+| cam:b1-t6#rw | b1 | 97.5 % | swap |
 | read:learning-to-swim | A2 | 97.5 % | breathing, floating |
+| cam:a2-t10#listen | a2 | 97.5 % | delayed, excuse, minutes, ruby, spare |
 | readtest:gt4#2 | B1 | 97.8 % | alongside, vending |
 | readtest:gt3#2 | B1 | 97.9 % | courtyard, masks |
 | readtest:rt15#2 | B2 | 98.0 % | faded |
 | readtest:rt18#2 | B2 | 98.0 % | smallpox |
+| cam:a2-t5#listen | a2 | 98.1 % | kit, minutes, penguins, riding |
 | read:daily-walk | A2 | 98.1 % | minutes |
+| cam:a2-t3#rw | a2 | 98.1 % | envelopes, minutes, stall |
 | readtest:gt9#1 | B1 | 98.2 % | breed |
 | listen:t19p1 | B1 | 98.2 % | confirmation, reminder |
 | listen:t18p1 | B1 | 98.2 % | confirmation |
 | readtest:gt1#2 | B1 | 98.2 % | alongside |
 | read:a2-lost-phone | A2 | 98.2 % | found, minutes |
+| cam:a2-t2#rw | a2 | 98.3 % | chases, minutes, ruby, shelter, slide |
+| cam:a2-t4#rw | a2 | 98.3 % | council, float, helmet, sue |
+| cam:a2-t6#rw | a2 | 98.4 % | found, minutes, patches |
 | read:my-school-day | A1 | 98.4 % | yard |
+| cam:b1-t5#rw | b1 | 98.4 % | notifications |
 | read:at-the-market | A1 | 98.4 % | stalls |
+| cam:b1-t4#rw | b1 | 98.4 % | rental |
 | read:minimalism | B1 | 98.5 % | philosophers |
+| cam:a2-t10#rw | a2 | 98.5 % | minutes, puzzles, roses |
+| cam:b1-t5#listen | b1 | 98.5 % | chess, reminder |
 | readtest:gt9#3 | B2 | 98.6 % | undeniably |
+| cam:a2-t1#listen | a2 | 98.6 % | blanket, excuse, minutes |
 | listen:t12p1 | B1 | 98.6 % | plugs |
 | read:farmers-market | A2 | 98.6 % | minutes |
 | listen:t17p1 | B1 | 98.6 % | celery, reassuring |
 | readtest:gt8#3 | B2 | 98.7 % | glasshouses, reformers |
 | listen:t13p1 | B1 | 98.7 % | juniper |
+| cam:b1-t2#listen | b1 | 98.7 % | alongside, barrels |
+| cam:a2-t2#listen | a2 | 98.8 % | minutes, penguins |
 | read:smart-cities | B2 | 98.8 % | transparently |
 | readtest:rt3#2 | B2 | 98.8 % | sociologist |
+| cam:b1-t3#rw | b1 | 98.8 % | halfway, noon |
+| cam:b1-t6#listen | b1 | 98.9 % | halfway |
+| cam:b1-t4#listen | b1 | 98.9 % | otters |
+| cam:b1-t2#rw | b1 | 98.9 % | landlord |
+| cam:b1-t1#listen | b1 | 99.1 % | lakeside, reminder |
 | listen:t6p2 | B1+ | 99.2 % | glasshouses |
+| cam:b2-t6#listen | b2 | 99.3 % | rower |
 | read:remote-work | B1 | 99.3 % | hybrid |
+| cam:b2-t2#rw | b2 | 99.3 % | faded |
 | listen:t20p2 | B1+ | 99.3 % | hedge, ultraviolet |
 | listen:t2p1 | B1 | 99.4 % | tutor |
 | read:a2-new-neighbours | A2 | 99.5 % | found |
+| cam:b1-t7#listen | b1 | 99.5 % | worthwhile |
 | read:libraries-today | A2 | 99.6 % | pupils |
 | listen:t13p3 | B2 | 99.6 % | handover |
+| cam:b2-t4#rw | b2 | 99.6 % | unfounded |
 | readtest:gt3#3 | B2 | 99.6 % | locomotives |
 | listen:t20p3 | B2 | 99.7 % | unreliability |
 | listen:t7p2 | B1+ | 99.8 % | crags |
