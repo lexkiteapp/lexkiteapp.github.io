@@ -465,7 +465,7 @@ items: [
 { n: 38, q: g.TQL[51], options: ['At a software company', 'At a bank', 'At a hotel', 'At a medical clinic'], a: 3, cue: 'the new online booking system for the clinic',
 explain: 'Có các từ "clinic", "patients", "doctor", "appointments" → họ làm ở phòng khám. Công ty phần mềm là bên thứ ba (Lumen Web Solutions), không phải nơi họ làm.' },
 { n: 39, q: 'What problem does the woman report?', options: ['Patients are unable to schedule appointments.', 'Confirmation emails are not being sent.', 'The website displays error messages frequently.', 'The checkout form does not appear.'], a: 1, cue: "But the confirmation emails aren't being sent.",
-explain: 'Đáp B đúng vì phụ nữ nói rằng email xác nhận không được gửi. Các đáp A, C, D không phù hợp vì cô không đề cập tới việc bệnh nhân không chọn bác sĩ, tốc độ tải trang, hay trang thanh toán bị mất.' },
+explain: 'Đáp B đúng vì phụ nữ nói rằng email xác nhận không được gửi. Các đáp A, C, D không phù hợp vì cô không đề cập tới việc bệnh nhân không đặt được lịch hẹn, trang web thường xuyên báo lỗi, hay biểu mẫu thanh toán không hiện ra.' },
 { n: 40, q: "What does the man mean when he says, \"They told us that about the payment page last month too\"?", options: ['He wants to add a payment option.', 'He is satisfied with the developer.', 'He doubts the problem will be fixed on time.', 'He has already paid the developer.'], a: 2, cue: g.TQL[78],
 explain: 'Câu hàm ý: tháng trước bên phát triển cũng hứa sửa trang thanh toán (và có lẽ không làm đúng hẹn) → anh ấy nghi ngờ lần này họ sẽ sửa kịp hạn thứ Sáu. Người phụ nữ đáp "Fair enough" và đề xuất yêu cầu báo cáo tiến độ hằng ngày, xác nhận ý này.' },
 ] },
@@ -476,7 +476,7 @@ explain: 'Cuộc họp với khách hàng được dời từ thứ Ba sang th�
 { n: 42, q: 'What does the man say he will do on Tuesday morning?', options: ['Meet with a client', 'Give a presentation', 'Pick up a rental car', 'Pack for his trip'], a: 1, cue: 'I have a presentation here on Tuesday morning.',
 explain: '"I have a presentation here on Tuesday morning" → thuyết trình. Họp với khách hàng là vào thứ Tư ở Toronto.' },
 { n: 43, q: 'What will the woman send the man?', options: ['A payment confirmation', 'A restaurant menu', 'A supplier invoice', 'A revised travel schedule'], a: 3, cue: 'send you the updated itinerary within the hour',
-explain: 'Câu trả lời D đúng vì cô ấy sẽ gửi lịch trình du lịch đã được cập nhật. Các lựa chọn còn lại là biên lai, tờ rơi khách sạn hoặc hợp đồng, không được nhắc tới.' },
+explain: 'Câu trả lời D đúng vì cô ấy sẽ gửi lịch trình du lịch đã được cập nhật. Các lựa chọn còn lại là xác nhận thanh toán, thực đơn nhà hàng hoặc hóa đơn của nhà cung cấp, không được nhắc tới.' },
 ] },
 { type: 'mcq', instr: g.TQL[20],
 items: [

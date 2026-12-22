@@ -333,7 +333,7 @@ explain: 'Đáp án C đúng vì cô ấy nói \'The heating in my room doesn\'t
 { n: 33, q: 'Why is the woman concerned about waiting?', options: ['She is checking out soon.', 'She needs to prepare for a presentation.', 'She is expecting a visitor.', 'She has a dinner reservation.'], a: 1, cue: 'I have to prepare for a presentation tonight',
 explain: 'Bà không thể chờ một tiếng vì "I have to prepare for a presentation tonight" (phải chuẩn bị bài thuyết trình tối nay) → B. Không nhắc đến trả phòng, khách đến thăm hay đặt bàn ăn tối.' },
 { n: 34, q: 'What does the man offer to do?', options: ['Offer the woman a complimentary breakfast', 'Schedule a room cleaning', 'Provide the woman with extra pillows', 'Move the woman to a different room'], a: 3, cue: 'I can move you to a suite on the seventh floor at no extra charge',
-explain: 'Anh ấy đề nghị chuyển bà lên một phòng suite ở tầng 7 không tính thêm phí → D. "At no extra charge" (không tính thêm tiền) không có nghĩa là giảm giá – bẫy cho A.' },
+explain: 'Anh ấy đề nghị chuyển bà lên một phòng suite ở tầng 7 không tính thêm phí → D. "At no extra charge" chỉ là đổi phòng không tính thêm tiền; anh không nhắc tới bữa sáng miễn phí, dọn phòng hay thêm gối.' },
 ] },
 { type: 'mcq', instr: g.TQL[17],
 items: [
@@ -356,7 +356,7 @@ explain: 'Hannah nói “I’ll have some quotes for you by Friday”, vì vậy
 { type: 'mcq', instr: g.TQL[19],
 items: [
 { n: 41, q: g.TQL[44], options: ['A corporate travel reimbursement rule', 'A scheduled client presentation', 'An expense reporting app', 'A revised office cleaning timetable'], a: 2, cue: 'have you had a chance to look at the new expense reporting app?',
-explain: 'Đáp án C là đúng vì đoạn hội thoại tập trung vào việc giới thiệu và thảo luận về ứng dụng báo cáo chi phí mới. Các lựa chọn A, B, D chỉ đề cập đến chính sách du lịch, cuộc gặp khách hàng hoặc lịch tàu, không liên quan đến nội dung chính.' },
+explain: 'Đáp án C là đúng vì đoạn hội thoại tập trung vào việc giới thiệu và thảo luận về ứng dụng báo cáo chi phí mới. Các lựa chọn A, B, D chỉ đề cập đến quy định hoàn tiền công tác, buổi thuyết trình với khách hàng hoặc lịch dọn vệ sinh văn phòng, không liên quan đến nội dung chính.' },
 { n: 42, q: 'What does the woman say about the app?', options: ['It is faster than the old system.', 'It is more expensive than the old system.', 'It only runs on Windows computers.', 'It is not yet available for download.'], a: 0, cue: "It's much faster than the old paper forms.",
 explain: '"It\'s much faster than the old paper forms" – nhanh hơn nhiều so với mẫu giấy cũ → A. Các phương án khác không được nhắc đến.' },
 { n: 43, q: "Why does the man say, \"I've got a client visit in an hour\"?", options: ['To ask for a copy of the report', "To explain that he can't watch a video now", 'To suggest a different training schedule', 'To ask for a later meeting time'], a: 1, cue: "I've got a client visit in an hour.",
@@ -410,7 +410,7 @@ explain: 'Máy quẹt thẻ được miễn phí sáu tháng đầu ("The first 
 { type: 'mcq', instr: g.TQL[25],
 items: [
 { n: 59, q: 'Who most likely are the speakers?', options: ['Hotel front‑desk supervisors', 'Construction project staff', 'Apartment building tenants', 'Window installation technicians'], a: 1, cue: 'from the site office',
-explain: 'Đáp án B là đúng vì người nói đến \'site office\' và bàn về việc lắp đặt cửa sổ cho tòa chung cư, đặc trưng của nhân viên dự án xây dựng. Các đáp án A, C, D đề cập tới quản lý khách sạn, cư dân chung cư hoặc nhân viên bán hàng, không khớp với ngữ cảnh.' },
+explain: 'Đáp án B là đúng vì người nói đến \'site office\' và bàn về việc lắp đặt cửa sổ cho tòa chung cư, đặc trưng của nhân viên dự án xây dựng. Các đáp án A, C, D đề cập tới giám sát lễ tân khách sạn, cư dân chung cư hoặc thợ lắp cửa sổ, không khớp với ngữ cảnh.' },
 { n: 60, q: 'What problem does the man report?', options: ['A delivery will be late.', 'Some windows are the wrong size.', 'The painters have canceled.', 'The scaffolding is unsafe.'], a: 0, cue: 'the delivery will be about two weeks late',
 explain: 'Nhà sản xuất gặp sự cố máy móc nên cửa sổ "will be about two weeks late" → giao hàng trễ. Thợ sơn chưa hủy lịch.' },
 { n: 61, q: 'What does the man suggest?', options: ['Hiring a different manufacturer', 'Postponing the project', 'Changing the order of the work', 'Removing the scaffolding'], a: 2, cue: 'ask the painters to do the outside of the building first',
@@ -603,7 +603,7 @@ explain: 'Người dân có thể xem bản thiết kế của kiến trúc sư 
 items: [
 { n: 80, q: 'Where is the introduction taking place?', options: ['At a university graduation', 'At an awards dinner', 'At a store opening', 'At a book launch'], a: 1, cue: 'welcome to the annual Small Business Awards dinner',
 explain: '"the annual Small Business Awards dinner" – tiệc trao giải doanh nghiệp nhỏ thường niên → B. Ký tặng sách chỉ là hoạt động sau bài nói, không phải sự kiện chính.' },
-{ n: 81, q: 'What is Dr. Osei\'s profession?', options: ['Author', 'Doctor', 'Teacher', 'Pharmacist'], a: 3, cue: 'Dr. Osei started her career as a pharmacist',
+{ n: 81, q: 'What is Dr. Osei\'s profession?', options: ['Architect', 'Doctor', 'Teacher', 'Pharmacist'], a: 3, cue: 'Dr. Osei started her career as a pharmacist',
 explain: 'Bà Osei bắt đầu sự nghiệp là dược sĩ và sáng lập chuỗi nhà thuốc GreenLeaf → Pharmacist (D). Bẫy: danh xưng "Dr." không có nghĩa là bác sĩ; viết sách chỉ là hoạt động thêm.' },
 { n: 82, q: 'What will happen after the talk?', options: ['A video will be shown.', 'Dinner will be served.', 'Books will be signed.', 'Photos will be taken.'], a: 2, cue: 'Dr. Osei will be signing copies of her book in the lobby',
 explain: '"After her talk, Dr. Osei will be signing copies of her book" → ký tặng sách (C). Không nhắc đến chiếu video hay chụp ảnh; bữa tối là sự kiện chung, không phải việc diễn ra sau bài nói.' },

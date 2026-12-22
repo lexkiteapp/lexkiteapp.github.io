@@ -340,7 +340,7 @@ explain: 'Đáp án A đúng vì bản cập nhật phần mềm mới gây ra h
 { n: 36, q: 'What does Dmitri say about the problem?', options: ['It affects only older phones.', 'A fix will be ready soon.', 'It was reported by a competitor.', 'It cannot be solved this month.'], a: 1, cue: "We're testing a fix now, and it should be ready by tomorrow morning",
 explain: 'Dmitri cho biết nhóm đã tìm ra nguyên nhân và "We\'re testing a fix now, and it should be ready by tomorrow morning" (bản sửa lỗi sẽ sẵn sàng vào sáng mai) → sắp có bản sửa. Không có thông tin về điện thoại đời cũ hay đối thủ cạnh tranh.' },
 { n: 37, q: 'What does the man suggest offering to affected customers?', options: ['A partial reimbursement', 'A discount coupon', 'A free month of a service', 'A product demonstration'], a: 2, cue: "Let's give them one month of our premium service for free",
-explain: 'Joaquin nói "Let\'s give them one month of our premium service for free" → tặng một tháng dịch vụ cao cấp miễn phí. Hoàn tiền, thẻ quà tặng hay buổi đào tạo không được đề xuất.' },
+explain: 'Joaquin nói "Let\'s give them one month of our premium service for free" → tặng một tháng dịch vụ cao cấp miễn phí. Hoàn tiền một phần, phiếu giảm giá hay buổi trình diễn sản phẩm không được đề xuất.' },
 ] },
 { type: 'mcq', instr: g.TQL[18],
 items: [
