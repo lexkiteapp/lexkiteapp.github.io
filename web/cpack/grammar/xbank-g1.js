@@ -577,9 +577,9 @@ const B = {
 {"q":"My father prefers tea ___ coffee.","options":["than","over than","to","from"],"answer":2,"explain":"Prefer A to B. Than không đi với prefer trong cấu trúc này."},
 {"q":"You'd better not ___ the boss waiting.","options":["to keep","keep","keeping","kept"],"answer":1,"explain":"Phủ định là had better not + V nguyên mẫu: keep."},
 {"q":"It's high time you ___ an eye test.","options":["have had to","will have","having","had"],"answer":3,"explain":"High time + chủ ngữ + quá khứ: you had. Will và having không dùng được."},
-{"q":"I'd rather not ___ about my salary.","options":["talk","to talk","talking","talked"],"answer":0,"explain":"Would rather not + V nguyên mẫu."},
+{"q":"I'd rather not ___ about my salary.","options":["talk","to talk","talking","talked"],"answer":0,"explain":"Would rather not + V nguyên mẫu → talk. To talk, talking, talked đều sai dạng."},
 {"q":"\"Shall I open the window?\" – \"I'd rather you ___; I've got a cold.\"","options":["don't","didn't","won't","haven't"],"answer":1,"explain":"Từ chối lịch sự: I'd rather you didn't (quá khứ giả định). Don't, won't sai thì; not thiếu động từ."},
-{"q":"It's time ___ the children to bed.","options":["put","we putting","for putting","to put"],"answer":3,"explain":"It's time + to V khi không nêu chủ ngữ."},
+{"q":"It's time ___ the children to bed.","options":["put","we putting","for putting","to put"],"answer":3,"explain":"It's time + to V khi không nêu chủ ngữ → to put. Put thiếu to; we putting, for putting sai cấu trúc."},
 {"q":"We'd prefer to eat early rather than ___ until nine.","options":["wait","waiting to","waited","to waiting"],"answer":0,"explain":"Sau rather than trong would prefer to V rather than V dùng động từ nguyên mẫu wait."}
 ], d: [
 {"t":"fill","q":"I'd prefer to walk rather ___ take the bus.","a":["than"],"ex":"Cặp rather than nối hai lựa chọn."},
@@ -602,7 +602,7 @@ const B = {
 {"q":"The climate of the north is cooler than ___ of the south.","options":["those","one","this one","that"],"answer":3,"explain":"Thay the climate (không đếm được, số ít) trước of bằng that."},
 {"q":"The shop offers repairs and rentals. The ___ are free for members; the latter are not.","options":["first of","former","previous one","formerly"],"answer":1,"explain":"The former đối lại với the latter, chỉ vật nhắc trước (repairs)."},
 {"q":"Many people skip breakfast. ___ habit can affect concentration.","options":["This","These","Those","Them"],"answer":0,"explain":"Habit số ít, chỉ lại hành động vừa nêu: This habit."},
-{"q":"\"Will the train be on time?\" – \"I expect ___.\"","options":["it","so","such","yes"],"answer":1,"explain":"I expect so thay cho cả mệnh đề trước."},
+{"q":"\"Will the train be on time?\" – \"I expect ___.\"","options":["it","so","such","yes"],"answer":1,"explain":"I expect so: so thay cho cả mệnh đề trước (the train will be on time). It, such, yes không dùng sau expect theo cách này."},
 {"q":"The factory dumped waste into the river. ___ behaviour is unacceptable.","options":["So","Such a","These","Such"],"answer":3,"explain":"Behaviour không đếm được nên Such không có a; So không đứng trước danh từ."},
 {"q":"I tried both cakes, but I didn't like ___ of them.","options":["neither","no one","none","either"],"answer":3,"explain":"Đã có didn't nên dùng either. Neither/none sẽ thành phủ định kép."},
 {"q":"Ravi speaks Hindi and Tamil. He learned the ___ at school and the former at home.","options":["latter","later","last one of","lately"],"answer":0,"explain":"The latter chỉ thứ được nhắc sau (Tamil). Later chỉ thời gian."},
@@ -625,10 +625,10 @@ const B = {
 "parallel-structure": { q: [
 {"q":"The job requires patience, accuracy and ___.","options":["being creative","to create","creative","creativity"],"answer":3,"explain":"Chuỗi là danh từ patience, accuracy nên thành phần thứ ba cũng là danh từ creativity."},
 {"q":"She wants to travel, to study and ___ new people.","options":["meeting","met","to meet","meets"],"answer":2,"explain":"Hai vế trước là to V nên vế cuối to meet."},
-{"q":"The room was both noisy ___ cramped.","options":["or","and","but also","as well"],"answer":1,"explain":"Cặp cố định both … and."},
+{"q":"The room was both noisy ___ cramped.","options":["or","and","but also","as well"],"answer":1,"explain":"Cặp cố định both … and: both noisy and cramped. Or, but also, as well không đi với both."},
 {"q":"He not only designed the poster but also ___ it.","options":["printing","printed","to print","print"],"answer":1,"explain":"Song song với designed (quá khứ) là printed."},
-{"q":"You can take either the lift ___ the stairs.","options":["or","nor","and","but"],"answer":0,"explain":"Either đi với or."},
-{"q":"Neither the manager ___ the staff knew about the change.","options":["or","nor","and","but"],"answer":1,"explain":"Neither đi với nor."},
+{"q":"You can take either the lift ___ the stairs.","options":["or","nor","and","but"],"answer":0,"explain":"Either đi với or: either the lift or the stairs. Nor đi với neither; and, but không ghép với either."},
+{"q":"Neither the manager ___ the staff knew about the change.","options":["or","nor","and","but"],"answer":1,"explain":"Neither đi với nor: neither the manager nor the staff. Or đi với either; and, but không ghép với neither."},
 {"q":"Living in a village is cheaper than ___ in a city.","options":["to live","live","lived","living"],"answer":3,"explain":"Hai vế so sánh cùng dạng V-ing: Living … living."},
 {"q":"Her handwriting is neater than ___.","options":["her brother's","her brother","that her brother","of her brother"],"answer":0,"explain":"So chữ viết với chữ viết: her brother's. 'her brother' sẽ so chữ viết với người."},
 {"q":"The app helps users plan meals, track spending and ___ reminders.","options":["setting","to setting","set","sets"],"answer":2,"explain":"Sau helps users, ba động từ nguyên mẫu plan, track, set."},
@@ -928,7 +928,7 @@ const B = {
 {"q":"The meeting ___ at nine and ended at ten.","options":["began","begins","begined","beginned"],"answer":0,"explain":"begin là bất quy tắc: began. beginned/begined sai; begins không khớp “ended”."},
 {"q":"Câu nào viết đúng chính tả?","options":["She is writeing a letter.","She is writing a letter.","She is writtng a letter.","She is writting a letter."],"answer":1,"explain":"write bỏ e câm rồi thêm -ing, không gấp đôi t."},
 {"q":"Câu nào viết đúng chính tả?","options":["It happenned very quickly.","It hapened very quickly.","It happend very quickly.","It happened very quickly."],"answer":3,"explain":"happen nhấn âm đầu nên không gấp đôi n; giữ pp có sẵn và thêm đủ -ed."},
-{"q":"Câu nào viết đúng chính tả?","options":["The baby cryd all night.","The baby criyed all night.","The baby cryed all night.","The baby cried all night."],"answer":3,"explain":"Phụ âm + y: đổi y thành i rồi thêm -ed."},
+{"q":"Câu nào viết đúng chính tả?","options":["The baby cryd all night.","The baby criyed all night.","The baby cryed all night.","The baby cried all night."],"answer":3,"explain":"Phụ âm + y: đổi y thành i rồi thêm -ed → cry thành cried. Cryd, criyed, cryed đều sai chính tả."},
 {"q":"Trong từ nào đuôi -ed đọc là /ɪd/?","options":["called","stopped","decided","opened"],"answer":2,"explain":"decide tận cùng âm /d/ nên thêm âm tiết /ɪd/. opened, called đọc /d/; stopped đọc /t/."},
 {"q":"Từ nào có cách đọc đuôi -es KHÁC các từ còn lại?","options":["makes","buses","matches","boxes"],"answer":0,"explain":"makes đọc /s/. boxes, buses, matches đứng sau âm gió nên đọc /ɪz/."},
 {"q":"Từ nào thêm đúng một âm tiết khi thêm -ed?","options":["jump → jumped","kiss → kissed","play → played","need → needed"],"answer":3,"explain":"Chỉ sau /t/ hoặc /d/, -ed đọc /ɪd/ tạo âm tiết mới. jumped, kissed đọc /t/; played đọc /d/."}

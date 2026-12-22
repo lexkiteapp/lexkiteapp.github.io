@@ -622,7 +622,7 @@ quiz: [
 { q: 'Câu nào đúng?', options: ['I am tired yesterday.', 'I be tired yesterday.', 'I were tired yesterday.', 'I was tired yesterday.'], answer: 3, explain: 'Yesterday → was. am sai thì, were sai ngôi, be sai dạng.' },
 { q: 'Câu nào đúng?', options: ['We were in Hue.', 'We was in Hue.', 'We are in Hue yesterday.', 'We be in Hue.'], answer: 0, explain: 'We đi với were ở quá khứ. Các câu khác sai. → câu đúng: We were in Hue.' },
 { q: 'Câu nào đúng?', options: ['Did you watched the match?', 'Do you watched the match?', 'You did watch?', 'Did you watch the match?'], answer: 3, explain: 'Did + nguyên mẫu. Câu 1 thừa -ed, câu 3 thiếu trật tự, câu 2 sai trợ động từ. → câu đúng: Did you watch the match?.' },
-{ q: 'Phần nào sai? "We (A) visit (B) our grandparents (C) last Sunday (D)."', options: ['We', 'visit', 'our grandparents', 'last Sunday'], answer: 1, explain: 'Last Sunday → visited. Phần sai là (B).' },
+{ q: 'Phần nào sai? "We (A) visit (B) our grandparents (C) last Sunday (D)."', options: ['We', 'visit', 'our grandparents', 'last Sunday'], answer: 1, explain: 'Có last Sunday (thời điểm quá khứ) nên động từ phải là visited, không phải visit. Phần sai là (B).' },
 { q: 'Phần nào sai? "She (A) didn\'t (B) called (C) me (D)."', options: ['She', 'didn\'t', 'called', 'me'], answer: 2, explain: 'Sau didn\'t là nguyên mẫu: call. Phần sai là (C).' }
 ],
 drills: [
