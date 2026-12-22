@@ -53,6 +53,13 @@ function boot(seed = {}) {
   S.store.set('lexkite-0-old', new Map());
   await S.fire('activate');
   ok(S.store.has('lk-sess') && !S.store.has('lexkite-0-old'), 'đổi phiên bản: giữ lk-sess (audio/ảnh vẫn dùng được), xóa cache khung cũ');
+  // Kiểm đột biến 21/12: op 'add' (gói ngoại tuyến) bỏ danh sách host vẫn qua mọi cổng → SW tải + cất file từ host bất kỳ theo lời trang
+  const T = boot();
+  T.store.set('lk-offline', new Map([[O + '/__offline', JSON.stringify({ voice: 'us', total: 0, done: 0, bytes: 0, fail: 0, lesson: [] })]]));
+  const BAD = ['https://evil.example/a.mp3', 'https://audio.lexkite.com.evil.example/a.mp3', 'http://audio.lexkite.com/audio/l/a.mp3', 'https://audio.lexkite.com/audio/l/a.js', O + '/api/sync?x=.mp3', 7, null];
+  await T.fire('message', { data: { type: 'lk-offline', op: 'add', urls: [A, ...BAD] }, ports: [{ postMessage() {} }] });
+  ok(T.net.urls.includes(A) && T.has('lk-offline', A), "op add: audio bài học từ CDN của Lexkite vào lk-offline");
+  ok(T.net.urls.filter(u => u !== A).length === 0 && T.n('lk-offline') === 2, `op add: chỉ nhận .mp3 https từ audio.lexkite.com / lexkiteapp.github.io (đã gọi: ${T.net.urls.filter(u => u !== A).join(', ') || 'không'})`);
 }
 
 { // 2) audio-offline.js sessionUrls
