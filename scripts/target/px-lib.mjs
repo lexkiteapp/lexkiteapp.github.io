@@ -21,7 +21,7 @@ export const TLX = {
   // ko (korean-course.md W3): IPA SINH từ chữ Hàn bằng ko-hangul.mjs (biến âm 표준 발음 + IPA, không gõ tay); chữ hiển thị kèm phát âm thật nếu khác chữ viết
   ko: { D: 'content/target/ko/', G: 'KOX', out: 'web/packs/tl/ko/', topics: ['batchim', 'tense', 'vowel-eo-o', 'liaison', 'nasalization', 'tensification', 'h-sound', 'palatalization-l'], ipa: () => x => koIpa(x) },
   // de (Muse đợt 28): IPA SINH bằng luật de-g2p.mjs; từ ngoại lệ (vay mượn, dài/ngắn bất quy tắc) khai ở pron.json → ipa (ưu tiên) và CI đối chiếu espeak-ng
-  de: { D: 'content/target/de/', G: 'DEX', out: 'web/packs/tl/de/', topics: ['umlaut', 'ch-sounds', 'sch-sp-st', 'vowel-length', 'final-devoicing', 'r-sounds', 'diphthongs', 'z-w-v'], ipa: src => x => (src.ipa && src.ipa[x]) || deIpa(x) },
+  de: { D: 'content/target/de/', G: 'DEX', out: 'web/packs/tl/de/', topics: ['umlauts', 'diphthongs', 'sch-sp-st', 'ich-ach', 'vowel-length', 'final-devoicing', 'r-sounds', 'stress-compounds'], ipa: src => x => (src.ipa && src.ipa[x]) || deIpa(x) },
 };
 
 export function buildPx(tl = 'es') {
