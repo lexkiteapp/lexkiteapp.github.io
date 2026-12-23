@@ -37,7 +37,7 @@
 "Học từ mới, ôn thẻ, đọc bài và luyện thi đều cộng XP":"Aprender novas palavras, revisar cartões, ler e fazer testes simulados ganham XP",
 "Không lưu được biệt danh: {msg}":"Não foi possível salvar o apelido: {msg}",
 "Không tham gia được: {msg}":"Não foi possível participar: {msg}",
-"Không thể rời bảng xếp hạng: {msg}":"Não é possível sair do placar: {msg}",
+"Không thể rời bảng xếp hạng: {msg}":"Não é possível sair da tabela de classificação: {msg}",
 "Không tải được giải đấu":"Não foi possível carregar a liga",
 "Kiếm +{n} XP để leo hạng":"Ganhe +{n} XP para subir",
 "Kết quả tuần trước":"Resultado da semana passada",

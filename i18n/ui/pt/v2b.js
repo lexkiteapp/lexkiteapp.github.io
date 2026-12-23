@@ -3,7 +3,7 @@
 "14 ngày qua":"Últimos 14 dias",
 "14 ngày tới":"Próximos 14 dias",
 "Chấm điểm band":"Pontuação por band",
-"Chế độ luyện":"Modos de prática",
+"Chế độ luyện":"Modo de prática",
 "Chọn tất cả":"Selecionar tudo",
 "Câu trả lời của bạn:":"Sua resposta:",
 "Cụm từ đi kèm:":"Colocações:",

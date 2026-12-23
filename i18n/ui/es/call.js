@@ -77,7 +77,7 @@
 "Với he/she/it, phủ định dùng “doesn’t”, không dùng “don’t”.":"Con he/she/it, el negativo es “doesn’t”, no “don’t”.",
 "gợi ý":"sugerencia",
 "{m} phút {s} giây":"{m} min {s} s",
-"{name} hiểu ý bạn! Nói tự nhiên hơn:":"{name} te entendió! Una forma más natural de decirlo:",
+"{name} hiểu ý bạn! Nói tự nhiên hơn:":"¡{name} te entendió! Una forma más natural de decirlo:",
 "{name} đang nói…":"{name} está hablando…",
 "Đang dùng nhận dạng của trình duyệt: âm thanh được gửi tới máy chủ của trình duyệt.":"Usando el servicio de voz del navegador: tu audio se envía a los servidores del navegador.",
 "Đang dùng nhận dạng giọng nói của hệ thống: âm thanh được gửi tới máy chủ để nhận dạng.":"Usando el reconocimiento de voz del sistema: tu audio se envía a un servidor para reconocerlo.",
