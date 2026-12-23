@@ -72,7 +72,7 @@ add('ngsl9', 'Từ cốt lõi 2249–2529', '🧱', 'Từ học thuật nhẹ �
 ['advocate', '/ˈædvəkeɪt/', 'v', 'ủng hộ, chủ trương', 'to publicly support a belief, or to request a change', 'Doctors advocate regular exercise for everyone.', '', '', 'C1', '📣', '/ˈædvəkeɪt/'],
 ['establishment', '/ɪˈstæblɪʃmənt/', 'n', 'sự thành lập; cơ sở', 'organization, institution, or place to do business', 'The restaurant is a family establishment.', '', '', 'C1', '🏢'],
 ['summary', '/ˈsʌməri/', 'n', 'bản tóm tắt', 'a brief statement that gives the most important information', 'Write a short summary of the article.', '', '', 'B1', '📝'],
-['rough', '/rʌf/', 'adj', 'thô ráp; đại khái', 'not smooth, gentle, or careful', 'The sea was rough, so the boat trip was cancelled.', '', 'crude', 'B1', '🪨'],
+['rough', '/rʌf/', 'adj', 'thô ráp; đại khái; (biển) động', 'not smooth, gentle, or careful', 'The sea was rough, so the boat trip was cancelled.', '', 'crude', 'B1', '🪨'],
 ['pen', '/pen/', 'n', 'cái bút', 'something you write with that uses ink', 'I always keep a pen and a small notebook in my bag.', '', '', 'A1', '🖊️'],
 ['recovery', '/rɪˈkʌvəri/', 'n', 'sự hồi phục', 'process of returning to a former state after problems', 'She made a quick recovery after the operation.', '', '', 'B2', '🩹', '/rɪˈkʌvri/'],
 ['seal', '/siːl/', 'v', 'niêm phong, dán kín', 'to make something so that it does not leak air or water', 'Seal the envelope before you post it.', '', '', 'C1', '🦭'],

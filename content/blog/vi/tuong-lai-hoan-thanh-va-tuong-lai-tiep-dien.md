@@ -35,7 +35,7 @@ quiz: [
     q: "By the time you wake up, I _____ the house.",
     options: ["will leave", "will be leaving", "will have left", "am leaving"],
     answer: 2,
-    explain: "'By the time' đặt ra một mốc, và việc rời nhà đã xong trước mốc đó, nên dùng tương lai hoàn thành: will have + V3. 'Left' là phân từ quá khứ của leave."
+    explain: "'By the time' đặt ra một mốc, và việc rời nhà đã xong trước mốc đó, nên dùng tương lai hoàn thành: will have + V3. 'Left' là quá khứ phân từ của leave."
   },
   {
     q: "Câu nào đúng về thì trong mệnh đề thời gian?",
@@ -87,7 +87,7 @@ Có hai chiều dùng khác mà người Việt hay bỏ sót.
 
 ## Tương lai hoàn thành: xong trước một hạn
 
-Công thức: **will have + V3** (phân từ quá khứ). Ví dụ: *will have finished, will have written, will have gone*. Động từ bất quy tắc phải dùng đúng cột 3, giống hiện tại hoàn thành.
+Công thức: **will have + V3** (quá khứ phân từ). Ví dụ: *will have finished, will have written, will have gone*. Động từ bất quy tắc phải dùng đúng cột 3, giống hiện tại hoàn thành.
 
 Hình dung một cái hạn: nộp bài, cuối năm, giờ tàu chạy. Việc của mình xong trước hạn đó.
 

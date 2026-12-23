@@ -493,7 +493,7 @@ blocks: [
 { type: 'mistake', wrong: 'The destruction of the forest by the logging companies were condemned.', right: 'The destruction of the forest by the logging companies was condemned.', why: 'Chủ ngữ là the destruction (số ít), không phải companies.' },
 { type: 'mistake', wrong: 'The council is thought to misuse the grant last year.', right: 'The council is thought to have misused the grant last year.', why: 'Sự việc trước thời điểm nói cần to have + V-ed.' },
 { type: 'mistake', wrong: 'She had stolen her bag at the station.', right: 'She had her bag stolen at the station.', why: 'Causative have + tân ngữ + V-ed; had stolen her bag nghĩa là cô ấy ăn cắp.' },
-{ type: 'mistake', wrong: 'The matter will be looked.', right: 'The matter will be looked into.', why: 'Động từ cụm bị động giữ giới từ: look into → be looked into.' },
+{ type: 'mistake', wrong: 'The matter will be looked.', right: 'The matter will be looked into.', why: 'Cụm động từ bị động giữ giới từ: look into → be looked into.' },
 { type: 'ielts', text: 'Trong Writing Task 1 và 2, bị động tường thuật (It is widely believed that…) và một cụm danh từ hóa nén (the rapid expansion of urban areas) cho thấy văn phong học thuật mà không làm câu quá dài.', ex: '[[It is widely acknowledged that]] [[the rapid expansion of cities]] has increased pressure on housing.' }
 ],
 quiz: [
