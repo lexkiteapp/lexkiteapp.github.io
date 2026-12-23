@@ -135,6 +135,30 @@ Người dùng ở lại thì 1M mới có nghĩa, và mới tạo vòng mời b
   - **Logic chuẩn top 1:** mỗi lỗi sửa đến nguyên nhân gốc và có test. Kiểm tra trường hợp biên: offline, nhiều thiết bị, nhiều tab, 15 ngôn ngữ. Không để lỗi ngầm. Đạt chuẩn UI/UX của app lớn.
 - Mọi việc vẫn theo luật cũ: $0, nhẹ, không cắt tính năng, CI xanh, tiếp tục đóng băng PR mới cho tới khi số PR mở < 20.
 
+## 6b. Đo phễu thật cần gì (để owner bật sau)
+
+Mọi sự kiện dưới đây **đã có mã**; chưa có số thật vì chưa chạy đủ ngày trên bản live. Không thêm theo dõi bên thứ ba, không IP, không PII, loại bot/CI/quản trị. Chi tiết: `docs/specs/funnel.md`, `docs/specs/retention-1211.md`.
+
+| Bước phễu | Sự kiện tối thiểu (ẩn danh) | Nơi ghi | Cần owner làm gì |
+|---|---|---|---|
+| Link kênh → trang đích | `go_view` + `at` (nguồn · chiến dịch · mã `c`) | `ext_events` `fun:go_view:<nguồn>\|…` | Mọi link đăng phải có `utm_source`, `utm_campaign`, `c` (giá trị `[A-Za-z0-9._~-]{1,40}`) |
+| Chơi thử trên trang đích | `go_start`, `go_done`, `go_cta` | như trên | – |
+| Vào app (máy mới) | beacon phiên đầu mang `at` | `vid_attr` | – |
+| Qua onboarding | `onb_welcome` → `onb_s_<bước>` → `onb_done` (1 lượt/máy/ngày) | `hab:*` (`hit.js` `ONB_EV`) | – |
+| Bài đầu | `onb_fl_start/done/skip`, `fl:1`, `l1`, `first_win` | `vid_attr` cờ + `hab:*` | – |
+| Quay lại | `fw_d1`, `fw_d7`, D1/D7+ theo nguồn | `vid_attr` + `d0_day` | – |
+| Vòng chia sẻ | `cta:share_(open\|send\|dl\|inv)_(streak\|result\|goal\|day)`, `ref_join`, `ref_first_lesson` | `hab:*` | – |
+
+**Điều kiện để số tin được:**
+1. Đủ **7 ngày liên tiếp** có beacon trước khi đọc D1; đủ 14 ngày trước khi đọc D7 (nhóm chưa đủ tuổi không tính).
+2. Chỉ máy trong mẫu `hit_rate` gửi beacon D0 (tối đa ~3.000 máy·ngày); số tuyệt đối là **ước lượng**, tỉ lệ giữa các bước mới là thứ so sánh.
+3. Ngân sách ghi D1 Free: ≤ ~13 dòng/máy·ngày; vượt thì giảm `hit_rate`, không tắt đo.
+4. Cờ thử nghiệm mới = thêm một dòng ở `web/js/d0.js` `flags`, không thêm beacon riêng.
+
+**Cách đọc (một nơi):** Quản trị › Phân tích › "Kênh & mã bài" + báo cáo `funnel-digest` tuần tự sinh (PR phễu 4758). Ba con số chốt mỗi thứ Hai: (a) go_view → vào app, (b) vào app → xong bài đầu, (c) D1 theo nguồn. Điểm gãy lớn nhất trong ba bước chọn việc sửa tuần đó.
+
+**Owner bật gì:** không cần bật thêm công cụ; chỉ cần (1) đăng link có UTM đủ ba tham số, (2) để workflow `funnel-digest` chạy hằng tuần, (3) giữ `hit_rate` ≥ mức đủ mẫu. Khi đủ 7 ngày số thật, cập nhật §7.
+
 ## 7. Nhật ký tuần
 
 | Tuần | Luỹ kế thật | Mục tiêu | Người mới/ngày | Kênh tốt nhất | Quyết định |
