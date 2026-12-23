@@ -58,7 +58,7 @@ await w.PlayHive.run(H, 'deck'); await tick(200); assert.equal(rewards.length, 1
 w.localStorage.clear(); w.localStorage.setItem('vb.flag.hive', '0'); view.innerHTML = ''; await w.PlayHive.run(H, 'deck'); assert.ok(!$('.hv'), 'vb.flag.hive=0 → không vào game');
 w.localStorage.clear(); w.localStorage.setItem('lk.cfg', '{"v":{"hive":"0"}}'); assert.equal(w.PlayHive.on(), false, 'kill switch lk.cfg.v.hive=0');
 w.localStorage.clear(); assert.equal(w.PlayHive.on(), true, 'mặc định bật');
-const bu = read('web/js/bundles.js'), sg = read('web/js/study-games.js'), sd = read('web/js/study.js'), ap = read('web/js/app.js');
+const bu = read('web/js/bundles.js'), sg = read('web/js/study-games.js'), sd = read('web/js/study.js'), ap = read('web/js/app.js') + '\n' + sd; // ô chế độ (modeTiles) nằm ở study.js
 assert.ok(/phv: \[[^\]]*'cpack\/play-app\/play-hive\.js'\]/.test(bu), 'gói lười phv');
 assert.ok(/runHive: src => App\.need\('phv'\)/.test(sg) && /hive: \{ em: '🐝'/.test(sd) && /\['hive', '🐝'/.test(ap), 'có trong Luyện tập');
 assert.ok(!/[:\s(]#[0-9a-f]{3,8}\b/i.test(SRC.slice(SRC.indexOf('const CSS'), SRC.indexOf('const css ='))), 'CSS chỉ dùng token app');
