@@ -8,6 +8,12 @@ Audit nhanh trên main 17/12 (lesson/ui.js, game.js, feel.js, streak-ui.js, rete
 - #4585 lời khen đổi theo nhịp (Đúng rồi!/Chuẩn rồi!/Tuyệt!; combo ≥ 5 → Quá đỉnh!).
 - #4586 chip thanh tiến độ: "Nửa chặng rồi!" / "Câu cuối rồi!".
 
+## Cập nhật 21/12
+- #4799: mục 1 (lời khen v1 dùng `praise()`), 2 (sai ≥2 liền → "Chậm mà chắc nhé", `vb.noWrongCheer`), 8 (đo `lsn_praise|combo5|steady|pace`, ≤1 lượt/máy/ngày; chưa có nhóm bật/tắt nên chỉ đo người đã thấy).
+- #4759: mục 4 (cứu chuỗi khi lỡ 2 ngày bằng bài 5 câu, `lk.cfg.v.repair2`, đo `rp_*`/`rp2_*`; ROADMAP #12).
+- Mục 9 soát `remind.js`: ĐÃ ĐỦ – giờ yên (mặc định 22:00–08:00, dời mép), tối đa 1 lời nhắc/ngày, đủ mục tiêu thì không nhắc, giọng "goal" nhẹ, lùi dần khi bỏ qua. Tin thứ 2 ("tin 2", +150 phút) chỉ khi chưa học và chuỗi ≥2 – giữ nguyên theo spec; không đổi.
+- Chờ owner duyệt ảnh (đổi hiển thị, luật 6 CLAUDE.md): mục 3 (thời lượng còn lại), 5 (vòng mục tiêu ngày XP/phút), 6 (nút "Khoe với bạn" ở mốc chuỗi), 7 (nhãn "Câu khó" + XP nhỉnh – còn đụng kinh tế XP). Mục 10 chờ số `fl60`.
+
 ## Điểm còn nhàm → việc kế (mỗi việc 1 PR, kill switch `vb.*`, i18n 15 ngôn ngữ qua `i18n-fixed.json`)
 1. Lời khen **bản v1** (`feedback`, lesson/ui.js ~l.632) vẫn cố định "Tuyệt!" → dùng `praise()` chung.
 2. Lời khen **khi sai** luôn "Chưa đúng": thêm giọng động viên theo loạt sai (2 sai liền → "Chậm mà chắc nhé", gợi mở "Vì sao?").
