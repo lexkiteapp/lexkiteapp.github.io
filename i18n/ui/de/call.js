@@ -10,7 +10,7 @@
 "Chưa có lượt nào.":"Noch keine Runden.",
 "Chỉ chạm gợi ý hoặc gõ phím":"Tippen Sie nur auf Vorschläge oder geben Sie etwas ein",
 "Chọn cách nhận dạng giọng nói":"Wählen Sie, wie Ihre Sprache erkannt wird",
-"Cuộc gọi khác":"Anderer Anruf",
+"Cuộc gọi khác":"Noch ein Anruf",
 "Cuộc gọi kết thúc":"Anruf beendet",
 "Cuộc gọi luyện tập":"Übungsanruf",
 "Cuộc gọi video luyện nói: giáo viên hỏi, bạn trả lời bằng giọng nói. Câu hỏi rẽ nhánh theo câu trả lời, lỗi được sửa nhẹ nhàng, cuối cuộc gọi có tổng kết và luyện lại câu yếu.":"Sprechübungen per Videoanruf: Ihre Lehrkraft stellt Fragen, Sie antworten laut. Die Fragen richten sich nach Ihren Antworten, Fehler werden behutsam korrigiert und jeder Anruf endet mit einer Zusammenfassung und einer erneuten Übung Ihrer schwierigen Äußerungen.",

@@ -23,7 +23,7 @@
 "Lưu trú & mua sắm":"Séjour & shopping",
 "Lưu vào Sổ từ":"Enregistrer dans la liste de mots",
 "Lưu {n} câu vào Sổ từ":"Enregistrez {n} phrases dans votre liste de mots",
-"Lịch sử":"Histoire",
+"Lịch sử":"Historique",
 "Lịch sử phiên dịch":"Histoire de l'interprète",
 "Nói lại để chấm phát âm":"Répétez-le pour marquer votre prononciation",
 "Thiết bị này chưa hỗ trợ dịch trên máy":"Cet appareil ne prend pas encore en charge la traduction sur l'appareil",

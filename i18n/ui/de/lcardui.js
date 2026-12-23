@@ -9,7 +9,7 @@
 "Lỗi của bạn":"Ihre Fehler",
 "Mẫu câu":"Satzmuster",
 "Nghe rồi xếp thành câu":"Hör zu und bilde den Satz",
-"Rõ lắm, cứ nói như vậy!":"Sehr deutlich! Sprich weiter so.",
+"Rõ lắm, cứ nói như vậy!":"Sehr deutlich! Sprechen Sie weiter so.",
 "Sau {m} là động từ nguyên mẫu, không có “to”: {m} + {v}.":"Nach {m} steht der Infinitiv ohne „to“: {m} + {v}.",
 "Thành ngữ":"Redewendung",
 "Thử nói":"Nachsprechen",

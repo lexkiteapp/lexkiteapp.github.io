@@ -47,7 +47,7 @@
 "\"On time\" nghĩa là đúng giờ; đây là câu hỏi quen thuộc ở sân bay.":"«On time» significa sin retraso; es la pregunta habitual en un aeropuerto.",
 "\"On track\" nghĩa là công việc đang theo đúng kế hoạch.":"«On track» significa que el trabajo va según lo previsto.",
 "\"Pain\" là danh từ; dùng động từ \"hurts\": \"It hurts when…\"":"«Pain» es un sustantivo; usa el verbo: «It hurts when…»",
-"\"Park\" một ý giúp giữ đúng giờ mà không làm ai mất lòng.":"\"Park\" una idea ahorra tiempo sin ser grosero.",
+"\"Park\" một ý giúp giữ đúng giờ mà không làm ai mất lòng.":"Decir \"Park\" a una idea (dejarla para después) ahorra tiempo sin ser grosero.",
 "\"Rebook\" là từ nhân viên hàng không thường dùng.":"\"Rebook\" es la palabra exacta que usa el personal de aerolíneas.",
 "\"Returning your call\" cho người kia biết ngay vì sao bạn gọi.":"\"Returning your call\" les dice enseguida por qué llamas.",
 "\"Something's wrong with…\" báo sự cố một cách bình tĩnh.":"\"Something's wrong with…\" avisa de un problema con calma.",

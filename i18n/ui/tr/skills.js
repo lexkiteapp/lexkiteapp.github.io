@@ -59,7 +59,7 @@
 "Không nhận được chữ nào – thử nói to, rõ hơn hoặc dùng Chrome/Edge để bật chuyển giọng nói thành chữ.":"Hiçbir kelime tanınmadı; daha yüksek sesle ve daha net konuşmayı deneyin veya konuşmayı metne dönüştürmeyi etkinleştirmek için Chrome/Edge'i kullanın.",
 "Không nhận được giọng nói":"Konuşma algılanmadı",
 "Kiểm tra chương":"Bölüm testi",
-"Kiểm tra tổng hợp":"Genel testler",
+"Kiểm tra tổng hợp":"Tekrar testleri",
 "Kể bằng thì quá khứ khi miêu tả trải nghiệm, thêm chi tiết cảm xúc.":"Deneyimlerinizi anlatmak ve duygularınızla ilgili ayrıntıları eklemek için geçmiş zaman kiplerini kullanın.",
 "Luyện câu":"Cümle pratiği",
 "Luyện lượt mới":"Yeni tur",

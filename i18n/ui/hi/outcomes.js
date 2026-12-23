@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["hi"] = Object.assign(D["hi"] || {}, {
 "Bài viết dưới {m} từ – chưa chấm phần viết.":"आपका लेख {m} शब्दों से कम है – लेखन वाले हिस्से की स्कोरिंग नहीं हुई।",
 "Bài viết mới có {n} từ. Nộp luôn chứ? Phần viết cần ít nhất {m} từ để được chấm.":"आपके लेख में सिर्फ़ {n} शब्द हैं। फिर भी जमा करें? लेखन की स्कोरिंग के लिए कम से कम {m} शब्द चाहिए।",
-"Bài đo đầu vào: nói + viết":"शुरुआती जाँच: speaking + writing",
+"Bài đo đầu vào: nói + viết":"शुरुआती जाँच: बोलना + लिखना",
 "Bài đo: nói + viết (~12 phút)":"प्रगति जाँच: speaking + writing (~12 मिनट)",
 "Bạn mới nói {s} giây. Dừng thật chứ? Nói lâu hơn giúp đo chính xác hơn.":"आप सिर्फ़ {s} सेकंड बोले हैं। अभी रोक दें? ज़्यादा देर बोलने से नतीजा ज़्यादा सटीक आता है।",
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"शुरू करें दबाएँ, फिर ज़ोर से और साफ़ बोलें। पूरा होने पर फिर से दबाएँ।",

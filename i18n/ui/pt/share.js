@@ -1,7 +1,7 @@
 /* UI pt – share (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["pt"] = Object.assign(D["pt"] || {}, {
 "Bài đăng 1:1":"Post 1:1",
-"Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Você e seu amigo ganham +{xp} XP e 1 proteção de sequência quando ele terminar a primeira lição",
+"Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Você e seu amigo ganham +{xp} XP e 1 congelamento de sequência quando ele terminar a primeira lição",
 "Can-do đạt":"Can-do alcançados",
 "Chia sẻ":"Compartilhar",
 "Chia sẻ chứng nhận Can-do":"Compartilhar certificado Can-do",
@@ -24,6 +24,6 @@
 "Xong mục tiêu hôm nay!":"Meta de hoje concluída!",
 "Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé":"Imagem salva – link copiado, cole na sua publicação",
 "🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 Um amigo convidou você! Ganhe +{xp} XP e 1 proteção de sequência",
-"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 {n} dos seus amigos convidados terminaram a primeira lição – você ganha +{xp} XP e 1 proteção de sequência",
+"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 {n} dos seus amigos convidados terminaram a primeira lição – você ganha +{xp} XP e 1 congelamento de sequência",
 });
 })(typeof self !== 'undefined' ? self : this);

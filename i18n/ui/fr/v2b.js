@@ -21,7 +21,7 @@
 "Rảnh tay":"Mains libres",
 "Sắp xếp: Tần suất":"Tri : fréquence",
 "Thêm từ mới vào sổ":"Ajouter un mot à ce paquet",
-"Thẻ ghi nhớ":"Cartes mémoire",
+"Thẻ ghi nhớ":"Flashcards",
 "Tối ưu":"Optimal",
 "Xuất Anki":"Exporter Anki",
 "Xuất Anki (.apkg)":"Export Anki (.apkg)",

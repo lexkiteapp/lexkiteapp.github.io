@@ -24,6 +24,6 @@
 "Xong mục tiêu hôm nay!":"今日の目標達成！",
 "Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé":"画像を保存しました – リンクをコピーしたので投稿に貼り付けてください",
 "🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 友だちから招待されました！+{xp} XP とストリーク凍結1回をプレゼント",
-"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 招待した友だち{n}人が最初のレッスンを終えました。+{xp} XP とストリーク凍結1回をプレゼント",
+"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 招待した友だち{n}人が最初のレッスンを終えました。+{xp} XP とストリークフリーズ1回をプレゼント",
 });
 })(typeof self !== 'undefined' ? self : this);

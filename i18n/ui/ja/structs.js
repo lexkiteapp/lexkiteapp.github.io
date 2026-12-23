@@ -63,7 +63,7 @@
 "Xác định loại 1/2/3 theo thì: hiện tại → will; quá khứ → would; had V3 → would have V3.":"時制によってタイプ 1/2/3 を識別します: 現在 → 意志;過去→そうするだろう。 had + 過去分詞 → would have + 過去分詞。",
 "a growing/large number of + N số nhiều":"a growing/large number of + 複数名詞",
 "account for + %":"account for + %",
-"although/even though + mệnh đề (nhượng bộ); whereas/while (đối lập 2 vế). Khác “despite + N/V-ing”.":"although/even though + 条項 (譲歩); whereas/while (2 つの半分の対照)。 「despite + 名詞/-ing」を比較してください。",
+"although/even though + mệnh đề (nhượng bộ); whereas/while (đối lập 2 vế). Khác “despite + N/V-ing”.":"although/even though + 節 (譲歩); whereas/while (前半と後半の対比)。 「despite + 名詞/-ing」と比べてみましょう。",
 "because of/due to + cụm danh từ; “because + mệnh đề”.":"because of/due to + 名詞句; 「because + 句」。",
 "followed by / preceded by":"followed by / preceded by",
 "in order to/so as to + V nguyên mẫu; so that + mệnh đề (thường có can/could/will).":"in order to/so as to + 基本動詞; so that + 句 (多くの場合、can/could/will と併用)。",

@@ -82,7 +82,7 @@
 "Đang dùng nhận dạng của trình duyệt: âm thanh được gửi tới máy chủ của trình duyệt.":"استخدام خدمة الكلام في المتصفح: يتم إرسال الصوت الخاص بك إلى خوادم المتصفح.",
 "Đang dùng nhận dạng giọng nói của hệ thống: âm thanh được gửi tới máy chủ để nhận dạng.":"يجري استخدام التعرّف على الصوت في النظام: يُرسل صوتك إلى خادم ليجري التعرّف عليه.",
 "Đang hiểu câu của bạn…":"فهم إجابتك...",
-"Đang nghe":"يستمع",
+"Đang nghe":"الاستماع",
 "Đang nghe bạn…":"الاستماع إليك…",
 "Đang tải gói nhận dạng…":"جارٍ تنزيل حزمة الكلام...",
 "Đã thêm {n} thẻ":"تمت إضافة {n} بطاقات",

@@ -50,7 +50,7 @@
 "trong {a}–{b} ngày":"sous {a} à {b} jours",
 "trong {n} giờ":"sous {n} heures",
 "trong {n} ngày":"sous {n} jours",
-"Đang xử lý":"En cours",
+"Đang xử lý":"En apprentissage",
 "Đã bật – bạn sẽ nhận thông báo khi lỗi được sửa.":"C'est fait – vous recevrez une notification quand ce sera corrigé.",
 "Đã nhận":"Reçu",
 "Đã sao chép":"Copié",
