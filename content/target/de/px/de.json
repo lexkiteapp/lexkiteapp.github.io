@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Deutsche Aussprache",
+  "pk": "Wähle einen Laut zum Üben",
+  "ex": "Beispiele anhören",
+  "pp": "Minimalpaare",
+  "dc": "Diktat",
+  "sy": "Nachsprechen",
+  "qp": "Welches Wort hörst du?",
+  "qd": "Schreibe, was du hörst",
+  "qs": "Mikrofon antippen und das Wort sagen",
+  "mic": "Zum Sprechen tippen",
+  "hd": "Ich habe verstanden: „{h}“",
+  "rt": "Nicht verstanden. Versuch es noch einmal.",
+  "sk": "Überspringen",
+  "nm": "Hier gibt es kein Mikrofon. Übe mit Paaren oder Diktat.",
+  "tp": "Tipp"
+ },
+ "tp": {
+  "umlauts": {
+   "t": "Umlaute: ä, ö, ü",
+   "x": "Das Deutsche hat drei Umlaute. ü spricht man wie i mit gerundeten Lippen (fünf, Tür); ö wie e mit gerundeten Lippen (schön, hören); ä ist ein offenes e (Mädchen, Käse). Sie unterscheiden Bedeutungen: schon und schön, Bar und Bär, Mutter und Mütter, Vater und Väter. Sprich ein i und runde dann die Lippen, ohne die Zunge zu bewegen: Das ist das ü."
+  },
+  "diphthongs": {
+   "t": "Diphthonge: ei, au, eu/äu, ie",
+   "x": "Im Deutschen werden vier Laute mit Buchstabenpaaren geschrieben, und die Schreibung verrät den Laut, nicht die Buchstabennamen einer anderen Sprache. ei klingt wie [aɪ̯] (Eis, mein), au wie [aʊ̯] (Haus, Frau), eu und äu wie [ɔʏ̯] (neu, Leute, Häuser), und ie ist ein einziges langes i (Bier, nie). Vergleiche Leid und Lied, Reise und Riese, Haut und Hut."
+  },
+  "sch-sp-st": {
+   "t": "sch, sp, st",
+   "x": "sch spricht man immer als [ʃ] (Schule, Fisch, Tisch). Am Wortanfang werden auch sp und st als [ʃp] und [ʃt] gesprochen: Sport, sprechen, Stadt, stehen, Straße. Vergleiche spät und sät, Stein und sein, Tasche und Tasse."
+  },
+  "ich-ach": {
+   "t": "Ich-Laut und Ach-Laut",
+   "x": "Das ch hat im Deutschen zwei Laute. Nach hellen Vokalen und nach Konsonanten ist es der weiche Ich-Laut, ein Zischlaut mit der Zunge nahe am harten Gaumen: ich, nicht, Kirche, Mädchen, sprechen. Nach a, o, u, au ist es der Ach-Laut, der weiter hinten im Rachen gebildet wird: Buch, Nacht, Dach, acht, sprachen. Vergleiche dich und Dach, mich und mach, und sprich sprechen und sprachen nacheinander."
+  },
+  "vowel-length": {
+   "t": "Kurze und lange Vokale",
+   "x": "Die Länge ist im Deutschen bedeutsam, und lange und kurze Vokale klingen oft auch qualitativ verschieden, nicht nur länger oder kürzer. Ein Vokal vor einem Konsonanten ist meist lang, vor zwei Konsonanten kurz: Miete und Mitte, bieten und bitten, Hüte und Hütte, Ofen und offen, Staat und Stadt. Halte den langen Vokal deutlich aus und sprich den kurzen schnell und entspannt."
+  },
+  "final-devoicing": {
+   "t": "Auslautverhärtung",
+   "x": "Am Ende eines Wortes oder einer Silbe werden b, d, g als p, t, k gesprochen, obwohl man b, d, g schreibt. Deshalb klingen Rad und Rat gleich, ebenso Tod und tot, Bund und bunt, Stadt und statt, seid und seit, wird und Wirt. Auch Tag klingt wie [taːk], Kind wie [kɪnt] und halb wie [halp]. Mit einer Endung kehrt der stimmhafte Laut zurück: Rad, Räder; Tag, Tage. Deshalb muss man die Schreibung kennen."
+  },
+  "r-sounds": {
+   "t": "Das deutsche r",
+   "x": "Das Deutsche hat zwei Haupt-r-Laute. Am Wort- oder Silbenanfang wird es hinten im Mund gebildet, mit dem Zäpfchen oder dem hinteren Rachen: Rot, Regen, Rand, Lehrer. Nach einem Vokal am Wortende wird es zu einem weichen, vokalartigen Laut: vier, mehr, Ohr, Uhr, der, vor, Vater. Vergleiche Rot und Lot, Regen und legen, Rand und Hand, vier und viel, mehr und Mehl."
+  },
+  "stress-compounds": {
+   "t": "Betonung bei Komposita und trennbaren Verben",
+   "x": "Bei zusammengesetzten Substantiven wird der erste Teil betont: ˈBahnhof, ˈFlughafen, ˈKrankenhaus, ˈFrühstück, ˈWohnzimmer. Trennbare Verben werden auf der Vorsilbe betont: ˈanrufen, ˈaufstehen, ˈumfahren (anfahren und umstoßen). Untrennbare Verben werden auf dem Stamm betont: verˈstehen, umˈfahren (um etwas herumfahren). Die Betonung ändert die Bedeutung: ˈübersetzen (ans andere Ufer fahren) und überˈsetzen (in eine andere Sprache übertragen), ˈwiederholen (zurückholen) und wiederˈholen (noch einmal sagen oder tun), ˈdurchfahren (ohne Halt fahren) und durchˈfahren (durchqueren)."
+  }
+ }
+}

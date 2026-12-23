@@ -1,0 +1,879 @@
+[
+ {
+  "em": "🍽️",
+  "end": "Der Tisch ist reserviert. Guten Appetit!",
+  "id": "de-tisch-reservieren",
+  "kind": "role",
+  "lv": "A1",
+  "nodes": {
+   "a": {
+    "br": [
+     [
+      "Tisch|reservieren",
+      "Gern. Für wann möchten Sie den Tisch?",
+      "b"
+     ]
+    ],
+    "kw": [
+     "Tisch",
+     "reservieren",
+     "Abend"
+    ],
+    "m": "Guten Abend! Restaurant Sonne, wie kann ich Ihnen helfen?",
+    "min": 3,
+    "next": "b",
+    "o": [
+     "Guten Abend, ich möchte einen Tisch reservieren.",
+     "Hallo, ich reserviere gern einen Tisch.",
+     "Ich möchte heute Abend einen Tisch reservieren."
+    ],
+    "re": "Sagen Sie bitte: Ich möchte einen Tisch reservieren."
+   },
+   "b": {
+    "br": [
+     [
+      "heute|morgen|Abend",
+      "Gut. Für wie viele Personen?",
+      "c"
+     ]
+    ],
+    "kw": [
+     "heute",
+     "Abend",
+     "Uhr"
+    ],
+    "m": "Für wann möchten Sie den Tisch?",
+    "min": 4,
+    "next": "c",
+    "o": [
+     "Für heute Abend um sieben Uhr.",
+     "Heute Abend um acht Uhr, bitte.",
+     "Für morgen Abend um sechs Uhr."
+    ],
+    "re": "Sagen Sie zum Beispiel: Für heute Abend um sieben Uhr."
+   },
+   "c": {
+    "br": [
+     [
+      "Personen",
+      "Alles klar. Wo sitzen Sie gern?",
+      "d"
+     ]
+    ],
+    "kw": [
+     "Personen",
+     "sind",
+     "vier"
+    ],
+    "m": "Für wie viele Personen?",
+    "min": 3,
+    "next": "d",
+    "o": [
+     "Wir sind vier Personen.",
+     "Für zwei Personen, bitte.",
+     "Wir sind sechs Personen."
+    ],
+    "re": "Sagen Sie bitte, wie viele Personen kommen."
+   },
+   "d": {
+    "br": [
+     [
+      "Fenster",
+      "Perfekt, der Tisch am Fenster ist frei.",
+      "e"
+     ]
+    ],
+    "kw": [
+     "Fenster",
+     "sitzen",
+     "Tisch"
+    ],
+    "m": "Wo sitzen Sie gern?",
+    "min": 3,
+    "next": "e",
+    "o": [
+     "Wir sitzen gern am Fenster.",
+     "Ich sitze gern am Fenster.",
+     "Ein Tisch am Fenster, bitte."
+    ],
+    "re": "Sagen Sie bitte: Wir sitzen gern am Fenster."
+   },
+   "e": {
+    "br": [
+     [
+      "Name|heiße",
+      "Vielen Dank, Frau Schmidt. Bis dann!",
+      "end"
+     ]
+    ],
+    "kw": [
+     "Name",
+     "heiße",
+     "Schmidt"
+    ],
+    "m": "Auf welchen Namen, bitte?",
+    "min": 3,
+    "next": "end",
+    "o": [
+     "Mein Name ist Anna Schmidt.",
+     "Auf den Namen Anna Schmidt.",
+     "Ich heiße Anna Schmidt."
+    ],
+    "re": "Sagen Sie bitte Ihren Namen."
+   }
+  },
+  "phrases": [
+   [
+    "Guten Abend, ich möchte einen Tisch reservieren.",
+    "Good evening, I would like to reserve a table."
+   ],
+   [
+    "Für heute Abend um sieben Uhr.",
+    "For this evening at seven o'clock."
+   ],
+   [
+    "Wir sind vier Personen.",
+    "There are four of us."
+   ],
+   [
+    "Wir sitzen gern am Fenster.",
+    "We like sitting by the window."
+   ]
+  ],
+  "role": "a restaurant host taking a reservation",
+  "start": "a",
+  "title": "Tisch im Restaurant reservieren",
+  "tr": "Reserving a table at a restaurant",
+  "who": "ama",
+  "words": [
+   "Tisch",
+   "Restaurant",
+   "reservieren",
+   "heute",
+   "Abend",
+   "Person",
+   "Uhr",
+   "Fenster"
+  ]
+ },
+ {
+  "em": "🥖",
+  "end": "Die Bäckerei öffnet morgen um sechs Uhr.",
+  "id": "de-baeckerei-oeffnung",
+  "kind": "role",
+  "lv": "A1",
+  "nodes": {
+   "a": {
+    "br": [
+     [
+      "wann|öffn",
+      "Wir öffnen morgens um sechs Uhr.",
+      "b"
+     ]
+    ],
+    "kw": [
+     "wann",
+     "öffnen",
+     "geöffnet"
+    ],
+    "m": "Guten Morgen! Wie kann ich Ihnen helfen?",
+    "min": 3,
+    "next": "b",
+    "o": [
+     "Guten Morgen, wann öffnen Sie?",
+     "Hallo, wann öffnet die Bäckerei?",
+     "Guten Tag, wann haben Sie geöffnet?"
+    ],
+    "re": "Fragen Sie bitte: Wann öffnen Sie?"
+   },
+   "b": {
+    "br": [
+     [
+      "wann|schließen|Sonntag",
+      "Wir schließen um achtzehn Uhr.",
+      "c"
+     ]
+    ],
+    "kw": [
+     "wann",
+     "schließen",
+     "Sonntag"
+    ],
+    "m": "Wir öffnen um sechs Uhr. Haben Sie noch eine Frage?",
+    "min": 3,
+    "next": "c",
+    "o": [
+     "Bis wann haben Sie geöffnet?",
+     "Wann schließen Sie abends?",
+     "Haben Sie auch am Sonntag geöffnet?"
+    ],
+    "re": "Fragen Sie bitte: Wann schließen Sie?"
+   },
+   "c": {
+    "br": [
+     [
+      "Brot|Brötchen",
+      "Gern. Das Brot ist noch warm.",
+      "d"
+     ]
+    ],
+    "kw": [
+     "Brot",
+     "Brötchen",
+     "kaufen"
+    ],
+    "m": "Am Sonntag öffnen wir um acht Uhr. Möchten Sie etwas kaufen?",
+    "min": 3,
+    "next": "d",
+    "o": [
+     "Ja, ich möchte ein Brot kaufen.",
+     "Ich kaufe gern vier Brötchen.",
+     "Ja, bitte, ein Brot und Brötchen."
+    ],
+    "re": "Sagen Sie bitte: Ich möchte ein Brot kaufen."
+   },
+   "d": {
+    "br": [
+     [
+      "danke|Dank|Brötchen",
+      "Sehr gern. Auf Wiedersehen!",
+      "end"
+     ]
+    ],
+    "kw": [
+     "danke",
+     "Brötchen",
+     "alles"
+    ],
+    "m": "Möchten Sie noch etwas?",
+    "min": 3,
+    "next": "end",
+    "o": [
+     "Nein, danke, das ist alles.",
+     "Ja, noch zwei Brötchen, bitte.",
+     "Nein, vielen Dank für alles."
+    ],
+    "re": "Sagen Sie bitte: Nein, danke, das ist alles."
+   }
+  },
+  "phrases": [
+   [
+    "Wann öffnen Sie morgens?",
+    "When do you open in the morning?"
+   ],
+   [
+    "Die Bäckerei öffnet um sechs Uhr.",
+    "The bakery opens at six o'clock."
+   ],
+   [
+    "Haben Sie sonntags geöffnet?",
+    "Are you open on Sundays?"
+   ],
+   [
+    "Bis wann haben Sie geöffnet?",
+    "Until when are you open?"
+   ]
+  ],
+  "role": "a baker in a small bakery",
+  "start": "a",
+  "title": "Öffnungszeiten der Bäckerei erfragen",
+  "tr": "Asking about bakery opening hours",
+  "who": "carlos",
+  "words": [
+   "Bäckerei",
+   "öffnen",
+   "schließen",
+   "Uhr",
+   "Morgen",
+   "Brot",
+   "Brötchen",
+   "Sonntag"
+  ]
+ },
+ {
+  "em": "☕",
+  "end": "Ich freue mich auf unser Treffen am Samstag!",
+  "id": "de-freundin-treffen",
+  "kind": "chat",
+  "lv": "A1",
+  "nodes": {
+   "a": {
+    "br": [
+     [
+      "Samstag|Zeit",
+      "Super! Treffen wir uns im Café?",
+      "b"
+     ]
+    ],
+    "kw": [
+     "Samstag",
+     "Zeit",
+     "habe"
+    ],
+    "m": "Hallo! Hast du am Samstag Zeit?",
+    "min": 3,
+    "next": "b",
+    "o": [
+     "Ja, am Samstag habe ich Zeit.",
+     "Ja, ich habe am Samstag Zeit.",
+     "Am Samstag passt es gut."
+    ],
+    "re": "Sag bitte: Ja, ich habe Zeit."
+   },
+   "b": {
+    "br": [
+     [
+      "Café|Park",
+      "Gut. Um wie viel Uhr treffen wir uns?",
+      "c"
+     ]
+    ],
+    "kw": [
+     "Café",
+     "Park",
+     "treffen"
+    ],
+    "m": "Treffen wir uns im Café oder im Park?",
+    "min": 3,
+    "next": "c",
+    "o": [
+     "Im Café ist es schön.",
+     "Ich treffe dich gern im Park.",
+     "Wir treffen uns im Café."
+    ],
+    "re": "Sag bitte: Wir treffen uns im Café."
+   },
+   "c": {
+    "br": [
+     [
+      "Uhr",
+      "Perfekt, die Zeit passt mir gut.",
+      "d"
+     ]
+    ],
+    "kw": [
+     "Uhr",
+     "drei",
+     "vier"
+    ],
+    "m": "Um wie viel Uhr treffen wir uns?",
+    "min": 3,
+    "next": "d",
+    "o": [
+     "Um drei Uhr passt gut.",
+     "Wir treffen uns um vier Uhr.",
+     "Um zwei Uhr habe ich Zeit."
+    ],
+    "re": "Sag bitte eine Uhrzeit, zum Beispiel drei Uhr."
+   },
+   "d": {
+    "br": [
+     [
+      "Park|spazieren|Eis",
+      "Das klingt schön. Bis Samstag!",
+      "end"
+     ]
+    ],
+    "kw": [
+     "Park",
+     "spazieren",
+     "gehen"
+    ],
+    "m": "Was machen wir nach dem Kaffee?",
+    "min": 3,
+    "next": "end",
+    "o": [
+     "Wir gehen im Park spazieren.",
+     "Ich gehe gern spazieren.",
+     "Wir kaufen ein Eis im Park."
+    ],
+    "re": "Sag bitte: Wir gehen spazieren."
+   }
+  },
+  "phrases": [
+   [
+    "Hast du am Samstag Zeit?",
+    "Do you have time on Saturday?"
+   ],
+   [
+    "Wir treffen uns im Café.",
+    "We are meeting at the café."
+   ],
+   [
+    "Um drei Uhr passt gut.",
+    "Three o'clock works well."
+   ],
+   [
+    "Ich freue mich auf dich.",
+    "I am looking forward to seeing you."
+   ]
+  ],
+  "role": "a close friend planning to meet",
+  "start": "a",
+  "title": "Treffen mit einer Freundin vereinbaren",
+  "tr": "Arranging to meet a friend",
+  "who": "ama",
+  "words": [
+   "Treffen",
+   "Freundin",
+   "Samstag",
+   "Café",
+   "Uhr",
+   "Zeit",
+   "Park",
+   "spazieren"
+  ]
+ },
+ {
+  "em": "🚕",
+  "end": "Ihr Taxi kommt gleich. Gute Fahrt!",
+  "id": "de-taxi-bahnhof",
+  "kind": "role",
+  "lv": "A1",
+  "nodes": {
+   "a": {
+    "br": [
+     [
+      "Taxi|Bahnhof",
+      "Gern. Wohin fahren Sie genau?",
+      "b"
+     ]
+    ],
+    "kw": [
+     "Taxi",
+     "Bahnhof",
+     "brauche"
+    ],
+    "m": "Taxi Berlin, guten Tag! Wie kann ich Ihnen helfen?",
+    "min": 3,
+    "next": "b",
+    "o": [
+     "Guten Tag, ich brauche ein Taxi.",
+     "Ich bestelle ein Taxi zum Bahnhof.",
+     "Hallo, ein Taxi zum Bahnhof, bitte."
+    ],
+    "re": "Sagen Sie bitte: Ich brauche ein Taxi."
+   },
+   "b": {
+    "br": [
+     [
+      "[Bb]ahnhof",
+      "Alles klar. Wo holen wir Sie ab?",
+      "c"
+     ]
+    ],
+    "kw": [
+     "Bahnhof",
+     "Hauptbahnhof",
+     "fahre"
+    ],
+    "m": "Wohin fahren Sie genau?",
+    "min": 3,
+    "next": "c",
+    "o": [
+     "Ich fahre zum Bahnhof, bitte.",
+     "Ich fahre zum Hauptbahnhof.",
+     "Zum Bahnhof in der Stadt."
+    ],
+    "re": "Sagen Sie bitte: Ich fahre zum Bahnhof."
+   },
+   "c": {
+    "br": [
+     [
+      "Adresse|Gartenstraße|Hotel",
+      "Gut. Wann brauchen Sie das Taxi?",
+      "d"
+     ]
+    ],
+    "kw": [
+     "Adresse",
+     "Gartenstraße",
+     "Hotel"
+    ],
+    "m": "Wo holen wir Sie ab?",
+    "min": 3,
+    "next": "d",
+    "o": [
+     "Meine Adresse ist die Gartenstraße zehn.",
+     "In der Gartenstraße zehn, bitte.",
+     "Ich warte vor dem Hotel."
+    ],
+    "re": "Sagen Sie bitte Ihre Adresse."
+   },
+   "d": {
+    "br": [
+     [
+      "Uhr|Zug",
+      "Das Taxi kommt um acht Uhr.",
+      "e"
+     ]
+    ],
+    "kw": [
+     "Uhr",
+     "Zug",
+     "acht"
+    ],
+    "m": "Wann brauchen Sie das Taxi?",
+    "min": 3,
+    "next": "e",
+    "o": [
+     "Um acht Uhr, bitte.",
+     "Das Taxi um acht Uhr, bitte.",
+     "Mein Zug fährt um neun Uhr."
+    ],
+    "re": "Sagen Sie bitte eine Uhrzeit."
+   },
+   "e": {
+    "br": [
+     [
+      "Koffer|Tasche",
+      "Kein Problem. Bis gleich!",
+      "end"
+     ]
+    ],
+    "kw": [
+     "Koffer",
+     "Tasche",
+     "Gepäck"
+    ],
+    "m": "Haben Sie viel Gepäck?",
+    "min": 3,
+    "next": "end",
+    "o": [
+     "Ja, ich habe zwei Koffer.",
+     "Nein, nur eine Tasche.",
+     "Ich habe einen großen Koffer."
+    ],
+    "re": "Sagen Sie bitte: Ich habe zwei Koffer."
+   }
+  },
+  "phrases": [
+   [
+    "Ich brauche ein Taxi zum Bahnhof.",
+    "I need a taxi to the station."
+   ],
+   [
+    "Meine Adresse ist die Gartenstraße zehn.",
+    "My address is 10 Gartenstrasse."
+   ],
+   [
+    "Der Zug fährt um neun Uhr.",
+    "The train leaves at nine o'clock."
+   ],
+   [
+    "Ich habe zwei Koffer.",
+    "I have two suitcases."
+   ]
+  ],
+  "role": "a taxi dispatcher",
+  "start": "a",
+  "title": "Taxi zum Bahnhof bestellen",
+  "tr": "Ordering a taxi to the station",
+  "who": "carlos",
+  "words": [
+   "Taxi",
+   "Bahnhof",
+   "bestellen",
+   "Adresse",
+   "Straße",
+   "Uhr",
+   "Zug",
+   "Gepäck"
+  ]
+ },
+ {
+  "em": "🗺️",
+  "end": "Sie finden die Post leicht an der Ecke.",
+  "id": "de-weg-post",
+  "kind": "role",
+  "lv": "A2",
+  "nodes": {
+   "a": {
+    "br": [
+     [
+      "Post",
+      "Die Post ist nicht weit. Gehen Sie geradeaus.",
+      "b"
+     ]
+    ],
+    "kw": [
+     "Post",
+     "suche",
+     "Weg"
+    ],
+    "m": "Guten Tag! Suchen Sie etwas Bestimmtes?",
+    "min": 3,
+    "next": "b",
+    "o": [
+     "Entschuldigung, ich suche die Post.",
+     "Können Sie mir den Weg zur Post zeigen?",
+     "Wo finde ich hier die nächste Post?"
+    ],
+    "re": "Fragen Sie bitte nach dem Weg zur Post."
+   },
+   "b": {
+    "br": [
+     [
+      "geradeaus|Ampel",
+      "Genau. An der Ampel biegen Sie links ab.",
+      "c"
+     ]
+    ],
+    "kw": [
+     "geradeaus",
+     "Ampel",
+     "links"
+    ],
+    "m": "Gehen Sie geradeaus bis zur Ampel. Haben Sie das verstanden?",
+    "min": 3,
+    "next": "c",
+    "o": [
+     "Ja, geradeaus bis zur Ampel.",
+     "Ich gehe geradeaus und dann links.",
+     "Bis zur Ampel, dann biege ich ab."
+    ],
+    "re": "Wiederholen Sie bitte den Weg."
+   },
+   "c": {
+    "br": [
+     [
+      "Brücke|rechts",
+      "Richtig. Die Post ist an der Ecke.",
+      "d"
+     ]
+    ],
+    "kw": [
+     "Brücke",
+     "rechts",
+     "Post"
+    ],
+    "m": "Danach gehen Sie über die Brücke. Ist der Weg klar?",
+    "min": 3,
+    "next": "d",
+    "o": [
+     "Ja, über die Brücke und dann rechts.",
+     "Nach der Brücke biege ich rechts ab.",
+     "Ich gehe über die Brücke zur Post."
+    ],
+    "re": "Sagen Sie bitte: Über die Brücke, dann rechts."
+   },
+   "d": {
+    "br": [
+     [
+      "Dank|Post|Paket",
+      "Gern geschehen. Viel Erfolg bei der Post!",
+      "end"
+     ]
+    ],
+    "kw": [
+     "Dank",
+     "Post",
+     "Paket"
+    ],
+    "m": "Die Post ist neben der Bank. Brauchen Sie noch Hilfe?",
+    "min": 3,
+    "next": "end",
+    "o": [
+     "Nein, vielen Dank für Ihre Hilfe.",
+     "Ist die Post bis achtzehn Uhr geöffnet?",
+     "Ich muss dort ein Paket abgeben."
+    ],
+    "re": "Bedanken Sie sich bitte für die Hilfe."
+   }
+  },
+  "phrases": [
+   [
+    "Entschuldigung, wo ist die Post?",
+    "Excuse me, where is the post office?"
+   ],
+   [
+    "Gehen Sie geradeaus bis zur Ampel.",
+    "Go straight ahead to the traffic light."
+   ],
+   [
+    "Dann biegen Sie links ab.",
+    "Then turn left."
+   ],
+   [
+    "Die Post ist neben der Bank.",
+    "The post office is next to the bank."
+   ]
+  ],
+  "role": "a helpful woman on the street",
+  "start": "a",
+  "title": "Weg zur Post erfragen",
+  "tr": "Asking the way to the post office",
+  "who": "ama",
+  "words": [
+   "Post",
+   "Weg",
+   "geradeaus",
+   "links",
+   "rechts",
+   "Ampel",
+   "Brücke",
+   "Ecke",
+   "Paket",
+   "weit"
+  ]
+ },
+ {
+  "em": "🩺",
+  "end": "Ihr neuer Termin ist am Donnerstag um zehn Uhr.",
+  "id": "de-arzttermin-verschieben",
+  "kind": "role",
+  "lv": "A2",
+  "nodes": {
+   "a": {
+    "br": [
+     [
+      "verschieben|krank",
+      "Das tut mir leid. Was ist passiert?",
+      "b"
+     ]
+    ],
+    "kw": [
+     "Arzttermin",
+     "verschieben",
+     "krank"
+    ],
+    "m": "Praxis Doktor Klein, guten Morgen! Wie kann ich Ihnen helfen?",
+    "min": 3,
+    "next": "b",
+    "o": [
+     "Guten Morgen, ich muss meinen Arzttermin verschieben.",
+     "Ich habe einen Termin, aber ich bin krank.",
+     "Kann ich meinen Termin am Dienstag verschieben?"
+    ],
+    "re": "Sagen Sie bitte: Ich muss den Termin verschieben."
+   },
+   "b": {
+    "br": [
+     [
+      "Fieber|krank|schlecht",
+      "Gute Besserung! Wann passt es Ihnen besser?",
+      "c"
+     ]
+    ],
+    "kw": [
+     "Fieber",
+     "krank",
+     "gestern"
+    ],
+    "m": "Was ist passiert? Sind Sie krank geworden?",
+    "min": 3,
+    "next": "c",
+    "o": [
+     "Ich habe gestern Fieber bekommen.",
+     "Ich bin gestern krank geworden.",
+     "Mir geht es seit gestern schlecht."
+    ],
+    "re": "Sagen Sie bitte, was passiert ist."
+   },
+   "c": {
+    "br": [
+     [
+      "Donnerstag|Woche|Freitag",
+      "Am Donnerstag um zehn Uhr ist noch frei.",
+      "d"
+     ]
+    ],
+    "kw": [
+     "Donnerstag",
+     "Woche",
+     "Vormittag"
+    ],
+    "m": "Wann passt es Ihnen besser?",
+    "min": 3,
+    "next": "d",
+    "o": [
+     "Am Donnerstag habe ich Zeit.",
+     "Nächste Woche passt mir gut.",
+     "Am Freitag am Vormittag geht es."
+    ],
+    "re": "Nennen Sie bitte einen neuen Tag."
+   },
+   "d": {
+    "br": [
+     [
+      "zehn|Donnerstag",
+      "Gut, ich habe den Termin verschoben.",
+      "e"
+     ]
+    ],
+    "kw": [
+     "zehn",
+     "Donnerstag",
+     "passt"
+    ],
+    "m": "Am Donnerstag um zehn Uhr ist noch frei. Passt Ihnen die Zeit?",
+    "min": 3,
+    "next": "e",
+    "o": [
+     "Ja, zehn Uhr passt mir gut.",
+     "Donnerstag um zehn Uhr ist perfekt.",
+     "Ich komme am Donnerstag um zehn Uhr."
+    ],
+    "re": "Bestätigen Sie bitte die neue Zeit."
+   },
+   "e": {
+    "br": [
+     [
+      "Dank|rufe|Hause",
+      "Gern geschehen. Gute Besserung!",
+      "end"
+     ]
+    ],
+    "kw": [
+     "Dank",
+     "rufe",
+     "Hause"
+    ],
+    "m": "Ruhen Sie sich gut aus. Brauchen Sie noch etwas?",
+    "min": 3,
+    "next": "end",
+    "o": [
+     "Nein, vielen Dank für Ihre Hilfe.",
+     "Ich rufe morgen wieder an.",
+     "Nein, danke, ich bleibe zu Hause."
+    ],
+    "re": "Bedanken Sie sich bitte und verabschieden Sie sich."
+   }
+  },
+  "phrases": [
+   [
+    "Ich muss meinen Arzttermin verschieben.",
+    "I have to reschedule my doctor's appointment."
+   ],
+   [
+    "Ich habe gestern Fieber bekommen.",
+    "I got a fever yesterday."
+   ],
+   [
+    "Am Donnerstag habe ich Zeit.",
+    "I have time on Thursday."
+   ],
+   [
+    "Ich rufe morgen wieder an.",
+    "I will call again tomorrow."
+   ]
+  ],
+  "role": "a receptionist at a doctor's practice",
+  "start": "a",
+  "title": "Arzttermin verschieben",
+  "tr": "Rescheduling a doctor's appointment",
+  "who": "carlos",
+  "words": [
+   "Arzttermin",
+   "verschieben",
+   "Praxis",
+   "Fieber",
+   "krank",
+   "Woche",
+   "Donnerstag",
+   "Vormittag",
+   "anrufen",
+   "besser"
+  ]
+ }
+]

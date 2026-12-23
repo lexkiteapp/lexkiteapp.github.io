@@ -485,6 +485,23 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
   ok(PP.TLS.includes('de') && PP.AWAIT.every(t => !fsx.existsSync(`content/target/${t}/placement.json`)), 'placement-pack: de trong TLS; dữ liệu đã vào thì xoá khỏi AWAIT (để cổng kiểm 40 câu)');
   ok(/de: \{ name: 'de'/.test(cc) && TL_RULES.de.mix.informal.test('Wie heißt du?') && !TL_RULES.de.mix.informal.test('Wie heißen Sie?') && TL_RULES.de.mix.formal.test('Wie heißen Sie?') && TL_RULES.de.mix.formal.test('Ich danke Ihnen.') && !TL_RULES.de.mix.formal.test('Sie ist müde.') && !TL_RULES.de.mix.formal.test('Du bist müde.'), 'calls-check: dòng CK de; mix du|Sie (Sie đầu câu không bị tính nhầm)'); }
 
+// 🇩🇪 de dữ liệu Muse đợt 28: pron 8 chủ đề (dấu ' trọng âm → ˈ trong IPA), 15 ngôn ngữ × 8 chủ đề + 15 nhãn, gói px khớp nguồn, placement 40 câu, calls 24 cuộc A1–C1
+{ const P = await import('../target/px-lib.mjs'), G = await import('../target/de-g2p.mjs'), pr = readJSON('content/target/de/pron.json'), VN = /[ơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹđă]/i, list = t => [...t.ex, ...t.dict, ...t.say];
+  ok(pr.topics.map(t => t.id).join() === P.TLX.de.topics.join() && pr.topics.length === 8, 'de pron: 8 chủ đề đúng thứ tự');
+  ok(pr.topics.every(t => t.ex.length >= 8 && t.pairs.length >= 6 && t.dict.length >= 8 && t.say.length >= 6 && [t.ex, t.dict, t.say, t.pairs].every(a => new Set(a).size === a.length) && t.pairs.every(p => { const [a, b] = p.split('/'); return a && b && a !== b; })), 'de pron: đủ ex/pairs/dict/say, không trùng, cặp khác nhau');
+  ok(G.ipa("um'fahren") === '/ʊmˈfaːʁən/' && G.ipa("'umfahren") === '/ˈʊmfaːʁən/' && G.ipa("über'setzen") !== G.ipa("'übersetzen") && G.ipa("wieder'holen") !== G.ipa("'wiederholen"), "de-g2p: dấu ' trước âm tiết nhấn → ˈ, cặp trọng âm khác nhau");
+  const src = P.buildPx('de'); ok(src.topics.length === 8 && src.GX_LANGS.length === 15 && src.topics.every(t => t.e.every(x => x[1]) && t.p.every(p => p[1] && p[3])), 'buildPx de: IPA sinh cho mọi mục, mọi cặp có IPA');
+  ok(src.topics.every(t => t.e.every(x => !/'/.test(x[1]))), "buildPx de: IPA không còn dấu ' (đã thành ˈ)");
+  const st = src.topics.find(t => t.i === 'stress-compounds'); ok(st.p.every(p => p[1] !== p[3]), 'de stress-compounds: mỗi cặp trọng âm có IPA khác nhau');
+  let miss = [];
+  for (const l of src.GX_LANGS) { const d = readJSON(`content/target/de/px/${l}.json`);
+    for (const k of P.PX_UI) if (!d.ui[k] || (l !== 'vi' && VN.test(d.ui[k]))) miss.push(`${l}.ui.${k}`);
+    for (const t of pr.topics) { const x = d.tp[t.id]; if (!x || !x.t || !x.x) miss.push(`${l}.tp.${t.id}`); else if (l !== 'vi' && VN.test(x.t + x.x)) miss.push(`${l}.tp.${t.id} lẫn tiếng Việt`); else if (![...list(t), ...t.pairs.flatMap(p => p.split('/'))].some(w => x.x.toLowerCase().includes(w.replace(/'/g, '').toLowerCase()) || x.x.toLowerCase().includes(w.replace(/'/g, 'ˈ').toLowerCase()))) miss.push(`${l}.tp.${t.id} mất ví dụ de`); } }
+  ok(!miss.length, 'de px: đủ 15 ngôn ngữ × 8 chủ đề + 15 nhãn, ví dụ giữ nguyên' + (miss.length ? ': ' + miss.slice(0, 6).join(', ') : ''));
+  try { execFileSync(process.execPath, ['scripts/target/px-pack.mjs', 'de', '--check'], { stdio: 'pipe' }); ok(true); } catch (e) { ok(false, 'web/packs/tl/de/px* lệch nguồn: ' + String(e.stderr)); }
+  const pl = readJSON('content/target/de/placement.json').items; ok(['A1', 'A2', 'B1', 'B2'].every(l => pl.filter(x => x.level === l).length === 10) && pl.every(x => x.o.includes(x.a) && new Set(x.o).size === x.o.length), 'de placement: 4 × 10 câu, đáp án nằm trong lựa chọn');
+}
+
 // W4 ja: 24 cuộc gọi – engine THẬT (web/js/call/engine.js, bảng TLX.ja): đi hết từng cuộc bằng câu mẫu, nhánh đúng chữ/kana/katakana/bán độ rộng, câu mẫu đạt min từ, gói khớp nguồn
 { const evm = vm.createContext({ self: {} }); evm.self = evm; vm.runInContext(rd('web/js/call/engine.js'), evm); evm.CallX = { UNSAFE_X: {}, SAFE_SAY: {} }; vm.runInContext(rd('web/packs/tl/ja/cl.js'), evm); const E = evm.CallEngine; // bảng ja nằm trong gói cl.js (ngoài web/js)
   const calls = fs.readdirSync('content/target/ja/calls').filter(f => /^calls-\d+\.json$/.test(f)).sort().flatMap(f => readJSON('content/target/ja/calls/' + f).map(c => ({ ...c, tl: 'ja' })));

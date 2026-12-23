@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Pelafalan bahasa Jerman",
+  "pk": "Pilih bunyi untuk dilatih",
+  "ex": "Dengarkan contoh",
+  "pp": "Pasangan minimal",
+  "dc": "Dikte",
+  "sy": "Ucapkan",
+  "qp": "Kata mana yang kamu dengar?",
+  "qd": "Ketik yang kamu dengar",
+  "qs": "Ketuk mikrofon dan ucapkan kata ini",
+  "mic": "Ketuk untuk bicara",
+  "hd": "Aku mendengar: “{h}”",
+  "rt": "Belum jelas. Coba lagi.",
+  "sk": "Lewati",
+  "nm": "Tidak ada mikrofon di sini. Latihan dengan pasangan kata atau dikte.",
+  "tp": "Tips"
+ },
+ "tp": {
+  "umlauts": {
+   "t": "Umlaut: ä, ö, ü",
+   "x": "Bahasa Jerman memiliki tiga vokal umlaut. ü diucapkan seperti i dengan bibir membulat (fünf, Tür); ö seperti e dengan bibir membulat (schön, hören); ä adalah e terbuka (Mädchen, Käse). Ketiganya mengubah makna kata: schon (sudah) dan schön (indah), Bar (bar) dan Bär (beruang), Mutter (ibu) dan Mütter (para ibu), Vater dan Väter. Ucapkan i, lalu bulatkan bibir tanpa menggerakkan lidah: itulah ü."
+  },
+  "diphthongs": {
+   "t": "Diftong: ei, au, eu/äu, ie",
+   "x": "Bahasa Jerman menulis empat bunyi dengan pasangan vokal, dan ejaannya menunjukkan bunyinya, bukan nama huruf dalam bahasa Inggris. ei diucapkan seperti “ai” (Eis, mein), au seperti “au” (Haus, Frau), eu dan äu seperti “oi” (neu, Leute, Häuser), dan ie adalah satu bunyi i panjang (Bier, nie). Bandingkan Leid (penderitaan) dan Lied (lagu), Reise (perjalanan) dan Riese (raksasa), Haut (kulit) dan Hut (topi)."
+  },
+  "sch-sp-st": {
+   "t": "sch, sp, st",
+   "x": "sch selalu diucapkan “sy” (Schule, Fisch, Tisch). Di awal kata, sp dan st juga diucapkan “syp” dan “syt”: Sport, sprechen, Stadt, stehen, Straße. Bandingkan spät (terlambat) dan sät (menabur), Stein (batu) dan sein (menjadi), Tasche (tas) dan Tasse (cangkir)."
+  },
+  "ich-ach": {
+   "t": "Bunyi ich dan bunyi ach",
+   "x": "Huruf ch dalam bahasa Jerman punya dua bunyi. Setelah vokal depan dan konsonan, bunyinya ich yang lembut, desisan dengan lidah dekat langit-langit keras: ich, nicht, Kirche, Mädchen, sprechen. Setelah a, o, u, au, bunyinya ach, yang dibentuk lebih ke belakang di tenggorokan: Buch, Nacht, Dach, acht, sprachen. Bandingkan dich (kamu) dan Dach (atap), mich (aku) dan mach (lakukan!), lalu ucapkan sprechen (berbicara) dan sprachen (berbicara, lampau)."
+  },
+  "vowel-length": {
+   "t": "Vokal pendek dan panjang",
+   "x": "Panjang vokal penting dalam bahasa Jerman, dan vokal panjang serta pendek sering terdengar berbeda, bukan hanya lebih panjang atau pendek. Vokal sebelum satu konsonan biasanya panjang, sebelum dua konsonan pendek: Miete (sewa) dan Mitte (tengah), bieten (menawarkan) dan bitten (meminta), Hüte (topi-topi) dan Hütte (gubuk), Ofen (oven) dan offen (terbuka), Staat (negara) dan Stadt (kota). Tahan vokal panjang dengan jelas, dan ucapkan vokal pendek dengan cepat dan santai."
+  },
+  "final-devoicing": {
+   "t": "Pengerasan bunyi akhir",
+   "x": "Di akhir kata atau suku kata, b, d, g diucapkan sebagai p, t, k, meskipun ditulis b, d, g. Jadi Rad (roda) dan Rat (nasihat) terdengar sama, begitu juga Tod (kematian) dan tot (mati), Bund (ikatan) dan bunt (berwarna-warni), Stadt dan statt, seid dan seit, wird dan Wirt. Selain itu Tag diucapkan “tak”, Kind “kint” dan halb “halp”. Bila ditambah akhiran, bunyi bersuara kembali: Rad, Räder; Tag, Tage. Karena itu kamu harus mengingat ejaannya."
+  },
+  "r-sounds": {
+   "t": "Bunyi r dalam bahasa Jerman",
+   "x": "Bahasa Jerman punya dua bunyi r utama. Di awal kata atau suku kata, bunyi ini dibentuk di bagian belakang mulut, dengan anak tekak atau pangkal tenggorokan: Rot, Regen, Rand, Lehrer. Setelah vokal di akhir kata, bunyinya berubah menjadi bunyi lembut seperti vokal: vier, mehr, Ohr, Uhr, der, vor, Vater. Bandingkan Rot (merah) dan Lot (unting-unting), Regen (hujan) dan legen (meletakkan), Rand (tepi) dan Hand (tangan), vier (empat) dan viel (banyak), mehr (lebih) dan Mehl (tepung)."
+  },
+  "stress-compounds": {
+   "t": "Tekanan pada kata majemuk dan kata kerja terpisah",
+   "x": "Pada kata benda majemuk bahasa Jerman, bagian pertama diberi tekanan: ˈBahnhof, ˈFlughafen, ˈKrankenhaus, ˈFrühstück, ˈWohnzimmer. Kata kerja terpisah diberi tekanan pada awalan: ˈanrufen, ˈaufstehen, ˈumfahren (menabrak hingga roboh). Kata kerja tak terpisah diberi tekanan pada batang kata: verˈstehen, umˈfahren (berkendara mengelilingi). Tekanan mengubah makna: ˈübersetzen (menyeberangkan) dan überˈsetzen (menerjemahkan), ˈwiederholen (mengambil kembali) dan wiederˈholen (mengulang), ˈdurchfahren (melaju tanpa berhenti) dan durchˈfahren (melintasi)."
+  }
+ }
+}

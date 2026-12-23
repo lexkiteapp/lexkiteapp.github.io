@@ -1,0 +1,324 @@
+{
+ "topics": [
+  {
+   "id": "umlauts",
+   "level": "A1",
+   "ex": [
+    "schön",
+    "Mütter",
+    "küssen",
+    "Bäcker",
+    "für",
+    "fünf",
+    "hören",
+    "Mädchen"
+   ],
+   "pairs": [
+    "schon/schön",
+    "Mutter/Mütter",
+    "Bar/Bär",
+    "Ofen/Öfen",
+    "Bruder/Brüder",
+    "Vater/Väter"
+   ],
+   "dict": [
+    "schön",
+    "Mütter",
+    "fünf",
+    "hören",
+    "Mädchen",
+    "Bücher",
+    "Tür",
+    "Käse"
+   ],
+   "say": [
+    "schön",
+    "fünf",
+    "hören",
+    "Mädchen",
+    "Bücher",
+    "Bäcker"
+   ]
+  },
+  {
+   "id": "diphthongs",
+   "level": "A1",
+   "ex": [
+    "Eis",
+    "Haus",
+    "Häuser",
+    "neu",
+    "Leute",
+    "Bier",
+    "See",
+    "mein"
+   ],
+   "pairs": [
+    "Leid/Lied",
+    "Reise/Riese",
+    "Tau/Tee",
+    "neu/nie",
+    "Haut/Hut",
+    "Laus/Los"
+   ],
+   "dict": [
+    "Eis",
+    "Haus",
+    "neu",
+    "Leute",
+    "Bier",
+    "See",
+    "mein",
+    "Frau"
+   ],
+   "say": [
+    "Eis",
+    "Haus",
+    "neu",
+    "Leute",
+    "Bier",
+    "mein"
+   ]
+  },
+  {
+   "id": "sch-sp-st",
+   "level": "A1",
+   "ex": [
+    "Schule",
+    "Sport",
+    "Stadt",
+    "sprechen",
+    "stehen",
+    "Straße",
+    "Fisch",
+    "Tisch"
+   ],
+   "pairs": [
+    "schon/Sohn",
+    "spät/sät",
+    "Stein/sein",
+    "Stadt/satt",
+    "Tasche/Tasse",
+    "Busch/Bus"
+   ],
+   "dict": [
+    "Schule",
+    "Sport",
+    "Stadt",
+    "sprechen",
+    "stehen",
+    "Fisch",
+    "Tisch",
+    "Straße"
+   ],
+   "say": [
+    "Schule",
+    "Sport",
+    "Stadt",
+    "sprechen",
+    "stehen",
+    "Tisch"
+   ]
+  },
+  {
+   "id": "ich-ach",
+   "level": "A1",
+   "ex": [
+    "ich",
+    "nicht",
+    "Kirche",
+    "Mädchen",
+    "Buch",
+    "Kuchen",
+    "acht",
+    "Nacht"
+   ],
+   "pairs": [
+    "ich/ach",
+    "nicht/Nacht",
+    "dich/Dach",
+    "mich/mach",
+    "sprechen/sprachen",
+    "Kirche/Kuchen"
+   ],
+   "dict": [
+    "ich",
+    "nicht",
+    "Kirche",
+    "Mädchen",
+    "Buch",
+    "Kuchen",
+    "acht",
+    "Nacht"
+   ],
+   "say": [
+    "ich",
+    "nicht",
+    "Kirche",
+    "Buch",
+    "Kuchen",
+    "Nacht"
+   ]
+  },
+  {
+   "id": "vowel-length",
+   "level": "A2",
+   "ex": [
+    "Staat",
+    "Stadt",
+    "Miete",
+    "Mitte",
+    "bieten",
+    "bitten",
+    "Beet",
+    "Bett"
+   ],
+   "pairs": [
+    "Staat/Stadt",
+    "Miete/Mitte",
+    "bieten/bitten",
+    "Beet/Bett",
+    "Hüte/Hütte",
+    "Ofen/offen"
+   ],
+   "dict": [
+    "Staat",
+    "Stadt",
+    "Miete",
+    "Mitte",
+    "Beet",
+    "Bett",
+    "Hüte",
+    "Hütte"
+   ],
+   "say": [
+    "Staat",
+    "Stadt",
+    "Miete",
+    "Mitte",
+    "bieten",
+    "bitten"
+   ]
+  },
+  {
+   "id": "final-devoicing",
+   "level": "A2",
+   "ex": [
+    "Rad",
+    "Tag",
+    "Kind",
+    "Hund",
+    "Weg",
+    "halb",
+    "Bild",
+    "Zug"
+   ],
+   "pairs": [
+    "Rad/Rat",
+    "Tod/tot",
+    "Bund/bunt",
+    "Stadt/statt",
+    "seid/seit",
+    "wird/Wirt"
+   ],
+   "dict": [
+    "Rad",
+    "Tag",
+    "Kind",
+    "Hund",
+    "Weg",
+    "Bild",
+    "Zug",
+    "halb"
+   ],
+   "say": [
+    "Rad",
+    "Tag",
+    "Kind",
+    "Hund",
+    "Weg",
+    "Zug"
+   ]
+  },
+  {
+   "id": "r-sounds",
+   "level": "B1",
+   "ex": [
+    "Lehrer",
+    "Uhr",
+    "der",
+    "vor",
+    "Vater",
+    "Tür",
+    "Rot",
+    "Regen"
+   ],
+   "pairs": [
+    "vier/viel",
+    "mehr/Mehl",
+    "Ohr/oh",
+    "Rot/Lot",
+    "Regen/legen",
+    "Rand/Hand"
+   ],
+   "dict": [
+    "Lehrer",
+    "Uhr",
+    "der",
+    "vor",
+    "Vater",
+    "Tür",
+    "Rot",
+    "Regen"
+   ],
+   "say": [
+    "Lehrer",
+    "Uhr",
+    "der",
+    "vor",
+    "Vater",
+    "Tür"
+   ]
+  },
+  {
+   "id": "stress-compounds",
+   "level": "B1",
+   "ex": [
+    "'Bahnhof",
+    "'anrufen",
+    "um'fahren",
+    "'Flughafen",
+    "'Krankenhaus",
+    "'Frühstück",
+    "ver'stehen",
+    "'aufstehen"
+   ],
+   "pairs": [
+    "'übersetzen/über'setzen",
+    "'umfahren/um'fahren",
+    "'wiederholen/wieder'holen",
+    "'unterstellen/unter'stellen",
+    "'umstellen/um'stellen",
+    "'durchfahren/durch'fahren"
+   ],
+   "dict": [
+    "'Bahnhof",
+    "'Flughafen",
+    "'Krankenhaus",
+    "'anrufen",
+    "'aufstehen",
+    "ver'stehen",
+    "um'fahren",
+    "'Wohnzimmer"
+   ],
+   "say": [
+    "'Bahnhof",
+    "'anrufen",
+    "um'fahren",
+    "'Flughafen",
+    "'Krankenhaus",
+    "'aufstehen"
+   ]
+  }
+ ]
+}

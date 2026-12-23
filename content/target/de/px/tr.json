@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Almanca telaffuz",
+  "pk": "Çalışmak için bir ses seçin",
+  "ex": "Örnekleri dinle",
+  "pp": "En küçük çiftler",
+  "dc": "Dikte",
+  "sy": "Söyle",
+  "qp": "Hangi kelimeyi duyuyorsun?",
+  "qd": "Duyduğunu yaz",
+  "qs": "Mikrofona dokun ve kelimeyi söyle",
+  "mic": "Konuşmak için dokun",
+  "hd": "Duyduğum: “{h}”",
+  "rt": "Anlaşılmadı. Tekrar dene.",
+  "sk": "Atla",
+  "nm": "Burada mikrofon yok. Çiftler veya dikte ile çalış.",
+  "tp": "İpucu"
+ },
+ "tp": {
+  "umlauts": {
+   "t": "Ünlü değişimleri (umlaut): ä, ö, ü",
+   "x": "Almancada üç umlaut ünlüsü vardır. ü, dudaklar yuvarlanarak söylenen i gibidir (fünf (beş), Tür (kapı)); ö, dudaklar yuvarlanarak söylenen e gibidir (schön (güzel), hören (duymak)); ä ise açık bir e'dir (Mädchen (kız çocuğu), Käse (peynir)). Bunlar anlamı değiştirir: schon (zaten) ile schön (güzel), Bar (bar) ile Bär (ayı), Mutter (anne) ile Mütter (anneler), Vater (baba) ile Väter (babalar). Önce i deyin, sonra dilinizi oynatmadan dudaklarınızı yuvarlayın: bu ü'dür."
+  },
+  "diphthongs": {
+   "t": "Çift ünlüler: ei, au, eu/äu, ie",
+   "x": "Almanca dört sesi ünlü çiftleriyle yazar ve yazım, İngilizce harf adlarını değil sesi gösterir. ei “ay” gibi okunur (Eis (dondurma), mein (benim)), au “av” gibi (Haus (ev), Frau (kadın)), eu ve äu “oy” gibi (neu (yeni), Leute (insanlar), Häuser (evler)), ie ise tek bir uzun i'dir (Bier (bira), nie (asla)). Şunları karşılaştırın: Leid (acı) ile Lied (şarkı), Reise (yolculuk) ile Riese (dev), Haut (deri) ile Hut (şapka)."
+  },
+  "sch-sp-st": {
+   "t": "sch, sp, st",
+   "x": "sch her zaman “ş” okunur (Schule (okul), Fisch (balık), Tisch (masa)). Kelime başında sp ve st de “şp” ve “şt” okunur: Sport (spor), sprechen (konuşmak), Stadt (şehir), stehen (ayakta durmak), Straße (cadde). Şunları karşılaştırın: spät (geç) ile sät (eker), Stein (taş) ile sein (olmak), Tasche (çanta) ile Tasse (fincan)."
+  },
+  "ich-ach": {
+   "t": "ich sesi ve ach sesi",
+   "x": "Almanca ch'nin iki sesi vardır. Ön ünlülerden ve ünsüzlerden sonra yumuşak ich sesidir; dil sert damağa yaklaşırken çıkan bir ıslık gibidir: ich (ben), nicht (değil), Kirche (kilise), Mädchen (kız çocuğu), sprechen (konuşmak). a, o, u, au'dan sonra ach sesidir ve boğazın daha gerisinde çıkar: Buch (kitap), Nacht (gece), Dach (çatı), acht (sekiz), sprachen (konuştular). Şunları karşılaştırın: dich (seni) ile Dach (çatı), mich (beni) ile mach (yap!), ve sprechen (konuşmak) ile sprachen (konuştular) sözcüklerini söyleyin."
+  },
+  "vowel-length": {
+   "t": "Kısa ve uzun ünlüler",
+   "x": "Almancada uzunluk önemlidir ve uzun ile kısa ünlüler çoğu zaman yalnızca daha uzun değil, farklı da duyulur. Tek ünsüzden önceki ünlü genellikle uzun, iki ünsüzden öncekiyse kısadır: Miete (kira) ile Mitte (orta), bieten (sunmak) ile bitten (rica etmek), Hüte (şapkalar) ile Hütte (kulübe), Ofen (fırın) ile offen (açık), Staat (devlet) ile Stadt (şehir). Uzun ünlüyü net biçimde uzatın, kısa ünlüyü ise çabuk ve rahat söyleyin."
+  },
+  "final-devoicing": {
+   "t": "Sondaki ünsüzlerin sertleşmesi",
+   "x": "Sözcük veya hece sonunda b, d, g harfleri b, d, g yazılsa bile p, t, k olarak okunur. Bu yüzden Rad (tekerlek) ile Rat (öğüt) aynı duyulur; Tod (ölüm) ile tot (ölü), Bund (birlik) ile bunt (rengârenk), Stadt ile statt, seid ile seit, wird ile Wirt de öyledir. Ayrıca Tag “tak”, Kind “kint” ve halb “halp” okunur. Ek eklenince ötümlü ses geri gelir: Rad, Räder; Tag, Tage. Bu yüzden yazımı bilmeniz gerekir."
+  },
+  "r-sounds": {
+   "t": "Almanca r",
+   "x": "Almancada iki ana r sesi vardır. Kelime veya hece başında ağzın arkasında, küçük dil ya da boğazın arkasıyla çıkar: Rot (kırmızı), Regen (yağmur), Rand (kenar), Lehrer (öğretmen). Kelime sonunda ünlüden sonra yumuşak, ünlüye benzer bir sese dönüşür: vier (dört), mehr (daha çok), Ohr (kulak), Uhr (saat), der (belirli tanımlık), vor (önce), Vater (baba). Şunları karşılaştırın: Rot (kırmızı) ile Lot (iskandil), Regen (yağmur) ile legen (koymak), Rand (kenar) ile Hand (el), vier (dört) ile viel (çok), mehr (daha çok) ile Mehl (un)."
+  },
+  "stress-compounds": {
+   "t": "Birleşik sözcüklerde ve ayrılabilen fiillerde vurgu",
+   "x": "Almanca birleşik adlarda vurgu ilk parçaya düşer: ˈBahnhof (tren istasyonu), ˈFlughafen (havalimanı), ˈKrankenhaus (hastane), ˈFrühstück (kahvaltı), ˈWohnzimmer (oturma odası). Ayrılabilen fiillerde vurgu önekte olur: ˈanrufen (telefon etmek), ˈaufstehen (kalkmak), ˈumfahren (çarpıp devirmek). Ayrılamayan fiillerde vurgu köktedir: verˈstehen (anlamak), umˈfahren (etrafından dolaşmak). Vurgu anlamı değiştirir: ˈübersetzen (karşıya geçirmek) ile überˈsetzen (çevirmek), ˈwiederholen (geri getirmek) ile wiederˈholen (tekrarlamak), ˈdurchfahren (durmadan geçmek) ile durchˈfahren (içinden geçerek gitmek)."
+  }
+ }
+}

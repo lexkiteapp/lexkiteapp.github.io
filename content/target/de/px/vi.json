@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Phát âm tiếng Đức",
+  "pk": "Chọn một âm để luyện",
+  "ex": "Nghe ví dụ",
+  "pp": "Cặp từ tối thiểu",
+  "dc": "Nghe chép chính tả",
+  "sy": "Nói theo",
+  "qp": "Bạn nghe thấy từ nào?",
+  "qd": "Gõ lại những gì bạn nghe",
+  "qs": "Chạm micro và nói từ này",
+  "mic": "Chạm để nói",
+  "hd": "Mình nghe được: “{h}”",
+  "rt": "Chưa nghe rõ. Thử lại nhé.",
+  "sk": "Bỏ qua",
+  "nm": "Thiết bị này không có micro. Hãy luyện bằng cặp từ hoặc nghe chép.",
+  "tp": "Mẹo"
+ },
+ "tp": {
+  "umlauts": {
+   "t": "Nguyên âm biến âm: ä, ö, ü",
+   "x": "Tiếng Đức có ba nguyên âm biến âm. ü đọc như i nhưng tròn môi (fünf, Tür); ö như e nhưng tròn môi (schön, hören); ä là e mở (Mädchen, Käse). Chúng đổi nghĩa từ: schon (đã) và schön (đẹp), Bar (quầy bar) và Bär (con gấu), Mutter (mẹ) và Mütter (các bà mẹ), Vater và Väter. Đọc i, rồi tròn môi mà giữ nguyên lưỡi: đó là ü."
+  },
+  "diphthongs": {
+   "t": "Nguyên âm đôi: ei, au, eu/äu, ie",
+   "x": "Tiếng Đức viết bốn âm bằng cặp nguyên âm, và chính tả cho biết âm, không phải tên chữ cái tiếng Anh. ei đọc như “ai” (Eis, mein), au như “ao” (Haus, Frau), eu và äu như “oi” (neu, Leute, Häuser), còn ie là một i dài (Bier, nie). So sánh Leid (nỗi đau) và Lied (bài hát), Reise (chuyến đi) và Riese (người khổng lồ), Haut (da) và Hut (mũ)."
+  },
+  "sch-sp-st": {
+   "t": "sch, sp, st",
+   "x": "sch luôn đọc là “sh” (Schule, Fisch, Tisch). Ở đầu từ, sp và st cũng đọc là “shp” và “sht”: Sport, sprechen, Stadt, stehen, Straße. Cặp đối chiếu: spät (muộn) và sät (gieo), Stein (đá) và sein (thì, là), Tasche (túi) và Tasse (cốc)."
+  },
+  "ich-ach": {
+   "t": "Âm ich và âm ach",
+   "x": "Chữ ch trong tiếng Đức có hai âm. Sau nguyên âm trước và phụ âm là âm ich nhẹ, hơi xì với lưỡi gần vòm cứng: ich, nicht, Kirche, Mädchen, sprechen. Sau a, o, u, au là âm ach, phát ra sâu hơn trong cổ họng: Buch, Nacht, Dach, acht, sprachen. So sánh dich (bạn) và Dach (mái nhà), mich (tôi) và mach (hãy làm), rồi đọc sprechen (nói) và sprachen (đã nói)."
+  },
+  "vowel-length": {
+   "t": "Nguyên âm ngắn và dài",
+   "x": "Độ dài rất quan trọng trong tiếng Đức, và nguyên âm dài với ngắn thường khác cả âm sắc chứ không chỉ dài hơn. Nguyên âm trước một phụ âm thường dài, trước hai phụ âm thì ngắn: Miete (tiền thuê) và Mitte (giữa), bieten (đề nghị) và bitten (xin), Hüte (những chiếc mũ) và Hütte (túp lều), Ofen (lò) và offen (mở), Staat (nhà nước) và Stadt (thành phố). Kéo nguyên âm dài rõ ràng, còn nguyên âm ngắn thì đọc nhanh và thả lỏng."
+  },
+  "final-devoicing": {
+   "t": "Âm cuối vô thanh hóa",
+   "x": "Ở cuối từ hoặc cuối âm tiết, b, d, g đọc thành p, t, k dù viết là b, d, g. Vì vậy Rad (bánh xe) và Rat (lời khuyên) nghe giống nhau, cũng như Tod (cái chết) và tot (đã chết), Bund (liên minh) và bunt (sặc sỡ), Stadt và statt, seid và seit, wird và Wirt. Tag đọc là “tak”, Kind là “kint”, halb là “halp”. Khi thêm đuôi, âm hữu thanh trở lại: Rad, Räder; Tag, Tage. Vì thế bạn phải nhớ chính tả."
+  },
+  "r-sounds": {
+   "t": "Âm r trong tiếng Đức",
+   "x": "Tiếng Đức có hai kiểu r chính. Ở đầu từ hoặc đầu âm tiết, r tạo ra ở sau miệng, bằng lưỡi gà hoặc cuống họng: Rot, Regen, Rand, Lehrer. Sau nguyên âm ở cuối từ, r chuyển thành âm nhẹ giống nguyên âm: vier, mehr, Ohr, Uhr, der, vor, Vater. So sánh Rot (đỏ) và Lot (dây dọi), Regen (mưa) và legen (đặt), Rand (mép) và Hand (bàn tay), vier (bốn) và viel (nhiều), mehr (hơn) và Mehl (bột)."
+  },
+  "stress-compounds": {
+   "t": "Trọng âm trong từ ghép và động từ tách",
+   "x": "Trong danh từ ghép tiếng Đức, trọng âm rơi vào phần đầu: ˈBahnhof, ˈFlughafen, ˈKrankenhaus, ˈFrühstück, ˈWohnzimmer. Động từ tách nhấn ở tiền tố: ˈanrufen, ˈaufstehen, ˈumfahren (đâm đổ). Động từ không tách nhấn ở gốc: verˈstehen, umˈfahren (đi vòng quanh). Trọng âm đổi nghĩa: ˈübersetzen (chở qua sông) và überˈsetzen (dịch), ˈwiederholen (mang về) và wiederˈholen (lặp lại), ˈdurchfahren (chạy thẳng không dừng) và durchˈfahren (đi xuyên qua)."
+  }
+ }
+}
