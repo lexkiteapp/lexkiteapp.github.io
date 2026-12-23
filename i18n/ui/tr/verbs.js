@@ -113,7 +113,7 @@
 "Sao chép bản đã sửa":"Düzeltilmiş metni kopyala",
 "Sau can / must / should… không có “to”.":"Can / must / Should'dan sonra “to” yok…",
 "Sau did / didn’t dùng động từ nguyên mẫu.":"Yaptım / yapmadım sonrasında temel formu kullanın.",
-"Sau does / doesn’t, động từ không thêm -s.":"Yapar / yapmaz'dan sonra fiil -s almaz.",
+"Sau does / doesn’t, động từ không thêm -s.":"does / doesn’t sonrasında fiil -s almaz.",
 "Sau have / has / had dùng quá khứ phân từ (V3), không dùng V2.":"Have / has / had'den sonra, V2'yi değil, geçmiş katılımcıyı (V3) kullanın.",
 "Sau nguyên âm và âm hữu thanh → đọc /z/.":"Bir ünlü veya sesli harften sonra → /z/ deyin.",
 "Sau âm gió /s z ʃ ʒ tʃ dʒ/ → thêm một âm tiết /ɪz/.":"Tıslama sesinden sonra /s z ʃ ʒ tʃ dʒ/ → fazladan bir hece /ɪz/ ekleyin.",

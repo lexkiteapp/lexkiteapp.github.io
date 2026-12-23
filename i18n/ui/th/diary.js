@@ -19,7 +19,7 @@
 "Lưu bản này làm ngày 1 nhật ký của bạn – thu lại sau 30 ngày để thấy mình tiến bộ.":"บันทึกครั้งนี้เป็นวันที่ 1 ของไดอารี่คุณ – อัดใหม่อีก 30 วันเพื่อฟังพัฒนาการ",
 "Mốc tiếp theo: ngày {m} (còn {n} ngày)":"นัดถัดไป: วันที่ {m} (อีก {n} วัน)",
 "Mỗi ngày một chút":"ทีละนิดทุกวัน",
-"Nghe bản {d}":"ฟัง{d}",
+"Nghe bản {d}":"ฟัง {d}",
 "Ngày 1":"วันที่ 1",
 "Ngày 1 nhật ký giọng nói tiếng Anh của mình: {a} điểm. Hẹn ngày 30! Thử câu này nhé: {url}":"วันที่ 1 ของไดอารี่เสียงภาษาอังกฤษของฉัน: {a} คะแนน เจอกันวันที่ 30! ลองประโยคนี้ดู: {url}",
 "Ngày 1: {a} điểm → ngày {n}: {b} điểm. Nhật ký giọng nói tiếng Anh của mình trên Lexkite – thử câu này nhé: {url}":"วันที่ 1: {a} คะแนน → วันที่ {n}: {b} คะแนน ไดอารี่เสียงภาษาอังกฤษของฉันบน Lexkite – ลองประโยคนี้ดู: {url}",

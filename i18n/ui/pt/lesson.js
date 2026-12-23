@@ -74,7 +74,7 @@
 "Quá đỉnh!":"On fire!",
 "Thiết bị này chưa nhận được giọng nói.":"Este dispositivo ainda não reconhece fala.",
 "Tiến độ bài học":"Progresso da lição",
-"Truyện":"História",
+"Truyện":"Histórico",
 "Trả lời câu hỏi":"Responda à pergunta",
 "Trọng âm rơi vào âm tiết {n}/{m}":"A sílaba tônica é a {n} de {m}",
 "Tuyệt!":"Ótimo!",

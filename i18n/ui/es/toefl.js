@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["es"] = Object.assign(D["es"] || {}, {
 "(tự đánh giá)":"(autoevaluación)",
 "4 phần · {n} dạng bài · khoảng 90 phút":"4 secciones · {n} tipos de tarea · unos 90 minutos",
-"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>Pasaje Académico:</b> las preguntas siguen el orden de los párrafos; para NOT/EXCEPT preguntas, elimine las opciones que se mencionan.",
+"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>Pasaje académico:</b> las preguntas siguen el orden de los párrafos; en las preguntas NOT/EXCEPT, elimina las opciones que se mencionan.",
 "<b>Complete the Words:</b> đọc cả câu trước khi điền – loại từ, thì và số ít/số nhiều thường quyết định đáp án.":"<b>Completa las palabras:</b> lee primero la oración completa; la clase de palabras, el tiempo y el singular/plural generalmente deciden la respuesta.",
 "<b>Listening:</b> ghi chú từ khóa, chú ý từ nối (however, so, actually) – đáp án thường nằm ngay sau chúng.":"<b>Escuchar:</b> anotar las palabras clave y estar atento a las palabras clave (however, so, actually); las respuestas suelen aparecer inmediatamente después de ellas.",
 "<b>Speaking:</b> Listen and Repeat chấm độ chính xác; Interview cần trả lời trực tiếp, có lý do và ví dụ.":"<b>Hablando:</b> Listen and Repeat premia la precisión; En la Entrevista, responde directamente con razones y ejemplos.",
@@ -93,7 +93,7 @@
 "Đã ghi âm – nghe lại và so với câu trả lời mẫu.":"Grabado: reprodúcelo y compáralo con la respuesta de muestra.",
 "Đạt {a}/{b} tiêu chí":"{a}/{b} criterios cumplidos",
 "Đề":"Prueba",
-"Đề {n}":"Preguntar {n}",
+"Đề {n}":"Consigna {n}",
 "Định dạng mới từ 21/01/2026":"Nuevo formato a partir del 21 de enero de 2026",
 "Đọc bài học thuật; câu hỏi chi tiết, phủ định, suy luận, từ vựng trong ngữ cảnh và mục đích tu từ.":"Leer un pasaje académico; preguntas fácticas, fácticas negativas, inferencia, vocabulario en contexto y propósito retórico.",
 "Đọc thông báo, email, tờ rơi, tin nhắn đời thường và trả lời câu hỏi trắc nghiệm.":"Lee avisos, correos electrónicos, folletos y mensajes de texto cotidianos y luego responde preguntas de opción múltiple.",

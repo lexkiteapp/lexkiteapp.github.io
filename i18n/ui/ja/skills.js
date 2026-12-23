@@ -95,7 +95,7 @@
 "Phân loại câu, câu hỏi, câu hỏi đuôi, câu mệnh lệnh, câu phức band 7+":"文タイプ、質問、質問タグ、命令文、バンド 7 以上の複雑な文",
 "Phân tích tự động để luyện tập, không thay thế giám khảo.":"自動分析は練習のみを目的としており、実際の試験官の代わりにはなりません。",
 "Phòng luyện Speaking":"スピーキング練習室",
-"Phối hợp thì trong câu phức, mệnh đề thời gian, chọn thì cho IELTS":"複文における時制の一致、時制句、IELTS の時制の選択",
+"Phối hợp thì trong câu phức, mệnh đề thời gian, chọn thì cho IELTS":"複文における時制の一致、時を表す節、IELTS での時制の選び方",
 "Phụ âm":"子音",
 "Rất tốt! Độ dài, tốc độ và từ vựng đều ổn – hãy thử câu khác hoặc chủ đề khác.":"素晴らしい仕事だ！長さ、ペース、語彙力すべてが適切だと思われます。別の質問またはトピックを試してください。",
 "Speaking mẫu":"スピーキング例",

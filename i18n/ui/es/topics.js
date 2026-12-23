@@ -9,7 +9,7 @@
 "Cohesive devices cho Writing Task 2: bổ sung, đối lập, nguyên nhân – kết quả, ví dụ, kết luận":"Dispositivos de cohesión para la tarea de escritura 2: suma, contraste, causa y efecto, ejemplos, conclusión",
 "Collocation band 7+":"Colocaciones nivel band 7+",
 "Culture & Arts – bảo tàng, nghệ thuật, truyền thống":"Museos, artes y tradiciones.",
-"Cách nêu ý kiến, rào đón (hedging) và phản biện trong Writing Task 2 & Speaking Part 3":"Dar opiniones, protegerse y contraargumentar en la tarea de escritura 2 y en la parte oral 3",
+"Cách nêu ý kiến, rào đón (hedging) và phản biện trong Writing Task 2 & Speaking Part 3":"Dar opiniones, matizar (hedging) y contraargumentar en la tarea de escritura 2 y en la parte 3 de Speaking",
 "Công nghệ thông tin":"Tecnologías de la información",
 "Cơ khí, điện, xây dựng, vật liệu, dây chuyền sản xuất, chất lượng…":"Mecánica, eléctrica, construcción, materiales, líneas de producción, calidad…",
 "Cụm giới từ, tính từ + giới từ, collocation công sở, cụm cố định trong email – thông báo – hợp đồng":"Frases preposicionales, adjetivo + preposición, colocaciones comerciales, frases fijas en correos electrónicos, avisos y contratos.",

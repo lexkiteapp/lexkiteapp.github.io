@@ -22,7 +22,7 @@
 "Có {n} câu trả lời hơi ngắn – hãy trả lời đầy đủ hơn: thêm một lý do (because…) hoặc một ví dụ (for example…).":"{n} คำตอบของคุณสั้นไปหน่อย – ตอบให้ครบถ้วน: เพิ่มเหตุผล (เพราะ...) หรือตัวอย่าง (for example…)",
 "Cụm từ nên nhớ":"วลีที่ควรจำ",
 "Danh từ không đếm được (information, advice…) không thêm -s.":"คำนามนับไม่ได้ (information, advice…) ไม่ใช้ -s",
-"Dùng dịch vụ của trình duyệt (âm thanh được gửi đi để nhận dạng)":"ใช้บริการเสียงพูดของเบราว์เซอร์ (เสียงของคุณถูกส่งไปเพื่อให้เป็นที่รู้จัก)",
+"Dùng dịch vụ của trình duyệt (âm thanh được gửi đi để nhận dạng)":"ใช้บริการรู้จำเสียงของเบราว์เซอร์ (เสียงของคุณจะถูกส่งออกไปประมวลผล)",
 "Dùng nhận dạng giọng nói của hệ thống (âm thanh được gửi đi để nhận dạng)":"ใช้การรู้จำเสียงของระบบ (เสียงของคุณจะถูกส่งไปเพื่อรู้จำ)",
 "Dùng thêm từ nối như because, so, however, for example để câu trả lời liền mạch như bài thi band cao.":"ใช้คำเชื่อมโยง เช่น เพราะว่า ดังนั้น อย่างไรก็ตาม และตัวอย่าง เพื่อให้คำตอบของคุณไหลเหมือนคำตอบที่มีย่านความถี่สูง",
 "Dừng nghe":"หยุดฟัง",

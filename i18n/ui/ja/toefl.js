@@ -37,7 +37,7 @@
 "Luyện thi TOEFL":"TOEFL iBT 対策",
 "Luyện thi TOEFL iBT":"TOEFL iBT 対策",
 "Làm lại":"もう一度",
-"Lời thoại (transcript)":"スクリプト",
+"Lời thoại (transcript)":"トランスクリプト",
 "Mỗi bài nghe chỉ được nghe một lần.":"各音声は1回しか再生できません。",
 "Một bài thi đầy đủ 4 kỹ năng theo thứ tự và thời gian của đề thật: Reading 30 phút, Listening 29 phút, Writing 23 phút, Speaking 8 phút. Có band ước tính từng phần và giải thích sau mỗi dạng bài.":"本番と同じ順序・時間で4技能すべてを受ける模擬テスト：Reading 30分、Listening 29分、Writing 23分、Speaking 8分。セクションごとの推定バンドと、各問題タイプ後の解説が付きます。",
 "Nghe bài giảng ngắn; câu hỏi ý chính, chi tiết, mục đích và suy luận.":"短い講義を聞いてください。主要なアイデア、詳細、目的、推論に関する質問。",

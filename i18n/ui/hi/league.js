@@ -1,7 +1,7 @@
 /* UI hi – league (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["hi"] = Object.assign(D["hi"] || {}, {
 "2–20 ký tự":"2-20 अक्षर",
-"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"नीचे के 5 शिक्षार्थी एक स्तर से नीचे चले जाते हैं (सिल्वर लीग से लागू होता है और जब समूह काफी बड़ा हो जाता है तो ऊपर चला जाता है)।",
+"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"नीचे के 5 शिक्षार्थी एक लीग नीचे चले जाते हैं (सिल्वर लीग से ऊपर, जब समूह काफ़ी बड़ा हो)।",
 "An toàn":"सुरक्षित",
 "Biệt danh hiển thị trên bảng 30 người tuần này (2–20 ký tự).":"इस सप्ताह के 30-व्यक्ति बोर्ड (2-20 अक्षर) पर उपनाम प्रदर्शित किया गया।",
 "Biệt danh phải từ 2–20 ký tự, không chứa ký tự lạ hoặc liên kết web.":"उपनाम 2-20 अक्षर का होना चाहिए, बिना किसी अजीब प्रतीक या वेब लिंक के।",
@@ -61,7 +61,7 @@
 "Top {n} giữ hạng":"शीर्ष {n} यहीं रहते हैं",
 "Top {n} lên":"शीर्ष {n} आगे बढ़ते हैं",
 "Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và chuyển xuống {tier}. Tuần mới, khởi đầu mới – học đều mỗi ngày là đủ.":"पिछले सप्ताह आप {xp} XP के साथ #{rank}/{of} स्थान पर रहे और {tier} में चले गए। नया सप्ताह, नई शुरुआत – हर दिन थोड़ा सीखना काफ़ी है।",
-"Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và tiếp tục giữ vững {tier}.":"पिछले सप्ताह आपने #{rank}/{of} को {xp} एक्सपी के साथ समाप्त किया और {tier} में अपना स्थान बनाए रखा।",
+"Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và tiếp tục giữ vững {tier}.":"पिछले सप्ताह आप {of} में से #{rank} स्थान पर रहे ({xp} XP) और {tier} में बने रहे।",
 "Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và đã thăng hạng lên {tier}!":"पिछले सप्ताह आपने #{rank}/{of} को {xp} एक्सपी के साथ पूरा किया और आपको {tier} में पदोन्नत किया गया!",
 "Tích lũy XP":"XP कमाएँ",
 "Tích lũy XP qua mọi hoạt động: ôn thẻ từ vựng FSRS (+10–15 XP), đọc bài (+10–20 XP), làm trắc nghiệm, luyện thi.":"सभी गतिविधियों के माध्यम से एक्सपी अर्जित करें: एफएसआरएस शब्दावली कार्ड (+10-15 एक्सपी) की समीक्षा करना, लेख पढ़ना (+10-20 एक्सपी), क्विज़ करना और मॉक टेस्ट देना।",
@@ -73,7 +73,7 @@
 "Vùng xuống hạng":"डिमोशन जोन",
 "Vị trí an toàn":"सुरक्षित स्थिति",
 "Xuống hạng:":"पदावनति:",
-"còn {d} ngày {h} giờ":"{d}घ {h}घंटा बाएँ",
+"còn {d} ngày {h} giờ":"{d}दिन {h}घं शेष",
 "còn {h} giờ {m} phút":"{h}घंटा {m}मी बाएँ",
 "còn {m} phút":"{m}मी बाएँ",
 "{xp} XP tuần này":"{xp} इस सप्ताह एक्सपी",

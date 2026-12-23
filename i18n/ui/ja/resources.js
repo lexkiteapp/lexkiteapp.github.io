@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ja"] = Object.assign(D["ja"] || {}, {
 "Bài luyện, mẹo và video miễn phí từ IDP.":"IDP からの無料演習、ヒント、ビデオ。",
 "Bài làm quen giao diện thi trên máy (Familiarisation test) và tài liệu ôn miễn phí của Hội đồng Anh.":"ブリティッシュ・カウンシルのコンピュータ提供インターフェース用の Familiarisation test と、無料の準備資料。",
-"Bài nói chủ đề học thuật có phụ đề – bật add-on Lexkite trên YouTube để tra từ trong phụ đề.":"学術的なトピックについて字幕付きで話します – YouTube で Lexkite アドオンをオンにして、字幕内の単語を検索します。",
+"Bài nói chủ đề học thuật có phụ đề – bật add-on Lexkite trên YouTube để tra từ trong phụ đề.":"学術的なテーマの字幕付きトーク – YouTube で Lexkite アドオンをオンにすると、字幕内の単語を調べられます。",
 "Bài đọc, nghe, ngữ pháp theo trình độ A1–C1 – có bài tập tương tác.":"A1 ～ C1 のレベル別のリーディング、リスニング、文法 – インタラクティブな演習付き。",
 "Làm quen thi trên máy tính":"コンピューターによる IELTS に慣れる",
 "Nghe 1 bài BBC 6 Minute English hoặc 1 video TED có phụ đề – tra từ trong phụ đề bằng add-on.":"BBC の 6 分間英語エピソード 1 つ、または字幕付きの TED トーク 1 つを聞いて、アドオンを使用して字幕内の単語を調べます。",

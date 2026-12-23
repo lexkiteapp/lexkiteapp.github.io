@@ -26,7 +26,7 @@
 "Mỗi 4 tuần đo lại để nghe bản ghi tháng đầu cạnh bản mới nhất và thấy tiến bộ thật. Ghi âm chỉ lưu trên máy của bạn.":"Repite la prueba cada 4 semanas para escuchar tu primera grabación junto a la última y ver tu progreso real. Las grabaciones se quedan en tu dispositivo.",
 "Mới nhất":"Última",
 "Nghe lại: lần đầu và mới nhất":"Escúchalo de nuevo: primera y última",
-"Ngồi chỗ yên tĩnh, dùng tai nghe có micro nếu có. Cứ nói tự nhiên – đây là mốc để so với chính bạn sau này.":"Busca un sitio tranquilo y usa auriculares con micrófono si tienes. Habla con naturalidad: este es un punto de referencia para compararte contigo mismo más adelante.",
+"Ngồi chỗ yên tĩnh, dùng tai nghe có micro nếu có. Cứ nói tự nhiên – đây là mốc để so với chính bạn sau này.":"Busca un sitio tranquilo y usa auriculares con micrófono si tienes. Habla con naturalidad: este es un punto de referencia para comparar tu progreso más adelante.",
 "Nói tự do":"Habla libre",
 "Nói tự do 1–2 phút":"Habla libremente 1–2 minutos",
 "Nói tự do theo đề (1–2 phút)":"Habla libremente sobre un tema (1–2 minutos)",

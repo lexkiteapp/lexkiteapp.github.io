@@ -181,7 +181,7 @@
 "Nói bệnh bắt đầu từ khi nào":"いつから始まったか伝えましょう",
 "Nói chuyện gì có thể đã xảy ra":"何が起きたのかを伝える",
 "Nói chuyện lịch sự với bạn cùng phòng về việc nhà và thống nhất cách chia việc":"ルームメイトと家事について丁寧に話し、分担の仕方を決める",
-"Nói con số mong muốn và một lý do hợp lý":"あなたが望む人物像と正当な理由を 1 つ挙げてください",
+"Nói con số mong muốn và một lý do hợp lý":"希望する金額と、妥当な理由を1つ伝える",
 "Nói các bước tiếp theo":"次のステップを伝える",
 "Nói cách phòng tránh lần sau":"次回どう防ぐかを伝える",
 "Nói cảm nhận chung về năm vừa qua":"この1年についての感想を伝える",
