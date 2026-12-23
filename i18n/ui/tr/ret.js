@@ -54,7 +54,7 @@
 "Nhận 1 mảnh sự kiện ({a}/{b})":"Etkinlik parçası toplandı ({a}/{b})",
 "Nhịp đều lắm – một bài nhỏ là giữ được chuỗi.":"Güzel ritim – kısa bir ders serinizi korur.",
 "Phút học (ước tính)":"Çalışma dakikası (tahmini)",
-"Rất vui được gặp lại bạn! Ôn nhanh vài từ để lấy lại nhịp nhé.":"Seni tekrar görmek güzel! Kısa bir tekrar ritmini yeniden yakalamana yardım eder.",
+"Rất vui được gặp lại bạn! Ôn nhanh vài từ để lấy lại nhịp nhé.":"Sizi tekrar görmek güzel! Kısa bir tekrar ritminizi yeniden yakalamanıza yardım eder.",
 "Số ngày có học":"Çalışılan günler",
 "Sự kiện: gom {n} bông tuyết":"Etkinlik: {n} kar tanesi topla",
 "Sự kiện: gom {n} cánh hoa":"Etkinlik: {n} yaprak topla",

@@ -133,7 +133,7 @@
 "Mở bằng lời khen trước khi góp ý":"Empezar con un elogio antes de dar la opinión",
 "Mở lời lịch sự (\"Excuse me\") và hỏi đường tới nơi bạn cần":"Empieza con cortesía (\"Excuse me\") y pregunta cómo llegar a donde necesitas",
 "Mở lời nhẹ nhàng để nói chuyện":"Abrir la conversación con suavidad",
-"Mở đầu lịch sự và nói rõ bạn muốn bàn về lương":"Ábrete cortésmente y di claramente que quieres hablar de tu salario.",
+"Mở đầu lịch sự và nói rõ bạn muốn bàn về lương":"Empieza con cortesía y di claramente que quieres hablar de tu salario.",
 "Nghe rồi nói theo câu này:":"Escucha y di esto:",
 "Nhận buổi dùng thử miễn phí":"Acepta la sesión de prueba gratuita",
 "Nhận danh thiếp và hẹn giữ liên lạc":"Acepta una tarjeta de visita y quedad en seguir en contacto",

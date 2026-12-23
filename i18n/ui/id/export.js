@@ -8,7 +8,7 @@
 "Gói .apkg, văn bản Anki hoặc CSV":"Paket .apkg, teks Anki, atau CSV",
 "In / Lưu PDF":"Cetak / Simpan PDF",
 "Lần ôn tới":"Ulangan berikutnya",
-"Mọi thẻ, tiến độ FSRS, chuỗi ngày và XP – nhập lại được ở Cài đặt":"Semua kartu, progres FSRS, runtunan, dan XP – bisa diimpor lagi di Pengaturan",
+"Mọi thẻ, tiến độ FSRS, chuỗi ngày và XP – nhập lại được ở Cài đặt":"Semua kartu, progres FSRS, rentetan, dan XP – bisa diimpor lagi di Pengaturan",
 "Mức độ nhớ":"Tingkat ingatan",
 "Nghĩa của từ":"Arti",
 "Ngữ cảnh đã lưu":"Konteks tersimpan",

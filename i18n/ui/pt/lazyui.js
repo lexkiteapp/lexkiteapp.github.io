@@ -156,7 +156,7 @@
 "Chuyển sang Task 1 (biểu đồ) →":"Mude para a Tarefa 1 (gráficos) →",
 "Chuyển ý từ nguồn tiếng Anh cho đúng người cần":"Transmita o essencial de fontes em inglês",
 "Chuỗi ngày học đã được giải cứu thành công!":"Sua sequência de estudos foi salva!",
-"Chuỗi ngày, XP, nhiệm vụ & huy hiệu; <b>thời điểm vàng</b> nhắc đúng lúc; kế hoạch hôm nay cá nhân hóa.":"Streaks, XP, missões e emblemas; lembretes <b>no horário ideal</b> no momento certo; um plano diário personalizado.",
+"Chuỗi ngày, XP, nhiệm vụ & huy hiệu; <b>thời điểm vàng</b> nhắc đúng lúc; kế hoạch hôm nay cá nhân hóa.":"Sequências, XP, missões e emblemas; lembretes <b>no horário ideal</b> no momento certo; um plano diário personalizado.",
 "Chuỗi {n} ngày · {xp} XP":"Sequência de {n} dias · {xp} XP",
 "Chuỗi đã được cứu 🧊":"Sequência salva 🧊",
 "Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"Olá, eu sou a Ama! Algumas perguntas rápidas e monto um plano só para você.",

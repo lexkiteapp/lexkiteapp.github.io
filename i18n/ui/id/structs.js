@@ -50,7 +50,7 @@
 "Suy đoán hoặc tiếc nuối về quá khứ: must have = chắc hẳn đã; should have = lẽ ra nên.":"Spekulasi atau penyesalan tentang masa lalu: must have = pasti terjadi; should have = seharusnya.",
 "Theo sau là danh từ hoặc V-ing, KHÔNG dùng mệnh đề (trừ “despite the fact that…”).":"Diikuti oleh bentuk kata benda atau -ing, BUKAN klausa (kecuali “despite the fact that…”).",
 "There is/are …":"There is/are …",
-"Thêm một ý cùng chiều – giúp tăng điểm Coherence & Cohesion.":"Tambahkan poin ke arah yang sama – membantu skor Koherensi & Kohesi Anda.",
+"Thêm một ý cùng chiều – giúp tăng điểm Coherence & Cohesion.":"Tambahkan poin ke arah yang sama – membantu skor Koherensi & Kohesimu.",
 "Too … to / … enough to":"Too … to / … enough to",
 "Tính từ + danh từ xu hướng":"Kata sifat + kata benda tren",
 "Tương lai hoàn thành":"Masa depan yang sempurna",

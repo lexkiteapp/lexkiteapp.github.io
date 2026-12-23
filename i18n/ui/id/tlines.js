@@ -12,7 +12,7 @@
 "Bạn đã học được rất nhiều, mình tiếp tục thôi.":"Kamu sudah belajar banyak sekali, ayo lanjutkan.",
 "Bạn đã quay lại, thế là tuyệt rồi!":"Kamu sudah kembali, itu luar biasa!",
 "Bắt đầu lại luôn dễ hơn bạn nghĩ. Thử một bài nhé?":"Memulai lagi selalu lebih mudah dari yang kamu kira. Coba satu pelajaran?",
-"Chuỗi cũ không quan trọng bằng hôm nay. Mình bắt đầu lại nhé?":"Hari ini lebih penting daripada runtutan lama. Mulai lagi yuk?",
+"Chuỗi cũ không quan trọng bằng hôm nay. Mình bắt đầu lại nhé?":"Hari ini lebih penting daripada rentetan lama. Mulai lagi yuk?",
 "Chào buổi sáng! Một bài nhỏ cho ngày mới nhé?":"Selamat pagi! Satu pelajaran kecil untuk hari baru?",
 "Chào buổi tối! Mình ôn nhẹ trước khi nghỉ nhé?":"Selamat malam! Mengulang ringan sebelum istirahat?",
 "Chào bạn! Bắt đầu ngày mới bằng vài phút học nhé.":"Hai! Mulai hari dengan belajar beberapa menit yuk.",

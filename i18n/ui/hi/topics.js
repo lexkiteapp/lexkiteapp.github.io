@@ -9,7 +9,7 @@
 "Cohesive devices cho Writing Task 2: bổ sung, đối lập, nguyên nhân – kết quả, ví dụ, kết luận":"लेखन कार्य 2 के लिए सामंजस्यपूर्ण उपकरण: जोड़, विरोधाभास, कारण और प्रभाव, उदाहरण, निष्कर्ष",
 "Collocation band 7+":"बैंड 7+ कोलोकेशन",
 "Culture & Arts – bảo tàng, nghệ thuật, truyền thống":"संग्रहालय, कला और परंपराएँ",
-"Cách nêu ý kiến, rào đón (hedging) và phản biện trong Writing Task 2 & Speaking Part 3":"लेखन कार्य 2 और भाषण भाग 3 में राय देना, बचाव करना और प्रतिवाद करना",
+"Cách nêu ý kiến, rào đón (hedging) và phản biện trong Writing Task 2 & Speaking Part 3":"Writing Task 2 और Speaking Part 3 में राय देना, नरम भाषा (hedging) का प्रयोग और प्रतिवाद करना",
 "Công nghệ thông tin":"सूचना प्रौद्योगिकी",
 "Cơ khí, điện, xây dựng, vật liệu, dây chuyền sản xuất, chất lượng…":"यांत्रिकी, विद्युत, निर्माण, सामग्री, उत्पादन लाइनें, गुणवत्ता…",
 "Cụm giới từ, tính từ + giới từ, collocation công sở, cụm cố định trong email – thông báo – hợp đồng":"पूर्वसर्गीय वाक्यांश, विशेषण + पूर्वसर्ग, व्यावसायिक संयोजन, ईमेल, नोटिस और अनुबंधों में निश्चित वाक्यांश",

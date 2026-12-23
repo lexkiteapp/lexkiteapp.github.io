@@ -147,7 +147,7 @@
 "Speaking từ band 5.0 lên 6.5: nói dài, trôi chảy":"밴드 5.0에서 6.5까지 말하기: 더 길고 부드러운 답변",
 "Speaking từ band 6.5 lên 8.0: linh hoạt, chính xác":"밴드 6.5에서 8.0까지 말하기: 유연하고 정확함",
 "Sơ suất nhỏ khi viết vội cuối giờ.":"마지막에 돌진할 때 작은 미끄러짐이 발생합니다.",
-"Sẵn sàng áp dụng tiêu chí vào thực chiến?":"Ready to apply these criteria in real practice?",
+"Sẵn sàng áp dụng tiêu chí vào thực chiến?":"평가 기준을 실전에 적용해 볼까요?",
 "Sửa âm cuối /s/, /z/, /t/, /d/: lỗi phổ biến làm từ khó nhận ra.":"단어를 인식하기 어렵게 만드는 일반적인 오류인 최종 소리 /s/, /z/, /t/, /d/를 수정합니다.",
 "Task 2: trả lời đủ mọi phần của đề, nêu lập trường rõ, phát triển và chứng minh ý. Task 1 (Task Achievement): có phần tổng quan, chọn và mô tả đúng các đặc điểm chính, số liệu chính xác.":"작업 2: 질문의 모든 부분을 다루고, 명확한 입장을 밝힌 다음, 아이디어를 발전시키고 뒷받침합니다. 작업 1(과제 달성): 정확한 데이터를 사용하여 개요를 제공하고 주요 기능을 선택 및 보고합니다.",
 "Thêm từ nối chỉ để \"trông học thuật\".":"학문적으로 보이도록 연결 단어를 추가합니다.",

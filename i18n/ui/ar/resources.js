@@ -14,7 +14,7 @@
 "Tài nguyên miễn phí chính thống":"موارد مجانية موثوقة",
 "Từ điển cho người học – tra thêm ví dụ, collocation; add-on Lexkite hoạt động ngay trên trang này.":"قاموس المتعلم - ابحث عن المزيد من الأمثلة والمتصاحبات؛ تعمل الوظيفة الإضافية Lexkite مباشرة على هذا الموقع.",
 "Ôn flashcard đúng thời điểm vàng.":"قم بمراجعة البطاقات التعليمية الخاصة بك في الوقت الأمثل.",
-"Đã chọn lọc từ các nguồn uy tín, hợp pháp. Mẹo: mở trang và dùng add-on Lexkite để <b>bấm đúp tra từ, bôi đen dịch câu</b> – mọi từ mới tự vào thư viện “Từ trang web”.":"تم اختياره بعناية من مصادر قانونية موثوقة. نصيحة: افتح موقعًا واستخدم الوظيفة الإضافية Lexkite <b>انقر نقرًا مزدوجًا للبحث عن الكلمات وقم بالتظليل لترجمة الجمل</b> - تنتقل الكلمات الجديدة مباشرة إلى مكتبة \"من مواقع الويب\" الخاصة بك.",
+"Đã chọn lọc từ các nguồn uy tín, hợp pháp. Mẹo: mở trang và dùng add-on Lexkite để <b>bấm đúp tra từ, bôi đen dịch câu</b> – mọi từ mới tự vào thư viện “Từ trang web”.":"تم اختياره بعناية من مصادر قانونية موثوقة. نصيحة: افتح موقعًا واستخدم الإضافة Lexkite <b>انقر نقرًا مزدوجًا للبحث عن الكلمات وقم بالتظليل لترجمة الجمل</b> - تنتقل الكلمات الجديدة مباشرة إلى مكتبة \"من مواقع الويب\" الخاصة بك.",
 "Đề mẫu chính thức IELTS":"نماذج اختبارات IELTS الرسمية",
 "Đề mẫu cả 4 kỹ năng từ đơn vị tổ chức thi – dùng để làm quen dạng bài thật.":"نماذج أسئلة لجميع المهارات الأربع من مزود الاختبار - تعرف على أنواع الأسئلة الحقيقية.",
 "Đọc 1 bài trong Lexkite hoặc LearnEnglish – lưu 3–5 từ kèm câu gốc.":"اقرأ مقطعًا واحدًا في Lexkite أو LearnEnglish - واحفظ من 3 إلى 5 كلمات مع جملها الأصلية.",

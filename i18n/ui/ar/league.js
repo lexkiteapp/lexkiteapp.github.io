@@ -1,7 +1,7 @@
 /* UI ar – league (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ar"] = Object.assign(D["ar"] || {}, {
 "2–20 ký tự":"2-20 حرفًا",
-"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"ينتقل المتعلمون الخمسة الأدنى إلى مستوى واحد (ينطبق من الدوري الفضي وما فوق عندما تكون المجموعة كبيرة بما يكفي).",
+"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"ينزل المتعلمون الخمسة الأدنى مستوى واحدًا (ينطبق من الدوري الفضي وما فوق عندما تكون المجموعة كبيرة بما يكفي).",
 "An toàn":"آمن",
 "Biệt danh hiển thị trên bảng 30 người tuần này (2–20 ký tự).":"يتم عرض اللقب على لوحة مكونة من 30 شخصًا لهذا الأسبوع (2-20 حرفًا).",
 "Biệt danh phải từ 2–20 ký tự, không chứa ký tự lạ hoặc liên kết web.":"يجب أن يتكون الاسم المستعار من 2 إلى 20 حرفًا، بدون رموز غريبة أو روابط ويب.",
@@ -37,7 +37,7 @@
 "Học từ mới, ôn thẻ, đọc bài và luyện thi đều cộng XP":"تعلم كلمات جديدة، ومراجعة البطاقات، والقراءة، والاختبارات الوهمية كلها تكسب XP",
 "Không lưu được biệt danh: {msg}":"تعذر حفظ اللقب: {msg}",
 "Không tham gia được: {msg}":"لا يمكن الانضمام: {msg}",
-"Không thể rời bảng xếp hạng: {msg}":"لا يمكن ترك المتصدرين: {msg}",
+"Không thể rời bảng xếp hạng: {msg}":"تعذّرت مغادرة لوحة المتصدرين: {msg}",
 "Không tải được giải đấu":"لا يمكن تحميل الدوري",
 "Kiếm +{n} XP để leo hạng":"اكسب +{n} نقطة خبرة للصعود",
 "Kết quả tuần trước":"نتيجة الأسبوع الماضي",
@@ -73,7 +73,7 @@
 "Vùng xuống hạng":"منطقة التخفيض",
 "Vị trí an toàn":"موقف آمن",
 "Xuống hạng:":"خفض الرتبة:",
-"còn {d} ngày {h} giờ":"{d}د {h}ح متبقية",
+"còn {d} ngày {h} giờ":"متبقٍ {d}ي {h}س",
 "còn {h} giờ {m} phút":"{h}ساعة {m}دقيقة متبقية",
 "còn {m} phút":"{m}متبقية",
 "{xp} XP tuần này":"{xp} XP هذا الأسبوع",
