@@ -1,0 +1,449 @@
+{
+ "texts": [
+  {
+   "id": "T6-071",
+   "kind": "letter",
+   "level": "B1",
+   "questions": [
+    {
+     "answer": 0,
+     "blank": 1,
+     "cue": "print sample documents",
+     "explain": {
+      "correct": "\"during\" chỉ trong lúc buổi giới thiệu diễn ra, hợp với việc in thử tài liệu.",
+      "distractors": [
+       "\"between\" cần hai mốc hoặc hai vật, không hợp ở đây.",
+       "\"across\" chỉ băng qua bề mặt, không chỉ thời gian diễn ra sự kiện.",
+       "\"under\" nghĩa là ở dưới, không hợp với buổi giới thiệu."
+      ]
+     },
+     "options": [
+      "during",
+      "between",
+      "across",
+      "under"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 2,
+     "cue": "To reserve your place",
+     "explain": {
+      "correct": "Câu sau hướng dẫn đặt chỗ, nên việc số chỗ có hạn là lý do nối mạch hợp lý.",
+      "distractors": [
+       "Việc sửa bãi đỗ xe không liên quan tới hướng dẫn đặt chỗ sau đó.",
+       "Màu máy in không giải thích vì sao khách cần đặt chỗ.",
+       "Việc chuyển văn phòng năm ngoái không nối được với câu sau."
+      ]
+     },
+     "options": [
+      "The showroom car park will be repaired next month.",
+      "Space is limited, so early registration is recommended.",
+      "Our printers are available in three different colours.",
+      "The sales office moved to a new building last year."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 2,
+     "blank": 3,
+     "cue": "look forward to",
+     "explain": {
+      "correct": "Sau cụm \"look forward to\" phải dùng động từ thêm -ing là \"meeting\".",
+      "distractors": [
+       "\"meet\" là động từ nguyên mẫu, không đứng sau \"to\" trong cụm này.",
+       "\"met\" là dạng quá khứ, sai cấu trúc sau \"look forward to\".",
+       "\"meets\" là dạng ngôi thứ ba số ít, không hợp cấu trúc này."
+      ]
+     },
+     "options": [
+      "meet",
+      "met",
+      "meeting",
+      "meets"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 4,
+     "cue": "contact our sales office",
+     "explain": {
+      "correct": "\"by phone or email\" chỉ phương tiện liên lạc, đúng ngữ cảnh này.",
+      "distractors": [
+       "\"with phone\" không phải cụm chỉ phương tiện liên lạc chuẩn.",
+       "\"at\" chỉ địa điểm hoặc thời điểm, không hợp ở đây.",
+       "\"over phone\" thiếu mạo từ và không tự nhiên như \"by phone\"."
+      ]
+     },
+     "options": [
+      "with",
+      "at",
+      "over",
+      "by"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Dear Ms. Lee,\n\nWe are pleased to invite you to the launch of our new office printer on Thursday, March 14. The event will begin at 10 a.m. in our showroom, where our team will demonstrate the printer's main features and explain how it can reduce paper use. You will also have a chance to print sample documents -----(1)----- the demonstration.\n\n-----(2)-----. To reserve your place, please reply to this email by March 7 and tell us how many colleagues will attend. Light refreshments will be served after the presentation.\n\nWe hope you can join us and look forward to -----(3)----- you in person. If you have any questions before the event, please contact our sales office -----(4)----- phone or email.",
+   "title": "Invitation to Product Showcase"
+  },
+  {
+   "id": "T6-072",
+   "kind": "article",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 1,
+     "blank": 1,
+     "cue": "upload their receipts and enter",
+     "explain": {
+      "correct": "\"within five working days\" nghĩa là trong vòng năm ngày làm việc.",
+      "distractors": [
+       "\"between\" cần hai mốc thời gian, câu chỉ có một khoảng hạn.",
+       "\"among\" dùng cho nhóm nhiều vật, không chỉ thời hạn.",
+       "\"across\" chỉ vị trí băng qua, không diễn tả thời hạn nộp."
+      ]
+     },
+     "options": [
+      "between",
+      "within",
+      "among",
+      "across"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 2,
+     "cue": "payment will usually reach",
+     "explain": {
+      "correct": "Cấu trúc bị động \"is approved\" nghĩa là yêu cầu đã được phê duyệt.",
+      "distractors": [
+       "\"is approve\" sai dạng động từ trong câu bị động.",
+       "\"is approving\" nghĩa là đang phê duyệt, không hợp chủ ngữ là yêu cầu.",
+       "\"approval\" là danh từ, không đứng sau \"is\" trong cấu trúc này."
+      ]
+     },
+     "options": [
+      "approve",
+      "approving",
+      "approved",
+      "approval"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 3,
+     "cue": "The sessions will explain",
+     "explain": {
+      "correct": "Câu sau nhắc \"the sessions\", nên câu trước phải giới thiệu các buổi đào tạo đó.",
+      "distractors": [
+       "Thực đơn mới không liên quan tới các buổi hướng dẫn ở câu sau.",
+       "Việc lưu biểu mẫu giấy không giới thiệu được các buổi đào tạo.",
+       "Chuyến đi nước ngoài không nối được với câu sau về buổi hướng dẫn."
+      ]
+     },
+     "options": [
+      "The cafeteria will introduce a new menu next week.",
+      "Paper forms will be stored in the basement archive.",
+      "Several employees travelled abroad during the spring.",
+      "The finance team will hold two short training sessions next week."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 0,
+     "blank": 4,
+     "cue": "can contact the finance team",
+     "explain": {
+      "correct": "\"during regular office hours\" nghĩa là trong giờ làm việc thông thường.",
+      "distractors": [
+       "\"between\" cần hai mốc giờ cụ thể, không hợp với cụm này.",
+       "\"under\" nghĩa là ở dưới, không chỉ khoảng thời gian làm việc.",
+       "\"across\" chỉ băng qua bề mặt, không hợp ngữ cảnh thời gian."
+      ]
+     },
+     "options": [
+      "during",
+      "between",
+      "under",
+      "across"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Starting April 1, employees will submit travel and meal expenses through an online system instead of using paper forms. The change is intended to shorten approval times and reduce errors caused by missing information. To file a claim, staff should upload their receipts and enter the amount -----(1)----- five working days of each purchase.\n\nManagers will review claims online and may request additional information if a receipt is unclear. Once a claim is -----(2)-----, payment will usually reach the employee's bank account within three working days.\n\n-----(3)-----. The sessions will explain each step of the new process and answer common questions. Employees who need further help can contact the finance team -----(4)----- regular office hours.",
+   "title": "New Expense Claim Process"
+  },
+  {
+   "id": "T6-073",
+   "kind": "memo",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 2,
+     "blank": 1,
+     "cue": "discuss the schedule with their manager",
+     "explain": {
+      "correct": "Giới hạn hai người mỗi phòng ban giải thích vì sao nhân viên cần bàn với quản lý trước.",
+      "distractors": [
+       "Việc sơn lại phòng học không liên quan tới việc đăng ký khóa học.",
+       "Phản hồi khóa năm ngoái không giải thích việc cần bàn với quản lý.",
+       "Phê duyệt ngân sách dự án không nối được với câu sau về đăng ký."
+      ]
+     },
+     "options": [
+      "The training rooms were repainted during the holidays.",
+      "Last year's course received excellent feedback from participants.",
+      "Each department may nominate up to two participants.",
+      "Project budgets must be approved by the finance director."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 3,
+     "blank": 2,
+     "cue": "both new and experienced",
+     "explain": {
+      "correct": "Cụm cố định \"suitable for\" nghĩa là phù hợp với ai hoặc việc gì.",
+      "distractors": [
+       "\"from\" chỉ nguồn gốc hoặc điểm bắt đầu, không hợp với tính từ \"suitable\".",
+       "\"suitable with\" không diễn tả đối tượng mà khóa học phù hợp.",
+       "\"suitable by\" chỉ cách thức hoặc thời hạn, không hợp ở đây."
+      ]
+     },
+     "options": [
+      "from",
+      "with",
+      "by",
+      "for"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 3,
+     "cue": "places will be confirmed",
+     "explain": {
+      "correct": "\"confirmed by email\" nghĩa là được xác nhận qua email.",
+      "distractors": [
+       "\"at email\" sai giới từ khi nói phương tiện xác nhận.",
+       "\"over email\" không tự nhiên trong văn phong thông báo này.",
+       "\"with email\" không phải cụm chuẩn chỉ cách gửi xác nhận."
+      ]
+     },
+     "options": [
+      "by",
+      "at",
+      "over",
+      "with"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 4,
+     "cue": "submit your application form",
+     "explain": {
+      "correct": "\"before the deadline\" nghĩa là trước hạn chót, đúng yêu cầu nộp đơn.",
+      "distractors": [
+       "\"after the deadline\" nghĩa là sau hạn chót, ngược với yêu cầu.",
+       "\"between\" cần hai mốc, không đứng trước một hạn chót duy nhất.",
+       "\"across\" chỉ băng qua bề mặt, không hợp với thời hạn."
+      ]
+     },
+     "options": [
+      "after",
+      "before",
+      "between",
+      "across"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "To: All department managers\nSubject: New project management course\n\nOur new project management course will begin on May 6 and will consist of six weekly sessions. It is designed for employees who lead small teams, and it will cover planning, budgets, risk management, and communication with clients.\n\n-----(1)-----. Interested employees should therefore discuss the schedule with their manager before applying. Participants will complete a practical assignment based on a current project and must attend at least five sessions to receive a certificate.\n\nThe course is suitable -----(2)----- both new and experienced team leaders. Applications close on April 25, and places will be confirmed -----(3)----- email on April 29. Please submit your application form -----(4)----- the deadline.",
+   "title": "Project Management Course Opens"
+  },
+  {
+   "id": "T6-074",
+   "kind": "advertisement",
+   "level": "C1",
+   "questions": [
+    {
+     "answer": 3,
+     "blank": 1,
+     "cue": "help the company respond",
+     "explain": {
+      "correct": "Động từ \"respond\" đi với giới từ \"to\" khi nói phản ứng trước điều kiện thị trường.",
+      "distractors": [
+       "\"respond with\" dùng khi đáp lại bằng một hành động cụ thể, không hợp ở đây.",
+       "\"respond at\" chỉ địa điểm hoặc thời điểm, sai cấu trúc với \"respond\".",
+       "\"respond over\" không phải cụm động từ chuẩn trong ngữ cảnh này."
+      ]
+     },
+     "options": [
+      "with",
+      "at",
+      "over",
+      "to"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 2,
+     "cue": "ensure that growth remains",
+     "explain": {
+      "correct": "Sau \"remains\" cần tính từ \"sustainable\", song song với \"financially responsible\".",
+      "distractors": [
+       "\"sustain\" là động từ nguyên mẫu, không đứng sau \"remains\" ở đây.",
+       "\"sustaining\" cần tân ngữ phía sau, không hợp cấu trúc câu này.",
+       "\"sustainability\" là danh từ, không song song với tính từ phía sau."
+      ]
+     },
+     "options": [
+      "sustainable",
+      "sustain",
+      "sustaining",
+      "sustainability"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 3,
+     "cue": "meet the directors",
+     "explain": {
+      "correct": "\"at the annual general meeting\" là cụm đúng khi nói tại một cuộc họp.",
+      "distractors": [
+       "\"under\" nghĩa là ở dưới, không dùng để chỉ tại một cuộc họp.",
+       "\"on the meeting\" sai giới từ dùng với cuộc họp.",
+       "\"by the meeting\" chỉ thời hạn trước cuộc họp, không hợp nghĩa gặp gỡ."
+      ]
+     },
+     "options": [
+      "under",
+      "at",
+      "on",
+      "by"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 4,
+     "cue": "grateful for their service",
+     "explain": {
+      "correct": "Câu sau cảm ơn \"their service\", nên câu trước phải nhắc các giám đốc sắp rời nhiệm sở.",
+      "distractors": [
+       "Kho hàng mới không liên quan tới lời cảm ơn ở câu sau.",
+       "Giá cổ phiếu tăng không giới thiệu được người được cảm ơn.",
+       "Báo cáo thường niên không nối được với lời tri ân phía sau."
+      ]
+     },
+     "options": [
+      "The company will open a new warehouse in the autumn.",
+      "Share prices rose slightly during morning trading.",
+      "The company also thanks the outgoing directors for their years of service.",
+      "A detailed annual report will be published next month."
+     ],
+     "type": "sentence"
+    }
+   ],
+   "text": "Harbourline Group is pleased to announce the appointment of a new board of directors, effective July 1. The incoming members bring extensive experience in finance, technology, and international trade. Their combined expertise will help the company respond -----(1)----- changing market conditions while maintaining its long-term investment plans.\n\nThe new chair has led several successful restructuring programmes, while the other directors have managed operations across three continents. The board will meet quarterly to review strategy, oversee major decisions, and work closely with senior executives to ensure that growth remains -----(2)----- and financially responsible.\n\nShareholders will have an opportunity to meet the directors -----(3)----- the annual general meeting in June. -----(4)-----. We are grateful for their service and wish them well in their future work.",
+   "title": "New Board of Directors"
+  },
+  {
+   "id": "T6-075",
+   "kind": "notice",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 0,
+     "blank": 1,
+     "cue": "lock away confidential documents",
+     "explain": {
+      "correct": "\"before you leave\" nghĩa là trước khi rời đi, đúng trình tự dọn bàn và cất tài liệu.",
+      "distractors": [
+       "\"between\" cần hai mốc hoặc hai vật, không hợp mệnh đề này.",
+       "\"during you leave\" sai cấu trúc vì \"during\" không đi với mệnh đề.",
+       "\"across\" chỉ băng qua bề mặt, không chỉ thời điểm rời văn phòng."
+      ]
+     },
+     "options": [
+      "before",
+      "between",
+      "during",
+      "across"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 2,
+     "cue": "food waste in the green bins",
+     "explain": {
+      "correct": "Câu sau hướng dẫn bỏ rác vào thùng, nên thông tin về lịch đổ thùng tái chế nối mạch đúng.",
+      "distractors": [
+       "Việc sơn lại lối vào không liên quan tới hướng dẫn phân loại rác.",
+       "Đặt phòng họp không giải thích hướng dẫn bỏ rác ở câu sau.",
+       "Việc chuyển văn phòng đội cơ sở vật chất không nối được với câu sau."
+      ]
+     },
+     "options": [
+      "The building entrance will be repainted next spring.",
+      "Employees may book meeting rooms through the intranet.",
+      "Recycling bins will now be emptied every evening instead of twice a week.",
+      "The facilities team has moved to the second floor."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 1,
+     "blank": 3,
+     "cue": "please report it",
+     "explain": {
+      "correct": "Cụm \"report something to somebody\" nghĩa là báo việc gì cho ai.",
+      "distractors": [
+       "\"report it at\" chỉ địa điểm, không chỉ người nhận báo cáo.",
+       "\"report it with\" không phải cấu trúc chuẩn khi báo cho một đội.",
+       "\"report it over\" không diễn tả người nhận thông tin báo cáo."
+      ]
+     },
+     "options": [
+      "at",
+      "to",
+      "with",
+      "over"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 4,
+     "cue": "to make sure standards",
+     "explain": {
+      "correct": "Cấu trúc bị động \"are being met\" nghĩa là các tiêu chuẩn đang được đáp ứng.",
+      "distractors": [
+       "\"are being meet\" sai dạng động từ trong câu bị động.",
+       "\"are being meeting\" không đúng cấu trúc bị động tiếp diễn.",
+       "\"meets\" là dạng ngôi thứ ba số ít, không hợp sau \"being\"."
+      ]
+     },
+     "options": [
+      "meet",
+      "meeting",
+      "meets",
+      "met"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Please note that a new cleaning company will begin working in this building on Monday, September 2. Cleaners will work from 6 p.m. to 9 p.m. each evening, after most employees have left for the day. To help them clean efficiently, please clear your desks and lock away confidential documents -----(1)----- you leave.\n\n-----(2)-----. Please place food waste in the green bins in the kitchen and put paper in the blue bins beside each printer. Meeting rooms should be left tidy after use so that they can be cleaned quickly.\n\nIf you notice a problem with the cleaning, please report it -----(3)----- the facilities team. The new contract will be reviewed after three months to make sure standards are being -----(4)-----.",
+   "title": "Change of Cleaning Contractor"
+  }
+ ]
+}

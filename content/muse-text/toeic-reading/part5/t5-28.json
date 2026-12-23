@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-811",
+   "level": "B1",
+   "skill": "subject-verb-agreement",
+   "q": "Each of the delivery drivers ------- a printed route sheet before leaving the depot every morning.",
+   "options": [
+    "has",
+    "have",
+    "having",
+    "are having"
+   ],
+   "answer": 0,
+   "cue": "Each of the delivery drivers",
+   "explain": {
+    "correct": "“Each” là chủ ngữ số ít nên động từ đúng là “has”.",
+    "distractors": [
+     "“have” dùng cho chủ ngữ số nhiều, không hợp với “each”.",
+     "“having” là dạng V-ing, không tự làm động từ chính ở đây.",
+     "“are having” là số nhiều và sai nghĩa sở hữu trong câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-812",
+   "level": "B1",
+   "skill": "subject-verb-agreement",
+   "q": "A number of customers ------- asked for refunds after the delayed shipment arrived last week.",
+   "options": [
+    "has",
+    "have",
+    "having",
+    "is having"
+   ],
+   "answer": 1,
+   "cue": "A number of customers",
+   "explain": {
+    "correct": "“A number of” đi với danh từ số nhiều nên dùng “have asked”.",
+    "distractors": [
+     "“has” là số ít, không hợp với “a number of customers”.",
+     "“having” là dạng V-ing, không làm động từ chính được.",
+     "“is having” là số ít và sai cấu trúc hiện tại hoàn thành."
+    ]
+   }
+  },
+  {
+   "id": "T5-813",
+   "level": "B1",
+   "skill": "subject-verb-agreement",
+   "q": "The number of vacant offices in this building ------- increased since the spring.",
+   "options": [
+    "have",
+    "are",
+    "has",
+    "having"
+   ],
+   "answer": 2,
+   "cue": "The number of vacant offices",
+   "explain": {
+    "correct": "Chủ ngữ thật là “the number” số ít nên dùng “has increased”.",
+    "distractors": [
+     "“have” là số nhiều, không hợp với “the number”.",
+     "“are” không đi với phân từ “increased” theo nghĩa này.",
+     "“having” là dạng V-ing, không tự làm động từ chính."
+    ]
+   }
+  },
+  {
+   "id": "T5-814",
+   "level": "B1",
+   "skill": "subject-verb-agreement",
+   "q": "Neither the manager nor the assistants ------- available for the client call this afternoon.",
+   "options": [
+    "is",
+    "be",
+    "being",
+    "are"
+   ],
+   "answer": 3,
+   "cue": "nor the assistants",
+   "explain": {
+    "correct": "Động từ hoà hợp với chủ ngữ gần nhất “assistants” số nhiều nên dùng “are”.",
+    "distractors": [
+     "“is” là số ít, không hợp với “assistants” đứng gần động từ.",
+     "“be” là dạng nguyên mẫu, không đúng ở vị trí này.",
+     "“being” là dạng V-ing, không tự làm động từ chính."
+    ]
+   }
+  },
+  {
+   "id": "T5-815",
+   "level": "B1",
+   "skill": "subject-verb-agreement",
+   "q": "Either the old printer or the two scanners ------- replacement before the audit next month.",
+   "options": [
+    "need",
+    "needs",
+    "needing",
+    "is needing"
+   ],
+   "answer": 0,
+   "cue": "or the two scanners",
+   "explain": {
+    "correct": "Chủ ngữ gần động từ là “scanners” số nhiều nên dùng “need”.",
+    "distractors": [
+     "“needs” là số ít, không hợp với “the two scanners”.",
+     "“needing” là dạng V-ing, không làm động từ chính được.",
+     "“is needing” là số ít và không tự nhiên với động từ trạng thái này."
+    ]
+   }
+  },
+  {
+   "id": "T5-816",
+   "level": "B1",
+   "skill": "subject-verb-agreement",
+   "q": "Everyone in the sales department ------- a monthly bonus when the team reaches its target.",
+   "options": [
+    "receive",
+    "receives",
+    "receiving",
+    "are receiving"
+   ],
+   "answer": 1,
+   "cue": "Everyone in the sales department",
+   "explain": {
+    "correct": "“Everyone” luôn là chủ ngữ số ít nên động từ là “receives”.",
+    "distractors": [
+     "“receive” là dạng số nhiều, không hợp với “everyone”.",
+     "“receiving” là dạng V-ing, không tự làm động từ chính.",
+     "“are receiving” là số nhiều, trái với “everyone” số ít."
+    ]
+   }
+  },
+  {
+   "id": "T5-817",
+   "level": "B1",
+   "skill": "subject-verb-agreement",
+   "q": "The committee ------- its final decision on the new supplier at yesterday's meeting.",
+   "options": [
+    "have announced",
+    "are announcing",
+    "has announced",
+    "announce"
+   ],
+   "answer": 2,
+   "cue": "its final decision on",
+   "explain": {
+    "correct": "“Committee” ở đây là một tập thể số ít, lại có “its”, nên dùng “has announced”.",
+    "distractors": [
+     "“have announced” là số nhiều, không hợp với “its”.",
+     "“are announcing” là số nhiều và sai mốc “yesterday”.",
+     "“announce” là hiện tại số nhiều, sai cả ngôi lẫn thời gian."
+    ]
+   }
+  },
+  {
+   "id": "T5-818",
+   "level": "B1",
+   "skill": "subject-verb-agreement",
+   "q": "There ------- two loading docks at the back of the warehouse for large trucks.",
+   "options": [
+    "is",
+    "was",
+    "be",
+    "are"
+   ],
+   "answer": 3,
+   "cue": "two loading docks",
+   "explain": {
+    "correct": "Sau “there”, động từ hoà hợp với “two loading docks” số nhiều nên dùng “are”.",
+    "distractors": [
+     "“is” là số ít, không hợp với “two loading docks”.",
+     "“was” là quá khứ số ít, sai cả ngôi lẫn thời gian.",
+     "“be” là dạng nguyên mẫu, không đúng ở vị trí này."
+    ]
+   }
+  },
+  {
+   "id": "T5-819",
+   "level": "B1",
+   "skill": "subject-verb-agreement",
+   "q": "Ten kilometers ------- the distance from our warehouse to the nearest port.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "be"
+   ],
+   "answer": 0,
+   "cue": "the distance from our warehouse",
+   "explain": {
+    "correct": "Khoảng cách được xem như một đơn vị số ít nên dùng “is”.",
+    "distractors": [
+     "“are” là số nhiều, không hợp khi nói một khoảng cách duy nhất.",
+     "“were” là quá khứ số nhiều, sai cả ngôi lẫn thời gian.",
+     "“be” là dạng nguyên mẫu, không làm động từ chính ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-820",
+   "level": "B2",
+   "skill": "subject-verb-agreement",
+   "q": "The list of spare parts, along with the latest prices, ------- posted on the factory notice board.",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": 1,
+   "cue": "The list of spare parts",
+   "explain": {
+    "correct": "Chủ ngữ chính là “the list” số ít; cụm “along with...” không đổi ngôi nên dùng “is”.",
+    "distractors": [
+     "“are” là số nhiều, bị danh từ “parts” ở gần đánh lừa.",
+     "“were” là quá khứ số nhiều, không hợp với chủ ngữ số ít.",
+     "“be” là dạng nguyên mẫu, không đúng cấu trúc bị động này."
+    ]
+   }
+  },
+  {
+   "id": "T5-821",
+   "level": "B2",
+   "skill": "subject-verb-agreement",
+   "q": "Neither of the two warehouses ------- enough space for the extra pallets arriving tomorrow.",
+   "options": [
+    "have",
+    "having",
+    "has",
+    "are having"
+   ],
+   "answer": 2,
+   "cue": "Neither of the two warehouses",
+   "explain": {
+    "correct": "“Neither of” đi với động từ số ít nên đáp án là “has”.",
+    "distractors": [
+     "“have” là số nhiều, không hợp với “neither”.",
+     "“having” là dạng V-ing, không tự làm động từ chính.",
+     "“are having” là số nhiều và sai nghĩa sở hữu ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-822",
+   "level": "B2",
+   "skill": "subject-verb-agreement",
+   "q": "A variety of training courses ------- offered to new supervisors during their first month.",
+   "options": [
+    "is",
+    "was",
+    "be",
+    "are"
+   ],
+   "answer": 3,
+   "cue": "A variety of training courses",
+   "explain": {
+    "correct": "“A variety of” đi với danh từ số nhiều nên động từ là “are offered”.",
+    "distractors": [
+     "“is” là số ít, không hợp với “training courses”.",
+     "“was” là quá khứ số ít, sai cả ngôi lẫn thời gian.",
+     "“be” là dạng nguyên mẫu, không đúng cấu trúc bị động này."
+    ]
+   }
+  },
+  {
+   "id": "T5-823",
+   "level": "B2",
+   "skill": "subject-verb-agreement",
+   "q": "The quality of the finished products ------- improved noticeably since the new inspection system began.",
+   "options": [
+    "has",
+    "have",
+    "are",
+    "having"
+   ],
+   "answer": 0,
+   "cue": "The quality of the finished products",
+   "explain": {
+    "correct": "Chủ ngữ chính là “the quality” số ít nên dùng “has improved”.",
+    "distractors": [
+     "“have” là số nhiều, bị “products” ở gần đánh lừa.",
+     "“are” không đi với “improved” theo nghĩa chủ động này.",
+     "“having” là dạng V-ing, không tự làm động từ chính."
+    ]
+   }
+  },
+  {
+   "id": "T5-824",
+   "level": "B2",
+   "skill": "subject-verb-agreement",
+   "q": "Both the shift supervisor and the maintenance technician ------- signed the safety checklist.",
+   "options": [
+    "has",
+    "have",
+    "having",
+    "is having"
+   ],
+   "answer": 1,
+   "cue": "Both the shift supervisor",
+   "explain": {
+    "correct": "“Both...and...” tạo chủ ngữ số nhiều nên dùng “have signed”.",
+    "distractors": [
+     "“has” là số ít, không hợp với hai người được nối bằng “and”.",
+     "“having” là dạng V-ing, không làm động từ chính được.",
+     "“is having” là số ít và sai cấu trúc hiện tại hoàn thành."
+    ]
+   }
+  },
+  {
+   "id": "T5-825",
+   "level": "B2",
+   "skill": "subject-verb-agreement",
+   "q": "Every employee and contractor on the site ------- required to wear a helmet at all times.",
+   "options": [
+    "are",
+    "were",
+    "is",
+    "be"
+   ],
+   "answer": 2,
+   "cue": "Every employee and contractor",
+   "explain": {
+    "correct": "Khi “every” đứng trước, chủ ngữ được xem là số ít nên dùng “is required”.",
+    "distractors": [
+     "“are” là số nhiều, không hợp với cấu trúc “every...”.",
+     "“were” là quá khứ số nhiều, sai cả ngôi lẫn thời gian.",
+     "“be” là dạng nguyên mẫu, không đúng cấu trúc bị động này."
+    ]
+   }
+  },
+  {
+   "id": "T5-826",
+   "level": "B2",
+   "skill": "subject-verb-agreement",
+   "q": "The furniture for the new branch offices ------- delivered and installed last Friday.",
+   "options": [
+    "were",
+    "are",
+    "have been",
+    "was"
+   ],
+   "answer": 3,
+   "cue": "The furniture for the new branch offices",
+   "explain": {
+    "correct": "“Furniture” là danh từ không đếm được, xem như số ít, nên dùng “was delivered”.",
+    "distractors": [
+     "“were” là số nhiều, không hợp với “furniture”.",
+     "“are” là hiện tại số nhiều, sai cả ngôi lẫn mốc “last Friday”.",
+     "“have been” là số nhiều, không hợp với chủ ngữ không đếm được này."
+    ]
+   }
+  },
+  {
+   "id": "T5-827",
+   "level": "B2",
+   "skill": "subject-verb-agreement",
+   "q": "The latest news about the merger ------- surprised many employees at the head office.",
+   "options": [
+    "has",
+    "have",
+    "having",
+    "are having"
+   ],
+   "answer": 0,
+   "cue": "The latest news about the merger",
+   "explain": {
+    "correct": "“News” tuy tận cùng bằng “s” vẫn là danh từ số ít nên dùng “has surprised”.",
+    "distractors": [
+     "“have” là số nhiều, không hợp với “news”.",
+     "“having” là dạng V-ing, không tự làm động từ chính.",
+     "“are having” là số nhiều và sai cấu trúc hiện tại hoàn thành."
+    ]
+   }
+  },
+  {
+   "id": "T5-828",
+   "level": "B2",
+   "skill": "subject-verb-agreement",
+   "q": "Half of the shipment ------- damaged when the container was opened at the port.",
+   "options": [
+    "were",
+    "was",
+    "are",
+    "be"
+   ],
+   "answer": 1,
+   "cue": "Half of the shipment",
+   "explain": {
+    "correct": "“Half of” hoà hợp với “shipment” số ít nên dùng “was damaged”.",
+    "distractors": [
+     "“were” là số nhiều, không hợp với “the shipment”.",
+     "“are” là hiện tại số nhiều, sai cả ngôi lẫn thời gian.",
+     "“be” là dạng nguyên mẫu, không đúng cấu trúc bị động này."
+    ]
+   }
+  },
+  {
+   "id": "T5-829",
+   "level": "B2",
+   "skill": "subject-verb-agreement",
+   "q": "Half of the boxes on the top shelf ------- labeled with the wrong product codes yesterday.",
+   "options": [
+    "was",
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": 2,
+   "cue": "Half of the boxes",
+   "explain": {
+    "correct": "“Half of” hoà hợp với “boxes” số nhiều, lại ở quá khứ, nên dùng “were labeled”.",
+    "distractors": [
+     "“was” là số ít, không hợp với “the boxes”.",
+     "“is” là hiện tại số ít, sai cả ngôi lẫn mốc “yesterday”.",
+     "“be” là dạng nguyên mẫu, không đúng cấu trúc bị động này."
+    ]
+   }
+  },
+  {
+   "id": "T5-830",
+   "level": "B2",
+   "skill": "subject-verb-agreement",
+   "q": "Not only the sales manager but also her assistants ------- invited to the product launch last night.",
+   "options": [
+    "was",
+    "is",
+    "be",
+    "were"
+   ],
+   "answer": 3,
+   "cue": "but also her assistants",
+   "explain": {
+    "correct": "Động từ hoà hợp với chủ ngữ gần nhất “assistants” số nhiều ở quá khứ nên dùng “were”.",
+    "distractors": [
+     "“was” là số ít, bị chủ ngữ xa “manager” đánh lừa.",
+     "“is” là hiện tại số ít, sai cả ngôi lẫn mốc “last night”.",
+     "“be” là dạng nguyên mẫu, không đúng cấu trúc bị động này."
+    ]
+   }
+  },
+  {
+   "id": "T5-831",
+   "level": "B2",
+   "skill": "subject-verb-agreement",
+   "q": "A series of safety workshops ------- scheduled for all factory teams over the next six weeks.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "be"
+   ],
+   "answer": 0,
+   "cue": "A series of safety workshops",
+   "explain": {
+    "correct": "Chủ ngữ chính là “a series” số ít nên động từ là “is scheduled”.",
+    "distractors": [
+     "“are” là số nhiều, bị “workshops” ở gần đánh lừa.",
+     "“were” là quá khứ số nhiều, không hợp với lịch sắp tới.",
+     "“be” là dạng nguyên mẫu, không đúng cấu trúc bị động này."
+    ]
+   }
+  },
+  {
+   "id": "T5-832",
+   "level": "C1",
+   "skill": "subject-verb-agreement",
+   "q": "The number of applicants who ------- online for the technician positions has doubled this year.",
+   "options": [
+    "has applied",
+    "have applied",
+    "applies",
+    "is applying"
+   ],
+   "answer": 1,
+   "cue": "number of applicants who",
+   "explain": {
+    "correct": "Trong mệnh đề quan hệ, “who” thay cho “applicants” số nhiều nên dùng “have applied”.",
+    "distractors": [
+     "“has applied” là số ít, không hợp với “applicants”.",
+     "“applies” là hiện tại số ít, sai cả ngôi lẫn cấu trúc.",
+     "“is applying” là số ít và không hợp với mốc cả năm nay."
+    ]
+   }
+  },
+  {
+   "id": "T5-833",
+   "level": "C1",
+   "skill": "subject-verb-agreement",
+   "q": "Each of the monthly reports that ------- submitted to the board contains a detailed sales forecast.",
+   "options": [
+    "was",
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": 2,
+   "cue": "monthly reports that",
+   "explain": {
+    "correct": "“That” thay cho “reports” số nhiều nên trong mệnh đề quan hệ dùng “were submitted”.",
+    "distractors": [
+     "“was” là số ít, bị “each” ở đầu câu đánh lừa.",
+     "“is” là hiện tại số ít, sai cả ngôi lẫn thời gian.",
+     "“be” là dạng nguyên mẫu, không đúng cấu trúc bị động này."
+    ]
+   }
+  },
+  {
+   "id": "T5-834",
+   "level": "C1",
+   "skill": "subject-verb-agreement",
+   "q": "This is one of the few offices in the district that ------- a clear view of the river.",
+   "options": [
+    "overlooks",
+    "overlooking",
+    "is overlooking",
+    "overlook"
+   ],
+   "answer": 3,
+   "cue": "few offices in the district that",
+   "explain": {
+    "correct": "“That” thay cho “offices” số nhiều nên động từ là “overlook” không thêm “s”.",
+    "distractors": [
+     "“overlooks” là số ít, không hợp với “offices”.",
+     "“overlooking” là dạng V-ing, không tự làm động từ chính.",
+     "“is overlooking” là số ít và sai dạng với động từ trạng thái này."
+    ]
+   }
+  },
+  {
+   "id": "T5-835",
+   "level": "C1",
+   "skill": "subject-verb-agreement",
+   "q": "The operations manager, together with her two deputies, ------- approved the revised delivery schedule.",
+   "options": [
+    "has",
+    "have",
+    "are having",
+    "having"
+   ],
+   "answer": 0,
+   "cue": "The operations manager",
+   "explain": {
+    "correct": "Chủ ngữ chính là “manager” số ít; cụm “together with...” không đổi ngôi nên dùng “has”.",
+    "distractors": [
+     "“have” là số nhiều, bị “deputies” ở gần đánh lừa.",
+     "“are having” là số nhiều và sai cấu trúc hiện tại hoàn thành.",
+     "“having” là dạng V-ing, không tự làm động từ chính."
+    ]
+   }
+  },
+  {
+   "id": "T5-836",
+   "level": "C1",
+   "skill": "subject-verb-agreement",
+   "q": "What the regional branch needs most at the moment ------- additional drivers for the weekend routes.",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": 1,
+   "cue": "What the regional branch needs most",
+   "explain": {
+    "correct": "Mệnh đề “what...needs” làm chủ ngữ số ít nên động từ chính là “is”.",
+    "distractors": [
+     "“are” là số nhiều, bị “drivers” ở phía sau đánh lừa.",
+     "“were” là quá khứ số nhiều, không hợp với “at the moment”.",
+     "“be” là dạng nguyên mẫu, không đúng ở vị trí này."
+    ]
+   }
+  },
+  {
+   "id": "T5-837",
+   "level": "C1",
+   "skill": "subject-verb-agreement",
+   "q": "More than one candidate for the supervisor position ------- already passed the written test.",
+   "options": [
+    "have",
+    "having",
+    "has",
+    "are having"
+   ],
+   "answer": 2,
+   "cue": "More than one candidate",
+   "explain": {
+    "correct": "“More than one” đi với danh từ và động từ số ít nên dùng “has passed”.",
+    "distractors": [
+     "“have” là số nhiều, không hợp với cấu trúc “more than one”.",
+     "“having” là dạng V-ing, không làm động từ chính được.",
+     "“are having” là số nhiều và sai cấu trúc hiện tại hoàn thành."
+    ]
+   }
+  },
+  {
+   "id": "T5-838",
+   "level": "C1",
+   "skill": "subject-verb-agreement",
+   "q": "A total of forty employees ------- volunteered to work overtime during the peak shipping season.",
+   "options": [
+    "has",
+    "having",
+    "is having",
+    "have"
+   ],
+   "answer": 3,
+   "cue": "A total of forty employees",
+   "explain": {
+    "correct": "“A total of” kèm con số và danh từ số nhiều nên dùng “have volunteered”.",
+    "distractors": [
+     "“has” là số ít, không hợp với “forty employees”.",
+     "“having” là dạng V-ing, không tự làm động từ chính.",
+     "“is having” là số ít và sai cấu trúc hiện tại hoàn thành."
+    ]
+   }
+  },
+  {
+   "id": "T5-839",
+   "level": "C1",
+   "skill": "subject-verb-agreement",
+   "q": "None of the equipment in the testing laboratory ------- damaged during last week's power failure.",
+   "options": [
+    "was",
+    "were",
+    "are",
+    "be"
+   ],
+   "answer": 0,
+   "cue": "None of the equipment",
+   "explain": {
+    "correct": "“Equipment” là danh từ không đếm được nên “none of” ở đây đi với “was”.",
+    "distractors": [
+     "“were” là số nhiều, không hợp với “equipment”.",
+     "“are” là hiện tại số nhiều, sai cả ngôi lẫn thời gian.",
+     "“be” là dạng nguyên mẫu, không đúng cấu trúc bị động này."
+    ]
+   }
+  },
+  {
+   "id": "T5-840",
+   "level": "C1",
+   "skill": "subject-verb-agreement",
+   "q": "The director, as well as several board members, ------- that the company should lease rather than buy.",
+   "options": [
+    "believe",
+    "believes",
+    "believing",
+    "are believing"
+   ],
+   "answer": 1,
+   "cue": "The director, as well as",
+   "explain": {
+    "correct": "Chủ ngữ chính là “the director” số ít; cụm “as well as...” không đổi ngôi nên dùng “believes”.",
+    "distractors": [
+     "“believe” là số nhiều, bị “board members” ở gần đánh lừa.",
+     "“believing” là dạng V-ing, không tự làm động từ chính.",
+     "“are believing” là số nhiều và sai dạng với động từ trạng thái này."
+    ]
+   }
+  }
+ ]
+}

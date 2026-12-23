@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "answer": 2,
+   "cue": "will not approve the loan",
+   "explain": {
+    "correct": "“unless” nghĩa là trừ khi: ngân hàng không duyệt vay trừ khi người vay nộp chứng minh thu nhập.",
+    "distractors": [
+     "“although” chỉ sự nhượng bộ, không hợp với điều kiện phủ định trong câu.",
+     "“because” chỉ nguyên nhân, nhưng việc nộp giấy tờ không phải lý do không duyệt vay.",
+     "“whereas” dùng để đối chiếu hai sự việc, không diễn tả điều kiện ở đây."
+    ]
+   },
+   "id": "T5-391",
+   "level": "B1",
+   "options": [
+    "although",
+    "because",
+    "unless",
+    "whereas"
+   ],
+   "q": "The bank will not approve the loan ------- the applicant submits proof of income.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 0,
+   "cue": "all the packages were unloaded",
+   "explain": {
+    "correct": "Xe đến muộn nhưng hàng vẫn dỡ xong trước trưa, nên dùng “Although” chỉ sự tương phản.",
+    "distractors": [
+     "“Because” chỉ nguyên nhân, xe đến muộn không khiến hàng dỡ xong sớm.",
+     "“Unless” chỉ điều kiện phủ định, không hợp với việc đã xảy ra.",
+     "“So that” chỉ mục đích, không đứng đầu câu theo cách này."
+    ]
+   },
+   "id": "T5-392",
+   "level": "B1",
+   "options": [
+    "Although",
+    "Because",
+    "Unless",
+    "So that"
+   ],
+   "q": "------- the delivery truck arrived late, all the packages were unloaded before noon.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 3,
+   "cue": "keep your receipt",
+   "explain": {
+    "correct": "“in case” nghĩa là phòng khi: giữ biên lai phòng khi cần trả lại hàng.",
+    "distractors": [
+     "“although” chỉ nhượng bộ, không diễn tả khả năng dự phòng.",
+     "“whereas” dùng để đối chiếu, không hợp nghĩa phòng khi ở đây.",
+     "“unless” nghĩa là trừ khi, làm câu thành giữ biên lai trừ khi cần trả hàng, ngược nghĩa."
+    ]
+   },
+   "id": "T5-393",
+   "level": "B1",
+   "options": [
+    "although",
+    "whereas",
+    "unless",
+    "in case"
+   ],
+   "q": "Please keep your receipt ------- you need to return the item later.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 1,
+   "cue": "The workshop was postponed",
+   "explain": {
+    "correct": "Giảng viên ốm là nguyên nhân hoãn hội thảo, nên dùng “because”.",
+    "distractors": [
+     "“although” chỉ tương phản, nhưng giảng viên ốm giải thích việc hoãn chứ không đối lập.",
+     "“unless” chỉ điều kiện phủ định, không hợp với nguyên nhân đã rõ.",
+     "“whereas” dùng để đối chiếu hai sự việc, không chỉ nguyên nhân."
+    ]
+   },
+   "id": "T5-394",
+   "level": "B1",
+   "options": [
+    "although",
+    "because",
+    "unless",
+    "whereas"
+   ],
+   "q": "The workshop was postponed ------- the trainer was ill.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 0,
+   "cue": "pay by card",
+   "explain": {
+    "correct": "“or” nối hai lựa chọn thanh toán: bằng thẻ hoặc bằng tiền mặt.",
+    "distractors": [
+     "“nor” dùng sau phủ định, câu này không có phủ định nên sai.",
+     "“but” chỉ tương phản, hai cách trả tiền không đối lập nhau.",
+     "“so” chỉ kết quả, không nối hai lựa chọn thanh toán."
+    ]
+   },
+   "id": "T5-395",
+   "level": "B1",
+   "options": [
+    "or",
+    "nor",
+    "but",
+    "so"
+   ],
+   "q": "Customers can pay by card ------- in cash at the counter.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 2,
+   "cue": "must wear gloves",
+   "explain": {
+    "correct": "“whenever” nghĩa là bất cứ khi nào: phải đeo găng mỗi khi xử lý hóa chất.",
+    "distractors": [
+     "“whereas” dùng để đối chiếu, không chỉ thời điểm lặp lại.",
+     "“although” chỉ nhượng bộ, không hợp với quy định an toàn này.",
+     "“so that” chỉ mục đích, nhưng mệnh đề sau không phải mục đích của việc đeo găng."
+    ]
+   },
+   "id": "T5-396",
+   "level": "B1",
+   "options": [
+    "whereas",
+    "although",
+    "whenever",
+    "so that"
+   ],
+   "q": "Workers must wear gloves ------- they handle the chemicals.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 3,
+   "cue": "does not cover floods",
+   "explain": {
+    "correct": "Hai vế đối lập nhau (bảo hiểm cháy nhưng không bảo hiểm lũ), nên dùng “but”.",
+    "distractors": [
+     "“so” chỉ kết quả, việc không bảo hiểm lũ không phải kết quả của vế trước.",
+     "“or” nối lựa chọn, hai vế ở đây không phải hai lựa chọn.",
+     "“nor” cần cấu trúc phủ định đi kèm, không dùng như vậy ở đây."
+    ]
+   },
+   "id": "T5-397",
+   "level": "B1",
+   "options": [
+    "so",
+    "or",
+    "nor",
+    "but"
+   ],
+   "q": "The policy covers fire damage, ------- it does not cover floods.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 1,
+   "cue": "Call the warehouse",
+   "explain": {
+    "correct": "“as soon as” nghĩa là ngay khi: gọi cho kho ngay khi lô hàng đến.",
+    "distractors": [
+     "“although” chỉ nhượng bộ, không chỉ thời điểm cần gọi.",
+     "“whereas” dùng để đối chiếu, không hợp nghĩa thời gian ở đây.",
+     "“unless” nghĩa là trừ khi, làm câu thành gọi trừ khi hàng đến, ngược nghĩa."
+    ]
+   },
+   "id": "T5-398",
+   "level": "B1",
+   "options": [
+    "although",
+    "as soon as",
+    "whereas",
+    "unless"
+   ],
+   "q": "Call the warehouse ------- the shipment arrives.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 0,
+   "cue": "should ask questions",
+   "explain": {
+    "correct": "“if” chỉ điều kiện: nhân viên mới nên hỏi nếu chưa hiểu hướng dẫn.",
+    "distractors": [
+     "“unless” nghĩa là trừ khi, làm câu thành chỉ hỏi khi đã hiểu, ngược nghĩa.",
+     "“whereas” dùng để đối chiếu, không diễn tả điều kiện.",
+     "“so that” chỉ mục đích, mệnh đề sau không phải mục đích của việc hỏi."
+    ]
+   },
+   "id": "T5-399",
+   "level": "B1",
+   "options": [
+    "if",
+    "unless",
+    "whereas",
+    "so that"
+   ],
+   "q": "New staff should ask questions ------- they do not understand the instructions.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 3,
+   "cue": "still applying for home loans",
+   "explain": {
+    "correct": "Lãi suất tăng nhưng khách vẫn vay mua nhà, nên dùng “Although” chỉ tương phản.",
+    "distractors": [
+     "“Because” chỉ nguyên nhân, lãi suất tăng không khiến khách vẫn đi vay.",
+     "“Unless” chỉ điều kiện phủ định, không hợp với sự việc đang diễn ra.",
+     "“So that” chỉ mục đích và không đứng đầu câu như vậy."
+    ]
+   },
+   "id": "T5-400",
+   "level": "B2",
+   "options": [
+    "Because",
+    "Unless",
+    "So that",
+    "Although"
+   ],
+   "q": "------- interest rates have risen, many customers are still applying for home loans.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 2,
+   "cue": "free of charge",
+   "explain": {
+    "correct": "“provided that” nghĩa là với điều kiện là: đổi miễn phí nếu trả hàng trong 30 ngày.",
+    "distractors": [
+     "“although” chỉ nhượng bộ, không đặt điều kiện cho việc đổi hàng.",
+     "“whereas” dùng để đối chiếu, không diễn tả điều kiện ở đây.",
+     "“unless” nghĩa là trừ khi, làm câu thành đổi trừ khi trả hàng, ngược nghĩa."
+    ]
+   },
+   "id": "T5-401",
+   "level": "B2",
+   "options": [
+    "although",
+    "whereas",
+    "provided that",
+    "unless"
+   ],
+   "q": "We will replace the damaged item free of charge ------- you return it within thirty days.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 0,
+   "cue": "handles frozen goods",
+   "explain": {
+    "correct": "“whereas” đối chiếu hai kho: kho bắc chứa hàng đông lạnh, kho nam chứa hàng khô.",
+    "distractors": [
+     "“because” chỉ nguyên nhân, kho nam không phải lý do kho bắc chứa hàng đông lạnh.",
+     "“unless” chỉ điều kiện phủ định, không hợp với sự đối chiếu này.",
+     "“so that” chỉ mục đích, mệnh đề sau không phải mục đích của vế trước."
+    ]
+   },
+   "id": "T5-402",
+   "level": "B2",
+   "options": [
+    "whereas",
+    "because",
+    "unless",
+    "so that"
+   ],
+   "q": "The northern warehouse handles frozen goods, ------- the southern one stores dry products.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 1,
+   "cue": "added a night shift",
+   "explain": {
+    "correct": "“so that” chỉ mục đích: thêm ca đêm để đơn hàng hoàn thành đúng hạn.",
+    "distractors": [
+     "“although” chỉ nhượng bộ, không diễn tả mục đích của ca đêm.",
+     "“whereas” dùng để đối chiếu, không hợp nghĩa mục đích ở đây.",
+     "“unless” nghĩa là trừ khi, làm câu sai nghĩa hoàn toàn."
+    ]
+   },
+   "id": "T5-403",
+   "level": "B2",
+   "options": [
+    "although",
+    "so that",
+    "whereas",
+    "unless"
+   ],
+   "q": "The factory added a night shift ------- orders could be completed on time.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 2,
+   "cue": "must be filed within sixty days",
+   "explain": {
+    "correct": "“otherwise” nghĩa là nếu không: nộp hồ sơ trong 60 ngày, nếu không sẽ bị từ chối.",
+    "distractors": [
+     "“moreover” nghĩa là hơn nữa, dùng để bổ sung ý chứ không cảnh báo hậu quả.",
+     "“similarly” nghĩa là tương tự, không hợp với quan hệ điều kiện ở đây.",
+     "“instead” nghĩa là thay vào đó, không diễn tả hậu quả nếu không nộp đúng hạn."
+    ]
+   },
+   "id": "T5-404",
+   "level": "B2",
+   "options": [
+    "moreover",
+    "similarly",
+    "otherwise",
+    "instead"
+   ],
+   "q": "Claims must be filed within sixty days; -------, they may be rejected.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 3,
+   "cue": "not only cheaper",
+   "explain": {
+    "correct": "Cấu trúc “not only … but also …” nối hai ưu điểm của mẫu mới.",
+    "distractors": [
+     "“or else” nghĩa là nếu không thì, không đi với “not only”.",
+     "“as well as” không tạo thành cặp cố định với “not only” trong cấu trúc này.",
+     "“nor” dùng trong phủ định, không hợp với cấu trúc “not only”."
+    ]
+   },
+   "id": "T5-405",
+   "level": "B2",
+   "options": [
+    "or else",
+    "as well as",
+    "nor",
+    "but also"
+   ],
+   "q": "The new model is not only cheaper ------- more energy-efficient than the previous one.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 0,
+   "cue": "should arrive early",
+   "explain": {
+    "correct": "“so that” chỉ mục đích: đến sớm để hội thảo bắt đầu đúng giờ.",
+    "distractors": [
+     "“even though” chỉ nhượng bộ, không diễn tả mục đích của việc đến sớm.",
+     "“whereas” dùng để đối chiếu, không hợp nghĩa mục đích ở đây.",
+     "“unless” nghĩa là trừ khi, làm câu thành đến sớm trừ khi hội thảo đúng giờ."
+    ]
+   },
+   "id": "T5-406",
+   "level": "B2",
+   "options": [
+    "so that",
+    "even though",
+    "whereas",
+    "unless"
+   ],
+   "q": "Participants should arrive early ------- the seminar can start on time.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 1,
+   "cue": "withdraw funds at any branch",
+   "explain": {
+    "correct": "“as long as” nghĩa là miễn là: rút tiền ở bất kỳ chi nhánh nào miễn là có giấy tờ hợp lệ.",
+    "distractors": [
+     "“although” chỉ nhượng bộ, không đặt điều kiện cho việc rút tiền.",
+     "“whereas” dùng để đối chiếu, không diễn tả điều kiện ở đây.",
+     "“in spite of” đi với danh từ hoặc V-ing, không đi với mệnh đề đầy đủ."
+    ]
+   },
+   "id": "T5-407",
+   "level": "B2",
+   "options": [
+    "although",
+    "as long as",
+    "whereas",
+    "in spite of"
+   ],
+   "q": "You may withdraw funds at any branch ------- you present valid identification.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 2,
+   "cue": "no one replied until Friday",
+   "explain": {
+    "correct": "Khiếu nại nhận từ thứ Hai nhưng tới thứ Sáu mới trả lời, nên dùng “Although”.",
+    "distractors": [
+     "“Because” chỉ nguyên nhân, nhận sớm không phải lý do trả lời muộn.",
+     "“Unless” chỉ điều kiện phủ định, không hợp với việc đã xảy ra.",
+     "“So that” chỉ mục đích và không đứng đầu câu như vậy."
+    ]
+   },
+   "id": "T5-408",
+   "level": "B2",
+   "options": [
+    "Because",
+    "Unless",
+    "Although",
+    "So that"
+   ],
+   "q": "------- the complaint was received on Monday, no one replied until Friday.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 3,
+   "cue": "took a different route",
+   "explain": {
+    "correct": "Đường chính đóng để sửa là nguyên nhân tài xế đi đường khác, nên dùng “because”.",
+    "distractors": [
+     "“although” chỉ tương phản, nhưng đường đóng giải thích việc đổi lộ trình.",
+     "“unless” chỉ điều kiện phủ định, không hợp với nguyên nhân đã rõ.",
+     "“whereas” dùng để đối chiếu, không chỉ nguyên nhân."
+    ]
+   },
+   "id": "T5-409",
+   "level": "B2",
+   "options": [
+    "although",
+    "unless",
+    "whereas",
+    "because"
+   ],
+   "q": "The driver took a different route ------- the main road was closed for repairs.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 1,
+   "cue": "require more frequent maintenance",
+   "explain": {
+    "correct": "“While” ở đây chỉ tương phản: máy mới nhanh hơn nhưng cần bảo trì thường xuyên hơn.",
+    "distractors": [
+     "“Unless” chỉ điều kiện phủ định, không hợp với sự tương phản này.",
+     "“So that” chỉ mục đích và không đứng đầu câu như vậy.",
+     "“In case” nghĩa là phòng khi, không diễn tả tương phản giữa hai vế."
+    ]
+   },
+   "id": "T5-410",
+   "level": "B2",
+   "options": [
+    "Unless",
+    "While",
+    "So that",
+    "In case"
+   ],
+   "q": "------- the new machines are faster, they require more frequent maintenance.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 0,
+   "cue": "fell sharply during the summer",
+   "explain": {
+    "correct": "Doanh số tăng mùa xuân nhưng giảm mạnh mùa hè, nên dùng “however” chỉ tương phản.",
+    "distractors": [
+     "“therefore” chỉ kết quả, doanh số giảm không phải kết quả của việc tăng trước đó.",
+     "“moreover” bổ sung ý cùng chiều, nhưng vế sau trái ngược vế trước.",
+     "“similarly” chỉ sự tương tự, hai vế ở đây đối lập nhau."
+    ]
+   },
+   "id": "T5-411",
+   "level": "B2",
+   "options": [
+    "however",
+    "therefore",
+    "moreover",
+    "similarly"
+   ],
+   "q": "Sales rose in the spring; -------, they fell sharply during the summer.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 2,
+   "cue": "it reversed its decision",
+   "explain": {
+    "correct": "Ban đầu từ chối nhưng sau đó đổi quyết định, nên dùng “Although” chỉ tương phản.",
+    "distractors": [
+     "“Because” chỉ nguyên nhân, việc từ chối ban đầu không khiến hãng đổi quyết định.",
+     "“Unless” chỉ điều kiện phủ định, không hợp với diễn biến đã xảy ra.",
+     "“Whereas” đối chiếu hai chủ thể khác nhau, ở đây cùng một hãng bảo hiểm."
+    ]
+   },
+   "id": "T5-412",
+   "level": "C1",
+   "options": [
+    "Because",
+    "Unless",
+    "Although",
+    "Whereas"
+   ],
+   "q": "------- the insurer had initially denied the claim, it reversed its decision after reviewing the additional medical records submitted by the policyholder.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 3,
+   "cue": "The merger will proceed",
+   "explain": {
+    "correct": "“provided that” đặt điều kiện: sáp nhập tiến hành với điều kiện cơ quan quản lý không phản đối.",
+    "distractors": [
+     "“although” chỉ nhượng bộ, không đặt điều kiện cho việc sáp nhập.",
+     "“whereas” dùng để đối chiếu, không diễn tả điều kiện ở đây.",
+     "“in spite of” đi với danh từ hoặc V-ing, không đi với mệnh đề đầy đủ."
+    ]
+   },
+   "id": "T5-413",
+   "level": "C1",
+   "options": [
+    "although",
+    "whereas",
+    "in spite of",
+    "provided that"
+   ],
+   "q": "The merger will proceed ------- regulators raise no objections during the review period that ends next month.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 1,
+   "cue": "still met every dispatch deadline",
+   "explain": {
+    "correct": "“Despite” đi với cụm V-ing “having received” và chỉ tương phản với việc vẫn kịp hạn.",
+    "distractors": [
+     "“Although” phải đi với mệnh đề có chủ ngữ và động từ, không đi với cụm V-ing.",
+     "“Because” chỉ nguyên nhân, nhận hàng muộn không khiến đội kho kịp hạn.",
+     "“Unless” chỉ điều kiện phủ định, không hợp cấu trúc và nghĩa ở đây."
+    ]
+   },
+   "id": "T5-414",
+   "level": "C1",
+   "options": [
+    "Although",
+    "Despite",
+    "Because",
+    "Unless"
+   ],
+   "q": "------- having received the shipment two days late, the warehouse team still met every dispatch deadline that week.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 0,
+   "cue": "will not resume full production",
+   "explain": {
+    "correct": "“until” chỉ mốc thời gian: nhà máy không chạy hết công suất cho tới khi thay và kiểm tra van.",
+    "distractors": [
+     "“because” chỉ nguyên nhân, việc thay van không phải lý do chưa chạy lại.",
+     "“whereas” dùng để đối chiếu, không chỉ mốc thời gian.",
+     "“so that” chỉ mục đích, mệnh đề sau không phải mục đích của vế trước."
+    ]
+   },
+   "id": "T5-415",
+   "level": "C1",
+   "options": [
+    "until",
+    "because",
+    "whereas",
+    "so that"
+   ],
+   "q": "The plant will not resume full production ------- the faulty valve assembly has been replaced and inspected.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 3,
+   "cue": "still sent twelve managers",
+   "explain": {
+    "correct": "Ngân sách giảm nhưng vẫn cử 12 quản lý đi học, nên dùng “Although” chỉ tương phản.",
+    "distractors": [
+     "“Because” chỉ nguyên nhân, ngân sách giảm không khiến phòng cử người đi học.",
+     "“Unless” chỉ điều kiện phủ định, không hợp với việc đã thực hiện.",
+     "“So that” chỉ mục đích và không đứng đầu câu như vậy."
+    ]
+   },
+   "id": "T5-416",
+   "level": "C1",
+   "options": [
+    "Because",
+    "Unless",
+    "So that",
+    "Although"
+   ],
+   "q": "------- the training budget was reduced this year, the department still sent twelve managers to the overseas leadership program.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 2,
+   "cue": "will receive priority support",
+   "explain": {
+    "correct": "“whereas” đối chiếu hai nhóm khách: bảo hành mở rộng được ưu tiên, gói thường phải chờ.",
+    "distractors": [
+     "“because” chỉ nguyên nhân, nhóm khách thường không phải lý do nhóm kia được ưu tiên.",
+     "“unless” chỉ điều kiện phủ định, không hợp với sự đối chiếu này.",
+     "“so that” chỉ mục đích, mệnh đề sau không phải mục đích của vế trước."
+    ]
+   },
+   "id": "T5-417",
+   "level": "C1",
+   "options": [
+    "because",
+    "unless",
+    "whereas",
+    "so that"
+   ],
+   "q": "Customers who purchased the extended warranty will receive priority support, ------- those with standard coverage must wait in the regular queue.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 1,
+   "cue": "sales actually increased",
+   "explain": {
+    "correct": "Dự báo nhu cầu giảm nhưng doanh số lại tăng, nên dùng “Although” chỉ tương phản.",
+    "distractors": [
+     "“Because” chỉ nguyên nhân, dự báo giảm không khiến doanh số tăng.",
+     "“Unless” chỉ điều kiện phủ định, không hợp với kết quả đã xảy ra.",
+     "“So that” chỉ mục đích và không đứng đầu câu như vậy."
+    ]
+   },
+   "id": "T5-418",
+   "level": "C1",
+   "options": [
+    "Because",
+    "Although",
+    "Unless",
+    "So that"
+   ],
+   "q": "------- demand for the product had been forecast to decline, sales actually increased after the price adjustment was announced.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 0,
+   "cue": "notified clients in advance",
+   "explain": {
+    "correct": "“so that” chỉ mục đích: thông báo sớm để khách có đủ thời gian cập nhật thông tin thanh toán.",
+    "distractors": [
+     "“although” chỉ nhượng bộ, không diễn tả mục đích của việc thông báo sớm.",
+     "“whereas” dùng để đối chiếu, không hợp nghĩa mục đích ở đây.",
+     "“unless” nghĩa là trừ khi, làm câu sai nghĩa hoàn toàn."
+    ]
+   },
+   "id": "T5-419",
+   "level": "C1",
+   "options": [
+    "so that",
+    "although",
+    "whereas",
+    "unless"
+   ],
+   "q": "The bank notified clients in advance ------- they would have sufficient time to update their payment details before the system migration.",
+   "skill": "conjunction"
+  },
+  {
+   "answer": 2,
+   "cue": "No compensation will be paid",
+   "explain": {
+    "correct": "“if” chỉ điều kiện: không bồi thường nếu hư hỏng do hao mòn tự nhiên.",
+    "distractors": [
+     "“unless” nghĩa là trừ khi, làm câu thành chỉ bồi thường khi hao mòn tự nhiên.",
+     "“whereas” dùng để đối chiếu, không diễn tả điều kiện ở đây.",
+     "“so that” chỉ mục đích, mệnh đề sau không phải mục đích của vế trước."
+    ]
+   },
+   "id": "T5-420",
+   "level": "C1",
+   "options": [
+    "unless",
+    "whereas",
+    "if",
+    "so that"
+   ],
+   "q": "No compensation will be paid ------- the damage results from normal wear and tear rather than an insured event.",
+   "skill": "conjunction"
+  }
+ ]
+}

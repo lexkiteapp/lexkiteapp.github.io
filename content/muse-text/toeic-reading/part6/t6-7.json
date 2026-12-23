@@ -1,0 +1,449 @@
+{
+ "texts": [
+  {
+   "id": "T6-051",
+   "kind": "notice",
+   "level": "B1",
+   "questions": [
+    {
+     "answer": 0,
+     "blank": 1,
+     "cue": "points on every purchase made",
+     "explain": {
+      "correct": "\"double points\" nghĩa là điểm gấp đôi, tính từ đứng trước danh từ \"points\".",
+      "distractors": [
+       "\"doubled\" là dạng quá khứ, không đứng trước danh từ theo cách này.",
+       "\"doubling\" là dạng -ing, không hợp làm tính từ chỉ số điểm gấp đôi.",
+       "\"doubles\" là động từ ngôi thứ ba, không bổ nghĩa cho \"points\"."
+      ]
+     },
+     "options": [
+      "double",
+      "doubled",
+      "doubling",
+      "doubles"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 2,
+     "cue": "a free reusable shopping bag",
+     "explain": {
+      "correct": "\"receive a free bag\" nghĩa là nhận một chiếc túi miễn phí tại quầy.",
+      "distractors": [
+       "\"refuse\" nghĩa là từ chối, trái với ưu đãi tặng túi cho thành viên.",
+       "\"return\" nghĩa là trả lại, nhưng thành viên chưa hề có chiếc túi này.",
+       "\"replace\" nghĩa là thay thế, không có vật nào được thay ở đây."
+      ]
+     },
+     "options": [
+      "refuse",
+      "receive",
+      "return",
+      "replace"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 3,
+     "cue": "will earn double points",
+     "explain": {
+      "correct": "Câu sau lấy ví dụ mua hàng buổi sáng được điểm gấp đôi, nên câu về thưởng khách mua giờ sáng nối đúng mạch.",
+      "distractors": [
+       "Đóng cửa sớm để đào tạo không liên quan tới ví dụ điểm thưởng sau đó.",
+       "Giữ hóa đơn không giải thích được ví dụ mua hàng buổi sáng.",
+       "Bánh mì buổi chiều không nối với ưu đãi điểm buổi sáng."
+      ]
+     },
+     "options": [
+      "The store will close early for staff training on Sunday.",
+      "Please keep your receipt until you leave the building.",
+      "This benefit is designed to reward customers who shop during quieter morning hours.",
+      "Our bakery now sells fresh bread every afternoon."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 3,
+     "blank": 4,
+     "cue": "they register before the end",
+     "explain": {
+      "correct": "\"if they register\" nêu điều kiện để thành viên mới nhận phiếu chào mừng.",
+      "distractors": [
+       "\"unless\" nghĩa là trừ khi, sẽ đảo ngược điều kiện nhận phiếu.",
+       "\"despite\" cần danh từ hoặc dạng -ing, không đi với mệnh đề này.",
+       "\"whereas\" dùng để đối chiếu hai ý, không nêu điều kiện ở đây."
+      ]
+     },
+     "options": [
+      "unless",
+      "despite",
+      "whereas",
+      "if"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "From next Monday, members of our store loyalty program will receive -----(1)----- points on every purchase made before noon. Points can be exchanged for discounts on fresh food, household goods, and selected seasonal items. Members who spend more than fifty dollars in a single visit will also -----(2)----- a free reusable shopping bag at the checkout counter.\n\n-----(3)-----. For example, a customer who buys groceries on Tuesday morning will earn double points and may use them during the following weekend. The offer does not apply to gift cards or delivery fees.\n\nTo join the program, please complete a short form at the service desk. New members will receive a welcome coupon -----(4)----- they register before the end of this month.",
+   "title": "Members Save More Every Week"
+  },
+  {
+   "id": "T6-052",
+   "kind": "announcement",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 1,
+     "blank": 1,
+     "cue": "mainly by strong demand",
+     "explain": {
+      "correct": "\"driven mainly by strong demand\" là cụm bị động rút gọn, doanh thu được thúc đẩy bởi nhu cầu mạnh.",
+      "distractors": [
+       "\"driving\" mang nghĩa chủ động, không hợp với \"by strong demand\" phía sau.",
+       "\"drives\" là động từ chia ngôi thứ ba, làm câu thừa động từ chính.",
+       "\"drive\" là động từ nguyên mẫu, không nối được với cụm \"mainly by\"."
+      ]
+     },
+     "options": [
+      "driving",
+      "driven",
+      "drives",
+      "drive"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 2,
+     "cue": "we will hire additional warehouse staff",
+     "explain": {
+      "correct": "Tăng trưởng tạo thêm việc đóng gói, giao hàng nên câu sau mới tuyển thêm nhân viên kho.",
+      "distractors": [
+       "Thực đơn căng tin mới không dẫn tới việc tuyển thêm nhân viên kho.",
+       "Đổi mật khẩu không liên quan tới khối lượng công việc tăng lên.",
+       "Sơn lại văn phòng không giải thích việc mở rộng đội ngũ kho."
+      ]
+     },
+     "options": [
+      "This growth has created extra work for our packing and delivery teams.",
+      "The company cafeteria will introduce a new menu next month.",
+      "All employees must update their passwords by Friday.",
+      "Our offices will be repainted during the winter holiday."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 3,
+     "blank": 3,
+     "cue": "healthy profit margins across most",
+     "explain": {
+      "correct": "Sau \"helped us\" cần động từ nguyên mẫu \"maintain\" nghĩa là duy trì biên lợi nhuận.",
+      "distractors": [
+       "\"maintains\" là dạng ngôi thứ ba, không đứng sau \"helped us\".",
+       "\"maintaining\" là dạng -ing, không hợp cấu trúc \"help somebody do\".",
+       "\"maintenance\" là danh từ bảo trì, không làm động từ trong câu này."
+      ]
+     },
+     "options": [
+      "maintains",
+      "maintaining",
+      "maintenance",
+      "maintain"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 4,
+     "cue": "service quality in the coming",
+     "explain": {
+      "correct": "Sau động từ khuyết thiếu \"could\" cần nguyên mẫu \"improve\" nghĩa là cải thiện chất lượng.",
+      "distractors": [
+       "\"improves\" là dạng ngôi thứ ba, không đi sau \"could\".",
+       "\"improving\" là dạng -ing, sai cấu trúc sau động từ khuyết thiếu.",
+       "\"improved\" là dạng quá khứ, không đi sau \"could\" ở đây."
+      ]
+     },
+     "options": [
+      "improves",
+      "improving",
+      "improve",
+      "improved"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "We are pleased to announce that company revenue increased by eight percent during the second quarter, -----(1)----- mainly by strong demand for our home office products. Online orders grew faster than sales in physical stores, while returns remained lower than expected.\n\n-----(2)-----. As a result, we will hire additional warehouse staff and extend customer support hours during the busy autumn season. Managers will present detailed figures at next week's meeting and answer questions about regional performance.\n\nAlthough shipping costs rose slightly, careful planning helped us -----(3)----- healthy profit margins across most departments. We thank every team for its contribution and encourage employees to share ideas that could -----(4)----- service quality in the coming months.",
+   "title": "Quarterly Revenue Rises Again"
+  },
+  {
+   "id": "T6-053",
+   "kind": "information",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 2,
+     "blank": 1,
+     "cue": "a parking permit for your",
+     "explain": {
+      "correct": "Sau \"can\" cần nguyên mẫu \"issue\" nghĩa là cấp giấy phép đỗ xe.",
+      "distractors": [
+       "\"issues\" là dạng ngôi thứ ba, không đi sau \"can\".",
+       "\"issuing\" là dạng -ing, sai cấu trúc sau động từ khuyết thiếu.",
+       "\"issued\" là dạng quá khứ, không đi sau \"can\" ở đây."
+      ]
+     },
+     "options": [
+      "issues",
+      "issuing",
+      "issue",
+      "issued"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 2,
+     "cue": "a first-come, first-served basis",
+     "explain": {
+      "correct": "Cụm cố định \"on a first-come, first-served basis\" nghĩa là theo thứ tự đến trước.",
+      "distractors": [
+       "\"at a basis\" không phải cụm giới từ đúng trong tiếng Anh.",
+       "\"in a basis\" không diễn tả nguyên tắc cấp phép theo thứ tự.",
+       "\"by a basis\" sai giới từ của cụm cố định này."
+      ]
+     },
+     "options": [
+      "at",
+      "in",
+      "by",
+      "on"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 3,
+     "cue": "parking in spaces reserved for",
+     "explain": {
+      "correct": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu \"Avoid\" nghĩa là hãy tránh đỗ xe ở đó.",
+      "distractors": [
+       "\"Avoids\" là dạng ngôi thứ ba, không mở đầu câu mệnh lệnh.",
+       "\"Avoiding\" là dạng -ing, câu sẽ thiếu động từ chính.",
+       "\"Avoided\" là dạng quá khứ, không dùng để ra chỉ dẫn."
+      ]
+     },
+     "options": [
+      "Avoid",
+      "Avoids",
+      "Avoiding",
+      "Avoided"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 4,
+     "cue": "whose vehicle is not registered",
+     "explain": {
+      "correct": "Câu sau cảnh báo xe chưa đăng ký phải di chuyển, nên câu về đăng ký nhanh và giúp bảo vệ nhận diện nối đúng mạch.",
+      "distractors": [
+       "Bữa trưa giảm giá không liên quan tới cảnh báo xe chưa đăng ký.",
+       "Khách báo lễ tân không giải thích yêu cầu đăng ký xe nhân viên.",
+       "Lô hàng ở kho không nối với việc di chuyển xe chưa đăng ký."
+      ]
+     },
+     "options": [
+      "The cafeteria offers discounted lunches to registered drivers.",
+      "Registration takes only a few minutes and helps security identify authorized vehicles.",
+      "Visitors should report to reception when they arrive.",
+      "The warehouse will receive a large delivery tomorrow morning."
+     ],
+     "type": "sentence"
+    }
+   ],
+   "text": "Employees who wish to use the company car park must register their vehicles with the security office before the end of March. Please provide your full name, department, and license plate number so that we can -----(1)----- a parking permit for your car.\n\nPermits will be issued -----(2)----- a first-come, first-served basis because spaces near the main entrance are limited. Staff members who arrive after nine o'clock may need to use the overflow area behind the warehouse. -----(3)----- parking in spaces reserved for visitors, as these spaces must remain available throughout the day.\n\n-----(4)-----. Anyone whose vehicle is not registered after April first may be asked to move it, so please complete the form as soon as possible.",
+   "title": "Register Your Car for Parking"
+  },
+  {
+   "id": "T6-054",
+   "kind": "email",
+   "level": "C1",
+   "questions": [
+    {
+     "answer": 3,
+     "blank": 1,
+     "cue": "excellent listening skills, patience under",
+     "explain": {
+      "correct": "Hỗ trợ hàng trăm khách mỗi ngày nên ứng viên mới cần kỹ năng lắng nghe và sự kiên nhẫn.",
+      "distractors": [
+       "Lịch sử thành lập công ty không dẫn tới yêu cầu kỹ năng lắng nghe.",
+       "Vị trí văn phòng gần ga không liên quan tới phẩm chất ứng viên.",
+       "Giảm giá nhà hàng không giải thích yêu cầu kiên nhẫn khi làm việc."
+      ]
+     },
+     "options": [
+      "Our company was founded in a small coastal town.",
+      "The office is located near a busy railway station.",
+      "Employees receive a discount at nearby restaurants.",
+      "Every day, our advisers help hundreds of customers solve problems with their accounts."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 0,
+     "blank": 2,
+     "cue": "customers by phone or email",
+     "explain": {
+      "correct": "Sau \"experience\" dùng dạng -ing \"assisting\" để nói kinh nghiệm hỗ trợ khách hàng.",
+      "distractors": [
+       "\"assist\" là nguyên mẫu, không đứng sau danh từ \"experience\" như vậy.",
+       "\"assists\" là dạng ngôi thứ ba, làm câu thừa động từ chính.",
+       "\"assisted\" là dạng quá khứ, không bổ nghĩa cho \"experience\"."
+      ]
+     },
+     "options": [
+      "assisting",
+      "assist",
+      "assists",
+      "assisted"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 3,
+     "cue": "how they would handle a",
+     "explain": {
+      "correct": "Sau \"asked to\" cần nguyên mẫu \"describe\" nghĩa là mô tả cách xử lý khiếu nại.",
+      "distractors": [
+       "\"describes\" là dạng ngôi thứ ba, không đi sau \"to\".",
+       "\"describing\" là dạng -ing, sai cấu trúc \"asked to do\".",
+       "\"description\" là danh từ, không làm động từ trong câu này."
+      ]
+     },
+     "options": [
+      "describes",
+      "describing",
+      "describe",
+      "description"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 4,
+     "cue": "We look forward to",
+     "explain": {
+      "correct": "Cụm \"look forward to\" đi với dạng -ing \"receiving\" nghĩa là mong nhận hồ sơ.",
+      "distractors": [
+       "\"receive\" là nguyên mẫu, không đi sau \"look forward to\".",
+       "\"receives\" là dạng ngôi thứ ba, sai cấu trúc cụm cố định này.",
+       "\"received\" là dạng quá khứ, không hợp sau giới từ \"to\" ở đây."
+      ]
+     },
+     "options": [
+      "receive",
+      "receiving",
+      "receives",
+      "received"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Dear Applicant,\n\nThank you for your interest in joining our customer care team. -----(1)-----. The successful candidate will therefore need excellent listening skills, patience under pressure, and the ability to explain technical issues in clear, friendly language.\n\nApplicants should have at least two years of experience -----(2)----- customers by phone or email. Familiarity with billing systems would be an advantage, although full training will be provided to the person we appoint. We particularly welcome applications from candidates who can work occasional weekends.\n\nPlease send your résumé and a brief cover letter by June 20. Shortlisted candidates will be invited to an interview, during which they will be asked to -----(3)----- how they would handle a difficult complaint. We look forward to -----(4)----- your application.",
+   "title": "Customer Care Team Is Hiring"
+  },
+  {
+   "id": "T6-055",
+   "kind": "letter",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 3,
+     "blank": 1,
+     "cue": "invoices, payments, and tax records",
+     "explain": {
+      "correct": "Sau \"will automatically\" cần nguyên mẫu \"store\" nghĩa là lưu trữ hóa đơn và hồ sơ thuế.",
+      "distractors": [
+       "\"stores\" là dạng ngôi thứ ba, không đi sau \"will\".",
+       "\"storing\" là dạng -ing, sai cấu trúc sau động từ khuyết thiếu.",
+       "\"stored\" là dạng quá khứ, không đi sau \"will\" ở đây."
+      ]
+     },
+     "options": [
+      "stores",
+      "storing",
+      "stored",
+      "store"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 2,
+     "cue": "our technical team during the",
+     "explain": {
+      "correct": "Câu bị động \"will be transferred by our technical team\" chỉ đội kỹ thuật là bên thực hiện.",
+      "distractors": [
+       "\"with our team\" chỉ sự đi kèm, không chỉ bên thực hiện chuyển dữ liệu.",
+       "\"from our team\" chỉ nguồn gửi, trái với việc đội kỹ thuật chuyển dữ liệu vào.",
+       "\"at our team\" chỉ địa điểm, không hợp với câu bị động này."
+      ]
+     },
+     "options": [
+      "with",
+      "from",
+      "by",
+      "at"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 3,
+     "cue": "please contact us immediately so",
+     "explain": {
+      "correct": "Kiểm tra số dư sau khi chuyển dữ liệu rồi mới báo nếu thấy điều bất thường, mạch văn khớp nhau.",
+      "distractors": [
+       "Nghỉ lễ văn phòng không liên quan tới việc báo lỗi dữ liệu.",
+       "Nhân viên bán hàng mới không nối với yêu cầu liên hệ khi có bất thường.",
+       "Dã ngoại công ty không giải thích việc kiểm tra sao kê."
+      ]
+     },
+     "options": [
+      "Our offices will close for a public holiday next week.",
+      "After the transfer, please check your balance and recent transactions carefully.",
+      "A new sales representative will visit your area soon.",
+      "The company picnic has been moved to a nearby park."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 0,
+     "blank": 4,
+     "cue": "this change and believe the",
+     "explain": {
+      "correct": "\"patience during this change\" nghĩa là sự kiên nhẫn trong suốt quá trình thay đổi.",
+      "distractors": [
+       "\"whereas\" dùng đối chiếu hai mệnh đề, không đi với cụm danh từ này.",
+       "\"unless\" nêu điều kiện phủ định, không hợp với \"this change\".",
+       "\"between\" cần hai mốc hoặc hai vật, câu chỉ có một quá trình."
+      ]
+     },
+     "options": [
+      "during",
+      "whereas",
+      "unless",
+      "between"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Dear Ms. Parker,\n\nWe are writing to inform you that our accounting software will be upgraded next month to provide faster reports and stronger data protection. The new system will automatically -----(1)----- invoices, payments, and tax records in a single secure database.\n\nYour existing account information will be transferred -----(2)----- our technical team during the final weekend of May, so you will not need to enter it again. -----(3)-----. If you notice anything unusual, please contact us immediately so that we can correct it before your next statement is issued.\n\nTraining videos will be available online from June 1, and our support team will hold live question sessions every afternoon. We appreciate your patience -----(4)----- this change and believe the improved system will make monthly bookkeeping much easier.",
+   "title": "Accounting Software Upgrade Notice"
+  }
+ ]
+}

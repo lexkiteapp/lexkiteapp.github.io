@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-541",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The candidate ------- applied for the sales position will attend an interview tomorrow.",
+   "options": [
+    "which",
+    "who",
+    "whose",
+    "where"
+   ],
+   "answer": 1,
+   "cue": "applied for the sales position",
+   "explain": {
+    "correct": "“candidate” chỉ người và làm chủ ngữ của “applied”, nên dùng đại từ quan hệ “who”.",
+    "distractors": [
+     "“which” dùng cho vật, không dùng cho người như “candidate”.",
+     "“whose” chỉ sở hữu, sau nó phải có danh từ, không hợp ở đây.",
+     "“where” chỉ nơi chốn, không thay cho chủ ngữ chỉ người."
+    ]
+   }
+  },
+  {
+   "id": "T5-542",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The printer ------- is on the third floor needs new paper.",
+   "options": [
+    "who",
+    "whose",
+    "which",
+    "whom"
+   ],
+   "answer": 2,
+   "cue": "is on the third floor",
+   "explain": {
+    "correct": "“printer” là vật và làm chủ ngữ của “is”, nên dùng “which”.",
+    "distractors": [
+     "“who” dùng cho người, không dùng cho máy in.",
+     "“whose” chỉ sở hữu, cần danh từ theo sau nên không hợp.",
+     "“whom” là tân ngữ chỉ người, sai cả về người/vật lẫn vai trò."
+    ]
+   }
+  },
+  {
+   "id": "T5-543",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "This is the office ------- we hold our weekly meetings.",
+   "options": [
+    "which",
+    "who",
+    "whose",
+    "where"
+   ],
+   "answer": 3,
+   "cue": "we hold our weekly meetings",
+   "explain": {
+    "correct": "“office” là nơi chốn và mệnh đề sau đã đủ chủ ngữ, tân ngữ, nên dùng “where”.",
+    "distractors": [
+     "“which” cần vai trò chủ ngữ hoặc tân ngữ, nhưng mệnh đề đã đủ thành phần.",
+     "“who” dùng cho người, không chỉ nơi chốn như văn phòng.",
+     "“whose” chỉ sở hữu, không hợp với mệnh đề chỉ nơi họp."
+    ]
+   }
+  },
+  {
+   "id": "T5-544",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "We hired a consultant ------- experience in retail is well known.",
+   "options": [
+    "whose",
+    "who",
+    "which",
+    "where"
+   ],
+   "answer": 0,
+   "cue": "experience in retail is",
+   "explain": {
+    "correct": "Sau chỗ trống là danh từ “experience” thuộc về nhà tư vấn, nên dùng “whose” chỉ sở hữu.",
+    "distractors": [
+     "“who” không đứng trước danh từ để chỉ sở hữu như vậy.",
+     "“which” dùng cho vật và không chỉ sở hữu trước “experience”.",
+     "“where” chỉ nơi chốn, không liên quan đến kinh nghiệm của người."
+    ]
+   }
+  },
+  {
+   "id": "T5-545",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The employees ------- attended the seminar received certificates.",
+   "options": [
+    "which",
+    "whose",
+    "where",
+    "who"
+   ],
+   "answer": 3,
+   "cue": "attended the seminar received",
+   "explain": {
+    "correct": "“employees” chỉ người và làm chủ ngữ của “attended”, nên dùng “who”.",
+    "distractors": [
+     "“which” dùng cho vật, không dùng cho nhân viên.",
+     "“whose” chỉ sở hữu, sau nó phải có danh từ nên không hợp.",
+     "“where” chỉ nơi chốn, không thay cho chủ ngữ chỉ người."
+    ]
+   }
+  },
+  {
+   "id": "T5-546",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The machine ------- produces these bottles is very fast.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "where"
+   ],
+   "answer": 1,
+   "cue": "produces these bottles is",
+   "explain": {
+    "correct": "“machine” là vật và làm chủ ngữ của “produces”, nên dùng “which”.",
+    "distractors": [
+     "“who” dùng cho người, không dùng cho máy móc.",
+     "“whose” chỉ sở hữu, cần danh từ theo sau nên không hợp.",
+     "“where” chỉ nơi chốn, không làm chủ ngữ cho “produces”."
+    ]
+   }
+  },
+  {
+   "id": "T5-547",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The report ------- by the manager yesterday is on your desk.",
+   "options": [
+    "writing",
+    "writes",
+    "written",
+    "write"
+   ],
+   "answer": 2,
+   "cue": "by the manager yesterday",
+   "explain": {
+    "correct": "Đây là mệnh đề quan hệ rút gọn dạng bị động “which was written”, nên dùng “written”.",
+    "distractors": [
+     "“writing” là dạng chủ động, trái với “by the manager” chỉ người thực hiện.",
+     "“writes” là động từ chia ngôi, không dùng trong cụm rút gọn này.",
+     "“write” là dạng nguyên mẫu, không hợp cấu trúc bị động rút gọn."
+    ]
+   }
+  },
+  {
+   "id": "T5-548",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "The building ------- our office is located has a large parking area.",
+   "options": [
+    "where",
+    "which",
+    "who",
+    "whose"
+   ],
+   "answer": 0,
+   "cue": "our office is located",
+   "explain": {
+    "correct": "“building” là nơi chốn và mệnh đề sau đã đủ thành phần, nên dùng “where”.",
+    "distractors": [
+     "“which” cần vai trò chủ ngữ hoặc tân ngữ, nhưng mệnh đề đã đủ thành phần.",
+     "“who” dùng cho người, không chỉ tòa nhà.",
+     "“whose” chỉ sở hữu, không hợp với mệnh đề chỉ vị trí văn phòng."
+    ]
+   }
+  },
+  {
+   "id": "T5-549",
+   "level": "B1",
+   "skill": "relative-clause",
+   "q": "Customers ------- buy online get a small discount.",
+   "options": [
+    "which",
+    "who",
+    "whose",
+    "whom"
+   ],
+   "answer": 1,
+   "cue": "buy online get a small discount",
+   "explain": {
+    "correct": "“customers” chỉ người và làm chủ ngữ của “buy”, nên dùng “who”.",
+    "distractors": [
+     "“which” dùng cho vật, không dùng cho khách hàng.",
+     "“whose” chỉ sở hữu, sau nó phải có danh từ nên không hợp.",
+     "“whom” là dạng tân ngữ, không làm chủ ngữ cho “buy”."
+    ]
+   }
+  },
+  {
+   "id": "T5-550",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "Workers ------- on the night shift receive extra pay.",
+   "options": [
+    "work",
+    "worked",
+    "works",
+    "working"
+   ],
+   "answer": 3,
+   "cue": "on the night shift receive",
+   "explain": {
+    "correct": "Mệnh đề quan hệ rút gọn dạng chủ động “who work” rút thành “working”.",
+    "distractors": [
+     "“work” là động từ chính, sẽ thừa một động từ bên cạnh “receive”.",
+     "“worked” tạo hai động từ chính không có liên từ nối, sai cấu trúc.",
+     "“works” chia ngôi thứ ba số ít, không hợp với “workers” số nhiều."
+    ]
+   }
+  },
+  {
+   "id": "T5-551",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The trainer ------- course we took last month will return in June.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "where"
+   ],
+   "answer": 2,
+   "cue": "course we took last month",
+   "explain": {
+    "correct": "“course” thuộc về giảng viên nên cần “whose” chỉ sở hữu trước danh từ.",
+    "distractors": [
+     "“who” không đứng trước danh từ để chỉ sở hữu.",
+     "“which” dùng cho vật và không chỉ sở hữu trước “course”.",
+     "“where” chỉ nơi chốn, không hợp với khóa học của giảng viên."
+    ]
+   }
+  },
+  {
+   "id": "T5-552",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The software ------- we paid last year no longer receives updates.",
+   "options": [
+    "for which",
+    "which for",
+    "for who",
+    "whose"
+   ],
+   "answer": 0,
+   "cue": "we paid last year",
+   "explain": {
+    "correct": "Động từ “pay for” đi với giới từ “for” trước “which” chỉ vật, thành “for which”.",
+    "distractors": [
+     "“which for” đảo sai trật tự, giới từ phải đứng trước đại từ quan hệ ở văn phong này.",
+     "“for who” sai vì phần mềm là vật và sau giới từ phải dùng dạng tân ngữ.",
+     "“whose” chỉ sở hữu, sau nó phải có danh từ nên không hợp."
+    ]
+   }
+  },
+  {
+   "id": "T5-553",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The client to ------- we sent the samples replied yesterday.",
+   "options": [
+    "who",
+    "whom",
+    "which",
+    "whose"
+   ],
+   "answer": 1,
+   "cue": "we sent the samples",
+   "explain": {
+    "correct": "Sau giới từ “to” và chỉ người, đại từ quan hệ phải là “whom”.",
+    "distractors": [
+     "“who” không đứng sau giới từ trong văn phong trang trọng này.",
+     "“which” dùng cho vật, không dùng cho khách hàng.",
+     "“whose” chỉ sở hữu, cần danh từ theo sau nên không hợp."
+    ]
+   }
+  },
+  {
+   "id": "T5-554",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The office space ------- near the station is suitable for small teams.",
+   "options": [
+    "locating",
+    "locates",
+    "located",
+    "locate"
+   ],
+   "answer": 2,
+   "cue": "near the station is suitable",
+   "explain": {
+    "correct": "Cụm rút gọn bị động “which is located” rút thành “located”.",
+    "distractors": [
+     "“locating” là dạng chủ động, không hợp với vị trí được đặt của văn phòng.",
+     "“locates” là động từ chia ngôi, thừa bên cạnh “is suitable”.",
+     "“locate” là nguyên mẫu, không dùng trong cụm rút gọn này."
+    ]
+   }
+  },
+  {
+   "id": "T5-555",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "Anyone ------- wants to join the training program should register by Friday.",
+   "options": [
+    "which",
+    "whose",
+    "where",
+    "who"
+   ],
+   "answer": 3,
+   "cue": "wants to join the training",
+   "explain": {
+    "correct": "“anyone” chỉ người và làm chủ ngữ của “wants”, nên dùng “who”.",
+    "distractors": [
+     "“which” dùng cho vật, không dùng với “anyone” chỉ người.",
+     "“whose” chỉ sở hữu, sau nó phải có danh từ nên không hợp.",
+     "“where” chỉ nơi chốn, không làm chủ ngữ cho “wants”."
+    ]
+   }
+  },
+  {
+   "id": "T5-556",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The factory added a second shift, ------- created forty new jobs.",
+   "options": [
+    "which",
+    "that",
+    "who",
+    "where"
+   ],
+   "answer": 0,
+   "cue": "created forty new jobs",
+   "explain": {
+    "correct": "Sau dấu phẩy, “which” thay cho cả việc thêm ca hai và làm chủ ngữ của “created”.",
+    "distractors": [
+     "“that” không dùng sau dấu phẩy trong mệnh đề quan hệ không xác định.",
+     "“who” dùng cho người, không thay cho cả một sự việc.",
+     "“where” chỉ nơi chốn, không làm chủ ngữ cho “created”."
+    ]
+   }
+  },
+  {
+   "id": "T5-557",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "We bought a server ------- storage capacity is twice as large as the old one.",
+   "options": [
+    "who",
+    "whose",
+    "which",
+    "where"
+   ],
+   "answer": 1,
+   "cue": "storage capacity is twice",
+   "explain": {
+    "correct": "“storage capacity” thuộc về máy chủ nên cần “whose” chỉ sở hữu, dùng được cho vật.",
+    "distractors": [
+     "“who” dùng cho người và không chỉ sở hữu trước danh từ.",
+     "“which” không đứng trước danh từ để chỉ sở hữu như vậy.",
+     "“where” chỉ nơi chốn, không liên quan đến dung lượng lưu trữ."
+    ]
+   }
+  },
+  {
+   "id": "T5-558",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The hotel ------- the conference will be held offers free parking.",
+   "options": [
+    "which",
+    "who",
+    "where",
+    "whose"
+   ],
+   "answer": 2,
+   "cue": "the conference will be held",
+   "explain": {
+    "correct": "“hotel” là nơi tổ chức hội nghị và mệnh đề sau đã đủ thành phần, nên dùng “where”.",
+    "distractors": [
+     "“which” cần vai trò chủ ngữ hoặc tân ngữ, nhưng mệnh đề đã đủ thành phần.",
+     "“who” dùng cho người, không chỉ khách sạn.",
+     "“whose” chỉ sở hữu, không hợp với mệnh đề chỉ nơi tổ chức."
+    ]
+   }
+  },
+  {
+   "id": "T5-559",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "Products ------- before Friday will be delivered next week.",
+   "options": [
+    "ordering",
+    "orders",
+    "order",
+    "ordered"
+   ],
+   "answer": 3,
+   "cue": "before Friday will be delivered",
+   "explain": {
+    "correct": "Sản phẩm được đặt hàng nên dùng rút gọn bị động “ordered”, tức “which are ordered”.",
+    "distractors": [
+     "“ordering” nghĩa là sản phẩm tự đặt hàng, sai nghĩa với việc giao hàng.",
+     "“orders” là động từ chia ngôi, thừa bên cạnh “will be delivered”.",
+     "“order” là nguyên mẫu, không dùng trong cụm rút gọn bị động."
+    ]
+   }
+  },
+  {
+   "id": "T5-560",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "Employees, many of ------- work remotely, will receive new laptops.",
+   "options": [
+    "whom",
+    "who",
+    "which",
+    "whose"
+   ],
+   "answer": 0,
+   "cue": "work remotely, will receive",
+   "explain": {
+    "correct": "Sau giới từ “of” trong cụm “many of”, đại từ chỉ người phải là “whom”.",
+    "distractors": [
+     "“who” không đứng sau giới từ “of” trong cấu trúc này.",
+     "“which” dùng cho vật, không dùng cho nhân viên.",
+     "“whose” chỉ sở hữu, cần danh từ theo sau nên không hợp."
+    ]
+   }
+  },
+  {
+   "id": "T5-561",
+   "level": "B2",
+   "skill": "relative-clause",
+   "q": "The landlord repaired the roof, ------- had been leaking for months.",
+   "options": [
+    "that",
+    "which",
+    "where",
+    "who"
+   ],
+   "answer": 1,
+   "cue": "had been leaking for months",
+   "explain": {
+    "correct": "Sau dấu phẩy, “which” chỉ mái nhà là vật và làm chủ ngữ của “had been leaking”.",
+    "distractors": [
+     "“that” không dùng sau dấu phẩy trong mệnh đề quan hệ không xác định.",
+     "“where” chỉ nơi chốn, không làm chủ ngữ cho “had been leaking”.",
+     "“who” dùng cho người, không dùng cho mái nhà."
+    ]
+   }
+  },
+  {
+   "id": "T5-562",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The safety checks, ------- were introduced after last year's accident, must be completed before each shift.",
+   "options": [
+    "that",
+    "who",
+    "which",
+    "where"
+   ],
+   "answer": 2,
+   "cue": "must be completed before each shift",
+   "explain": {
+    "correct": "Sau dấu phẩy, “which” chỉ các bước kiểm tra là vật và làm chủ ngữ của “were introduced”.",
+    "distractors": [
+     "“that” không dùng sau dấu phẩy trong mệnh đề quan hệ không xác định.",
+     "“who” dùng cho người, không dùng cho các bước kiểm tra.",
+     "“where” chỉ nơi chốn, không làm chủ ngữ cho “were introduced”."
+    ]
+   }
+  },
+  {
+   "id": "T5-563",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The company is looking for a manager ------- leadership style encourages open communication among staff.",
+   "options": [
+    "who",
+    "which",
+    "where",
+    "whose"
+   ],
+   "answer": 3,
+   "cue": "leadership style encourages open communication",
+   "explain": {
+    "correct": "“leadership style” thuộc về người quản lý nên cần “whose” chỉ sở hữu trước danh từ.",
+    "distractors": [
+     "“who” không đứng trước danh từ để chỉ sở hữu.",
+     "“which” dùng cho vật và không chỉ sở hữu trước “leadership style”.",
+     "“where” chỉ nơi chốn, không hợp với phong cách lãnh đạo."
+    ]
+   }
+  },
+  {
+   "id": "T5-564",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The database in ------- customer records are stored is backed up every night.",
+   "options": [
+    "which",
+    "who",
+    "whose",
+    "where"
+   ],
+   "answer": 0,
+   "cue": "customer records are stored",
+   "explain": {
+    "correct": "Sau giới từ “in” và chỉ vật “database”, đại từ quan hệ phải là “which”.",
+    "distractors": [
+     "“who” dùng cho người, không dùng cho cơ sở dữ liệu.",
+     "“whose” chỉ sở hữu, sau nó phải có danh từ nên không hợp sau “in”.",
+     "“where” không đứng sau giới từ “in” trong cấu trúc này."
+    ]
+   }
+  },
+  {
+   "id": "T5-565",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The proposal ------- to the client last week includes a detailed price list.",
+   "options": [
+    "submitting",
+    "submitted",
+    "submits",
+    "submit"
+   ],
+   "answer": 1,
+   "cue": "to the client last week",
+   "explain": {
+    "correct": "Bản đề xuất được gửi đi nên dùng rút gọn bị động “submitted”, tức “which was submitted”.",
+    "distractors": [
+     "“submitting” là dạng chủ động, bản đề xuất không tự gửi chính nó.",
+     "“submits” là động từ chia ngôi, thừa bên cạnh “includes”.",
+     "“submit” là nguyên mẫu, không dùng trong cụm rút gọn bị động."
+    ]
+   }
+  },
+  {
+   "id": "T5-566",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "Only participants ------- final projects meet the required standard will receive an advanced certificate.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "where"
+   ],
+   "answer": 2,
+   "cue": "final projects meet the",
+   "explain": {
+    "correct": "“final projects” thuộc về người tham gia nên cần “whose” chỉ sở hữu trước danh từ.",
+    "distractors": [
+     "“who” không đứng trước danh từ để chỉ sở hữu.",
+     "“which” dùng cho vật và không chỉ sở hữu trước “final projects”.",
+     "“where” chỉ nơi chốn, không liên quan đến đồ án của người tham gia."
+    ]
+   }
+  },
+  {
+   "id": "T5-567",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The property, ------- was built in 1998, has recently been renovated to attract new tenants.",
+   "options": [
+    "that",
+    "who",
+    "where",
+    "which"
+   ],
+   "answer": 3,
+   "cue": "has recently been renovated",
+   "explain": {
+    "correct": "Sau dấu phẩy, “which” chỉ bất động sản là vật và làm chủ ngữ của “was built”.",
+    "distractors": [
+     "“that” không dùng sau dấu phẩy trong mệnh đề quan hệ không xác định.",
+     "“who” dùng cho người, không dùng cho bất động sản.",
+     "“where” chỉ nơi chốn, không làm chủ ngữ cho “was built”."
+    ]
+   }
+  },
+  {
+   "id": "T5-568",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The engineer with ------- we consulted recommended replacing the old equipment.",
+   "options": [
+    "whom",
+    "who",
+    "which",
+    "whose"
+   ],
+   "answer": 0,
+   "cue": "we consulted recommended replacing",
+   "explain": {
+    "correct": "Sau giới từ “with” và chỉ người kỹ sư, đại từ quan hệ phải là “whom”.",
+    "distractors": [
+     "“who” không đứng sau giới từ trong văn phong trang trọng này.",
+     "“which” dùng cho vật, không dùng cho kỹ sư.",
+     "“whose” chỉ sở hữu, cần danh từ theo sau nên không hợp."
+    ]
+   }
+  },
+  {
+   "id": "T5-569",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The application ------- employee attendance automatically sends reports to managers.",
+   "options": [
+    "tracked",
+    "tracking",
+    "tracks",
+    "track"
+   ],
+   "answer": 1,
+   "cue": "employee attendance automatically sends",
+   "explain": {
+    "correct": "Mệnh đề rút gọn chủ động “which tracks” rút thành “tracking” kèm tân ngữ “attendance”.",
+    "distractors": [
+     "“tracked” là dạng bị động, không đi với tân ngữ “employee attendance” như vậy.",
+     "“tracks” là động từ chính thứ hai bên cạnh “sends”, thừa và sai cấu trúc.",
+     "“track” là nguyên mẫu, không dùng trong cụm rút gọn này."
+    ]
+   }
+  },
+  {
+   "id": "T5-570",
+   "level": "C1",
+   "skill": "relative-clause",
+   "q": "The company remembers the year ------- it opened its first overseas office.",
+   "options": [
+    "which",
+    "who",
+    "when",
+    "whose"
+   ],
+   "answer": 2,
+   "cue": "it opened its first overseas",
+   "explain": {
+    "correct": "“the year” chỉ thời gian và mệnh đề sau đã đủ thành phần, nên dùng “when”.",
+    "distractors": [
+     "“which” cần giới từ “in” phía trước mới chỉ thời gian được ở đây.",
+     "“who” dùng cho người, không chỉ năm.",
+     "“whose” chỉ sở hữu, sau nó phải có danh từ nên không hợp."
+    ]
+   }
+  }
+ ]
+}

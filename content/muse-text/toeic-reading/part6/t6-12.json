@@ -1,0 +1,449 @@
+{
+ "texts": [
+  {
+   "id": "T6-076",
+   "kind": "announcement",
+   "level": "B1",
+   "questions": [
+    {
+     "answer": 0,
+     "blank": 1,
+     "cue": "extended warranty plan",
+     "explain": {
+      "correct": "“at a reduced price” là cụm cố định chỉ mức giá đã giảm.",
+      "distractors": [
+       "“onto” chỉ hướng lên trên bề mặt, không đi với giá cả.",
+       "“between” cần hai đối tượng ở hai phía, không hợp ở đây.",
+       "“across” chỉ băng qua bề mặt, không diễn tả mức giá."
+      ]
+     },
+     "options": [
+      "at",
+      "onto",
+      "between",
+      "across"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 2,
+     "cue": "covers repairs to screens, batteries",
+     "explain": {
+      "correct": "Câu trước nêu phạm vi bảo hành, nên việc kèm kiểm tra miễn phí hằng năm nối đúng mạch quyền lợi.",
+      "distractors": [
+       "Giờ mở cửa ngày lễ không liên quan tới quyền lợi bảo hành.",
+       "Mang biên lai cũ không nối với câu sau về thay thiết bị.",
+       "Giấy phép đậu xe không thuộc nội dung gói bảo hành."
+      ]
+     },
+     "options": [
+      "Our store will open later on public holidays.",
+      "Please bring your old receipts to the front desk.",
+      "It also includes one free checkup every year.",
+      "Delivery drivers need a parking permit near the entrance."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 1,
+     "blank": 3,
+     "cue": "show your purchase receipt",
+     "explain": {
+      "correct": "“at any service counter” chỉ địa điểm trình biên lai mua hàng.",
+      "distractors": [
+       "“from” chỉ nguồn gốc, không chỉ nơi trình biên lai.",
+       "“between” cần hai vật ở hai phía, không hợp ngữ cảnh này.",
+       "“under” nghĩa phía dưới, không diễn tả địa điểm phục vụ."
+      ]
+     },
+     "options": [
+      "from",
+      "at",
+      "between",
+      "under"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 4,
+     "cue": "confirm whether your device is",
+     "explain": {
+      "correct": "“eligible for the plan” nghĩa đủ điều kiện tham gia gói bảo hành.",
+      "distractors": [
+       "“ready for the plan” không diễn tả điều kiện được tham gia.",
+       "“famous” nghĩa nổi tiếng, không liên quan tới điều kiện bảo hành.",
+       "“silent” nghĩa im lặng, không hợp với thiết bị trong câu này."
+      ]
+     },
+     "options": [
+      "ready",
+      "famous",
+      "silent",
+      "eligible"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Customers who buy a new printer or laptop this month can add an extended warranty plan -----(1)----- a reduced price. The plan covers repairs to screens, batteries, and internal parts for two extra years. -----(2)-----. If a covered device cannot be repaired, we will replace it with a similar model at no extra charge.\n\nTo join, simply show your purchase receipt -----(3)----- any service counter within thirty days. Staff will explain the terms and confirm whether your device is -----(4)----- for the plan before you pay. Please keep your warranty card in a safe place, as you will need it whenever you request a repair.",
+   "title": "Extended Equipment Warranty Now Available"
+  },
+  {
+   "id": "T6-077",
+   "kind": "information",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 1,
+     "blank": 1,
+     "cue": "gave us a clearer",
+     "explain": {
+      "correct": "“a clearer picture of” nghĩa hiểu rõ hơn về các thách thức được nêu.",
+      "distractors": [
+       "“a clearer visit of” không phải cụm diễn đạt sự hiểu biết.",
+       "“a clearer ticket of” không có nghĩa phù hợp trong câu này.",
+       "“a clearer letter of” không diễn tả việc nắm rõ thách thức."
+      ]
+     },
+     "options": [
+      "visit",
+      "picture",
+      "ticket",
+      "letter"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 2,
+     "cue": "closer cooperation on training",
+     "explain": {
+      "correct": "Sau đề xuất hợp tác, việc soạn kế hoạch hành động nối đúng với bản dự thảo ở câu sau.",
+      "distractors": [
+       "Việc sơn sảnh khách sạn không liên quan tới đề xuất hợp tác.",
+       "Trả thẻ tên không giải thích bản dự thảo được nhắc sau đó.",
+       "Giờ ăn trưa không nối mạch với kế hoạch hợp tác."
+      ]
+     },
+     "options": [
+      "The hotel lobby will be painted next spring.",
+      "Please return your name badges before leaving today.",
+      "Lunch will be served in the main hall at noon.",
+      "Our team is now preparing a short action plan based on those ideas."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 0,
+     "blank": 3,
+     "cue": "are now available",
+     "explain": {
+      "correct": "“available on the partner website” chỉ tài liệu được đăng trên trang web.",
+      "distractors": [
+       "“between” cần hai đối tượng, không hợp với một trang web.",
+       "“under the website” không diễn tả tài liệu đăng trực tuyến.",
+       "“across the website” không phải cách nói tài liệu có sẵn trên web."
+      ]
+     },
+     "options": [
+      "on",
+      "between",
+      "under",
+      "across"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 4,
+     "cue": "turn these discussions",
+     "explain": {
+      "correct": "“turn discussions into practical results” nghĩa biến thảo luận thành kết quả thực tế.",
+      "distractors": [
+       "“turn from” chỉ quay đi, không diễn tả chuyển thành kết quả.",
+       "“turn about” không hợp cấu trúc biến đổi trong câu này.",
+       "“turn against” nghĩa quay sang chống lại, sai ý câu."
+      ]
+     },
+     "options": [
+      "from",
+      "about",
+      "into",
+      "against"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Dear partners, thank you for travelling to the city and sharing your experience at our annual conference last week. Your presentations gave us a clearer -----(1)----- of the challenges facing small suppliers, and your questions made every session more useful for everyone who attended.\n\nSeveral speakers suggested closer cooperation on training and delivery planning. -----(2)-----. We will share the first draft with all partners next month and welcome your comments. Photographs and presentation files are now available -----(3)----- the partner website for anyone who could not attend.\n\nWe hope to work with you again soon and to turn these discussions -----(4)----- practical results for our customers.",
+   "title": "Gratitude After Our Annual Conference"
+  },
+  {
+   "id": "T6-078",
+   "kind": "email",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 2,
+     "blank": 1,
+     "cue": "take part in an evacuation drill",
+     "explain": {
+      "correct": "Dùng “on Thursday morning” để chỉ buổi sáng của một ngày cụ thể.",
+      "distractors": [
+       "“in Thursday morning” sai giới từ chỉ ngày trong tuần.",
+       "“at” dùng cho giờ cụ thể, không dùng trước Thursday morning.",
+       "“since” chỉ mốc bắt đầu kéo dài tới nay, không hợp lịch diễn tập."
+      ]
+     },
+     "options": [
+      "in",
+      "at",
+      "on",
+      "since"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 2,
+     "cue": "leave your desks calmly",
+     "explain": {
+      "correct": "Sau chỉ dẫn đi cầu thang, việc cấm dùng thang máy nối đúng quy trình sơ tán.",
+      "distractors": [
+       "Thực đơn căng tin không liên quan tới hướng dẫn sơ tán.",
+       "Giấy phép đậu xe không nối mạch với việc rời bàn làm việc.",
+       "Đổi mật khẩu email không thuộc quy trình diễn tập này."
+      ]
+     },
+     "options": [
+      "Do not use the lifts during the drill.",
+      "The canteen will offer soup and sandwiches today.",
+      "New parking permits can be collected from reception.",
+      "Please update your email password this week."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 3,
+     "blank": 3,
+     "cue": "inform their manager",
+     "explain": {
+      "correct": "“by Wednesday afternoon” đặt hạn chót để báo quản lý trước buổi diễn tập.",
+      "distractors": [
+       "“since” chỉ thời điểm bắt đầu, không đặt hạn chót thông báo.",
+       "“until” gợi việc báo kéo dài liên tục, không đúng ý hạn chót.",
+       "“between” cần hai mốc thời gian, câu chỉ có một mốc."
+      ]
+     },
+     "options": [
+      "since",
+      "until",
+      "between",
+      "by"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 4,
+     "cue": "normal work will resume",
+     "explain": {
+      "correct": "“once everyone has returned” nghĩa ngay khi mọi người đã trở lại an toàn.",
+      "distractors": [
+       "“unless” nghĩa trừ khi, làm đảo ngược điều kiện trở lại làm việc.",
+       "“despite” cần danh từ hoặc V-ing, không nối mệnh đề này đúng cách.",
+       "“whereas” chỉ sự tương phản, không diễn tả thời điểm tiếp tục."
+      ]
+     },
+     "options": [
+      "unless",
+      "once",
+      "despite",
+      "whereas"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Dear colleagues, all staff are asked to take part in an evacuation drill -----(1)----- Thursday morning at ten o'clock. The exercise will help us check that everyone knows the safest routes out of the building and can reach the assembly point quickly.\n\nWhen the alarm sounds, please leave your desks calmly and walk to the nearest stairwell. -----(2)-----. Team leaders will check names at the assembly point in the car park. Anyone who needs assistance should inform their manager -----(3)----- Wednesday afternoon so that support can be arranged in advance.\n\nThe drill should last about twenty minutes, and normal work will resume -----(4)----- everyone has returned safely. Thank you for your cooperation.",
+   "title": "Evacuation Drill Scheduled for Thursday"
+  },
+  {
+   "id": "T6-079",
+   "kind": "letter",
+   "level": "C1",
+   "questions": [
+    {
+     "answer": 3,
+     "blank": 1,
+     "cue": "can no longer be",
+     "explain": {
+      "correct": "“can no longer be postponed” nghĩa các ưu tiên không thể trì hoãn thêm.",
+      "distractors": [
+       "“repeated” nghĩa lặp lại, không diễn tả việc phải làm ngay.",
+       "“measured” nghĩa đo lường, không hợp với lý do tăng ngân sách.",
+       "“announced” nghĩa công bố, không thể hiện tính cấp thiết của ưu tiên."
+      ]
+     },
+     "options": [
+      "repeated",
+      "measured",
+      "announced",
+      "postponed"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 2,
+     "cue": "reduce waiting times",
+     "explain": {
+      "correct": "Câu này giải thích hậu quả nếu không thêm nhân viên, nối đúng lý do ở câu trước.",
+      "distractors": [
+       "Việc đóng bếp không liên quan tới nhân viên hỗ trợ khách hàng.",
+       "Đơn xin nghỉ phép không giải thích thời gian chờ của khách hàng.",
+       "Logo mới không nối mạch với nhu cầu nhân sự và ngân sách."
+      ]
+     },
+     "options": [
+      "The office kitchen will close for repairs next week.",
+      "Without them, response delays are likely to grow as order volumes rise.",
+      "Please submit holiday requests before the end of the month.",
+      "A new company logo will be introduced in the spring."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 2,
+     "blank": 3,
+     "cue": "requested increase is limited",
+     "explain": {
+      "correct": "Cụm “limited to four percent” giới hạn mức tăng ở bốn phần trăm.",
+      "distractors": [
+       "“limited with” không phải cấu trúc chỉ giới hạn tối đa.",
+       "“limited from” không diễn tả mức trần bốn phần trăm.",
+       "“limited about” sai giới từ đi kèm tính từ limited."
+      ]
+     },
+     "options": [
+      "with",
+      "from",
+      "to",
+      "about"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 4,
+     "cue": "discuss the figures",
+     "explain": {
+      "correct": "“discuss the figures in detail” nghĩa thảo luận chi tiết các con số.",
+      "distractors": [
+       "“at detail” không phải cụm chỉ mức độ chi tiết.",
+       "“by detail” không diễn tả việc bàn bạc kỹ lưỡng.",
+       "“over detail” sai cấu trúc của cụm in detail."
+      ]
+     },
+     "options": [
+      "in",
+      "at",
+      "by",
+      "over"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Dear Finance Committee, I am writing to propose a modest increase in next quarter's operating budget to support three priorities that can no longer be -----(1)-----. Each request has been reviewed carefully, and the figures below reflect only the resources required to maintain reliable service.\n\nFirst, our customer support team needs two additional staff members to reduce waiting times. -----(2)-----. Second, replacing the oldest delivery vehicles would lower repair costs and improve reliability. The requested increase is limited -----(3)----- four percent and includes a reserve for unexpected fuel prices.\n\nI would welcome the opportunity to discuss the figures -----(4)----- detail at Friday's finance meeting and to answer any questions you may have.",
+   "title": "Proposal for Next Quarter's Budget"
+  },
+  {
+   "id": "T6-080",
+   "kind": "article",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 0,
+     "blank": 1,
+     "cue": "companies book rooms",
+     "explain": {
+      "correct": "“book rooms in advance” nghĩa đặt phòng trước để được ưu đãi.",
+      "distractors": [
+       "“on advance” không phải cụm chỉ việc đặt trước.",
+       "“at advance” sai giới từ trong cụm in advance.",
+       "“by advance” không diễn tả hành động đặt phòng sớm."
+      ]
+     },
+     "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 2,
+     "cue": "flexible cancellation, and breakfast",
+     "explain": {
+      "correct": "Hóa đơn tháng duy nhất là quyền lợi tiếp nối và giải thích việc lập ngân sách ở câu sau.",
+      "distractors": [
+       "Giờ mở hồ bơi không liên quan tới quyền lợi doanh nghiệp.",
+       "Giữ chìa khóa phòng không nối với việc lập ngân sách du lịch.",
+       "Taxi địa phương không thuộc các ưu đãi của chương trình."
+      ]
+     },
+     "options": [
+      "The hotel pool opens at six every morning.",
+      "They also get one clear monthly invoice for all stays.",
+      "Guests should keep their room keys with them.",
+      "Local taxis wait outside the main entrance."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 2,
+     "blank": 3,
+     "cue": "ten rooms each month qualify",
+     "explain": {
+      "correct": "“qualify for an additional discount” nghĩa đủ điều kiện nhận thêm giảm giá.",
+      "distractors": [
+       "“qualify with” không diễn tả điều kiện nhận ưu đãi.",
+       "“qualify about” sai giới từ đi kèm động từ qualify.",
+       "“qualify from” không chỉ quyền được hưởng giảm giá."
+      ]
+     },
+     "options": [
+      "with",
+      "about",
+      "for",
+      "from"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 4,
+     "cue": "confirm the account",
+     "explain": {
+      "correct": "“within two working days” nghĩa xác nhận tài khoản trong vòng hai ngày làm việc.",
+      "distractors": [
+       "“since” cần mốc quá khứ, không chỉ khoảng thời gian xử lý.",
+       "“between” cần hai mốc, không hợp với một khoảng hai ngày.",
+       "“until two working days” sai cấu trúc chỉ hạn hoàn thành."
+      ]
+     },
+     "options": [
+      "since",
+      "between",
+      "until",
+      "within"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Business travellers can now save money when their companies book rooms -----(1)----- advance through our corporate programme. The scheme is designed for firms whose staff travel regularly for meetings, training courses, and client visits in the region.\n\nMembers receive lower weekday rates, flexible cancellation, and breakfast at no extra cost. -----(2)-----. This makes it easier for finance teams to plan travel budgets for the whole year. Companies that reserve at least ten rooms each month qualify -----(3)----- an additional discount on meeting spaces.\n\nTo join, office managers simply complete a short form, and our team will confirm the account -----(4)----- two working days. There is no joining fee during the first year.",
+   "title": "Special Hotel Rates for Companies"
+  }
+ ]
+}

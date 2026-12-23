@@ -1,0 +1,349 @@
+{
+ "texts": [
+  {
+   "id": "T7-061",
+   "kind": "text-chain",
+   "level": "B1",
+   "questions": [
+    {
+     "answer": 3,
+     "cue": "looking for a new warehouse manager",
+     "explain": {
+      "correct": "Nhóm đang bàn việc tuyển quản lý kho mới cho kho phía bắc.",
+      "distractors": [
+       "Tuyến giao hàng chỉ được nhắc như kinh nghiệm của quản lý cũ.",
+       "Bài không nói chuyển hàng hóa tới kho phía bắc.",
+       "Phần mềm kho là yêu cầu ứng viên, không phải nội dung đào tạo."
+      ]
+     },
+     "options": [
+      "A new delivery route for drivers",
+      "Moving stock to the north depot",
+      "Training staff to use stock software",
+      "Hiring a manager for a warehouse"
+     ],
+     "q": "What are the people mainly discussing?",
+     "type": "purpose"
+    },
+    {
+     "answer": 2,
+     "cue": "three years of warehouse experience and a forklift licence",
+     "explain": {
+      "correct": "Ứng viên cần ít nhất ba năm kinh nghiệm kho và bằng lái xe nâng.",
+      "distractors": [
+       "Bài yêu cầu bằng xe nâng, không phải bằng lái xe tải.",
+       "Kinh nghiệm yêu cầu là ba năm làm kho, không phải năm năm văn phòng.",
+       "Phỏng vấn là việc của Lena, không phải yêu cầu với ứng viên."
+      ]
+     },
+     "options": [
+      "A driving licence for trucks",
+      "Five years of office experience",
+      "A forklift licence and warehouse experience",
+      "Experience interviewing new staff"
+     ],
+     "q": "What must applicants have?",
+     "type": "detail"
+    },
+    {
+     "answer": 1,
+     "cue": "I can help with interviews next week if needed",
+     "explain": {
+      "correct": "Marco đề nghị hỗ trợ phỏng vấn nếu nhóm cần thêm người giúp.",
+      "distractors": [
+       "Marco không nói mình muốn ứng tuyển vị trí quản lý kho.",
+       "Marco không đề xuất hủy các buổi phỏng vấn tuần tới.",
+       "Năm người tốt nhất sẽ do Lena phỏng vấn sau này."
+      ]
+     },
+     "options": [
+      "He wants to apply for the job himself.",
+      "He is offering to assist with the hiring process.",
+      "He thinks the interviews should be cancelled.",
+      "He has already interviewed five people."
+     ],
+     "q": "What does Marco most likely mean when he writes, \"I can help with interviews next week if needed\"?",
+     "type": "chat-intent"
+    }
+   ],
+   "text": "Lena: Hi everyone, we are looking for a new warehouse manager for the north depot. The job notice goes online tomorrow morning.\nMarco: What experience do applicants need? Our last manager knew the delivery routes very well.\nLena: They need at least three years of warehouse experience and a forklift licence. Experience with stock software is also important.\nPriya: Should I send the notice to the staff board as well? Some drivers may want to apply.\nLena: Yes, please. Internal applicants should apply by Friday, and outside applicants have until next Tuesday.\nMarco: Who will read the applications? I can help with interviews next week if needed.\nLena: Thanks, Marco. Human Resources will check the applications first, then I will interview the best five people.\nPriya: Great, I will post the notice after lunch today.",
+   "title": "Warehouse Manager Vacancy Chat"
+  },
+  {
+   "id": "T7-062",
+   "kind": "article",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 0,
+     "cue": "register for next year's benefits through the staff website",
+     "explain": {
+      "correct": "Bài hướng dẫn nhân viên đăng ký phúc lợi năm tới qua trang nội bộ.",
+      "distractors": [
+       "Bài nói đăng ký trực tuyến thay cho biểu mẫu giấy, không khen giấy hơn.",
+       "Lương tháng chỉ là yếu tố để so sánh các gói bảo hiểm.",
+       "Ngày nghỉ thêm chỉ là một phần trong các phúc lợi được nhắc."
+      ]
+     },
+     "options": [
+      "How employees can register for benefits online",
+      "Why paper forms are better than websites",
+      "How to increase monthly pay at work",
+      "When staff can take extra holidays"
+     ],
+     "q": "What is the article mainly about?",
+     "type": "main-idea"
+    },
+    {
+     "answer": 2,
+     "cue": "will stay on the standard health plan",
+     "explain": {
+      "correct": "Không chọn gói mới thì nhân viên vẫn ở gói bảo hiểm tiêu chuẩn.",
+      "distractors": [
+       "Bài không nói nhân viên mất toàn bộ bảo hiểm y tế.",
+       "Đăng ký giấy đã được thay bằng đăng ký trên trang web.",
+       "Ngày nghỉ thêm phải xin lại mỗi năm, không tự động có."
+      ]
+     },
+     "options": [
+      "They lose all of their health cover.",
+      "They must complete a paper form instead.",
+      "They stay on the standard health plan.",
+      "They receive extra holiday days automatically."
+     ],
+     "q": "What happens if an employee does not choose a new plan?",
+     "type": "detail"
+    },
+    {
+     "answer": 3,
+     "cue": "book a fifteen-minute call with the benefits team",
+     "explain": {
+      "correct": "Nhân viên đặt cuộc gọi riêng cho thấy đội phúc lợi tư vấn cá nhân.",
+      "distractors": [
+       "Hướng dẫn dành cho cả nhân viên toàn thời gian và bán thời gian.",
+       "Nhân viên tự so sánh và chọn gói, đội phúc lợi không chọn thay.",
+       "Bài không nói hạn đăng ký 15 tháng 11 sẽ được gia hạn."
+      ]
+     },
+     "options": [
+      "They only help part-time workers.",
+      "They choose health plans for all staff.",
+      "They will extend the registration deadline.",
+      "They can give advice to individual employees."
+     ],
+     "q": "What can be inferred about the benefits team?",
+     "type": "inference"
+    }
+   ],
+   "text": "Choosing Employee Benefits Online\n\nEmployees can now register for next year's benefits through the staff website instead of completing paper forms. The online guide explains health cover, pension contributions, and extra holiday days in plain language, with examples for full-time and part-time workers.\n\nTo begin, staff should sign in with their employee number and check that their home address is correct. They can then compare the three health plans side by side and see how each choice affects their monthly pay. A short video shows how to add a spouse or child to a plan.\n\nRegistration closes on 15 November. Anyone who does not choose a new plan will stay on the standard health plan, but extra holiday days must be requested again each year. Staff who need personal advice can book a fifteen-minute call with the benefits team.",
+   "title": "Choosing Employee Benefits Online"
+  },
+  {
+   "id": "T7-063",
+   "kind": "letter",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 2,
+     "cue": "interest in the new Riverside Science Park",
+     "explain": {
+      "correct": "Thư giới thiệu công viên khoa học mới và mời tới thăm quan.",
+      "distractors": [
+       "Thư không mời bà Alvarez theo học tại trường đại học.",
+       "Thiết bị kiểm tra được nhắc như quyền lợi, không phải lời phàn nàn.",
+       "Trung tâm đào tạo sẽ mở vào tháng Một, không phải đóng cửa."
+      ]
+     },
+     "options": [
+      "To invite Ms. Alvarez to study at the university",
+      "To complain about laboratory equipment",
+      "To introduce a new science park and offer a tour",
+      "To announce the closing of a training centre"
+     ],
+     "q": "What is the main purpose of the letter?",
+     "type": "purpose"
+    },
+    {
+     "answer": 0,
+     "cue": "use the university's testing equipment at reduced rates",
+     "explain": {
+      "correct": "Công ty trong công viên được dùng thiết bị kiểm tra với giá giảm.",
+      "distractors": [
+       "Sinh viên năm cuối được nhắc tới cơ hội thực tập, không phải thuê nhà.",
+       "Quán cà phê là nơi gặp gỡ, bài không nói giảm giá bữa ăn.",
+       "Chủ doanh nghiệp địa phương tham dự buổi nói chuyện buổi tối."
+      ]
+     },
+     "options": [
+      "Use the university's testing equipment",
+      "Rent homes for final-year students",
+      "Buy meals at the central café",
+      "Hire local business owners"
+     ],
+     "q": "What can companies at the park do at reduced rates?",
+     "type": "detail"
+    },
+    {
+     "answer": 1,
+     "cue": "flexible offices for research companies",
+     "explain": {
+      "correct": "“Flexible” ở đây nghĩa là linh hoạt, dễ điều chỉnh theo nhu cầu.",
+      "distractors": [
+       "“Expensive” nghĩa là đắt, không hợp với văn phòng linh hoạt.",
+       "“Temporary” nghĩa là tạm thời, không phải nghĩa trong câu này.",
+       "“Crowded” nghĩa là đông đúc, không liên quan tới tính linh hoạt."
+      ]
+     },
+     "options": [
+      "expensive",
+      "adaptable",
+      "temporary",
+      "crowded"
+     ],
+     "q": "The word \"flexible\" in the letter is closest in meaning to",
+     "type": "vocab"
+    }
+   ],
+   "text": "Dear Ms. Alvarez,\n\nThank you for your interest in the new Riverside Science Park, which opened beside the university last month. The park offers modern laboratories, shared meeting rooms, and flexible offices for research companies of different sizes. A central café and a small library give teams places to meet informally and exchange ideas.\n\nSeveral technology firms have already moved in, and a training centre will open in January. Companies based at the park can use the university's testing equipment at reduced rates and may offer internships to final-year students. Regular evening talks will connect researchers with local business owners.\n\nWe would be pleased to show you around the site next week. Please let me know whether Tuesday or Thursday morning suits you better.\n\nYours sincerely,\nDaniel Osei\nPark Development Manager",
+   "title": "Welcome to Riverside Science Park"
+  },
+  {
+   "id": "T7-064",
+   "kind": "announcement",
+   "level": "C1",
+   "questions": [
+    {
+     "answer": 1,
+     "cue": "parcels were delivered to incorrect addresses",
+     "explain": {
+      "correct": "Thông báo giải thích lỗi giao nhầm địa chỉ và cách khắc phục.",
+      "distractors": [
+       "Trung tâm phân phối chỉ là nơi xảy ra lỗi dán nhãn.",
+       "Phí giao hàng sẽ được hoàn lại, không thu thêm của khách.",
+       "Thông báo không tuyển nhân viên giao hàng cho ngày thứ Hai."
+      ]
+     },
+     "options": [
+      "Advertise a new distribution centre",
+      "Explain how a delivery mistake will be corrected",
+      "Ask customers to pay extra delivery fees",
+      "Recruit couriers for Monday deliveries"
+     ],
+     "q": "What is the announcement mainly intended to do?",
+     "type": "purpose"
+    },
+    {
+     "answer": 3,
+     "cue": "Customers do not need to return any parcel",
+     "explain": {
+      "correct": "Khách không phải tự trả kiện hàng giao nhầm, nhân viên sẽ tới lấy.",
+      "distractors": [
+       "Đơn bị ảnh hưởng đặt từ 8 giờ tới trưa thứ Hai nên đúng.",
+       "Hàng thay thế được chuẩn bị không thu thêm phí nên đúng.",
+       "Phí giao hàng được hoàn tự động nên phương án này đúng."
+      ]
+     },
+     "options": [
+      "They were placed on Monday morning.",
+      "Replacement items will be sent without extra charge.",
+      "Delivery fees will be refunded automatically.",
+      "Customers must return wrong parcels themselves."
+     ],
+     "q": "Which of the following is NOT true about the affected orders?",
+     "type": "not-true"
+    },
+    {
+     "answer": 0,
+     "cue": "contact customer service with their order number",
+     "explain": {
+      "correct": "Chưa nhận hàng thay thế vào thứ Sáu thì liên hệ chăm sóc khách hàng.",
+      "distractors": [
+       "Bài không yêu cầu khách tới trung tâm phân phối nhận hàng.",
+       "Hàng thay thế miễn phí, khách không phải đặt và trả tiền lại.",
+       "Ba ngày làm việc là hạn nhân viên tới lấy kiện giao nhầm."
+      ]
+     },
+     "options": [
+      "Contact customer service with their order number",
+      "Collect the parcel from the distribution centre",
+      "Place and pay for a new order online",
+      "Wait three more working days without contacting anyone"
+     ],
+     "q": "What should customers do if a replacement has not arrived by Friday?",
+     "type": "detail"
+    }
+   ],
+   "text": "ANNOUNCEMENT: Orders Sent to the Wrong Address\n\nWe sincerely apologise to customers whose parcels were delivered to incorrect addresses on Monday because of a labelling error at our distribution centre. The affected orders, placed between 8 a.m. and noon, have now been identified, and replacement items are being prepared at no additional charge.\n\nCustomers do not need to return any parcel delivered to them in error; our courier will collect it within three working days. Refunds for delivery fees will be processed automatically, and anyone whose replacement has not arrived by Friday should contact customer service with their order number.\n\nWe have introduced an additional address check before dispatch to prevent a similar incident. Thank you for your patience while we put this right.",
+   "title": "Orders Sent to Wrong Address"
+  },
+  {
+   "id": "T7-065",
+   "kind": "email",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 1,
+     "cue": "office will close from 24 December to 1 January",
+     "explain": {
+      "correct": "Email thông báo lịch nghỉ lễ và cách bố trí người trực.",
+      "distractors": [
+       "Email chúc nhân viên nghỉ ngơi, không yêu cầu hủy kỳ nghỉ.",
+       "Căng tin chỉ được nhắc là mở lại bình thường ngày 2 tháng Một.",
+       "Quầy lễ tân mở lại sau lễ, không phải thông báo tuyển người."
+      ]
+     },
+     "options": [
+      "To ask staff to cancel their holidays",
+      "To explain holiday closure and duty arrangements",
+      "To announce new canteen opening hours",
+      "To recruit a reception desk team"
+     ],
+     "q": "What is the main purpose of the email?",
+     "type": "purpose"
+    },
+    {
+     "answer": 2,
+     "cue": "receive an extra day of leave in January",
+     "explain": {
+      "correct": "Người trực trong kỳ nghỉ được thêm một ngày nghỉ vào tháng Một.",
+      "distractors": [
+       "Bài không nhắc trả thêm tiền cho mỗi tin nhắn khẩn.",
+       "Căng tin đóng trong kỳ nghỉ và mở lại ngày 2 tháng Một.",
+       "Trả lời tự động do mọi nhân viên tự cài trước khi nghỉ."
+      ]
+     },
+     "options": [
+      "Extra pay for each urgent message",
+      "A free lunch in the canteen",
+      "An extra day of leave in January",
+      "Automatic replies from all colleagues"
+     ],
+     "q": "What will people on the duty team receive?",
+     "type": "detail"
+    },
+    {
+     "answer": 0,
+     "cue": "Managers should approve any requests to work during the closure",
+     "explain": {
+      "correct": "Muốn làm trong thời gian đóng cửa phải được quản lý duyệt trước.",
+      "distractors": [
+       "Quyền vào tòa nhà bị hạn chế nên không phải ai cũng vào được.",
+       "Bài không nói nhân viên phải làm việc trong căng tin.",
+       "Việc trực dành cho đội trực nhỏ, không chỉ đội lễ tân."
+      ]
+     },
+     "options": [
+      "It requires a manager's approval in advance.",
+      "It is open to everyone without restriction.",
+      "It must be done from the canteen.",
+      "It is only for the reception team."
+     ],
+     "q": "What can be inferred about working during the closure?",
+     "type": "inference"
+    }
+   ],
+   "text": "From: Sofia Nguyen\nTo: All Department Staff\nSubject: Holiday Schedule and Duty Rota\n\nDear colleagues,\n\nOur office will close from 24 December to 1 January for the winter holiday. During this period, a small duty team will check urgent messages each morning and deal with any building emergencies. The rota is attached, and each person on duty will receive an extra day of leave in January.\n\nPlease set an automatic reply before you leave, naming the duty contact for urgent matters. Managers should approve any requests to work during the closure by 15 December, as building access will be limited. Normal office hours will resume on 2 January, when the canteen and reception desk reopen as usual.\n\nThank you for planning ahead, and I wish you all a restful break.\n\nBest wishes,\nSofia",
+   "title": "Holiday Schedule and Duty Rota"
+  }
+ ]
+}

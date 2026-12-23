@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "answer": 2,
+   "cue": "water left in the dispenser",
+   "explain": {
+    "correct": "“water” không đếm được nên sau “not” phải dùng “much”.",
+    "distractors": [
+     "“many” đi với danh từ đếm được số nhiều, không đi với “water”.",
+     "“several” cần danh từ đếm được số nhiều, sai với “water”.",
+     "“few” cũng cần danh từ đếm được số nhiều, không hợp ở đây."
+    ]
+   },
+   "id": "T5-571",
+   "level": "B1",
+   "options": [
+    "many",
+    "several",
+    "much",
+    "few"
+   ],
+   "q": "The nurse said there was not ------- water left in the dispenser for the afternoon patients.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 1,
+   "cue": "invoices from March remain unpaid",
+   "explain": {
+    "correct": "Cụm “a few” đi với danh từ số nhiều “invoices” để chỉ một số ít.",
+    "distractors": [
+     "“a little” đi với danh từ không đếm được, không đi với “invoices”.",
+     "“much” dùng cho danh từ không đếm được, sai với “invoices”.",
+     "“every” cần danh từ số ít, không đứng trước “invoices”."
+    ]
+   },
+   "id": "T5-572",
+   "level": "B1",
+   "options": [
+    "little",
+    "few",
+    "much",
+    "every"
+   ],
+   "q": "Only a ------- invoices from March remain unpaid, and the accounts team will clear them today.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 1,
+   "cue": "must keep the boarding pass",
+   "explain": {
+    "correct": "Sau “each” dùng danh từ số ít, nên “passenger” là đáp án đúng.",
+    "distractors": [
+     "“passengers” là số nhiều, không dùng ngay sau “each”.",
+     "“luggage” là hành lý, không thể tự giữ thẻ lên máy bay.",
+     "“information” là thông tin, không phải người giữ thẻ."
+    ]
+   },
+   "id": "T5-573",
+   "level": "B1",
+   "options": [
+    "passengers",
+    "passenger",
+    "luggage",
+    "information"
+   ],
+   "q": "Each ------- on the company trip must keep the boarding pass until the expenses are reimbursed.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 0,
+   "cue": "two hotel elevators is working",
+   "explain": {
+    "correct": "Chỉ có hai thang máy và động từ “is” số ít nên dùng “Neither”.",
+    "distractors": [
+     "“Both” cần động từ số nhiều và nghĩa cả hai đều hoạt động.",
+     "“Several” không dùng khi chỉ có đúng hai thang máy.",
+     "“Many” cũng không hợp với số lượng chỉ là hai."
+    ]
+   },
+   "id": "T5-574",
+   "level": "B1",
+   "options": [
+    "Neither",
+    "Both",
+    "Several",
+    "Many"
+   ],
+   "q": "------- of the two hotel elevators is working today, so guests are being directed to the stairs.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 2,
+   "cue": "employee must attend the safety",
+   "explain": {
+    "correct": "“employee” là danh từ số ít nên dùng “Every” ở trước nó.",
+    "distractors": [
+     "“All” cần danh từ số nhiều, không đi với “employee”.",
+     "“Both” chỉ hai người và cũng cần danh từ số nhiều.",
+     "“Many” đi với danh từ đếm được số nhiều, sai ở đây."
+    ]
+   },
+   "id": "T5-575",
+   "level": "B1",
+   "options": [
+    "All",
+    "Both",
+    "Every",
+    "Many"
+   ],
+   "q": "------- employee must attend the safety briefing before entering the warehouse for the first time.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 3,
+   "cue": "of them was available at",
+   "explain": {
+    "correct": "Hai người đều đi vắng và động từ “was” số ít nên dùng “Neither”.",
+    "distractors": [
+     "“Several” không hợp với chỉ hai người và động từ “was”.",
+     "“Both” trái với nghĩa đi vắng và cần động từ số nhiều.",
+     "“Many” không dùng cho hai người với động từ số ít."
+    ]
+   },
+   "id": "T5-576",
+   "level": "B1",
+   "options": [
+    "Several",
+    "Both",
+    "Many",
+    "Neither"
+   ],
+   "q": "Both managers were travelling, so ------- of them was available at noon and the meeting was moved.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 3,
+   "cue": "reservations for its small terrace",
+   "explain": {
+    "correct": "Câu phủ định với danh từ số nhiều “reservations” dùng “any”.",
+    "distractors": [
+     "“much” dùng cho danh từ không đếm được, sai với “reservations”.",
+     "“each” cần danh từ số ít, không đứng trước “reservations”.",
+     "“every” cũng cần danh từ số ít ở ngay sau nó."
+    ]
+   },
+   "id": "T5-577",
+   "level": "B1",
+   "options": [
+    "much",
+    "each",
+    "every",
+    "any"
+   ],
+   "q": "The bistro does not take ------- reservations for its small terrace, so guests are seated in arrival order.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 0,
+   "cue": "blankets in each examination room",
+   "explain": {
+    "correct": "“blankets” đếm được số nhiều nên dùng “several” (một vài).",
+    "distractors": [
+     "“much” dùng cho danh từ không đếm được, sai với “blankets”.",
+     "“little” cũng dùng cho danh từ không đếm được.",
+     "“every” cần danh từ số ít, không đi với “blankets”."
+    ]
+   },
+   "id": "T5-578",
+   "level": "B1",
+   "options": [
+    "several",
+    "much",
+    "little",
+    "every"
+   ],
+   "q": "The clinic keeps ------- blankets in each examination room for patients who feel cold during check-ups.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 3,
+   "cue": "the invoice and the receipt",
+   "explain": {
+    "correct": "Cấu trúc “both A and B” chỉ cả hai chứng từ nên dùng “Both”.",
+    "distractors": [
+     "“Neither” đi với “nor”, không đi với “and” ở đây.",
+     "“Each” không đứng trước cụm “the invoice and the receipt”.",
+     "“Every” cũng không tạo cấu trúc với “and” như vậy."
+    ]
+   },
+   "id": "T5-579",
+   "level": "B1",
+   "options": [
+    "Neither",
+    "Each",
+    "Every",
+    "Both"
+   ],
+   "q": "------- the invoice and the receipt must be attached to the reimbursement claim before it is approved.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 0,
+   "cue": "delegates have already checked in",
+   "explain": {
+    "correct": "“A number of” cộng danh từ số nhiều đi với động từ số nhiều “have”.",
+    "distractors": [
+     "“The number of” chỉ con số nên cần động từ số ít.",
+     "“Each of” thiếu “the” và cần động từ số ít.",
+     "“Neither of” thiếu “the” và cũng cần động từ số ít."
+    ]
+   },
+   "id": "T5-580",
+   "level": "B2",
+   "options": [
+    "A number of",
+    "The number of",
+    "Each of",
+    "Neither of"
+   ],
+   "q": "------- delegates have already checked in for the conference flight, although boarding has not begun.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 1,
+   "cue": "overdue accounts has fallen sharply",
+   "explain": {
+    "correct": "“The number of” chỉ con số và đi với động từ số ít “has”.",
+    "distractors": [
+     "“A number of” chỉ nhiều tài khoản nên cần động từ số nhiều.",
+     "“Several of” thiếu “the” và cần động từ số nhiều.",
+     "“Many of” thiếu “the” và cũng cần động từ số nhiều."
+    ]
+   },
+   "id": "T5-581",
+   "level": "B2",
+   "options": [
+    "A number of",
+    "The number of",
+    "Several of",
+    "Many of"
+   ],
+   "q": "------- overdue accounts has fallen sharply since the payment reminders were redesigned last quarter.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 2,
+   "cue": "complaints than it did during",
+   "explain": {
+    "correct": "“complaints” đếm được và có “than” nên dùng “fewer”.",
+    "distractors": [
+     "“less” dùng cho danh từ không đếm được trong văn phong chuẩn.",
+     "“much” không phải dạng so sánh đi với “than” ở đây.",
+     "“little” dùng cho danh từ không đếm được, sai với “complaints”."
+    ]
+   },
+   "id": "T5-582",
+   "level": "B2",
+   "options": [
+    "less",
+    "much",
+    "fewer",
+    "little"
+   ],
+   "q": "This month the hotel received ------- complaints than it did during the renovation work last spring.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 3,
+   "cue": "salt than the previous one",
+   "explain": {
+    "correct": "“salt” không đếm được và có “than” nên dùng “less”.",
+    "distractors": [
+     "“fewer” dùng cho danh từ đếm được số nhiều, sai với “salt”.",
+     "“many” không phải dạng so sánh và cần danh từ số nhiều.",
+     "“several” cần danh từ đếm được số nhiều, không hợp ở đây."
+    ]
+   },
+   "id": "T5-583",
+   "level": "B2",
+   "options": [
+    "fewer",
+    "many",
+    "several",
+    "less"
+   ],
+   "q": "The new canteen menu uses ------- salt than the previous one, following advice from a nutrition consultant.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 0,
+   "cue": "workers remained in the building",
+   "explain": {
+    "correct": "Sau “hardly” dùng “any” với danh từ số nhiều “workers”.",
+    "distractors": [
+     "“some” không đi sau “hardly” trong nghĩa hầu như không có.",
+     "“much” dùng cho danh từ không đếm được, sai với “workers”.",
+     "“every” cần danh từ số ít, không đứng trước “workers”."
+    ]
+   },
+   "id": "T5-584",
+   "level": "B2",
+   "options": [
+    "any",
+    "some",
+    "much",
+    "every"
+   ],
+   "q": "After the evacuation drill, hardly ------- workers remained in the building, so wardens completed the count quickly.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 1,
+   "cue": "chairs for all forty participants",
+   "explain": {
+    "correct": "“plenty of” đi với danh từ số nhiều “chairs” và nghĩa đủ nhiều.",
+    "distractors": [
+     "“much” dùng cho danh từ không đếm được, sai với “chairs”.",
+     "“little” cũng dùng cho danh từ không đếm được.",
+     "“every” cần danh từ số ít, không đi với “chairs”."
+    ]
+   },
+   "id": "T5-585",
+   "level": "B2",
+   "options": [
+    "much",
+    "plenty of",
+    "little",
+    "every"
+   ],
+   "q": "The seminar room has ------- chairs for all forty participants, so extra seating will not be needed.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 2,
+   "cue": "patients can learn the breathing",
+   "explain": {
+    "correct": "Cụm “a little” đi với danh từ không đếm được “patience”.",
+    "distractors": [
+     "“a few” đi với danh từ đếm được số nhiều, sai ở đây.",
+     "“many” cần danh từ đếm được số nhiều, không đi với “patience”.",
+     "“several” cũng cần danh từ đếm được số nhiều."
+    ]
+   },
+   "id": "T5-586",
+   "level": "B2",
+   "options": [
+    "few",
+    "many",
+    "little",
+    "several"
+   ],
+   "q": "With a ------- patience, patients can learn the breathing exercises within a week of daily practice.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 3,
+   "cue": "clients still pay by cheque",
+   "explain": {
+    "correct": "“clients” đếm được số nhiều và “very few” nghĩa là rất ít.",
+    "distractors": [
+     "“little” dùng cho danh từ không đếm được, sai với “clients”.",
+     "“much” cũng dùng cho danh từ không đếm được.",
+     "“every” cần danh từ số ít, không đứng trước “clients”."
+    ]
+   },
+   "id": "T5-587",
+   "level": "B2",
+   "options": [
+    "little",
+    "much",
+    "every",
+    "few"
+   ],
+   "q": "Very ------- clients still pay by cheque; almost all of them now use bank transfers instead.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 0,
+   "cue": "online or at the airport",
+   "explain": {
+    "correct": "Cấu trúc lựa chọn là “either ... or ...” nên dùng “either”.",
+    "distractors": [
+     "“neither” đi với “nor”, không đi với “or”.",
+     "“both” đi với “and”, không tạo lựa chọn với “or”.",
+     "“every” không tạo cấu trúc lựa chọn với “or”."
+    ]
+   },
+   "id": "T5-588",
+   "level": "B2",
+   "options": [
+    "either",
+    "neither",
+    "both",
+    "every"
+   ],
+   "q": "Travellers may check in ------- online or at the airport counter, provided they arrive before the deadline.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 1,
+   "cue": "breakfast nor parking",
+   "explain": {
+    "correct": "Cấu trúc phủ định “neither ... nor ...” hợp với việc cả hai khoản tính riêng.",
+    "distractors": [
+     "“either” đi với “or”, không đi với “nor”.",
+     "“both” đi với “and” và mang nghĩa trái ngược ở đây.",
+     "“each” không tạo cấu trúc với “nor” như vậy."
+    ]
+   },
+   "id": "T5-589",
+   "level": "B2",
+   "options": [
+    "either",
+    "neither",
+    "both",
+    "each"
+   ],
+   "q": "The room rate includes ------- breakfast nor parking, both of which are charged separately at checkout.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 2,
+   "cue": "of the committee members supported",
+   "explain": {
+    "correct": "“Most of” cộng danh từ số nhiều chỉ phần lớn thành viên ủng hộ.",
+    "distractors": [
+     "“Much of” dùng cho danh từ không đếm được, sai với “members”.",
+     "“Every of” không phải cấu trúc đúng trong tiếng Anh.",
+     "“Little of” dùng cho danh từ không đếm được, không hợp ở đây."
+    ]
+   },
+   "id": "T5-590",
+   "level": "B2",
+   "options": [
+    "Much",
+    "Every",
+    "Most",
+    "Little"
+   ],
+   "q": "------- of the committee members supported the proposal, although two members asked for a revised timeline.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 3,
+   "cue": "trained staff to operate both",
+   "explain": {
+    "correct": "“enough” đứng trước danh từ “staff” để chỉ số lượng đủ cần thiết.",
+    "distractors": [
+     "“every” cần danh từ đếm được số ít, không đi với “staff” ở đây.",
+     "“each” cũng cần danh từ đếm được số ít như “member”.",
+     "“whole” cần cấu trúc “the whole staff”, sai vị trí ở đây."
+    ]
+   },
+   "id": "T5-591",
+   "level": "B2",
+   "options": [
+    "every",
+    "each",
+    "whole",
+    "enough"
+   ],
+   "q": "The warehouse does not have ------- trained staff to operate both forklifts safely at the same time.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 1,
+   "cue": "research has shown that regular",
+   "explain": {
+    "correct": "“A great deal of” đi với danh từ không đếm được “research”.",
+    "distractors": [
+     "“A large number of” cần danh từ đếm được số nhiều.",
+     "“Several” cần danh từ đếm được số nhiều, sai với “research”.",
+     "“Many” cũng cần danh từ đếm được số nhiều."
+    ]
+   },
+   "id": "T5-592",
+   "level": "C1",
+   "options": [
+    "A large number of",
+    "A great deal of",
+    "Several",
+    "Many"
+   ],
+   "q": "------- research has shown that regular breaks improve concentration during long shifts at the clinic.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 2,
+   "cue": "of the invoices audited last month",
+   "explain": {
+    "correct": "“A small proportion of” chỉ một tỉ lệ nhỏ trong số hoá đơn đã kiểm tra.",
+    "distractors": [
+     "“Much of” dùng cho danh từ không đếm được, sai với “invoices”.",
+     "“Every of” không phải cấu trúc đúng trong tiếng Anh.",
+     "“Little of” dùng cho danh từ không đếm được, không hợp ở đây."
+    ]
+   },
+   "id": "T5-593",
+   "level": "C1",
+   "options": [
+    "Much",
+    "Every",
+    "A small proportion",
+    "Little"
+   ],
+   "q": "------- of the invoices audited last month contained errors, prompting a review of the billing software.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 3,
+   "cue": "as two hundred delegates are",
+   "explain": {
+    "correct": "Cụm “as many as” dùng trước số lượng người đếm được ở đây.",
+    "distractors": [
+     "“as much as” dùng cho lượng không đếm được, sai với “delegates”.",
+     "“as several as” không phải cụm đúng trong tiếng Anh.",
+     "“as little as” dùng cho lượng không đếm được, không hợp ở đây."
+    ]
+   },
+   "id": "T5-594",
+   "level": "C1",
+   "options": [
+    "much",
+    "several",
+    "little",
+    "many"
+   ],
+   "q": "As ------- as two hundred delegates are expected to attend the regional sales conference next month.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 0,
+   "cue": "applications were received for the",
+   "explain": {
+    "correct": "“Dozens of” đi với danh từ số nhiều “applications” và chỉ số lượng lớn.",
+    "distractors": [
+     "“Much of” dùng cho danh từ không đếm được, sai với “applications”.",
+     "“Every of” không phải cấu trúc đúng trong tiếng Anh.",
+     "“Little of” dùng cho danh từ không đếm được, không hợp ở đây."
+    ]
+   },
+   "id": "T5-595",
+   "level": "C1",
+   "options": [
+    "Dozens of",
+    "Much of",
+    "Every of",
+    "Little of"
+   ],
+   "q": "------- applications were received for the nursing post, far more than the clinic had expected.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 1,
+   "cue": "food for the reception that",
+   "explain": {
+    "correct": "“food” không đếm được nên cấu trúc “so much ... that” là đúng.",
+    "distractors": [
+     "“many” cần danh từ đếm được số nhiều, sai với “food”.",
+     "“few” cũng cần danh từ đếm được số nhiều.",
+     "“several” cần danh từ đếm được số nhiều, không hợp ở đây."
+    ]
+   },
+   "id": "T5-596",
+   "level": "C1",
+   "options": [
+    "many",
+    "much",
+    "few",
+    "several"
+   ],
+   "q": "The catering team prepared so ------- food for the reception that the surplus was donated to a local shelter.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 2,
+   "cue": "of the fire exits is",
+   "explain": {
+    "correct": "“Each of” cộng danh từ số nhiều đi với động từ số ít “is”.",
+    "distractors": [
+     "“Both of” cần động từ số nhiều “are”, không đi với “is”.",
+     "“Several of” cũng cần động từ số nhiều “are”.",
+     "“Many of” cần động từ số nhiều, sai với “is” ở đây."
+    ]
+   },
+   "id": "T5-597",
+   "level": "C1",
+   "options": [
+    "Both",
+    "Several",
+    "Each",
+    "Many"
+   ],
+   "q": "------- of the fire exits is inspected monthly to ensure that evacuation routes remain unobstructed at all times.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 3,
+   "cue": "staff members, including those on",
+   "explain": {
+    "correct": "“All” đứng trước danh từ số nhiều “staff members” chỉ toàn bộ nhân viên.",
+    "distractors": [
+     "“Whole” cần cấu trúc “the whole” với danh từ tập hợp số ít.",
+     "“Every” cần danh từ số ít, không đi với “staff members”.",
+     "“Each” cũng cần danh từ số ít ở ngay sau nó."
+    ]
+   },
+   "id": "T5-598",
+   "level": "C1",
+   "options": [
+    "Whole",
+    "Every",
+    "Each",
+    "All"
+   ],
+   "q": "------- staff members, including those on parental leave, were invited to comment on the proposed flexible-working policy.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 0,
+   "cue": "sixty employees completed the first-aid",
+   "explain": {
+    "correct": "Cụm “a total of” đứng trước con số “sixty” để nêu tổng số nhân viên.",
+    "distractors": [
+     "“Much” không đứng trước số đếm “sixty employees” như vậy.",
+     "“Every” cần danh từ số ít, không đi với “sixty employees”.",
+     "“Each” cũng cần danh từ số ít ở ngay sau nó."
+    ]
+   },
+   "id": "T5-599",
+   "level": "C1",
+   "options": [
+    "A total of",
+    "Much",
+    "Every",
+    "Each"
+   ],
+   "q": "------- sixty employees completed the first-aid course, exceeding the target set by the safety committee.",
+   "skill": "quantifier"
+  },
+  {
+   "answer": 1,
+   "cue": "of days and will check",
+   "explain": {
+    "correct": "Cụm cố định “a couple of days” nghĩa là vài ngày.",
+    "distractors": [
+     "“a much of days” không phải cấu trúc đúng trong tiếng Anh.",
+     "“a many of days” cũng không phải cấu trúc đúng.",
+     "“a several of days” sai cấu trúc, phải bỏ “a” và “of”."
+    ]
+   },
+   "id": "T5-600",
+   "level": "C1",
+   "options": [
+    "much",
+    "couple",
+    "many",
+    "several"
+   ],
+   "q": "The operations manager, who is negotiating with suppliers overseas, will be away for a ------- of days and will check email only in the evenings.",
+   "skill": "quantifier"
+  }
+ ]
+}

@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-841",
+   "level": "B1",
+   "skill": "word-family",
+   "q": "The new advertisement was very ------- and attracted many customers.",
+   "options": [
+    "effective",
+    "effect",
+    "effectively",
+    "effects"
+   ],
+   "answer": 0,
+   "cue": "attracted many customers",
+   "explain": {
+    "correct": "Vị trí này cần tính từ sau “was very”, nên “effective” là đáp án đúng.",
+    "distractors": [
+     "“effect” là danh từ, nên không thể đứng ở vị trí cần tính từ sau “was very”.",
+     "“effectively” là trạng từ, nên không thể đứng ở vị trí cần tính từ sau “was very”.",
+     "“effects” là danh từ số nhiều, nên không thể đứng ở vị trí cần tính từ sau “was very”."
+    ]
+   }
+  },
+  {
+   "id": "T5-842",
+   "level": "B1",
+   "skill": "word-family",
+   "q": "Employees should take regular breaks to protect their ------- at work.",
+   "options": [
+    "healthy",
+    "health",
+    "healthily",
+    "heal"
+   ],
+   "answer": 1,
+   "cue": "take regular breaks",
+   "explain": {
+    "correct": "Vị trí này cần danh từ sau “their”, nên “health” là đáp án đúng.",
+    "distractors": [
+     "“healthy” là tính từ, nên không thể đứng ở vị trí cần danh từ sau “their”.",
+     "“healthily” là trạng từ, nên không thể đứng ở vị trí cần danh từ sau “their”.",
+     "“heal” là động từ, nên không thể đứng ở vị trí cần danh từ sau “their”."
+    ]
+   }
+  },
+  {
+   "id": "T5-843",
+   "level": "B1",
+   "skill": "word-family",
+   "q": "Please check the invoice ------- before sending it to the client.",
+   "options": [
+    "careful",
+    "care",
+    "carefully",
+    "caring"
+   ],
+   "answer": 2,
+   "cue": "before sending it to the client",
+   "explain": {
+    "correct": "Vị trí này cần trạng từ bổ nghĩa cho “check”, nên “carefully” là đáp án đúng.",
+    "distractors": [
+     "“careful” là tính từ, nên không thể đứng ở vị trí cần trạng từ bổ nghĩa cho “check”.",
+     "“care” là danh từ hoặc động từ nguyên mẫu, nên không thể đứng ở vị trí cần trạng từ bổ nghĩa cho “check”.",
+     "“caring” là tính từ, nên không thể đứng ở vị trí cần trạng từ bổ nghĩa cho “check”."
+    ]
+   }
+  },
+  {
+   "id": "T5-844",
+   "level": "B1",
+   "skill": "word-family",
+   "q": "The ------- of the flight was delayed by heavy rain.",
+   "options": [
+    "depart",
+    "departed",
+    "departing",
+    "departure"
+   ],
+   "answer": 3,
+   "cue": "of the flight was delayed",
+   "explain": {
+    "correct": "Vị trí này cần danh từ giữa “The” và “of”, nên “departure” là đáp án đúng.",
+    "distractors": [
+     "“depart” là động từ, nên không thể đứng ở vị trí cần danh từ giữa “The” và “of”.",
+     "“departed” là động từ quá khứ, nên không thể đứng ở vị trí cần danh từ giữa “The” và “of”.",
+     "“departing” là dạng -ing, nên không thể đứng ở vị trí cần danh từ giữa “The” và “of”."
+    ]
+   }
+  },
+  {
+   "id": "T5-845",
+   "level": "B1",
+   "skill": "word-family",
+   "q": "Our hotel offers ------- rooms with a view of the river.",
+   "options": [
+    "comfortable",
+    "comfort",
+    "comfortably",
+    "comforts"
+   ],
+   "answer": 0,
+   "cue": "rooms with a view",
+   "explain": {
+    "correct": "Vị trí này cần tính từ bổ nghĩa cho “rooms”, nên “comfortable” là đáp án đúng.",
+    "distractors": [
+     "“comfort” là danh từ hoặc động từ, nên không thể đứng ở vị trí cần tính từ bổ nghĩa cho “rooms”.",
+     "“comfortably” là trạng từ, nên không thể đứng ở vị trí cần tính từ bổ nghĩa cho “rooms”.",
+     "“comforts” là động từ ngôi thứ ba, nên không thể đứng ở vị trí cần tính từ bổ nghĩa cho “rooms”."
+    ]
+   }
+  },
+  {
+   "id": "T5-846",
+   "level": "B1",
+   "skill": "word-family",
+   "q": "Workers must wear gloves for their own ------- in the factory.",
+   "options": [
+    "safe",
+    "safety",
+    "safely",
+    "saves"
+   ],
+   "answer": 1,
+   "cue": "wear gloves for their own",
+   "explain": {
+    "correct": "Vị trí này cần danh từ sau “their own”, nên “safety” là đáp án đúng.",
+    "distractors": [
+     "“safe” là tính từ, nên không thể đứng ở vị trí cần danh từ sau “their own”.",
+     "“safely” là trạng từ, nên không thể đứng ở vị trí cần danh từ sau “their own”.",
+     "“saves” là động từ ngôi thứ ba, nên không thể đứng ở vị trí cần danh từ sau “their own”."
+    ]
+   }
+  },
+  {
+   "id": "T5-847",
+   "level": "B1",
+   "skill": "word-family",
+   "q": "The company plans to ------- its new product next month.",
+   "options": [
+    "introduction",
+    "introductory",
+    "introduce",
+    "introduces"
+   ],
+   "answer": 2,
+   "cue": "its new product next month",
+   "explain": {
+    "correct": "Vị trí này cần động từ nguyên mẫu sau “to”, nên “introduce” là đáp án đúng.",
+    "distractors": [
+     "“introduction” là danh từ, nên không thể đứng ở vị trí cần động từ nguyên mẫu sau “to”.",
+     "“introductory” là tính từ, nên không thể đứng ở vị trí cần động từ nguyên mẫu sau “to”.",
+     "“introduces” là động từ ngôi thứ ba, nên không thể đứng ở vị trí cần động từ nguyên mẫu sau “to”."
+    ]
+   }
+  },
+  {
+   "id": "T5-848",
+   "level": "B1",
+   "skill": "word-family",
+   "q": "Drinking enough water is ------- for office workers.",
+   "options": [
+    "importance",
+    "importantly",
+    "import",
+    "important"
+   ],
+   "answer": 3,
+   "cue": "Drinking enough water is",
+   "explain": {
+    "correct": "Vị trí này cần tính từ sau “is”, nên “important” là đáp án đúng.",
+    "distractors": [
+     "“importance” là danh từ, nên không thể đứng ở vị trí cần tính từ sau “is”.",
+     "“importantly” là trạng từ, nên không thể đứng ở vị trí cần tính từ sau “is”.",
+     "“import” là động từ hoặc danh từ, nên không thể đứng ở vị trí cần tính từ sau “is”."
+    ]
+   }
+  },
+  {
+   "id": "T5-849",
+   "level": "B1",
+   "skill": "word-family",
+   "q": "The accountant made a ------- of all payments received.",
+   "options": [
+    "summary",
+    "summarize",
+    "summarized",
+    "summarizes"
+   ],
+   "answer": 0,
+   "cue": "of all payments received",
+   "explain": {
+    "correct": "Vị trí này cần danh từ sau “a”, nên “summary” là đáp án đúng.",
+    "distractors": [
+     "“summarize” là động từ, nên không thể đứng ở vị trí cần danh từ sau “a”.",
+     "“summarized” là động từ quá khứ, nên không thể đứng ở vị trí cần danh từ sau “a”.",
+     "“summarizes” là động từ ngôi thứ ba, nên không thể đứng ở vị trí cần danh từ sau “a”."
+    ]
+   }
+  },
+  {
+   "id": "T5-850",
+   "level": "B2",
+   "skill": "word-family",
+   "q": "Passengers are asked to arrive early to avoid ------- at the security checkpoint.",
+   "options": [
+    "confuse",
+    "confusion",
+    "confused",
+    "confusingly"
+   ],
+   "answer": 1,
+   "cue": "arrive early to avoid",
+   "explain": {
+    "correct": "Vị trí này cần danh từ làm tân ngữ của “avoid”, nên “confusion” là đáp án đúng.",
+    "distractors": [
+     "“confuse” là động từ, nên không thể đứng ở vị trí cần danh từ làm tân ngữ của “avoid”.",
+     "“confused” là tính từ, nên không thể đứng ở vị trí cần danh từ làm tân ngữ của “avoid”.",
+     "“confusingly” là trạng từ, nên không thể đứng ở vị trí cần danh từ làm tân ngữ của “avoid”."
+    ]
+   }
+  },
+  {
+   "id": "T5-851",
+   "level": "B2",
+   "skill": "word-family",
+   "q": "The restaurant received praise for the ------- of its service during the busy season.",
+   "options": [
+    "qualify",
+    "qualified",
+    "quality",
+    "qualitatively"
+   ],
+   "answer": 2,
+   "cue": "received praise for the",
+   "explain": {
+    "correct": "Vị trí này cần danh từ giữa “the” và “of”, nên “quality” là đáp án đúng.",
+    "distractors": [
+     "“qualify” là động từ, nên không thể đứng ở vị trí cần danh từ giữa “the” và “of”.",
+     "“qualified” là tính từ, nên không thể đứng ở vị trí cần danh từ giữa “the” và “of”.",
+     "“qualitatively” là trạng từ, nên không thể đứng ở vị trí cần danh từ giữa “the” và “of”."
+    ]
+   }
+  },
+  {
+   "id": "T5-852",
+   "level": "B2",
+   "skill": "word-family",
+   "q": "All new staff must complete safety ------- before using the machines on the factory floor.",
+   "options": [
+    "train",
+    "trained",
+    "trains",
+    "training"
+   ],
+   "answer": 3,
+   "cue": "before using the machines",
+   "explain": {
+    "correct": "Vị trí này cần danh từ sau “safety”, nên “training” là đáp án đúng.",
+    "distractors": [
+     "“train” là động từ, nên không thể đứng ở vị trí cần danh từ sau “safety”.",
+     "“trained” là tính từ hoặc động từ quá khứ, nên không thể đứng ở vị trí cần danh từ sau “safety”.",
+     "“trains” là động từ ngôi thứ ba, nên không thể đứng ở vị trí cần danh từ sau “safety”."
+    ]
+   }
+  },
+  {
+   "id": "T5-853",
+   "level": "B2",
+   "skill": "word-family",
+   "q": "The campaign was designed to increase brand ------- among young buyers in several cities.",
+   "options": [
+    "recognition",
+    "recognize",
+    "recognized",
+    "recognizable"
+   ],
+   "answer": 0,
+   "cue": "designed to increase brand",
+   "explain": {
+    "correct": "Vị trí này cần danh từ sau “brand”, nên “recognition” là đáp án đúng.",
+    "distractors": [
+     "“recognize” là động từ, nên không thể đứng ở vị trí cần danh từ sau “brand”.",
+     "“recognized” là động từ quá khứ, nên không thể đứng ở vị trí cần danh từ sau “brand”.",
+     "“recognizable” là tính từ, nên không thể đứng ở vị trí cần danh từ sau “brand”."
+    ]
+   }
+  },
+  {
+   "id": "T5-854",
+   "level": "B2",
+   "skill": "word-family",
+   "q": "The manager encouraged employees to report ------- of stress early so support could be arranged.",
+   "options": [
+    "sign",
+    "signs",
+    "signed",
+    "signing"
+   ],
+   "answer": 1,
+   "cue": "of stress early",
+   "explain": {
+    "correct": "Vị trí này cần danh từ số nhiều sau “report”, nên “signs” là đáp án đúng.",
+    "distractors": [
+     "“sign” là danh từ số ít hoặc động từ, nên không thể đứng ở vị trí cần danh từ số nhiều sau “report”.",
+     "“signed” là động từ quá khứ, nên không thể đứng ở vị trí cần danh từ số nhiều sau “report”.",
+     "“signing” là dạng -ing, nên không thể đứng ở vị trí cần danh từ số nhiều sau “report”."
+    ]
+   }
+  },
+  {
+   "id": "T5-855",
+   "level": "B2",
+   "skill": "word-family",
+   "q": "Invoices that remain ------- after thirty days will incur a late fee.",
+   "options": [
+    "pay",
+    "payment",
+    "unpaid",
+    "pays"
+   ],
+   "answer": 2,
+   "cue": "after thirty days",
+   "explain": {
+    "correct": "Vị trí này cần tính từ sau “remain”, nên “unpaid” là đáp án đúng.",
+    "distractors": [
+     "“pay” là động từ, nên không thể đứng ở vị trí cần tính từ sau “remain”.",
+     "“payment” là danh từ, nên không thể đứng ở vị trí cần tính từ sau “remain”.",
+     "“pays” là động từ ngôi thứ ba, nên không thể đứng ở vị trí cần tính từ sau “remain”."
+    ]
+   }
+  },
+  {
+   "id": "T5-856",
+   "level": "B2",
+   "skill": "word-family",
+   "q": "Travelers should confirm their hotel ------- at least one week in advance of arrival.",
+   "options": [
+    "reserve",
+    "reserved",
+    "reserving",
+    "reservation"
+   ],
+   "answer": 3,
+   "cue": "at least one week in advance",
+   "explain": {
+    "correct": "Vị trí này cần danh từ sau “hotel”, nên “reservation” là đáp án đúng.",
+    "distractors": [
+     "“reserve” là động từ, nên không thể đứng ở vị trí cần danh từ sau “hotel”.",
+     "“reserved” là tính từ hoặc động từ quá khứ, nên không thể đứng ở vị trí cần danh từ sau “hotel”.",
+     "“reserving” là dạng -ing, nên không thể đứng ở vị trí cần danh từ sau “hotel”."
+    ]
+   }
+  },
+  {
+   "id": "T5-857",
+   "level": "B2",
+   "skill": "word-family",
+   "q": "Guests appreciated the ------- welcome they received at reception after their long journey.",
+   "options": [
+    "warm",
+    "warmth",
+    "warmly",
+    "warms"
+   ],
+   "answer": 0,
+   "cue": "welcome they received at reception",
+   "explain": {
+    "correct": "Vị trí này cần tính từ bổ nghĩa cho “welcome”, nên “warm” là đáp án đúng.",
+    "distractors": [
+     "“warmth” là danh từ, nên không thể đứng ở vị trí cần tính từ bổ nghĩa cho “welcome”.",
+     "“warmly” là trạng từ, nên không thể đứng ở vị trí cần tính từ bổ nghĩa cho “welcome”.",
+     "“warms” là động từ ngôi thứ ba, nên không thể đứng ở vị trí cần tính từ bổ nghĩa cho “welcome”."
+    ]
+   }
+  },
+  {
+   "id": "T5-858",
+   "level": "B2",
+   "skill": "word-family",
+   "q": "The supervisor gave clear ------- on how to operate the lift safely during deliveries.",
+   "options": [
+    "instruct",
+    "instructions",
+    "instructive",
+    "instructs"
+   ],
+   "answer": 1,
+   "cue": "on how to operate the lift",
+   "explain": {
+    "correct": "Vị trí này cần danh từ số nhiều sau “clear”, nên “instructions” là đáp án đúng.",
+    "distractors": [
+     "“instruct” là động từ, nên không thể đứng ở vị trí cần danh từ số nhiều sau “clear”.",
+     "“instructive” là tính từ, nên không thể đứng ở vị trí cần danh từ số nhiều sau “clear”.",
+     "“instructs” là động từ ngôi thứ ba, nên không thể đứng ở vị trí cần danh từ số nhiều sau “clear”."
+    ]
+   }
+  },
+  {
+   "id": "T5-859",
+   "level": "B2",
+   "skill": "word-family",
+   "q": "Sales rose ------- after the price reduction was announced to regular customers.",
+   "options": [
+    "sharp",
+    "sharpness",
+    "sharply",
+    "sharpen"
+   ],
+   "answer": 2,
+   "cue": "after the price reduction",
+   "explain": {
+    "correct": "Vị trí này cần trạng từ bổ nghĩa cho “rose”, nên “sharply” là đáp án đúng.",
+    "distractors": [
+     "“sharp” là tính từ, nên không thể đứng ở vị trí cần trạng từ bổ nghĩa cho “rose”.",
+     "“sharpness” là danh từ, nên không thể đứng ở vị trí cần trạng từ bổ nghĩa cho “rose”.",
+     "“sharpen” là động từ, nên không thể đứng ở vị trí cần trạng từ bổ nghĩa cho “rose”."
+    ]
+   }
+  },
+  {
+   "id": "T5-860",
+   "level": "B2",
+   "skill": "word-family",
+   "q": "Regular exercise can ------- the risk of back pain among desk workers.",
+   "options": [
+    "reduction",
+    "reduced",
+    "reduces",
+    "reduce"
+   ],
+   "answer": 3,
+   "cue": "the risk of back pain",
+   "explain": {
+    "correct": "Vị trí này cần động từ nguyên mẫu sau “can”, nên “reduce” là đáp án đúng.",
+    "distractors": [
+     "“reduction” là danh từ, nên không thể đứng ở vị trí cần động từ nguyên mẫu sau “can”.",
+     "“reduced” là động từ quá khứ, nên không thể đứng ở vị trí cần động từ nguyên mẫu sau “can”.",
+     "“reduces” là động từ ngôi thứ ba, nên không thể đứng ở vị trí cần động từ nguyên mẫu sau “can”."
+    ]
+   }
+  },
+  {
+   "id": "T5-861",
+   "level": "B2",
+   "skill": "word-family",
+   "q": "The finance team will ------- the budget figures at Friday's meeting with department heads.",
+   "options": [
+    "present",
+    "presentation",
+    "presentable",
+    "presents"
+   ],
+   "answer": 0,
+   "cue": "the budget figures",
+   "explain": {
+    "correct": "Vị trí này cần động từ nguyên mẫu sau “will”, nên “present” là đáp án đúng.",
+    "distractors": [
+     "“presentation” là danh từ, nên không thể đứng ở vị trí cần động từ nguyên mẫu sau “will”.",
+     "“presentable” là tính từ, nên không thể đứng ở vị trí cần động từ nguyên mẫu sau “will”.",
+     "“presents” là động từ ngôi thứ ba, nên không thể đứng ở vị trí cần động từ nguyên mẫu sau “will”."
+    ]
+   }
+  },
+  {
+   "id": "T5-862",
+   "level": "C1",
+   "skill": "word-family",
+   "q": "Although the advertisement attracted considerable attention, the campaign proved ------- in converting online interest into confirmed orders.",
+   "options": [
+    "persuade",
+    "persuasive",
+    "persuasion",
+    "persuasively"
+   ],
+   "answer": 1,
+   "cue": "converting online interest into confirmed orders",
+   "explain": {
+    "correct": "Vị trí này cần tính từ sau “proved”, nên “persuasive” là đáp án đúng.",
+    "distractors": [
+     "“persuade” là động từ, nên không thể đứng ở vị trí cần tính từ sau “proved”.",
+     "“persuasion” là danh từ, nên không thể đứng ở vị trí cần tính từ sau “proved”.",
+     "“persuasively” là trạng từ, nên không thể đứng ở vị trí cần tính từ sau “proved”."
+    ]
+   }
+  },
+  {
+   "id": "T5-863",
+   "level": "C1",
+   "skill": "word-family",
+   "q": "Employees who reported persistent fatigue were advised to seek a medical ------- rather than continue working through the symptoms.",
+   "options": [
+    "assess",
+    "assessed",
+    "assessment",
+    "assessing"
+   ],
+   "answer": 2,
+   "cue": "rather than continue working",
+   "explain": {
+    "correct": "Vị trí này cần danh từ sau “a medical”, nên “assessment” là đáp án đúng.",
+    "distractors": [
+     "“assess” là động từ, nên không thể đứng ở vị trí cần danh từ sau “a medical”.",
+     "“assessed” là động từ quá khứ, nên không thể đứng ở vị trí cần danh từ sau “a medical”.",
+     "“assessing” là dạng -ing, nên không thể đứng ở vị trí cần danh từ sau “a medical”."
+    ]
+   }
+  },
+  {
+   "id": "T5-864",
+   "level": "C1",
+   "skill": "word-family",
+   "q": "Because several invoices had been recorded twice, the quarterly figures required a thorough ------- before publication.",
+   "options": [
+    "revise",
+    "revised",
+    "revising",
+    "revision"
+   ],
+   "answer": 3,
+   "cue": "quarterly figures required a thorough",
+   "explain": {
+    "correct": "Vị trí này cần danh từ sau “a thorough”, nên “revision” là đáp án đúng.",
+    "distractors": [
+     "“revise” là động từ, nên không thể đứng ở vị trí cần danh từ sau “a thorough”.",
+     "“revised” là tính từ hoặc động từ quá khứ, nên không thể đứng ở vị trí cần danh từ sau “a thorough”.",
+     "“revising” là dạng -ing, nên không thể đứng ở vị trí cần danh từ sau “a thorough”."
+    ]
+   }
+  },
+  {
+   "id": "T5-865",
+   "level": "C1",
+   "skill": "word-family",
+   "q": "Passengers whose connections were missed because of the storm were offered ------- accommodation overnight at no extra charge.",
+   "options": [
+    "temporary",
+    "temporarily",
+    "temporariness",
+    "temporaries"
+   ],
+   "answer": 0,
+   "cue": "accommodation overnight at no extra charge",
+   "explain": {
+    "correct": "Vị trí này cần tính từ bổ nghĩa cho “accommodation”, nên “temporary” là đáp án đúng.",
+    "distractors": [
+     "“temporarily” là trạng từ, nên không thể đứng ở vị trí cần tính từ bổ nghĩa cho “accommodation”.",
+     "“temporariness” là danh từ, nên không thể đứng ở vị trí cần tính từ bổ nghĩa cho “accommodation”.",
+     "“temporaries” là danh từ số nhiều chỉ người, nên không thể đứng ở vị trí cần tính từ bổ nghĩa cho “accommodation”."
+    ]
+   }
+  },
+  {
+   "id": "T5-866",
+   "level": "C1",
+   "skill": "word-family",
+   "q": "The hotel's reputation rests largely on the ------- with which staff respond to unusual guest requests.",
+   "options": [
+    "prompt",
+    "promptness",
+    "promptly",
+    "prompted"
+   ],
+   "answer": 1,
+   "cue": "with which staff respond",
+   "explain": {
+    "correct": "Vị trí này cần danh từ giữa “the” và “with which”, nên “promptness” là đáp án đúng.",
+    "distractors": [
+     "“prompt” là tính từ, nên không thể đứng ở vị trí cần danh từ giữa “the” và “with which”.",
+     "“promptly” là trạng từ, nên không thể đứng ở vị trí cần danh từ giữa “the” và “with which”.",
+     "“prompted” là động từ quá khứ, nên không thể đứng ở vị trí cần danh từ giữa “the” và “with which”."
+    ]
+   }
+  },
+  {
+   "id": "T5-867",
+   "level": "C1",
+   "skill": "word-family",
+   "q": "The investigation concluded that inadequate -------, rather than faulty equipment, was the principal cause of the accident.",
+   "options": [
+    "supervise",
+    "supervised",
+    "supervision",
+    "supervisory"
+   ],
+   "answer": 2,
+   "cue": "rather than faulty equipment",
+   "explain": {
+    "correct": "Vị trí này cần danh từ sau “inadequate”, nên “supervision” là đáp án đúng.",
+    "distractors": [
+     "“supervise” là động từ, nên không thể đứng ở vị trí cần danh từ sau “inadequate”.",
+     "“supervised” là động từ quá khứ, nên không thể đứng ở vị trí cần danh từ sau “inadequate”.",
+     "“supervisory” là tính từ, nên không thể đứng ở vị trí cần danh từ sau “inadequate”."
+    ]
+   }
+  },
+  {
+   "id": "T5-868",
+   "level": "C1",
+   "skill": "word-family",
+   "q": "Marketers must ensure that promotional claims are not only attractive but also ------- accurate under advertising regulations.",
+   "options": [
+    "legal",
+    "legality",
+    "legalize",
+    "legally"
+   ],
+   "answer": 3,
+   "cue": "accurate under advertising regulations",
+   "explain": {
+    "correct": "Vị trí này cần trạng từ bổ nghĩa cho “accurate”, nên “legally” là đáp án đúng.",
+    "distractors": [
+     "“legal” là tính từ, nên không thể đứng ở vị trí cần trạng từ bổ nghĩa cho “accurate”.",
+     "“legality” là danh từ, nên không thể đứng ở vị trí cần trạng từ bổ nghĩa cho “accurate”.",
+     "“legalize” là động từ, nên không thể đứng ở vị trí cần trạng từ bổ nghĩa cho “accurate”."
+    ]
+   }
+  },
+  {
+   "id": "T5-869",
+   "level": "C1",
+   "skill": "word-family",
+   "q": "The new wellness programme is intended to ------- absenteeism by addressing the causes of workplace stress.",
+   "options": [
+    "minimize",
+    "minimum",
+    "minimal",
+    "minimally"
+   ],
+   "answer": 0,
+   "cue": "by addressing the causes",
+   "explain": {
+    "correct": "Vị trí này cần động từ nguyên mẫu sau “to”, nên “minimize” là đáp án đúng.",
+    "distractors": [
+     "“minimum” là danh từ hoặc tính từ, nên không thể đứng ở vị trí cần động từ nguyên mẫu sau “to”.",
+     "“minimal” là tính từ, nên không thể đứng ở vị trí cần động từ nguyên mẫu sau “to”.",
+     "“minimally” là trạng từ, nên không thể đứng ở vị trí cần động từ nguyên mẫu sau “to”."
+    ]
+   }
+  },
+  {
+   "id": "T5-870",
+   "level": "C1",
+   "skill": "word-family",
+   "q": "Before approving reimbursement, the manager asked for ------- that the travel expenses had actually been incurred.",
+   "options": [
+    "confirm",
+    "confirmation",
+    "confirmed",
+    "confirming"
+   ],
+   "answer": 1,
+   "cue": "that the travel expenses",
+   "explain": {
+    "correct": "Vị trí này cần danh từ sau “for” trước mệnh đề “that”, nên “confirmation” là đáp án đúng.",
+    "distractors": [
+     "“confirm” là động từ, nên không thể đứng ở vị trí cần danh từ sau “for” trước mệnh đề “that”.",
+     "“confirmed” là động từ quá khứ, nên không thể đứng ở vị trí cần danh từ sau “for” trước mệnh đề “that”.",
+     "“confirming” là dạng -ing, nên không thể đứng ở vị trí cần danh từ sau “for” trước mệnh đề “that”."
+    ]
+   }
+  }
+ ]
+}

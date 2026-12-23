@@ -1,0 +1,449 @@
+{
+ "texts": [
+  {
+   "id": "T6-061",
+   "kind": "information",
+   "level": "B1",
+   "questions": [
+    {
+     "answer": 1,
+     "blank": 1,
+     "cue": "every meal is prepared",
+     "explain": {
+      "correct": "\"by\" chỉ người thực hiện trong câu bị động \"is prepared by our team\".",
+      "distractors": [
+       "\"with\" chỉ dụng cụ hoặc nguyên liệu, không chỉ người nấu.",
+       "\"of\" không dùng để giới thiệu người thực hiện hành động bị động.",
+       "\"at\" chỉ địa điểm hoặc thời điểm, không hợp ở đây."
+      ]
+     },
+     "options": [
+      "with",
+      "by",
+      "of",
+      "at"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 2,
+     "cue": "a team of twelve might order",
+     "explain": {
+      "correct": "Ví dụ sau đó gồm nhiều món khác nhau trong một lần giao, nên câu này nối đúng mạch.",
+      "distractors": [
+       "Việc sơn lại phòng ăn không liên quan tới ví dụ đặt món phía sau.",
+       "Chỗ đậu xe không giải thích được ví dụ về các món ăn.",
+       "Giờ đóng cửa ngày lễ không nối với ví dụ đặt nhiều món."
+      ]
+     },
+     "options": [
+      "Our dining room will be repainted during the summer holidays.",
+      "Drivers are not allowed to park in front of the main entrance.",
+      "You can also mix different dishes in a single order.",
+      "The kitchen closes earlier on public holidays each year."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 2,
+     "blank": 3,
+     "cue": "number of people",
+     "explain": {
+      "correct": "\"who\" làm chủ ngữ chỉ người trong mệnh đề quan hệ trước \"usually join\".",
+      "distractors": [
+       "\"which\" dùng cho vật, không dùng cho \"people\".",
+       "\"whom\" là tân ngữ, không đứng làm chủ ngữ của \"join\".",
+       "\"whose\" chỉ sở hữu và cần danh từ theo sau, không hợp."
+      ]
+     },
+     "options": [
+      "which",
+      "whom",
+      "who",
+      "whose"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 4,
+     "cue": "confirm your first delivery",
+     "explain": {
+      "correct": "\"within one working day\" nghĩa là trong vòng một ngày làm việc.",
+      "distractors": [
+       "\"since\" cần mốc bắt đầu trong quá khứ, không hợp ở đây.",
+       "\"until\" cần một mốc thời gian cụ thể, không đi với khoảng này.",
+       "\"between\" cần hai mốc, câu chỉ có một khoảng thời gian."
+      ]
+     },
+     "options": [
+      "since",
+      "until",
+      "between",
+      "within"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Our kitchen now delivers fresh lunches to offices in the central district every weekday. Teams can choose from salads, sandwiches, soups, and hot rice dishes, and every meal is prepared -----(1)----- our small team of cooks shortly before delivery. Orders placed before ten o'clock usually arrive by half past twelve.\n\n-----(2)-----. For example, a team of twelve might order six chicken salads, four vegetable soups, and two noodle boxes in one delivery. We label each box with the name of the person who ordered it, so nobody has to guess.\n\nIf your office orders regularly, you can open a monthly account and pay once at the end of the month. To start, send us your office address and the number of people -----(3)----- usually join the lunch order. We will confirm your first delivery -----(4)----- one working day.",
+   "title": "Lunch Delivery for Office Teams"
+  },
+  {
+   "id": "T6-062",
+   "kind": "email",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 2,
+     "blank": 1,
+     "cue": "presenting results or",
+     "explain": {
+      "correct": "\"handling\" song song với \"presenting\" vì cùng đứng sau \"such as\".",
+      "distractors": [
+       "\"handle\" là động từ nguyên mẫu, không song song với \"presenting\".",
+       "\"handled\" là dạng quá khứ, không hợp cấu trúc liệt kê này.",
+       "\"handles\" là động từ chia ngôi thứ ba, không hợp ở đây."
+      ]
+     },
+     "options": [
+      "handle",
+      "handled",
+      "handling",
+      "handles"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 2,
+     "cue": "places will be given",
+     "explain": {
+      "correct": "Câu sau nói chỉ hai mươi người đầu tiên được nhận, hợp với lớp nhỏ và số chỗ hạn chế.",
+      "distractors": [
+       "Sách giáo khoa ở thư viện không giải thích việc giới hạn số chỗ.",
+       "Khóa học hai năm trước không nối với cách chọn học viên này.",
+       "Địa điểm học không giải thích vì sao chỉ nhận hai mươi người."
+      ]
+     },
+     "options": [
+      "The course textbook will be available in the staff library.",
+      "Because the class is small, registration will be limited.",
+      "Several managers attended a similar course two years ago.",
+      "Lessons will take place in the training room on the second floor."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 3,
+     "blank": 3,
+     "cue": "team often works",
+     "explain": {
+      "correct": "\"works late\" nghĩa là làm việc muộn vào buổi tối.",
+      "distractors": [
+       "\"lately\" nghĩa là gần đây, không diễn tả làm việc muộn.",
+       "\"latest\" nghĩa là mới nhất, không bổ nghĩa cho \"works\" được.",
+       "\"lateness\" là danh từ chỉ sự chậm trễ, sai loại từ ở đây."
+      ]
+     },
+     "options": [
+      "lately",
+      "latest",
+      "lateness",
+      "late"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 4,
+     "cue": "complete the online form",
+     "explain": {
+      "correct": "\"by Friday\" chỉ hạn chót phải hoàn thành biểu mẫu.",
+      "distractors": [
+       "\"until Friday\" chỉ kéo dài tới thứ Sáu, không hợp việc hoàn thành một lần.",
+       "\"since Friday\" chỉ mốc bắt đầu trong quá khứ, sai nghĩa hạn chót.",
+       "\"from Friday\" chỉ điểm bắt đầu, không phải hạn nộp biểu mẫu."
+      ]
+     },
+     "options": [
+      "by",
+      "until",
+      "since",
+      "from"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Dear colleagues,\n\nWe are pleased to announce a new business English course for employees who write emails, join meetings, or speak with overseas clients. The twelve-week course will begin on the first Monday of next month and will meet twice a week after work. Each lesson focuses on a practical situation, such as presenting results or -----(1)----- a polite complaint.\n\n-----(2)-----. As a result, places will be given to the first twenty employees who complete the form. If more people apply, we will open a second group later in the spring.\n\nThe company will pay the full course fee, but participants are expected to attend at least eighty percent of the lessons. Please discuss your schedule with your manager before you apply, especially if your team often works -----(3)----- in the evening. To register, complete the online form -----(4)----- Friday, January 16.",
+   "title": "Business English Classes for Staff"
+  },
+  {
+   "id": "T6-063",
+   "kind": "letter",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 0,
+     "blank": 1,
+     "cue": "We sincerely apologize",
+     "explain": {
+      "correct": "Cụm cố định \"apologize for\" dùng trước điều gây ra sự bất tiện.",
+      "distractors": [
+       "\"apologize with\" không phải cụm đúng trong tiếng Anh.",
+       "\"apologize to\" đi với người nhận lời xin lỗi, không phải sự chậm trễ.",
+       "\"apologize at\" không diễn tả lý do xin lỗi ở đây."
+      ]
+     },
+     "options": [
+      "for",
+      "with",
+      "to",
+      "at"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 2,
+     "cue": "revised invoice is",
+     "explain": {
+      "correct": "\"is attached to\" nghĩa là được đính kèm theo thư này.",
+      "distractors": [
+       "\"is attaching to\" sai nghĩa, hóa đơn không tự đính kèm ai.",
+       "\"attach\" là động từ nguyên mẫu, không đi sau \"is\" ở đây.",
+       "\"attaches\" là động từ chia ngôi thứ ba, thừa \"is\" phía trước."
+      ]
+     },
+     "options": [
+      "attaching",
+      "attach",
+      "attached",
+      "attaches"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 3,
+     "cue": "feel free to contact",
+     "explain": {
+      "correct": "\"our\" là tính từ sở hữu đứng trước \"customer service team\".",
+      "distractors": [
+       "\"ours\" là đại từ sở hữu, không đứng trước danh từ như vậy.",
+       "\"us\" là tân ngữ, không bổ nghĩa cho \"team\" được.",
+       "\"we\" là chủ ngữ, không dùng làm từ sở hữu trước danh từ."
+      ]
+     },
+     "options": [
+      "ours",
+      "us",
+      "we",
+      "our"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 4,
+     "cue": "if you need an update",
+     "explain": {
+      "correct": "Câu xin lỗi nhắc lại ở cuối thư khép lại đúng mạch của thư xin lỗi.",
+      "distractors": [
+       "Việc tuyển tài xế là chi tiết mới, không khép lại lời xin lỗi.",
+       "Danh mục ghế mới không liên quan tới lời xin lỗi cuối thư.",
+       "Cách thanh toán đơn sau không hợp vị trí kết thư này."
+      ]
+     },
+     "options": [
+      "Our warehouse will hire additional drivers next month.",
+      "Once again, we are sorry for the trouble this delay has caused your team.",
+      "A catalogue of our newest chairs is available on request.",
+      "Payment for future orders can be made by bank transfer."
+     ],
+     "type": "sentence"
+    }
+   ],
+   "text": "Dear Ms. Carter,\n\nThank you for your order of office chairs, which was scheduled to arrive last Thursday. We sincerely apologize -----(1)----- the delay, which was caused by a problem at our regional warehouse. Your chairs left the warehouse yesterday morning and should reach your office tomorrow afternoon.\n\nTo make up for the inconvenience, we have removed the delivery charge from your invoice, and the revised invoice is -----(2)----- to this letter. If any chair arrives damaged, please photograph it and contact us within seven days so that we can arrange a replacement quickly.\n\nWe value your business and are reviewing our delivery process to prevent a similar problem. Please feel free to contact -----(3)----- customer service team at any time if you need an update. -----(4)-----\n\nSincerely,\nThe Customer Care Team",
+   "title": "Apology for the Delayed Shipment"
+  },
+  {
+   "id": "T6-064",
+   "kind": "article",
+   "level": "C1",
+   "questions": [
+    {
+     "answer": 1,
+     "blank": 1,
+     "cue": "size of the premises and the",
+     "explain": {
+      "correct": "\"the value of the equipment\" là cụm danh từ chỉ giá trị thiết bị.",
+      "distractors": [
+       "\"valuable\" là tính từ, không đứng sau \"the\" rồi tới \"of\" như vậy.",
+       "\"valuably\" là trạng từ, sai loại từ trong cụm này.",
+       "\"valuing\" là dạng động từ, không hợp cấu trúc \"the ... of\"."
+      ]
+     },
+     "options": [
+      "valuable",
+      "value",
+      "valuably",
+      "valuing"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 2,
+     "cue": "Industry analysts say this transparency",
+     "explain": {
+      "correct": "Câu này nói rõ sự minh bạch mà câu sau nhắc tới bằng \"this transparency\".",
+      "distractors": [
+       "Lịch sử công ty không liên quan tới sự minh bạch được nhắc sau đó.",
+       "Việc thuê mặt bằng không giải thích được \"this transparency\".",
+       "Nguyên nhân tổn thất do cháy không nối với nhận xét của chuyên gia."
+      ]
+     },
+     "options": [
+      "The insurer opened its first office more than fifty years ago.",
+      "Many small businesses rent their premises rather than owning them.",
+      "Fire remains one of the most common causes of business losses.",
+      "The company says customers will no longer need professional help simply to understand the basic terms."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 1,
+     "blank": 3,
+     "cue": "rather than waiting",
+     "explain": {
+      "correct": "\"waiting until the renewal date\" nghĩa là chờ tới ngày gia hạn.",
+      "distractors": [
+       "\"since\" chỉ mốc bắt đầu, không hợp với việc chờ tới một ngày.",
+       "\"between\" cần hai mốc thời gian, câu chỉ có một ngày gia hạn.",
+       "\"across\" chỉ băng qua không gian, không dùng cho thời gian này."
+      ]
+     },
+     "options": [
+      "since",
+      "until",
+      "between",
+      "across"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 4,
+     "cue": "will normally be settled",
+     "explain": {
+      "correct": "\"within ten working days\" nghĩa là trong vòng mười ngày làm việc.",
+      "distractors": [
+       "\"among\" dùng cho một nhóm, không đi với khoảng thời gian này.",
+       "\"between\" cần hai mốc, câu chỉ nêu một khoảng mười ngày.",
+       "\"behind\" chỉ vị trí phía sau, không diễn tả thời hạn xử lý."
+      ]
+     },
+     "options": [
+      "among",
+      "between",
+      "within",
+      "behind"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "An insurer has announced a new contract designed to give small businesses clearer protection against fire, theft, and accidental damage. Unlike older policies, which often buried exclusions in lengthy appendices, the new document states at the outset which events are covered and which are not. Premiums will be calculated according to the size of the premises and the -----(1)----- of the equipment kept there.\n\n-----(2)-----. Industry analysts say this transparency could pressure rival insurers to simplify their own documents, although some warn that clearer wording does not necessarily mean cheaper cover. Businesses that sign before the end of March will receive a free risk assessment.\n\nThe contract allows policyholders to adjust their cover during the year if they hire more staff or move to new premises, rather than waiting -----(3)----- the annual renewal date. Claims can be submitted online, and straightforward cases will normally be settled -----(4)----- ten working days.",
+   "title": "New Insurance Contract Announced"
+  },
+  {
+   "id": "T6-065",
+   "kind": "memo",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 0,
+     "blank": 1,
+     "cue": "video conferencing equipment, and",
+     "explain": {
+      "correct": "\"high-speed internet access\" là cụm tính từ ghép đúng nghĩa tốc độ cao.",
+      "distractors": [
+       "\"highly-speed\" sai cấu tạo tính từ ghép trong tiếng Anh.",
+       "\"speed-high\" đảo ngược trật tự, không phải cụm thông dụng.",
+       "\"speeds\" là danh từ số nhiều, không bổ nghĩa cho \"access\" được."
+      ]
+     },
+     "options": [
+      "high-speed",
+      "highly-speed",
+      "speed-high",
+      "speeds"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 2,
+     "cue": "Tea, coffee, and drinking water",
+     "explain": {
+      "correct": "Câu sau liệt kê trà và cà phê, nên câu về đồ uống cho khách nối đúng mạch.",
+      "distractors": [
+       "Lịch sử tòa nhà không liên quan tới trà và cà phê ở câu sau.",
+       "Hóa đơn thuê tháng không giải thích phần đồ uống đi kèm.",
+       "Thủ tục đăng ký khách không nối với danh sách đồ uống phía sau."
+      ]
+     },
+     "options": [
+      "Refreshments can also be arranged for your guests.",
+      "The centre was built on the site of an old printing works.",
+      "Monthly tenants receive their invoices on the first working day.",
+      "Visitors must sign in at the reception desk on arrival."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 3,
+     "blank": 3,
+     "cue": "when they book",
+     "explain": {
+      "correct": "\"more than five sessions\" nghĩa là hơn năm buổi trong một tháng.",
+      "distractors": [
+       "\"much than\" không phải cụm so sánh đúng trong tiếng Anh.",
+       "\"many than\" sai cấu trúc, phải dùng \"more than\" trước số lượng.",
+       "\"most than\" sai dạng so sánh nhất, không đi với \"than\" như vậy."
+      ]
+     },
+     "options": [
+      "much than",
+      "many than",
+      "most than",
+      "more than"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 4,
+     "cue": "to arrange a",
+     "explain": {
+      "correct": "\"a short tour\" dùng tính từ \"short\" bổ nghĩa cho \"tour\".",
+      "distractors": [
+       "\"shortly\" là trạng từ chỉ thời gian, không bổ nghĩa cho danh từ.",
+       "\"shorten\" là động từ, không đứng giữa \"a\" và \"tour\".",
+       "\"shortage\" là danh từ chỉ sự thiếu hụt, sai nghĩa ở đây."
+      ]
+     },
+     "options": [
+      "short",
+      "shortly",
+      "shorten",
+      "shortage"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Our business centre has three meeting rooms available for hourly or daily rental. The largest room seats twenty people and includes a large screen, video conferencing equipment, and -----(1)----- internet access. Smaller rooms are ideal for interviews, training sessions, and private discussions.\n\n-----(2)-----. Tea, coffee, and drinking water are included in every booking, and our reception team can order lunch from nearby restaurants if you ask in advance. Parking is available in the basement for up to ten cars.\n\nRooms can be reserved online or by telephone, and regular customers receive a discount when they book -----(3)----- five sessions in a month. If you would like to view the rooms before booking, please contact the centre manager to arrange a -----(4)----- tour at a time that suits you.",
+   "title": "Meeting Rooms Available for Rent"
+  }
+ ]
+}

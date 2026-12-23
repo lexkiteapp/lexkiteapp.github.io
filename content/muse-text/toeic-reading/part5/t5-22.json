@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-631",
+   "level": "B1",
+   "skill": "passive-voice",
+   "q": "The new training schedule ------- to all staff members yesterday morning.",
+   "options": [
+    "was sent",
+    "sent",
+    "sends",
+    "sending"
+   ],
+   "answer": 0,
+   "cue": "to all staff members yesterday",
+   "explain": {
+    "correct": "Lịch trình là vật nhận hành động và mốc “yesterday” là quá khứ, nên dùng bị động “was sent”.",
+    "distractors": [
+     "“sent” là dạng chủ động, lịch trình không tự gửi đi được.",
+     "“sends” là hiện tại chủ động, sai cả thể và thì quá khứ.",
+     "“sending” là dạng V-ing, không tự làm động từ chính ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-632",
+   "level": "B1",
+   "skill": "passive-voice",
+   "q": "Our spring brochure ------- in three languages every year.",
+   "options": [
+    "prints",
+    "is printed",
+    "print",
+    "printing"
+   ],
+   "answer": 1,
+   "cue": "in three languages every year",
+   "explain": {
+    "correct": "Tờ rơi được in (bị động) và “every year” chỉ thói quen, nên dùng “is printed”.",
+    "distractors": [
+     "“prints” là chủ động, tờ rơi không tự in chính nó.",
+     "“print” là dạng nguyên mẫu, không hợp chủ ngữ số ít “brochure”.",
+     "“printing” là dạng V-ing, thiếu trợ động từ để thành câu hoàn chỉnh."
+    ]
+   }
+  },
+  {
+   "id": "T5-633",
+   "level": "B1",
+   "skill": "passive-voice",
+   "q": "Breakfast ------- in the main dining room from six to ten.",
+   "options": [
+    "served",
+    "serves",
+    "is served",
+    "serving"
+   ],
+   "answer": 2,
+   "cue": "in the main dining room",
+   "explain": {
+    "correct": "Bữa sáng được phục vụ nên dùng bị động hiện tại “is served”.",
+    "distractors": [
+     "“served” thiếu trợ động từ “is” nên chưa thành dạng bị động.",
+     "“serves” là chủ động, bữa sáng không tự phục vụ ai.",
+     "“serving” là dạng V-ing, không đứng một mình làm động từ chính."
+    ]
+   }
+  },
+  {
+   "id": "T5-634",
+   "level": "B1",
+   "skill": "passive-voice",
+   "q": "The meeting room ------- every evening after the last session.",
+   "options": [
+    "clean",
+    "cleans",
+    "cleaning",
+    "is cleaned"
+   ],
+   "answer": 3,
+   "cue": "every evening after the last session",
+   "explain": {
+    "correct": "Phòng họp được dọn mỗi tối nên dùng bị động hiện tại “is cleaned”.",
+    "distractors": [
+     "“clean” là nguyên mẫu chủ động, sai với chủ ngữ số ít.",
+     "“cleans” là chủ động, phòng họp không tự dọn được.",
+     "“cleaning” là dạng V-ing, thiếu trợ động từ đi kèm."
+    ]
+   }
+  },
+  {
+   "id": "T5-635",
+   "level": "B1",
+   "skill": "passive-voice",
+   "q": "New employees ------- a laptop on their first day at the company.",
+   "options": [
+    "are given",
+    "gives",
+    "give",
+    "giving"
+   ],
+   "answer": 0,
+   "cue": "on their first day",
+   "explain": {
+    "correct": "Nhân viên mới được cấp máy tính nên dùng bị động “are given”.",
+    "distractors": [
+     "“gives” là chủ động ngôi thứ ba số ít, sai chủ ngữ số nhiều.",
+     "“give” là chủ động, nghĩa thành nhân viên tự cấp máy, không hợp.",
+     "“giving” là dạng V-ing, không tự làm động từ chính trong câu."
+    ]
+   }
+  },
+  {
+   "id": "T5-636",
+   "level": "B1",
+   "skill": "passive-voice",
+   "q": "The hotel rooms ------- before guests arrive in the afternoon.",
+   "options": [
+    "cleans",
+    "are cleaned",
+    "clean",
+    "cleaning"
+   ],
+   "answer": 1,
+   "cue": "before guests arrive",
+   "explain": {
+    "correct": "Các phòng được dọn trước khi khách đến nên dùng “are cleaned”.",
+    "distractors": [
+     "“cleans” là chủ động số ít, sai với chủ ngữ số nhiều “rooms”.",
+     "“clean” là chủ động, phòng không tự dọn chính nó được.",
+     "“cleaning” là dạng V-ing, thiếu trợ động từ “are” phía trước."
+    ]
+   }
+  },
+  {
+   "id": "T5-637",
+   "level": "B1",
+   "skill": "passive-voice",
+   "q": "This report ------- by the sales manager last Friday.",
+   "options": [
+    "writes",
+    "write",
+    "was written",
+    "writing"
+   ],
+   "answer": 2,
+   "cue": "by the sales manager last Friday",
+   "explain": {
+    "correct": "Báo cáo được viết vào thứ Sáu tuần trước nên dùng “was written”.",
+    "distractors": [
+     "“writes” là hiện tại chủ động, mâu thuẫn mốc quá khứ “last Friday”.",
+     "“write” là nguyên mẫu, không hợp chủ ngữ và thời gian quá khứ.",
+     "“writing” là dạng V-ing, không tự làm động từ chính ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-638",
+   "level": "B1",
+   "skill": "passive-voice",
+   "q": "Visitors ------- to wear a badge inside the factory.",
+   "options": [
+    "asks",
+    "ask",
+    "asking",
+    "are asked"
+   ],
+   "answer": 3,
+   "cue": "to wear a badge inside the factory",
+   "explain": {
+    "correct": "Khách được yêu cầu đeo thẻ nên dùng bị động “are asked”.",
+    "distractors": [
+     "“asks” là chủ động số ít, sai với chủ ngữ số nhiều “visitors”.",
+     "“ask” là chủ động, nghĩa thành khách tự yêu cầu, không hợp ngữ cảnh.",
+     "“asking” là dạng V-ing, thiếu trợ động từ để thành câu hoàn chỉnh."
+    ]
+   }
+  },
+  {
+   "id": "T5-639",
+   "level": "B1",
+   "skill": "passive-voice",
+   "q": "Passengers ------- to arrive at the airport two hours before departure.",
+   "options": [
+    "are advised",
+    "advise",
+    "advises",
+    "advising"
+   ],
+   "answer": 0,
+   "cue": "two hours before departure",
+   "explain": {
+    "correct": "Hành khách được khuyên đến sớm nên dùng bị động “are advised”.",
+    "distractors": [
+     "“advise” là chủ động, nghĩa thành hành khách đi khuyên người khác.",
+     "“advises” là chủ động số ít, sai với chủ ngữ số nhiều.",
+     "“advising” là dạng V-ing, không tự làm động từ chính trong câu."
+    ]
+   }
+  },
+  {
+   "id": "T5-640",
+   "level": "B2",
+   "skill": "passive-voice",
+   "q": "The new policy will ------- at the staff meeting next Monday.",
+   "options": [
+    "announce",
+    "be announced",
+    "announces",
+    "announcing"
+   ],
+   "answer": 1,
+   "cue": "at the staff meeting next Monday",
+   "explain": {
+    "correct": "Sau “will” cần “be + phân từ” cho bị động tương lai: “be announced”.",
+    "distractors": [
+     "“announce” là chủ động, chính sách không tự thông báo được.",
+     "“announces” là hiện tại ngôi thứ ba, không đi sau “will”.",
+     "“announcing” là dạng V-ing, không hợp cấu trúc sau “will”."
+    ]
+   }
+  },
+  {
+   "id": "T5-641",
+   "level": "B2",
+   "skill": "passive-voice",
+   "q": "All applications must ------- before the end of this month.",
+   "options": [
+    "submit",
+    "submits",
+    "be submitted",
+    "submitting"
+   ],
+   "answer": 2,
+   "cue": "before the end of this month",
+   "explain": {
+    "correct": "Đơn được nộp nên sau “must” dùng bị động “be submitted”.",
+    "distractors": [
+     "“submit” là chủ động, đơn không tự nộp chính nó được.",
+     "“submits” là hiện tại ngôi thứ ba, không đi sau động từ khuyết thiếu.",
+     "“submitting” là dạng V-ing, sai cấu trúc sau “must”."
+    ]
+   }
+  },
+  {
+   "id": "T5-642",
+   "level": "B2",
+   "skill": "passive-voice",
+   "q": "The damaged printer ------- by a technician tomorrow morning.",
+   "options": [
+    "will repair",
+    "repairs",
+    "repairing",
+    "will be repaired"
+   ],
+   "answer": 3,
+   "cue": "by a technician tomorrow morning",
+   "explain": {
+    "correct": "Máy in được sửa vào sáng mai nên dùng bị động tương lai “will be repaired”.",
+    "distractors": [
+     "“will repair” là chủ động, máy in không tự sửa chính nó.",
+     "“repairs” là hiện tại chủ động, mâu thuẫn mốc “tomorrow morning”.",
+     "“repairing” là dạng V-ing, thiếu trợ động từ đi kèm."
+    ]
+   }
+  },
+  {
+   "id": "T5-643",
+   "level": "B2",
+   "skill": "passive-voice",
+   "q": "The survey results have already ------- to the marketing department.",
+   "options": [
+    "been sent",
+    "being sent",
+    "be sent",
+    "sent"
+   ],
+   "answer": 0,
+   "cue": "to the marketing department",
+   "explain": {
+    "correct": "Kết quả đã được gửi nên dùng bị động hoàn thành “have already been sent”.",
+    "distractors": [
+     "“being sent” không đi sau “have” trong cấu trúc hoàn thành này.",
+     "“be sent” thiếu “been” sau “have” nên sai cấu trúc hoàn thành.",
+     "“sent” là chủ động, kết quả không tự gửi đi được."
+    ]
+   }
+  },
+  {
+   "id": "T5-644",
+   "level": "B2",
+   "skill": "passive-voice",
+   "q": "While the office was being renovated, employees ------- to work from home.",
+   "options": [
+    "asked",
+    "were asked",
+    "ask",
+    "asking"
+   ],
+   "answer": 1,
+   "cue": "While the office was being renovated",
+   "explain": {
+    "correct": "Nhân viên được yêu cầu làm tại nhà trong quá khứ nên dùng “were asked”.",
+    "distractors": [
+     "“asked” là chủ động, nghĩa thành nhân viên đi yêu cầu người khác.",
+     "“ask” là hiện tại nguyên mẫu, mâu thuẫn bối cảnh quá khứ.",
+     "“asking” là dạng V-ing, thiếu trợ động từ phía trước."
+    ]
+   }
+  },
+  {
+   "id": "T5-645",
+   "level": "B2",
+   "skill": "passive-voice",
+   "q": "The annual health check ------- for all employees next month.",
+   "options": [
+    "will organize",
+    "organizes",
+    "will be organized",
+    "organizing"
+   ],
+   "answer": 2,
+   "cue": "for all employees next month",
+   "explain": {
+    "correct": "Buổi khám được tổ chức vào tháng tới nên dùng “will be organized”.",
+    "distractors": [
+     "“will organize” là chủ động, buổi khám không tự tổ chức được.",
+     "“organizes” là hiện tại chủ động, mâu thuẫn mốc “next month”.",
+     "“organizing” là dạng V-ing, không tự làm động từ chính ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-646",
+   "level": "B2",
+   "skill": "passive-voice",
+   "q": "Invoices that are paid late ------- an additional fee under the new rules.",
+   "options": [
+    "charge",
+    "charges",
+    "charging",
+    "are charged"
+   ],
+   "answer": 3,
+   "cue": "under the new rules",
+   "explain": {
+    "correct": "Hoá đơn nộp muộn bị tính thêm phí nên dùng bị động “are charged”.",
+    "distractors": [
+     "“charge” là chủ động, hoá đơn không tự tính phí được.",
+     "“charges” là chủ động số ít, sai với chủ ngữ số nhiều “invoices”.",
+     "“charging” là dạng V-ing, thiếu trợ động từ đi kèm."
+    ]
+   }
+  },
+  {
+   "id": "T5-647",
+   "level": "B2",
+   "skill": "passive-voice",
+   "q": "The conference venue had ------- months before the event took place.",
+   "options": [
+    "been booked",
+    "book",
+    "books",
+    "booking"
+   ],
+   "answer": 0,
+   "cue": "months before the event",
+   "explain": {
+    "correct": "Địa điểm đã được đặt trước sự kiện nên dùng “had been booked”.",
+    "distractors": [
+     "“book” là nguyên mẫu, không đi sau “had” trong cấu trúc hoàn thành.",
+     "“books” là hiện tại ngôi thứ ba, sai cấu trúc sau “had”.",
+     "“booking” là dạng V-ing, thiếu “been” để thành bị động hoàn thành."
+    ]
+   }
+  },
+  {
+   "id": "T5-648",
+   "level": "B2",
+   "skill": "passive-voice",
+   "q": "Room keys must ------- at the front desk when guests check out.",
+   "options": [
+    "return",
+    "be returned",
+    "returns",
+    "returning"
+   ],
+   "answer": 1,
+   "cue": "at the front desk",
+   "explain": {
+    "correct": "Chìa khoá phải được trả lại nên sau “must” dùng “be returned”.",
+    "distractors": [
+     "“return” là chủ động, chìa khoá không tự quay lại quầy được.",
+     "“returns” là hiện tại ngôi thứ ba, không đi sau “must”.",
+     "“returning” là dạng V-ing, sai cấu trúc sau động từ khuyết thiếu."
+    ]
+   }
+  },
+  {
+   "id": "T5-649",
+   "level": "B2",
+   "skill": "passive-voice",
+   "q": "The new advertisement ------- on television during the evening news last night.",
+   "options": [
+    "showed",
+    "shows",
+    "was shown",
+    "showing"
+   ],
+   "answer": 2,
+   "cue": "during the evening news last night",
+   "explain": {
+    "correct": "Quảng cáo được chiếu tối qua nên dùng bị động quá khứ “was shown”.",
+    "distractors": [
+     "“showed” là chủ động quá khứ, quảng cáo không tự chiếu chính nó.",
+     "“shows” là hiện tại chủ động, mâu thuẫn mốc “last night”.",
+     "“showing” là dạng V-ing, thiếu trợ động từ phía trước."
+    ]
+   }
+  },
+  {
+   "id": "T5-650",
+   "level": "B2",
+   "skill": "passive-voice",
+   "q": "Safety training ------- to all new factory workers before they start work.",
+   "options": [
+    "provides",
+    "provide",
+    "providing",
+    "is provided"
+   ],
+   "answer": 3,
+   "cue": "to all new factory workers",
+   "explain": {
+    "correct": "Khoá huấn luyện được cung cấp cho công nhân nên dùng “is provided”.",
+    "distractors": [
+     "“provides” là chủ động, khoá huấn luyện không tự cung cấp chính nó.",
+     "“provide” là nguyên mẫu, không hợp chủ ngữ số ít “training”.",
+     "“providing” là dạng V-ing, không tự làm động từ chính trong câu."
+    ]
+   }
+  },
+  {
+   "id": "T5-651",
+   "level": "B2",
+   "skill": "passive-voice",
+   "q": "The budget proposal is currently ------- by the finance committee.",
+   "options": [
+    "being reviewed",
+    "review",
+    "reviews",
+    "reviewing"
+   ],
+   "answer": 0,
+   "cue": "by the finance committee",
+   "explain": {
+    "correct": "Đề xuất đang được xem xét nên dùng bị động tiếp diễn “being reviewed”.",
+    "distractors": [
+     "“review” là nguyên mẫu, không đi sau “is currently” ở đây.",
+     "“reviews” là hiện tại ngôi thứ ba, sai cấu trúc sau “is”.",
+     "“reviewing” là chủ động tiếp diễn, đề xuất không tự xem xét được."
+    ]
+   }
+  },
+  {
+   "id": "T5-652",
+   "level": "C1",
+   "skill": "passive-voice",
+   "q": "Had the contract been signed earlier, the equipment ------- delivered before the holiday season.",
+   "options": [
+    "would deliver",
+    "would have been delivered",
+    "will be delivered",
+    "delivers"
+   ],
+   "answer": 1,
+   "cue": "Had the contract been signed earlier",
+   "explain": {
+    "correct": "Câu điều kiện loại ba bị động cần “would have been delivered”.",
+    "distractors": [
+     "“would deliver” là chủ động, thiết bị không tự giao chính nó.",
+     "“will be delivered” là tương lai thật, không hợp điều kiện loại ba.",
+     "“delivers” là hiện tại chủ động, sai cả thể và cấu trúc điều kiện."
+    ]
+   }
+  },
+  {
+   "id": "T5-653",
+   "level": "C1",
+   "skill": "passive-voice",
+   "q": "The report, which ------- by an independent auditor, revealed several errors in the accounts.",
+   "options": [
+    "prepared",
+    "prepares",
+    "was prepared",
+    "preparing"
+   ],
+   "answer": 2,
+   "cue": "by an independent auditor",
+   "explain": {
+    "correct": "Báo cáo được kiểm toán viên lập nên mệnh đề quan hệ dùng “was prepared”.",
+    "distractors": [
+     "“prepared” là chủ động quá khứ, báo cáo không tự lập chính nó.",
+     "“prepares” là hiện tại chủ động, sai thể và không hợp mạch quá khứ.",
+     "“preparing” là dạng V-ing, không tự làm động từ chính của mệnh đề."
+    ]
+   }
+  },
+  {
+   "id": "T5-654",
+   "level": "C1",
+   "skill": "passive-voice",
+   "q": "Only candidates who ------- by two referees will be invited to interview.",
+   "options": [
+    "recommend",
+    "recommends",
+    "recommending",
+    "are recommended"
+   ],
+   "answer": 3,
+   "cue": "by two referees",
+   "explain": {
+    "correct": "Ứng viên được giới thiệu bởi người tham chiếu nên dùng “are recommended”.",
+    "distractors": [
+     "“recommend” là chủ động, ứng viên không tự giới thiệu chính mình ở đây.",
+     "“recommends” là chủ động số ít, sai với chủ ngữ số nhiều “candidates”.",
+     "“recommending” là dạng V-ing, thiếu trợ động từ trong mệnh đề quan hệ."
+    ]
+   }
+  },
+  {
+   "id": "T5-655",
+   "level": "C1",
+   "skill": "passive-voice",
+   "q": "The new regulations require that all safety incidents ------- within twenty-four hours.",
+   "options": [
+    "be reported",
+    "report",
+    "reports",
+    "reporting"
+   ],
+   "answer": 0,
+   "cue": "within twenty-four hours",
+   "explain": {
+    "correct": "Sau “require that” dùng giả định bị động “be reported”.",
+    "distractors": [
+     "“report” là chủ động, sự cố không tự báo cáo chính nó được.",
+     "“reports” là hiện tại ngôi thứ ba, sai cấu trúc giả định sau “require”.",
+     "“reporting” là dạng V-ing, không hợp vị trí động từ chính của mệnh đề."
+    ]
+   }
+  },
+  {
+   "id": "T5-656",
+   "level": "C1",
+   "skill": "passive-voice",
+   "q": "By the time the guests arrived, the banquet hall had already ------- with flowers and candles.",
+   "options": [
+    "decorate",
+    "been decorated",
+    "decorates",
+    "decorating"
+   ],
+   "answer": 1,
+   "cue": "By the time the guests arrived",
+   "explain": {
+    "correct": "Sảnh đã được trang trí trước khi khách đến nên dùng “had already been decorated”.",
+    "distractors": [
+     "“decorate” là nguyên mẫu, không đi sau “had” trong cấu trúc hoàn thành.",
+     "“decorates” là hiện tại ngôi thứ ba, sai cấu trúc sau “had already”.",
+     "“decorating” là dạng V-ing, thiếu “been” để thành bị động hoàn thành."
+    ]
+   }
+  },
+  {
+   "id": "T5-657",
+   "level": "C1",
+   "skill": "passive-voice",
+   "q": "The software update, scheduled for release next week, ------- automatically on all company computers.",
+   "options": [
+    "install",
+    "installs",
+    "will be installed",
+    "installing"
+   ],
+   "answer": 2,
+   "cue": "scheduled for release next week",
+   "explain": {
+    "correct": "Bản cập nhật sẽ được cài vào tuần tới nên dùng “will be installed”.",
+    "distractors": [
+     "“install” là nguyên mẫu chủ động, không hợp chủ ngữ số ít.",
+     "“installs” là hiện tại chủ động, mâu thuẫn mốc “next week”.",
+     "“installing” là dạng V-ing, thiếu trợ động từ phía trước."
+    ]
+   }
+  },
+  {
+   "id": "T5-658",
+   "level": "C1",
+   "skill": "passive-voice",
+   "q": "No decision ------- until the board has reviewed the final figures.",
+   "options": [
+    "makes",
+    "make",
+    "making",
+    "will be made"
+   ],
+   "answer": 3,
+   "cue": "until the board has reviewed",
+   "explain": {
+    "correct": "Quyết định sẽ được đưa ra sau khi hội đồng xem xét nên dùng “will be made”.",
+    "distractors": [
+     "“makes” là chủ động số ít, quyết định không tự tạo ra chính nó.",
+     "“make” là nguyên mẫu, không hợp chủ ngữ “decision” ở vị trí này.",
+     "“making” là dạng V-ing, không tự làm động từ chính trong câu."
+    ]
+   }
+  },
+  {
+   "id": "T5-659",
+   "level": "C1",
+   "skill": "passive-voice",
+   "q": "The historic hotel, built in 1920, ------- several times to meet modern safety standards.",
+   "options": [
+    "has been renovated",
+    "renovate",
+    "renovates",
+    "renovating"
+   ],
+   "answer": 0,
+   "cue": "to meet modern safety standards",
+   "explain": {
+    "correct": "Khách sạn đã được cải tạo nhiều lần nên dùng “has been renovated”.",
+    "distractors": [
+     "“renovate” là nguyên mẫu, không hợp chủ ngữ số ít “hotel”.",
+     "“renovates” là hiện tại chủ động, khách sạn không tự cải tạo chính nó.",
+     "“renovating” là dạng V-ing, thiếu trợ động từ để thành câu hoàn chỉnh."
+    ]
+   }
+  },
+  {
+   "id": "T5-660",
+   "level": "C1",
+   "skill": "passive-voice",
+   "q": "Applicants are advised that incomplete forms ------- and will need to be resubmitted.",
+   "options": [
+    "will return",
+    "will be returned",
+    "return",
+    "returning"
+   ],
+   "answer": 1,
+   "cue": "will need to be resubmitted",
+   "explain": {
+    "correct": "Hồ sơ thiếu sẽ bị trả lại nên dùng bị động tương lai “will be returned”.",
+    "distractors": [
+     "“will return” là chủ động, hồ sơ không tự quay lại được.",
+     "“return” là hiện tại nguyên mẫu, không song song với “will need” phía sau.",
+     "“returning” là dạng V-ing, không tự làm động từ chính của mệnh đề."
+    ]
+   }
+  }
+ ]
+}

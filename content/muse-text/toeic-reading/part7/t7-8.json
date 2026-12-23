@@ -1,0 +1,349 @@
+{
+ "texts": [
+  {
+   "id": "T7-056",
+   "kind": "announcement",
+   "level": "B1",
+   "questions": [
+    {
+     "answer": 0,
+     "cue": "request a short extension for the quarterly sales report",
+     "explain": {
+      "correct": "Người viết chủ yếu xin thêm thời gian để hoàn thành báo cáo bán hàng quý.",
+      "distractors": [
+       "Báo cáo chưa nộp nên bài không công bố kết quả bán hàng nào.",
+       "Bài không đề nghị các văn phòng khu vực tuyển thêm nhân viên.",
+       "Người viết không mời bà Hart tới cuộc họp nào vào thứ Sáu."
+      ]
+     },
+     "options": [
+      "To request more time to finish a report",
+      "To announce the results of a sales report",
+      "To ask regional offices for new staff",
+      "To invite Ms. Hart to a Friday meeting"
+     ],
+     "q": "What is the main purpose of the announcement?",
+     "type": "purpose"
+    },
+    {
+     "answer": 1,
+     "cue": "Two regional offices have not yet sent their final figures",
+     "explain": {
+      "correct": "Báo cáo chưa xong vì hai văn phòng khu vực chưa gửi số liệu cuối cùng.",
+      "distractors": [
+       "Phần còn lại của báo cáo đã xong, không phải chưa bắt đầu phần cuối.",
+       "Bà Hart không yêu cầu viết báo cáo dài hơn trong bài này.",
+       "Bài không nói số liệu bán hàng bị mất vào tuần trước."
+      ]
+     },
+     "options": [
+      "Daniel has not started the final section",
+      "Two offices have not sent their final figures",
+      "Ms. Hart asked for a longer report",
+      "The sales figures were lost last week"
+     ],
+     "q": "Why is the report not complete yet?",
+     "type": "detail"
+    },
+    {
+     "answer": 2,
+     "cue": "send you a brief progress update on Friday afternoon",
+     "explain": {
+      "correct": "Chiều thứ Sáu Daniel sẽ gửi bà Hart bản cập nhật ngắn về tiến độ.",
+      "distractors": [
+       "Báo cáo hoàn chỉnh dự kiến nộp sáng thứ Ba, không phải thứ Sáu.",
+       "Bài không nói Daniel sẽ tới thăm hai văn phòng khu vực.",
+       "Daniel đang hoàn thiện báo cáo hiện tại, không bắt đầu báo cáo mới."
+      ]
+     },
+     "options": [
+      "Submit the completed quarterly report",
+      "Visit the two regional offices",
+      "Send Ms. Hart a progress update",
+      "Start writing a new sales report"
+     ],
+     "q": "What will Daniel most likely do on Friday afternoon?",
+     "type": "inference"
+    }
+   ],
+   "text": "ANNOUNCEMENT\nTo: Ms. Hart, Project Manager\nFrom: Daniel Reed, Sales Analyst\nSubject: Request to Extend the Report Deadline\n\nDear Ms. Hart,\n\nI am writing to request a short extension for the quarterly sales report, which is due this Friday. Two regional offices have not yet sent their final figures, and I need their numbers to complete the last section accurately. The rest of the report is already finished.\n\nIf possible, I would like to submit the report on Tuesday morning instead. This will give the offices enough time to check their data and allow me to review the full document carefully. I will send you a brief progress update on Friday afternoon.\n\nThank you for your understanding.\n\nBest regards,\nDaniel",
+   "title": "Request for Report Deadline Extension"
+  },
+  {
+   "id": "T7-057",
+   "kind": "email",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 3,
+     "cue": "announce a special weekend sale on selected home goods",
+     "explain": {
+      "correct": "Email chủ yếu quảng bá đợt giảm giá đồ gia dụng vào cuối tuần.",
+      "distractors": [
+       "Email chỉ nhắc ưu đãi thành viên, không hướng dẫn cách tham gia.",
+       "Bài không xin lỗi về việc giao hàng chậm nào cả.",
+       "Nhân viên bổ sung đã có sẵn, cửa hàng không tuyển thêm người."
+      ]
+     },
+     "options": [
+      "To explain how to join a loyalty program",
+      "To apologize for a delayed delivery",
+      "To recruit extra staff for the weekend",
+      "To promote a weekend sale on home goods"
+     ],
+     "q": "What is the main purpose of the email?",
+     "type": "purpose"
+    },
+    {
+     "answer": 0,
+     "cue": "available for only $72 during the sale",
+     "explain": {
+      "correct": "Bộ chảo thép không gỉ sẽ có giá 72 đô la trong đợt giảm giá.",
+      "distractors": [
+       "Bài không nhắc mức giá 95 đô la cho bộ chảo này.",
+       "120 đô la là giá thường ngày, không phải giá khuyến mãi.",
+       "40 là phần trăm giảm tối đa, không phải giá của bộ chảo."
+      ]
+     },
+     "options": [
+      "$72",
+      "$95",
+      "$120",
+      "$40"
+     ],
+     "q": "How much will the stainless steel pan set cost during the sale?",
+     "type": "detail"
+    },
+    {
+     "answer": 1,
+     "cue": "discounted items cannot be reserved by phone",
+     "explain": {
+      "correct": "Hàng giảm giá không thể giữ trước qua điện thoại nên phương án này sai.",
+      "distractors": [
+       "Đợt giảm giá đúng là diễn ra từ thứ Sáu tới Chủ nhật.",
+       "Thành viên thân thiết đúng là được giảm thêm 5 phần trăm.",
+       "Cửa hàng đúng là đóng cửa lúc 9 giờ tối mỗi ngày."
+      ]
+     },
+     "options": [
+      "It runs from Friday to Sunday.",
+      "Customers can reserve discounted items by phone.",
+      "Loyalty members receive an extra discount.",
+      "The store closes at 9 p.m. each day."
+     ],
+     "q": "Which of the following is NOT true about the sale?",
+     "type": "not-true"
+    }
+   ],
+   "text": "From: Bright Living Store\nTo: Valued Customers\nSubject: Weekend Sale on Home Goods\n\nDear customers,\n\nBright Living is pleased to announce a special weekend sale on selected home goods. From Friday to Sunday, shoppers can save up to 40 percent on cookware, bedding, lamps, and storage boxes. Our popular stainless steel pan set, normally priced at $120, will be available for only $72 during the sale.\n\nThe store will open from 9 a.m. to 9 p.m. each day, and extra staff will be available to help customers compare products. Members of our loyalty program will receive an additional 5 percent discount at checkout. Please note that discounted items cannot be reserved by phone, so early arrival is recommended for the best selection.\n\nWe look forward to seeing you this weekend.\n\nThe Bright Living Team",
+   "title": "Home Goods Sale This Weekend"
+  },
+  {
+   "id": "T7-058",
+   "kind": "advertisement",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 2,
+     "cue": "have all guests in the lobby by 8:15",
+     "explain": {
+      "correct": "Khách cần có mặt ở sảnh trước 8 giờ 15 để kịp lên xe.",
+      "distractors": [
+       "7 giờ sáng là giờ mở cửa văn phòng, không phải giờ tập trung.",
+       "8 giờ 30 là giờ xe rời khách sạn, không phải giờ có mặt ở sảnh.",
+       "10 giờ tối là giờ đóng cửa văn phòng của công ty du lịch."
+      ]
+     },
+     "options": [
+      "At 7:00",
+      "At 8:30",
+      "At 8:15",
+      "At 10:00"
+     ],
+     "q": "What time should guests be in the lobby?",
+     "type": "detail"
+    },
+    {
+     "answer": 3,
+     "cue": "Harbor Tours coordinates every detail so your guests can relax",
+     "explain": {
+      "correct": "Quảng cáo chủ yếu giới thiệu dịch vụ phối hợp lịch trình cho đoàn khách.",
+      "distractors": [
+       "Bữa sáng chỉ được nhắc trong tin nhắn, không phải thực đơn mới.",
+       "Bài không đăng tin tuyển tài xế cho xe du lịch nào cả.",
+       "Giao thông chỉ là lý do điều chỉnh lịch, không phải tin tức chính."
+      ]
+     },
+     "options": [
+      "To announce a new hotel breakfast menu",
+      "To hire drivers for tour buses",
+      "To report traffic delays in the city",
+      "To promote tour coordination services for groups"
+     ],
+     "q": "What is the main purpose of the advertisement?",
+     "type": "purpose"
+    },
+    {
+     "answer": 0,
+     "cue": "Breakfast will open thirty minutes early for your group",
+     "explain": {
+      "correct": "Khách sạn mở bữa sáng sớm hơn ba mươi phút để phục vụ đoàn khách.",
+      "distractors": [
+       "Bữa sáng vẫn phục vụ, chỉ mở sớm hơn cho đoàn khách này.",
+       "Paul là tài xế, Sara không lái xe buýt vào sáng hôm sau.",
+       "Sara không yêu cầu đoàn trả phòng sớm trong tin nhắn của mình."
+      ]
+     },
+     "options": [
+      "The hotel is adjusting breakfast for the tour group.",
+      "The hotel has cancelled breakfast for all guests.",
+      "Sara will drive the bus the next morning.",
+      "Sara wants the group to check out early."
+     ],
+     "q": "What can be inferred about Sara's message?",
+     "type": "inference"
+    }
+   ],
+   "text": "SMOOTH SCHEDULES FOR TOUR GROUPS\n\nPlanning a trip for a large group? Harbor Tours coordinates every detail so your guests can relax. Our coordinators confirm hotel check-in times, reserve restaurant tables, and adjust the daily schedule when traffic or weather causes delays.\n\nRecent group messages show how it works: \"The bus will leave the hotel at 8:30,\" wrote guide Mina. \"Please have all guests in the lobby by 8:15.\" Driver Paul replied, \"I will park beside the main entrance.\" Hotel manager Sara added, \"Breakfast will open thirty minutes early for your group.\"\n\nGroup packages start at $45 per person per day. Our office is open daily from 7 a.m. to 10 p.m. Contact Harbor Tours today and let us keep your whole group on schedule.",
+   "title": "Smooth Schedules for Tour Groups"
+  },
+  {
+   "id": "T7-059",
+   "kind": "notice",
+   "level": "C1",
+   "questions": [
+    {
+     "answer": 1,
+     "cue": "will extend its opening hours from next month",
+     "explain": {
+      "correct": "Thông báo chủ yếu nói thư viện cộng đồng sẽ kéo dài giờ mở cửa.",
+      "distractors": [
+       "Bài không đề cập kế hoạch xây thư viện cộng đồng mới nào.",
+       "Tiếng ồn chỉ là lo ngại phụ, không phải nội dung chính của bài.",
+       "Bài không giới thiệu bộ sưu tập sách mới dành cho học sinh."
+      ]
+     },
+     "options": [
+      "A plan to build a new community library",
+      "Longer opening hours at a community library",
+      "Complaints about noise near a library",
+      "A new collection of books for students"
+     ],
+     "q": "What is the notice mainly about?",
+     "type": "main-idea"
+    },
+    {
+     "answer": 2,
+     "cue": "support students and shift workers",
+     "explain": {
+      "correct": "Giờ mở cửa mới đặc biệt hỗ trợ học sinh và người làm theo ca.",
+      "distractors": [
+       "Bài không nói thay đổi này nhằm phục vụ khách du lịch ven sông.",
+       "Sự kiện ngoài trời vẫn kết thúc sớm, không phải đối tượng hỗ trợ chính.",
+       "Cư dân gần đó lo về tiếng ồn, không phải nhóm được hỗ trợ chính."
+      ]
+     },
+     "options": [
+      "Tourists visiting the riverside area",
+      "Writers holding outdoor events",
+      "Students and shift workers",
+      "Residents living on nearby streets"
+     ],
+     "q": "Who is the change particularly intended to support?",
+     "type": "detail"
+    },
+    {
+     "answer": 3,
+     "cue": "reviewed after six months to determine whether visitor demand",
+     "explain": {
+      "correct": "Sau sáu tháng thư viện sẽ đánh giá nhu cầu để quyết định lịch mới.",
+      "distractors": [
+       "Bài không nói phòng đọc sẽ đóng cửa sau sáu tháng thử nghiệm.",
+       "Lịch mới chưa chắc thành cố định vì còn phải đánh giá nhu cầu.",
+       "Bốn mươi là số ghế khu học tập, không phải số nhân viên mới."
+      ]
+     },
+     "options": [
+      "The library will close its reading rooms.",
+      "Sunday hours will definitely become permanent.",
+      "Forty new staff members will be recruited.",
+      "The new schedule will be reviewed for demand."
+     ],
+     "q": "What will happen after six months?",
+     "type": "inference"
+    }
+   ],
+   "text": "NOTICE: COMMUNITY LIBRARY EXTENDS ITS HOURS\n\nThe Riverside Community Library will extend its opening hours from next month, following a year of rising visitor numbers and repeated requests from local residents. The reading rooms, which currently close at 6 p.m. on weekdays, will remain open until 9 p.m. from Monday to Thursday, while Sunday hours will be introduced for the first time.\n\nLibrary director Helen Marsh explained that the change is intended particularly to support students and shift workers who cannot visit during the day. Additional staff have been recruited, and a new evening study area with forty seats will open on the second floor. Although some residents raised concerns about noise in the surrounding streets, the library has promised that outdoor events will still finish by 8 p.m.\n\nThe extended schedule will be reviewed after six months to determine whether visitor demand justifies making it permanent.",
+   "title": "Community Library Extends Its Hours"
+  },
+  {
+   "id": "T7-060",
+   "kind": "memo",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 0,
+     "cue": "confirm that your lease for Apartment 4B has been renewed",
+     "explain": {
+      "correct": "Bản ghi nhớ chủ yếu xác nhận hợp đồng thuê căn hộ đã được gia hạn.",
+      "distractors": [
+       "Bài nói rõ không cần đặt cọc thêm vào thời điểm này.",
+       "Bài không thông báo việc sửa chữa nào ở căn hộ 4B.",
+       "Căn hộ được gia hạn cho người thuê hiện tại, không chào thuê mới."
+      ]
+     },
+     "options": [
+      "To confirm the renewal of a lease",
+      "To ask tenants to pay a new deposit",
+      "To announce repairs to Apartment 4B",
+      "To offer an apartment to new tenants"
+     ],
+     "q": "What is the main purpose of the memo?",
+     "type": "purpose"
+    },
+    {
+     "answer": 1,
+     "cue": "beginning on April 1 and ending on March 31",
+     "explain": {
+      "correct": "Hợp đồng thuê gia hạn bắt đầu vào ngày 1 tháng 4.",
+      "distractors": [
+       "Ngày 3 tháng 3 là ngày viết bản ghi nhớ xác nhận này.",
+       "Ngày 31 tháng 3 năm sau là ngày hợp đồng gia hạn kết thúc.",
+       "Mười hai tháng là thời hạn thuê, không phải ngày bắt đầu."
+      ]
+     },
+     "options": [
+      "On March 3",
+      "On April 1",
+      "On March 31",
+      "In twelve months"
+     ],
+     "q": "When does the renewed lease begin?",
+     "type": "detail"
+    },
+    {
+     "answer": 2,
+     "cue": "signed renewal agreement is enclosed for your records",
+     "explain": {
+      "correct": "“Enclosed” ở đây nghĩa là được gửi kèm theo bản ghi nhớ này.",
+      "distractors": [
+       "Từ này không có nghĩa bị khóa bên trong căn hộ của người thuê.",
+       "Hợp đồng đã ký nhưng “enclosed” không có nghĩa được ký bởi hai người.",
+       "Bản sao được gửi cho người thuê, không giữ tại văn phòng quản lý."
+      ]
+     },
+     "options": [
+      "locked inside the apartment",
+      "signed by both tenants",
+      "included with this message",
+      "kept at the management office"
+     ],
+     "q": "The word \"enclosed\" in the memo is closest in meaning to",
+     "type": "vocab"
+    }
+   ],
+   "text": "MEMORANDUM\nTo: Mr. and Mrs. Lopez, Apartment 4B\nFrom: Greenfield Property Management\nDate: March 3\nSubject: Confirmation of Lease Renewal\n\nDear Mr. and Mrs. Lopez,\n\nWe are pleased to confirm that your lease for Apartment 4B has been renewed for another twelve months, beginning on April 1 and ending on March 31 of the following year. The monthly rent will remain $950, and all other terms of your current agreement will stay the same.\n\nA copy of the signed renewal agreement is enclosed for your records. No additional deposit is required at this time. If any of your contact details change during the new lease period, please inform our office within two weeks so that we can update our files.\n\nThank you for choosing to stay with Greenfield. We appreciate having you as tenants and will continue to maintain the building to a high standard.",
+   "title": "Lease Renewal Confirmation for Tenants"
+  }
+ ]
+}

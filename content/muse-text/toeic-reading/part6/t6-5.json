@@ -1,0 +1,449 @@
+{
+ "texts": [
+  {
+   "id": "T6-041",
+   "level": "B1",
+   "kind": "memo",
+   "title": "Warehouse Moves to Riverside Road",
+   "text": "Our main warehouse will move to a larger building on Riverside Road next month. The new site has wider loading bays and more space for seasonal stock. All deliveries should go to the new address -----(1)----- Monday, June 9.\n\n-----(2)-----. As a result, regular orders will still leave on time during the change. Please label every pallet clearly so staff can find items quickly in the new aisles.\n\nPlease update your records -----(3)----- the new address before sending any returns. Thank you for your patience while we make this change. We expect the larger site to help us serve you -----(4)----- in the months ahead.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "from",
+      "between",
+      "under",
+      "across"
+     ],
+     "answer": 0,
+     "cue": "go to the new address",
+     "explain": {
+      "correct": "\"from Monday\" chỉ thời điểm bắt đầu áp dụng địa chỉ mới.",
+      "distractors": [
+       "\"between\" cần hai mốc hoặc hai vật, không hợp ở đây.",
+       "\"under Monday\" sai cách dùng giới từ chỉ thời gian.",
+       "\"across\" chỉ băng qua bề mặt, không chỉ thời điểm bắt đầu."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "sentence",
+     "options": [
+      "The staff cafeteria will introduce a new lunch menu next week.",
+      "Suppliers are invited to tour the building on Friday afternoon.",
+      "Most stock will be transferred over the weekend before the move.",
+      "Parking permits for visitors will be available at the front desk."
+     ],
+     "answer": 2,
+     "cue": "regular orders will still leave on time",
+     "explain": {
+      "correct": "Câu sau nói đơn hàng vẫn gửi đúng giờ, nên việc chuyển kho cuối tuần là mạch đúng.",
+      "distractors": [
+       "Thực đơn trưa mới không giải thích việc đơn hàng đúng giờ.",
+       "Lời mời tham quan không nối được với câu sau.",
+       "Giấy phép đỗ xe không liên quan tới tiến độ giao hàng."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "from",
+      "with",
+      "between",
+      "across"
+     ],
+     "answer": 1,
+     "cue": "update your records",
+     "explain": {
+      "correct": "\"update records with\" nghĩa là cập nhật hồ sơ bằng thông tin mới.",
+      "distractors": [
+       "\"from\" chỉ nguồn gốc, không hợp với việc cập nhật hồ sơ.",
+       "\"between\" cần hai phía, không diễn tả thông tin được thêm vào.",
+       "\"across\" chỉ băng qua, không hợp cấu trúc này."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "quick",
+      "quickness",
+      "more quick",
+      "more quickly"
+     ],
+     "answer": 3,
+     "cue": "help us serve you",
+     "explain": {
+      "correct": "Sau động từ \"serve\" cần trạng từ so sánh \"more quickly\".",
+      "distractors": [
+       "\"quick\" là tính từ, không bổ nghĩa cho động từ \"serve\".",
+       "\"quickness\" là danh từ, không đứng ở vị trí này.",
+       "\"more quick\" không phải dạng so sánh chuẩn của trạng từ này."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-042",
+   "level": "B2",
+   "kind": "advertisement",
+   "title": "Simpler Refunds Starting This Spring",
+   "text": "Shopping with us is about to become even easier. From April 1, customers may return unused items within 60 days instead of 30. To receive a refund, simply present your receipt -----(1)----- the service desk in any store.\n\nRefunds will be paid to the original payment method within five working days. Items bought online may also be returned -----(2)----- mail using the free label available in your account.\n\n-----(3)-----. This change helps us process returns faster and keep prices fair for everyone. Sale items remain eligible for exchange, but they cannot be refunded unless they are -----(4)-----. Visit us soon and shop with confidence.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "below",
+      "at",
+      "between",
+      "across"
+     ],
+     "answer": 1,
+     "cue": "present your receipt",
+     "explain": {
+      "correct": "\"at the service desk\" chỉ đúng nơi xuất trình biên lai.",
+      "distractors": [
+       "\"below\" nghĩa ở phía dưới, không hợp vị trí quầy dịch vụ.",
+       "\"between\" cần hai vật ở hai phía, không hợp ở đây.",
+       "\"across\" chỉ băng qua, không diễn tả tại quầy."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "on",
+      "in",
+      "at",
+      "by"
+     ],
+     "answer": 3,
+     "cue": "may also be returned",
+     "explain": {
+      "correct": "\"by mail\" là cụm cố định chỉ cách gửi trả qua đường bưu điện.",
+      "distractors": [
+       "\"on mail\" không phải cụm chỉ phương thức gửi trả.",
+       "\"in mail\" không diễn tả cách gửi qua bưu điện.",
+       "\"at mail\" sai giới từ trong cụm này."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "sentence",
+     "options": [
+      "The new policy applies to all stores and online orders.",
+      "Our gift-wrapping service is free during the holiday season.",
+      "A new cafe will open beside the main entrance next month.",
+      "Customers can now reserve parking spaces through our website."
+     ],
+     "answer": 0,
+     "cue": "helps us process returns faster",
+     "explain": {
+      "correct": "Câu này mở rộng phạm vi chính sách mới, nối đúng với lợi ích ở câu sau.",
+      "distractors": [
+       "Dịch vụ gói quà không liên quan tới chính sách hoàn tiền.",
+       "Quán cà phê mới không giải thích việc xử lý trả hàng nhanh hơn.",
+       "Đặt chỗ đỗ xe không thuộc mạch chính sách hoàn tiền."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "fashionable",
+      "seasonal",
+      "faulty",
+      "available"
+     ],
+     "answer": 2,
+     "cue": "cannot be refunded unless",
+     "explain": {
+      "correct": "Hàng giảm giá chỉ được hoàn tiền khi bị lỗi, tức \"faulty\".",
+      "distractors": [
+       "\"fashionable\" nghĩa hợp thời trang, không phải lý do hoàn tiền.",
+       "\"seasonal\" nghĩa theo mùa, không tạo ngoại lệ hoàn tiền.",
+       "\"available\" nghĩa có sẵn, không hợp điều kiện hoàn tiền."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-043",
+   "level": "B2",
+   "kind": "notice",
+   "title": "Payment System Maintenance This Weekend",
+   "text": "-----(1)-----. During this time, card payments on our website may be unavailable for up to two hours. We apologize for any inconvenience this may cause.\n\nCustomers can still browse products and save items in their baskets, but they will not be able to -----(2)----- an order until the work is finished. We recommend placing urgent orders -----(3)----- Saturday evening to avoid any delay.\n\nOnce the update is complete, the system should process payments more -----(4)----- and with fewer errors. Thank you for your understanding while we improve our service for all of our online customers.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "sentence",
+     "options": [
+      "Staff are invited to a picnic in the park on Sunday.",
+      "Our offices will be repainted during the spring holiday.",
+      "Our payment system will be updated between 1 a.m. and 4 a.m. on Sunday.",
+      "A new delivery van will join our fleet next month."
+     ],
+     "answer": 2,
+     "cue": "card payments on our website",
+     "explain": {
+      "correct": "Câu sau nói thanh toán thẻ có thể gián đoạn, nên câu cập nhật hệ thống là mạch đúng.",
+      "distractors": [
+       "Buổi dã ngoại không liên quan tới thanh toán trực tuyến.",
+       "Sơn lại văn phòng không giải thích việc gián đoạn thanh toán.",
+       "Xe giao hàng mới không nối với câu sau."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "place",
+      "deliver",
+      "repair",
+      "advertise"
+     ],
+     "answer": 0,
+     "cue": "will not be able to",
+     "explain": {
+      "correct": "\"place an order\" là cụm cố định nghĩa là đặt hàng.",
+      "distractors": [
+       "\"deliver an order\" là giao hàng, khách hàng không làm việc này.",
+       "\"repair an order\" nghĩa sửa đơn hàng, không hợp ngữ cảnh.",
+       "\"advertise an order\" nghĩa quảng cáo đơn hàng, sai nghĩa."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "between",
+      "under",
+      "across",
+      "before"
+     ],
+     "answer": 3,
+     "cue": "placing urgent orders",
+     "explain": {
+      "correct": "\"before Saturday evening\" khuyên đặt hàng trước thời điểm bảo trì.",
+      "distractors": [
+       "\"between\" cần hai mốc thời gian, câu chỉ có một mốc.",
+       "\"under\" không dùng để chỉ trước một thời điểm như vậy.",
+       "\"across\" chỉ băng qua bề mặt, không chỉ thời gian."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "reliable",
+      "reliably",
+      "reliability",
+      "reliance"
+     ],
+     "answer": 1,
+     "cue": "process payments more",
+     "explain": {
+      "correct": "Sau \"more\" và động từ \"process\" cần trạng từ \"reliably\".",
+      "distractors": [
+       "\"reliable\" là tính từ, không bổ nghĩa cho động từ.",
+       "\"reliability\" là danh từ, không đứng sau \"more\" ở đây.",
+       "\"reliance\" là danh từ, sai loại từ cần dùng."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-044",
+   "level": "C1",
+   "kind": "announcement",
+   "title": "Summer Internship Applications Now Open",
+   "text": "We are pleased to announce that applications for our summer internship program are now being -----(1)-----. The eight-week program gives students practical experience in marketing, finance, and product development, -----(2)----- guidance from experienced mentors.\n\nApplicants should be in their final two years of university and available to work full time -----(3)----- June to August. Successful interns will receive a monthly allowance and travel support.\n\n-----(4)-----. Shortlisted candidates will be invited to interview in early May. We look forward to welcoming a talented and enthusiastic new group of interns this summer.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "accept",
+      "acceptance",
+      "accepting",
+      "accepted"
+     ],
+     "answer": 3,
+     "cue": "applications for our summer internship program",
+     "explain": {
+      "correct": "Cấu trúc bị động \"are now being accepted\" nghĩa là đang được tiếp nhận.",
+      "distractors": [
+       "\"accept\" là động từ nguyên mẫu, sai sau \"being\".",
+       "\"acceptance\" là danh từ, không hợp cấu trúc bị động.",
+       "\"accepting\" khiến đơn ứng tuyển thành chủ thể tiếp nhận, sai nghĩa."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "word",
+     "options": [
+      "between",
+      "under",
+      "across",
+      "behind"
+     ],
+     "answer": 1,
+     "cue": "practical experience in marketing",
+     "explain": {
+      "correct": "\"under guidance\" là cụm cố định nghĩa là dưới sự hướng dẫn.",
+      "distractors": [
+       "\"between guidance\" sai giới từ trong cụm này.",
+       "\"across guidance\" không diễn tả sự hướng dẫn.",
+       "\"behind guidance\" không phải cụm đúng nghĩa ở đây."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "since",
+      "between",
+      "from",
+      "until"
+     ],
+     "answer": 2,
+     "cue": "available to work full time",
+     "explain": {
+      "correct": "\"from June to August\" chỉ đúng khoảng thời gian thực tập.",
+      "distractors": [
+       "\"since June to August\" sai cấu trúc chỉ khoảng thời gian.",
+       "\"between\" cần đi với \"and\", không đi với \"to\" ở đây.",
+       "\"until June to August\" không diễn tả điểm bắt đầu."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "sentence",
+     "options": [
+      "Please submit your resume and a short cover letter by April 15.",
+      "The office cafeteria will extend its opening hours in June.",
+      "Parking near the main building is limited during construction.",
+      "Our annual staff picnic will be held beside the river this year."
+     ],
+     "answer": 0,
+     "cue": "Shortlisted candidates will be invited",
+     "explain": {
+      "correct": "Nộp hồ sơ trước hạn là bước trước khi ứng viên được mời phỏng vấn.",
+      "distractors": [
+       "Giờ mở cửa căng tin không liên quan tới hồ sơ thực tập.",
+       "Chỗ đỗ xe hạn chế không nối với việc mời phỏng vấn.",
+       "Buổi dã ngoại không thuộc quy trình ứng tuyển."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T6-045",
+   "level": "B2",
+   "kind": "information",
+   "title": "Visit Our New Riverside Store",
+   "text": "We are delighted to welcome customers to our second store, which opens on Riverside Avenue -----(1)----- Saturday. The bright new space includes departments for kitchenware, furniture, and home decoration.\n\n-----(2)-----. Visitors can also enjoy free product demonstrations throughout the opening weekend. To celebrate, the first one hundred customers will receive a gift bag -----(3)----- samples from local makers.\n\nThe store will be open seven days a week, from nine in the morning until eight in the evening. Our friendly team looks forward to -----(4)----- you and your family very soon.",
+   "questions": [
+    {
+     "blank": 1,
+     "type": "word",
+     "options": [
+      "this",
+      "these",
+      "those",
+      "them"
+     ],
+     "answer": 0,
+     "cue": "opens on Riverside Avenue",
+     "explain": {
+      "correct": "\"this Saturday\" chỉ thứ Bảy tuần này, hợp với ngày khai trương.",
+      "distractors": [
+       "\"these\" đi với danh từ số nhiều, không hợp \"Saturday\".",
+       "\"those\" cũng cần danh từ số nhiều ở đây.",
+       "\"them\" là đại từ tân ngữ, không bổ nghĩa cho \"Saturday\"."
+      ]
+     }
+    },
+    {
+     "blank": 2,
+     "type": "sentence",
+     "options": [
+      "A cafe near our first store has changed its menu.",
+      "The larger shop offers a wider range of home goods than our first location.",
+      "Job applicants should send their details to the head office.",
+      "Bus services in the area will change later this year."
+     ],
+     "answer": 1,
+     "cue": "free product demonstrations throughout",
+     "explain": {
+      "correct": "Câu này giới thiệu điểm nổi bật của cửa hàng mới trước hoạt động khai trương.",
+      "distractors": [
+       "Thực đơn quán cà phê không liên quan tới cửa hàng mới.",
+       "Hồ sơ ứng tuyển không thuộc mạch giới thiệu cửa hàng.",
+       "Lịch xe buýt không nối với hoạt động khai trương."
+      ]
+     }
+    },
+    {
+     "blank": 3,
+     "type": "word",
+     "options": [
+      "between",
+      "across",
+      "containing",
+      "behind"
+     ],
+     "answer": 2,
+     "cue": "receive a gift bag",
+     "explain": {
+      "correct": "\"containing samples\" nghĩa là túi quà chứa các mẫu sản phẩm.",
+      "distractors": [
+       "\"between samples\" cần hai phía, không diễn tả chứa đựng.",
+       "\"across samples\" chỉ băng qua, sai nghĩa.",
+       "\"behind samples\" nghĩa phía sau mẫu, không hợp ngữ cảnh."
+      ]
+     }
+    },
+    {
+     "blank": 4,
+     "type": "word",
+     "options": [
+      "welcome",
+      "welcomes",
+      "welcomed",
+      "welcoming"
+     ],
+     "answer": 3,
+     "cue": "team looks forward to",
+     "explain": {
+      "correct": "Sau \"look forward to\" cần động từ dạng V-ing \"welcoming\".",
+      "distractors": [
+       "\"welcome\" nguyên mẫu sai sau \"look forward to\".",
+       "\"welcomes\" là dạng ngôi thứ ba, không hợp cấu trúc này.",
+       "\"welcomed\" là quá khứ phân từ, sai cấu trúc mong đợi."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
