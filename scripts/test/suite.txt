@@ -53,6 +53,7 @@ node scripts/test/play-blitz.mjs
 node scripts/test/review-modes.mjs
 node scripts/test/review-modes-ui.js web
 node scripts/build-lexicon.mjs
+node scripts/test/vocab-lint.mjs
 node scripts/lexicon/ipa-audit.mjs
 node scripts/test/ipa-accent.mjs
 node scripts/test/lex.mjs
