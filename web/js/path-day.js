@@ -103,7 +103,12 @@
     ls('dayExt', null); return mark(x.id, x.k);
   }
   function mark(id, k) {
-    const r = REC[id] = REC[id] || {}; r.s = r.s || []; // id = khóa ngày theo gói (d.key)
+    let r = REC[id]; // id = khóa ngày theo gói (d.key)
+    if (!r) { // gói ĐỌC tiến độ cũ (Tracks.readsOld) chưa có bản ghi riêng: kế thừa các bước đã làm ở khóa cũ "bộ~N" – không thì ghi bước mới sẽ che mất các bước cũ (days() chỉ đọc 1 bản ghi) → phải học lại
+      const i = id.indexOf(':'), tr = i > 0 ? TK().TR[id.slice(0, i)] : null, o = tr && TK().readsOld(tr) ? REC[id.slice(i + 1)] : null;
+      r = REC[id] = o ? { ...o, s: [...(o.s || [])] } : {};
+    }
+    r.s = r.s || [];
     if (!r.s.includes(k)) r.s.push(k);
     save(); return true;
   }
