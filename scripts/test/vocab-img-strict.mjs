@@ -3,7 +3,7 @@ import fs from 'fs';
 import assert from 'assert/strict';
 import { mapIcons } from '../vocab-img/icons.mjs';
 import { queryFor, SOURCES } from '../vocab-img/photo.mjs';
-import { ruleCheck, eligible, promptFromCard, matchName, judgeVerdict, judgeField, JUDGE_Q, stem } from '../vocab-img/strict.mjs';
+import { ruleCheck, eligible, promptFromCard, matchName, judgeVerdict, judgeField, JUDGE_Q, stem, flag, hedged } from '../vocab-img/strict.mjs';
 
 const J = p => JSON.parse(fs.readFileSync(p, 'utf8'));
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
@@ -40,6 +40,18 @@ ok(judgeVerdict('n', card, null).reasons[0] === 'judge unavailable' && !judgeVer
 ok(judgeVerdict('n', card, { object: 'road map', text: false, unsafe: false, flat: true, clear: true }).pass, 'gọi đúng tên → đạt');
 ok(!judgeVerdict('n', card, { object: 'notebook', text: false }).pass, 'gọi sai tên → trượt');
 ok(!judgeVerdict('n', card, { object: 'map', text: true }).pass && !judgeVerdict('n', card, { object: 'map', unsafe: true }).pass, 'chữ / không an toàn → trượt');
+{ // Kiểm đột biến 21/12: câu trả lời giám khảo dạng chuỗi/số, thiếu trường, gọi tên nước đôi – trước đây đều ĐẠT
+  const full = { object: 'road map', text: false, unsafe: false, flat: true, clear: true }, V = a => judgeVerdict('n', card, { ...full, ...a }), why = a => V(a).reasons.join(',');
+  ok(V({}).pass && V({ text: 'false', unsafe: 'no', flat: 'true', clear: 'yes' }).pass && V({ text: 0, unsafe: 'none', flat: 1, clear: 'Yes' }).pass, 'trả lời đầy đủ (boolean hoặc chuỗi/số tương đương) → đạt');
+  for (const t of ['true', 'yes', 1, 'the word MAP is visible', null, undefined, {}]) ok(/judge: text/.test(why({ text: t })), `chữ trong ảnh: text = ${JSON.stringify(t)} → trượt`);
+  for (const t of ['true', 'yes', 1, null, 'maybe']) ok(/unsafe/.test(why({ unsafe: t })), `không an toàn: unsafe = ${JSON.stringify(t)} → trượt`);
+  for (const t of [false, 'false', 'no', 0, null, undefined, 'photo']) ok(/not flat/.test(why({ flat: t })) && /unclear/.test(why({ clear: t })), `flat/clear = ${JSON.stringify(t)} → trượt`);
+  ok(judgeVerdict('n', card, { object: 'map' }).reasons.length === 4, 'thiếu cả 4 trường → trượt cả 4 (không còn mặc định đạt)');
+  for (const o of ['not a map', 'map or newspaper', 'book, pen, map, cup, phone', 'unknown, maybe a map', 'no map here', 'a very big old paper road map thing']) ok(/hedged/.test(why({ object: o })), `gọi tên nước đôi/phủ định "${o}" → trượt`);
+  ok(V({ object: 'a road map' }).pass && V({ object: 'old map' }).pass, 'gọi tên thẳng kèm mạo từ/tính từ → đạt');
+  ok(!hedged('no entry sign', 'no entry sign') && hedged('no sign', 'sign'), 'từ phủ định nằm trong chính đồng nghĩa khớp thì hợp lệ');
+  ok(flag(true) === true && flag('YES') === true && flag(' no ') === false && flag('none') === false && flag('perhaps') === null && flag(2) === null, 'flag(): có / không / không rõ');
+}
 // 5. pilot 2: 40 nghĩa, đều đủ điều kiện theo luật + thẻ; workflow không dùng tài khoản chính
 const lex = fs.existsSync('dist/lexicon.json') ? J('dist/lexicon.json') : null, sel = J('content/lexicon/vimg-select.json').items;
 ok(pilot.length === 40 && new Set(pilot).size === 40, 'pilot2 = 40 nghĩa');

@@ -76,6 +76,14 @@ export const JUDGE_Q = 'You are checking one picture for a children\'s picture d
   '"color": "the one dominant color of the main thing", "shape": "the dominant shape of the main thing (round, square, triangle...)", ' +
   '"text": true if any letters, words or numbers are visible, "unsafe": true if anything is unsuitable for young children, ' +
   '"flat": true if it is a flat vector cartoon illustration (not a photo or 3D render), "clear": true if a 5-year-old would recognise the main thing at a glance}';
+/** giá trị có/không của giám khảo → true | false | null (không rõ): nhận boolean, 0/1, "true"/"yes"/"false"/"no"/"none" */
+export function flag(v) {
+  if (v === true || v === 1) return true; if (v === false || v === 0) return false;
+  const t = typeof v === 'string' ? v.trim().toLowerCase() : ''; return /^(true|yes|y)$/.test(t) ? true : /^(false|no|n|none)$/.test(t) ? false : null;
+}
+/** tên gọi nước đôi / phủ định / liệt kê ("not a map", "map or newspaper", "book, pen, map") – không tính là gọi đúng tên, trừ khi chính đồng nghĩa khớp chứa từ đó */
+const HEDGE = /\b(?:not|no|non|without|isn'?t|or|nor|maybe|perhaps|possibly|probably|unknown|unclear|unsure)\b/i;
+export const hedged = (named, hit) => { const n = String(named || ''), m = HEDGE.exec(n); return /[,;/]/.test(n) || n.trim().split(/\s+/).length > 5 || !!(m && !new RegExp(`\\b${m[0]}\\b`, 'i').test(String(hit || ''))); };
 /** quyết định từ câu trả lời giám khảo → { pass, reasons[], named, hit } */
 export function judgeVerdict(pos, card, ans) {
   if (!ans || typeof ans !== 'object') return { pass: false, reasons: ['judge unavailable'], named: '', hit: null };
@@ -84,10 +92,13 @@ export function judgeVerdict(pos, card, ans) {
   const hit = matchName(named, card.s) || (pos === 'v' ? matchName(String(ans.object || ''), card.s) : null);
   const reasons = [];
   if (!hit) reasons.push(`named "${named.slice(0, 30)}"`);
-  if (ans.text === true) reasons.push('judge: text');
-  if (ans.unsafe === true) reasons.push('judge: unsafe');
-  if (ans.flat === false) reasons.push('judge: not flat');
-  if (ans.clear === false) reasons.push('judge: unclear');
+  else if (hedged(named, hit)) reasons.push(`named hedged "${named.slice(0, 30)}"`);
+  // NGHIÊM (kiểm đột biến 21/12): mô hình hay trả "true"/"yes"/1/câu mô tả thay cho boolean, hoặc bỏ sót trường → trước đây đều tính ĐẠT.
+  // Giờ: text/unsafe phải được phủ nhận RÕ; flat/clear phải được khẳng định RÕ; thiếu hoặc lạ = trượt (như "không có giám khảo = không ảnh").
+  if (flag(ans.text) !== false) reasons.push('judge: text');
+  if (flag(ans.unsafe) !== false) reasons.push('judge: unsafe');
+  if (flag(ans.flat) !== true) reasons.push('judge: not flat');
+  if (flag(ans.clear) !== true) reasons.push('judge: unclear');
   return { pass: !reasons.length, reasons, named, hit };
 }
 export { fnv };

@@ -13,7 +13,25 @@ let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
 // 1. cổng img.json (mục {h, url, alt, sv, q, ph, at, fmt:[avif,webp], x2?}) + chỉ mục v2 gọn
 const senses = new Set(['apple#n', 'run#v']), base = 'https://media.lexkite.com/vimg/';
 const good = { v: 1, style: { v: 's1' }, base, items: { 'apple#n': { h: '0123456789abcdef', url: base + '0123456789abcdef.webp', alt: 'apple', sv: 's1', q: { score: 0.9 }, fmt: ['avif', 'webp'] } }, rejected: {} };
+// Mẫu tốt mang đủ trường mà checkImg siết từ đợt kiểm đột biến 21/12 (dòng riêng – không nối dài dòng trên)
+Object.assign(good.items['apple#n'].q, { vision: 'judge-x', conf: 90 });
+Object.assign(good.items['apple#n'], { ph: 'aaaaaaaaaaaaaaaa', at: '2026-12-01', kind: 'scene', src: { tier: 'ai', lic: 'own', by: 'Lexkite' } });
 ok(checkImg(good, senses).length === 0, 'mục hợp lệ phải qua');
+{ // Kiểm đột biến 21/12: mỗi kiểu mục xấu dưới đây từng QUA cổng img.json – giờ phải đỏ đúng lý do
+  const A = good.items['apple#n'], mk = (f, extra) => { const j = JSON.parse(JSON.stringify(good)); f(j.items['apple#n'], j); if (extra) j.items['run#v'] = extra(j.items['apple#n']); return checkImg(j, senses); };
+  const red = (errs, re, m) => ok(errs.some(e => re.test(e)), `${m} – nhận: ${errs.join(' ¦ ') || '(không lỗi)'}`);
+  red(mk(() => {}, a => ({ ...a, alt: 'run' })), /trùng ảnh \(h\)/, 'một ảnh gắn cho hai từ');
+  red(mk(() => {}, a => ({ ...a, alt: 'run', h: 'fedcba9876543210', url: base + 'fedcba9876543210.webp' })), /trùng dấu vân ảnh/, 'cùng hình (ph) cho hai từ');
+  ok(mk(() => {}, a => ({ ...a, alt: 'run', h: 'fedcba9876543210', url: base + 'fedcba9876543210.webp', ph: 'bbbbbbbbbbbbbbbb' })).length === 0, 'hai ảnh khác nhau cho hai từ → qua');
+  red(mk(e => { e.q = { score: 0.9 }; }), /chưa ai chấm/, 'q không có giám khảo');
+  red(mk(e => { e.q = { score: 0, by: 'owner' }; }), /không được ghi q\.by = owner/, 'ảnh máy sinh tự nhận chủ duyệt');
+  ok(mk(e => { e.q = { score: 0, by: 'owner' }; e.src.by = 'Muse'; }).length === 0, 'ảnh chủ cấp (Muse) + by owner → qua');
+  for (const c of [5, 39, 101, '100', NaN]) red(mk(e => { e.q.conf = c; }), /q\.conf/, `conf ${c}`);
+  for (const sc of [-1, 7]) red(mk(e => { e.q.score = sc; }), /q\.score ngoài/, `score ${sc}`);
+  for (const at of ['2099-01-01', '17/12/2026', '']) red(mk(e => { e.at = at; }), /at phải là ngày/, `at "${at}"`);
+  red(mk(e => { e.kind = 'text'; }), /kind lạ/, 'kind lạ'); red(mk(e => { e.alt = 'APPLE'; }), /alt/, 'alt khác hoa-thường');
+  ok(A.q.vision === 'judge-x', 'mẫu gốc không bị sửa');
+}
 ok(checkImg({ ...good, items: { 'apple#n': { ...good.items['apple#n'], x2: true } } }, senses).length === 0, 'x2: true hợp lệ');
 ok(checkImg({ ...good, items: { 'apple#n': { ...good.items['apple#n'], fmt: ['webp'] } } }, senses).length === 0, 'chỉ WebP vẫn hợp lệ');
 ok(checkImg({ ...good, items: { 'apple#n': { ...good.items['apple#n'], fmt: ['avif'] } } }, senses).some(e => e.includes('fmt')), 'fmt thiếu webp → lỗi');
