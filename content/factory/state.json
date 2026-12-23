@@ -20,7 +20,7 @@
   "mcq:as-if-unreal-past#0": 2,
   "mcq:comparatives-superlatives#0": 2,
   "mcq:complex-sentences#0": 2,
-  "mcq:conditionals-0-1#0": 1,
+  "mcq:conditionals-0-1#0": 2,
   "mcq:conditionals-2-3#0": 2,
   "mcq:conjunctions#0": 2,
   "mcq:countable-uncountable#0": 2,
@@ -211,7 +211,7 @@
   "mcq:wh-questions-a1#1": 2,
   "mcq:precision-genre-c2#0": 2,
   "mcq:able-allowed-b1#0": 2,
-  "mcq:precision-genre-c2#2": 1,
+  "mcq:precision-genre-c2#2": 2,
   "mcq:comparing-a2#1": 2,
   "mcq:adjective-order-adverbs-b1#1": 2,
   "mcq:want-to-purpose-a2#2": 1,
@@ -221,7 +221,7 @@
   "mcq:quantity-advanced#2": 1,
   "mcq:present-simple#3": 1,
   "mcq:modal-nuance-c1#1": 1,
-  "mcq:articles-generic-names-c2#2": 1,
+  "mcq:articles-generic-names-c2#2": 2,
   "mcq:questions#1": 1,
   "mcq:verb-complementation-c1#0": 1,
   "mcq:phrasal-verbs-grammar#0": 2,
@@ -234,13 +234,13 @@
   "mcq:rhetoric-style-ambiguity-c2#2": 2,
   "mcq:participle-absolute-c1#1": 2,
   "mcq:passive-advanced-c1#0": 2,
-  "mcq:hedging#0": 1,
+  "mcq:hedging#0": 2,
   "mcq:literary-relative-comparison-c2#1": 1,
   "mcq:narrative-voice-c2#1": 1,
-  "mcq:word-formation-creative-c2#1": 1,
-  "mcq:compound-possessive-a2#1": 1,
+  "mcq:word-formation-creative-c2#1": 2,
+  "mcq:compound-possessive-a2#1": 2,
   "mcq:there-is-empty-it#1": 1,
-  "mcq:numbers-data-a2#2": 1,
+  "mcq:numbers-data-a2#2": 2,
   "mcq:complex-sentences#2": 2,
   "mcq:sentences-word-order-a1#1": 1,
   "mcq:subjunctive#2": 1,
@@ -251,10 +251,13 @@
   "mcq:conditionals-nuance-c2#2": 1,
   "mcq:wh-questions-a1#2": 1,
   "mcq:articles-generic-names-c2#1": 1,
-  "mcq:modals-obligation-advice#0": 1,
+  "mcq:modals-obligation-advice#0": 2,
   "mcq:linking-events-a2#1": 1,
-  "mcq:ed-s-endings#1": 1,
-  "mcq:noun-plurals#1": 1
+  "mcq:ed-s-endings#1": 2,
+  "mcq:noun-plurals#1": 2,
+  "mcq:information-packaging-c2#3": 1,
+  "mcq:conditionals-nuance-c2#1": 1,
+  "mcq:information-packaging-c2#1": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -400,6 +403,12 @@
   },
   {
    "at": "2026-12-22",
+   "accepted": {
+    "grammar/mcq": 0
+   }
+  },
+  {
+   "at": "2026-12-23",
    "accepted": {
     "grammar/mcq": 0
    }
