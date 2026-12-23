@@ -58,7 +58,7 @@
             <h1 class="md-title">${t('Bài mẫu có phân tích')}</h1></div>
           <div class="row"><span class="chip">${t('{n} từ', { n: m.words })}</span><button class="btn sm" id="readM">🔊 ${t('Nghe bài')}</button><a class="btn sm ghost" href="${back}">${UI.icon('pen-line')} ${t('Tự viết đề này')}</a></div>
         </div>
-        <div class="md-prompt">${gl ? `<div class="small muted" style="margin-bottom:.4rem">${t('ĐỀ BÀI')}</div><div>${esc(gl.situation)}</div><ul style="margin:.4rem 0 0;padding-left:1.2rem">${gl.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : m.task === 1 ? `<div class="small muted" style="margin-bottom:.4rem">${t('ĐỀ BÀI')}</div><div>${esc(d1 ? d1.title : 'Task 1 · ' + m.ref)} Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</div>${d1 ? `<details class="md-chart"><summary class="small">${UI.icon('chart-column')} ${t('Xem biểu đồ')}</summary><div class="t1chart">${App.task1.draw(d1)}</div></details>` : ''}`
+        <div class="md-prompt">${gl ? `<div class="small muted" style="margin-bottom:.4rem">${t('ĐỀ BÀI')}</div><div>${esc(gl.situation)}</div><ul style="margin:.4rem 0 0;padding-inline-start:1.2rem">${gl.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : m.task === 1 ? `<div class="small muted" style="margin-bottom:.4rem">${t('ĐỀ BÀI')}</div><div>${esc(d1 ? d1.title : 'Task 1 · ' + m.ref)} Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</div>${d1 ? `<details class="md-chart"><summary class="small">${UI.icon('chart-column')} ${t('Xem biểu đồ')}</summary><div class="t1chart">${App.task1.draw(d1)}</div></details>` : ''}`
           : `<div class="small muted" style="margin-bottom:.4rem">${t('ĐỀ BÀI')}</div><div>${esc(p2 ? p2.text : 'Task 2 · ' + m.ref)}</div>`}</div>
       </div>
       <div class="tabs" id="mTabs" style="margin:1rem 0">${[['read', `${UI.icon('file-text')} ${t('Đọc bài mẫu')}`], ['vocab', `${UI.icon('puzzle')} ${t('Điền cụm từ')}`], ['gram', `🛠️ ${t('Sửa lỗi ngữ pháp')}`], ['link', `🔗 ${t('Từ nối')}`], ['copy', `${UI.icon('keyboard')} ${t('Chép cả bài')}`], ['write', `${UI.icon('pen-line')} ${t('Viết từ từ gốc')}`]].map(([k, l], i) => `<button class="${i ? '' : 'on'}" data-mt="${k}">${l}</button>`).join('')}</div>
@@ -81,9 +81,9 @@
         </aside>
       </div>
       ${m.band6 || m.band7 || m.outline || m.vocab || m.pitfalls ? `<div id="mExtra" class="grid g2" style="align-items:start;margin-top:1rem">
-        ${m.outline ? `<div class="card" style="margin:0"><h3 style="margin-top:0">${UI.icon('compass')} ${t('Dàn ý')}</h3><ol class="small" style="margin:0;padding-left:1.3rem;line-height:1.7">${m.outline.map(o => `<li>${esc(o)}</li>`).join('')}</ol></div>` : ''}
+        ${m.outline ? `<div class="card" style="margin:0"><h3 style="margin-top:0">${UI.icon('compass')} ${t('Dàn ý')}</h3><ol class="small" style="margin:0;padding-inline-start:1.3rem;line-height:1.7">${m.outline.map(o => `<li>${esc(o)}</li>`).join('')}</ol></div>` : ''}
         ${m.vocab ? `<div class="card" style="margin:0"><h3 style="margin-top:0">${UI.icon('a-large-small')} ${t('Từ vựng chủ đề')}</h3><div class="md-list">${m.vocab.map(([en, vi]) => `<div class="md-item"><div><b>${esc(en)}</b><div class="small muted">${esc(vi)}</div></div></div>`).join('')}</div></div>` : ''}
-        ${m.pitfalls ? `<div class="card" style="margin:0"><h3 style="margin-top:0">⚠️ ${t('Lỗi hay gặp')}</h3><ul class="small" style="margin:0;padding-left:1.2rem;line-height:1.7">${m.pitfalls.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+        ${m.pitfalls ? `<div class="card" style="margin:0"><h3 style="margin-top:0">⚠️ ${t('Lỗi hay gặp')}</h3><ul class="small" style="margin:0;padding-inline-start:1.2rem;line-height:1.7">${m.pitfalls.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
         ${m.band7 ? `<details class="card" style="margin:0;grid-column:1/-1"><summary style="cursor:pointer;font-weight:700">📈 ${t('Bài band 7 để so sánh')} <span class="md-badge band">Band 7.0</span></summary>
           <div style="white-space:pre-wrap;line-height:1.7;margin-top:.8rem">${esc(m.band7.text)}</div>
           <h4 style="margin:1rem 0 .4rem">${UI.icon('search')} ${t('Vì sao chưa lên band trên')}</h4>
@@ -153,7 +153,7 @@
     if (pct >= 70) Core.Store.get('mdone:' + m.id, []).then(d => { if (!d.includes(kind)) { d.push(kind); Core.Store.set('mdone:' + m.id, d); } markDone(d); });
     App.reward({ quizzes: 1, perfect: pct === 100 ? 1 : 0, xp: Game.xpFor('set', { right, total }) }); if (pct < 80) Sfx.correct();
     const tabs = [...document.querySelectorAll('#mTabs button[data-mt]')], cur = tabs.findIndex(b => b.dataset.mt === kind), nx = tabs[cur + 1];
-    box.insertAdjacentHTML('beforeend', `<div class="feedback ${pct >= 70 ? 'ok' : 'no'}" style="position:static;margin-top:1rem"><b>${t('{right}/{total} đúng ({pct}%)', { right, total, pct })}</b> · +${Game.xpFor('set', { right, total })} XP${pct >= 70 && nx ? ` <button class="btn sm primary" id="mNext" style="margin-left:.6rem">${t('Chế độ tiếp theo')} → ${esc(nx.textContent.replace(/✓/g, '').trim())}</button>` : ''}</div>`);
+    box.insertAdjacentHTML('beforeend', `<div class="feedback ${pct >= 70 ? 'ok' : 'no'}" style="position:static;margin-top:1rem"><b>${t('{right}/{total} đúng ({pct}%)', { right, total, pct })}</b> · +${Game.xpFor('set', { right, total })} XP${pct >= 70 && nx ? ` <button class="btn sm primary" id="mNext" style="margin-inline-start:.6rem">${t('Chế độ tiếp theo')} → ${esc(nx.textContent.replace(/✓/g, '').trim())}</button>` : ''}</div>`);
     Sfx.finish({ pct, xp: Game.xpFor('set', { right, total }), good: 80, el: box });
     const nb = box.querySelector('#mNext'); if (nb) nb.onclick = () => { nx.click(); nx.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
   }

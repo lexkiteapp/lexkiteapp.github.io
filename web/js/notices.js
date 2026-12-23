@@ -248,7 +248,7 @@
         <span class="chip" style="background:#fee2e2;color:#991b1b;font-weight:700;margin-bottom:.6rem">${window.t ? t('Thông báo quan trọng') : 'Thông báo quan trọng'}</span>
         <h3 style="margin:.4rem 0 .8rem;font-size:1.25rem">${esc(imp.title)}</h3>
         ${img && /^https:/.test(img) ? `<img src="${esc(img)}" style="width:100%;max-height:180px;object-fit:cover;border-radius:12px;margin-bottom:.8rem" alt="">` : ''}
-        <div style="text-align:left;line-height:1.6;font-size:.95rem;margin-bottom:1.4rem">${renderMarkdown(imp.body)}</div>
+        <div style="text-align:start;line-height:1.6;font-size:.95rem;margin-bottom:1.4rem">${renderMarkdown(imp.body)}</div>
         <div class="row center" style="gap:.8rem">
           ${imp.cta_label && cta ? `<a href="${esc(cta)}"${ext(cta)} class="btn primary lg" data-close id="impCta">${esc(imp.cta_label)}</a>` : ''}
           <button type="button" class="btn lg" data-close>${window.t ? t('Đã hiểu') : 'Đã hiểu'}</button>

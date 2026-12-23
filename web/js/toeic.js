@@ -59,7 +59,7 @@
       <h3 style="margin:1rem 0 .4rem">📖 <span lang="en" translate="no">Reading</span></h3>
       <div class="grid auto">${T().reading.filter(rt => rt.test === cur).flatMap(rt => rt.parts.map(pt => `<div class="card"><span class="chip">Part ${pt.part} · ${R_PART()[pt.part] || ''}</span><h3 style="margin:.5rem 0 .2rem">Test ${rt.test} · ${esc(pt.title)}</h3><div class="small muted">${t('{n} câu', { n: countPart(pt) })}</div>
         <div class="row" style="margin-top:.6rem"><a class="btn sm" href="#/toeic-r/${rt.id}?part=${pt.part}">🎯 ${t('Luyện Part {n}', { n: pt.part })}</a></div></div>`)).join('') || `<div class="card muted">${t('Đang cập nhật.')}</div>`}</div>
-      <div class="card" style="margin-top:1.2rem"><h3 style="margin-top:0">💡 ${t('Chiến lược TOEIC')}</h3><ul class="small" style="line-height:1.8;padding-left:1.1rem">
+      <div class="card" style="margin-top:1.2rem"><h3 style="margin-top:0">💡 ${t('Chiến lược TOEIC')}</h3><ul class="small" style="line-height:1.8;padding-inline-start:1.1rem">
         <li>${t('<b>Part 2:</b> nghe kỹ từ để hỏi (When/Where/Who…); cẩn thận đáp án lặp lại âm giống câu hỏi – thường là bẫy.')}</li>
         <li>${t('<b>Part 3–4:</b> đọc trước câu hỏi trong lúc nghe hướng dẫn; đáp án xuất hiện theo thứ tự câu hỏi.')}</li>
         <li>${t('<b>Part 5:</b> nhìn loại từ cần điền trước (danh/động/tính/trạng từ) – nhiều câu làm được trong 10 giây.')}</li>
@@ -100,7 +100,7 @@
       <div class="page-head" style="margin-top:.4rem"><div><div class="tiny muted">${esc(tst.title)} · Part ${part}</div><h1 style="margin:.2rem 0">${esc(pt.title)}</h1><p class="muted small">${esc(pt.instr || '')}</p></div></div>
       ${window.QT ? QT.box('p' + part, true) : ''}${howto(part)}
       <div id="tq">${units.map(unitHtml).join('')}</div>
-      <div class="row mk-nav" style="margin-top:1rem"><button class="btn primary" id="tSub" data-lk-primary>✅ ${t('Nộp bài & xem giải thích')}</button><div class="row" style="margin-left:auto">${tst.parts.map(x => `<a class="chip ${x.part === part ? 'on' : ''}" href="#/toeic-r/${tst.id}?part=${x.part}" ${x.part === part ? 'aria-current="page"' : ''} style="min-height:44px;display:inline-flex;align-items:center">Part ${x.part}</a>`).join('')}</div></div>
+      <div class="row mk-nav" style="margin-top:1rem"><button class="btn primary" id="tSub" data-lk-primary>✅ ${t('Nộp bài & xem giải thích')}</button><div class="row" style="margin-inline-start:auto">${tst.parts.map(x => `<a class="chip ${x.part === part ? 'on' : ''}" href="#/toeic-r/${tst.id}?part=${x.part}" ${x.part === part ? 'aria-current="page"' : ''} style="min-height:44px;display:inline-flex;align-items:center">Part ${x.part}</a>`).join('')}</div></div>
       <div id="tRes" style="margin-top:1rem"></div>`;
     QE.bind($('#tq')); bindPractice(view);
     $('#tSub').onclick = async () => {
@@ -298,7 +298,7 @@
     ${u.checklist.map((c, k) => `<label class="small" style="display:flex;gap:.45rem;align-items:flex-start;margin:.45rem 0;cursor:pointer"><input type="checkbox" data-ck="${k}"> <span>${esc(c.c)}<span class="tiny muted" style="display:block;margin-top:.15rem">✏️ ${esc(c.ex)}</span></span></label>`).join('')}
     <div class="small" id="ckRes" style="margin-top:.4rem"></div></div>` : '';
   const ckBind = (u, max) => { const upd = () => { const a = $$('[data-ck]:checked').length, b = (u.checklist || []).length; const r = $('#ckRes'); if (r) r.innerHTML = `<b>${t('Đạt {a}/{b} tiêu chí', { a, b })}</b> · ${t('Ước tính: {s}/{m} theo thang ETS', { s: Math.round(a / (b || 1) * max), m: max })}`; }; $$('[data-ck]').forEach(x => x.onchange = upd); upd(); };
-  const extraHtml = u => `${u.mid ? `<div class="card" style="margin:1rem 0 0"><h3 style="margin-top:0">📄 ${t('Bài mức trung bình')}</h3><div style="white-space:pre-wrap;line-height:1.7">${esc(u.mid)}</div>${u.midNote ? `<div class="tip small" style="margin-top:.6rem">🔍 <b>${t('Vì sao kém hơn bài mẫu')}:</b> ${esc(u.midNote)}</div>` : ''}</div>` : ''}${u.outline ? `<div class="card" style="margin:1rem 0 0"><h3 style="margin-top:0">🧭 ${t('Dàn ý')}</h3><ol class="small" style="margin:0;padding-left:1.3rem;line-height:1.7">${u.outline.map(o => `<li>${esc(o)}</li>`).join('')}</ol></div>` : ''}`;
+  const extraHtml = u => `${u.mid ? `<div class="card" style="margin:1rem 0 0"><h3 style="margin-top:0">📄 ${t('Bài mức trung bình')}</h3><div style="white-space:pre-wrap;line-height:1.7">${esc(u.mid)}</div>${u.midNote ? `<div class="tip small" style="margin-top:.6rem">🔍 <b>${t('Vì sao kém hơn bài mẫu')}:</b> ${esc(u.midNote)}</div>` : ''}</div>` : ''}${u.outline ? `<div class="card" style="margin:1rem 0 0"><h3 style="margin-top:0">🧭 ${t('Dàn ý')}</h3><ol class="small" style="margin:0;padding-inline-start:1.3rem;line-height:1.7">${u.outline.map(o => `<li>${esc(o)}</li>`).join('')}</ol></div>` : ''}`;
 
   routes['toeic-sw'] = function (task, query) {
     swStop(); App.cleanup = () => { swStop(); UI.stopSpeak(); };
@@ -327,7 +327,7 @@
       <div style="text-align:center;margin-top:.8rem"><div class="small muted" id="swPhase">${t('Chuẩn bị')}</div><div class="timer" id="swClock" style="font-size:2.2rem">${mmss(u.prep)}</div>
         <div class="row center" style="margin-top:.6rem"><button class="btn" id="swPrepB">⏱ ${t('Bắt đầu chuẩn bị')}</button><button class="btn primary" id="swGo" data-lk-primary>🎙️ ${t('Nói ngay')}</button><button class="btn sm ghost" id="swHear" title="${esc(t('Nghe'))}">🔊</button></div></div>
       <div id="swRes" style="margin-top:1rem"></div>
-      <details style="margin-top:.8rem"><summary class="small"><b>💡 ${t('Câu trả lời mẫu & mẹo')}</b></summary><ul class="small" style="line-height:1.7;padding-left:1.2rem">${u.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details></div>`;
+      <details style="margin-top:.8rem"><summary class="small"><b>💡 ${t('Câu trả lời mẫu & mẹo')}</b></summary><ul class="small" style="line-height:1.7;padding-inline-start:1.2rem">${u.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details></div>`;
     const clock = $('#swClock'), phase = $('#swPhase'), go = $('#swGo');
     App.lazy('nxs').catch(() => {});
     $('#swHear').onclick = () => UI.tts(u.text, accent, 0.95);

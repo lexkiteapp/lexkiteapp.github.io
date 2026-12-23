@@ -58,7 +58,7 @@
           <h2 style="margin:0">🆕 ${t('Định dạng mới từ 21/01/2026')}</h2>
           <a class="btn primary lg block" style="margin-top:1rem" href="#/toefl-p/${SECTIONS[0].tasks[0]}">🎯 ${t('Luyện tập')}</a><!-- CTA chính duy nhất ở màn đầu -->
           <a class="btn lg block" style="margin-top:.5rem" href="#/toefl/mock">⏱️ ${t('Thi thử TOEFL iBT đầy đủ 4 kỹ năng')}</a>
-          <ul style="margin:1rem 0 0;padding-left:1.1rem;line-height:1.7" class="small">
+          <ul style="margin:1rem 0 0;padding-inline-start:1.1rem;line-height:1.7" class="small">
             <li>${t('Bài thi ngắn hơn (khoảng 1,5 giờ làm bài); Reading và Listening <b>thích ứng</b>: độ khó thay đổi theo câu trả lời của bạn.')}</li>
             <li>${t('Điểm mỗi kỹ năng và điểm tổng theo <b>thang band 1–6</b> (bước 0,5); điểm tổng là trung bình 4 kỹ năng, làm tròn tới 0,5 gần nhất.')}</li>
             <li>${t('Trong 2 năm đầu (tới tháng 1/2028), phiếu điểm ghi thêm điểm tương đương <b>thang 0–120</b>.')}</li>
@@ -79,7 +79,7 @@
       <div class="card" style="margin-top:1.2rem"><h3 style="margin-top:0">📏 ${t('Về điểm số trong ứng dụng')}</h3>
         <p class="small" style="margin:.2rem 0">${t('Sau mỗi bài trắc nghiệm, ứng dụng hiển thị tỉ lệ đúng và một <b>band ước tính</b> (1–6) để bạn theo dõi tiến bộ. Đây là quy đổi tuyến tính trên bộ đề tự biên soạn – <b>không phải</b> thang điểm chính thức và không tương đương điểm thi thật của ETS.')}</p>
         <p class="small muted" style="margin:.2rem 0">${t('Writing và Speaking: tự đối chiếu với bài mẫu và checklist; có thể nhờ AI nhận xét bài viết (tùy chọn).')}</p></div>
-      <div class="card"><h3 style="margin-top:0">💡 ${t('Chiến lược TOEFL')}</h3><ul class="small" style="line-height:1.8;padding-left:1.1rem">
+      <div class="card"><h3 style="margin-top:0">💡 ${t('Chiến lược TOEFL')}</h3><ul class="small" style="line-height:1.8;padding-inline-start:1.1rem">
         <li>${t('<b>Complete the Words:</b> đọc cả câu trước khi điền – loại từ, thì và số ít/số nhiều thường quyết định đáp án.')}</li>
         <li>${t('<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.')}</li>
         <li>${t('<b>Listening:</b> ghi chú từ khóa, chú ý từ nối (however, so, actually) – đáp án thường nằm ngay sau chúng.')}</li>
@@ -236,7 +236,7 @@
     body.innerHTML = `<div class="card"><div class="lq-instr"><i>${esc(units[0].instr || '')}</i><br><span class="tiny">${t('Bấm cụm từ để đưa vào câu, bấm lại để bỏ ra; kéo để chèn vào giữa hoặc đổi chỗ.')}</span></div>
       ${items.map(it => `<div class="lq-item" data-bs="${it.n}" style="margin-bottom:.6rem"><div><span class="qn">${it.n}</span> <i>“${esc(it.prompt)}”</i></div>
         <div class="row" style="align-items:center;gap:.3rem;margin:.4rem 0 .3rem 2.2rem"><div data-ans style="flex:1;min-height:2.5rem;border:2px dashed var(--line);border-radius:10px;padding:.3rem;display:flex;flex-wrap:wrap;gap:.3rem;align-items:center">${it.starter ? `<span class="muted">${esc(it.starter)}</span>` : ''}</div><b>${esc(it.end || '.')}</b></div>
-        <div data-bank class="row" style="gap:.3rem;margin-left:2.2rem">${seeded(it.n, it.chunks.length).map(i => `<button type="button" class="btn sm ts-chunk" data-i="${i}">${esc(it.chunks[i])}</button>`).join('')}</div>
+        <div data-bank class="row" style="gap:.3rem;margin-inline-start:2.2rem">${seeded(it.n, it.chunks.length).map(i => `<button type="button" class="btn sm ts-chunk" data-i="${i}">${esc(it.chunks[i])}</button>`).join('')}</div>
         <div class="lq-fb" hidden></div></div>`).join('')}</div>
       <div class="row" style="margin-top:1rem"><button class="btn primary" id="tSub" data-lk-primary>✅ ${t('Nộp bài & xem giải thích')}</button><button class="btn ghost" id="tReset">↺ ${t('Làm lại')}</button></div><div id="tRes" style="margin-top:1rem"></div>`;
     let sent = false;
@@ -275,10 +275,10 @@
   function practiceWriting({ task, units, body, timers, query }) {
     const i = Math.min(units.length - 1, Math.max(0, +(query && query.get('i')) || 0)), u = units[i];
     const prompt = u.task === 'email'
-      ? `<div class="toeic-pass"><div>${esc(u.scenario)}</div><div style="margin-top:.6rem"><b>${esc(DIRECTIONS.email.replace('{to}', u.to))}</b></div><ul style="margin:.3rem 0 0;padding-left:1.2rem">${u.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>`
+      ? `<div class="toeic-pass"><div>${esc(u.scenario)}</div><div style="margin-top:.6rem"><b>${esc(DIRECTIONS.email.replace('{to}', u.to))}</b></div><ul style="margin:.3rem 0 0;padding-inline-start:1.2rem">${u.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>`
       : `<div class="toeic-pass"><div class="small"><i>${esc(DIRECTIONS.discussion)}</i></div>
           <div style="margin-top:.7rem"><b>👩‍🏫 ${esc(u.professor.name)}</b><div>${esc(u.professor.text)}</div></div>
-          ${u.students.map(s => `<div style="margin-top:.6rem;padding-left:.8rem;border-left:3px solid var(--line)"><b>🧑‍🎓 ${esc(s.name)}</b><div>${esc(s.text)}</div></div>`).join('')}</div>`;
+          ${u.students.map(s => `<div style="margin-top:.6rem;padding-inline-start:.8rem;border-inline-start:3px solid var(--line)"><b>🧑‍🎓 ${esc(s.name)}</b><div>${esc(s.text)}</div></div>`).join('')}</div>`;
     const key = u.id, minW = u.task === 'email' ? 80 : 100;
     body.innerHTML = `<div class="row" style="margin-bottom:.8rem">${units.map((x, k) => `<a class="chip ${k === i ? 'lv' : ''}" href="#/toefl-p/${task}?i=${k}">${esc(t('Đề {n}', { n: k + 1 }))} · ${esc(x.title)}</a>`).join('')}</div>
       <div class="grid g2" style="align-items:start">
@@ -307,7 +307,7 @@
           <div class="small" id="ckRes" style="margin-top:.4rem"></div><div class="tip small" style="margin-top:.6rem">💡 ${esc(u.tips)}</div></div></div>${u.mid ? `
         <div class="card" style="margin:1rem 0 0"><h3 style="margin-top:0">📄 ${t('Bài mức trung bình')}</h3><div style="white-space:pre-wrap;line-height:1.7">${esc(u.mid)}</div><div class="tiny muted" style="margin-top:.4rem">${t('{n} từ', { n: wc(u.mid) })}</div>
           ${u.midNote ? `<div class="tip small" style="margin-top:.6rem">🔍 <b>${t('Vì sao kém hơn bài mẫu')}:</b> ${esc(u.midNote)}</div>` : ''}</div>` : ''}${u.outline ? `
-        <div class="card" style="margin:1rem 0 0"><h3 style="margin-top:0">🧭 ${t('Dàn ý')}</h3><ol class="small" style="margin:.2rem 0 0;padding-left:1.3rem;line-height:1.7">${u.outline.map(o => `<li>${esc(o)}</li>`).join('')}</ol></div>` : ''}${u.vocab ? `
+        <div class="card" style="margin:1rem 0 0"><h3 style="margin-top:0">🧭 ${t('Dàn ý')}</h3><ol class="small" style="margin:.2rem 0 0;padding-inline-start:1.3rem;line-height:1.7">${u.outline.map(o => `<li>${esc(o)}</li>`).join('')}</ol></div>` : ''}${u.vocab ? `
         <div class="card" style="margin:1rem 0 0"><h3 style="margin-top:0">🔤 ${t('Từ nên dùng')}</h3><div>${u.vocab.map(v => `<span class="chip" style="white-space:normal;max-width:100%;color:inherit">${esc(v)}</span>`).join('')}</div></div>` : ''}`;
       const upd = () => { const a = $$('[data-ck]:checked').length, b = u.checklist.length; if (mock) mock.part = a / b; $('#ckRes').innerHTML = `<b>${t('Đạt {a}/{b} tiêu chí', { a, b })}</b>`; };
       $$('[data-ck]').forEach(x => x.onchange = upd); upd();

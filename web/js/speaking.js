@@ -82,7 +82,7 @@
         </div>
         <div class="stack" style="position:sticky;top:80px">
           <div class="card"><h3>💡 ${t('Từ vựng nên dùng')}</h3><div id="sugg"></div></div>
-          <div class="card"><h3>🧭 ${t('Mẹo {part}', { part: esc(P.name.split(' · ')[0]) })}</h3><ul class="small" style="padding-left:1.1rem;margin:.3rem 0">${tipsFor(part).map(x => `<li style="margin:.3rem 0">${x}</li>`).join('')}</ul></div>
+          <div class="card"><h3>🧭 ${t('Mẹo {part}', { part: esc(P.name.split(' · ')[0]) })}</h3><ul class="small" style="padding-inline-start:1.1rem;margin:.3rem 0">${tipsFor(part).map(x => `<li style="margin:.3rem 0">${x}</li>`).join('')}</ul></div>
         </div>
       </div>`;
     if (innerWidth < 900) $('#spGrid').style.gridTemplateColumns = '1fr';
@@ -103,7 +103,7 @@
     const showQ = () => {
       $('#qIdx').textContent = qs.length > 1 ? t('Câu {i}/{n}', { i: qi + 1, n: qs.length }) : '';
       $('#qBox').innerHTML = part === 'p2'
-        ? `<div class="example-box" style="border-left-color:var(--primary)"><b style="font-size:1.1rem">${esc(tp.p2.q)}</b><div class="small" style="margin-top:.4rem">You should say:</div><ul style="margin:.2rem 0 0;padding-left:1.2rem">${tp.p2.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`
+        ? `<div class="example-box" style="border-left-color:var(--primary)"><b style="font-size:1.1rem">${esc(tp.p2.q)}</b><div class="small" style="margin-top:.4rem">You should say:</div><ul style="margin:.2rem 0 0;padding-inline-start:1.2rem">${tp.p2.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`
         : `<div style="font-size:1.25rem;font-weight:700">${esc(qs[qi])}</div>`;
       drawSample();
     };
@@ -225,7 +225,7 @@
         </div>
         ${text ? `<div><b class="small">📝 ${t('Bản chữ (máy nhận dạng)')}</b><div class="passage hl-awl hl-link hl-mine" style="font-size:1rem;margin-top:.3rem">${Lexis.markText(text, { mine: w => App.inDeck(w) })}</div></div>` : ''}
         ${topicWords.length || (a && (a.awl.size || a.link.size)) ? `<div class="row">${topicWords.map(w => `<span class="chip ok">✓ ${esc(w.word)}</span>`).join('')}${a ? [...a.awl.keys()].map(w => `<span class="chip lv">🎓 ${esc(w)}</span>`).join('') + [...a.link.keys()].map(w => `<span class="chip">🧷 ${esc(w)}</span>`).join('') : ''}</div>` : ''}
-        <div><b class="small">💬 ${t('Nhận xét')}</b><ul style="margin:.3rem 0;padding-left:1.2rem">${notes.map(n => `<li style="margin:.3rem 0">${n}</li>`).join('')}</ul></div>
+        <div><b class="small">💬 ${t('Nhận xét')}</b><ul style="margin:.3rem 0;padding-inline-start:1.2rem">${notes.map(n => `<li style="margin:.3rem 0">${n}</li>`).join('')}</ul></div>
         <div class="tiny muted">${t('Phân tích tự động để luyện tập, không thay thế giám khảo.')}</div>
         <a class="btn sm" href="#/score">🎤 ${t('Thử thách nói 30 giây')}</a>
         ${App.vdOn && !App.vdOn() ? '' : `<a class="btn sm" href="#/diary">🎙️ ${t('Nhật ký giọng nói')}</a>`}

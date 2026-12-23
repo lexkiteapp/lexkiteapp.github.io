@@ -102,7 +102,7 @@
     const draw = () => {
       items = V.suggest(inp.value, 8);
       if (!items.length || !inp.value.trim()) return close();
-      list.innerHTML = items.map((x, i) => { const m = x.via ? t('“{w}” → {b}', { w: x.via, b: x.base }) : meaning(x.base); return `<li class="vb-opt" id="vbo${i}" role="option" aria-selected="false" data-v="${esc(x.base)}"><b lang="en" translate="no">${esc(x.base)}</b>${m ? `<small>${esc(m)}</small>` : ''}${V.isIrregular(x.base) ? '<span class="vb-b irr" style="margin-left:auto">' + t('Bất quy tắc') + '</span>' : ''}</li>`; }).join('');
+      list.innerHTML = items.map((x, i) => { const m = x.via ? t('“{w}” → {b}', { w: x.via, b: x.base }) : meaning(x.base); return `<li class="vb-opt" id="vbo${i}" role="option" aria-selected="false" data-v="${esc(x.base)}"><b lang="en" translate="no">${esc(x.base)}</b>${m ? `<small>${esc(m)}</small>` : ''}${V.isIrregular(x.base) ? '<span class="vb-b irr" style="margin-inline-start:auto">' + t('Bất quy tắc') + '</span>' : ''}</li>`; }).join('');
       list.hidden = false; inp.setAttribute('aria-expanded', 'true'); cur = -1;
     };
     inp.oninput = () => { clearTimeout(timer); timer = setTimeout(draw, 80); };

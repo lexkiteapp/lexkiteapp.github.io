@@ -138,7 +138,7 @@
         <div style="width:150px;height:150px;border-radius:50%;background:conic-gradient(${cards.length ? conic : 'var(--surface-2) 0 100%'});display:grid;place-items:center">
           <div style="width:100px;height:100px;border-radius:50%;background:var(--surface);display:grid;place-items:center;text-align:center"><div><b style="font-size:1.5rem">${cards.length}</b><div class="tiny muted">${t('từ')}</div></div></div></div>
         <div class="grow"><h3>${t('Mức độ ghi nhớ')}</h3><div class="legend">
-          ${[t('Chưa học'), t('Đang học (< 4 ngày)'), t('Quen (4–20 ngày)'), t('Đã thuộc (≥ 21 ngày)')].map((l, i) => `<span><i style="background:${colors[i]}"></i>${l}<b style="margin-left:auto">${dist[i]}</b></span>`).join('')}</div></div>
+          ${[t('Chưa học'), t('Đang học (< 4 ngày)'), t('Quen (4–20 ngày)'), t('Đã thuộc (≥ 21 ngày)')].map((l, i) => `<span><i style="background:${colors[i]}"></i>${l}<b style="margin-inline-start:auto">${dist[i]}</b></span>`).join('')}</div></div>
       </div>
 
       <div class="section-title"><h2>${t('Huy hiệu')}</h2><span class="muted small">${Object.keys(state.game.badges).length}/${Game.BADGES.length}</span></div>
