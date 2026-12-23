@@ -31,7 +31,7 @@ blocks: [
 ['Bổ ngữ đặt lên đầu', 'be hoặc động từ ở trạng thái, hòa hợp với S đứng SAU', 'Present were the minister and his aides.']
 ] },
 { type: 'tip', text: 'Khi đảo ngữ, động từ hòa hợp với chủ ngữ đứng SAU nó, không phải với bổ ngữ ở đầu câu: Among the guests were two prime ministers (số nhiều), nhưng Among the guests was a prime minister. Đây là chỗ người học trình độ cao hay sai.' },
-{ type: 'tip', text: 'Chỉ đảo với chủ ngữ là danh từ. Với đại từ, giữ trật tự thường: Here he comes! Away they went! Off I go! (không nói Here comes he). Văn kể có thể đảo đủ, nhưng đảo quá nhiều làm văn phong giả tạo.' },
+{ type: 'tip', text: 'Với đảo nơi chốn/hướng (Here, Away, Off…), chỉ đảo khi chủ ngữ là danh từ. Với đại từ, giữ trật tự thường: Here he comes! Away they went! Off I go! (không nói Here comes he). Văn kể có thể đảo đủ, nhưng đảo quá nhiều làm văn phong giả tạo.' },
 { type: 'mistake', wrong: 'Into the room did walk a stranger.', right: 'Into the room walked a stranger.', why: 'Đảo nơi chốn là đảo động từ chính (không có do). Do chỉ xuất hiện với trạng từ phủ định: Never did he return.' },
 { type: 'mistake', wrong: 'Here comes he!', right: 'Here he comes!', why: 'Chủ ngữ đại từ không đảo trong cấu trúc Here / There / Away / Off.' },
 { type: 'mistake', wrong: 'Particularly worrying are the lack of funds.', right: 'Particularly worrying is the lack of funds.', why: 'Chủ ngữ thật là the lack (số ít), nên động từ là is, dù funds đứng gần.' },
@@ -50,14 +50,14 @@ quiz: [
 { q: 'She is highly qualified, and ___ her brother.', options: ['so does', 'as is', 'so is', 'is so'], answer: 2, explain: 'Đồng điệu với and: so + be + S → so is her brother. as is dùng sau dấu phẩy mà không có and; so does cần động từ thường; is so sai trật tự.' },
 { q: 'On no account ___ the door be left unlocked.', options: ['will not', 'does', 'is', 'should'], answer: 3, explain: 'On no account + trợ động từ + S + V: should the door be left. does / is / will not không đi được với be left theo cấu trúc này.' },
 { q: 'Phần nào sai? "Particularly worrying (A) are (B) the lack (C) of funds (D)."', options: ['Particularly worrying', 'are', 'the lack', 'of funds'], answer: 1, explain: 'Chủ ngữ thật là the lack (số ít) → is. Phần sai là (B).' },
-{ q: 'Phần nào sai? "Rarely (A) did (B) she (C) complained (D)."', options: ['arrived', 'noticed', 'laughed', 'complained'], answer: 3, explain: 'Sau did là nguyên mẫu: complain. Phần sai là (D).' }
+{ q: 'Phần nào sai? "Rarely (A) did (B) she (C) complained (D)."', options: ['Rarely', 'did', 'she', 'complained'], answer: 3, explain: 'Sau did là nguyên mẫu: complain. Phần sai là (D).' }
 ],
 drills: [
 { t: 'fill', q: "So rapid ___ the change that many firms failed. (be)", a: ["was"], ex: 'So + adj + be + S: was. Câu hoàn chỉnh: So rapid was the change that many firms failed.' },
 { t: 'fill', q: "Such ___ his anger that he left the room. (be)", a: ["was"], ex: 'Such was his anger… (be trước S).' },
 { t: 'fill', q: "Output rose more slowly than ___ demand. (do, quá khứ)", a: ["did"], ex: 'than did demand (quá khứ). Câu hoàn chỉnh: Output rose more slowly than did demand.' },
 { t: 'fill', q: "On the wall ___ a portrait of the founder. (hang)", a: ["hung"], ex: 'Nơi chốn + động từ chính quá khứ hung + S.' },
-{ t: 'fill', q: "Nowhere ___ there more evidence of this than in Asia. (be)", a: ["is"], ex: 'Nowhere + is there + S; hiện tại.' },
+{ t: 'fill', q: "Nowhere ___ there more evidence of this than in Asia. (be)", a: ["is", "was"], ex: 'Nowhere + is there + S; hiện tại.' },
 { t: 'verb', q: "Present at the meeting ___ (be) the director and her two deputies.", a: ["were"], ex: 'Chủ ngữ thật số nhiều (the director and her two deputies) → were.' },
 { t: 'rewrite', q: "The silence was so deep that you could hear a pin drop.", start: "So", a: ["So deep was the silence that you could hear a pin drop."], ex: 'Cấu trúc: So + tính từ + was + chủ ngữ + that… → So deep was the silence that you could hear a pin drop.' },
 { t: 'rewrite', q: "A stranger walked into the room.", start: "Into", a: ["Into the room walked a stranger."], ex: 'Hướng + động từ chính + S. Câu hoàn chỉnh: Into the room walked a stranger.' },
@@ -109,8 +109,8 @@ quiz: [
 { q: 'A quiet life is ___ she really wants.', options: ['that', 'what', 'which', 'as'], answer: 1, explain: 'Câu chẻ đảo dùng what. that, which, as không nối đúng.' },
 { q: 'I find ___ hard to believe that he resigned.', options: ['it', 'that', 'this', 'he'], answer: 0, explain: 'Tân ngữ giả it bắt buộc: find it hard to believe that… that, this, he không thay được.' },
 { q: 'It is hardly surprising ___ so few people turned up.', options: ['which', 'what', 'that', 'when'], answer: 2, explain: 'It is + adj + that-clause. what / which / when không dùng sau tính từ trong cấu trúc extraposition.' },
-{ q: 'It was John ___ broke the window, not Peter.', options: ['which', 'where', 'whom', 'who'], answer: 3, explain: 'Chủ ngữ là người → who (hoặc that). whom là tân ngữ; whose và which không phù hợp.' },
-{ q: 'Câu nào tự nhiên nhất theo nguyên tắc end-weight?', options: ['They gave to the committee the long report that the consultants had prepared.', 'They gave the committee the long report that the consultants had prepared.', 'They gave the long report that the consultants had prepared the committee.', 'They the committee gave the long report that the consultants had prepared.'], answer: 1, explain: 'Cụm ngắn the committee đứng trước, cụm nặng (the long report that…) đứng cuối. Các câu khác đặt cụm nặng ở giữa hoặc sai trật tự. → câu đúng: They gave the committee the long report that the consultants had prepared.' },
+{ q: 'It was John ___ broke the window, not Peter.', options: ['which', 'where', 'whom', 'who'], answer: 3, explain: 'Chủ ngữ là người → who (hoặc that). whom là tân ngữ; where và which không phù hợp.' },
+{ q: 'Câu nào tự nhiên nhất theo nguyên tắc end-weight?', options: ['They gave the long report that the consultants had prepared to the committee.', 'They gave the committee the long report that the consultants had prepared.', 'They gave the long report that the consultants had prepared the committee.', 'They the committee gave the long report that the consultants had prepared.'], answer: 1, explain: 'Cụm ngắn the committee đứng trước, cụm nặng (the long report that…) đứng cuối. Các câu khác đặt cụm nặng ở giữa hoặc sai trật tự. → câu đúng: They gave the committee the long report that the consultants had prepared.' },
 { q: 'Điều tôi cần là thời gian: "___ I need is time."', options: ['It', 'That', 'What', 'Which'], answer: 2, explain: 'Wh-cleft: What I need is time. It / That / Which không tạo cấu trúc chẻ.' },
 { q: 'Câu nào dùng extraposition đúng?', options: ['It annoyed me that nobody told us.', 'That annoyed me nobody told us.', 'It annoyed that nobody told us me.', 'Nobody told us it annoyed me that.'], answer: 0, explain: 'It + V + tân ngữ + that-clause ở cuối. Các câu khác thiếu it hoặc sai trật tự. → câu đúng: It annoyed me that nobody told us.' },
 { q: 'Phần nào sai? "It was in 1998 (A) when (B) the company (C) was founded (D)."', options: ['It was in 1998', 'when', 'the company', 'was founded'], answer: 1, explain: 'It-cleft dùng that: It was in 1998 that… Phần sai là (B).' },
@@ -189,7 +189,7 @@ drills: [
 { t: 'fill', q: "Be that ___ it may, the rule stands.", a: ["as"], ex: 'Be that as it may. Câu hoàn chỉnh: Be that as it may, the rule stands.' },
 { t: 'fill', q: "Come what ___, we will go ahead.", a: ["may"], ex: 'come what may. Câu hoàn chỉnh: Come what may, we will go ahead.' },
 { t: 'fill', q: "It is essential that every student ___ the form. (complete)", a: ["complete"], ex: 'Mandative: complete (không -s).' },
-{ t: 'fill', q: "She suggested that he ___ the report earlier. (submit)", a: ["submit"], ex: 'Giả định mệnh lệnh sau suggest: submit.' },
+{ t: 'fill', q: "She suggested that he ___ the report earlier. (submit)", a: ["submit", "should submit"], ex: 'Giả định mệnh lệnh sau suggest: submit.' },
 { t: 'fill', q: "___ it not for the rain, we would have a picnic. (Were / Had)", a: ["Were"], ex: 'Hiện tại giả định: Were it not for…' },
 { t: 'verb', q: "The council demanded that the road ___ (be) repaired at once.", a: ["be"], ex: 'Mandative với bị động: be repaired.' },
 { t: 'verb', q: "He behaves as if he ___ (be) the owner.", a: ["were"], ex: 'As if + were. Câu hoàn chỉnh: He behaves as if he were the owner.' },
@@ -242,7 +242,7 @@ quiz: [
 { q: 'One more delay and the contract ___ cancelled.', options: ['were being', 'is being', 'has', 'will be'], answer: 3, explain: 'Điều kiện ngầm: One more delay and… + will be. Các dạng còn lại sai thì hoặc sai cấu trúc.' },
 { q: '___ it not been for the rain, we would have gone.', options: ['Had', 'Were', 'Should', 'If'], answer: 0, explain: 'Quá khứ giả định đảo ngữ: Had it not been for… Were dùng hiện tại; Should và If không đảo ngữ như vậy.' },
 { q: 'If it ___ been for her advice, I would still be unemployed.', options: ['weren\'t', 'hadn\'t', 'isn\'t', 'wasn\'t'], answer: 1, explain: 'If it hadn\'t been for… (nguyên nhân quá khứ); weren\'t / isn\'t / wasn\'t không đi với been.' },
-{ q: 'If you ___ any questions, don\'t hesitate to ask.', options: ['would be having', 'will have', 'would have', 'should have'], answer: 3, explain: 'If you should have… (khả năng thấp, lịch sự). will have / would have sai thì; are having sai nghĩa.' },
+{ q: 'If you ___ any questions, don\'t hesitate to ask.', options: ['would be having', 'will have', 'would have', 'should have'], answer: 3, explain: 'If you should have… (khả năng thấp, lịch sự). will have / would have sai thì; would be having sai cấu trúc.' },
 { q: '___ your support, the project would have collapsed.', options: ['But for', 'Unless', 'Despite', 'Except'], answer: 0, explain: 'But for = nếu không có. Unless / Despite / Except không phù hợp cấu trúc.' },
 { q: 'She rarely, if ___, complains.', options: ['never', 'ever', 'once', 'sometimes'], answer: 1, explain: 'rarely, if ever = hiếm khi, nếu có. never lặp phủ định; once và sometimes sai nghĩa.' },
 { q: 'Câu nào dùng will đúng nghĩa lịch sự?', options: ['If you will wait a moment, I\'ll find him.', 'If the train will arrive early, we\'ll be late.', 'If she will graduate, she\'ll get a job.', 'If taxes will increase, people will protest.'], answer: 0, explain: 'If you will wait = nếu bạn vui lòng chờ. Các câu còn lại dùng will chỉ tương lai trong mệnh đề if, sai.' },
@@ -253,7 +253,7 @@ quiz: [
 drills: [
 { t: 'rewrite', q: "If you happen to see him, say hello. (Should)", start: "Should", a: ["Should you happen to see him, say hello."], ex: "Đảo ngữ: Should + you + happen to + V." },
 { t: 'fill', q: "If you ___ happen to see him, give him my regards.", a: ["should"], ex: 'If you should happen to… khả năng thấp.' },
-{ t: 'fill', q: "___ you need any help, just call. (Should / If)", a: ["Should"], ex: 'Đảo ngữ không if: Should you need…' },
+{ t: 'fill', q: "___ you need any help, just call. (Should / Would)", a: ["Should"], ex: 'Đảo ngữ không if: Should you need…' },
 { t: 'fill', q: "If prices ___ to double, many families would struggle.", a: ["were"], ex: 'If + were to + V. Câu hoàn chỉnh: If prices were to double, many families would struggle.' },
 { t: 'fill', q: "___ for the storm, we would have arrived on time.", a: ["But"], ex: 'But for + danh từ. Câu hoàn chỉnh: But for the storm, we would have arrived on time.' },
 { t: 'fill', q: "He rarely, if ___, loses his temper.", a: ["ever"], ex: 'rarely, if ever. Câu hoàn chỉnh: He rarely, if ever, loses his temper.' },
@@ -330,7 +330,7 @@ drills: [
 { t: 'combine', q: "Tom can't swim. Mai can't swim.", hint: "nor", a: ["Tom can't swim, nor can Mai.", "Tom can't swim, and nor can Mai.", "Tom can't swim, and neither can Mai.", "Tom can't swim, neither can Mai."], ex: 'nor / neither + can + S. Câu hoàn chỉnh: Tom can\'t swim, nor can Mai.' },
 { t: 'error', parts: ["Will they come?", "I hope", "it."], w: 2, fix: "so.", ex: 'Thay bằng so. Câu đúng: Will they come? I hope so' },
 { t: 'error', parts: ["He has left,", "and", "so I have."], w: 2, fix: "so have I.", ex: 'so + trợ động từ + S. Câu đúng: He has left, and so have I' },
-{ t: 'error', parts: ["I'd like to go,", "but I can't to."], w: 1, fix: "but I can't.", ex: 'Sau can\'t không có to; chỉ giữ to sau want / like / love.' }
+{ t: 'error', parts: ["I'd like to go,", "but I can't to."], w: 1, fix: "but I can't.", ex: 'Sau can\'t không có to; chỉ giữ to sau động từ đòi to-V (want, like, need, have…).' }
 ]
 });
 
@@ -384,7 +384,7 @@ quiz: [
 drills: [
 { t: 'rewrite', q: "I want to ask a favour. (ngập ngừng hơn, was wondering)", start: "I was wondering", a: ["I was wondering if I could ask a favour.","I was wondering whether I could ask a favour.","I was wondering if I might ask a favour."], ex: "Quá khứ tiếp diễn + could / might tăng khoảng cách lịch sự." },
 { t: 'rewrite', q: "She claims to be the author. (purports)", start: "She", a: ["She purports to be the author."], ex: "Purports to + V giữ khoảng cách như claims to." },
-{ t: 'fill', q: "She ___ that the plan had failed, which surprised nobody. (admitted / claimed)", a: ["admitted"], ex: 'Thừa nhận điều đúng: admitted.' },
+{ t: 'fill', q: "She finally ___ that her own plan had failed, however hard it was to say. (admitted / claimed)", a: ["admitted"], ex: 'Thừa nhận điều đúng: admitted.' },
 { t: 'fill', q: "He ___ that he was innocent, but nobody believed him. (claimed / confirmed)", a: ["claimed"], ex: 'Giữ khoảng cách: claimed. Câu hoàn chỉnh: He claimed that he was innocent, but nobody believed him.' },
 { t: 'fill', q: "The document ___ to be an official record. (purports)", a: ["purports"], ex: 'purports to be. Câu hoàn chỉnh: The document purports to be an official record.' },
 { t: 'fill', q: "On the ___ of it, the offer looks generous.", a: ["face"], ex: 'on the face of it. Câu hoàn chỉnh: On the face of it, the offer looks generous.' },
@@ -504,7 +504,7 @@ quiz: [
 { q: 'She had her bag ___ at the station.', options: ['steal', 'stealing', 'stolen', 'to steal'], answer: 2, explain: 'Causative: have + tân ngữ + V-ed. Các dạng khác sai. → câu đúng: She had her bag stolen at the station.' },
 { q: 'Cụm danh từ nào đúng trật tự?', options: ['the research project recent government-funded', 'the government-funded recent research project', 'recent the government-funded research project', 'the recent government-funded research project'], answer: 3, explain: 'Trật tự: mạo từ → tính từ chỉ thời gian → tính từ ghép phân loại → danh từ. Các câu khác sai trật tự.' },
 { q: 'It is widely believed ___ the policy has failed.', options: ['that', 'what', 'which', 'to'], answer: 0, explain: 'It is believed that + mệnh đề. what / which / to không đúng.' },
-{ q: 'Câu nào dùng bị động tạo mạch tốt? "The results were published last year. ___"', options: ['An independent team later confirmed the data with.', 'They were later confirmed by an independent team.', 'Later confirming them an independent team.', 'They later confirmed independently.'], answer: 1, explain: 'Giữ the results (cũ) làm chủ ngữ, đưa tác nhân mới ra cuối. Các câu khác sai cấu trúc. → câu đúng: Câu nào dùng bị động tạo mạch tốt? "The results were published last year. They were later confirmed by an independent team.".' },
+{ q: 'Câu nào dùng bị động tạo mạch tốt? "The results were published last year. ___"', options: ['An independent team later confirmed the data with.', 'They were later confirmed by an independent team.', 'Later confirming them an independent team.', 'They later confirmed independently.'], answer: 1, explain: 'Giữ the results (cũ) làm chủ ngữ, đưa tác nhân mới ra cuối. Các câu khác sai cấu trúc. → câu đúng: The results were published last year. They were later confirmed by an independent team.' },
 { q: 'Câu nào mở được danh từ hóa dày đặc để dễ đọc hơn?', options: ['Because the cost rose, many families could no longer afford housing.', 'The rise of the cost of housing of families made affording impossible.', 'Housing cost rise nonaffordability.', 'Rising of costs housing unaffordable families.'], answer: 0, explain: 'Mở thành mệnh đề với because. Các câu còn lại nén quá mức hoặc sai ngữ pháp.' },
 { q: 'Phần nào sai? "The destruction (A) of the forest (B) by the companies (C) were (D) condemned."', options: ['The destruction', 'of the forest', 'by the companies', 'were'], answer: 3, explain: 'Chủ ngữ the destruction số ít → was. Phần sai là (D).' },
 { q: 'Phần nào sai? "The matter (A) will (B) be (C) looked (D)."', options: ['The matter', 'will', 'be', 'looked'], answer: 3, explain: 'Cần looked into: giới từ thiếu. Phần sai là (D).' },
@@ -630,7 +630,7 @@ quiz: [
 { q: 'She ___ been waiting long, because her coffee was still full.', options: ['can\'t have', 'mustn\'t have', 'shouldn\'t have', 'needn\'t have'], answer: 0, explain: 'Suy luận phủ định → can\'t have been. mustn\'t là cấm; shouldn\'t và needn\'t sai nghĩa.' },
 { q: 'The ground is wet. It ___ rained overnight.', options: ['must be', 'must have been', 'must been', 'must have'], answer: 3, explain: 'Must have + V-ed (rained). Các dạng còn lại sai hình thái.' },
 { q: 'They ___ rushed; the flight was delayed.', options: ['needn\'t have', 'didn\'t need', 'mustn\'t have', 'shan\'t have'], answer: 0, explain: 'Đã vội mà không cần → needn\'t have rushed. didn\'t need thiếu to; mustn\'t và shan\'t sai.' },
-{ q: 'He ___ talk for hours if you let him.', options: ['shall', 'will', 'can', 'is'], answer: 1, explain: 'Will chỉ hành vi đặc trưng. shall, can, is không có nghĩa này.' },
+{ q: 'He ___ talk for hours if you let him.', options: ['shall', 'will', 'must', 'is'], answer: 1, explain: 'Will chỉ hành vi đặc trưng. shall, must, is không có nghĩa này.' },
 { q: '"He was to have signed the contract on Friday" hàm ý anh ta:', options: ['sẽ ký vào thứ Bảy', 'đã ký vào thứ Bảy', 'không ký đúng kế hoạch', 'từ chối ký hợp đồng'], answer: 2, explain: 'Was to have + V-ed = kế hoạch không thành. → câu đúng: không ký đúng kế hoạch.' },
 { q: '"He\'s being rude" khác "He is rude" ở chỗ:', options: ['không hề bao giờ thô lỗ, luôn lịch sự', 'luôn luôn thô lỗ trong mọi tình huống', 'có thể thô lỗ trong một số trường hợp', 'hôm nay cư xử thô lỗ, khác mọi khi'], answer: 3, explain: 'Be being + tính từ = cư xử tạm thời khác thường. → câu đúng: hôm nay cư xử thô lỗ, khác mọi khi.' },
 { q: 'Her eyes are red. ___ she been crying?', options: ['Has', 'Is', 'Does', 'Had'], answer: 0, explain: 'Present perfect continuous suy luận từ bằng chứng nhìn thấy: Has she been crying?' },
@@ -645,7 +645,7 @@ drills: [
 { t: 'fill', q: "He ___ have known the answer; he looked surprised.", a: ["can't", "couldn't"], ex: 'Phủ định suy luận: can\'t have.' },
 { t: 'fill', q: "The lights are on. They ___ have been working late.", a: ["must", "might", "may"], ex: 'Suy luận: must / might have been working.' },
 { t: 'fill', q: "You ___ have come. I was fine on my own.", a: ["needn't"], ex: 'needn\'t have + V-ed. Câu hoàn chỉnh: You needn\'t have come. I was fine on my own.' },
-{ t: 'fill', q: "He ___ sit for hours reading when he was a boy.", a: ["would"], ex: 'Thói quen quá khứ lặp lại: would.' },
+{ t: 'fill', q: "He ___ sit for hours reading when he was a boy.", a: ["would", "used to"], ex: 'Thói quen quá khứ lặp lại: would.' },
 { t: 'fill', q: "He was ___ have arrived at six. (plan failed)", a: ["to"], ex: 'was to have + V-ed. Câu hoàn chỉnh: He was to have arrived at six.' },
 { t: 'rewrite', q: "I am sure she was joking.", start: "She", a: ["She must have been joking."], ex: 'Suy luận chắc chắn đang: must have been + V-ing. → She must have been joking.' },
 { t: 'rewrite', q: "It is impossible that he knew.", start: "He", a: ["He can't have known.", "He couldn't have known."], ex: 'Không thể đã: can\'t / couldn\'t have + V-ed. → He can\'t have known.' },

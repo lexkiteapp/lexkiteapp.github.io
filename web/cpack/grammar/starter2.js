@@ -225,7 +225,7 @@ blocks: [
 { type: 'tip', text: '\'s đọc /s/, /z/ hoặc /ɪz/ như số nhiều: Tom\'s, Lan\'s, James\'s. Tiếng Việt đặt chủ sở hữu SAU ("điện thoại của Tom"), tiếng Anh đặt TRƯỚC: Tom\'s phone. Với vật, dùng of: the door of the room.' },
 { type: 'mistake', wrong: 'This are my friends.', right: 'These are my friends.', why: 'Friends là số nhiều → these / those, và đi với are.' },
 { type: 'mistake', wrong: 'Those is my book.', right: 'That is my book.', why: 'Book số ít; those là số nhiều. Dùng that / this với is.' },
-{ type: 'mistake', wrong: 'This is the phone of Tom.', right: 'This is Tom\'s phone.', why: 'Với người, tiếng Anh dùng \'s và đặt tên người trước danh từ.' },
+{ type: 'mistake', wrong: 'This is the phone of Tom.', right: 'This is Tom\'s phone.', why: 'Với người, tiếng Anh thường dùng \'s và đặt tên người trước danh từ (the phone of Tom nghe không tự nhiên).' },
 { type: 'mistake', wrong: 'This is Tom phone.', right: 'This is Tom\'s phone.', why: 'Thiếu \'s thì chưa chỉ ra Tom là chủ sở hữu.' },
 { type: 'ielts', text: 'Trong Speaking Part 2, mô tả ảnh hay đồ vật: this / that giúp bạn chỉ rõ vật nào, và \'s giúp nói ai sở hữu.', ex: '[[This is]] my grandfather\'s watch. [[These are]] my cousins\' toys.' }
 ],
@@ -682,7 +682,7 @@ quiz: [
 { q: 'There is ___ milk in the fridge.', options: ['a', 'an', 'some', 'many'], answer: 2, explain: 'Milk không đếm được, câu khẳng định → some milk. a / an dùng với số ít; many cần đếm được.' },
 { q: 'We don\'t have ___ bread.', options: ['any', 'some', 'a', 'an'], answer: 0, explain: 'Phủ định → any bread. some thường dùng trong khẳng định; a / an không đi với bread.' },
 { q: 'Do you have ___ brothers?', options: ['some', 'a', 'an', 'any'], answer: 3, explain: 'Câu hỏi với số nhiều → any brothers. some dùng khẳng định; a / an chỉ số ít.' },
-{ q: 'Would you like ___ coffee?', options: ['any', 'some', 'a', 'the'], answer: 1, explain: 'Lời mời dùng some: Would you like some coffee? any dùng cho câu hỏi thông tin; a / the không phù hợp.' },
+{ q: 'Would you like ___ coffee?', options: ['any', 'some', 'many', 'the'], answer: 1, explain: 'Lời mời dùng some: Would you like some coffee? any dùng cho câu hỏi thông tin; many chỉ đi với danh từ đếm được số nhiều; the chỉ thứ đã xác định.' },
 { q: 'Câu nào đúng?', options: ['I don\'t have some money.', 'I don\'t have a money.', 'I don\'t have any money.', 'I don\'t have the some money.'], answer: 2, explain: 'Phủ định → any money. Các câu khác dùng some / a / the some sai.' },
 { q: 'Câu nào đúng?', options: ['The life is beautiful.', 'A life is beautiful.', 'Life is beautiful.', 'Lives is beautiful.'], answer: 2, explain: 'Nói chung chung không dùng the: Life is beautiful. Các câu khác sai.' },
 { q: 'Câu nào đúng?', options: ['I bought a apple and an orange.', 'I bought an apple and a orange.', 'I bought apple and orange.', 'I bought an apple and an orange.'], answer: 3, explain: 'Apple và orange đều bắt đầu bằng nguyên âm → an apple, an orange. Các câu khác sai a / an hoặc thiếu mạo từ.' },

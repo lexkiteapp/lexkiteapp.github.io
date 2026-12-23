@@ -52,7 +52,7 @@ blocks: [
 { type: 'uses', items: [{ title: 'Tả đồ vật', ex: 'She wears a [[small silver]] ring.', vi: 'Cô ấy đeo một chiếc nhẫn bạc nhỏ.' }, { title: 'Tả quần áo', ex: 'I need some [[comfortable black running]] shoes.', vi: 'Tôi cần một đôi giày chạy màu đen êm chân.' }, { title: 'Thói quen', ex: 'We [[sometimes cook]] dinner together.', vi: 'Thỉnh thoảng chúng tôi nấu ăn cùng nhau.' }, { title: 'Kinh nghiệm', ex: 'I [[have never seen]] snow.', vi: 'Tôi chưa bao giờ thấy tuyết.' }, { title: 'Lịch hẹn', ex: 'She\'s flying [[to Hue tomorrow]].', vi: 'Ngày mai cô ấy bay đi Huế.' }] },
 { type: 'table', head: ['Nhóm', 'Hỏi gì', 'Ví dụ'], rows: [['ý kiến', 'hay hay dở?', 'lovely, ugly'], ['kích cỡ, tuổi, hình dáng', 'to, cũ, tròn?', 'small, new, round'], ['màu, xuất xứ', 'màu gì, từ đâu?', 'green, Japanese'], ['chất liệu, mục đích', 'làm bằng gì, để làm gì?', 'cotton, sleeping (bag)']] },
 { type: 'tip', text: 'Mẹo nhớ: tính từ càng "khách quan, gắn liền" với vật càng đứng gần danh từ. Tiếng Việt nói "cái bàn gỗ cũ đẹp", tiếng Anh gần như đảo ngược: a beautiful old wooden table.' },
-{ type: 'tip', text: 'Người Việt hay đặt trạng từ sau động từ như "tôi đi luôn luôn". Tiếng Anh không chen trạng từ tần suất vào giữa động từ và tân ngữ: I always drink tea.' },
+{ type: 'tip', text: 'Người học hay đặt trạng từ tần suất sau động từ như "I go always". Tiếng Anh không chen trạng từ tần suất vào giữa động từ và tân ngữ: I always drink tea.' },
 { type: 'mistake', wrong: 'I go always to school by bus.', right: 'I always go to school by bus.', why: 'Always đứng trước động từ chính go.' },
 { type: 'mistake', wrong: 'He has a black big dog.', right: 'He has a big black dog.', why: 'Kích cỡ đứng trước màu sắc.' },
 { type: 'mistake', wrong: 'She never is late for class.', right: 'She is never late for class.', why: 'Trong câu thường, trạng từ tần suất đứng sau be.' }
@@ -140,7 +140,7 @@ blocks: [
 { type: 'uses', items: [{ title: 'So hai nơi', ex: 'The village is [[quieter than]] the city.', vi: 'Làng quê yên tĩnh hơn thành phố.' }, { title: 'Chọn khi mua sắm', ex: 'This shirt is [[more expensive than]] that one.', vi: 'Cái áo này đắt hơn cái kia.' }, { title: 'Đứng đầu một nhóm', ex: 'It\'s [[the best coffee shop]] in town.', vi: 'Đó là quán cà phê ngon nhất thị trấn.' }, { title: 'Nói hai thứ không bằng nhau', ex: 'Today is [[not as hot as]] yesterday.', vi: 'Hôm nay không nóng bằng hôm qua.' }] },
 { type: 'table', head: ['Tính từ', 'So sánh hơn', 'So sánh nhất'], rows: [['old', 'older', 'the oldest'], ['big', 'bigger', 'the biggest'], ['happy', 'happier', 'the happiest'], ['expensive', 'more / less expensive', 'the most / least expensive'], ['good', 'better', 'the best'], ['bad', 'worse', 'the worst']] },
 { type: 'tip', text: 'Mẹo đếm âm tiết: từ ngắn (tall, big) hoặc tận cùng -y (easy) thì "nối đuôi" -er; từ dài (beautiful, difficult) thì "đặt more đằng trước". Không bao giờ dùng cả hai.' },
-{ type: 'tip', text: 'Tiếng Việt nói "cao hơn tôi", tiếng Anh cần than: taller than me. So sánh nhất luôn nhớ the, và dùng in với nơi chốn hay nhóm: the biggest city in Vietnam.' },
+{ type: 'tip', text: 'Tiếng Việt nói "cao hơn tôi", tiếng Anh cần than: taller than me. So sánh nhất trước danh từ thường cần the (trừ khi đã có my, your…: my best friend), và dùng in với nơi chốn hay nhóm: the biggest city in Vietnam.' },
 { type: 'mistake', wrong: 'My house is more small than yours.', right: 'My house is smaller than yours.', why: 'Small là tính từ ngắn nên thêm -er, không dùng more.' },
 { type: 'mistake', wrong: 'She is tallest girl in the class.', right: 'She is the tallest girl in the class.', why: 'So sánh nhất cần the đứng trước tallest.' },
 { type: 'mistake', wrong: 'He is as taller as his dad.', right: 'He is as tall as his dad.', why: 'Giữa hai chữ as là tính từ nguyên dạng, không thêm -er.' },
@@ -188,7 +188,7 @@ blocks: [
 { type: 'tip', text: 'Cùng chữ -s nhưng khác nghĩa: the girl\'s room là phòng của MỘT cô bé, the girls\' room là phòng của NHIỀU cô bé.' },
 { type: 'mistake', wrong: 'He works in a shoes shop.', right: 'He works in a shoe shop.', why: 'Danh từ đứng đầu trong cụm ghép thường ở số ít: shoe shop.' },
 { type: 'mistake', wrong: 'This is the bag of my mother.', right: 'This is my mother\'s bag.', why: 'Đồ của người thì dùng \'s, tự nhiên hơn of.' },
-{ type: 'mistake', wrong: 'I slept at the film\'s end.', right: 'I slept at the end of the film.', why: 'Với đầu, giữa, cuối của đồ vật, nói the end of the film.' },
+{ type: 'mistake', wrong: 'I slept at the film\'s end.', right: 'I slept at the end of the film.', why: 'Với đầu, giữa, cuối của đồ vật, the end of the film tự nhiên hơn (the film\'s end không sai nhưng ít dùng).' },
 { type: 'ielts', text: 'Speaking Part 1 về nhà ở: dùng living room, bedroom window, my parents\' house cho câu trả lời cụ thể.', ex: 'I live in [[my parents\' house]], and my favourite place is the [[living room]].' }
 ],
 quiz: [
@@ -297,7 +297,7 @@ quiz: [
 { q: 'Phần nào sai? "It was (A) very cold, (B) because I (C) put on a coat (D)."', options: ['It was', 'very cold,', 'because I', 'put on a coat'], answer: 2, explain: 'Mặc áo khoác là kết quả của trời lạnh, nên (C) phải là so I.' }
 ],
 drills: [
-{ t: 'fill', q: 'I always drink water ___ I go running, so I am not thirsty on the way.', a: ['before'], ex: 'Uống trước khi chạy để không khát: before.' },
+{ t: 'fill', q: 'I always drink water ___ I go running, so I am not thirsty on the way.', a: ['before', 'when'], ex: 'Uống trước khi chạy để không khát: before.' },
 { t: 'fill', q: 'The road was closed, ___ we went another way.', a: ['so'], ex: 'Đi đường khác là kết quả của đường bị chặn: so.' },
 { t: 'verb', q: 'I will give him the book when he ___ (come) tomorrow.', a: ['comes'], ex: 'Sau when dùng hiện tại đơn, ngôi he nên là comes.' },
 { t: 'fill', q: 'First, open the app. Then sign in. After ___, choose a lesson.', a: ['that', 'this'], ex: 'Cụm chỉ bước kế tiếp là After that.' },
@@ -324,7 +324,7 @@ blocks: [
 { type: 'ielts', text: 'Speaking Part 1 có thể hỏi về nội quy ở trường hay chỗ làm. Trả lời bằng have to, rồi thêm một điều bạn không cần làm.', ex: 'At my school we [[have to wear]] a uniform, but we [[don\'t have to]] wear a tie.' }
 ],
 quiz: [
-{ q: 'My father is a nurse. He ___ work at night.', options: ['has to', 'have to', 'musts', 'has'], answer: 0, explain: 'Chủ ngữ he nên dùng has to + work. Have to không hợp he, musts không tồn tại, has thiếu to.' },
+{ q: 'My father is a nurse. He ___ work at night.', options: ['has to', 'have to', 'musts', 'having to'], answer: 0, explain: 'Chủ ngữ he nên dùng has to + work. Have to không hợp he, musts không tồn tại, having to không làm động từ chính.' },
 { q: 'It\'s Sunday tomorrow, so I ___ get up early. I can stay in bed.', options: ['mustn\'t', 'haven\'t to', 'don\'t must', 'don\'t have to'], answer: 3, explain: 'Được nằm tiếp tức là dậy sớm không bắt buộc: don\'t have to. Mustn\'t nghĩa là cấm; haven\'t to và don\'t must sai dạng.' },
 { q: 'This is a hospital. You ___ smoke here.', options: ['mustn\'t', 'don\'t have to', 'mustn\'t to', 'don\'t must'], answer: 0, explain: 'Hút thuốc trong bệnh viện bị cấm nên chọn mustn\'t. Don\'t have to chỉ là không cần; mustn\'t to thừa to.' },
 { q: 'You look very tired. You ___ go to bed early tonight.', options: ['should to', 'should', 'shoulds', 'are should'], answer: 1, explain: 'Đây là lời khuyên: should + go. Should to, shoulds và are should đều sai cấu trúc.' },
