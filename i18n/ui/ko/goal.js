@@ -1,5 +1,6 @@
 /* UI ko – goal (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ko"] = Object.assign(D["ko"] || {}, {
+"Band {b}":"밴드 {b}",
 "Chưa có điểm ước tính":"아직 예상 점수가 없어요",
 "Chẩn đoán từng kỹ năng":"영역별 진단",
 "Còn {n} ngày đến kỳ thi":"시험까지 {n}일 남음",

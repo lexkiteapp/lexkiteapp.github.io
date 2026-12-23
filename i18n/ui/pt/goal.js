@@ -1,5 +1,6 @@
 /* UI pt – goal (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["pt"] = Object.assign(D["pt"] || {}, {
+"Band {b}":"Banda {b}",
 "Chưa có điểm ước tính":"Ainda sem pontuação estimada",
 "Chẩn đoán từng kỹ năng":"Diagnóstico por habilidade",
 "Còn {n} ngày đến kỳ thi":"Faltam {n} dias para o exame",

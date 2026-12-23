@@ -48,7 +48,7 @@
 "Anh – Anh (khuyên dùng cho IELTS)":"英式英语（推荐雅思）",
 "Band TOEFL mục tiêu?":"您的托福目标分数是多少？",
 "Band mục tiêu của bạn?":"您的目标乐队是什么？",
-"Band đầu vào {band}":"起始频段 {band}",
+"Band đầu vào {band}":"起始 Band {band}",
 "Band ước tính bởi AI":"AI 估计分数",
 "Beta":"贝塔",
 "Biết ngay trình độ để có lộ trình phù hợp":"找到你的水平并找到正确的道路",
