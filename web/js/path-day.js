@@ -58,7 +58,8 @@
       if (lis && tier < 2) out.push(S('listen', '🎧', t('Nghe & chép'), sub('listen'), 2));
       // 📈 thích ứng theo kỹ năng: gõ/điền đúng < 50 % (≥ 10 câu) → hôm nay dạng chọn (trắc nghiệm) thay điền từ; tự về như cũ khi khá lên
       const adv = window.SkillAcc ? SkillAcc.advice() : ''; try { if (adv && App.habTrack) App.habTrack('acc_' + adv); } catch (e) { /* bỏ qua */ } // đo thích ứng (hit.js HAB_EV acc_ease/ok/push, 1 lượt/máy/ngày)
-      if (adv === 'ease' && !(d.rec.s || []).includes('cloze') && !d.done) out.push(S('mcq', '🧩', t('Trắc nghiệm'), t('Chọn nghĩa đúng của từ vừa học'), 1));
+      const did = k => (d.rec.s || []).includes(k); // đã làm Trắc nghiệm → giữ dạng đó tới hết ngày (advice đổi giữa buổi không làm bước đã làm biến mất)
+      if (adv === 'ease' && !did('cloze') && !d.done || did('mcq') && !did('cloze') && !d.done) out.push(S('mcq', '🧩', t('Trắc nghiệm'), t('Chọn nghĩa đúng của từ vừa học'), 1));
       else out.push(S('cloze', '✍️', t('Điền từ vào câu'), t('Dùng từ trong câu'), 2));
       if (lis && tier === 2) out.push(S('listen', '🎧', t('Nghe & chép'), sub('listen'), 2));
     }
