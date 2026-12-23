@@ -1,7 +1,7 @@
 /* UI ja – league (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ja"] = Object.assign(D["ja"] || {}, {
 "2–20 ký tự":"2～20文字",
-"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"下位 5 人の学習者は 1 つ下の階層に移動します (シルバー リーグから適用され、グループが十分に大きい場合は上の階層に適用されます)。",
+"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"下位5人の学習者は1つ下のリーグに降格します（シルバーリーグ以上で、グループが十分に大きい場合に適用）。",
 "An toàn":"安全圏",
 "Biệt danh hiển thị trên bảng 30 người tuần này (2–20 ký tự).":"今週の 30 人ボードに表示されるニックネーム (2 ～ 20 文字)。",
 "Biệt danh phải từ 2–20 ký tự, không chứa ký tự lạ hoặc liên kết web.":"ニックネームは 2 ～ 20 文字にする必要があり、奇妙な記号や Web リンクは含まれません。",
@@ -61,7 +61,7 @@
 "Top {n} giữ hạng":"上位{n}名は残留",
 "Top {n} lên":"上位{n}名が昇格",
 "Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và chuyển xuống {tier}. Tuần mới, khởi đầu mới – học đều mỗi ngày là đủ.":"先週は {xp} XP で #{rank}/{of} 位となり、{tier} に移動しました。新しい週、新しいスタートです。毎日少しずつで十分です。",
-"Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và tiếp tục giữ vững {tier}.":"先週、あなたは #{rank}/{of} を {xp} XP で終了し、{tier} の順位を維持しました。",
+"Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và tiếp tục giữ vững {tier}.":"先週は #{rank}/{of} 位（{xp} XP）で終え、{tier} を維持しました。",
 "Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và đã thăng hạng lên {tier}!":"先週、あなたは #{rank}/{of} を {xp} XP で終了し、{tier} に昇格しました。",
 "Tích lũy XP":"XPを獲得する",
 "Tích lũy XP qua mọi hoạt động: ôn thẻ từ vựng FSRS (+10–15 XP), đọc bài (+10–20 XP), làm trắc nghiệm, luyện thi.":"すべてのアクティビティを通じて XP を獲得します。FSRS 語彙カードのレビュー (+10 ～ 15 XP)、記事の読解 (+10 ～ 20 XP)、クイズの実行、模擬テストの受験などです。",
@@ -73,7 +73,7 @@
 "Vùng xuống hạng":"降格ゾーン",
 "Vị trí an toàn":"安全な位置",
 "Xuống hạng:":"降格:",
-"còn {d} ngày {h} giờ":"{d}d {h}残り時間",
+"còn {d} ngày {h} giờ":"残り {d}日 {h}時間",
 "còn {h} giờ {m} phút":"残り {h} 時間 {m} 分",
 "còn {m} phút":"残り{m}m",
 "{xp} XP tuần này":"今週の {xp} XP",

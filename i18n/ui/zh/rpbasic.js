@@ -181,7 +181,7 @@
 "Nói bệnh bắt đầu từ khi nào":"说说从什么时候开始的",
 "Nói chuyện gì có thể đã xảy ra":"说说可能发生了什么",
 "Nói chuyện lịch sự với bạn cùng phòng về việc nhà và thống nhất cách chia việc":"礼貌地和室友谈家务，并商定怎么分工",
-"Nói con số mong muốn và một lý do hợp lý":"说出您希望的数字和一个合理的理由",
+"Nói con số mong muốn và một lý do hợp lý":"说出你希望的数字和一个合理的理由",
 "Nói các bước tiếp theo":"说出接下来的步骤",
 "Nói cách phòng tránh lần sau":"说明你下次将如何避免",
 "Nói cảm nhận chung về năm vừa qua":"说说你对过去一年的整体感受",

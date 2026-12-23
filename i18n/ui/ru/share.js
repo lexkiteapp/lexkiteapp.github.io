@@ -11,7 +11,7 @@
 "Link mời đã được chép – dán gửi bạn nhé":"Ссылка-приглашение скопирована – вставьте её в сообщение другу",
 "Làm ly cà phê rồi ôn vài thẻ nhé ☕ – xong là có thành tích để khoe ngay.":"Выпейте кофе и повторите пару карточек ☕ – и будет чем похвастаться.",
 "Mình vừa đạt {score}/10 bài Can-do {lv} trên Lexkite 🏅 Học miễn phí tại {url}":"Я только что набрал {score}/10 в проверке Can-do {lv} от Lexkite 🏅 Учитесь бесплатно: {url}",
-"Mình đang học tiếng Anh miễn phí với Lexkite. Vào học thử 1 phút, hai đứa cùng nhận quà nhé! {url}":"Я бесплатно учу английский в Lexkite. Попробуй минутный урок – мы оба получим подарок! {url}",
+"Mình đang học tiếng Anh miễn phí với Lexkite. Vào học thử 1 phút, hai đứa cùng nhận quà nhé! {url}":"Я бесплатно учу английский в Lexkite. Попробуйте минутный урок – мы оба получим подарок! {url}",
 "Mình đang học tiếng Anh mỗi ngày cùng Lexkite 🔥 Học miễn phí tại {url}":"Я учу английский каждый день с Lexkite 🔥 Учитесь бесплатно на {url}",
 "Mời bạn học cùng":"Пригласить друга",
 "Não bạn đang ở chế độ nghỉ dưỡng":"Ваш мозг в режиме отпуска",

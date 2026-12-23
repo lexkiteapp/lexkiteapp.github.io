@@ -9,7 +9,7 @@
 "In / Lưu PDF":"인쇄 / PDF 저장",
 "Lần ôn tới":"다음 복습",
 "Mọi thẻ, tiến độ FSRS, chuỗi ngày và XP – nhập lại được ở Cài đặt":"모든 카드, FSRS 진도, 연속 기록, XP – 설정에서 다시 가져올 수 있어요",
-"Mức độ nhớ":"기억 수준",
+"Mức độ nhớ":"기억 단계",
 "Nghĩa của từ":"뜻",
 "Ngữ cảnh đã lưu":"저장한 문맥",
 "Sao lưu đầy đủ (.json)":"전체 백업 (.json)",

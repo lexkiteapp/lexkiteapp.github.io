@@ -7,7 +7,7 @@
 "Mã dùng 1 lần, hết hạn sau":"Tek kullanımlık kodun süresi şu tarihte dolar:",
 "Mã đã hết hạn hoặc đã được dùng – tạo mã mới trên máy gửi.":"Kodun süresi dolmuş veya zaten kullanılmış; gönderen cihazda yeni bir kod oluşturun.",
 "Nhận dữ liệu":"Veri al",
-"Quét mã bằng camera điện thoại (hoặc mở link trên máy kia) để nạp {n} thẻ – không cần đăng nhập.":"{n} kartlarını yüklemek için kodu telefonunuzun kamerasıyla tarayın (veya diğer cihazdaki bağlantıyı açın); oturum açmanıza gerek yoktur.",
+"Quét mã bằng camera điện thoại (hoặc mở link trên máy kia) để nạp {n} thẻ – không cần đăng nhập.":"{n} kartı yüklemek için kodu telefonunuzun kamerasıyla tarayın (veya diğer cihazdaki bağlantıyı açın); oturum açmanıza gerek yoktur.",
 "Thử lại":"Tekrar dene",
 "Tạo mã gửi từ máy này":"Bu cihazda bir kod oluşturun",
 "dữ liệu được mã hóa – máy chủ không đọc được.":"verileriniz şifrelenmiştir; sunucumuz bunları okuyamaz.",

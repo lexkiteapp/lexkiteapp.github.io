@@ -1,7 +1,7 @@
 /* UI tr – rmodes (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["tr"] = Object.assign(D["tr"] || {}, {
 "Chế độ ôn":"Tekrar modu",
-"Câu của bạn":"Senin cümlen",
+"Câu của bạn":"Cümleniz",
 "Gõ từ":"Yaz",
 "Gợi ý chữ cái":"Harf ipucu",
 "Hiện từ":"Kelimeyi göster",

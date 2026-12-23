@@ -29,7 +29,7 @@
 "Mở ứng dụng ↗":"Uygulamayı aç ↗",
 "Mục tiêu":"Hedef",
 "Nghe câu ví dụ":"Örneği dinle",
-"Nghe giọng Anh–Anh (phím P)":"İngilizce telaffuzu (P tuşu)",
+"Nghe giọng Anh–Anh (phím P)":"İngiliz telaffuzu (P tuşu)",
 "Nghe giọng Anh–Mỹ":"Amerikan telaffuzu",
 "Quay lại từ trước":"Önceki kelimeye dön",
 "Thêm từ mới →":"Yeni kelimeler ekle →",

@@ -17,7 +17,7 @@
 "Có phụ đề":"자막 있음",
 "Công việc & văn phòng":"직장 및 사무",
 "Cụm từ, collocation, idiom thường gặp":"구문, 연어, 자주 쓰는 숙어",
-"Dài > 20 phút":"김 > 20분",
+"Dài > 20 phút":"긴 영상 > 20분",
 "Dán link YouTube hoặc gõ chủ đề…":"YouTube 링크를 붙여넣거나 주제를 입력하세요…",
 "Ghi chú theo thời gian":"타임스탬프 메모",
 "Ghi chú tại mốc đang xem…":"지금 장면에 메모…",

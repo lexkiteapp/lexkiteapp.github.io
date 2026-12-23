@@ -5,7 +5,7 @@
 "Bài nói chủ đề học thuật có phụ đề – bật add-on Lexkite trên YouTube để tra từ trong phụ đề.":"Беседы на академические темы с субтитрами — включите дополнение Lexkite на YouTube, чтобы искать слова в субтитрах.",
 "Bài đọc, nghe, ngữ pháp theo trình độ A1–C1 – có bài tập tương tác.":"Чтение, аудирование и грамматика по уровням А1–С1 – с интерактивными упражнениями.",
 "Làm quen thi trên máy tính":"Привыкайте к компьютерному IELTS",
-"Nghe 1 bài BBC 6 Minute English hoặc 1 video TED có phụ đề – tra từ trong phụ đề bằng add-on.":"Послушайте 1 6-минутную серию BBC на английском языке или 1 выступление TED с субтитрами — ищите слова в субтитрах с помощью дополнения.",
+"Nghe 1 bài BBC 6 Minute English hoặc 1 video TED có phụ đề – tra từ trong phụ đề bằng add-on.":"Послушайте 1 выпуск BBC 6 Minute English или 1 выступление TED с субтитрами — ищите слова в субтитрах с помощью дополнения.",
 "Nghe một từ được người bản xứ phát âm trong hàng nghìn video thật.":"Услышьте любое слово, произнесенное носителями языка, в тысячах реальных видеороликов.",
 "Nói lại nội dung vừa nghe/đọc trong 1 phút ở Phòng Speaking.":"Перескажите, что вы только что услышали или прочитали за 1 минуту в Разговорной комнате.",
 "Nộp đoạn viết để nhận phản hồi tự động miễn phí (cấp độ CEFR).":"Отправьте свое письмо на бесплатную автоматическую обратную связь (уровень CEFR).",

@@ -108,7 +108,7 @@
 "{n} sắp quên":"{n} kritik",
 "{n} thẻ trong bộ":"{n} kart",
 "{n} từ đang phai dần":"{n} kelime unutulmaya başlıyor",
-"{n} đến hạn":"{n} vadesi geldi",
+"{n} đến hạn":"{n} tekrar bekliyor",
 "{p}% hoàn thành":"%{p} tamamlandı",
 "{p}% trí nhớ":"Hafıza %{p}",
 "Ôn":"Tekrar",

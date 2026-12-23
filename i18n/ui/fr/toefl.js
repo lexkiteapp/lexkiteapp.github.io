@@ -93,7 +93,7 @@
 "Đã ghi âm – nghe lại và so với câu trả lời mẫu.":"Enregistré – écoutez-le et comparez-le avec l’exemple de réponse.",
 "Đạt {a}/{b} tiêu chí":"{a}/{b} critères remplis",
 "Đề":"Test",
-"Đề {n}":"Invite {n}",
+"Đề {n}":"Sujet {n}",
 "Định dạng mới từ 21/01/2026":"Nouveau format à partir du 21 janvier 2026",
 "Đọc bài học thuật; câu hỏi chi tiết, phủ định, suy luận, từ vựng trong ngữ cảnh và mục đích tu từ.":"Lire un passage académique ; questions factuelles, factuelles négatives, d'inférence, de vocabulaire en contexte et d'objectif rhétorique.",
 "Đọc thông báo, email, tờ rơi, tin nhắn đời thường và trả lời câu hỏi trắc nghiệm.":"Lisez les avis quotidiens, les e-mails, les dépliants et les SMS, puis répondez aux questions à choix multiples.",

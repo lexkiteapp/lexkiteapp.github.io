@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["th"] = Object.assign(D["th"] || {}, {
 "(tự đánh giá)":"(ประเมินตนเอง)",
 "4 phần · {n} dạng bài · khoảng 90 phút":"4 ส่วน · {n} รูปแบบงาน · ประมาณ 90 นาที",
-"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>ทางวิชาการ:</b> คำถามตามลำดับย่อหน้า สำหรับคำถาม NOT/EXCEPT ให้ลบตัวเลือกที่กล่าวถึง",
+"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>บทอ่านวิชาการ:</b> คำถามเรียงตามลำดับย่อหน้า สำหรับข้อ NOT/EXCEPT ให้ตัดตัวเลือกที่ถูกกล่าวถึงออก",
 "<b>Complete the Words:</b> đọc cả câu trước khi điền – loại từ, thì và số ít/số nhiều thường quyết định đáp án.":"<b>เติมคำ:</b> อ่านทั้งประโยคก่อน - คลาสคำ กาล และเอกพจน์/พหูพจน์มักจะตัดสินคำตอบ",
 "<b>Listening:</b> ghi chú từ khóa, chú ý từ nối (however, so, actually) – đáp án thường nằm ngay sau chúng.":"<b>การฟัง:</b> สังเกตคำสำคัญและสังเกตคำสัญญาณ (however, so, actually) – คำตอบมักจะมาทีหลัง",
 "<b>Speaking:</b> Listen and Repeat chấm độ chính xác; Interview cần trả lời trực tiếp, có lý do và ví dụ.":"<b>การพูด:</b> Listen and Repeat ให้รางวัลความแม่นยำ ในการสัมภาษณ์ ให้ตอบตรงพร้อมเหตุผลและตัวอย่าง",
@@ -74,7 +74,7 @@
 "Viết email theo tình huống, đủ các ý đề yêu cầu (khoảng 7 phút).":"เขียนอีเมลสำหรับสถานการณ์ที่กำหนด ครอบคลุมทุกประเด็นที่ต้องการ (ประมาณ 7 นาที)",
 "Vì sao kém hơn bài mẫu":"ทำไมได้คะแนนต่ำกว่าคำตอบตัวอย่าง",
 "Về TOEFL iBT":"กลับไปที่ TOEFL iBT",
-"Về điểm số trong ứng dụng":"เกี่ยวกับคะแนนในแอพนี้",
+"Về điểm số trong ứng dụng":"เกี่ยวกับคะแนนในแอปนี้",
 "Writing và Speaking: tự đối chiếu với bài mẫu và checklist; có thể nhờ AI nhận xét bài viết (tùy chọn).":"การเขียนและการพูด: เปรียบเทียบงานของคุณกับคำตอบและรายการตรวจสอบของแบบจำลอง คุณสามารถเลือกขอความคิดเห็นจาก AI เกี่ยวกับงานเขียนของคุณได้",
 "Xem bài mẫu & checklist":"แบบคำตอบและรายการตรวจสอบ",
 "band ước tính ≈ {b}":"แบนด์โดยประมาณ µ {b}",

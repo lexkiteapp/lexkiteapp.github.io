@@ -25,7 +25,7 @@
 "Nghề thủ công":"手工艺",
 "Nghệ thuật & Bảo tàng":"艺术与博物馆",
 "Ngày lễ truyền thống":"传统节日",
-"Người lớn tuổi mà bạn ngưỡng mộ":"您敬佩的老人",
+"Người lớn tuổi mà bạn ngưỡng mộ":"你敬佩的老人",
 "Nhà cửa & Nội thất":"住房与家具",
 "Nấu ăn tại nhà":"在家做饭",
 "Phương tiện công cộng":"公共交通",
