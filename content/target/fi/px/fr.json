@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Prononciation du finnois",
+  "pk": "Choisissez un son à travailler",
+  "ex": "Écouter des exemples",
+  "pp": "Paires minimales",
+  "dc": "Dictée",
+  "sy": "Répétez",
+  "qp": "Quel mot entendez-vous ?",
+  "qd": "Écrivez ce que vous entendez",
+  "qs": "Touchez le micro et dites le mot",
+  "mic": "Touchez pour parler",
+  "hd": "J’ai entendu : « {h} »",
+  "rt": "Je n’ai pas compris. Réessayez.",
+  "sk": "Passer",
+  "nm": "Pas de micro ici. Entraînez-vous avec les paires ou la dictée.",
+  "tp": "Astuce"
+ },
+ "tp": {
+  "vowel-length": {
+   "t": "Voyelles brèves et longues",
+   "x": "En finnois, la durée change le mot : tuli (feu) est bref, tuuli (vent) est long ; tili (compte) et tiili (brique) ; sika (cochon) et siika (corégone). Une voyelle longue dure environ deux fois plus qu’une brève, avec le même timbre. Dis satu (conte de fées) et saatu (reçu) et compte les temps."
+  },
+  "aou-aeoey": {
+   "t": "Voyelles postérieures et antérieures : a, o, u et ä, ö, y",
+   "x": "Le finnois a trois voyelles postérieures (a, o, u) et trois antérieures (ä, ö, y). ä est un a ouvert comme dans le mot anglais cat, ö est un e arrondi comme dans peu, y est un i arrondi comme dans tu. Elles changent le mot : suu (bouche) et syy (raison), puu (arbre) et pyy (gélinotte), loi (créa) et löi (frappa)."
+  },
+  "gemination": {
+   "t": "Consonnes simples et doubles",
+   "x": "Une consonne double se tient environ deux fois plus longtemps : kuka (qui) et kukka (fleur), tuli (feu) et tulli (douane), kisa (jeu) et kissa (chat), mato (ver) et matto (tapis). Ne relâche pas le son trop tôt : ferme la bouche pour kk, tt, ss, tiens, puis relâche."
+  },
+  "trill-r": {
+   "t": "Le r roulé",
+   "x": "Le r finnois est toujours battu ou roulé avec la pointe de la langue, jamais un r anglais ni un r français : rauta (fer), ranta (rive), ruoka (nourriture), orava (écureuil). Distingue r et l : väri (couleur) et väli (intervalle), rauta (fer) et lauta (planche), kerro (raconte) et kello (horloge)."
+  },
+  "vowel-harmony": {
+   "t": "Harmonie vocalique",
+   "x": "Dans un même mot, les voyelles postérieures (a, o, u) et antérieures (ä, ö, y) ne se mélangent pas, donc les terminaisons changent : talossa (dans la maison) mais kylässä (dans le village), koulussa (à l’école) mais työssä (au travail), taloa mais kylää. Prononce la terminaison avec la même position de bouche que le radical."
+  },
+  "diphthongs": {
+   "t": "Diphtongues et paires de voyelles",
+   "x": "Deux voyelles dans une même syllabe glissent l’une vers l’autre : tie (route), työ (travail), yö (nuit), suo (marais), laiva (bateau), leipä (pain). Ne les sépare pas en deux syllabes. Compare suo (marais) et syö (mange), tuo (celui-là) et työ (travail), laiva (bateau) et laava (lave)."
+  },
+  "first-stress": {
+   "t": "L’accent est toujours sur la première syllabe",
+   "x": "Le finnois accentue la première syllabe de chaque mot, même les mots longs, et l’accent ne se déplace jamais quand on ajoute des terminaisons : RAvintola (restaurant), KIRjasto (bibliothèque), YLIopisto (université), KOUlu et KOUlussa. Garde les syllabes suivantes nettes et régulières au lieu de les réduire."
+  },
+  "consonant-gradation": {
+   "t": "Gradation consonantique",
+   "x": "À l’intérieur d’un mot, la consonne forte devient faible quand la terminaison ferme la syllabe : kukka → kukan (fleur), kuppi → kupin (tasse), matto → maton (tapis), takki → takin (manteau), kauppa → kaupan (magasin), tyttö → tytön (fille). Dis d’abord le son fort et long, puis le son faible, plus court."
+  }
+ }
+}

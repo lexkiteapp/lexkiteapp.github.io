@@ -5,6 +5,8 @@ import { readJSON } from './lib.mjs';
 import { ipaText } from './es-g2p.mjs';
 import { ipa as jaIpa, accentKana } from './ja-kana.mjs';
 import { ipa as koIpa } from './ko-hangul.mjs';
+import { display as zhDisplay } from './zh-pinyin.mjs';
+import { ipa as fiIpa } from './fi-g2p.mjs';
 
 const GX_LANGS = ['en', 'vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
 export const PX_UI = 'ti pk ex pp dc sy qp qd qs mic hd rt sk nm tp'.split(' '), PX_TOPICS = ['vow', 'rr', 'bv', 'seseo', 'stress', 'link', 'jg', 'hq', 'dd', 'll', 'gu', 'dip'];
@@ -19,6 +21,11 @@ export const TLX = {
     ipa: src => x => { const r = src.read && src.read[x]; if (!r) throw new Error(`px ja: thiếu read cho "${x}" (content/target/ja/pron.json → read)`); return `${accentKana(r[0], r[1])} · ${jaIpa(r[0])}`; } },
   // ko (korean-course.md W3): IPA SINH từ chữ Hàn bằng ko-hangul.mjs (biến âm 표준 발음 + IPA, không gõ tay); chữ hiển thị kèm phát âm thật nếu khác chữ viết
   ko: { D: 'content/target/ko/', G: 'KOX', out: 'web/packs/tl/ko/', topics: ['batchim', 'tense', 'vowel-eo-o', 'liaison', 'nasalization', 'tensification', 'h-sound', 'palatalization-l'], ipa: () => x => koIpa(x) },
+  // zh (Muse 27b): pinyin đọc thực (đã biến điệu) nằm trong pron.json → py của từng chủ đề; IPA + chữ thanh Chao SINH từ pinyin bằng zh-pinyin.mjs (không gõ tay); hiển thị "pinyin · IPA"
+  zh: { D: 'content/target/zh/', G: 'ZHX', out: 'web/packs/tl/zh/', topics: ['tones', 'retroflex', 'jqx', 'aspiration', 'nasals', 'u-umlaut', 'tone-sandhi', 'neutral-erhua'],
+    ipa: src => { const py = Object.assign({}, ...src.topics.map(t => t.py)); return x => { if (!py[x]) throw new Error(`px zh: thiếu pinyin cho "${x}" (content/target/zh/pron.json → py)`); return zhDisplay(py[x]); }; } },
+  // fi (Muse 27b): chính tả âm vị → IPA SINH bằng fi-g2p.mjs (độ dài ː, ng/nk, trọng âm đầu), không gõ tay
+  fi: { D: 'content/target/fi/', G: 'FIX', out: 'web/packs/tl/fi/', topics: ['vowel-length', 'aou-aeoey', 'gemination', 'trill-r', 'vowel-harmony', 'diphthongs', 'first-stress', 'consonant-gradation'], ipa: () => x => fiIpa(x) },
 };
 
 export function buildPx(tl = 'es') {

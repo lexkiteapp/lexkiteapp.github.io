@@ -1,0 +1,328 @@
+{
+ "topics": [
+  {
+   "dict": [
+    "tuli",
+    "tuuli",
+    "sika",
+    "siika",
+    "tili",
+    "tiili",
+    "vara",
+    "vaara"
+   ],
+   "ex": [
+    "tuli",
+    "tuuli",
+    "tili",
+    "tiili",
+    "vaara",
+    "satu",
+    "saatu",
+    "sika"
+   ],
+   "id": "vowel-length",
+   "level": "A1",
+   "pairs": [
+    "tuli/tuuli",
+    "sika/siika",
+    "tili/tiili",
+    "vara/vaara",
+    "satu/saatu",
+    "muta/muuta"
+   ],
+   "say": [
+    "tuuli",
+    "siika",
+    "tiili",
+    "vaara",
+    "saatu",
+    "muuta"
+   ]
+  },
+  {
+   "dict": [
+    "talo",
+    "auto",
+    "suola",
+    "äiti",
+    "käsi",
+    "pöytä",
+    "kylä",
+    "hyvä"
+   ],
+   "ex": [
+    "talo",
+    "sauna",
+    "koulu",
+    "äiti",
+    "pöytä",
+    "kylä",
+    "tyttö",
+    "työ"
+   ],
+   "id": "aou-aeoey",
+   "level": "A1",
+   "pairs": [
+    "hana/hänä",
+    "loi/löi",
+    "soi/söi",
+    "suu/syy",
+    "puu/pyy",
+    "tuuli/tyyli"
+   ],
+   "say": [
+    "sauna",
+    "ruoka",
+    "syödä",
+    "löyly",
+    "kyllä",
+    "tyttö"
+   ]
+  },
+  {
+   "dict": [
+    "kukka",
+    "kissa",
+    "matto",
+    "kuppi",
+    "takki",
+    "pallo",
+    "tulli",
+    "lakki"
+   ],
+   "ex": [
+    "kukka",
+    "kissa",
+    "tulli",
+    "matto",
+    "kuppi",
+    "takki",
+    "pallo",
+    "tyttö"
+   ],
+   "id": "gemination",
+   "level": "A1",
+   "pairs": [
+    "kuka/kukka",
+    "tuli/tulli",
+    "kisa/kissa",
+    "muta/mutta",
+    "mato/matto",
+    "laki/lakki"
+   ],
+   "say": [
+    "kukka",
+    "kissa",
+    "kuppi",
+    "takki",
+    "matto",
+    "tyttö"
+   ]
+  },
+  {
+   "dict": [
+    "raja",
+    "runo",
+    "rivi",
+    "rapu",
+    "ranta",
+    "ruoka",
+    "karhu",
+    "orava"
+   ],
+   "ex": [
+    "rauta",
+    "ranta",
+    "ruoka",
+    "poro",
+    "väri",
+    "karhu",
+    "orava",
+    "risti"
+   ],
+   "id": "trill-r",
+   "level": "A1",
+   "pairs": [
+    "poro/polo",
+    "väri/väli",
+    "rauta/lauta",
+    "ranta/lanta",
+    "varo/valo",
+    "kerro/kello"
+   ],
+   "say": [
+    "rauta",
+    "ruoka",
+    "poro",
+    "karhu",
+    "orava",
+    "risti"
+   ]
+  },
+  {
+   "dict": [
+    "talossa",
+    "kylässä",
+    "koulussa",
+    "työssä",
+    "kissaa",
+    "tyttöä",
+    "taloa",
+    "kylää"
+   ],
+   "ex": [
+    "talossa",
+    "kylässä",
+    "koulussa",
+    "työssä",
+    "autossa",
+    "metsässä",
+    "taloa",
+    "kylää"
+   ],
+   "id": "vowel-harmony",
+   "level": "A2",
+   "pairs": [
+    "talossa/kylässä",
+    "koulussa/työssä",
+    "autossa/pöydässä",
+    "kaupungissa/metsässä",
+    "taloa/kylää",
+    "kissaa/tyttöä"
+   ],
+   "say": [
+    "talossa",
+    "kylässä",
+    "koulussa",
+    "työssä",
+    "autossa",
+    "metsässä"
+   ]
+  },
+  {
+   "dict": [
+    "kieli",
+    "pieni",
+    "tuo",
+    "nuori",
+    "laiva",
+    "poika",
+    "leipä",
+    "koulu"
+   ],
+   "ex": [
+    "tie",
+    "työ",
+    "yö",
+    "suo",
+    "laiva",
+    "leipä",
+    "seinä",
+    "koulu"
+   ],
+   "id": "diphthongs",
+   "level": "A2",
+   "pairs": [
+    "suo/syö",
+    "tuo/työ",
+    "tie/tee",
+    "laiva/laava",
+    "ei/ai",
+    "auto/aito"
+   ],
+   "say": [
+    "tie",
+    "työ",
+    "laiva",
+    "leipä",
+    "sauna",
+    "koulu"
+   ]
+  },
+  {
+   "dict": [
+    "opiskelija",
+    "ravintola",
+    "kirjasto",
+    "yliopisto",
+    "lentokenttä",
+    "aamupala",
+    "iltapäivä",
+    "sairaala"
+   ],
+   "ex": [
+    "ravintola",
+    "kirjasto",
+    "yliopisto",
+    "sairaala",
+    "kaupunki",
+    "lentokenttä",
+    "aamupala",
+    "iltapäivä"
+   ],
+   "id": "first-stress",
+   "level": "A2",
+   "pairs": [
+    "koulu/koulussa",
+    "kaupunki/kaupungissa",
+    "ravintola/ravintolassa",
+    "kirjasto/kirjastossa",
+    "yliopisto/yliopistossa",
+    "sairaala/sairaalassa"
+   ],
+   "say": [
+    "ravintola",
+    "kirjasto",
+    "yliopisto",
+    "lentokenttä",
+    "aamupala",
+    "iltapäivä"
+   ]
+  },
+  {
+   "dict": [
+    "kukka",
+    "kukan",
+    "kuppi",
+    "kupin",
+    "matto",
+    "maton",
+    "kauppa",
+    "kaupan",
+    "tyttö",
+    "tytön"
+   ],
+   "ex": [
+    "kukka",
+    "kukan",
+    "kuppi",
+    "kupin",
+    "matto",
+    "maton",
+    "takki",
+    "takin"
+   ],
+   "id": "consonant-gradation",
+   "level": "B1",
+   "pairs": [
+    "kukka/kukan",
+    "kuppi/kupin",
+    "matto/maton",
+    "takki/takin",
+    "kauppa/kaupan",
+    "tyttö/tytön"
+   ],
+   "say": [
+    "kukka",
+    "kukan",
+    "kuppi",
+    "kupin",
+    "matto",
+    "maton",
+    "takki",
+    "takin"
+   ]
+  }
+ ]
+}

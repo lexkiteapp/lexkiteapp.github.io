@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Aussprache des Finnischen",
+  "pk": "Wähle einen Laut zum Üben",
+  "ex": "Beispiele anhören",
+  "pp": "Minimalpaare",
+  "dc": "Diktat",
+  "sy": "Nachsprechen",
+  "qp": "Welches Wort hörst du?",
+  "qd": "Schreibe, was du hörst",
+  "qs": "Mikrofon antippen und das Wort sagen",
+  "mic": "Zum Sprechen tippen",
+  "hd": "Ich habe verstanden: „{h}“",
+  "rt": "Nicht verstanden. Versuch es noch einmal.",
+  "sk": "Überspringen",
+  "nm": "Hier gibt es kein Mikrofon. Übe mit Paaren oder Diktat.",
+  "tp": "Tipp"
+ },
+ "tp": {
+  "vowel-length": {
+   "t": "Kurze und lange Vokale",
+   "x": "Im Finnischen verändert die Länge das Wort: tuli (Feuer) ist kurz, tuuli (Wind) ist lang; tili (Konto) und tiili (Ziegel); sika (Schwein) und siika (Renke). Ein langer Vokal dauert etwa doppelt so lang wie ein kurzer, mit gleicher Klangfarbe. Sprich satu (Märchen) und saatu (erhalten) und zähle die Takte."
+  },
+  "aou-aeoey": {
+   "t": "Hintere und vordere Vokale: a, o, u und ä, ö, y",
+   "x": "Das Finnische hat drei hintere Vokale (a, o, u) und drei vordere (ä, ö, y). ä ist ein offenes ä wie in „Bär“, ö ist wie in „schön“ und y wie ü in „über“. Sie verändern das Wort: suu (Mund) und syy (Grund), puu (Baum) und pyy (Haselhuhn), loi (schuf) und löi (schlug)."
+  },
+  "gemination": {
+   "t": "Einfache und doppelte Konsonanten",
+   "x": "Ein Doppelkonsonant wird etwa doppelt so lange gehalten: kuka (wer) und kukka (Blume), tuli (Feuer) und tulli (Zoll), kisa (Spiel) und kissa (Katze), mato (Wurm) und matto (Teppich). Löse den Laut nicht zu früh: Schließe den Mund für kk, tt, ss, halte und löse erst dann."
+  },
+  "trill-r": {
+   "t": "Das gerollte r",
+   "x": "Das finnische r wird immer mit der Zungenspitze geschlagen oder gerollt, nie wie ein englisches oder französisches r: rauta (Eisen), ranta (Ufer), ruoka (Essen), orava (Eichhörnchen). Unterscheide r und l: väri (Farbe) und väli (Abstand), rauta (Eisen) und lauta (Brett), kerro (erzähl) und kello (Uhr)."
+  },
+  "vowel-harmony": {
+   "t": "Vokalharmonie",
+   "x": "Innerhalb eines Wortes werden hintere Vokale (a, o, u) und vordere Vokale (ä, ö, y) nicht gemischt, daher ändern sich die Endungen: talossa (im Haus), aber kylässä (im Dorf), koulussa (in der Schule), aber työssä (bei der Arbeit), taloa, aber kylää. Sprich die Endung mit derselben Mundstellung wie den Wortstamm."
+  },
+  "diphthongs": {
+   "t": "Diphthonge und Vokalpaare",
+   "x": "Zwei Vokale in einer Silbe gleiten ineinander: tie (Weg), työ (Arbeit), yö (Nacht), suo (Sumpf), laiva (Schiff), leipä (Brot). Trenne sie nicht in zwei Silben. Vergleiche suo (Sumpf) und syö (isst), tuo (jener) und työ (Arbeit), laiva (Schiff) und laava (Lava)."
+  },
+  "first-stress": {
+   "t": "Die Betonung liegt immer auf der ersten Silbe",
+   "x": "Das Finnische betont die erste Silbe jedes Wortes, auch bei langen Wörtern, und die Betonung wandert nie, wenn Endungen angehängt werden: RAvintola (Restaurant), KIRjasto (Bibliothek), YLIopisto (Universität), KOUlu und KOUlussa. Sprich die späteren Silben klar und gleichmäßig, statt sie abzuschwächen."
+  },
+  "consonant-gradation": {
+   "t": "Stufenwechsel der Konsonanten",
+   "x": "Im Wortinneren wird der starke Konsonant schwach, wenn die Endung die Silbe schließt: kukka → kukan (Blume), kuppi → kupin (Tasse), matto → maton (Teppich), takki → takin (Mantel), kauppa → kaupan (Geschäft), tyttö → tytön (Mädchen). Sprich zuerst den langen starken Laut, dann den kürzeren schwachen."
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Pronunciación del mandarín",
+  "pk": "Elige un sonido para practicar",
+  "ex": "Escucha ejemplos",
+  "pp": "Pares mínimos",
+  "dc": "Dictado",
+  "sy": "Dilo tú",
+  "qp": "¿Qué palabra oyes?",
+  "qd": "Escribe lo que oyes",
+  "qs": "Toca el micrófono y di la palabra",
+  "mic": "Toca para hablar",
+  "hd": "Entendí: “{h}”",
+  "rt": "No te entendí. Inténtalo otra vez.",
+  "sk": "Omitir",
+  "nm": "Aquí no hay micrófono. Practica con pares o dictado.",
+  "tp": "Consejo"
+ },
+ "tp": {
+  "tones": {
+   "t": "Los cuatro tonos y el tono neutro",
+   "x": "En mandarín el tono cambia el significado: mā (alto y plano) 妈 madre, má (ascendente) 麻 cáñamo, mǎ (descendente-ascendente) 马 caballo, mà (descendente) 骂 regañar, y ma (ligero y corto) 吗 es una partícula interrogativa. Pronuncia despacio 买 mǎi (comprar) y 卖 mài (vender), con una altura tonal claramente distinta."
+  },
+  "retroflex": {
+   "t": "Retroflejas zh, ch, sh, r frente a las planas z, c, s",
+   "x": "zh, ch, sh y r se producen con la punta de la lengua curvada hacia el paladar; z, c, s mantienen la punta de la lengua plana detrás de los dientes. 知 zhī y 资 zī, 出 chū y 粗 cū, 书 shū y 苏 sū son palabras distintas. Di 是 shì y 四 sì frente a un espejo: la punta de la lengua solo debe levantarse en 是."
+  },
+  "jqx": {
+   "t": "j, q, x ante i y ü",
+   "x": "j, q, x se producen con el dorso plano de la lengua cerca del paladar duro y los labios estirados, y nunca llevan una u normal: en 去 qù, 学习 xuéxí y 家 jiā, la vocal escrita u después de j, q, x es en realidad ü. No las confundas con zh, ch, sh: 西 xī no es 师 shī, y 浅 qiǎn no es 产 chǎn."
+  },
+  "aspiration": {
+   "t": "Consonantes aspiradas y no aspiradas",
+   "x": "Los pares b/p, d/t, g/k (y z/c, zh/ch, j/q) del mandarín se distinguen por una bocanada de aire, no por la sonoridad. 爸 bà no lleva aire; 怕 pà lleva uno fuerte. Sostén una hoja de papel frente a los labios: debe moverse con 怕, 套, 看, 跑 y quedarse quieta con 爸, 到, 关, 包."
+  },
+  "nasals": {
+   "t": "-n anterior y -ng posterior",
+   "x": "Un -n final termina con la punta de la lengua tocando detrás de los dientes; un -ng final termina con la parte posterior de la lengua levantada y la boca abierta, sin contacto de la punta. 饭 fàn (comida) y 放 fàng (poner), 心 xīn y 星 xīng, 今 jīn y 京 jīng son palabras distintas."
+  },
+  "u-umlaut": {
+   "t": "u y ü",
+   "x": "La ü se hace con los labios redondeados como para u mientras la lengua pronuncia i: 绿 lǜ, 女 nǚ, 雨 yǔ, 鱼 yú. La u normal es la vocal posterior de 路 lù, 努 nǔ, 五 wǔ. Después de j, q, x e y la ü se escribe sin diéresis (去 qù, 学习 xuéxí), pero después de n y l se mantienen los puntos (女 nǚ, 绿 lǜ)."
+  },
+  "tone-sandhi": {
+   "t": "Cambios de tono (tercer tono, 不 y 一)",
+   "x": "El pinyin que aparece aquí muestra el sonido que realmente se pronuncia. Dos terceros tonos seguidos: el primero pasa a ascendente, así que 你好 se lee níhǎo y 很好 hénhǎo. 不 es bù, pero bú ante un cuarto tono: 不是 búshì, 不对 búduì. 一 solo es yī, yí ante un cuarto tono (一样 yíyàng) y yì ante los demás tonos (一起 yìqǐ, 一天 yìtiān)."
+  },
+  "neutral-erhua": {
+   "t": "Tono neutro y la terminación -r",
+   "x": "En palabras como 妈妈 māma, 谢谢 xièxie y 朋友 péngyou la segunda sílaba es ligera y corta, sin tono propio. La terminación -r (儿化) no es una sílaba aparte: la lengua se curva en la última vocal, como en 花儿 huār, 哪儿 nǎr, 这儿 zhèr, 一点儿 yìdiǎnr. Compara 花 huā y 花儿 huār."
+  }
+ }
+}

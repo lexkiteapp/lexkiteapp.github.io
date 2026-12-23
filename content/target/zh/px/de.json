@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Aussprache des Mandarin",
+  "pk": "Wähle einen Laut zum Üben",
+  "ex": "Beispiele anhören",
+  "pp": "Minimalpaare",
+  "dc": "Diktat",
+  "sy": "Nachsprechen",
+  "qp": "Welches Wort hörst du?",
+  "qd": "Schreibe, was du hörst",
+  "qs": "Mikrofon antippen und das Wort sagen",
+  "mic": "Zum Sprechen tippen",
+  "hd": "Ich habe verstanden: „{h}“",
+  "rt": "Nicht verstanden. Versuch es noch einmal.",
+  "sk": "Überspringen",
+  "nm": "Hier gibt es kein Mikrofon. Übe mit Paaren oder Diktat.",
+  "tp": "Tipp"
+ },
+ "tp": {
+  "tones": {
+   "t": "Die vier Töne und der neutrale Ton",
+   "x": "Im Mandarin ändert die Tonhöhe die Bedeutung: mā (hoch und gleichbleibend) 妈 Mutter, má (steigend) 麻 Hanf, mǎ (fallend-steigend) 马 Pferd, mà (fallend) 骂 schimpfen, und ma (leicht und kurz) 吗 ist eine Fragepartikel. Sprich 买 mǎi (kaufen) und 卖 mài (verkaufen) langsam, mit deutlich unterschiedlicher Tonhöhe."
+  },
+  "retroflex": {
+   "t": "Retroflexe zh, ch, sh, r und flache z, c, s",
+   "x": "zh, ch, sh und r werden mit nach hinten zum Gaumen gebogener Zungenspitze gebildet; bei z, c, s liegt die Zungenspitze flach hinter den Zähnen. 知 zhī und 资 zī, 出 chū und 粗 cū, 书 shū und 苏 sū sind verschiedene Wörter. Sprich 是 shì und 四 sì vor einem Spiegel: Nur bei 是 hebt sich die Zungenspitze."
+  },
+  "jqx": {
+   "t": "j, q, x vor i und ü",
+   "x": "j, q, x werden mit dem flachen Zungenrücken nahe am harten Gaumen und mit gespreizten Lippen gebildet und stehen nie mit einem normalen u: In 去 qù, 学习 xuéxí und 家 jiā ist der nach j, q, x geschriebene Vokal u in Wirklichkeit ü. Verwechsle sie nicht mit zh, ch, sh: 西 xī ist nicht 师 shī, und 浅 qiǎn ist nicht 产 chǎn."
+  },
+  "aspiration": {
+   "t": "Aspirierte und nicht aspirierte Konsonanten",
+   "x": "Die Paare b/p, d/t, g/k (und z/c, zh/ch, j/q) unterscheiden sich im Mandarin durch einen Luftstoß, nicht durch Stimmhaftigkeit. 爸 bà hat keinen Luftstoß; 怕 pà hat einen starken. Halte ein Blatt Papier vor die Lippen: Es sollte sich bei 怕, 套, 看, 跑 bewegen, bei 爸, 到, 关, 包 aber ruhig bleiben."
+  },
+  "nasals": {
+   "t": "Vorderes -n und hinteres -ng",
+   "x": "Ein auslautendes -n endet mit der Zungenspitze hinter den Zähnen; ein auslautendes -ng endet mit angehobenem Zungenrücken und offenem Mund, ohne Kontakt der Zungenspitze. 饭 fàn (Mahlzeit) und 放 fàng (legen), 心 xīn und 星 xīng, 今 jīn und 京 jīng sind verschiedene Wörter."
+  },
+  "u-umlaut": {
+   "t": "u und ü",
+   "x": "Bei ü sind die Lippen gerundet wie bei u, während die Zunge i spricht: 绿 lǜ, 女 nǚ, 雨 yǔ, 鱼 yú. Das normale u ist der hintere Vokal in 路 lù, 努 nǔ, 五 wǔ. Nach j, q, x und y wird ü ohne Pünktchen geschrieben (去 qù, 学习 xuéxí), nach n und l bleiben die Pünktchen (女 nǚ, 绿 lǜ)."
+  },
+  "tone-sandhi": {
+   "t": "Tonwechsel (dritter Ton, 不 und 一)",
+   "x": "Das Pinyin zeigt hier den Laut, den man tatsächlich spricht. Zwei dritte Töne hintereinander: Der erste wird steigend, daher spricht man 你好 níhǎo und 很好 hénhǎo. 不 ist bù, aber bú vor einem vierten Ton: 不是 búshì, 不对 búduì. 一 ist allein yī, vor einem vierten Ton yí (一样 yíyàng) und vor den anderen Tönen yì (一起 yìqǐ, 一天 yìtiān)."
+  },
+  "neutral-erhua": {
+   "t": "Neutraler Ton und die Endung -r",
+   "x": "In Wörtern wie 妈妈 māma, 谢谢 xièxie und 朋友 péngyou ist die zweite Silbe leicht und kurz und hat keinen eigenen Ton. Die Endung -r (儿化) ist keine eigene Silbe: Die Zunge rollt sich beim letzten Vokal zurück, wie in 花儿 huār, 哪儿 nǎr, 这儿 zhèr, 一点儿 yìdiǎnr. Vergleiche 花 huā und 花儿 huār."
+  }
+ }
+}

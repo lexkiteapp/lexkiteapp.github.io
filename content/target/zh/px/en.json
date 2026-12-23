@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Mandarin pronunciation",
+  "pk": "Pick a sound to practice",
+  "ex": "Listen to examples",
+  "pp": "Minimal pairs",
+  "dc": "Dictation",
+  "sy": "Say it",
+  "qp": "Which word do you hear?",
+  "qd": "Type what you hear",
+  "qs": "Tap the mic and say the word",
+  "mic": "Tap to speak",
+  "hd": "I heard: “{h}”",
+  "rt": "Didn't catch that. Try again.",
+  "sk": "Skip",
+  "nm": "No microphone here. Practice with pairs or dictation instead.",
+  "tp": "Tip"
+ },
+ "tp": {
+  "tones": {
+   "t": "The four tones and the neutral tone",
+   "x": "Mandarin changes the meaning with pitch: mā (high level) 妈 mother, má (rising) 麻 hemp, mǎ (dipping) 马 horse, mà (falling) 骂 to scold, and ma (light and short) 吗 is a question particle. Say 买 mǎi (to buy) and 卖 mài (to sell) slowly, with clearly different pitch."
+  },
+  "retroflex": {
+   "t": "Retroflex zh, ch, sh, r versus flat z, c, s",
+   "x": "zh, ch, sh and r are made with the tongue tip curled back toward the roof of the mouth; z, c, s keep the tongue tip flat behind the teeth. 知 zhī and 资 zī, 出 chū and 粗 cū, 书 shū and 苏 sū are different words. Say 是 shì and 四 sì in front of a mirror: the tongue tip should lift only for 是."
+  },
+  "jqx": {
+   "t": "j, q, x before i and ü",
+   "x": "j, q, x are made with the flat of the tongue near the hard palate and spread lips, and never take a plain u: in 去 qù, 学习 xuéxí and 家 jiā the vowel written u after j, q, x is really ü. Do not confuse them with zh, ch, sh: 西 xī is not 师 shī, and 浅 qiǎn is not 产 chǎn."
+  },
+  "aspiration": {
+   "t": "Aspirated and unaspirated consonants",
+   "x": "Mandarin pairs b/p, d/t, g/k (and z/c, zh/ch, j/q) differ by a puff of air, not by voicing. 爸 bà has no puff; 怕 pà has a strong one. Hold a sheet of paper before your lips: it should move for 怕, 套, 看, 跑 but stay still for 爸, 到, 关, 包."
+  },
+  "nasals": {
+   "t": "Front -n and back -ng",
+   "x": "A final -n ends with the tongue tip touching behind the teeth; a final -ng ends with the back of the tongue raised and the mouth open, with no tongue-tip contact. 饭 fàn (meal) and 放 fàng (to put), 心 xīn and 星 xīng, 今 jīn and 京 jīng are different words."
+  },
+  "u-umlaut": {
+   "t": "u and ü",
+   "x": "ü is the lips rounded as for u while the tongue says i: 绿 lǜ, 女 nǚ, 雨 yǔ, 鱼 yú. Plain u is the back vowel of 路 lù, 努 nǔ, 五 wǔ. After j, q, x and y the ü is written without dots (去 qù, 学习 xuéxí), but after n and l the dots stay (女 nǚ, 绿 lǜ)."
+  },
+  "tone-sandhi": {
+   "t": "Tone changes (third tone, 不 and 一)",
+   "x": "The pinyin here shows the sound you actually say. Two third tones in a row: the first becomes rising, so 你好 is read níhǎo and 很好 hénhǎo. 不 is bù, but bú before a fourth tone: 不是 búshì, 不对 búduì. 一 is yī alone, yí before a fourth tone (一样 yíyàng) and yì before the other tones (一起 yìqǐ, 一天 yìtiān)."
+  },
+  "neutral-erhua": {
+   "t": "Neutral tone and the -r ending",
+   "x": "In words like 妈妈 māma, 谢谢 xièxie and 朋友 péngyou the second syllable is light and short, with no tone of its own. The -r ending (儿化) is not a separate syllable: the tongue curls on the last vowel, as in 花儿 huār, 哪儿 nǎr, 这儿 zhèr, 一点儿 yìdiǎnr. Compare 花 huā and 花儿 huār."
+  }
+ }
+}

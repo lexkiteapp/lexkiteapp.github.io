@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Phát âm tiếng Trung",
+  "pk": "Chọn một âm để luyện",
+  "ex": "Nghe ví dụ",
+  "pp": "Cặp từ tối thiểu",
+  "dc": "Nghe chép chính tả",
+  "sy": "Nói theo",
+  "qp": "Bạn nghe thấy từ nào?",
+  "qd": "Gõ lại những gì bạn nghe",
+  "qs": "Chạm micro và nói từ này",
+  "mic": "Chạm để nói",
+  "hd": "Mình nghe được: “{h}”",
+  "rt": "Chưa nghe rõ. Thử lại nhé.",
+  "sk": "Bỏ qua",
+  "nm": "Thiết bị này không có micro. Hãy luyện bằng cặp từ hoặc nghe chép.",
+  "tp": "Mẹo"
+ },
+ "tp": {
+  "tones": {
+   "t": "Bốn thanh điệu và thanh nhẹ",
+   "x": "Tiếng Trung đổi nghĩa theo cao độ: mā (cao đều) 妈 mẹ, má (lên) 麻 cây gai, mǎ (xuống rồi lên) 马 ngựa, mà (xuống) 骂 mắng, còn ma (nhẹ, ngắn) 吗 là trợ từ nghi vấn. Hãy đọc chậm 买 mǎi (mua) và 卖 mài (bán), giữ hai cao độ khác nhau rõ ràng."
+  },
+  "retroflex": {
+   "t": "Âm cong lưỡi zh, ch, sh, r và âm phẳng z, c, s",
+   "x": "zh, ch, sh, r phát âm khi đầu lưỡi cong lên về phía vòm miệng; z, c, s giữ đầu lưỡi phẳng sau răng. 知 zhī và 资 zī, 出 chū và 粗 cū, 书 shū và 苏 sū là những từ khác nhau. Đọc 是 shì và 四 sì trước gương: đầu lưỡi chỉ nhấc lên ở 是."
+  },
+  "jqx": {
+   "t": "j, q, x trước i và ü",
+   "x": "j, q, x phát âm bằng mặt lưỡi gần vòm cứng, môi dẹt, và không bao giờ đi với u thường: trong 去 qù, 学习 xuéxí và 家 jiā, nguyên âm viết u sau j, q, x thực ra là ü. Đừng nhầm với zh, ch, sh: 西 xī khác 师 shī, 浅 qiǎn khác 产 chǎn."
+  },
+  "aspiration": {
+   "t": "Phụ âm bật hơi và không bật hơi",
+   "x": "Các cặp b/p, d/t, g/k (và z/c, zh/ch, j/q) trong tiếng Trung khác nhau ở luồng hơi, không phải ở độ rung của dây thanh. 爸 bà không bật hơi; 怕 pà bật hơi mạnh. Đặt tờ giấy trước môi: giấy chỉ lay động với 怕, 套, 看, 跑, còn 爸, 到, 关, 包 thì đứng yên."
+  },
+  "nasals": {
+   "t": "Vần mũi -n và -ng",
+   "x": "Vần -n kết thúc khi đầu lưỡi chạm sau răng; vần -ng kết thúc khi cuối lưỡi nâng lên, miệng mở, đầu lưỡi không chạm. 饭 fàn (bữa ăn) và 放 fàng (đặt), 心 xīn và 星 xīng, 今 jīn và 京 jīng là những từ khác nhau."
+  },
+  "u-umlaut": {
+   "t": "u và ü",
+   "x": "ü là môi tròn như khi đọc u nhưng lưỡi đọc i: 绿 lǜ, 女 nǚ, 雨 yǔ, 鱼 yú. u thường là nguyên âm sau của 路 lù, 努 nǔ, 五 wǔ. Sau j, q, x, y thì ü viết không có dấu chấm (去 qù, 学习 xuéxí), nhưng sau n, l vẫn giữ dấu (女 nǚ, 绿 lǜ)."
+  },
+  "tone-sandhi": {
+   "t": "Biến điệu (thanh 3, 不 và 一)",
+   "x": "Pinyin ở đây ghi âm thực tế bạn đọc. Hai thanh ba liền nhau: âm đầu đọc thành thanh hai, nên 你好 đọc níhǎo, 很好 hénhǎo. 不 đọc bù, nhưng bú trước thanh bốn: 不是 búshì, 不对 búduì. 一 đứng một mình là yī, trước thanh bốn là yí (一样 yíyàng), trước các thanh còn lại là yì (一起 yìqǐ, 一天 yìtiān)."
+  },
+  "neutral-erhua": {
+   "t": "Thanh nhẹ và âm uốn lưỡi -r",
+   "x": "Trong các từ như 妈妈 māma, 谢谢 xièxie, 朋友 péngyou, âm tiết thứ hai nhẹ và ngắn, không có thanh riêng. Đuôi -r (儿化) không phải âm tiết riêng: lưỡi cuộn lại ở nguyên âm cuối, như 花儿 huār, 哪儿 nǎr, 这儿 zhèr, 一点儿 yìdiǎnr. So sánh 花 huā và 花儿 huār."
+  }
+ }
+}
