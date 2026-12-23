@@ -4,7 +4,7 @@
 "Bảng tính Excel (.xlsx)":"Spreadsheet Excel (.xlsx)",
 "Danh sách từ khổ A4 – trong hộp in chọn “Lưu thành PDF”":"Daftar kata A4 – pilih “Simpan sebagai PDF” di dialog cetak",
 "Dữ liệu của bạn":"Datamu",
-"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị giam giữ.":"Datamu milikmu – ekspor kapan saja, tanpa terkunci.",
+"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị ràng buộc.":"Datamu milikmu – ekspor kapan saja, tanpa terkunci.",
 "Gói .apkg, văn bản Anki hoặc CSV":"Paket .apkg, teks Anki, atau CSV",
 "In / Lưu PDF":"Cetak / Simpan PDF",
 "Lần ôn tới":"Ulangan berikutnya",

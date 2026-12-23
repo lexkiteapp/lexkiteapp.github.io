@@ -1,6 +1,6 @@
 ---
 title: "Tiếng Anh Đàm Phán: Mẫu Câu Thương Lượng Hợp Đồng Thực Chiến"
-description: "Cẩm nang tiếng anh đàm phán thương mại: mở đầu thương lượng, đưa ra đề xuất đối ứng, xử lý bế tắc và chốt điều khoản hợp đồng chuyên nghiệp."
+description: "Cẩm nang tiếng Anh đàm phán thương mại: mở đầu thương lượng, đưa ra đề xuất đối ứng, xử lý bế tắc và chốt điều khoản hợp đồng chuyên nghiệp."
 slug: tieng-anh-dam-phan-thuong-luong-hop-dong
 lang: vi
 translationKey: tieng-anh-dam-phan-thuong-luong
@@ -18,7 +18,7 @@ qualityScore: 95
 
 Trong môi trường kinh doanh quốc tế, bước vào bàn thương lượng hợp đồng với đối tác nước ngoài luôn đòi hỏi sự chuẩn bị kỹ lưỡng về cả chiến lược lẫn ngôn từ. Nhiều chuyên viên kinh doanh dù nắm rất chắc ưu thế sản phẩm nhưng khi đối thoại trực tiếp lại lúng túng, không biết cách nói giảm nói tránh để bảo vệ lợi ích công ty hoặc dùng từ ngữ quá cứng nhắc khiến bầu không khí trở nên căng thẳng.
 
-Làm chủ vốn từ và cấu trúc **tiếng anh đàm phán** sẽ mang lại cho bạn sự tự tin vượt trội để làm chủ thế trận. Đàm phán thương mại không phải là một cuộc tranh cãi hơn thua, mà là nghệ thuật thuyết phục tinh tế nhằm đạt được giải pháp đôi bên cùng có lợi (*win-win solution*). Để mở rộng thêm vốn thuật ngữ kinh tế và công sở, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/tu-vung/) của chúng tôi.
+Làm chủ vốn từ và cấu trúc **tiếng Anh đàm phán** sẽ mang lại cho bạn sự tự tin vượt trội để làm chủ thế trận. Đàm phán thương mại không phải là một cuộc tranh cãi hơn thua, mà là nghệ thuật thuyết phục tinh tế nhằm đạt được giải pháp đôi bên cùng có lợi (*win-win solution*). Để mở rộng thêm vốn thuật ngữ kinh tế và công sở, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/tu-vung/) của chúng tôi.
 
 ## 4 giai đoạn cốt lõi của một phiên đàm phán thương mại quốc tế
 
@@ -31,7 +31,7 @@ Mọi cuộc đàm phán kinh doanh tiêu chuẩn đều diễn ra theo quy trì
 
 ![Tra cứu từ vựng resilient trên Lexkite hiển thị phiên âm UK US và các cụm từ collocation đi kèm](media:dict "Tra cứu các tính từ kinh doanh như resilient cùng các cụm từ đi kèm trên từ điển Lexkite giúp bạn sử dụng từ ngữ chuẩn xác khi thương lượng")
 
-## Tuyển tập mẫu câu tiếng anh đàm phán theo từng giai đoạn
+## Tuyển tập mẫu câu tiếng Anh đàm phán theo từng giai đoạn
 
 Dưới đây là bộ công cụ diễn đạt thực chiến giúp bạn dẫn dắt bàn đàm phán từ lúc bắt đầu cho đến khi ký kết:
 

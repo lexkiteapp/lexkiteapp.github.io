@@ -31,12 +31,12 @@ quiz: [
     q: "Dạng đảo ngữ trang trọng của 'If you should need any assistance, please let me know' là gì?",
     options: ["Had you needed any assistance, please let me know.", "Should you need any assistance, please let me know.", "Were you to need any assistance, please let me know.", "Do you need any assistance, please let me know."],
     answer: 1,
-    explain: "Đảo ngữ của 'If + S + should + V' là đưa 'Should' lên đầu câu và bỏ 'If': Should + S + V (nguyên thể). 'Were you to…' là đảo ngữ của 'If you were to…', không phải của câu gốc."
+    explain: "Đảo ngữ của 'If + S + should + V' là đưa 'Should' lên đầu câu và bỏ 'If': Should + S + V (nguyên mẫu). 'Were you to…' là đảo ngữ của 'If you were to…', không phải của câu gốc."
   }
 ]
 ---
 
-Khi nói về những tình huống giả định, dự định trong tương lai hay tiếc nuối trong quá khứ, người bản ngữ luôn sử dụng các cấu trúc điều kiện để diễn đạt chính xác mức độ khả thi. Nắm vững bản chất của **câu điều kiện trong tiếng anh** không chỉ giúp bạn chấm dứt thói quen học vẹt công thức mà còn giúp nâng cao độ chính xác về ngữ pháp trong bài thi IELTS hay giao tiếp thường nhật. Muốn thấy cả 12 thì trên một trang, xem [các thì trong tiếng Anh](/vi/blog/cac-thi-trong-tieng-anh/).
+Khi nói về những tình huống giả định, dự định trong tương lai hay tiếc nuối trong quá khứ, người bản ngữ luôn sử dụng các cấu trúc điều kiện để diễn đạt chính xác mức độ khả thi. Nắm vững bản chất của **câu điều kiện trong tiếng Anh** không chỉ giúp bạn chấm dứt thói quen học vẹt công thức mà còn giúp nâng cao độ chính xác về ngữ pháp trong bài thi IELTS hay giao tiếp thường nhật. Muốn thấy cả 12 thì trên một trang, xem [các thì trong tiếng Anh](/vi/blog/cac-thi-trong-tieng-anh/).
 
 Mỗi câu điều kiện cơ bản gồm hai phần: mệnh đề điều kiện (thường bắt đầu bằng *If*) và mệnh đề kết quả chính. Tùy vào tính xác thực của giả thiết tại thời điểm nói, chúng ta sẽ áp dụng các kiểu câu điều kiện từ loại 0, loại 1, loại 2, loại 3 cho đến câu điều kiện hỗn hợp. Cùng tìm hiểu cấu trúc chi tiết, cách đảo ngữ và bài tập thực hành ngay dưới đây. Câu điều kiện loại 3 dùng quá khứ hoàn thành ở mệnh đề if, vì vậy anh/chị nên đọc thêm bài về [thì quá khứ hoàn thành](/vi/blog/thi-qua-khu-hoan-thanh/) trước.
 
@@ -58,7 +58,7 @@ Lưu ý: Bạn có thể thay *If* bằng *When* mà không làm thay đổi ý 
 
 Loại 1 dùng để nói về một tình huống có thật hoặc rất có thể xảy ra trong tương lai nếu một điều kiện cụ thể được đáp ứng.
 
-- **Công thức:** `If + S + V(hiện tại đơn), S + will / can / may + V-nguyên thể`
+- **Công thức:** `If + S + V(hiện tại đơn), S + will / can / may + V-nguyên mẫu`
 - **Ví dụ:** *If the weather is good tomorrow, we will cycle around the lake.* (Nếu ngày mai thời tiết đẹp, chúng tôi sẽ đạp xe quanh hồ.)
 - **Biến thể nâng cao:** Mệnh đề kết quả có thể là một câu mệnh lệnh: *If you see David, please give him this document.*
 
@@ -66,7 +66,7 @@ Loại 1 dùng để nói về một tình huống có thật hoặc rất có t
 
 Loại 2 dùng để giả định một điều không có thật hoặc không thể xảy ra ở hiện tại hay tương lai. Đây là cách người bản xứ biểu đạt ước muốn hoặc lời khuyên giả định. Để diễn đạt điều ước và sự tiếc nuối, anh/chị xem thêm [cấu trúc wish và if only](/vi/blog/cau-uoc-wish-va-if-only/) với các quy tắc lùi thì tương ứng.
 
-- **Công thức:** `If + S + V-ed / V2 (quá khứ đơn), S + would / could / might + V-nguyên thể`
+- **Công thức:** `If + S + V-ed / V2 (quá khứ đơn), S + would / could / might + V-nguyên mẫu`
 - **Quy tắc to be:** Trong văn phong trang trọng hoặc bài thi học thuật, động từ *to be* trong mệnh đề *If* thường được chia là *were* cho mọi ngôi (I, he, she, it).
 - **Ví dụ:** *If I had more free time, I would join a local tennis club.* (Nếu tôi có nhiều thời gian rảnh hơn vào lúc này, tôi sẽ tham gia câu lạc bộ quần vợt địa phương – thực tế hiện tại tôi rất bận.)
 - **Lời khuyên kinh điển:** *If I were you, I would consult a doctor immediately.* (Nếu tôi là bạn, tôi sẽ đi khám bác sĩ ngay lập tức.)
@@ -99,7 +99,7 @@ Muốn xem thêm tình huống và cách chọn dạng phù hợp, anh/chị có
 
 Giả định một hành động không xảy ra trong quá khứ (mệnh đề If loại 3), nhưng hậu quả của nó vẫn còn kéo dài đến tận hiện tại (mệnh đề chính loại 2).
 
-- **Công thức:** `If + S + had + V3/ed, S + would / could + V-nguyên thể (now)`
+- **Công thức:** `If + S + had + V3/ed, S + would / could + V-nguyên mẫu (now)`
 - **Ví dụ:** *If I had accepted that overseas job offer last year, I would live in Singapore now.* (Nếu năm ngoái tôi đồng ý nhận công việc ở nước ngoài đó, thì bây giờ tôi đang sống tại Singapore rồi.)
 
 ### Hỗn hợp 2: Bản chất cố định ở hiện tại tạo ra kết quả trong quá khứ (Type 2 + Type 3)
@@ -116,11 +116,11 @@ Khi nắm chắc các cấu trúc này, bài viết học thuật của bạn s�
 Đảo ngữ giúp câu văn trở nên trang trọng, súc tích và tạo điểm nhấn mạnh mẽ trong các bài luận Writing hoặc thư từ thương mại.
 
 1. **Đảo ngữ loại 1:** Thay *If* bằng *Should*
-   - Cấu trúc: `Should + S + (not) + V-nguyên thể, S + will / can + V-nguyên thể`
+   - Cấu trúc: `Should + S + (not) + V-nguyên mẫu, S + will / can + V-nguyên mẫu`
    - Ví dụ: *Should you require further assistance, please contact our support team.* (Thay cho: *If you require...*)
 2. **Đảo ngữ loại 2:** Đưa *Were* lên đầu câu
-   - Động từ thường: `Were + S + to + V-nguyên thể, S + would + V-nguyên thể`
-   - Động từ to be: `Were + S + ..., S + would + V-nguyên thể`
+   - Động từ thường: `Were + S + to + V-nguyên mẫu, S + would + V-nguyên mẫu`
+   - Động từ to be: `Were + S + ..., S + would + V-nguyên mẫu`
    - Ví dụ: *Were they to accept our proposal, we would commence the project next week.*
 3. **Đảo ngữ loại 3:** Đưa *Had* lên đầu câu
    - Cấu trúc: `Had + S + (not) + V3/ed, S + would have + V3/ed`
