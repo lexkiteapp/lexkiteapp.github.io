@@ -21,7 +21,7 @@
 "Rảnh tay":"Tanpa tangan",
 "Sắp xếp: Tần suất":"Urutan: frekuensi",
 "Thêm từ mới vào sổ":"Tambah kata baru ke dek ini",
-"Thẻ ghi nhớ":"Kartu kilat",
+"Thẻ ghi nhớ":"Kartu flash",
 "Tối ưu":"Optimal",
 "Xuất Anki":"Ekspor Anki",
 "Xuất Anki (.apkg)":"Ekspor Anki (.apkg)",

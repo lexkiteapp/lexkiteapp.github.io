@@ -1,7 +1,7 @@
 /* UI es – league (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["es"] = Object.assign(D["es"] || {}, {
 "2–20 ký tự":"2 a 20 caracteres",
-"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"Los 5 últimos alumnos bajan un nivel (se aplica desde la Liga Plata y sube cuando el grupo es lo suficientemente grande).",
+"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"Los 5 últimos alumnos bajan un nivel (se aplica desde la Liga Plata en adelante, cuando el grupo es lo bastante grande).",
 "An toàn":"A salvo",
 "Biệt danh hiển thị trên bảng 30 người tuần này (2–20 ký tự).":"Apodo mostrado en el tablero de 30 personas de esta semana (de 2 a 20 caracteres).",
 "Biệt danh phải từ 2–20 ký tự, không chứa ký tự lạ hoặc liên kết web.":"El apodo debe tener entre 2 y 20 caracteres, sin símbolos extraños ni enlaces web.",
@@ -73,7 +73,7 @@
 "Vùng xuống hạng":"Zona de degradación",
 "Vị trí an toàn":"Posición segura",
 "Xuống hạng:":"Degradación:",
-"còn {d} ngày {h} giờ":"{d}d {h}h izquierda",
+"còn {d} ngày {h} giờ":"Quedan {d}d {h}h",
 "còn {h} giờ {m} phút":"{h}h {m}m izquierda",
 "còn {m} phút":"{m}m restante",
 "{xp} XP tuần này":"{xp} XP esta semana",

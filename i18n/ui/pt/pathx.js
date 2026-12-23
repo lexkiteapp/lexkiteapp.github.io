@@ -34,7 +34,7 @@
 "Học đều mỗi ngày dễ hơn khi có lời nhắc nhẹ nhàng.":"Um lembrete diário e gentil ajuda você a estudar todos os dias.",
 "Hội thoại ngắn":"Minidiálogo",
 "Kiểm tra vượt":"Pular com teste",
-"Luyện Part 1–7, từ vựng công sở TSL và các bẫy hay gặp":"Pratique Part 1–7, vocabulário de negócios TSL e pegadinhas comuns",
+"Luyện Part 1–7, từ vựng công sở TSL và các bẫy hay gặp":"Pratique as Partes 1–7, vocabulário de negócios TSL e pegadinhas comuns",
 "Luyện nói tự tin":"Fale com confiança",
 "Lưu tiến độ của bạn":"Salve seu progresso",
 "Lộ trình của bạn":"Seu plano",

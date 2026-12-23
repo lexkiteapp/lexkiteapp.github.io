@@ -14,7 +14,7 @@
 "Ghi âm chỉ lưu trên máy này (giữ lần đầu + 5 lần gần nhất), không gửi đi đâu. Chỉ số và bài viết được đồng bộ khi bạn đăng nhập.":"Les enregistrements restent uniquement sur cet appareil (votre premier test + les 5 plus récents) et ne sont jamais envoyés. Les scores et les textes se synchronisent quand vous vous connectez.",
 "Hết giờ – nộp khi bạn sẵn sàng":"Temps écoulé – envoyez quand vous êtes prêt",
 "Học điểm ngữ pháp này →":"Étudier ce point de grammaire →",
-"Khoảng 12 phút, 3 phần: đọc to một đoạn ngắn, nói tự do 1–2 phút và viết 10 phút. Lexkite đo tốc độ nói, độ rõ, lỗi trên 100 từ, độ đa dạng từ và bài viết, rồi ước tính trình độ CEFR từng khía cạnh.":"Environ 12 minutes, 3 parties : lire un court texte à voix haute, parler librement 1 à 2 minutes et écrire pendant 10 minutes. Lexkite mesure votre débit, votre clarté, vos erreurs pour 100 mots, la variété de votre vocabulaire et votre écrit, puis estime votre niveau CEFR pour chaque compétence.",
+"Khoảng 12 phút, 3 phần: đọc to một đoạn ngắn, nói tự do 1–2 phút và viết 10 phút. Lexkite đo tốc độ nói, độ rõ, lỗi trên 100 từ, độ đa dạng từ và bài viết, rồi ước tính trình độ CEFR từng khía cạnh.":"Environ 12 minutes, 3 parties : lire un court texte à voix haute, parler librement 1 à 2 minutes et écrire pendant 10 minutes. Lexkite mesure votre débit, votre clarté, vos erreurs pour 100 mots, la variété de votre vocabulaire et votre écrit, puis estime votre niveau CECRL pour chaque compétence.",
 "Luyện nói tiếp":"Continuer à travailler l'oral",
 "Làm bài đo tháng này":"Faire le test de ce mois-ci",
 "Lần đo gần nhất: {date} · Ước tính {cefr}":"Dernier test : {date} · Estimation {cefr}",
@@ -62,6 +62,6 @@
 "Độ rõ phát âm":"Clarté de la prononciation",
 "Ước tính tổng: {cefr}":"Estimation globale : {cefr}",
 "Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ.":"Estimé avec la grille CEFR de Lexkite – ce n'est pas un certificat.",
-"Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"Estimé avec la grille CEFR de Lexkite – ce n'est pas un certificat. Seules les erreurs courantes sont détectées.",
+"Ước tính từ rubric CEFR của Lexkite, không phải chứng chỉ. Máy chỉ bắt các lỗi phổ biến.":"Estimé avec la grille CECRL de Lexkite – ce n'est pas un certificat. Seules les erreurs courantes sont détectées.",
 });
 })(typeof self !== 'undefined' ? self : this);

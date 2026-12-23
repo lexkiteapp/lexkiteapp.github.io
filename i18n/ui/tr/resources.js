@@ -14,7 +14,7 @@
 "Tài nguyên miễn phí chính thống":"Güvenilir ücretsiz kaynaklar",
 "Từ điển cho người học – tra thêm ví dụ, collocation; add-on Lexkite hoạt động ngay trên trang này.":"Öğrenci sözlüğü – daha fazla örnek ve eşdizim bulun; Lexkite eklentisi bu sitede çalışıyor.",
 "Ôn flashcard đúng thời điểm vàng.":"Bilgi kartlarınızı en uygun zamanda inceleyin.",
-"Đã chọn lọc từ các nguồn uy tín, hợp pháp. Mẹo: mở trang và dùng add-on Lexkite để <b>bấm đúp tra từ, bôi đen dịch câu</b> – mọi từ mới tự vào thư viện “Từ trang web”.":"Saygın, yasal kaynaklardan özenle seçilmiştir. İpucu: Bir site açın ve <b>kelimelere bakmak ve cümleleri çevirmek için vurgulamak için çift tıklamak</b> için Lexkite eklentisini kullanın; yeni kelimeler doğrudan “Web sitelerinden” kitaplığınıza gider.",
+"Đã chọn lọc từ các nguồn uy tín, hợp pháp. Mẹo: mở trang và dùng add-on Lexkite để <b>bấm đúp tra từ, bôi đen dịch câu</b> – mọi từ mới tự vào thư viện “Từ trang web”.":"Saygın, yasal kaynaklardan özenle seçilmiştir. İpucu: Bir site açın ve Lexkite eklentisiyle <b>kelimelere bakmak için çift tıklayın, cümleleri çevirmek için vurgulayın</b>; yeni kelimeler doğrudan “Web sitelerinden” kütüphanenize gider.",
 "Đề mẫu chính thức IELTS":"Resmi IELTS örnek testleri",
 "Đề mẫu cả 4 kỹ năng từ đơn vị tổ chức thi – dùng để làm quen dạng bài thật.":"Test sağlayıcısından 4 becerinin tümü için örnek sorular - gerçek soru türlerini öğrenin.",
 "Đọc 1 bài trong Lexkite hoặc LearnEnglish – lưu 3–5 từ kèm câu gốc.":"Lexkite veya LearnEnglish'den 1 pasaj okuyun – 3-5 kelimeyi orijinal cümleleriyle birlikte kaydedin.",

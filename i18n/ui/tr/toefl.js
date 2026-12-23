@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["tr"] = Object.assign(D["tr"] || {}, {
 "(tự đánh giá)":"(öz değerlendirme)",
 "4 phần · {n} dạng bài · khoảng 90 phút":"4 bölüm · {n} görev türü · yaklaşık 90 dakika",
-"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>Akademik Pasaj:</b> sorular paragrafların sırasını takip eder; NOT/EXCEPT sorular için belirtilen seçenekleri eleyin.",
+"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>Akademik Metin:</b> sorular paragrafların sırasını takip eder; NOT/EXCEPT sorular için belirtilen seçenekleri eleyin.",
 "<b>Complete the Words:</b> đọc cả câu trước khi điền – loại từ, thì và số ít/số nhiều thường quyết định đáp án.":"<b>Kelimeleri Tamamlayın:</b> önce tüm cümleyi okuyun – kelime sınıfı, zaman ve tekil/çoğul genellikle cevaba karar verir.",
 "<b>Listening:</b> ghi chú từ khóa, chú ý từ nối (however, so, actually) – đáp án thường nằm ngay sau chúng.":"<b>Dinlemek:</b> anahtar kelimeleri not edin ve sinyal kelimeleri (however, so, actually) izleyin – cevaplar genellikle onlardan hemen sonra gelir.",
 "<b>Speaking:</b> Listen and Repeat chấm độ chính xác; Interview cần trả lời trực tiếp, có lý do và ví dụ.":"<b>Konuşmak:</b> Listen and Repeat doğruluğu ödüllendirir; Röportajda doğrudan nedenleri ve örnekleriyle yanıt verin.",
@@ -46,7 +46,7 @@
 "Nghe một câu nói ngắn và chọn câu đáp phù hợp nhất.":"Kısa bir ifadeyi dinleyin ve en uygun yanıtı seçin.",
 "Nghe thông báo trong khuôn viên trường hoặc lớp học.":"Kampüsteki veya sınıftaki bir duyuruyu dinleyin.",
 "Nghe và nhắc lại chính xác từng câu, từ ngắn đến dài.":"Her cümleyi kısadan uzuna doğru dinleyin ve tekrarlayın.",
-"Ngày":"Tarih",
+"Ngày":"Geçmiş",
 "Nhận xét bằng AI":"Yapay zekâ geri bildirimi",
 "Nhận xét của AI":"Yapay zekâ geri bildirimi",
 "Nhận xét do AI tạo, chỉ để tham khảo – không phải điểm chính thức của ETS.":"Yapay zeka tarafından oluşturulan geri bildirimler yalnızca referans amaçlıdır; resmi bir ETS puanı değildir.",
@@ -98,7 +98,7 @@
 "Đọc bài học thuật; câu hỏi chi tiết, phủ định, suy luận, từ vựng trong ngữ cảnh và mục đích tu từ.":"Read an academic passage; olgusal, olumsuz olgusal, çıkarım, bağlam içinde sözcük dağarcığı ve retorik amaçlı sorular.",
 "Đọc thông báo, email, tờ rơi, tin nhắn đời thường và trả lời câu hỏi trắc nghiệm.":"Günlük bildirimleri, e-postaları, el ilanlarını ve kısa mesajları okuyun, ardından çoktan seçmeli soruları yanıtlayın.",
 "Đồng hồ ({m} phút) chạy khi bạn bắt đầu gõ. Bài nháp được lưu trên trình duyệt này.":"Yazmaya başladığınızda zamanlayıcı ({m} dakika) başlar. Taslağınız bu tarayıcıya kaydedildi.",
-"Độ giống do máy nhận dạng giọng nói ước tính – chỉ để tham khảo.":"Maç puanları yalnızca referans amaçlı olarak konuşma tanıma yöntemiyle tahmin edilir.",
+"Độ giống do máy nhận dạng giọng nói ước tính – chỉ để tham khảo.":"Eşleşme puanları konuşma tanıma ile tahmin edilir; yalnızca bilgi amaçlıdır.",
 "Ước tính tham khảo trên đề tự biên soạn, không phải điểm chính thức của ETS.":"Resmi bir ETS puanı değil, kendi uygulama içeriğimize dayalı kaba bir tahmin.",
 "≈ {s}/120 (thang cũ, ước tính)":"≈ {s}/120 (eski ölçek, tahmin)",
 });

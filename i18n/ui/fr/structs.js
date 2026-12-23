@@ -3,7 +3,7 @@
 "Bị động tường thuật":"Signalement passif",
 "Bổ nghĩa cho danh từ đứng trước. Có dấu phẩy = mệnh đề không xác định (không dùng “that”).":"Décrit le nom qui le précède. Avec virgules = clause non définissant (ne pas utiliser « that »).",
 "Chỉ mục đích":"Objectif",
-"Chủ ngữ giả “it” thay cho cụm to-V dài phía sau: “It is essential for governments to invest…”.":"Le factice « it » remplace une phrase longue à infinitive qui suit : « It is essential for governments to invest… ».",
+"Chủ ngữ giả “it” thay cho cụm to-V dài phía sau: “It is essential for governments to invest…”.":"Le « it » explétif remplace une longue proposition à l'infinitif qui suit : « It is essential for governments to invest… ».",
 "Càng… càng… (The + so sánh hơn, the + so sánh hơn)":"Plus…, plus… (double comparatif)",
 "Câu bị động (be + V3)":"Voix passive (be + participe passé)",
 "Câu mở đầu đoạn tổng quan Task 1 hoặc nêu nhận định khách quan; “it” là chủ ngữ giả.":"Ouvre un aperçu de la tâche 1 ou énonce une affirmation objective ; « it » est un sujet factice.",
