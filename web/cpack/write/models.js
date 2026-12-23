@@ -3,7 +3,7 @@
   g.MODELS = [
     { id: 't1-energy', task: 1, ref: 'energy', band: '8.0', words: 164,
       notes: {
-          "TA": "Tổng quan nêu rõ hai xu hướng đối lập (gas giảm đều, năng lượng tái tạo tăng vọt) và số liệu chọn lọc đúng mốc 1990/1995/2020; so sánh khoảng cách cuối kì (2 và 4 điểm phần trăm) rất sắc.",
+          "TA": "Tổng quan nêu rõ hai xu hướng đối lập (gas giảm đều, năng lượng tái tạo tăng vọt) và số liệu chọn lọc đúng mốc 1990/1995/2020; so sánh khoảng cách cuối kỳ (2 và 4 điểm phần trăm) rất sắc.",
           "CC": "Bốn đoạn đúng trình tự mở bài – tổng quan – hai thân bài; liên kết bằng Overall, By contrast, Meanwhile, However, As a result.",
           "LR": "Cụm học thuật chính xác: dominant heating source, edged up to a peak, levelling off, growth accelerated considerably, trailed gas by just four points.",
           "GRA": "Đa dạng cấu trúc: although/whereas, phân từ (reaching just 35%, climbing to 31%), so sánh hơn kém; gần như không có lỗi."

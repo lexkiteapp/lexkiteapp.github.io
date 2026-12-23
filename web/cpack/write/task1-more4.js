@@ -50,7 +50,7 @@
 <<Thân bài 2>> Oat drink, {{meanwhile}}, [[took off|bùng nổ]] after 2016: consumption rose from 5 litres that year to 11 litres in 2019 {{and}} 18 litres in 2022, {{before}} [[growth slowed|tốc độ tăng chậm lại]], with the figure reaching 22 litres in 2025. {{As a result}}, it had [[overtaken|vượt qua]] soya drink by 2019. Soya drink consumption, {{on the other hand}}, [[hovered between|dao động trong khoảng]] 4 and 6 litres [[for the entire period|trong suốt cả giai đoạn]], ending at 5 litres.` },
     { id: 't1-audiohabits', task: 1, ref: 'audiohabits', band: '8.0', words: 177,
       notes: {
-          "TA": "Tổng quan nêu radio giảm, nghe nhạc trực tuyến và podcast tăng, nhạc trực tuyến vượt radio; số liệu đầu và cuối kì chính xác, chỉ ra thời điểm giao nhau và giai đoạn tăng mạnh nhất.",
+          "TA": "Tổng quan nêu radio giảm, nghe nhạc trực tuyến và podcast tăng, nhạc trực tuyến vượt radio; số liệu đầu và cuối kỳ chính xác, chỉ ra thời điểm giao nhau và giai đoạn tăng mạnh nhất.",
           "CC": "Thân bài 1 nói về xuất phát điểm và radio, thân bài 2 về hai hình thức tăng; nối bằng Over the following decade, by contrast, after which.",
           "LR": "Từ vựng chính xác: lost ground, devoted to, surpassed, from a much lower base, more than eightfold.",
           "GRA": "So sánh bội số (nearly four times as long as), mệnh đề quan hệ không xác định (after which) và phân từ; chính xác."

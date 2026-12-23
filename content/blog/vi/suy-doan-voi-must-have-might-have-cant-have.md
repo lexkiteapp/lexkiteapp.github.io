@@ -1,6 +1,6 @@
 ---
 title: "Suy đoán với must have, might have, can't have"
-description: "Suy đoán với must have might have can't have: nói chắc chắn hay chỉ đoán, hiện tại và quá khứ, so với với 'chắc là', 'có lẽ', 'không thể nào' trong tiếng Việt."
+description: "Suy đoán với must have might have can't have: nói chắc chắn hay chỉ đoán, hiện tại và quá khứ, so với 'chắc là', 'có lẽ', 'không thể nào' trong tiếng Việt."
 slug: suy-doan-voi-must-have-might-have-cant-have
 lang: vi
 translationKey: modals-of-deduction

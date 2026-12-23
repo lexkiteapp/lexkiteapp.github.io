@@ -25,7 +25,7 @@
         { n: 109, q: 'Due to high demand, the limited-edition sneakers sold out ------- two hours of their release.', options: ['within', 'among', 'since', 'toward'], a: 0, cue: 'two hours of their release',
           explain: '"within + khoảng thời gian (+ of + mốc)" = trong vòng → bán hết trong vòng hai giờ kể từ khi phát hành. "among" dùng cho nhóm đối tượng; "since" đi với mốc thời gian và thì hoàn thành; "toward" chỉ phương hướng.' },
         { n: 110, q: 'Each department head is required to submit a ------- budget by the end of October.', options: ['revise', 'revises', 'revised', 'revision'], a: 2, cue: 'a ------- budget',
-          explain: 'Giữa mạo từ "a" và danh từ "budget" cần tính từ; ngân sách "được điều chỉnh" mang nghĩa bị động → phân từ II "revised". "revise/revises" là động từ; "revision" là danh từ, "a revision budget" không có nghĩa.' },
+          explain: 'Giữa mạo từ "a" và danh từ "budget" cần tính từ; ngân sách "được điều chỉnh" mang nghĩa bị động → quá khứ phân từ "revised". "revise/revises" là động từ; "revision" là danh từ, "a revision budget" không có nghĩa.' },
         { n: 111, q: 'Elmstead Bus Lines has ------- its timetable to include an additional morning departure.', options: ['admitted', 'attracted', 'assured', 'adjusted'], a: 3, cue: 'its timetable to include an additional morning departure',
           explain: '"adjust a timetable" = điều chỉnh lịch trình (để thêm một chuyến sáng) → "adjusted". "admitted" (thừa nhận, cho vào), "attracted" (thu hút), "assured" (cam đoan) không hợp nghĩa với "timetable".' },
         { n: 112, q: 'Only employees ------- names appear on the list may enter the server room.', options: ['whose', 'who', 'which', 'whom'], a: 0, cue: '------- names appear on the list',

@@ -610,7 +610,7 @@ P.push({
     { label: 'Dạng mạnh', when: 'khuyết thiếu được nhấn đối lập; “have” ở cuối câu', ex: ['I COULD have gone. /kʊd/', 'Yes, you should have! /hæv/'] }
   ],
   vn: 'Người học thường đọc từng từ với nguyên âm đầy đủ: “I - would - have - told - you”, nghe nặng nề và tốn sức. Hãy thả lỏng, để trợ động từ lướt nhanh như một âm đệm nhẹ rồi dồn lực vào động từ chính.',
-  tip: 'Thần chú: “Trợ từ là bóng râm, động từ chính là ánh sáng.” Chỉ dồn lực vào động từ chính; các trợ từ đi trước hãy lướt thật nhanh.',
+  tip: 'Thần chú: “Trợ động từ là bóng râm, động từ chính là ánh sáng.” Chỉ dồn lực vào động từ chính; các trợ động từ đi trước hãy lướt thật nhanh.',
   tipEn: "Tip: Keep auxiliaries in the shadow: glide through the modal chain and save the stress for the main verb.",
   words: [
     { w: 'could', ipa: '/kʊd/', note: 'dạng yếu: /kəd/' },

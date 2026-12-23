@@ -129,7 +129,7 @@
           "TA": "Tổng quan khái quát được hai mô hình mùa vụ đối lập và nêu đỉnh cao nhất năm; số liệu theo tháng được chọn lọc đúng các điểm ngoặt.",
           "CC": "Mỗi khu nghỉ dưỡng một đoạn, theo thứ tự thời gian trong năm; liên kết bằng After that, In contrast, Subsequently.",
           "LR": "Từ vựng sinh động nhưng chính xác: soared, plummeted, rebounding, hitting a low, a modest recovery, seasonal patterns.",
-          "GRA": "Câu phức kết hợp phân từ (hitting a low, rebounding) và mệnh đề liên hệ; mức độ chính xác cao."
+          "GRA": "Câu phức kết hợp phân từ (hitting a low, rebounding) và mệnh đề quan hệ; mức độ chính xác cao."
       },
       text: `<<Mở bài>> The line graph [[compares the monthly number of visitors|so sánh số lượng du khách theo tháng]] to a mountain resort and a beach resort [[over the course of|trong suốt]] 2023.
 
@@ -374,7 +374,7 @@
           "TA": "Tổng quan nêu số giai đoạn và việc vòng đời bắt đầu, kết thúc ở thượng nguồn sông; đủ các giai đoạn và thời gian (6 tuần, 1–4 năm, 1–3 năm).",
           "CC": "Chuỗi thời gian rõ ràng: First, After about 6 weeks, At this point, They then, Finally; câu cuối khép vòng tròn.",
           "LR": "Thuật ngữ sinh học chính xác: alevins, fry, smolts, spawn, upper reaches, mature, adulthood, được giải thích khi xuất hiện lần đầu.",
-          "GRA": "Bị động và chủ động xen kẽ hợp lí, mệnh đề quan hệ (known as, where they mature) chuẩn; dùng thì hiện tại đơn nhất quán."
+          "GRA": "Bị động và chủ động xen kẽ hợp lý, mệnh đề quan hệ (known as, where they mature) chuẩn; dùng thì hiện tại đơn nhất quán."
       },
       text: `<<Mở bài>> The diagram [[illustrates the various stages in|minh họa các giai đoạn trong]] [[the life cycle of|vòng đời của]] the salmon, from the laying of eggs to the return of adult fish to their birthplace.
 

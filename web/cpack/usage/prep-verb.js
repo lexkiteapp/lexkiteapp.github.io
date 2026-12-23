@@ -189,7 +189,7 @@ x I object [to] being treated like a child.
 @v prepare
 + for | chuẩn bị cho | get ready for | She is preparing [for] her IELTS exam.
 ! We are preparing to the final exam. => We are preparing for the final exam. | Chuẩn bị cho kỳ thi/sự kiện dùng *prepare for*, không dùng *to*. | Prepare *for* an event or test; do not use *to* before a noun.
-# Phân biệt: *prepare for* + danh từ, nhưng *prepare to* + động từ nguyên thể (V-bare). | Use *prepare for* + noun, but *prepare to* + infinitive.
+# Phân biệt: *prepare for* + danh từ, nhưng *prepare to* + động từ nguyên mẫu (V-bare). | Use *prepare for* + noun, but *prepare to* + infinitive.
 @v prevent
 + from | ngăn (ai/cái gì) không cho | stop something happening | The rain prevented us [from] playing.
 ! The law prevents people to smoke indoors. => The law prevents people from smoking indoors. | *prevent sb from + V-ing*, không dùng *to V*. | *prevent sb from + -ing*, not *to V*.
@@ -362,7 +362,7 @@ x I object [to] being treated like a child.
 @v opt
 + for | chọn | choose | Many students opt [for] online courses.
 ! Many customers opt to online delivery services. => Many customers opt for online delivery services. | Chọn lựa phương án gì dùng *opt for*, không dùng *opt to* + danh từ. | When choosing an option among choices, use *opt for* + noun.
-# Có thể dùng *opt to* + động từ nguyên thể: *opt to stay at home during weekends*. | Can also be followed by an infinitive: *opt to do something*.
+# Có thể dùng *opt to* + động từ nguyên mẫu: *opt to stay at home during weekends*. | Can also be followed by an infinitive: *opt to do something*.
 @v persist
 + in | kiên trì, cố chấp | continue firmly | He persisted [in] asking questions.
 ! The researcher persisted on searching the truth. => The researcher persisted in searching for the truth. | Kiên trì làm việc gì bất chấp khó khăn dùng *persist in* + V-ing (hoặc *persist with*); tìm kiếm cái gì là *search for*. | Continue firmly in a course of action: *persist in* + gerund; and *search for* something.
