@@ -6,7 +6,7 @@
 "Bắt đầu":"Başla",
 "Cần micro. Âm thanh không rời khỏi máy bạn.":"Mikrofon gerekir. Ses cihazından çıkmaz.",
 "Hòa nhau! {me} so với {fr}":"Berabere! {me} - {fr}",
-"Không nghe rõ – thử lại ở nơi yên tĩnh hơn nhé.":"Seni net duyamadım – daha sessiz bir yerde tekrar dene.",
+"Không nghe rõ – thử lại ở nơi yên tĩnh hơn nhé.":"Sizi net duyamadım – daha sessiz bir yerde tekrar deneyin.",
 "Link thử thách không dùng được lúc này – thử lại sau.":"Meydan okuma bağlantısı şu an kullanılamıyor – daha sonra tekrar dene.",
 "Làm lại":"Tekrar dene",
 "Lưu loát":"Akıcılık",
