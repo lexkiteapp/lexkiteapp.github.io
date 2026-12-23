@@ -76,6 +76,7 @@ dependencies {
     implementation(project(":feature-skills"))
     implementation(project(":feature-speak"))
     implementation(project(":feature-interpret"))
+    implementation("androidx.glance:glance-appwidget:1.1.1") // C07 home-screen widget (word of the day + streak/goal)
     implementation("androidx.core:core-splashscreen:1.0.1") // C17 system splash (brand colour, then Compose brand screen)
 
     val bom = platform("androidx.compose:compose-bom:2025.06.00")
