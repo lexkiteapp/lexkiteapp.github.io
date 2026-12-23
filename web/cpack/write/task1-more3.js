@@ -144,7 +144,7 @@
           "TA": "Tổng quan nêu mối liên hệ giữa tiền thuê và thời gian đi làm cùng thành phố cao và thấp nhất; số liệu ba tiêu chí cho năm thành phố đầy đủ, theo thứ hạng.",
           "CC": "Đoạn 1 hai thành phố đắt nhất, đoạn 2 ba thành phố còn lại theo thứ tự giảm; liên kết bằng At the other end of the scale, whereas.",
           "LR": "Từ vựng chính xác cho dữ liệu: average monthly rent, rent-to-income ratio, journey to work, occupied a middle position.",
-          "GRA": "Dùng đúng chuỗi so sánh bậc nhất và phân từ; cấu trúc liệt kê ba số liệu gọn, không lỗi."
+          "GRA": "Dùng đúng chuỗi so sánh nhất và phân từ; cấu trúc liệt kê ba số liệu gọn, không lỗi."
       },
       text: `<<Mở bài>> The table [[provides data on|cung cấp số liệu về]] average monthly rent, the percentage of income that rent [[represents|chiếm]] and the typical journey to work in five cities in 2024.
 
@@ -200,7 +200,7 @@
           "TA": "Tổng quan nêu bảy giai đoạn và hai ý chính (tạo hình, sấy rồi nung); đầy đủ số liệu thời gian và nhiệt độ ở các giai đoạn.",
           "CC": "Đoạn 1 khai thác đến cắt, đoạn 2 sấy, nung và giao hàng; nối bằng At the beginning, then, Following this, Once.",
           "LR": "Từ vựng sản xuất chính xác: quarry, uniform mixture, drying chamber, kiln, pallets, building sites.",
-          "GRA": "Bị động nhất quán, mệnh đề quan hệ và mệnh đề lí do (since the stages cannot be rushed) chính xác."
+          "GRA": "Bị động nhất quán, mệnh đề quan hệ và mệnh đề lý do (since the stages cannot be rushed) chính xác."
       },
       text: `<<Mở bài>> The diagram [[illustrates|minh họa]] how bricks are manufactured in a factory.
 

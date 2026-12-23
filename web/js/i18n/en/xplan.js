@@ -4,7 +4,7 @@
 "Phần yếu thứ hai – 10 phút, làm xong xem lời giải": "Second weakest area – 10 minutes, then read the explanations",
 "Phần yếu nhất – 15 phút, làm xong xem lời giải": "Weakest area – 15 minutes, then read the explanations",
 "Làm lại {n} lỗi sai vừa rồi": "Redo your {n} recent mistakes",
-"Tự nhớ lại đáp án – ôn cách quãng trong Sổ lỗi sai": "Recall each answer yourself – spaced review in your Mistakes notebook",
+"Tự nhớ lại đáp án – ôn ngắt quãng trong Sổ lỗi sai": "Recall each answer yourself – spaced review in your Mistakes notebook",
 "Xem dạng câu hỏi yếu nhất": "See your weakest question type",
 "Biết mình mất điểm ở dạng nào để luyện đúng chỗ": "Find out where you lose points so you can practise the right thing",
 "mục tiêu {b}": "target {b}",

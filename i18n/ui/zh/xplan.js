@@ -7,7 +7,7 @@
 "Làm lại {n} lỗi sai vừa rồi":"重做最近的 {n} 道错题",
 "Phần yếu nhất – 15 phút, làm xong xem lời giải":"最薄弱的部分：15 分钟，做完看解析",
 "Phần yếu thứ hai – 10 phút, làm xong xem lời giải":"第二薄弱的部分：10 分钟，做完看解析",
-"Tự nhớ lại đáp án – ôn cách quãng trong Sổ lỗi sai":"自己回忆答案——在错题本里间隔复习",
+"Tự nhớ lại đáp án – ôn ngắt quãng trong Sổ lỗi sai":"自己回忆答案——在错题本里间隔复习",
 "Xem dạng câu hỏi yếu nhất":"查看最薄弱的题型",
 "mục tiêu {b}":"目标 {b}",
 "Đặt ngày thi & mục tiêu":"设置考试日期和目标",

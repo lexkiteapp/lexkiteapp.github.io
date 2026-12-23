@@ -1,0 +1,29 @@
+{
+  "_note": "Thuật ngữ tiếng Việt chuẩn (docs/qa/GLOSSARY-VI.md). scripts/vi-lint.mjs đếm biến thể lệch trong vùng quét; 'max' chỉ được GIẢM (0 = cấm hẳn). Thêm biến thể mới: đặt max = số hiện có rồi sửa dần.",
+  "terms": [
+    { "bad": "phân từ quá khứ", "good": "quá khứ phân từ", "max": 0 },
+    { "bad": "phân từ II", "good": "quá khứ phân từ", "max": 0 },
+    { "bad": "động từ nguyên thể", "good": "động từ nguyên mẫu", "max": 0 },
+    { "bad": "dạng nguyên thể", "good": "dạng nguyên mẫu", "max": 0 },
+    { "bad": "động từ khiếm khuyết", "good": "động từ khuyết thiếu", "max": 0 },
+    { "bad": "động từ cụm", "good": "cụm động từ", "max": 0 },
+    { "bad": "động danh từ", "good": "danh động từ", "max": 0 },
+    { "bad": "kĩ năng", "good": "kỹ năng", "max": 0 },
+    { "bad": "kĩ thuật", "good": "kỹ thuật", "max": 0 },
+    { "bad": "lí do", "good": "lý do", "max": 0 },
+    { "bad": "lí thuyết", "good": "lý thuyết", "max": 0 },
+    { "bad": "qui tắc", "good": "quy tắc", "max": 0 },
+    { "bad": "đăng kí", "good": "đăng ký", "max": 0 },
+    { "bad": "so sánh bậc nhất", "good": "so sánh nhất", "max": 0 },
+    { "bad": "so sánh hơn nhất", "good": "so sánh nhất", "max": 0 },
+    { "bad": "mệnh đề tính từ", "good": "mệnh đề quan hệ", "max": 0 },
+    { "bad": "túc từ", "good": "tân ngữ", "max": 0 },
+    { "bad": "tiếp đầu ngữ", "good": "tiền tố", "max": 0 },
+    { "bad": "tiếp vĩ ngữ", "good": "hậu tố", "max": 0 },
+    { "bad": "nhị trùng âm", "good": "nguyên âm đôi", "max": 0 },
+    { "bad": "lặp lại cách quãng", "good": "lặp lại ngắt quãng", "max": 0 },
+    { "bad": "ôn cách quãng", "good": "ôn ngắt quãng", "max": 0 },
+    { "bad": "mẫu chuẩn của đề", "good": "mẫu chuẩn ở đây", "max": 0 },
+    { "bad": "người bản xứ", "good": "người bản ngữ", "max": 48 }
+  ]
+}

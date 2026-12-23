@@ -4,7 +4,7 @@
 "Bảng tính Excel (.xlsx)":"Excel स्प्रेडशीट (.xlsx)",
 "Danh sách từ khổ A4 – trong hộp in chọn “Lưu thành PDF”":"A4 शब्द सूची – प्रिंट विंडो में “PDF के रूप में सेव करें” चुनें",
 "Dữ liệu của bạn":"आपका डेटा",
-"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị giam giữ.":"आपका डेटा आपका है – कभी भी एक्सपोर्ट करें, कोई बंधन नहीं।",
+"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị ràng buộc.":"आपका डेटा आपका है – कभी भी एक्सपोर्ट करें, कोई बंधन नहीं।",
 "Gói .apkg, văn bản Anki hoặc CSV":".apkg पैकेज, Anki टेक्स्ट या CSV",
 "In / Lưu PDF":"प्रिंट / PDF सेव करें",
 "Lần ôn tới":"अगली दोहराई",

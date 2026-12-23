@@ -4,7 +4,7 @@
 "Bảng tính Excel (.xlsx)":"Таблица Excel (.xlsx)",
 "Danh sách từ khổ A4 – trong hộp in chọn “Lưu thành PDF”":"Список слов A4 – в окне печати выберите «Сохранить как PDF»",
 "Dữ liệu của bạn":"Ваши данные",
-"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị giam giữ.":"Ваши данные принадлежат вам – экспортируйте в любой момент, без привязки.",
+"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị ràng buộc.":"Ваши данные принадлежат вам – экспортируйте в любой момент, без привязки.",
 "Gói .apkg, văn bản Anki hoặc CSV":"Пакет .apkg, текст Anki или CSV",
 "In / Lưu PDF":"Печать / сохранить PDF",
 "Lần ôn tới":"Следующее повторение",

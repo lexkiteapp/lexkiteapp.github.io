@@ -148,7 +148,7 @@ window.GRAMMAR_L1 = { lang: "vi", title: "Lỗi hay gặp của người Việt"
 "present-perfect": [
 ["I have met him yesterday.","I met him yesterday.","Trong «Hôm qua tôi đã gặp» chữ «đã» đi được với cả mốc thời gian rõ như «hôm qua». Tiếng Anh dùng quá khứ đơn với mốc xác định: I met him yesterday.","Hôm qua tôi đã gặp anh ấy → \"Yesterday I have met him\""],
 ["I live here since 2020.","I have lived here since 2020.","Trong «sống ở đây từ năm 2020» động từ «sống» ở nguyên dạng, không có thì riêng. Tiếng Anh dùng hiện tại hoàn thành với since: have lived.","Tôi sống ở đây từ năm 2020 → \"I live here since 2020\""],
-["Have you ever eat sushi?","Have you ever eaten sushi?","Trong «đã bao giờ ăn sushi chưa» động từ «ăn» không đổi dạng. Tiếng Anh cần phân từ quá khứ sau have: eaten.","Bạn đã bao giờ ăn sushi chưa → \"You have ever eat sushi yet\""]
+["Have you ever eat sushi?","Have you ever eaten sushi?","Trong «đã bao giờ ăn sushi chưa» động từ «ăn» không đổi dạng. Tiếng Anh cần quá khứ phân từ sau have: eaten.","Bạn đã bao giờ ăn sushi chưa → \"You have ever eat sushi yet\""]
 ],
 "present-perfect-continuous": [
 ["I am waiting for you since nine.","I have been waiting for you since nine.","Trong «đang đợi bạn từ chín giờ» «đang» đi cùng «từ» mà không đổi dạng gì. Tiếng Anh dùng have been waiting với since/for chứ không dùng am waiting.","Tôi đang đợi bạn từ chín giờ → \"I am waiting for you since nine o'clock\""],
@@ -166,7 +166,7 @@ window.GRAMMAR_L1 = { lang: "vi", title: "Lỗi hay gặp của người Việt"
 ["The sky was raining when I got home.","It was raining when I got home.","Trong «Trời đang mưa» chủ ngữ «trời» có nghĩa là bầu trời. Tiếng Anh dùng it làm chủ ngữ cho thời tiết: It was raining.","Trời đang mưa khi tôi về đến nhà → \"The sky was raining when I got home\""]
 ],
 "past-perfect": [
-["When I arrived, the film had already start.","When I arrived, the film had already started.","Trong «đã bắt đầu rồi» động từ «bắt đầu» không đổi dạng sau «đã». Tiếng Anh sau had cần phân từ quá khứ: had already started.","Khi tôi đến, phim đã bắt đầu rồi → \"When I arrived, the film had already start\""],
+["When I arrived, the film had already start.","When I arrived, the film had already started.","Trong «đã bắt đầu rồi» động từ «bắt đầu» không đổi dạng sau «đã». Tiếng Anh sau had cần quá khứ phân từ: had already started.","Khi tôi đến, phim đã bắt đầu rồi → \"When I arrived, the film had already start\""],
 ["Last summer I had visited Hue with my family.","Last summer I visited Hue with my family.","Trong «tôi đã đi thăm» chữ «đã» dùng cho mọi việc trong quá khứ, kể cả khi chỉ có một việc. Tiếng Anh chỉ dùng had khi có mốc quá khứ khác xảy ra trước đó.","Mùa hè năm ngoái tôi đã đi thăm Huế cùng gia đình → \"Last summer I had visited Hue with my family\""],
 ["When I got home, I realized I have lost my keys.","When I got home, I realized I had lost my keys.","Trong «tôi đã làm mất» chữ «đã» đứng một mình, không phân biệt mất từ trước hay vừa mới mất. Tiếng Anh sau realized ở quá khứ, việc xảy ra trước đó cần had lost.","Khi về đến nhà, tôi nhận ra tôi đã làm mất chìa khóa của mình → \"When I got home, I realized I have lost my keys\""]
 ],

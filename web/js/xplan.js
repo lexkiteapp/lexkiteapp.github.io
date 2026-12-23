@@ -8,7 +8,7 @@
   function make(parts, mistakes) {
     const ps = parts.filter(p => p && p.s != null && isFinite(p.s)).sort((a, b) => a.s - b.s), w = ps.slice(0, 2), out = [];
     w.forEach((p, i) => out.push({ id: 'w' + i, em: i ? '🔁' : '🎯', t: t('Luyện lại {part} (đang {p}%)', { part: p.label, p: pct(p.s) }), sub: i ? t('Phần yếu thứ hai – 10 phút, làm xong xem lời giải') : t('Phần yếu nhất – 15 phút, làm xong xem lời giải'), href: p.href, mins: i ? 10 : 15, done: 0 }));
-    if (mistakes > 0) out.push({ id: 's', em: '📕', t: t('Làm lại {n} lỗi sai vừa rồi', { n: Math.min(mistakes, 20) }), sub: t('Tự nhớ lại đáp án – ôn cách quãng trong Sổ lỗi sai'), href: '#/mistakes?retry=1', mins: Math.min(10, 2 + mistakes), done: 0 });
+    if (mistakes > 0) out.push({ id: 's', em: '📕', t: t('Làm lại {n} lỗi sai vừa rồi', { n: Math.min(mistakes, 20) }), sub: t('Tự nhớ lại đáp án – ôn ngắt quãng trong Sổ lỗi sai'), href: '#/mistakes?retry=1', mins: Math.min(10, 2 + mistakes), done: 0 });
     else out.push({ id: 's', em: '📊', t: t('Xem dạng câu hỏi yếu nhất'), sub: t('Biết mình mất điểm ở dạng nào để luyện đúng chỗ'), href: '#/qstats', mins: 3, done: 0 });
     return out.slice(0, 3);
   }

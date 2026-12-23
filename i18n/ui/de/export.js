@@ -4,7 +4,7 @@
 "Bảng tính Excel (.xlsx)":"Excel-Tabelle (.xlsx)",
 "Danh sách từ khổ A4 – trong hộp in chọn “Lưu thành PDF”":"Wortliste im A4-Format – im Druckdialog „Als PDF speichern“ wählen",
 "Dữ liệu của bạn":"Ihre Daten",
-"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị giam giữ.":"Ihre Daten gehören Ihnen – jederzeit exportieren, ohne Bindung.",
+"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị ràng buộc.":"Ihre Daten gehören Ihnen – jederzeit exportieren, ohne Bindung.",
 "Gói .apkg, văn bản Anki hoặc CSV":".apkg-Paket, Anki-Text oder CSV",
 "In / Lưu PDF":"Drucken / Als PDF speichern",
 "Lần ôn tới":"Nächste Wiederholung",
