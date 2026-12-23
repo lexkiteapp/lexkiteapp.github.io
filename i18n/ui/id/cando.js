@@ -1,9 +1,9 @@
 /* UI id – cando (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["id"] = Object.assign(D["id"] || {}, {
 "10 câu ngắn mỗi tháng · nhận chứng nhận khi đạt 8/10":"10 soal singkat tiap bulan · dapat sertifikat jika 8/10",
-"Bài Can-do hằng tháng đang được chuẩn bị. Trong lúc chờ, hãy đo nói + viết.":"Tes Can-do bulanan sedang disiapkan. Sementara itu, ukur kemampuan bicara dan menulis Anda.",
+"Bài Can-do hằng tháng đang được chuẩn bị. Trong lúc chờ, hãy đo nói + viết.":"Tes Can-do bulanan sedang disiapkan. Sementara itu, ukur kemampuan bicara dan menulismu.",
 "Bài tiếp theo: còn {n} ngày":"Tes berikutnya: {n} hari lagi",
-"Bạn đã làm được:":"Sekarang Anda bisa:",
+"Bạn đã làm được:":"Sekarang kamu bisa:",
 "Can-do hằng tháng":"Can-do bulanan",
 "Chia sẻ chứng nhận":"Bagikan sertifikat",
 "Chưa mở được, thử lại sau nhé":"Belum bisa dibuka – coba lagi nanti",
@@ -13,7 +13,7 @@
 "Làm bài Can-do tháng này":"Kerjakan tes Can-do bulan ini",
 "Làm lại ngay":"Ulangi sekarang",
 "Lần gần nhất: {date}":"Tes terakhir: {date}",
-"Mỗi tháng 10 câu ngắn: xem bạn đã làm được những gì bằng tiếng Anh.":"10 soal singkat setiap bulan: lihat apa yang benar-benar bisa Anda lakukan dalam bahasa Inggris.",
+"Mỗi tháng 10 câu ngắn: xem bạn đã làm được những gì bằng tiếng Anh.":"10 soal singkat setiap bulan: lihat apa yang benar-benar bisa kamu lakukan dalam bahasa Inggris.",
 "Tự đánh giá theo khung Can-do của Lexkite, không phải chứng chỉ.":"Penilaian diri berdasarkan kerangka Can-do Lexkite, bukan sertifikat resmi.",
 "Xem kết quả tháng này":"Lihat hasil bulan ini",
 "Xóa từ cuối":"Hapus kata terakhir",
@@ -22,6 +22,6 @@
 "Đo nói + viết":"Ukur bicara + menulis",
 "Đáp án: {a}":"Jawaban: {a}",
 "Đề tháng này · cấp {lv} · 10 câu ≈ 6 phút":"Tes bulan ini · level {lv} · 10 soal ≈ 6 menit",
-"điều bạn làm được":"hal yang bisa Anda lakukan",
+"điều bạn làm được":"hal yang bisa kamu lakukan",
 });
 })(typeof self !== 'undefined' ? self : this);

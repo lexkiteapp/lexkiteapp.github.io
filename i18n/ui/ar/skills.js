@@ -95,7 +95,7 @@
 "Phân loại câu, câu hỏi, câu hỏi đuôi, câu mệnh lệnh, câu phức band 7+":"أنواع الجمل والأسئلة وعلامات الأسئلة والضرورات والنطاق 7+ جمل معقدة",
 "Phân tích tự động để luyện tập, không thay thế giám khảo.":"التحليل التلقائي للممارسة فقط - وليس بديلاً عن الممتحن الحقيقي.",
 "Phòng luyện Speaking":"استوديو المحادثة",
-"Phối hợp thì trong câu phức, mệnh đề thời gian, chọn thì cho IELTS":"الاتفاق المتوتر في الجمل المعقدة والجمل الزمنية واختيار الأزمنة في اختبار IELTS",
+"Phối hợp thì trong câu phức, mệnh đề thời gian, chọn thì cho IELTS":"توافق الأزمنة في الجمل المعقدة وجمل الزمن واختيار الأزمنة المناسبة في IELTS",
 "Phụ âm":"الصوامت",
 "Rất tốt! Độ dài, tốc độ và từ vựng đều ổn – hãy thử câu khác hoặc chủ đề khác.":"عمل عظيم! الطول والوتيرة والمفردات كلها تبدو جيدة - جرب سؤالًا أو موضوعًا آخر.",
 "Speaking mẫu":"إجابة نموذجية",

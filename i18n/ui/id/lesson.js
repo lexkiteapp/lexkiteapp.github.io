@@ -14,7 +14,7 @@
 "COMBO ×{n}":"COMBO ×{n}",
 "Chia sẻ thành tích":"Bagikan pencapaian",
 "Chuẩn rồi!":"Spot on!",
-"Chuỗi hiện tại":"Streak saat ini",
+"Chuỗi hiện tại":"Rentetan saat ini",
 "Chưa có giải thích riêng cho từ này.":"Belum ada penjelasan tambahan untuk kata ini.",
 "Chưa phải":"Bukan ini",
 "Chưa rõ – thử lại nhé":"Belum jelas, coba lagi ya",

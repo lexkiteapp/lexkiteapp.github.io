@@ -514,7 +514,7 @@
 "Nguồn “{name}” đang trống.":"A fonte “{name}” está vazia.",
 "Nguồn:":"Fonte:",
 "Ngày học":"Dias ativos",
-"Ngày mai quay lại để giữ chuỗi nhé. Muốn học thêm?":"Volte amanhã para manter sua seqüência. Quer fazer mais?",
+"Ngày mai quay lại để giữ chuỗi nhé. Muốn học thêm?":"Volte amanhã para manter sua sequência. Quer fazer mais?",
 "Ngày thi":"Data da prova",
 "Ngân hàng ý tưởng":"Banco de ideias",
 "Ngôi":"Assunto",

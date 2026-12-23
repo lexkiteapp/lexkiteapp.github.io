@@ -10,7 +10,7 @@
 "Gần như hoàn hảo – chỉ còn chút xíu nữa!":"Neredeyse kusursuz – az kaldı!",
 "Hiện bản dịch":"Çeviriyi göster",
 "Khoe kết quả":"Sonucu paylaş",
-"Không trượt câu nào – Kit phải ngả mũ!":"Tek bir hata bile yok – Kit sana şapka çıkarıyor!",
+"Không trượt câu nào – Kit phải ngả mũ!":"Tek bir hata bile yok – Kit size şapka çıkarıyor!",
 "Kết quả lượt học":"Oturum sonuçları",
 "Phong độ rất cao hôm nay!":"Bugün formunun zirvesindesin!",
 "Thêm gợi ý":"Bir ipucu daha",

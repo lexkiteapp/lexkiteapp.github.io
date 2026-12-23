@@ -30,7 +30,7 @@
 "Giờ cao điểm, xe buýt, người đi bộ":"Hora do rush, ônibus, pedestres",
 "Giờ dậy, tắm rửa, ăn sáng":"Hora de acordar, banho, café da manhã",
 "Giờ làm việc linh hoạt có thể nâng cao năng suất của nhân viên.":"O horário flexível pode aumentar a produtividade dos funcionários.",
-"Hoạt động ngoại khóa giúp trẻ phát triển kỹ năng làm việc nhóm và lãnh đạo.":"As atividades extracurriculares ajudam as crianças a desenvolver o trabalho em equipa e a liderança.",
+"Hoạt động ngoại khóa giúp trẻ phát triển kỹ năng làm việc nhóm và lãnh đạo.":"As atividades extracurriculares ajudam as crianças a desenvolver o trabalho em equipe e a liderança.",
 "Hóa chất từ nhà máy đã làm ô nhiễm nguồn nước địa phương.":"Os químicos das fábricas contaminaram o abastecimento de água local.",
 "Học thuộc, hoạt động ngoại khóa":"Decorar, atividades extracurriculares",
 "Hỏi tên, làm quen bạn mới":"Pergunte nomes, conheça pessoas",
