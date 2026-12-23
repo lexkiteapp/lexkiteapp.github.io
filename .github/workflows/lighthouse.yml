@@ -27,7 +27,7 @@ jobs:
         run: |
           mkdir -p reports
           # mobile (4G giả lập) cho mọi trang; desktop cho trang chính (khoá "desktop:<trang>")
-          for job in $(for p in "" "en/" "app/" "vi/blog/" "vi/blog/gerund-va-to-infinitive/" "vi/words/" "es/words/acquire" "en/conversations/cafe" "en/grammar/past-continuous" "en/pronunciation/long-ee-sound"; do echo "m|$p"; done; for p in "" "app/" "vi/blog/gerund-va-to-infinitive/" "es/words/acquire"; do echo "d|$p"; done); do
+          for job in $(for p in "" "en/" "go/en/" "go/vi/" "go/ar/" "app/" "vi/blog/" "vi/blog/gerund-va-to-infinitive/" "vi/words/" "es/words/acquire" "en/conversations/cafe" "en/grammar/past-continuous" "en/pronunciation/long-ee-sound"; do echo "m|$p"; done; for p in "" "app/" "vi/blog/gerund-va-to-infinitive/" "es/words/acquire"; do echo "d|$p"; done); do
             rm -f /tmp/lh*.json  # trang trước không được lọt sang trang này nếu Lighthouse lỗi
             f=${job%%|*}; p=${job#*|}; if [ "$f" = d ]; then ff=--preset=desktop; key="desktop:${p:-home}"; else ff=--form-factor=mobile; key="${p:-home}"; fi
             # đo 3 lần, lấy lần có điểm tốc độ trung vị (giảm dao động của máy chủ)
