@@ -751,14 +751,17 @@ hr#answer{border:0;height:0;margin:0}
       if (plan.cancelled) throw err('cancel');
       const C = Core.Cards, lib = (g.IELTS_DATA && IELTS_DATA.INDEX) || {}, vi = meanLangVi(), now = Date.now(), list = plan.entries;
       const map = await C.all(), del = await Core.Store.get('deleted', {});
+      // Ngôn ngữ đích đang học (≠ 'en'): thẻ mang tl + khóa 'tl:từ' như Cards.add – khóa trần sẽ ĐÈ thẻ tiếng Anh cùng chữ (mất lịch ôn) và thẻ nhập không hiện trong sổ đang học
+      const tl = (g.Target && Target.cur && Target.cur()) || 'en', en = tl === 'en' || !Core.tlKey;
       for (let i = 0; i < list.length; i++) {
         if (i % 400 === 0) { if (cancelled()) throw err('cancel'); setP(0.4 + 0.55 * i / list.length, T('Đang nhập {i}/{n} từ…', { i, n: list.length })); await new Promise(r => setTimeout(r, 0)); }
-        const e = list[i], L = lib[e.key];
-        const entry = L ? { ...L } : { word: e.word, ipa: e.ipa, vi: vi ? e.meaning : '', def: vi ? '' : e.meaning, ex: e.ex, pos: /\s/.test(e.word) ? 'phrase' : '', emoji: '🃏', topic: 'anki' };
+        const e = list[i], L = en ? lib[e.key] : null, key = en ? e.key : Core.tlKey(e.word, tl);
+        if (!en && map[key]) continue; // đã có (sổ trong bộ nhớ chưa kịp nạp) → giữ nguyên, không đè
+        const entry = L ? { ...L } : { word: e.word, ipa: e.ipa, vi: vi ? e.meaning : '', def: vi ? '' : e.meaning, ex: e.ex, pos: /\s/.test(e.word) ? 'phrase' : '', emoji: '🃏', topic: 'anki', ...(en ? {} : { tl }) };
         if (!L && !entry.ipa) delete entry.ipa;
         const card = C.make(entry, { deck, added: now - list.length + i, note: L && e.meaning ? e.meaning : '' });
         if (!L && e.ex) card.ex = e.ex;
-        map[e.key] = card; delete del[e.key];
+        map[key] = card; delete del[key];
       }
       if (cancelled()) throw err('cancel');
       setP(0.97, T('Đang lưu…'));
