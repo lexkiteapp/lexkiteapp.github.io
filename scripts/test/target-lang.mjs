@@ -445,8 +445,8 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
 
 // W3 ko: bài phát âm (content/target/ko/pron.json) – IPA SINH từ chữ Hàn (ko-hangul.mjs), gói px khớp nguồn, đủ 15 ngôn ngữ, ví dụ giữ nguyên chữ Hàn
 { const P = await import('../target/px-lib.mjs'), pr = readJSON('content/target/ko/pron.json'), HG = /[\u3131-\u318e\uac00-\ud7a3]/, VN = /[ơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹđă]/i;
-  ok(pr.topics.map(t => t.id).join() === P.TLX.ko.topics.join() && pr.topics.length === 8, 'ko pron: 8 chủ đề đúng thứ tự');
-  const src = P.buildPx('ko'); ok(src.topics.length === 8 && src.GX_LANGS.length === 15 && src.topics.every(t => t.e.every(x => x[1])), 'buildPx ko: 8 chủ đề, IPA sinh từ chữ Hàn, 15 ngôn ngữ');
+  ok(pr.topics.map(t => t.id).join() === P.TLX.ko.topics.concat(pr.topics.length === 12 ? P.TLX.ko.plan : []).join() && [8, 12].includes(pr.topics.length), 'ko pron: 8 chủ đề cũ (+4 theo plan khi Muse giao) đúng thứ tự');
+  const src = P.buildPx('ko'); ok([8, 12].includes(src.topics.length) && src.GX_LANGS.length === 15 && src.topics.every(t => t.e.every(x => x[1])), 'buildPx ko: 8 chủ đề, IPA sinh từ chữ Hàn, 15 ngôn ngữ');
   let miss = [];
   for (const l of src.GX_LANGS) { const d = readJSON(`content/target/ko/px/${l}.json`);
     for (const k of P.PX_UI) if (!d.ui[k] || (l !== 'vi' && VN.test(d.ui[k]))) miss.push(`${l}.ui.${k}`);
@@ -455,7 +455,7 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
   try { execFileSync(process.execPath, ['scripts/target/px-pack.mjs', 'ko', '--check'], { stdio: 'pipe' }); ok(true); } catch (e) { ok(false, 'web/packs/tl/ko/px* lệch nguồn: ' + String(e.stderr)); } }
 // W3 ja: bài phát âm (content/target/ja/pron.json) – cặp tối thiểu KHÁC âm hoặc KHÁC cao độ, IPA + dấu hạ SINH từ kana, gói px khớp nguồn, đủ 15 ngôn ngữ, ví dụ giữ nguyên chữ Nhật
 { const J = await import('../target/ja-kana.mjs'), P = await import('../target/px-lib.mjs'), pr = readJSON('content/target/ja/pron.json'), R = pr.read, VN = /[ơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹđă]/i;
-  ok(pr.topics.map(t => t.id).join() === P.TLX.ja.topics.join() && pr.topics.length === 8, 'ja pron: 8 chủ đề đúng thứ tự');
+  ok(pr.topics.map(t => t.id).join() === P.TLX.ja.topics.concat(pr.topics.length === 12 ? P.TLX.ja.plan : []).join() && [8, 12].includes(pr.topics.length), 'ja pron: 8 chủ đề cũ (+4 theo plan khi Muse giao) đúng thứ tự');
   const used = new Set(pr.topics.flatMap(t => [...t.ex, ...t.dict, ...t.say, ...t.pairs.flatMap(p => p.split('/'))]));
   ok([...used].every(w => R[w]) && Object.keys(R).every(w => used.has(w)), 'ja pron: mọi từ có read và mọi read được dùng');
   ok(Object.entries(R).every(([w, [k, p]]) => J.isKana(k) && (J.hasKanji(w) ? J.ruby(w, k) : J.hira(w) === J.hira(k)) && Number.isInteger(p) && p >= 0 && p <= J.morae(k)), 'ja pron: kana khớp chữ (furigana), cao độ trong 0…mora');
@@ -474,6 +474,15 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
   void en; void qt;
   try { execFileSync(process.execPath, ['scripts/target/px-pack.mjs', 'ja', '--check'], { stdio: 'pipe' }); ok(true); } catch (e) { ok(false, 'web/packs/tl/ja/px* lệch nguồn: ' + String(e.stderr)); }
   ok(!/px\.js|JAX/.test(rd('web/cpack/tl-app/tl-pick.js')) && /--pron/.test(rd('.github/workflows/target-content.yml')), 'gói px ja ngoài cpack; CI đối chiếu OpenJTalk'); }
+
+// ja/ko +4 chủ đề phát âm (Muse đợt 24, code trước dữ liệu): id cố định trong TLX.<tl>.plan; máy sinh IPA đúng cho hiện tượng của từng chủ đề (ko nhận opt[từ] từ pron.json)
+{ const P = await import('../target/px-lib.mjs'), K = await import('../target/ko-hangul.mjs'), J = await import('../target/ja-kana.mjs');
+  ok(P.TLX.ko.plan.join() === 'double-batchim,lateralization,ui-vowel,n-insertion' && P.TLX.ja.plan.join() === 'r-flap,fu-hu,ji-zu,accent-compound' && ['ko', 'ja'].every(t => new Set(P.TLX[t].topics.concat(P.TLX[t].plan)).size === 12), 'ja/ko: plan +4 chủ đề id cố định, tổng 12 không trùng');
+  const kp = P.TLX.ko.ipa({ opt: { 앉다: { verb: true }, 넓다: { verb: true }, 담요: { x: { nIns: [1] } }, 꽃잎: { x: { nIns: [1] } } } });
+  ok(kp('앉다') === 'ant͈a' && kp('넓다') === 'nʌlt͈a' && kp('닭') === 'tak̚' && kp('값') === 'kap̚' && kp('신라') === 'ɕilla' && kp('칼날') === 'kʰallal' && kp('담요') === 'tamnjo' && kp('꽃잎') === 'k͈onnip̚' && kp('의사') === 'ɰisa' && kp('희망') === 'himaŋ', 'ko plan: IPA máy đúng cho 겹받침/유음화/ㅢ/ㄴ첨가 (opt theo từ)');
+  ok(P.TLX.ko.ipa({})('앉다') !== kp('앉다'), 'ko: không khai opt thì không đoán (앉다 cần verb)');
+  ok(J.ipa('らーめん') === 'ɾaːmeɴ' && J.ipa('ふね') === 'ɸɯne' && J.ipa('ひく') === 'çikɯ' && J.ipa('じかん') === 'dʑikaɴ' && J.ipa('ちかい') === 'tɕikai', 'ja plan: IPA máy cho ら行 ɾ, ふ ɸ vs ひ ç, じ/ち');
+}
 
 // W4 ja: 24 cuộc gọi – engine THẬT (web/js/call/engine.js, bảng TLX.ja): đi hết từng cuộc bằng câu mẫu, nhánh đúng chữ/kana/katakana/bán độ rộng, câu mẫu đạt min từ, gói khớp nguồn
 { const evm = vm.createContext({ self: {} }); evm.self = evm; vm.runInContext(rd('web/js/call/engine.js'), evm); evm.CallX = { UNSAFE_X: {}, SAFE_SAY: {} }; vm.runInContext(rd('web/packs/tl/ja/cl.js'), evm); const E = evm.CallEngine; // bảng ja nằm trong gói cl.js (ngoài web/js)

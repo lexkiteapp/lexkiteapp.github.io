@@ -16,9 +16,13 @@ export const TLX = {
   pt: { D: 'content/target/pt/', G: 'PTX', out: 'web/packs/tl/pt/', topics: ['vowels-nasal', 'open-closed', 'lh-nh', 'r-rr', 'ti-di', 'final-l', 'stress', 's-z-sound'], ipa: strict('pt') },
   // ja (japanese-course.md §4 W3): read = {chữ: [kana, cao độ NHK]} → "kana có dấu hạ ꜜ · IPA" SINH bằng ja-kana.mjs (không gõ tay); gói ra web/packs (out), không vào cpack
   ja: { D: 'content/target/ja/', G: 'JAX', out: 'web/packs/tl/ja/', topics: ['vow', 'long', 'sokuon', 'nn', 'yoon', 'pitch', 'devoice', 'tsu'],
+    // +4 chủ đề đợt Muse 24 (id cố định): thêm sau 8 chủ đề cũ, mỗi từ có read[từ] = [kana, vị trí hạ giọng]
+    plan: ['r-flap', 'fu-hu', 'ji-zu', 'accent-compound'],
     ipa: src => x => { const r = src.read && src.read[x]; if (!r) throw new Error(`px ja: thiếu read cho "${x}" (content/target/ja/pron.json → read)`); return `${accentKana(r[0], r[1])} · ${jaIpa(r[0])}`; } },
   // ko (korean-course.md W3): IPA SINH từ chữ Hàn bằng ko-hangul.mjs (biến âm 표준 발음 + IPA, không gõ tay); chữ hiển thị kèm phát âm thật nếu khác chữ viết
-  ko: { D: 'content/target/ko/', G: 'KOX', out: 'web/packs/tl/ko/', topics: ['batchim', 'tense', 'vowel-eo-o', 'liaison', 'nasalization', 'tensification', 'h-sound', 'palatalization-l'], ipa: () => x => koIpa(x) },
+  ko: { D: 'content/target/ko/', G: 'KOX', out: 'web/packs/tl/ko/', topics: ['batchim', 'tense', 'vowel-eo-o', 'liaison', 'nasalization', 'tensification', 'h-sound', 'palatalization-l'], ipa: src => x => koIpa(x, src.opt && src.opt[x]),
+    // +4 chủ đề đợt Muse 24 (id cố định, cấp nội bộ A2/A2/B1/B1): pron.json có 8 chủ đề cũ → thêm 4 theo đúng thứ tự này; từ cần ngoại lệ khai ở pron.json → opt[từ] = { verb: true } hoặc { x: { nIns: [i], tense: [i], … } } (ko-hangul.mjs)
+    plan: ['double-batchim', 'lateralization', 'ui-vowel', 'n-insertion'] },
 };
 
 export function buildPx(tl = 'es') {
