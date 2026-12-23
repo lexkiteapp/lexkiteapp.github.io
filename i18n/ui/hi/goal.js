@@ -1,5 +1,6 @@
 /* UI hi – goal (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["hi"] = Object.assign(D["hi"] || {}, {
+"Band {b}":"बैंड {b}",
 "Chưa có điểm ước tính":"अभी कोई अनुमानित स्कोर नहीं",
 "Chẩn đoán từng kỹ năng":"कौशल-वार विश्लेषण",
 "Còn {n} ngày đến kỳ thi":"परीक्षा में {n} दिन बाकी",

@@ -1,5 +1,6 @@
 /* UI zh – goal (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["zh"] = Object.assign(D["zh"] || {}, {
+"Band {b}":"Band {b}",
 "Chưa có điểm ước tính":"暂无预估分数",
 "Chẩn đoán từng kỹ năng":"分项技能诊断",
 "Còn {n} ngày đến kỳ thi":"距离考试还有 {n} 天",

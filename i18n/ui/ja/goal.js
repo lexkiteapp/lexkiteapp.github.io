@@ -1,5 +1,6 @@
 /* UI ja – goal (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ja"] = Object.assign(D["ja"] || {}, {
+"Band {b}":"バンド {b}",
 "Chưa có điểm ước tính":"推定スコアはまだありません",
 "Chẩn đoán từng kỹ năng":"スキル別診断",
 "Còn {n} ngày đến kỳ thi":"試験まであと{n}日",

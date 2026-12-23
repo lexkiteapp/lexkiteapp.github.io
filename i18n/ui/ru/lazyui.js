@@ -48,7 +48,7 @@
 "Anh – Anh (khuyên dùng cho IELTS)":"Британский английский (рекомендуется для IELTS)",
 "Band TOEFL mục tiêu?":"Ваша целевая группа TOEFL?",
 "Band mục tiêu của bạn?":"Какова ваша целевая группа?",
-"Band đầu vào {band}":"Начальная полоса {band}",
+"Band đầu vào {band}":"Начальный band {band}",
 "Band ước tính bởi AI":"Оценка ИИ",
 "Beta":"Бета",
 "Biết ngay trình độ để có lộ trình phù hợp":"Найдите свой уровень и выберите правильный путь",

@@ -1,5 +1,6 @@
 /* UI th – goal (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["th"] = Object.assign(D["th"] || {}, {
+"Band {b}":"Band {b}",
 "Chưa có điểm ước tính":"ยังไม่มีคะแนนโดยประมาณ",
 "Chẩn đoán từng kỹ năng":"วิเคราะห์รายทักษะ",
 "Còn {n} ngày đến kỳ thi":"อีก {n} วันถึงวันสอบ",

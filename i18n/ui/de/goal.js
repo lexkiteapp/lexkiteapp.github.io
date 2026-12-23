@@ -1,5 +1,6 @@
 /* UI de – goal (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["de"] = Object.assign(D["de"] || {}, {
+"Band {b}":"Band {b}",
 "Chưa có điểm ước tính":"Noch keine geschätzte Punktzahl",
 "Chẩn đoán từng kỹ năng":"Analyse je Fertigkeit",
 "Còn {n} ngày đến kỳ thi":"Noch {n} Tage bis zur Prüfung",
