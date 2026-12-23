@@ -121,6 +121,7 @@ if (found) {
   ok(!$('#fb .sheet'), 'chạm ngay khi vừa hiện câu (chạm đúp từ màn trước) bị bỏ qua');
   clock += 300; click(opts[0]); await tick(40); const clockOff = clock - realNow(); w.Date.now = () => realNow() + clockOff; // đủ 250 ms theo đồng hồ app → chạm được nhận; rã đông thì chạy tiếp LIÊN TỤC từ mốc ảo (KHÔNG nhảy ngược về giờ thật: máy nhanh thì nextQ bị bảo vệ chạm đúp 250 ms chặn → không có tiến độ → ✕ không hỏi xác nhận, đỏ ~1/234)
   ok($('#fb .sheet'), 'chạm sau đó → hiện bảng phản hồi');
+  await until(() => $('#fb .sheet') && $('#fb .sheet').classList.contains('sheet-up') && $('.study-wrap').style.getPropertyValue('--sheet-h'), 3000); // .sheet-up + --sheet-h gắn trong later() sau lần vẽ (study.js) → chờ trạng thái ổn định thay vì kiểm sau 40 ms cố định
   ok($('.study-wrap').style.getPropertyValue('--sheet-h') && /\.study-wrap:has\(\.sheet-up\) \{ padding-bottom: calc\(var\(--sheet-h/.test(css) && $('#fb .sheet').classList.contains('sheet-up'), 'chừa đáy bằng đúng chiều cao bảng phản hồi (gắn .sheet-up sau lần vẽ – INP)');
   // ✕ giữa chừng → hỏi lại
   await tick(300); const x = $('.study-top a.icon-btn'), before = w.location.hash; click($('#nextQ')); await tick(400);
@@ -227,6 +228,8 @@ ok((await w.App.todayPlan()).some(x => x.href === '#/placement') && w.App.pathCu
     const a = v.querySelector('.path-reward a.btn.primary');
     ok(a && a.getAttribute('href') === '#/day/go' && /Bài tiếp theo|Next lesson/.test(a.textContent), 'màn kết: nút chính "Bài tiếp theo" → #/day/go: ' + (a && a.textContent)); }
   await go('#/path', 400);
+  // Bản đồ vẽ theo lô (10 nút đầu, rồi 8 nút/khung hình – path-day.js chunk): chờ vẽ đủ thay vì đếm sớm sau 400 ms (máy CI chậm → đếm được ≤ 20). Ngưỡng > 20 giữ nguyên.
+  await until(() => $$('.node[data-day]').length > 20 && $('.node.current[aria-current=step]') && $('.path-cta'), 8000);
   ok($$('.node[data-day]').length > 20 && $('.node.current[aria-current=step]') && /Ngày 1|Day 1/.test($('.path-cta').textContent), 'bản đồ: nút Ngày + Ngày hiện tại + CTA: ' + $$('.node[data-day]').length + ' ' + !!$('.node.current') + ' ' + (($('.path-cta') || {}).textContent || ''));
 }
 
