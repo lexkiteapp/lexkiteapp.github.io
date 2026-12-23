@@ -88,6 +88,8 @@ class ShellSlots(
     val skillsHub: (@Composable (open: (String) -> Unit) -> Unit)? = null,
     /** P11 settings index (`section` empty) and pages look · study · sound · data · help (`lexkite://settings[/<section>]`). */
     val settings: (@Composable (section: String, onExit: () -> Unit, open: (String) -> Unit) -> Unit)? = null,
+    /** P11 progress page (`lexkite://stats`). */
+    val stats: (@Composable (onExit: () -> Unit) -> Unit)? = null,
 )
 
 /** Focus destinations reachable in M1 (their players land in M2–M4; the frame, X and Back already work). */
@@ -110,6 +112,7 @@ object Routes {
     fun speak(route: String, arg: String = "", q: String = "") = "speakgo/$route?arg=" + android.net.Uri.encode(arg) + "&q=" + android.net.Uri.encode(q)
     const val INTERPRET_R = "interpretgo?arg={arg}"
     fun interpret(arg: String = "") = "interpretgo?arg=" + android.net.Uri.encode(arg)
+    const val STATS_R = "megostats"
     const val SETTINGS_R = "settings?sec={sec}"
     fun settings(sec: String = "") = "settings?sec=" + android.net.Uri.encode(sec)
     const val FOCUS_R = "focus/{kind}?story={story}"
@@ -128,6 +131,7 @@ fun NavHostController.open(link: DeepLink) {
         route in com.lexkite.app.feature.speak.SPEAK_ROUTES || route in com.lexkite.app.feature.speak.CALL_ROUTES -> navigate(Routes.speak(route, link.arg, link.query))
         route in com.lexkite.app.feature.interpret.INTERPRET_ROUTES -> navigate(Routes.interpret(link.arg))
         route == "settings" -> navigate(Routes.settings(link.arg))
+        route == "stats" -> navigate(Routes.STATS_R) { launchSingleTop = true }
         route in FOCUS -> navigate(Routes.focus(route, Routes.storyOf(link.query))) { launchSingleTop = true }
         else -> selectTab(link.tab)
     }
@@ -228,6 +232,10 @@ fun AppShell(t: L10n, frame: LKFrame, slots: ShellSlots, initialTab: String = "h
                         val go = { r: String -> nav.open(DeepLink.parse("lexkite://$r") ?: DeepLink(DeepLink.HOME)) }
                         if (interpret != null) interpret(arg, { nav.popBackStack() }, go) { r -> nav.popBackStack(); go(r) }
                         else LKScreen(TopBarVariant.Inner, "interpret", t, onExit = { nav.popBackStack() }) {}
+                    }
+                    composable(Routes.STATS_R) {
+                        val stats = slots.stats
+                        if (stats != null) stats { nav.popBackStack() } else LKScreen(TopBarVariant.Inner, t(L10nKey.statsTitle), t, onExit = { nav.popBackStack() }) {}
                     }
                     composable(Routes.SETTINGS_R, arguments = listOf(navArgument("sec") { type = NavType.StringType; defaultValue = "" })) { e ->
                         val settings = slots.settings
