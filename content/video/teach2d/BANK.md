@@ -1946,7 +1946,7 @@
 | t2s_vi_cheerup | 100.0 | 100.0 | banked | 49683061654 |
 | t2s_vi_cheesy | 100.0 | 100.0 | banked | 49187238559 |
 | t2s_vi_chefskiss | 100.0 | 100.0 | banked | 49194114430 |
-| t2s_vi_chinup | – | – | red ×1: short: no render; wide: no render | 51213172999 |
+| t2s_vi_chinup | – | – | red ×2: short: no render; wide: no render | 51213172999 |
 | t2s_vi_circleback | 100.0 | 100.0 | banked | 49187238559 |
 | t2s_vi_clapback | – | – | red ×2: short: no render; wide: no render | 49201213704 |
 | t2s_vi_classact | 100.0 | 100.0 | banked | 49201213704 |
@@ -1963,7 +1963,7 @@
 | t2s_vi_crushingit | 100.0 | 100.0 | banked | 51203977721 |
 | t2s_vi_cutmesomeslack | 100.0 | 100.0 | banked | 49945348016 |
 | t2s_vi_digin | 100.0 | 100.0 | banked | 51213172999 |
-| t2s_vi_doomscroll | – | 100.0 | red ×2: short: no render; wide: duplicate video | 51213172999 |
+| t2s_vi_doomscroll | – | 100.0 | red ×3: short: no render; wide: duplicate video | 51213172999 |
 | t2s_vi_drama | 100.0 | 100.0 | banked | 49208454226 |
 | t2s_vi_dressedtoimpress | 100.0 | 100.0 | banked | 49060958277 |
 | t2s_vi_drip | 100.0 | 100.0 | banked | 49194114430 |

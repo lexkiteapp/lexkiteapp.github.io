@@ -28895,7 +28895,7 @@
   },
   "t2s_vi_chinup": {
    "run": "51213172999",
-   "at": "2026-12-23T01:41Z",
+   "at": "2026-12-23T02:48Z",
    "score": {},
    "sha": {},
    "why": [
@@ -28903,7 +28903,7 @@
     "wide: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_vi_circleback": {
    "run": "49187238559",
@@ -29156,7 +29156,7 @@
   },
   "t2s_vi_doomscroll": {
    "run": "51213172999",
-   "at": "2026-12-23T01:41Z",
+   "at": "2026-12-23T02:48Z",
    "score": {
     "wide": 100.0
    },
@@ -29168,7 +29168,7 @@
     "wide: duplicate video"
    ],
    "state": "failed",
-   "tries": 2
+   "tries": 3
   },
   "t2s_vi_drama": {
    "run": "49208454226",
