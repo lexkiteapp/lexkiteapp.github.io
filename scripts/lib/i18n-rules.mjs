@@ -5,4 +5,4 @@ export const BAD = /\b(Currículo|Currículum|Lebenslauf|CV)\b|简历|이력서|
 export const BAD_ES = /(?:[Bb]usque|[Rr]ealice|[Ee]lija|[Ss]eleccione|[Ee]scriba|[Pp]ulse|[Uu]tilice|[Ee]scuche|[Ii]ntroduzca|[Pp]resione|[Ii]ngrese|[Uu]sted|[Uu]stedes)/;
 
 // Giọng xưng hô (quy ước app, docs/I18N-PIPELINE.md §3b): de = Sie, fr = vous (khớp chữ native đã phát hành). Dấu hiệu "du/tu" lọt vào → lỗi (trừ khóa nợ cũ trong scripts/i18n-register-legacy.json).
-export const INFORMAL = { de: /(?<!\p{L})(du|dein|deine|deinen|deinem|deiner|deines|dich|dir)(?!\p{L})/iu, fr: /(?<!\p{L})(tu|toi|tes|ton|ta)(?!\p{L})(?!\s+(?:de|du)(?!\p{L}))/iu }; // Unicode: "êtes/prêtes" không phải "tes"
+export const INFORMAL = { de: /(?<!\p{L})(du|dein|deine|deinen|deinem|deiner|deines|dich|dir)(?!\p{L})/iu, fr: /(?<!\p{L})(tu|toi|tes|ton|ta)(?!\p{L})(?!\s+(?:de|du)(?!\p{L}))/iu, ru: /(?<!\p{L})(ты|твой|твоё|твое|твоя|твои|твою|твоей|твоего|твоих|твоим|тебе|тебя|тобой)(?!\p{L})/iu }; // Unicode: "êtes/prêtes" không phải "tes"

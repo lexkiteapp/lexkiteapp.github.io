@@ -288,7 +288,7 @@
 "Hoàn thành câu IELTS":"Completar frases IELTS",
 "Hoàn thành mục tiêu ngày":"Meta diaria cumplida",
 "Hoàn thành nhiệm vụ: {q} (+{xp} XP)":"Misión completada: {q} (+{xp} XP)",
-"Hoàn thành {n} lượt ôn!":"{n} revisiones hechas!",
+"Hoàn thành {n} lượt ôn!":"¡{n} revisiones hechas!",
 "Hoàn tác":"Deshacer",
 "Hoàn tác lần chấm vừa rồi (Z)":"Deshacer la última calificación (Z)",
 "Huy hiệu":"Insignias",

@@ -89,7 +89,7 @@
 "Còn 5 phút!":"¡Quedan 5 minutos!",
 "Còn {n} câu chưa làm. Vẫn nộp bài?":"{n} preguntas sin respuesta. ¿Enviar de todos modos?",
 "Còn {n} câu chưa trả lời. Vẫn nộp bài?":"{n} preguntas sin respuesta. ¿Enviar de todos modos?",
-"Còn ô trống. Nộp bài Reading?":"Algunas respuestas están en blanco. Enviar lectura?",
+"Còn ô trống. Nộp bài Reading?":"Algunas respuestas están en blanco. ¿Entregar Reading?",
 "Có đủ 2 từ cho sẵn":"Utiliza ambas palabras dadas",
 "Công cụ tô sáng & ghi chú":"Herramientas de resaltado y notas",
 "Cấu trúc bài thi":"Formato del examen",
