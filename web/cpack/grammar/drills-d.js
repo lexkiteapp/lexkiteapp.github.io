@@ -209,9 +209,205 @@
     ],
   };
 
+  // ══════════ Bộ bổ sung Use of English (B2 First · C1 Advanced) – 2 bộ × 48 câu: viết lại câu, open cloze, tạo từ, trắc nghiệm điền từ ══════════
+  // ---------- Bộ 1 · B2 First ----------
+  const RW2 = {
+    'present-perfect': [
+      { t: 'rewrite', q: 'I started learning the guitar two years ago.', hint: K('BEEN'), a: ['I have been learning the guitar for two years.', "I've been learning the guitar for two years."], ex: 'started + ago → hiện tại hoàn thành tiếp diễn + for. Mẹo: thấy BEEN thì nghĩ tới have been + V-ing.' },
+    ],
+    'past-perfect': [
+      { t: 'rewrite', q: 'The film started before we arrived at the cinema.', hint: K('HAD'), a: ['The film had started before we arrived at the cinema.', 'The film had already started when we arrived at the cinema.', 'When we arrived at the cinema, the film had started.', 'When we arrived at the cinema, the film had already started.'], ex: 'Việc xảy ra trước một mốc quá khứ → had + V3.' },
+    ],
+    'passive-voice': [
+      { t: 'rewrite', q: 'They will announce the results on Friday.', hint: K('BE'), a: ['The results will be announced on Friday.'], ex: 'Bị động tương lai: will be + V3. Mẹo: đưa tân ngữ lên đầu câu.' },
+    ],
+    'passive-reporting-causative': [
+      { t: 'rewrite', q: 'People believe that the painting is worth a million pounds.', hint: K('BELIEVED'), a: ['The painting is believed to be worth a million pounds.'], ex: 'S + is believed + to-V khi hai mệnh đề cùng thì.' },
+      { t: 'rewrite', q: 'It is thought that the thieves escaped by boat.', hint: K('HAVE'), a: ['The thieves are thought to have escaped by boat.'], ex: 'Việc xảy ra trước lúc nói → to have + V3. Mẹo: escaped (quá khứ) → to have escaped.' },
+      { t: 'rewrite', q: 'A burglar broke into their house last night.', hint: K('HAD'), a: ['They had their house broken into last night.', 'They had their house broken into by a burglar last night.'], ex: 'have + vật + V3 còn dùng cho việc không may xảy đến với mình.' },
+    ],
+    'conditionals-2-3': [
+      { t: 'rewrite', q: "I didn't take an umbrella, so I got wet.", hint: K('IF'), a: ["If I had taken an umbrella, I wouldn't have got wet.", 'If I had taken an umbrella, I would not have got wet.', "If I had taken an umbrella, I wouldn't have gotten wet.", "I wouldn't have got wet if I had taken an umbrella."], ex: 'Điều kiện loại 3: If + had V3, would have V3. Mẹo: đảo khẳng định ↔ phủ định so với câu gốc.' },
+      { t: 'rewrite', q: 'Without your help, I would have failed.', hint: K('BEEN'), a: ["If it hadn't been for your help, I would have failed.", 'If it had not been for your help, I would have failed.', 'Had it not been for your help, I would have failed.'], ex: 'Without + N ≈ If it had not been for + N (loại 3).' },
+    ],
+    'mixed-conditionals-wish': [
+      { t: 'rewrite', q: 'I am sorry I shouted at you yesterday.', hint: K('WISH'), a: ["I wish I hadn't shouted at you yesterday.", 'I wish I had not shouted at you yesterday.'], ex: 'Tiếc việc quá khứ: wish + had (not) V3.' },
+      { t: 'rewrite', q: "I don't have enough time to learn the piano.", hint: K('ONLY'), a: ['If only I had enough time to learn the piano.'], ex: 'If only + quá khứ đơn = ước cho hiện tại (mạnh hơn I wish).' },
+    ],
+    'reported-speech': [
+      { t: 'rewrite', q: '"Where do you live?" the officer asked me.', hint: K('LIVED'), a: ['The officer asked me where I lived.'], ex: 'Câu hỏi gián tiếp: từ hỏi + S + V lùi thì, không đảo trợ động từ.' },
+      { t: 'rewrite', q: '"You should see a doctor," my sister told me.', hint: K('ADVISED'), a: ['My sister advised me to see a doctor.'], ex: 'advise + người + to-V.' },
+    ],
+    'comparatives-superlatives': [
+      { t: 'rewrite', q: 'I have never read a more interesting book than this.', hint: K('MOST'), a: ['This is the most interesting book I have ever read.', "This is the most interesting book I've ever read.", 'This is the most interesting book that I have ever read.'], ex: 'never … more + adj ≈ the most + adj … ever. Mẹo: never ↔ ever.' },
+    ],
+    'so-such-too-enough': [
+      { t: 'rewrite', q: 'The soup was so hot that I could not eat it.', hint: K('TOO'), a: ['The soup was too hot for me to eat.', 'The soup was too hot to eat.'], ex: 'so + adj + that … not ≈ too + adj + (for sb) + to-V; bỏ it ở cuối.' },
+    ],
+    'gerund-infinitive': [
+      { t: 'rewrite', q: '"Why don\'t we go to the beach?" said Maria.', hint: K('SUGGESTED'), a: ['Maria suggested going to the beach.', 'Maria suggested that we go to the beach.', 'Maria suggested that we should go to the beach.', 'Maria suggested we go to the beach.'], ex: 'suggest + V-ing hoặc suggest (that) + S + V; không dùng suggest to-V.' },
+      { t: 'rewrite', q: '"I didn\'t break the window," said the boy.', hint: K('DENIED'), a: ['The boy denied breaking the window.', 'The boy denied having broken the window.', 'The boy denied that he had broken the window.'], ex: 'deny + V-ing. Mẹo: động từ tường thuật đã mang nghĩa phủ định nên bỏ not.' },
+    ],
+    'modals-deduction': [
+      { t: 'rewrite', q: "I'm certain the neighbours heard the noise.", hint: K('MUST'), a: ['The neighbours must have heard the noise.'], ex: 'Chắc chắn về quá khứ: must have + V3.' },
+      { t: 'rewrite', q: "It's impossible that she saw us; it was too dark.", hint: K('HAVE'), a: ["She can't have seen us; it was too dark.", 'She cannot have seen us; it was too dark.', "She couldn't have seen us; it was too dark."], ex: "Chắc chắn KHÔNG xảy ra trong quá khứ: can't have + V3 (không dùng mustn't have)." },
+    ],
+    'reason-contrast': [
+      { t: 'rewrite', q: 'Although it was raining, they went for a walk.', hint: K('SPITE'), a: ['In spite of the rain, they went for a walk.', 'They went for a walk in spite of the rain.', 'In spite of the fact that it was raining, they went for a walk.'], ex: 'in spite of + N / V-ing; although + mệnh đề.' },
+      { t: 'rewrite', q: 'She is rich, but she is not happy.', hint: K('THOUGH'), a: ['Rich though she is, she is not happy.', 'Though she is rich, she is not happy.', 'Even though she is rich, she is not happy.', "Though she is rich, she isn't happy."], ex: 'though + mệnh đề; văn trang trọng: adj + though + S + V.' },
+    ],
+    'inversion-cleft': [
+      { t: 'rewrite', q: 'She had never tasted anything so delicious.', hint: K('NEVER'), a: ['Never had she tasted anything so delicious.', 'Never before had she tasted anything so delicious.'], ex: 'Trạng từ phủ định đứng đầu câu → đảo trợ động từ: Never had I + V3.' },
+      { t: 'rewrite', q: 'As soon as we sat down, the phone rang.', hint: K('SOONER'), a: ['No sooner had we sat down than the phone rang.'], ex: 'No sooner + had + S + V3 + than + quá khứ đơn. Mẹo: sooner đi với than, hardly đi với when.' },
+    ],
+    'comparison-special': [
+      { t: 'rewrite', q: 'As he gets older, he becomes more forgetful.', hint: K('THE'), a: ['The older he gets, the more forgetful he becomes.'], ex: 'So sánh kép: The + so sánh hơn + S + V, the + so sánh hơn + S + V.' },
+    ],
+    'purpose-result': [
+      { t: 'rewrite', q: 'He left early because he did not want to miss the train.', hint: K('AS'), a: ['He left early so as not to miss the train.'], ex: 'Mục đích phủ định: so as not to + V (không viết so as to not).' },
+    ],
+  };
+  const FILL2 = {
+    'dependent-prepositions': [
+      { t: 'fill', q: 'She apologised ___ being late and sat down quietly.', a: ['for'], ex: 'apologise for + V-ing = xin lỗi vì đã làm gì.' },
+      { t: 'fill', q: 'He has always been keen ___ sailing.', a: ['on'], ex: 'be keen on + N / V-ing = rất thích.' },
+      { t: 'fill', q: 'The success of the project depends largely ___ the weather.', a: ['on', 'upon'], ex: 'depend on + N = phụ thuộc vào.' },
+    ],
+    'relative-clauses': [
+      { t: 'fill', q: 'The woman ___ car was stolen has gone to the police.', a: ['whose'], ex: 'Sau chỗ trống là danh từ (car) thuộc về người đứng trước → whose.' },
+      { t: 'fill', q: 'The hotel ___ we stayed last summer has closed down.', a: ['where'], ex: 'Chỉ nơi chốn, mệnh đề sau đã đủ thành phần → where (= in which).' },
+    ],
+    'quantity-advanced': [
+      { t: 'fill', q: 'There is hardly ___ milk left, so we need to buy some.', a: ['any'], ex: 'hardly mang nghĩa phủ định → any.' },
+      { t: 'fill', q: 'There were very ___ people at the meeting, far fewer than expected.', a: ['few'], ex: 'very few + danh từ đếm được số nhiều = rất ít.' },
+    ],
+    'phrasal-verbs-grammar': [
+      { t: 'fill', q: 'I have run ___ of coffee; could you lend me some?', a: ['out'], ex: 'run out of = hết.' },
+      { t: 'fill', q: 'She takes ___ her mother: they have the same smile.', a: ['after'], ex: 'take after = giống (người thân lớn tuổi hơn).' },
+      { t: 'fill', q: 'I could not make ___ what the sign said in the dark.', a: ['out'], ex: 'make out = nhìn/nghe ra, hiểu được.' },
+    ],
+    'reference-substitution': [
+      { t: 'fill', q: 'I prefer this jacket to the blue ___.', a: ['one'], ex: 'one thay cho danh từ đếm được số ít đã nhắc (jacket).' },
+      { t: 'fill', q: 'He said he would call, but he has not done ___ yet.', a: ['so'], ex: 'do so thay cho cả cụm động từ vừa nhắc (call).' },
+    ],
+    'purpose-result': [
+      { t: 'fill', q: 'He spoke slowly so ___ everyone could follow him.', a: ['that'], ex: 'so that + mệnh đề chỉ mục đích.' },
+      { t: 'fill', q: 'She wrote the address down in ___ she forgot it.', a: ['case'], ex: 'in case + mệnh đề = phòng khi.' },
+    ],
+    'adverbial-clauses': [
+      { t: 'fill', q: 'I will phone you as ___ as I land.', a: ['soon'], ex: 'as soon as = ngay khi; mệnh đề sau dùng hiện tại đơn.' },
+      { t: 'fill', q: 'You can borrow the car as ___ as you bring it back by six.', a: ['long'], ex: 'as long as = miễn là (điều kiện).' },
+    ],
+    'comparison-special': [
+      { t: 'fill', q: 'The more you practise, ___ better you will play.', a: ['the'], ex: 'The more …, the better …: vế nào cũng có the.' },
+      { t: 'fill', q: 'The exam was nowhere near ___ difficult as I had feared.', a: ['as'], ex: 'nowhere near as + adj + as = kém xa.' },
+    ],
+    'gerund-infinitive': [
+      { t: 'fill', q: 'I am looking forward ___ seeing you next week.', a: ['to'], ex: 'look forward to + V-ing (to là giới từ).' },
+    ],
+    'modals-obligation-advice': [
+      { t: 'fill', q: 'You had ___ leave now, or you will miss the bus.', a: ['better'], ex: 'had better + V nguyên mẫu = nên (kẻo có hậu quả).' },
+    ],
+    'reason-contrast': [
+      { t: 'fill', q: '___ being exhausted, she insisted on finishing the report.', a: ['Despite'], ex: 'Despite + V-ing / N; không có of.' },
+    ],
+    'inversion-cleft': [
+      { t: 'fill', q: 'Not only ___ he arrive late, but he also forgot the tickets.', a: ['did'], ex: 'Not only đứng đầu câu → đảo trợ động từ did + S + V.' },
+      { t: 'fill', q: '___ was the manager who made the final decision, not me.', a: ['It'], ex: 'Câu chẻ: It was + thành phần nhấn mạnh + who/that …' },
+    ],
+    'mixed-conditionals-wish': [
+      { t: 'fill', q: "It's high time the council ___ something about the traffic.", a: ['did'], ex: "It's (high) time + S + quá khứ đơn = đã đến lúc phải làm." },
+    ],
+  };
+  const FORM2 = {
+    'word-formation': [
+      { t: 'form', q: 'Thank you for your ___; the party was wonderful. (GENEROUS)', a: ['generosity'], ex: 'Sau your cần danh từ: generous → generosity.' },
+      { t: 'form', q: 'It was ___ of him to leave the door unlocked. (CARE)', a: ['careless'], ex: 'It was + adj + of sb; nghĩa tiêu cực → hậu tố -less.' },
+      { t: 'form', q: 'The film was so ___ that I fell asleep. (BORE)', a: ['boring'], ex: 'Tính chất của sự vật → -ing; cảm xúc của người → -ed.' },
+      { t: 'form', q: 'The instructions were ___, so nobody knew what to do. (CLEAR)', a: ['unclear'], ex: 'Vế sau cho thấy nghĩa phủ định → tiền tố un-.' },
+      { t: 'form', q: 'Regular exercise will ___ your muscles. (STRONG)', a: ['strengthen'], ex: 'Sau will cần động từ: strong → strength → strengthen.' },
+      { t: 'form', q: 'Many young people worry about ___. (EMPLOY)', a: ['unemployment'], ex: 'Sau giới từ cần danh từ; ngữ cảnh lo lắng → thêm un-. Mẹo: luôn kiểm tra có cần tiền tố phủ định không.' },
+      { t: 'form', q: 'The weather changes every hour, so it is ___ to plan anything. (POSSIBLE)', a: ['impossible'], ex: 'possible → impossible (im- trước p, m, b).' },
+      { t: 'form', q: 'His ___ to accept criticism makes him hard to work with. (ABLE)', a: ['inability'], ex: 'Sau His cần danh từ, nghĩa phủ định: able → ability → inability (không phải disability).' },
+      { t: 'form', q: 'The new law proved highly ___ and was soon withdrawn. (POPULAR)', a: ['unpopular'], ex: 'Bị rút lại → nghĩa phủ định: unpopular.' },
+      { t: 'form', q: 'He was dismissed for ___ behaviour. (PROFESSION)', a: ['unprofessional'], ex: 'Trước danh từ cần tính từ; bị sa thải → un- + professional.' },
+      { t: 'form', q: 'The road was closed due to the ___ weather conditions. (PREDICT)', a: ['unpredictable'], ex: 'predict → predictable → unpredictable: hai bước biến đổi.' },
+      { t: 'form', q: 'The witness gave a ___ account of the accident. (RELY)', a: ['reliable'], ex: 'Trước danh từ account cần tính từ: rely → reliable (y → i).' },
+    ],
+    'parts-of-speech-patterns': [
+      { t: 'form', q: 'She smiled ___ and offered us some tea. (WARM)', a: ['warmly'], ex: 'Bổ nghĩa cho động từ smiled → trạng từ -ly.' },
+      { t: 'form', q: 'The results were ___ different from what we had predicted. (SIGNIFY)', a: ['significantly'], ex: 'Bổ nghĩa cho tính từ different → trạng từ: signify → significant → significantly.' },
+      { t: 'form', q: 'The medicine should ___ the pain within an hour. (LESS)', a: ['lessen'], ex: 'Sau should cần động từ: less → lessen (hậu tố -en).' },
+      { t: 'form', q: 'Her latest novel is ___ by a real event. (INSPIRATION)', a: ['inspired'], ex: 'is + V3 + by → bị động: inspiration → inspire → inspired.' },
+    ],
+    nominalisation: [
+      { t: 'form', q: 'There has been a sharp ___ in the price of fuel. (REDUCE)', a: ['reduction'], ex: 'Sau a sharp cần danh từ: reduce → reduction.' },
+      { t: 'form', q: 'He gave a detailed ___ of the man he had seen. (DESCRIBE)', a: ['description'], ex: 'Sau a detailed cần danh từ: describe → description (be → p + tion).' },
+      { t: 'form', q: 'The ___ of the bridge took three years. (CONSTRUCT)', a: ['construction'], ex: 'The + danh từ + of: construct → construction.' },
+      { t: 'form', q: 'His ___ of the rules got him into trouble. (IGNORE)', a: ['ignorance'], ex: 'ignore → ignorance (hậu tố -ance).' },
+      { t: 'form', q: 'She resigned because of a ___ with her manager. (AGREE)', a: ['disagreement'], ex: 'Sau a cần danh từ; từ chức → nghĩa phủ định: dis- + agree + -ment.' },
+      { t: 'form', q: 'There is growing ___ that the climate is changing faster than predicted. (EVIDENT)', a: ['evidence'], ex: 'Sau tính từ growing cần danh từ: evident → evidence.' },
+      { t: 'form', q: 'The ___ of the old theatre cost two million pounds. (RESTORE)', a: ['restoration'], ex: 'restore → restoration (bỏ e + ation).' },
+      { t: 'form', q: 'They underestimated the ___ of the problem. (COMPLEX)', a: ['complexity'], ex: 'Sau the cần danh từ: complex → complexity.' },
+    ],
+  };
+  const MC2 = {
+    'phrasal-verbs-grammar': [
+      { q: 'The meeting has been ___ off until next Tuesday.', options: ['put', 'taken', 'set', 'kept'], answer: 0, explain: 'put off = hoãn lại. take off = cất cánh; set off = khởi hành; keep off = tránh xa.' },
+      { q: 'The concert was called ___ because of the storm.', options: ['out', 'up', 'off', 'away'], answer: 2, explain: 'call off = hủy bỏ. call out = gọi to; call up = gọi điện.' },
+      { q: 'The film did not ___ up to my expectations.', options: ['go', 'keep', 'live', 'stand'], answer: 2, explain: 'live up to expectations = đáp ứng kỳ vọng. keep up with = theo kịp; stand up to = chống chọi.' },
+    ],
+    'idioms-style': [
+      { q: 'Could you ___ me a favour and post this letter?', options: ['make', 'do', 'give', 'take'], answer: 1, explain: 'do sb a favour = giúp ai một việc (cụm cố định với do).' },
+      { q: 'She ___ a great effort to arrive on time.', options: ['made', 'did', 'took', 'had'], answer: 0, explain: 'make an effort = nỗ lực. Mẹo: make đi với kết quả tạo ra (effort, mistake, decision).' },
+      { q: 'The new manager quickly ___ a reputation for fairness.', options: ['gained', 'caught', 'reached', 'took'], answer: 0, explain: 'gain a reputation = tạo dựng được tiếng tăm.' },
+      { q: 'She has a very good ___ of German.', options: ['control', 'command', 'power', 'hold'], answer: 1, explain: 'have a good command of + ngôn ngữ = thông thạo.' },
+      { q: 'It never ___ my mind that he might be lying.', options: ['came', 'passed', 'crossed', 'reached'], answer: 2, explain: 'cross one’s mind = thoáng nghĩ tới.' },
+      { q: 'The government has ___ strict limits on water use.', options: ['imposed', 'demanded', 'forced', 'ordered'], answer: 0, explain: 'impose limits on = áp đặt giới hạn lên.' },
+      { q: 'I am afraid the tickets are no ___ available.', options: ['more', 'longer', 'further', 'later'], answer: 1, explain: 'no longer = không còn nữa (đứng trước tính từ / động từ chính).' },
+      { q: 'He was on the ___ of giving up when help arrived.', options: ['line', 'point', 'border', 'limit'], answer: 1, explain: 'be on the point of + V-ing = sắp sửa làm gì.' },
+      { q: 'There is no ___ in waiting any longer; they are not coming.', options: ['aim', 'reason', 'purpose', 'point'], answer: 3, explain: 'There is no point in + V-ing = chẳng ích gì.' },
+      { q: 'The noise from the building site is getting on my ___.', options: ['mind', 'nerves', 'head', 'temper'], answer: 1, explain: 'get on sb’s nerves = làm ai khó chịu.' },
+    ],
+    'dependent-prepositions': [
+      { q: 'He was accused ___ stealing a watch.', options: ['for', 'with', 'of', 'about'], answer: 2, explain: 'accuse sb of + V-ing. Mẹo: charge with, blame for, accuse of.' },
+    ],
+    'gerund-infinitive': [
+      { q: 'I am not used to ___ up so early.', options: ['get', 'getting', 'got', 'be getting'], answer: 1, explain: 'be used to + V-ing (quen với); khác used to + V (đã từng).' },
+      { q: 'She would rather ___ at home tonight.', options: ['to stay', 'staying', 'stay', 'stayed'], answer: 2, explain: 'would rather + V nguyên mẫu không to (cùng chủ ngữ).' },
+    ],
+    'so-such-too-enough': [
+      { q: 'It was ___ a boring lecture that half the audience left.', options: ['so', 'too', 'very', 'such'], answer: 3, explain: 'such + a/an + adj + N + that. so đi với adj/adv không kèm danh từ.' },
+    ],
+    'modals-obligation-advice': [
+      { q: 'You ___ have told me you were coming; I would have cooked.', options: ['must', 'can', 'would', 'should'], answer: 3, explain: 'should have + V3 = lẽ ra nên làm (trách nhẹ về quá khứ).' },
+    ],
+    'quantity-advanced': [
+      { q: '___ of the two answers is correct; try again.', options: ['Neither', 'None', 'Both', 'All'], answer: 0, explain: 'Hai đối tượng + động từ số ít + nghĩa phủ định → Neither. None dùng cho từ ba trở lên.' },
+    ],
+    'tenses-ielts': [
+      { q: 'By this time next year, I ___ my degree.', options: ['will finish', 'finish', 'am finishing', 'will have finished'], answer: 3, explain: 'By + mốc tương lai → tương lai hoàn thành: will have + V3.' },
+    ],
+    'adjectives-adverbs': [
+      { q: 'He speaks English ___ than his brother.', options: ['more fluently', 'more fluent', 'most fluently', 'fluenter'], answer: 0, explain: 'Bổ nghĩa cho speaks cần trạng từ; có than → so sánh hơn: more fluently.' },
+    ],
+    'inversion-cleft': [
+      { q: '___ had the meeting begun when the fire alarm went off.', options: ['Hardly', 'Rarely', 'No sooner', 'Only'], answer: 0, explain: 'Hardly + had + S + V3 + when. No sooner phải đi với than.' },
+    ],
+    'mixed-conditionals-wish': [
+      { q: 'I would sooner you ___ smoke in here.', options: ["don't", "didn't", "won't", 'not'], answer: 1, explain: 'would sooner/rather + S khác + quá khứ đơn (nói về hiện tại).' },
+    ],
+    'reported-speech': [
+      { q: 'He ___ to have lost his passport on the train.', options: ['claims', 'says', 'tells', 'insists'], answer: 0, explain: 'claim + to-V / to have V3. say và insist không đi trực tiếp với to-V; tell cần tân ngữ.' },
+    ],
+  };
+
   (g.GRAMMAR || []).forEach(l => {
     const ds = [].concat(RW[l.id] || [], FILL[l.id] || [], FORM[l.id] || [], ERR[l.id] || []);
     if (ds.length) l.drills = (l.drills || []).concat(ds);
     if (MC[l.id]) l.quiz = (l.quiz || []).concat(MC[l.id]);
+    // Bộ bổ sung vào kho tùy chọn (l.extra) – không kéo dài bài lõi quá vòng 30′
+    const xd = [].concat(RW2[l.id] || [], FILL2[l.id] || [], FORM2[l.id] || []), xq = MC2[l.id] || [];
+    if (xd.length || xq.length) { const e = l.extra || (l.extra = { quiz: [], drills: [] }); e.quiz = (e.quiz || []).concat(xq); e.drills = (e.drills || []).concat(xd); }
   });
 })(typeof self !== 'undefined' ? self : this);
