@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "fi-taksin-tilaaminen",
+  "em": "🚕",
+  "lv": "B1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Taksin tilaaminen",
+  "tr": "Ordering a taxi",
+  "role": "a polite taxi dispatcher",
+  "words": [
+   "taksi",
+   "noutaa",
+   "rautatieasema",
+   "keskusta",
+   "matkustaja",
+   "laukku",
+   "maksaa",
+   "kortti"
+  ],
+  "phrases": [
+   [
+    "Haluaisin tilata taksin.",
+    "I would like to order a taxi."
+   ],
+   [
+    "Voisitteko lähettää taksin rautatieasemalle?",
+    "Could you send a taxi to the railway station?"
+   ],
+   [
+    "Mahdollisimman pian, kiitos.",
+    "As soon as possible, thank you."
+   ],
+   [
+    "Maksan kortilla.",
+    "I will pay by card."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hyvää päivää, taksipalvelu. Mistä voimme noutaa teidät ja minne olette menossa?",
+    "o": [
+     "Voisitteko lähettää taksin rautatieasemalle?",
+     "Tarvitsen taksin lentokentältä hotelliin.",
+     "Haluaisin tilata taksin keskustaan."
+    ],
+    "min": 4,
+    "kw": [
+     "taksi",
+     "noutaa"
+    ],
+    "br": [
+     [
+      "rautatieasem|keskust",
+      "Selvä, kirjaan noutopaikan. Milloin tarvitsette taksin?",
+      "b"
+     ],
+     [
+      "hotelli|lentokent",
+      "Selvä, reitti on kirjattu. Milloin tarvitsette taksin?",
+      "b"
+     ]
+    ],
+    "re": "Kertokaa noutopaikka ja määränpää, kiitos.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Milloin tarvitsette taksin?",
+    "o": [
+     "Taksi saisi tulla kello kuusi.",
+     "Tarvitsen sen huomenna aamulla.",
+     "Mahdollisimman pian, kiitos."
+    ],
+    "min": 3,
+    "kw": [
+     "kello",
+     "huomenna"
+    ],
+    "br": [
+     [
+      "kello|aamulla",
+      "Hyvä, varaan taksin siihen aikaan. Kuinka monta matkustajaa teitä on?",
+      "c"
+     ],
+     [
+      "mahdollisimman pian",
+      "Ymmärrän, lähetämme lähimmän auton. Kuinka monta matkustajaa teitä on?",
+      "c"
+     ]
+    ],
+    "re": "Sanoitteko kellonajan vai tarvitsetteko taksin heti?",
+    "next": "c"
+   },
+   "c": {
+    "m": "Kuinka monta matkustajaa teitä on, ja onko teillä paljon laukkuja?",
+    "o": [
+     "Meitä on kaksi aikuista.",
+     "Matkustajia on kolme, ja meillä on kaksi laukkua.",
+     "Vain minä, mutta minulla on iso laukku."
+    ],
+    "min": 4,
+    "kw": [
+     "matkustaja",
+     "laukku"
+    ],
+    "br": [
+     [
+      "kaksi aikuista|kolme",
+      "Kiitos, tavallinen auto riittää. Maksatteko kortilla vai käteisellä?",
+      "d"
+     ],
+     [
+      "iso laukku|vain minä",
+      "Selvä, valitsen auton, jossa on tilava tavaratila. Maksatteko kortilla vai käteisellä?",
+      "d"
+     ]
+    ],
+    "re": "Kertokaa matkustajien määrä ja laukkujen koko.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Maksatteko kortilla vai käteisellä?",
+    "o": [
+     "Maksan kortilla, kiitos.",
+     "Käteinen sopii minulle paremmin.",
+     "Voinko maksaa sovelluksella?"
+    ],
+    "min": 3,
+    "kw": [
+     "kortti",
+     "käteinen"
+    ],
+    "br": [
+     [
+      "kortilla|sovelluksella",
+      "Sopii hyvin, kuljettaja ottaa maksun autossa.",
+      "end"
+     ],
+     [
+      "käteinen",
+      "Selvä, kuljettajalla on vaihtorahaa mukanaan.",
+      "end"
+     ]
+    ],
+    "re": "Kortti, käteinen ja sovellus käyvät kaikki.",
+    "next": null
+   }
+  },
+  "end": "Taksi on varattu. Kuljettaja soittaa teille saapuessaan. Hyvää matkaa!"
+ },
+ {
+  "id": "fi-hammaslaakari-ajan-siirto",
+  "em": "🦷",
+  "lv": "B1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Hammaslääkäriajan siirtäminen",
+  "tr": "Rescheduling a dentist appointment",
+  "role": "a dental clinic receptionist",
+  "words": [
+   "hammaslääkäri",
+   "vastaanotto",
+   "varaus",
+   "siirtää",
+   "perua",
+   "vahvistus",
+   "tekstiviesti",
+   "iltapäivä"
+  ],
+  "phrases": [
+   [
+    "Haluaisin siirtää hammaslääkäriaikani.",
+    "I would like to reschedule my dentist appointment."
+   ],
+   [
+    "En pääse torstain vastaanotolle.",
+    "I cannot come to Thursday's appointment."
+   ],
+   [
+    "Mieluummin iltapäivällä, jos mahdollista.",
+    "Preferably in the afternoon, if possible."
+   ],
+   [
+    "Voitte lähettää vahvistuksen tekstiviestillä.",
+    "You can send the confirmation by text message."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hammaslääkärin vastaanotto, hyvää päivää. Kuinka voin auttaa teitä?",
+    "o": [
+     "Haluaisin siirtää hammaslääkäriaikani.",
+     "Minun täytyy vaihtaa varattu aika.",
+     "En pääse torstain vastaanotolle."
+    ],
+    "min": 3,
+    "kw": [
+     "siirtää",
+     "varaus"
+    ],
+    "br": [
+     [
+      "siirtää|vaihtaa",
+      "Totta kai. Mikä on nykyinen aikanne?",
+      "b"
+     ],
+     [
+      "en pääse",
+      "Ymmärrän. Mikä on nykyinen aikanne, niin etsin uuden?",
+      "b"
+     ]
+    ],
+    "re": "Haluatteko siirtää vai perua ajan kokonaan?",
+    "next": "b"
+   },
+   "b": {
+    "m": "Mikä on nykyinen aikanne?",
+    "o": [
+     "Aikani on torstaina kello kymmenen.",
+     "Olen varannut ajan perjantaiksi.",
+     "Varaukseni on maanantaina aamulla."
+    ],
+    "min": 4,
+    "kw": [
+     "torstai",
+     "varaus"
+    ],
+    "br": [
+     [
+      "torstaina|perjantaiksi",
+      "Löysin varauksenne. Sopiiko teille ensi tiistai iltapäivällä?",
+      "c"
+     ],
+     [
+      "maanantaina",
+      "Löysin varauksenne. Sopiiko teille ensi tiistai iltapäivällä?",
+      "c"
+     ]
+    ],
+    "re": "Kertokaa päivä ja kellonaika, kiitos.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Sopiiko teille ensi tiistai kello kaksi, vai haluatteko myöhemmän ajan?",
+    "o": [
+     "Tiistai sopii minulle hyvin.",
+     "Mieluummin iltapäivällä, jos mahdollista.",
+     "Kello neljä olisi parempi."
+    ],
+    "min": 4,
+    "kw": [
+     "sopii",
+     "iltapäivä"
+    ],
+    "br": [
+     [
+      "sopii minulle|kello neljä",
+      "Hyvä, siirrän ajan tiistaille. Vahvistanko varauksen nimellänne?",
+      "d"
+     ],
+     [
+      "iltapäivällä",
+      "Tiistaina on vapaa aika myös kello neljä. Vahvistanko varauksen nimellänne?",
+      "d"
+     ]
+    ],
+    "re": "Tiistaina on vapaita aikoja kello kaksi ja kello neljä.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Vahvistanko varauksen nimellänne, ja lähetänkö muistutuksen tekstiviestillä?",
+    "o": [
+     "Nimeni on Anna Korhonen.",
+     "Olen Mikko Laine, kiitos.",
+     "Voitte lähettää vahvistuksen tekstiviestillä."
+    ],
+    "min": 4,
+    "kw": [
+     "nimi",
+     "vahvistus"
+    ],
+    "br": [
+     [
+      "nimeni on|olen mikko",
+      "Kiitos, varaus on vahvistettu nimellänne.",
+      "end"
+     ],
+     [
+      "tekstiviestillä",
+      "Selvä, lähetän vahvistuksen ja muistutuksen tekstiviestillä.",
+      "end"
+     ]
+    ],
+    "re": "Kertokaa nimenne, niin vahvistan uuden ajan.",
+    "next": null
+   }
+  },
+  "end": "Uusi aika on varattu ensi tiistaiksi. Nähdään vastaanotolla!"
+ },
+ {
+  "id": "fi-revontuliretki",
+  "em": "🌌",
+  "lv": "B2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Revontuliretken varaaminen",
+  "tr": "Booking a northern lights tour",
+  "role": "a friendly northern lights tour guide",
+  "words": [
+   "revontulet",
+   "retki",
+   "pilvisyys",
+   "ennuste",
+   "varusteet",
+   "lämpimät vaatteet",
+   "peruutus",
+   "varaus"
+  ],
+  "phrases": [
+   [
+    "Haluaisin nähdä revontulet, jos sää on selkeä.",
+    "I would like to see the northern lights if the weather is clear."
+   ],
+   [
+    "Kuinka kauan retki kestää?",
+    "How long does the tour last?"
+   ],
+   [
+    "Sisältyvätkö lämpimät vaatteet hintaan?",
+    "Are warm clothes included in the price?"
+   ],
+   [
+    "Mitä tapahtuu, jos revontulia ei näy?",
+    "What happens if the northern lights are not visible?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hei! Oletko kiinnostunut revontuliretkestä, joka lähtee illalla kaupungin ulkopuolelle?",
+    "o": [
+     "Kyllä, haluaisin nähdä revontulet, jos sää on selkeä.",
+     "Kuulostaa hienolta, mutta kuinka kauan retki kestää?",
+     "Olen kiinnostunut, vaikka en ole varma säästä."
+    ],
+    "min": 6,
+    "kw": [
+     "revontulet",
+     "sää"
+    ],
+    "br": [
+     [
+      "selkeä|säästä",
+      "Ennusteen mukaan taivas selkenee puolenyön aikaan. Haluatko kuulla varusteista?",
+      "b"
+     ],
+     [
+      "kestää",
+      "Retki kestää noin neljä tuntia. Haluatko kuulla varusteista?",
+      "b"
+     ]
+    ],
+    "re": "Kerro, kiinnostaako retki sinua ja mikä sinua mietityttää.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Mitä haluat tietää varusteista ja valmistautumisesta?",
+    "o": [
+     "Sisältyvätkö lämpimät vaatteet hintaan, vai tuonko omat?",
+     "Tarvitsenko erityisiä kenkiä, koska ulkona on paljon lunta?",
+     "Voinko lainata haalarin, jos oma takkini ei ole tarpeeksi lämmin?"
+    ],
+    "min": 7,
+    "kw": [
+     "varusteet",
+     "lämpimät vaatteet"
+    ],
+    "br": [
+     [
+      "vaatteet hintaan|haalarin",
+      "Lämpöhaalarit, hanskat ja kengät sisältyvät hintaan. Kysytkö vielä hinnasta?",
+      "c"
+     ],
+     [
+      "kenkiä|lunta",
+      "Talvikengät saat meiltä, joten omat kengät riittävät matkalle. Kysytkö vielä hinnasta?",
+      "c"
+     ]
+    ],
+    "re": "Kysy esimerkiksi vaatteista, kengistä tai kamerasta.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Onko sinulla kysyttävää hinnasta tai siitä, mitä tapahtuu huonolla säällä?",
+    "o": [
+     "Mitä tapahtuu, jos pilvisyys estää revontulien näkymisen?",
+     "Saanko uuden retken ilmaiseksi, jos revontulia ei näy?",
+     "Kuinka paljon retki maksaa, ja sisältyykö siihen kuuma juoma?"
+    ],
+    "min": 7,
+    "kw": [
+     "pilvisyys",
+     "peruutus"
+    ],
+    "br": [
+     [
+      "pilvisyys|ei näy",
+      "Jos revontulia ei näy, saat osallistua toiselle retkelle ilmaiseksi. Varataanko paikka sinulle?",
+      "d"
+     ],
+     [
+      "maksaa|juoma",
+      "Hinta sisältää kuljetuksen, oppaan ja kuuman juoman. Varataanko paikka sinulle?",
+      "d"
+     ]
+    ],
+    "re": "Voit kysyä hinnasta, peruutuksesta tai uudesta retkestä.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Varataanko paikka sinulle tälle illalle, vai odotatko parempaa ennustetta?",
+    "o": [
+     "Varaan paikan, koska ennuste näyttää lupaavalta.",
+     "Odotan vielä huomiseen, jotta näen tarkemman ennusteen.",
+     "Varaan kaksi paikkaa, jos ystäväni pääsee mukaan."
+    ],
+    "min": 6,
+    "kw": [
+     "varaus",
+     "ennuste"
+    ],
+    "br": [
+     [
+      "varaan paikan|kaksi paikkaa",
+      "Hienoa, paikkasi on varattu. Tapaamme toimistolla kello yhdeksän.",
+      "end"
+     ],
+     [
+      "odotan vielä",
+      "Se on viisasta, mutta paikat voivat loppua nopeasti.",
+      "end"
+     ]
+    ],
+    "re": "Päätä, varaatko paikan nyt vai odotatko huomiseen.",
+    "next": null
+   }
+  },
+  "end": "Toivotaan selkeää taivasta ja upeita revontulia. Nähdään illalla!"
+ },
+ {
+  "id": "fi-myohastynyt-toimitus",
+  "em": "📦",
+  "lv": "B2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Myöhästynyt toimitus",
+  "tr": "A delayed delivery complaint",
+  "role": "a customer service representative",
+  "words": [
+   "toimitus",
+   "tilaus",
+   "viivästys",
+   "asiakaspalvelu",
+   "hyvitys",
+   "toimituskulut",
+   "vahvistus",
+   "sähköposti"
+  ],
+  "phrases": [
+   [
+    "Tilaukseni piti saapua maanantaina, mutta sitä ei ole vielä tullut.",
+    "My order was supposed to arrive on Monday, but it has not come yet."
+   ],
+   [
+    "Voisitteko tarkistaa, missä paketti on?",
+    "Could you check where the parcel is?"
+   ],
+   [
+    "Toivoisin hyvitystä toimituskuluista.",
+    "I would like compensation for the delivery costs."
+   ],
+   [
+    "Lähettäisitteko vahvistuksen sähköpostilla?",
+    "Would you send a confirmation by email?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Asiakaspalvelu, hyvää päivää. Kuinka voin auttaa teitä tänään?",
+    "o": [
+     "Tilaukseni piti saapua maanantaina, mutta sitä ei ole vielä tullut.",
+     "Haluan tehdä valituksen, koska toimitus on viivästynyt useita päiviä.",
+     "Pakettini ei ole saapunut, vaikka sain viestin sen lähettämisestä."
+    ],
+    "min": 8,
+    "kw": [
+     "tilaus",
+     "viivästys"
+    ],
+    "br": [
+     [
+      "ei ole vielä tullut|viivästynyt",
+      "Pahoittelen viivästystä. Kertoisitteko tilausnumeronne, jotta voin tarkistaa asian?",
+      "b"
+     ],
+     [
+      "ei ole saapunut",
+      "Pahoittelen tätä. Kertoisitteko tilausnumeronne, jotta voin tarkistaa asian?",
+      "b"
+     ]
+    ],
+    "re": "Kertokaa, mitä tilauksellenne on tapahtunut.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Kertoisitteko tilausnumeronne ja sen, milloin teitte tilauksen?",
+    "o": [
+     "Tilausnumeroni on kaksisataa, ja tilasin tuotteen viime viikolla.",
+     "Tein tilauksen perjantaina, koska tarvitsin tuotetta viikonlopuksi.",
+     "Numeron löydätte vahvistuksesta, jonka lähetitte minulle sähköpostilla."
+    ],
+    "min": 7,
+    "kw": [
+     "tilausnumero",
+     "vahvistus"
+    ],
+    "br": [
+     [
+      "tilasin tuotteen|tein tilauksen",
+      "Kiitos, löysin tilauksen. Paketti on edelleen lajittelukeskuksessa. Miten toivoisitte meidän korvaavan viivästyksen?",
+      "c"
+     ],
+     [
+      "vahvistuksesta|sähköpostilla",
+      "Kiitos, löysin tilauksen vahvistuksesta. Paketti on edelleen lajittelukeskuksessa. Miten toivoisitte meidän korvaavan viivästyksen?",
+      "c"
+     ]
+    ],
+    "re": "Tilausnumero auttaa minua löytämään pakettinne nopeasti.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Paketti saapuu todennäköisesti huomenna. Miten toivoisitte meidän korvaavan viivästyksen?",
+    "o": [
+     "Toivoisin hyvitystä toimituskuluista, koska maksoin nopeasta toimituksesta.",
+     "Voitteko palauttaa toimituskulut, vaikka pidän itse tuotteen?",
+     "Hyväksyn alennuskoodin, jos se on voimassa riittävän pitkään."
+    ],
+    "min": 7,
+    "kw": [
+     "hyvitys",
+     "toimituskulut"
+    ],
+    "br": [
+     [
+      "hyvitystä|palauttaa toimituskulut",
+      "Palautan toimituskulut tilillenne kolmen päivän kuluessa. Lähetänkö vahvistuksen sähköpostilla?",
+      "d"
+     ],
+     [
+      "alennuskoodin",
+      "Lähetän teille alennuskoodin ja palautan myös toimituskulut. Lähetänkö vahvistuksen sähköpostilla?",
+      "d"
+     ]
+    ],
+    "re": "Voitte pyytää hyvitystä, palautusta tai alennusta.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Lähetänkö vahvistuksen hyvityksestä ja uudesta toimitusajasta sähköpostilla?",
+    "o": [
+     "Kyllä, lähettäisitteko vahvistuksen sähköpostilla, kiitos?",
+     "Se sopii hyvin, koska haluan asian kirjallisena.",
+     "Voitte lähettää sen myös tekstiviestillä, jos se on helpompaa."
+    ],
+    "min": 5,
+    "kw": [
+     "vahvistus",
+     "sähköposti"
+    ],
+    "br": [
+     [
+      "vahvistuksen sähköpostilla|kirjallisena",
+      "Vahvistus on lähetetty. Kiitos kärsivällisyydestänne.",
+      "end"
+     ],
+     [
+      "tekstiviestillä",
+      "Lähetän vahvistuksen sekä sähköpostilla että tekstiviestillä.",
+      "end"
+     ]
+    ],
+    "re": "Sähköposti tai tekstiviesti käy molemmat.",
+    "next": null
+   }
+  },
+  "end": "Pahoittelen vielä viivästystä ja kiitän teitä yhteydenotosta."
+ },
+ {
+  "id": "fi-vuokra-asunnon-vakuus",
+  "em": "🏠",
+  "lv": "B2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Vuokra-asunnon vakuus",
+  "tr": "Asking about a rental deposit",
+  "role": "a landlord showing a rental apartment",
+  "words": [
+   "vuokra-asunto",
+   "vakuus",
+   "vuokra",
+   "sopimus",
+   "muuttaa",
+   "katselmus",
+   "vesimaksu",
+   "sähkösopimus"
+  ],
+  "phrases": [
+   [
+    "Kuinka suuri vakuus on, ja milloin se palautetaan?",
+    "How large is the deposit, and when is it returned?"
+   ],
+   [
+    "Sisältyykö vesimaksu vuokraan?",
+    "Is the water fee included in the rent?"
+   ],
+   [
+    "Milloin asuntoon voisi muuttaa?",
+    "When could one move into the apartment?"
+   ],
+   [
+    "Tehdäänkö asunnossa katselmus ennen muuttoa?",
+    "Will the apartment be inspected before moving in?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Tervetuloa katsomaan asuntoa. Mitä haluaisitte tietää vuokrauksesta ensin?",
+    "o": [
+     "Kuinka suuri vakuus on, ja milloin se palautetaan sopimuksen päättyessä?",
+     "Haluaisin kysyä vakuudesta, koska en tunne käytäntöä hyvin.",
+     "Maksanko vakuuden ennen muuttoa, vai voiko sen maksaa erissä?"
+    ],
+    "min": 8,
+    "kw": [
+     "vakuus",
+     "sopimus"
+    ],
+    "br": [
+     [
+      "vakuus on|vakuudesta",
+      "Vakuus on kahden kuukauden vuokra, ja se palautetaan muuton jälkeen. Kysyttekö muista kuluista?",
+      "b"
+     ],
+     [
+      "erissä|ennen muuttoa",
+      "Vakuus maksetaan ennen muuttoa, mutta eristä voidaan sopia. Kysyttekö muista kuluista?",
+      "b"
+     ]
+    ],
+    "re": "Voitte kysyä vakuudesta, vuokrasta tai muuttopäivästä.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Mitä muita kuluja haluaisitte selvittää ennen päätöstä?",
+    "o": [
+     "Sisältyykö vesimaksu vuokraan, vai maksetaanko se erikseen?",
+     "Kuinka paljon sähkö maksaa yleensä, jos asunto on tämän kokoinen?",
+     "Onko autopaikka maksullinen, vaikka sitä ei käytä joka päivä?"
+    ],
+    "min": 7,
+    "kw": [
+     "vesimaksu",
+     "vuokra"
+    ],
+    "br": [
+     [
+      "vesimaksu vuokraan|erikseen",
+      "Vesimaksu maksetaan erikseen henkilömäärän mukaan. Milloin haluaisitte muuttaa?",
+      "c"
+     ],
+     [
+      "sähkö maksaa|autopaikka",
+      "Sähkösopimus tehdään itse, ja autopaikka maksaa erikseen. Milloin haluaisitte muuttaa?",
+      "c"
+     ]
+    ],
+    "re": "Kysykää vedestä, sähköstä tai autopaikasta.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Milloin haluaisitte muuttaa asuntoon, jos vuokraamme sen teille?",
+    "o": [
+     "Voisin muuttaa ensi kuun alussa, jos sopimus tehdään pian.",
+     "Muuttaisin mielelläni heti, koska nykyinen sopimukseni päättyy pian.",
+     "Tarvitsen vielä viikon aikaa, jotta voin järjestää muuton rauhassa."
+    ],
+    "min": 8,
+    "kw": [
+     "muuttaa",
+     "sopimus"
+    ],
+    "br": [
+     [
+      "ensi kuun alussa|muuttaisin mielelläni",
+      "Aikataulu sopii hyvin. Tehdäänkö katselmus ennen muuttoa?",
+      "d"
+     ],
+     [
+      "viikon aikaa",
+      "Viikko riittää hyvin järjestelyihin. Tehdäänkö katselmus ennen muuttoa?",
+      "d"
+     ]
+    ],
+    "re": "Kertokaa toivomanne muuttopäivä tai aikataulu.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Tehdäänkö asunnossa yhteinen katselmus ennen muuttoa ja sen jälkeen?",
+    "o": [
+     "Kyllä, katselmus on tärkeä, jotta vakuuden palautus on selkeä.",
+     "Se sopii minulle, koska haluan välttää epäselvyyksiä myöhemmin.",
+     "Voimmeko kirjata asunnon kunnon yhdessä ennen avainten luovutusta?"
+    ],
+    "min": 8,
+    "kw": [
+     "katselmus",
+     "vakuus"
+    ],
+    "br": [
+     [
+      "katselmus on tärkeä|epäselvyyksiä",
+      "Sovittu, kirjaamme kunnon yhdessä. Lähetän sopimusluonnoksen teille tänään.",
+      "end"
+     ],
+     [
+      "kirjata asunnon kunnon",
+      "Totta kai, otamme myös kuvat molempien turvaksi.",
+      "end"
+     ]
+    ],
+    "re": "Katselmus suojaa sekä vuokralaista että vuokranantajaa.",
+    "next": null
+   }
+  },
+  "end": "Kiitos käynnistä. Lähetän sopimusluonnoksen ja vakuuden tiedot teille tänään."
+ },
+ {
+  "id": "fi-loman-anominen",
+  "em": "🌴",
+  "lv": "B2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Loman anominen esimieheltä",
+  "tr": "Asking a manager for annual leave",
+  "role": "an understanding but busy manager",
+  "words": [
+   "loma",
+   "esimies",
+   "anoa",
+   "sijainen",
+   "tehtävät",
+   "aikataulu",
+   "joustaa",
+   "hakemus"
+  ],
+  "phrases": [
+   [
+    "Haluaisin anoa lomaa heinäkuussa.",
+    "I would like to request leave in July."
+   ],
+   [
+    "Voin valmistella tehtäväni etukäteen.",
+    "I can prepare my tasks in advance."
+   ],
+   [
+    "Sijaiseni voi hoitaa kiireelliset asiat.",
+    "My substitute can handle urgent matters."
+   ],
+   [
+    "Voin joustaa ajankohdassa, jos se on tarpeen.",
+    "I can be flexible about the timing if needed."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hei, tulkaa sisään. Mitä asiaa teillä oli minulle?",
+    "o": [
+     "Haluaisin anoa lomaa heinäkuussa, koska perheeni matkustaa silloin yhdessä.",
+     "Toivoisin kahden viikon lomaa kesällä, jos työtilanne sen sallii.",
+     "Haluaisin keskustella lomastani, jotta voimme suunnitella työt ajoissa."
+    ],
+    "min": 8,
+    "kw": [
+     "loma",
+     "anoa"
+    ],
+    "br": [
+     [
+      "lomaa heinäkuussa|kahden viikon lomaa",
+      "Heinäkuu on kiireinen, mutta katsotaan aikataulua. Miten tehtävänne hoidetaan poissaollessanne?",
+      "b"
+     ],
+     [
+      "keskustella lomastani",
+      "Hyvä, että otatte asian esille ajoissa. Miten tehtävänne hoidetaan poissaollessanne?",
+      "b"
+     ]
+    ],
+    "re": "Kertokaa, milloin toivoisitte lomaa ja kuinka pitkään.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Miten tehtävänne hoidetaan poissaollessanne, jos myönnän loman?",
+    "o": [
+     "Voin valmistella tehtäväni etukäteen ja opastaa sijaiseni ennen lähtöä.",
+     "Sijaiseni voi hoitaa kiireelliset asiat, jos annan hänelle selkeät ohjeet.",
+     "Projektin tärkein vaihe päättyy ennen lomaani, joten riski on pieni."
+    ],
+    "min": 8,
+    "kw": [
+     "sijainen",
+     "tehtävät"
+    ],
+    "br": [
+     [
+      "valmistella tehtäväni|selkeät ohjeet",
+      "Suunnitelma kuulostaa hyvältä. Voitteko joustaa ajankohdassa viikolla?",
+      "c"
+     ],
+     [
+      "tärkein vaihe päättyy",
+      "Se helpottaa päätöstä huomattavasti. Voitteko joustaa ajankohdassa viikolla?",
+      "c"
+     ]
+    ],
+    "re": "Kertokaa sijaisesta ja siitä, miten valmistaudutte poissaoloon.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Voitteko joustaa ajankohdassa viikolla, jos tiimin aikataulu sitä vaatii?",
+    "o": [
+     "Voin joustaa muutamalla päivällä, mutta en koko viikolla matkan vuoksi.",
+     "Ajankohta voi siirtyä viikolla, jos saan tiedon riittävän ajoissa.",
+     "Mielelläni joustan, koska ymmärrän tiimin tilanteen hyvin."
+    ],
+    "min": 7,
+    "kw": [
+     "joustaa",
+     "aikataulu"
+    ],
+    "br": [
+     [
+      "joustaa muutamalla päivällä|mielelläni joustan",
+      "Kiitos joustavuudesta. Teettekö vielä kirjallisen hakemuksen järjestelmään?",
+      "d"
+     ],
+     [
+      "siirtyä viikolla",
+      "Se antaa meille tarvittavan liikkumavaran. Teettekö vielä kirjallisen hakemuksen järjestelmään?",
+      "d"
+     ]
+    ],
+    "re": "Pienikin jousto auttaa aikataulun suunnittelussa.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Teettekö vielä kirjallisen hakemuksen järjestelmään, niin hyväksyn sen?",
+    "o": [
+     "Teen hakemuksen tänään ja liitän siihen sijaiseni nimen.",
+     "Totta kai, lähetän hakemuksen heti tämän keskustelun jälkeen.",
+     "Voitteko vahvistaa päätöksen sähköpostilla, kun hakemus on hyväksytty?"
+    ],
+    "min": 7,
+    "kw": [
+     "hakemus",
+     "hyväksyä"
+    ],
+    "br": [
+     [
+      "teen hakemuksen|lähetän hakemuksen",
+      "Hyvä, hyväksyn hakemuksen, kun se saapuu järjestelmään.",
+      "end"
+     ],
+     [
+      "vahvistaa päätöksen",
+      "Vahvistan päätöksen sähköpostilla samana päivänä.",
+      "end"
+     ]
+    ],
+    "re": "Kirjallinen hakemus tarvitaan aina loman vahvistamiseen.",
+    "next": null
+   }
+  },
+  "end": "Loma on sovittu alustavasti. Nauttikaa ansaitusta levosta kesällä!"
+ },
+ {
+  "id": "fi-junalipun-ostaminen",
+  "em": "🚆",
+  "lv": "B2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Junalipun ostaminen",
+  "tr": "Buying a train ticket",
+  "role": "a railway ticket clerk",
+  "words": [
+   "junalippu",
+   "lähtö",
+   "vaihto",
+   "istumapaikka",
+   "hiljainen vaunu",
+   "alennus",
+   "opiskelija",
+   "meno-paluu"
+  ],
+  "phrases": [
+   [
+    "Haluaisin ostaa lipun Tampereelta Helsinkiin.",
+    "I would like to buy a ticket from Tampere to Helsinki."
+   ],
+   [
+    "Onko junassa vaihto, vai meneekö se suoraan?",
+    "Does the train involve a change, or does it go direct?"
+   ],
+   [
+    "Haluaisin istumapaikan ikkunan vierestä.",
+    "I would like a seat by the window."
+   ],
+   [
+    "Saanko opiskelija-alennuksen tästä lipusta?",
+    "Do I get a student discount on this ticket?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hyvää päivää, lipunmyynti. Minne haluaisitte matkustaa ja milloin?",
+    "o": [
+     "Haluaisin ostaa lipun Tampereelta Helsinkiin ensi perjantaina.",
+     "Tarvitsen meno-paluulipun Helsinkiin, koska palaan sunnuntaina takaisin.",
+     "Matkustan Helsinkiin perjantaina aamulla, jos vapaita paikkoja on."
+    ],
+    "min": 7,
+    "kw": [
+     "junalippu",
+     "Helsinki"
+    ],
+    "br": [
+     [
+      "tampereelta helsinkiin|meno-paluulipun",
+      "Perjantaina lähtee useita junia. Haluatteko suoran junan vai käykö vaihto?",
+      "b"
+     ],
+     [
+      "matkustan helsinkiin",
+      "Aamulla on vapaita paikkoja. Haluatteko suoran junan vai käykö vaihto?",
+      "b"
+     ]
+    ],
+    "re": "Kertokaa määränpää ja matkapäivä.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Haluatteko suoran junan, vai käykö teille vaihto toiselle junalle?",
+    "o": [
+     "Suora juna olisi parempi, koska minulla on paljon tavaraa.",
+     "Vaihto käy minulle, jos odotusaika ei ole liian pitkä.",
+     "Valitsen nopeimman vaihtoehdon, vaikka siinä olisi yksi vaihto."
+    ],
+    "min": 7,
+    "kw": [
+     "suora juna",
+     "vaihto"
+    ],
+    "br": [
+     [
+      "suora juna olisi parempi|nopeimman vaihtoehdon",
+      "Kello kahdeksan juna menee suoraan Helsinkiin. Millaisen istumapaikan haluatte?",
+      "c"
+     ],
+     [
+      "vaihto käy",
+      "Vaihtoehtoja on useita, mutta suora juna on mukavin. Millaisen istumapaikan haluatte?",
+      "c"
+     ]
+    ],
+    "re": "Suora juna on yleensä mukavin, jos tavaraa on paljon.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Millaisen istumapaikan haluatte, ikkunan vai käytävän vierestä?",
+    "o": [
+     "Haluaisin istumapaikan ikkunan vierestä, jotta voin katsella maisemia.",
+     "Hiljainen vaunu sopisi minulle, koska aion työskennellä matkalla.",
+     "Käytäväpaikka on parempi, jos juna on hyvin täynnä."
+    ],
+    "min": 7,
+    "kw": [
+     "istumapaikka",
+     "hiljainen vaunu"
+    ],
+    "br": [
+     [
+      "ikkunan vierestä|käytäväpaikka",
+      "Paikka on varattu toiveenne mukaan. Onko teillä oikeus alennukseen?",
+      "d"
+     ],
+     [
+      "hiljainen vaunu",
+      "Hiljaisessa vaunussa on vielä vapaa paikka. Onko teillä oikeus alennukseen?",
+      "d"
+     ]
+    ],
+    "re": "Ikkuna, käytävä ja hiljainen vaunu ovat mahdollisia.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Onko teillä oikeus opiskelija- tai muuhun alennukseen?",
+    "o": [
+     "Saanko opiskelija-alennuksen tästä lipusta, jos näytän opiskelijakortin?",
+     "Minulla ei ole alennuskorttia, joten maksan tavallisen hinnan.",
+     "Alennuskoodini on voimassa vielä, vaikka ostin sen viime kuussa."
+    ],
+    "min": 7,
+    "kw": [
+     "alennus",
+     "opiskelija"
+    ],
+    "br": [
+     [
+      "opiskelija-alennuksen|alennuskoodini",
+      "Alennus on lisätty lippuun. Lähetän lipun puhelimeenne.",
+      "end"
+     ],
+     [
+      "tavallisen hinnan",
+      "Selvä, lippu maksaa tavallisen hinnan. Lähetän sen puhelimeenne.",
+      "end"
+     ]
+    ],
+    "re": "Opiskelijakortti tai alennuskoodi riittää alennukseen.",
+    "next": null
+   }
+  },
+  "end": "Lippu on valmis. Hyvää matkaa Helsinkiin!"
+ },
+ {
+  "id": "fi-puhelintottumukset",
+  "em": "📱",
+  "lv": "B2",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Puhelimen käyttö arjessa",
+  "tr": "Phone habits in everyday life",
+  "role": "a curious friend chatting about phone habits",
+  "words": [
+   "puhelin",
+   "ruutuaika",
+   "sovellus",
+   "keskittyminen",
+   "ilmoitus",
+   "tottumus",
+   "rajoittaa",
+   "uni"
+  ],
+  "phrases": [
+   [
+    "Käytän puhelinta useita tunteja päivässä.",
+    "I use my phone for several hours a day."
+   ],
+   [
+    "Ilmoitukset häiritsevät keskittymistäni työssä.",
+    "Notifications disturb my concentration at work."
+   ],
+   [
+    "Yritän rajoittaa ruutuaikaani iltaisin.",
+    "I try to limit my screen time in the evenings."
+   ],
+   [
+    "Puhelin vaikuttaa uneeni, jos käytän sitä myöhään.",
+    "My phone affects my sleep if I use it late."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Kuinka paljon käytät puhelinta päivässä, jos arvioit rehellisesti?",
+    "o": [
+     "Käytän puhelinta useita tunteja päivässä, vaikka yritän vähentää käyttöä.",
+     "Ruutuaikani on noin kolme tuntia, koska työni vaatii viestintää.",
+     "En tarkista ruutuaikaani usein, mutta arvelen sen olevan melko korkea."
+    ],
+    "min": 8,
+    "kw": [
+     "puhelin",
+     "ruutuaika"
+    ],
+    "br": [
+     [
+      "useita tunteja|kolme tuntia",
+      "Se kuulostaa tutulta. Mihin käytät puhelinta eniten?",
+      "b"
+     ],
+     [
+      "melko korkea",
+      "Monella on sama tilanne. Mihin käytät puhelinta eniten?",
+      "b"
+     ]
+    ],
+    "re": "Arvioi tuntimäärä, vaikka et tietäisi tarkkaa lukua.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Mihin käytät puhelinta eniten, viesteihin, uutisiin vai viihteeseen?",
+    "o": [
+     "Luen uutisia aamulla, mutta illalla katson usein lyhyitä videoita.",
+     "Käytän eniten viestisovelluksia, koska ystäväni asuvat eri kaupungeissa.",
+     "Kuuntelen podcasteja kävellessäni, joten puhelin on mukanani melkein aina."
+    ],
+    "min": 8,
+    "kw": [
+     "sovellus",
+     "uutiset"
+    ],
+    "br": [
+     [
+      "luen uutisia|lyhyitä videoita",
+      "Videot vievät helposti enemmän aikaa kuin suunnitteli. Häiritseekö puhelin keskittymistäsi?",
+      "c"
+     ],
+     [
+      "viestisovelluksia|podcasteja",
+      "Yhteydenpito on tärkeää, mutta sekin vie aikaa. Häiritseekö puhelin keskittymistäsi?",
+      "c"
+     ]
+    ],
+    "re": "Kerro, mikä sovellus tai käyttötapa vie eniten aikaasi.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Häiritseekö puhelin keskittymistäsi työssä tai opiskelussa?",
+    "o": [
+     "Ilmoitukset häiritsevät keskittymistäni, joten pidän puhelimen äänettömällä työssä.",
+     "Keskittyminen kärsii, jos tarkistan viestit aina heti niiden saapuessa.",
+     "En koe ongelmaa päivällä, mutta iltakäyttö vaikuttaa uneeni selvästi."
+    ],
+    "min": 8,
+    "kw": [
+     "keskittyminen",
+     "ilmoitus"
+    ],
+    "br": [
+     [
+      "ilmoitukset häiritsevät|keskittyminen kärsii",
+      "Äänetön tila auttaa monia. Yritätkö rajoittaa käyttöä jotenkin?",
+      "d"
+     ],
+     [
+      "vaikuttaa uneeni",
+      "Uni on tärkeä syy rajoittaa iltakäyttöä. Yritätkö rajoittaa käyttöä jotenkin?",
+      "d"
+     ]
+    ],
+    "re": "Mieti ilmoituksia, keskittymistä ja unta.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Yritätkö rajoittaa puhelimen käyttöä, ja mikä keino toimii sinulle parhaiten?",
+    "o": [
+     "Yritän rajoittaa ruutuaikaani iltaisin ja jätän puhelimen toiseen huoneeseen.",
+     "Asetin sovelluksille aikarajat, koska tahdonvoima ei aina riitä.",
+     "Päätin pitää yhden ruuduttoman illan viikossa ystävieni kanssa."
+    ],
+    "min": 8,
+    "kw": [
+     "rajoittaa",
+     "ruutuaika"
+    ],
+    "br": [
+     [
+      "rajoittaa ruutuaikaani|aikarajat",
+      "Käytännön rajat toimivat yleensä parhaiten. Kokeilen samaa itsekin.",
+      "end"
+     ],
+     [
+      "ruuduttoman illan",
+      "Ruuduton ilta kuulostaa hienolta tavalta viettää aikaa yhdessä.",
+      "end"
+     ]
+    ],
+    "re": "Kerro yksi konkreettinen keino, jota olet kokeillut.",
+    "next": null
+   }
+  },
+  "end": "Hyvä keskustelu! Pienet muutokset tottumuksissa voivat auttaa paljon."
+ },
+ {
+  "id": "fi-projekti-idean-esittely",
+  "em": "💡",
+  "lv": "C1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Projektin idean esittely",
+  "tr": "Presenting a project idea",
+  "role": "a senior manager hearing a project pitch",
+  "words": [
+   "ehdotus",
+   "ongelma",
+   "kustannus",
+   "aikataulu",
+   "riski",
+   "mittari",
+   "pilotti",
+   "vaikuttavuus"
+  ],
+  "phrases": [
+   [
+    "Ehdotukseni perustuu havaintoon, että asiakkaat keskeyttävät tilauksen usein.",
+    "My proposal is based on the observation that customers often abandon their order."
+   ],
+   [
+    "Pilotti voitaisiin toteuttaa pienellä budjetilla.",
+    "The pilot could be carried out on a small budget."
+   ],
+   [
+    "Onnistumista mitattaisiin asiakastyytyväisyydellä.",
+    "Success would be measured by customer satisfaction."
+   ],
+   [
+    "Suurin riski liittyy aikatauluun.",
+    "The biggest risk is related to the schedule."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Esittelisittekö ideanne lyhyesti ja kertoisitteko, minkä ongelman se ratkaisisi?",
+    "o": [
+     "Ehdotukseni perustuu havaintoon, että asiakkaat keskeyttävät tilauksen usein maksamisen vaiheessa.",
+     "Ideani tarkoituksena on yksinkertaistaa palvelua, jonka käyttäminen koetaan nykyisin tarpeettoman monimutkaiseksi.",
+     "Esittelen ratkaisun, jolla voitaisiin vähentää asiakaspalveluun tulevien yhteydenottojen määrää merkittävästi."
+    ],
+    "min": 10,
+    "kw": [
+     "ehdotus",
+     "ongelma"
+    ],
+    "br": [
+     [
+      "keskeyttävät tilauksen|yksinkertaistaa palvelua",
+      "Ongelma on selkeästi rajattu. Millaisia kustannuksia ja aikataulua ehdotatte?",
+      "b"
+     ],
+     [
+      "yhteydenottojen määrää",
+      "Vaikutus olisi merkittävä. Millaisia kustannuksia ja aikataulua ehdotatte?",
+      "b"
+     ]
+    ],
+    "re": "Aloittakaa ongelmasta ja siitä, kenelle ratkaisu on tarkoitettu.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Millaisia kustannuksia toteutus vaatisi, ja kuinka realistinen aikataulunne on?",
+    "o": [
+     "Pilotti voitaisiin toteuttaa pienellä budjetilla hyödyntämällä jo olemassa olevaa teknologiaa.",
+     "Kustannukset pysyisivät hallinnassa, mikäli etenemme vaiheittain ja arvioimme tulokset jokaisen vaiheen jälkeen.",
+     "Aikataulu on tiukka, mutta saavutettavissa edellyttäen, että päätökset tehdään viivytyksettä."
+    ],
+    "min": 10,
+    "kw": [
+     "kustannus",
+     "aikataulu"
+    ],
+    "br": [
+     [
+      "pienellä budjetilla|vaiheittain",
+      "Vaiheittainen eteneminen vähentää riskiä. Miten mittaisitte onnistumista?",
+      "c"
+     ],
+     [
+      "aikataulu on tiukka",
+      "Rehellinen arvio aikataulusta on tärkeä. Miten mittaisitte onnistumista?",
+      "c"
+     ]
+    ],
+    "re": "Perustelkaa kustannukset ja aikataulu konkreettisesti.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Miten mittaisitte onnistumista, jotta päätös jatkosta perustuisi näyttöön eikä vaikutelmaan?",
+    "o": [
+     "Onnistumista mitattaisiin sekä asiakastyytyväisyydellä että tilausten valmistumisprosentin muutoksella.",
+     "Vertailisimme pilotin tuloksia nykytilanteeseen, jolloin vaikutus olisi osoitettavissa luotettavasti.",
+     "Keskeinen mittari olisi se, vähenevätkö yhteydenotot ilman palvelun laadun heikkenemistä."
+    ],
+    "min": 8,
+    "kw": [
+     "mittari",
+     "onnistuminen"
+    ],
+    "br": [
+     [
+      "asiakastyytyväisyydellä|vertailisimme pilotin tuloksia",
+      "Mittarit ovat vakuuttavia. Mikä on mielestänne suurin riski?",
+      "d"
+     ],
+     [
+      "keskeinen mittari",
+      "Laadun seuraaminen on olennaista. Mikä on mielestänne suurin riski?",
+      "d"
+     ]
+    ],
+    "re": "Nimetkää mittarit, joilla vaikutus voidaan todentaa.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Mikä on mielestänne suurin riski, ja miten siihen olisi varauduttava?",
+    "o": [
+     "Suurin riski liittyy aikatauluun, minkä vuoksi ehdotan pilotin aloittamista mahdollisimman pian.",
+     "Riskiä voitaisiin pienentää ottamalla käyttäjät mukaan suunnitteluun jo varhaisessa vaiheessa.",
+     "Mikäli tulokset jäisivät heikoiksi, hanke voitaisiin keskeyttää ilman merkittäviä lisäkustannuksia."
+    ],
+    "min": 10,
+    "kw": [
+     "riski",
+     "pilotti"
+    ],
+    "br": [
+     [
+      "riski liittyy aikatauluun|käyttäjät mukaan suunnitteluun",
+      "Varautuminen on mietitty huolellisesti. Valmistelkaa pilottisuunnitelma ensi viikoksi.",
+      "end"
+     ],
+     [
+      "hanke voitaisiin keskeyttää",
+      "Mahdollisuus keskeyttää ajoissa tekee ehdotuksesta turvallisen. Valmistelkaa pilottisuunnitelma ensi viikoksi.",
+      "end"
+     ]
+    ],
+    "re": "Tunnistakaa riski ja esittäkää siihen konkreettinen varautumiskeino.",
+    "next": null
+   }
+  },
+  "end": "Kiitos vakuuttavasta esityksestä. Jatketaan pilotin suunnittelua yhdessä."
+ },
+ {
+  "id": "fi-hintaneuvottelu-toimittaja",
+  "em": "🤝",
+  "lv": "C1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Hinnan neuvotteleminen toimittajan kanssa",
+  "tr": "Negotiating a price with a supplier",
+  "role": "a supplier's sales director",
+  "words": [
+   "toimittaja",
+   "hinnankorotus",
+   "sopimus",
+   "volyymi",
+   "maksuehto",
+   "toimitusvarmuus",
+   "kompromissi",
+   "tarjous"
+  ],
+  "phrases": [
+   [
+    "Vaikka ymmärrämme kustannusten nousun, ehdotettu korotus on meille liian suuri.",
+    "Although we understand the rise in costs, the proposed increase is too large for us."
+   ],
+   [
+    "Pitkän sopimuksen vastineeksi odottaisimme vakaampaa hinnoittelua.",
+    "In return for a long contract, we would expect more stable pricing."
+   ],
+   [
+    "Maksuehtojen pidentäminen helpottaisi kokonaisuutta.",
+    "Extending the payment terms would help the overall arrangement."
+   ],
+   [
+    "Toivoisin kirjallisen tarjouksen, jotta voimme arvioida sen rauhassa.",
+    "I would like a written offer so that we can assess it calmly."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Olette ilmaisseet huolenne hinnankorotuksesta. Mikä siinä on teille ongelmallisinta?",
+    "o": [
+     "Vaikka ymmärrämme kustannusten nousun, ehdotettu korotus on meille kohtuuttoman suuri kerralla toteutettuna.",
+     "Korotus heikentäisi kannattavuuttamme merkittävästi, ellei sitä porrasteta useammalle vuodelle.",
+     "Olemme olleet pitkäaikainen asiakkaanne vuosia, joten odottaisimme maltillisempaa ratkaisua."
+    ],
+    "min": 9,
+    "kw": [
+     "hinnankorotus",
+     "kustannus"
+    ],
+    "br": [
+     [
+      "kohtuuttoman suuri|porrasteta",
+      "Porrastus on harkittavissa. Mitä tarjoaisitte vastineeksi maltillisemmasta korotuksesta?",
+      "b"
+     ],
+     [
+      "pitkäaikainen asiakkaanne",
+      "Pitkä asiakassuhde on meille arvokas. Mitä tarjoaisitte vastineeksi maltillisemmasta korotuksesta?",
+      "b"
+     ]
+    ],
+    "re": "Perustelkaa kantanne taloudellisin ja suhteeseen liittyvin perustein.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Mitä tarjoaisitte vastineeksi, jos korotusta kohtuullistettaisiin?",
+    "o": [
+     "Pitkän sopimuksen vastineeksi odottaisimme vakaampaa hinnoittelua ja ennakoitavia ehtoja.",
+     "Voisimme sitoutua suurempaan volyymiin, mikäli yksikköhinta pysyisi nykyisellä tasolla.",
+     "Mikäli sopimuskausi pidennettäisiin, molemmat osapuolet hyötyisivät ennustettavuudesta."
+    ],
+    "min": 7,
+    "kw": [
+     "sopimus",
+     "volyymi"
+    ],
+    "br": [
+     [
+      "pitkän sopimuksen|suurempaan volyymiin",
+      "Volyymi ja sopimuskausi kiinnostavat meitä. Entä maksuehdot ja toimitusvarmuus?",
+      "c"
+     ],
+     [
+      "sopimuskausi pidennettäisiin",
+      "Ennustettavuus on molemmille arvokasta. Entä maksuehdot ja toimitusvarmuus?",
+      "c"
+     ]
+    ],
+    "re": "Tarjotkaa vastineeksi esimerkiksi volyymia tai pidempää sopimusta.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Miten maksuehdot ja toimitusvarmuus vaikuttavat kokonaisarvioonne?",
+    "o": [
+     "Maksuehtojen pidentäminen helpottaisi kokonaisuutta, vaikka hinta nousisikin hieman.",
+     "Toimitusvarmuus on meille ratkaisevaa, sillä viivästykset aiheuttavat tuotannossa huomattavia kustannuksia.",
+     "Arvostamme luotettavuutta, mutta se ei yksin oikeuta näin suurta korotusta."
+    ],
+    "min": 8,
+    "kw": [
+     "maksuehto",
+     "toimitusvarmuus"
+    ],
+    "br": [
+     [
+      "maksuehtojen pidentäminen|toimitusvarmuus on meille ratkaisevaa",
+      "Voimme pidentää maksuehtoa ja sitoutua toimitusaikoihin. Pääsemmekö kompromissiin?",
+      "d"
+     ],
+     [
+      "ei yksin oikeuta",
+      "Ymmärrän näkemyksenne. Pääsemmekö kompromissiin, joka tyydyttää molempia?",
+      "d"
+     ]
+    ],
+    "re": "Kertokaa, mikä ehdoista on teille tärkein ja miksi.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Pääsemmekö kompromissiin, jossa korotus puolittuu ja sopimus pitenee vuodella?",
+    "o": [
+     "Kompromissi kuulostaa mahdolliselta, edellyttäen että maksuehto säilyy ennallaan.",
+     "Toivoisin kirjallisen tarjouksen, jotta voimme arvioida kokonaisuuden rauhassa ennen päätöstä.",
+     "Hyväksyisimme ehdotuksen, mikäli korotus sidottaisiin selkeästi kustannusindeksiin."
+    ],
+    "min": 7,
+    "kw": [
+     "kompromissi",
+     "tarjous"
+    ],
+    "br": [
+     [
+      "kompromissi kuulostaa mahdolliselta|hyväksyisimme ehdotuksen",
+      "Hienoa, valmistelen tarkistetun tarjouksen sovituilla ehdoilla.",
+      "end"
+     ],
+     [
+      "kirjallisen tarjouksen",
+      "Lähetän kirjallisen tarjouksen vielä tänään arvioitavaksenne.",
+      "end"
+     ]
+    ],
+    "re": "Vastatkaa kompromissiin ja kertokaa mahdolliset ehtonne.",
+    "next": null
+   }
+  },
+  "end": "Kiitos rakentavasta neuvottelusta. Palataan asiaan tarjouksen pohjalta."
+ },
+ {
+  "id": "fi-verkko-opiskelu-vaittely",
+  "em": "💻",
+  "lv": "C1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Verkko-opiskelun hyödyt ja haitat",
+  "tr": "Debating online learning",
+  "role": "a thoughtful friend who enjoys debating education",
+  "words": [
+   "verkko-opiskelu",
+   "lähiopetus",
+   "vuorovaikutus",
+   "motivaatio",
+   "saavutettavuus",
+   "hybridimalli",
+   "itsenäisyys",
+   "ohjaus"
+  ],
+  "phrases": [
+   [
+    "En ole täysin samaa mieltä, koska vuorovaikutus jää verkossa usein pinnalliseksi.",
+    "I do not fully agree, because interaction online often remains superficial."
+   ],
+   [
+    "Verkko-opiskelu parantaa saavutettavuutta erityisesti työssäkäyville.",
+    "Online learning improves accessibility especially for working people."
+   ],
+   [
+    "Motivaation ylläpitäminen vaatii vahvaa itsenäisyyttä.",
+    "Maintaining motivation requires strong independence."
+   ],
+   [
+    "Hybridimalli yhdistäisi molempien vahvuudet.",
+    "A hybrid model would combine the strengths of both."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Väitän, että verkko-opiskelu korvaa lähiopetuksen kokonaan lähivuosina. Mitä mieltä olet?",
+    "o": [
+     "En ole täysin samaa mieltä, koska vuorovaikutus jää verkossa usein pinnalliseksi.",
+     "Väitteessä on perää, vaikka lähiopetuksella on edelleen kiistattomia etuja.",
+     "Korvaaminen on epätodennäköistä, sillä oppiminen on luonteeltaan myös sosiaalinen prosessi."
+    ],
+    "min": 9,
+    "kw": [
+     "verkko-opiskelu",
+     "vuorovaikutus"
+    ],
+    "br": [
+     [
+      "en ole täysin samaa mieltä|pinnalliseksi",
+      "Vuorovaikutus onkin keskeinen kysymys. Entä saavutettavuus ja joustavuus?",
+      "b"
+     ],
+     [
+      "sosiaalinen prosessi|kiistattomia etuja",
+      "Sosiaalinen ulottuvuus on tärkeä. Entä saavutettavuus ja joustavuus?",
+      "b"
+     ]
+    ],
+    "re": "Ota kantaa väitteeseen ja perustele näkemyksesi.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Eikö saavutettavuus kuitenkin puolla verkko-opiskelua voimakkaasti?",
+    "o": [
+     "Verkko-opiskelu parantaa saavutettavuutta erityisesti työssäkäyville ja kaukana asuville opiskelijoille.",
+     "Joustavuus on merkittävä etu, edellyttäen että opiskelija kykenee ohjaamaan omaa oppimistaan.",
+     "Saavutettavuus ei yksin riitä, mikäli ohjauksen laatu kärsii samanaikaisesti."
+    ],
+    "min": 9,
+    "kw": [
+     "saavutettavuus",
+     "joustavuus"
+    ],
+    "br": [
+     [
+      "parantaa saavutettavuutta|joustavuus on merkittävä etu",
+      "Totta, mutta motivaatio on monelle haaste. Miten siihen vastataan?",
+      "c"
+     ],
+     [
+      "ei yksin riitä",
+      "Laadun on säilyttävä. Miten motivaation haasteeseen vastataan?",
+      "c"
+     ]
+    ],
+    "re": "Punnitse saavutettavuutta suhteessa oppimisen laatuun.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Motivaatio hiipuu monella verkossa. Onko se yksilön vai järjestelmän ongelma?",
+    "o": [
+     "Motivaation ylläpitäminen vaatii vahvaa itsenäisyyttä, jota kaikilla opiskelijoilla ei vielä ole.",
+     "Ongelma on osittain rakenteellinen, koska palautetta saadaan verkossa usein liian harvoin.",
+     "Säännöllinen ohjaus ja selkeät välitavoitteet auttaisivat motivaation säilyttämisessä merkittävästi."
+    ],
+    "min": 9,
+    "kw": [
+     "motivaatio",
+     "ohjaus"
+    ],
+    "br": [
+     [
+      "vaatii vahvaa itsenäisyyttä|rakenteellinen",
+      "Rakenteilla on suuri merkitys. Mikä olisi mielestäsi paras kokonaisratkaisu?",
+      "d"
+     ],
+     [
+      "välitavoitteet auttaisivat",
+      "Välitavoitteet ovat tehokas keino. Mikä olisi mielestäsi paras kokonaisratkaisu?",
+      "d"
+     ]
+    ],
+    "re": "Pohdi motivaatiota sekä yksilön että järjestelmän näkökulmasta.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Mikä olisi mielestäsi paras kokonaisratkaisu tulevaisuuden opetukseen?",
+    "o": [
+     "Hybridimalli yhdistäisi molempien vahvuudet, mikäli lähipäivät käytettäisiin keskusteluun ja harjoitteluun.",
+     "Ratkaisun tulisi riippua oppiaineesta, sillä käytännön taidot vaativat usein läsnäoloa.",
+     "Tärkeintä olisi suunnitella opetus oppimisen ehdoilla eikä pelkän teknologian ehdoilla."
+    ],
+    "min": 10,
+    "kw": [
+     "hybridimalli",
+     "oppiminen"
+    ],
+    "br": [
+     [
+      "hybridimalli yhdistäisi|riippua oppiaineesta",
+      "Hybridimalli vaikuttaa tasapainoisimmalta vaihtoehdolta. Kiitos hyvästä väittelystä!",
+      "end"
+     ],
+     [
+      "oppimisen ehdoilla",
+      "Juuri niin, teknologia on väline eikä itsetarkoitus. Kiitos väittelystä!",
+      "end"
+     ]
+    ],
+    "re": "Esitä johtopäätös, joka huomioi molemmat näkökulmat.",
+    "next": null
+   }
+  },
+  "end": "Erinomainen keskustelu! Molemmissa malleissa on puolensa."
+ },
+ {
+  "id": "fi-johtotehtava-haastattelu",
+  "em": "🧭",
+  "lv": "C1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Haastattelu johtotehtävään",
+  "tr": "Interview for a management position",
+  "role": "a board member interviewing a management candidate",
+  "words": [
+   "johtotehtävä",
+   "kokemus",
+   "tiimi",
+   "päätöksenteko",
+   "muutosjohtaminen",
+   "strategia",
+   "vastuu",
+   "luottamus"
+  ],
+  "phrases": [
+   [
+    "Olen johtanut tiimiä, jonka vastuulla oli palvelun uudistaminen.",
+    "I have led a team responsible for renewing a service."
+   ],
+   [
+    "Vaikeissa päätöksissä pyrin kuulemaan eri näkökulmat ennen ratkaisua.",
+    "In difficult decisions, I aim to hear different perspectives before deciding."
+   ],
+   [
+    "Muutos onnistuu parhaiten, kun henkilöstö otetaan mukaan ajoissa.",
+    "Change succeeds best when staff are involved early."
+   ],
+   [
+    "Haluaisin tietää, miten menestystä tässä tehtävässä mitataan.",
+    "I would like to know how success in this role is measured."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Kertoisitteko kokemuksestanne johtotehtävistä ja siitä, millaisia tiimejä olette johtanut?",
+    "o": [
+     "Olen johtanut tiimiä, jonka vastuulla oli keskeisen palvelun uudistaminen kokonaan.",
+     "Kokemukseni painottuu tilanteisiin, joissa tavoitteet on saavutettu rajallisilla resursseilla.",
+     "Johtamisessani korostuvat selkeät tavoitteet, luottamus ja säännöllinen palaute."
+    ],
+    "min": 8,
+    "kw": [
+     "johtotehtävä",
+     "tiimi"
+    ],
+    "br": [
+     [
+      "johtanut tiimiä|rajallisilla resursseilla",
+      "Vakuuttavaa kokemusta. Kertokaa vaikeasta päätöksestä, jonka olette joutunut tekemään.",
+      "b"
+     ],
+     [
+      "luottamus ja säännöllinen palaute",
+      "Luottamus on johtamisen perusta. Kertokaa vaikeasta päätöksestä, jonka olette joutunut tekemään.",
+      "b"
+     ]
+    ],
+    "re": "Kuvailkaa kokemustanne ja johtamistapaanne konkreettisesti.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Kertokaa vaikeasta päätöksestä, jossa kaikki vaihtoehdot olivat jollakin tavoin epämieluisia.",
+    "o": [
+     "Vaikeissa päätöksissä pyrin kuulemaan eri näkökulmat ennen lopullista ratkaisua.",
+     "Jouduin lopettamaan hankkeen, johon oli jo käytetty huomattavasti resursseja, koska sen perusteet olivat muuttuneet.",
+     "Päätöksenteko edellyttää toisinaan epämukavuutta, mutta perusteiden on oltava avoimesti kerrottavissa."
+    ],
+    "min": 9,
+    "kw": [
+     "päätöksenteko",
+     "vastuu"
+    ],
+    "br": [
+     [
+      "kuulemaan eri näkökulmat|perusteiden on oltava avoimesti",
+      "Avoimuus vahvistaa luottamusta. Miten johdatte muutosta organisaatiossa?",
+      "c"
+     ],
+     [
+      "lopettamaan hankkeen",
+      "Hankkeen lopettaminen vaatii rohkeutta. Miten johdatte muutosta organisaatiossa?",
+      "c"
+     ]
+    ],
+    "re": "Kuvailkaa päätöstä, sen perusteita ja seurauksia.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Miten johdatte muutosta, jota henkilöstö aluksi vastustaa?",
+    "o": [
+     "Muutos onnistuu parhaiten, kun henkilöstö otetaan mukaan suunnitteluun riittävän ajoissa.",
+     "Vastustuksen taustalla on usein epävarmuus, johon vastataan selkeällä viestinnällä ja kuuntelemisella.",
+     "Strategia jää paperille, ellei sen merkitystä kyetä kytkemään jokapäiväiseen työhön."
+    ],
+    "min": 10,
+    "kw": [
+     "muutosjohtaminen",
+     "strategia"
+    ],
+    "br": [
+     [
+      "otetaan mukaan suunnitteluun|selkeällä viestinnällä",
+      "Osallistaminen on olennaista. Onko teillä kysymyksiä meille lopuksi?",
+      "d"
+     ],
+     [
+      "strategia jää paperille",
+      "Käytäntöön vieminen ratkaisee. Onko teillä kysymyksiä meille lopuksi?",
+      "d"
+     ]
+    ],
+    "re": "Pohtikaa vastustuksen syitä ja keinoja sen kohtaamiseen.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Onko teillä kysymyksiä meille ennen haastattelun päättämistä?",
+    "o": [
+     "Haluaisin tietää, miten menestystä tässä tehtävässä mitataan ensimmäisen vuoden aikana.",
+     "Millaisia odotuksia hallituksella on tehtävän suhteen, ja missä järjestyksessä niitä painotetaan?",
+     "Kiitos haastattelusta; toivoisin vielä kuulevani, milloin päätös tehdään."
+    ],
+    "min": 8,
+    "kw": [
+     "menestys",
+     "odotus"
+    ],
+    "br": [
+     [
+      "miten menestystä|odotuksia hallituksella",
+      "Menestystä mitataan tuloksilla ja henkilöstön sitoutumisella. Ilmoitamme päätöksestä ensi viikolla.",
+      "end"
+     ],
+     [
+      "milloin päätös tehdään",
+      "Päätös tehdään ensi viikolla, ja ilmoitamme kaikille hakijoille henkilökohtaisesti.",
+      "end"
+     ]
+    ],
+    "re": "Kysykää tehtävän tavoitteista, odotuksista tai aikataulusta.",
+    "next": null
+   }
+  },
+  "end": "Kiitos haastattelusta. Olemme teihin yhteydessä päätöksen jälkeen."
+ }
+]
