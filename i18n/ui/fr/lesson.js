@@ -74,7 +74,7 @@
 "Quá đỉnh!":"On fire!",
 "Thiết bị này chưa nhận được giọng nói.":"Cet appareil ne reconnaît pas encore la voix.",
 "Tiến độ bài học":"Progression de la leçon",
-"Truyện":"Histoire",
+"Truyện":"Historique",
 "Trả lời câu hỏi":"Répondez à la question",
 "Trọng âm rơi vào âm tiết {n}/{m}":"L'accent tombe sur la syllabe {n} sur {m}",
 "Tuyệt!":"Super !",

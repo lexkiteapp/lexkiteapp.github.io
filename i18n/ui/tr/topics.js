@@ -9,7 +9,7 @@
 "Cohesive devices cho Writing Task 2: bổ sung, đối lập, nguyên nhân – kết quả, ví dụ, kết luận":"Yazma Görevi 2 için bağlayıcı araçlar: toplama, karşıtlık, neden ve sonuç, örnekler, sonuç",
 "Collocation band 7+":"Band 7+ eşdizimler",
 "Culture & Arts – bảo tàng, nghệ thuật, truyền thống":"Müzeler, sanat ve gelenekler",
-"Cách nêu ý kiến, rào đón (hedging) và phản biện trong Writing Task 2 & Speaking Part 3":"Yazma Görevi 2 ve Konuşma Bölüm 3'te fikir verme, korunma ve karşı tartışma",
+"Cách nêu ý kiến, rào đón (hedging) và phản biện trong Writing Task 2 & Speaking Part 3":"Yazma Görevi 2 ve Konuşma Bölüm 3'te fikir bildirme, ihtiyatlı ifade ve karşı argüman sunma",
 "Công nghệ thông tin":"Bilgi teknolojileri",
 "Cơ khí, điện, xây dựng, vật liệu, dây chuyền sản xuất, chất lượng…":"Mekanik, elektrik, inşaat, malzeme, üretim hatları, kalite…",
 "Cụm giới từ, tính từ + giới từ, collocation công sở, cụm cố định trong email – thông báo – hợp đồng":"Edat ifadeleri, sıfat + edat, iş sıralamaları, e-postalarda, bildirimlerde ve sözleşmelerde sabit ifadeler",

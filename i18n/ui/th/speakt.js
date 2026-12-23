@@ -50,7 +50,7 @@
 "Tin tức & Truyền thông":"ข่าวและสื่อ",
 "Tiếng ồn":"เสียงรบกวน",
 "Tiền bạc & Tiết kiệm":"เงินและการออม",
-"Trang web & Ứng dụng":"เว็บไซต์และแอพ",
+"Trang web & Ứng dụng":"เว็บไซต์และแอป",
 "Tranh ảnh & Nhiếp ảnh":"รูปภาพและการถ่ายภาพ",
 "Trò chơi điện tử":"วิดีโอเกม",
 "Trường học thời nhỏ":"สมัยเรียน",

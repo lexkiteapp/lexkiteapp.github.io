@@ -31,6 +31,6 @@
 "{w} đứng sau {a}, trước {b}.":"{w} berada setelah {a} dan sebelum {b}.",
 "{w} đứng đầu câu, trước {b}.":"{w} berada di awal kalimat, sebelum {b}.",
 "{w} – không có trong nghĩa câu.":"{w} – makna ini tidak ada dalam kalimat.",
-"Đã lưu vào ôn tập":"Tersimpan di ulasan",
+"Đã lưu vào ôn tập":"Tersimpan untuk ditinjau",
 });
 })(typeof self !== 'undefined' ? self : this);

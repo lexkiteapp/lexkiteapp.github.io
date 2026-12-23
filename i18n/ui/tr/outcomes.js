@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["tr"] = Object.assign(D["tr"] || {}, {
 "Bài viết dưới {m} từ – chưa chấm phần viết.":"Yazın {m} kelimeden kısa – yazma bölümü puanlanmadı.",
 "Bài viết mới có {n} từ. Nộp luôn chứ? Phần viết cần ít nhất {m} từ để được chấm.":"Yazında yalnızca {n} kelime var. Yine de gönderilsin mi? Yazma bölümünün puanlanması için en az {m} kelime gerekir.",
-"Bài đo đầu vào: nói + viết":"Başlangıç testi: speaking + writing",
+"Bài đo đầu vào: nói + viết":"Başlangıç testi: konuşma + yazma",
 "Bài đo: nói + viết (~12 phút)":"İlerleme testi: speaking + writing (~12 dk)",
 "Bạn mới nói {s} giây. Dừng thật chứ? Nói lâu hơn giúp đo chính xác hơn.":"Yalnızca {s} saniye konuştun. Şimdi durdurulsun mu? Daha uzun konuşmak sonucu daha doğru yapar.",
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"Başlat'a dokun, sonra yüksek sesle ve net konuş. Bitirince tekrar dokun.",
@@ -39,7 +39,7 @@
 "Trôi chảy":"Akıcılık",
 "Từ đã viết":"Yazılan kelimeler",
 "Từ/phút khi nói":"Dakikadaki kelime sayısı (konuşma)",
-"Viết bằng tiếng Anh, 80–150 từ. Không dùng công cụ dịch – bài đo là để so với chính bạn.":"İngilizce yaz, 80–150 kelime. Çeviri aracı kullanma – bu test seni kendinle kıyaslar.",
+"Viết bằng tiếng Anh, 80–150 từ. Không dùng công cụ dịch – bài đo là để so với chính bạn.":"İngilizce yazın, 80–150 kelime. Çeviri aracı kullanmayın – bu test sizi kendinizle kıyaslar.",
 "Viết một đoạn (10 phút)":"Bir paragraf yaz (10 dakika)",
 "Viết trong 10 phút":"10 dakika yaz",
 "Vốn từ":"Kelime dağarcığı",

@@ -24,6 +24,6 @@
 "Xong mục tiêu hôm nay!":"Target hari ini tercapai!",
 "Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé":"Gambar tersimpan – tautan disalin, tempel di postinganmu",
 "🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 Seorang teman mengundangmu! Dapatkan +{xp} XP dan 1 pelindung rentetan",
-"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 {n} temanmu yang diundang selesai pelajaran pertama – kamu dapat +{xp} XP dan 1 pelindung rentetan",
+"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 {n} temanmu yang diundang selesai pelajaran pertama – kamu dapat +{xp} XP dan 1 pembeku rentetan",
 });
 })(typeof self !== 'undefined' ? self : this);

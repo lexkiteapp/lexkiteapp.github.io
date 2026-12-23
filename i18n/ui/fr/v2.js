@@ -114,7 +114,7 @@
 "{n} bộ":"{n} séries",
 "Ôn ngắt quãng đang bật":"Répétition espacée active",
 "Ôn tập hằng ngày":"Révision quotidienne",
-"Đang luyện":"En cours",
+"Đang luyện":"En apprentissage",
 "Điểm":"NOTE",
 "Điểm dự đoán":"Score estimé",
 "Đáp án đúng:":"Bonne réponse :",

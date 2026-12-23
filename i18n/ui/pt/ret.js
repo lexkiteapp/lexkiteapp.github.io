@@ -38,7 +38,7 @@
 "Lá thu":"Folha de outono",
 "Lâu quá mới gặp! Mình bắt đầu lại thật nhẹ nhàng, chỉ vài phút thôi.":"Quanto tempo! Vamos recomeçar com calma, só alguns minutos.",
 "Lịch {m}: đã giữ chuỗi {n} ngày":"{m} calendário: sequência mantida em {n} dias",
-"Lỡ một ngày? Lượt đóng băng tự giữ chuỗi cho bạn.":"Perdeu um dia? Um congelamento contínuo mantém isso para você automaticamente.",
+"Lỡ một ngày? Lượt đóng băng tự giữ chuỗi cho bạn.":"Perdeu um dia? Um congelamento de sequência a mantém para você automaticamente.",
 "Lửa":"Fogo",
 "Mốc tiếp theo: {n} ngày":"Próxima meta: {n} dias",
 "Mỗi mốc 3, 7, 14, 30… ngày được 1 rương quà.":"Cada marco – 3, 7, 14, 30… dias – ganha um baú de presentes.",

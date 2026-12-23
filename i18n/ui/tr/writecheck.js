@@ -90,7 +90,7 @@
 "“Agree / disagree” là ĐỘNG TỪ, không dùng với am/is/are: I agree (không phải I am agree).":"“Agree / disagree” FİİLDİR, bu yüzden am/is/are ile kullanılmaz: I agree (I am agree değil).",
 "“agree” là động từ":"“agree” bir fiildir",
 "“could of” → “could have”":"“could of” → “could have”",
-"“could’ve / should’ve” nghe giống “of” nhưng phải viết là HAVE: could have + V3 (could have done).":"“could’ve / should’ve”, “of” gibi ses çıkarır, ancak HAVE: could have + geçmiş katılımcı (could have done) şeklinde yazılır.",
+"“could’ve / should’ve” nghe giống “of” nhưng phải viết là HAVE: could have + V3 (could have done).":"“could’ve / should’ve”, “of” gibi duyulur, ancak HAVE ile yazılır: could have + geçmiş ortaç (could have done).",
 "“than” trong so sánh":"Karşılaştırmada “than”",
 "✍️ Soát lỗi viết":"✍️ Yazım denetimi",
 });

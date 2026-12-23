@@ -66,7 +66,7 @@
 "Đã tìm {a}/{b} từ của bạn":"Kelimelerinin {b} tanesinden {a} tanesi bulundu",
 "Đúng {a}/{b} từ":"{b} kelimenin {a} tanesi doğru",
 "Đúng ở lượt {n}/6!":"{n}/6 denemede çözüldü!",
-"Đúng! Từ của bạn":"Doğru! Senin kelimelerinden biri",
+"Đúng! Từ của bạn":"Doğru! Kelimelerinizden biri",
 "Độ chính xác {n}%":"Doğruluk %{n}",
 "điểm":"puan",
 "đúng chỗ":"doğru yerde",

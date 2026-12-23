@@ -4,7 +4,7 @@
 "Câu cần có từ “{w}”.":"文に「{w}」を入れましょう。",
 "Câu tốt!":"いい文ですね！",
 "Câu đã sửa":"直した文",
-"Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!":"5問のレッスン（約1分）で{n}日の連続記録を取り戻そう 🔥",
+"Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!":"5問のレッスン（約1分）で{n}日のストリークを取り戻そう 🔥",
 "Làm bài 5 câu để cứu chuỗi":"5問のレッスンで連続記録を救おう",
 "Micro chưa bật – chuyển sang xếp câu.":"マイクがオフです。文の並べ替えに切り替えます。",
 "Nghe lại mình":"自分の声を聞く",

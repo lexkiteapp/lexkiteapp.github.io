@@ -1,7 +1,7 @@
 /* UI ko – league (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ko"] = Object.assign(D["ko"] || {}, {
 "2–20 ký tự":"2~20자",
-"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"하위 5명의 학습자는 한 단계 아래로 이동합니다(실버 리그부터 적용되며 그룹 규모가 충분히 크면 위로 올라갑니다).",
+"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"하위 5명의 학습자는 한 단계 아래로 내려갑니다(그룹 규모가 충분히 클 때 실버 리그부터 적용).",
 "An toàn":"안전",
 "Biệt danh hiển thị trên bảng 30 người tuần này (2–20 ký tự).":"이번주 30인 게시판에 표시되는 닉네임(2~20자)입니다.",
 "Biệt danh phải từ 2–20 ký tự, không chứa ký tự lạ hoặc liên kết web.":"닉네임은 이상한 기호나 웹 링크가 없어야 하며 2~20자여야 합니다.",
@@ -61,7 +61,7 @@
 "Top {n} giữ hạng":"상위 {n}명 유지:",
 "Top {n} lên":"상위 {n}명 승급",
 "Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và chuyển xuống {tier}. Tuần mới, khởi đầu mới – học đều mỗi ngày là đủ.":"지난주에는 {xp} XP로 #{rank}/{of}위를 기록해 {tier}(으)로 이동했어요. 새로운 한 주, 새로운 시작이에요. 매일 조금씩이면 충분해요.",
-"Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và tiếp tục giữ vững {tier}.":"지난 주에 #{rank}/{of}을(를) 완료하고 {xp} XP를 획득했으며 {tier}에서 순위를 유지했습니다.",
+"Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và tiếp tục giữ vững {tier}.":"지난주에 {xp} XP로 #{rank}/{of}위를 기록하고 {tier} 순위를 유지했어요.",
 "Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và đã thăng hạng lên {tier}!":"지난 주에 #{rank}/{of}을(를) 완료하고 {xp} XP를 획득하여 {tier}로 승급하셨습니다!",
 "Tích lũy XP":"XP 획득",
 "Tích lũy XP qua mọi hoạt động: ôn thẻ từ vựng FSRS (+10–15 XP), đọc bài (+10–20 XP), làm trắc nghiệm, luyện thi.":"FSRS 어휘 카드 검토(+10-15 XP), 기사 읽기(+10-20 XP), 퀴즈 풀기, 모의 테스트 등 모든 활동을 통해 XP를 획득하세요.",

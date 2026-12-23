@@ -22,7 +22,7 @@
 "Có {n} câu trả lời hơi ngắn – hãy trả lời đầy đủ hơn: thêm một lý do (because…) hoặc một ví dụ (for example…).":"{n} 你的答案有点短 - 回答更完整：添加一个原因（因为......）或一个例子（for example…）。",
 "Cụm từ nên nhớ":"值得记住的短语",
 "Danh từ không đếm được (information, advice…) không thêm -s.":"不可数名词 (information, advice…) 不带 -s。",
-"Dùng dịch vụ của trình duyệt (âm thanh được gửi đi để nhận dạng)":"使用浏览器的语音服务（您的音频被发送出去以供识别）",
+"Dùng dịch vụ của trình duyệt (âm thanh được gửi đi để nhận dạng)":"再打一次",
 "Dùng nhận dạng giọng nói của hệ thống (âm thanh được gửi đi để nhận dạng)":"使用系统语音识别（你的音频会被发送出去进行识别）",
 "Dùng thêm từ nối như because, so, however, for example để câu trả lời liền mạch như bài thi band cao.":"使用“因为”、“所以”、“但是”等连接词，这样你的答案就会像高频段答案一样流畅。",
 "Dừng nghe":"停止聆听",

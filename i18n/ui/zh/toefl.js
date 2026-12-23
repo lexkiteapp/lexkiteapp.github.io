@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["zh"] = Object.assign(D["zh"] || {}, {
 "(tự đánh giá)":"（自评）",
 "4 phần · {n} dạng bài · khoảng 90 phút":"4 个部分 · {n} 种题型 · 约 90 分钟",
-"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>学术文章：</b>问题遵循段落顺序；对于 NOT/EXCEPT 问题，删除提到的选项。",
+"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>学术文章：</b>问题按段落顺序出现；对于 NOT/EXCEPT 题，排除文中提到的选项。",
 "<b>Complete the Words:</b> đọc cả câu trước khi điền – loại từ, thì và số ít/số nhiều thường quyết định đáp án.":"<b>完成单词：</b>首先阅读整个句子 - 词类、时态和单复数通常决定答案。",
 "<b>Listening:</b> ghi chú từ khóa, chú ý từ nối (however, so, actually) – đáp án thường nằm ngay sau chúng.":"<b>听力：</b>记下关键词并注意信号词（however, so, actually）——答案通常紧随其后。",
 "<b>Speaking:</b> Listen and Repeat chấm độ chính xác; Interview cần trả lời trực tiếp, có lý do và ví dụ.":"<b>口语：</b> Listen and Repeat奖励准确性；面试时，直接用理由和例子回答。",
@@ -93,7 +93,7 @@
 "Đã ghi âm – nghe lại và so với câu trả lời mẫu.":"记录 - 回放并将其与示例答案进行比较。",
 "Đạt {a}/{b} tiêu chí":"满足 {a}/{b} 标准",
 "Đề":"试卷",
-"Đề {n}":"提示{n}",
+"Đề {n}":"题目 {n}",
 "Định dạng mới từ 21/01/2026":"自 2026 年 1 月 21 日起采用新格式",
 "Đọc bài học thuật; câu hỏi chi tiết, phủ định, suy luận, từ vựng trong ngữ cảnh và mục đích tu từ.":"阅读一篇学术文章；事实问题、否定事实问题、推理问题、上下文词汇问题和修辞目的问题。",
 "Đọc thông báo, email, tờ rơi, tin nhắn đời thường và trả lời câu hỏi trắc nghiệm.":"阅读日常通知、电子邮件、传单和短信，然后回答多项选择题。",

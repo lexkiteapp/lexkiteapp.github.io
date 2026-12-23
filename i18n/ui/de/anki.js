@@ -43,7 +43,7 @@
 "Mở thông báo tải xuống hoặc ứng dụng Tệp, chạm vào file và chọn AnkiDroid.":"Öffnen Sie die Download-Benachrichtigung oder die Dateien-App, tippen Sie auf die Datei und wählen Sie AnkiDroid.",
 "Mở trong Anki":"In Anki öffnen",
 "Mở ứng dụng Tệp → Tải về, chạm vào file → nút Chia sẻ → AnkiMobile.":"Öffnen Sie die Dateien-App → Downloads, tippen Sie auf die Datei → Teilen → AnkiMobile.",
-"Nghĩa":"Bedeutung",
+"Nghĩa":"Bedeutung ansehen",
 "Nghĩa câu ví dụ":"Übersetzung des Beispiels",
 "Nhập qua File → Import, kiểu thẻ Basic.":"Import über File → Import als Basic-Karten.",
 "Nhập {n} từ":"{n} Wörter importieren",

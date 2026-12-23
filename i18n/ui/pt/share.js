@@ -24,6 +24,6 @@
 "Xong mục tiêu hôm nay!":"Meta de hoje concluída!",
 "Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé":"Imagem salva – link copiado, cole na sua publicação",
 "🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 Um amigo convidou você! Ganhe +{xp} XP e 1 proteção de sequência",
-"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 {n} dos seus amigos convidados terminaram a primeira lição – você ganha +{xp} XP e 1 proteção de sequência",
+"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 {n} dos seus amigos convidados terminaram a primeira lição – você ganha +{xp} XP e 1 congelamento de sequência",
 });
 })(typeof self !== 'undefined' ? self : this);
