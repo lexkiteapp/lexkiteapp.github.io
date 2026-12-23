@@ -14,6 +14,7 @@
     { "id": "stale-main", "builtin": "stale-main", "when": ["always"] },
     { "id": "no-conflict-markers", "when": ["always"], "cmd": ["node", "scripts/test/no-conflict-markers.mjs"] },
     { "id": "json-dupkeys", "when": ["always"], "cmd": ["node", "scripts/test/json-dupkeys.mjs"] },
+    { "id": "static-refs", "when": ["web/**/*.html", "web/**/*.css", "web/sw.js", "scripts/test/static-refs*"], "cmd": ["node", "scripts/test/static-refs.mjs"] },
     { "id": "gen-pr-clean", "when": ["always"], "cmd": ["node", "scripts/test/gen-pr-clean.mjs"] },
     { "id": "workflow-yaml", "when": [".github/**"], "cmd": ["node", "scripts/test/workflow-yaml.mjs"] },
     { "id": "ci-policy", "when": [".github/**"], "cmd": ["node", "scripts/test/ci-policy.mjs"] },
