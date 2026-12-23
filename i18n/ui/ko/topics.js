@@ -9,7 +9,7 @@
 "Cohesive devices cho Writing Task 2: bổ sung, đối lập, nguyên nhân – kết quả, ví dụ, kết luận":"쓰기 작업 2를 위한 응집력 있는 장치: 추가, 대조, 원인과 결과, 예, 결론",
 "Collocation band 7+":"밴드 7+ 연어",
 "Culture & Arts – bảo tàng, nghệ thuật, truyền thống":"박물관, 예술, 전통",
-"Cách nêu ý kiến, rào đón (hedging) và phản biện trong Writing Task 2 & Speaking Part 3":"글쓰기 과제 2와 말하기 파트 3에서 의견 제시, 회피, 반론하기",
+"Cách nêu ý kiến, rào đón (hedging) và phản biện trong Writing Task 2 & Speaking Part 3":"글쓰기 과제 2와 말하기 파트 3에서 의견 제시, 완곡한 표현(헤징), 반론하기",
 "Công nghệ thông tin":"정보 기술",
 "Cơ khí, điện, xây dựng, vật liệu, dây chuyền sản xuất, chất lượng…":"기계, 전기, 건축, 자재, 생산라인, 품질…",
 "Cụm giới từ, tính từ + giới từ, collocation công sở, cụm cố định trong email – thông báo – hợp đồng":"전치사구, 형용사 + 전치사, 비즈니스 연어, 이메일, 공지 및 계약의 고정 문구",

@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ar"] = Object.assign(D["ar"] || {}, {
 "Báo lỗi thẻ này":"الإبلاغ عن هذه البطاقة",
 "Chia sẻ thẻ":"شارك البطاقة",
-"Chuẩn như người bản xứ! {p}%":"تماما مثل مواطن! {p}%",
+"Chuẩn như người bản xứ! {p}%":"تمامًا مثل متحدث أصلي! {p}%",
 "Chép link":"نسخ الرابط",
 "Chưa giống lắm ({p}%). Nghe từ tốn rồi nói lại nhé.":"ليس بعد ({p}%). استمع ببطء، ثم قلها مرة أخرى.",
 "Câu người bản xứ hay nói, kèm tình huống dùng và câu nên tránh. Chạm thẻ để lật.":"العبارات التي يستخدمها المواطنون الأصليون حقًا، مع تحديد متى يستخدمونها وما يجب تجنبه. اضغط على البطاقة لقلبها.",

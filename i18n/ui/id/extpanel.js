@@ -5,11 +5,11 @@
 "Không bật được AI trên máy – thử lại sau.":"Tidak dapat mengaktifkan AI di perangkat – coba lagi nanti.",
 "Ngôn ngữ nhận diện → ngôn ngữ dịch":"Bahasa terdeteksi → bahasa terjemahan",
 "Đoạn này đã là tiếng Anh – nghe, tra từng từ hoặc xem giải thích sâu bên dưới.":"Teks ini sudah dalam bahasa Inggris – dengarkan, cari arti kata, atau dapatkan penjelasan mendalam di bawah.",
-"Đoạn này đã ở ngôn ngữ của bạn nên được dịch sang tiếng Anh.":"Teks ini sudah dalam bahasa Anda, jadi diterjemahkan ke bahasa Inggris.",
+"Đoạn này đã ở ngôn ngữ của bạn nên được dịch sang tiếng Anh.":"Teks ini sudah dalam bahasamu, jadi diterjemahkan ke bahasa Inggris.",
 "⚡ Bật AI trên máy (miễn phí, riêng tư)":"⚡ Aktifkan AI di perangkat (gratis, privat)",
 "✓ AI trên máy đã sẵn sàng":"✓ AI di perangkat sudah siap",
 "⬇️ Đang tải AI trên máy… {pct}%":"⬇️ Mengunduh AI di perangkat… {pct}%",
 "🎁 Còn {n} lượt AI miễn phí hôm nay":"🎁 Tersisa {n} penjelasan AI gratis hari ini",
-"💻 AI trên máy – riêng tư, không gửi đi đâu":"💻 AI di perangkat – privat, tidak ada data yang keluar dari perangkat Anda",
+"💻 AI trên máy – riêng tư, không gửi đi đâu":"💻 AI di perangkat – privat, tidak ada data yang keluar dari perangkatmu",
 });
 })(typeof self !== 'undefined' ? self : this);

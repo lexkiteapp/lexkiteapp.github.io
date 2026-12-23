@@ -31,7 +31,7 @@
 "Hôm nay đã học":"오늘 학습 완료",
 "Học 1 ngày = 1 bông tuyết":"1 연구일 = 눈송이 1개",
 "Học 1 ngày = 1 cánh hoa":"1 연구일 = 꽃잎 1개",
-"Học 1 ngày = 1 lá":"1 연구일 = 1 잎",
+"Học 1 ngày = 1 lá":"학습한 날 1일 = 잎 1장",
 "Học 1 ngày = 1 mảnh":"하루 학습 = 조각 1개",
 "Khung {name}":"{name} 프레임",
 "Không sao cả! Một bài nhỏ là bạn đã trở lại nhịp học rồi.":"괜찮아요! 짧은 레슨 하나면 학습 리듬을 되찾을 수 있어요.",

@@ -24,7 +24,7 @@
 "Chẩn đoán nhanh":"Hızlı teşhis",
 "Chỉ 5 phút mỗi ngày là giữ được chuỗi ngày.":"Günde sadece 5 dakika serini canlı tutar.",
 "Chỉ số sẵn sàng":"Hazırlık endeksi",
-"Chọn chữ":"Harf seçin",
+"Chọn chữ":"Aday harfler",
 "Chọn ngôn ngữ giao diện":"Dil seç",
 "Chọn ngôn ngữ giải nghĩa":"Hedef dilleri seç",
 "Chọn ngôn ngữ học":"Dil seç",

@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ko"] = Object.assign(D["ko"] || {}, {
 "Bài viết dưới {m} từ – chưa chấm phần viết.":"글이 {m}단어 미만이라 쓰기 부분은 채점되지 않았어요.",
 "Bài viết mới có {n} từ. Nộp luôn chứ? Phần viết cần ít nhất {m} từ để được chấm.":"글이 {n}단어밖에 안 돼요. 그래도 제출할까요? 쓰기는 {m}단어 이상이어야 채점돼요.",
-"Bài đo đầu vào: nói + viết":"시작 점검: speaking + writing",
+"Bài đo đầu vào: nói + viết":"시작 점검: 말하기 + 쓰기",
 "Bài đo: nói + viết (~12 phút)":"진도 점검: speaking + writing (약 12분)",
 "Bạn mới nói {s} giây. Dừng thật chứ? Nói lâu hơn giúp đo chính xác hơn.":"{s}초밖에 말하지 않았어요. 지금 멈출까요? 더 오래 말할수록 결과가 더 정확해요.",
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"시작을 누르고 크고 또렷하게 말하세요. 끝나면 다시 눌러 주세요.",

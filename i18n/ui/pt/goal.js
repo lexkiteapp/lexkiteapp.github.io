@@ -11,7 +11,7 @@
 "Làm bài kiểm tra trình độ":"Fazer o teste de nível",
 "Làm một bài thi thử để Lexkite ước tính điểm hiện tại, mức sẵn sàng và kỹ năng cần luyện.":"Faça um simulado para o Lexkite estimar sua pontuação atual, sua prontidão e as habilidades a praticar.",
 "Phần 3–4: bám ý người nói":"Partes 3–4: acompanhe o falante",
-"Task 2: liên kết ý":"Task 2: coesão",
+"Task 2: liên kết ý":"Tarefa 2: coesão",
 "Thi thử ngay":"Fazer simulado agora",
 "Thi thử ngay tuần này để đo điểm":"Faça um simulado esta semana para medir sua pontuação",
 "Thi thử tiếp theo: {date}":"Próximo simulado: {date}",

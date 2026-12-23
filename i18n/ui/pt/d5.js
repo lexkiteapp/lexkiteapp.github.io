@@ -5,7 +5,7 @@
 "Gần đúng rồi – chỉ lệch vài chữ cái, nhìn kỹ cách viết.":"Quase – só uma ou duas letras diferentes; olhe bem a ortografia.",
 "Quy tắc chưa chắc – nhìn dấu hiệu trong câu (thì, chủ ngữ) trước khi chọn.":"A regra ainda não está firme – procure a pista na frase (tempo, sujeito) antes de escolher.",
 "Tai chưa quen âm này – nghe lại chậm rồi gõ từng âm.":"Seu ouvido ainda não se acostumou com este som – ouça devagar e digite som por som.",
-"Từ này đúng nghĩa nhưng chưa đúng chỗ – xem từ đi cùng với nó trong câu.":"A palavra tem o sentido certo, mas não é o lugar dela – veja quais palavras a acompanham na frase.",
+"Từ này đúng nghĩa nhưng chưa đúng chỗ – xem từ đi cùng với nó trong câu.":"A palavra tem o sentido certo, mas não está no lugar certo – veja quais palavras a acompanham na frase.",
 "Vì sao:":"Por quê:",
 "Đáp án nằm ngay trong bài – tìm câu chứa nó rồi mới chọn.":"A resposta está no texto – encontre a frase que a contém antes de escolher.",
 });

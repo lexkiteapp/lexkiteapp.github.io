@@ -11,7 +11,7 @@
 "Làm bài kiểm tra trình độ":"Hacer la prueba de nivel",
 "Làm một bài thi thử để Lexkite ước tính điểm hiện tại, mức sẵn sàng và kỹ năng cần luyện.":"Haz un examen de prueba para que Lexkite estime tu puntuación actual, tu preparación y las destrezas que debes practicar.",
 "Phần 3–4: bám ý người nói":"Partes 3–4: sigue al hablante",
-"Task 2: liên kết ý":"Task 2: cohesión",
+"Task 2: liên kết ý":"Tarea 2: cohesión",
 "Thi thử ngay":"Examen de prueba ya",
 "Thi thử ngay tuần này để đo điểm":"Haz un examen de prueba esta semana para medir tu nivel",
 "Thi thử tiếp theo: {date}":"Próximo examen de prueba: {date}",

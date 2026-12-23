@@ -6,7 +6,7 @@
 "Bài giảng, lịch sử, tâm lý, triết học":"Kuliah, sejarah, psikologi, filsafat",
 "Bài hát, truyện thiếu nhi, từ đơn giản":"Lagu, cerita anak, kata-kata sederhana",
 "Bài nói kiểu TED":"Ceramah ala TED",
-"Bản tin chậm, thời sự dễ hiểu":"Berita berkecepatan lambat, peristiwa terkini yang mudah dipahami",
+"Bản tin chậm, thời sự dễ hiểu":"Berita dengan tempo pelan, peristiwa terkini yang mudah dipahami",
 "Bấm A ở đầu đoạn, B ở cuối đoạn để lặp.":"Ketuk A di awal bagian dan B di akhirnya untuk mengulangnya.",
 "Bộ lọc":"Filter",
 "Chào hỏi, mua sắm, hỏi đường, nói chuyện nhỏ":"Salam, belanja, bertanya arah, ngobrol santai",

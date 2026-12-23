@@ -18,7 +18,7 @@
 "Trạng từ tần suất {adv} đứng sau {be}.":"L’adverbe de fréquence {adv} se place après {be}.",
 "Trật tự từ trong câu":"L’ordre des mots dans cette phrase",
 "Từ bổ nghĩa đứng trước từ chính: {ab}, không nói {ba}.":"Le mot qui décrit se place avant le mot principal : {ab}, et non {ba}.",
-"Từ mới":"Nouveau mot",
+"Từ mới":"Nouveaux mots",
 "Từ: {w}":"Mot : {w}",
 "Viết đúng là {r}, không phải {w}.":"L’orthographe correcte est {r}, pas {w}.",
 "Vì sao các từ còn lại sai":"Pourquoi les autres mots sont faux",

@@ -96,7 +96,7 @@
 "{n} hội thoại":"{n} diálogos",
 "{n}/{m} đã thêm":"{n}/{m} adicionadas",
 "Ôn lỗi":"Corrigir erros",
-"Ôn lỗi trước bài mới":"Revise seus erros",
+"Ôn lỗi trước bài mới":"Corrija primeiro as palavras fracas",
 "Đang nghe bạn nói…":"Ouvindo você…",
 "Đáp án của bạn":"Sua resposta",
 "Đây là gì?":"O que é isto?",

@@ -1,7 +1,7 @@
 /* UI id – share (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["id"] = Object.assign(D["id"] || {}, {
 "Bài đăng 1:1":"Postingan 1:1",
-"Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Kamu dan temanmu sama-sama dapat +{xp} XP dan 1 pelindung rentetan saat dia menyelesaikan pelajaran pertama",
+"Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Kamu dan temanmu sama-sama dapat +{xp} XP dan 1 pembeku rentetan saat dia menyelesaikan pelajaran pertama",
 "Can-do đạt":"Can-do tercapai",
 "Chia sẻ":"Bagikan",
 "Chia sẻ chứng nhận Can-do":"Bagikan sertifikat Can-do",
@@ -24,6 +24,6 @@
 "Xong mục tiêu hôm nay!":"Target hari ini tercapai!",
 "Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé":"Gambar tersimpan – tautan disalin, tempel di postinganmu",
 "🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 Seorang teman mengundangmu! Dapatkan +{xp} XP dan 1 pelindung rentetan",
-"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 {n} temanmu yang diundang selesai pelajaran pertama – kamu dapat +{xp} XP dan 1 pelindung rentetan",
+"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 {n} temanmu yang diundang selesai pelajaran pertama – kamu dapat +{xp} XP dan 1 pembeku rentetan",
 });
 })(typeof self !== 'undefined' ? self : this);

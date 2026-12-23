@@ -3,7 +3,7 @@
 "Bật âm":"Ativar som",
 "Bật/tắt âm":"Ativar/silenciar som",
 "CHẠM":"TOCAR",
-"Chuẩn!":"Na mosca!",
+"Chuẩn!":"Spot on!",
 "Chuỗi thắng":"Sequência de vitórias",
 "Chưa có trong từ của bạn":"Ainda não está nas suas palavras",
 "Chưa phải từ tiếng Anh":"Não é uma palavra em inglês",
