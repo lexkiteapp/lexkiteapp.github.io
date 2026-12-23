@@ -4,7 +4,7 @@
 "Bảng tính Excel (.xlsx)":"جدول Excel (.xlsx)",
 "Danh sách từ khổ A4 – trong hộp in chọn “Lưu thành PDF”":"قائمة كلمات بحجم A4 – اختر «حفظ بتنسيق PDF» في نافذة الطباعة",
 "Dữ liệu của bạn":"بياناتك",
-"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị giam giữ.":"بياناتك ملكك – صدّرها في أي وقت دون قيود.",
+"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị ràng buộc.":"بياناتك ملكك – صدّرها في أي وقت دون قيود.",
 "Gói .apkg, văn bản Anki hoặc CSV":"حزمة ‎.apkg أو نص Anki أو CSV",
 "In / Lưu PDF":"طباعة / حفظ PDF",
 "Lần ôn tới":"المراجعة التالية",

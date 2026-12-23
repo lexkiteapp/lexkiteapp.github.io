@@ -1,6 +1,6 @@
 ---
 title: "Cách Viết CV Tiếng Anh Chuẩn ATS: Mẫu Đẹp và Động Từ Hành Động"
-description: "Hướng dẫn cách viết cv tiếng anh chuẩn ats từ A-Z: vượt qua bộ lọc tự động, cấu trúc chuẩn quốc tế, bảng động từ hành động mạnh mẽ và các lỗi cần tránh."
+description: "Hướng dẫn cách viết cv tiếng Anh chuẩn ats từ A-Z: vượt qua bộ lọc tự động, cấu trúc chuẩn quốc tế, bảng động từ hành động mạnh mẽ và các lỗi cần tránh."
 slug: cach-viet-cv-tieng-anh-chuan-ats
 lang: vi
 translationKey: viet-cv-tieng-anh-chuan-ats
@@ -16,7 +16,7 @@ status: ready
 qualityScore: 95
 ---
 
-Khi ứng tuyển vào các tập đoàn đa quốc gia, công ty công nghệ lớn hoặc nộp hồ sơ xin học bổng du học, hồ sơ của bạn thường không đến thẳng tay người quản lý tuyển dụng. Trước khi một chuyên viên nhân sự đọc hồ sơ, CV của bạn phải vượt qua hệ thống quét tự động có tên là **ATS (Applicant Tracking System)**. Nếu không biết **cách viết cv tiếng anh chuẩn ats**, nhiều hồ sơ ứng viên sẽ bị loại ngay từ vòng quét đầu tiên chỉ vì định dạng lỗi hoặc thiếu từ khóa cốt lõi, dù ứng viên có năng lực chuyên môn rất tốt.
+Khi ứng tuyển vào các tập đoàn đa quốc gia, công ty công nghệ lớn hoặc nộp hồ sơ xin học bổng du học, hồ sơ của bạn thường không đến thẳng tay người quản lý tuyển dụng. Trước khi một chuyên viên nhân sự đọc hồ sơ, CV của bạn phải vượt qua hệ thống quét tự động có tên là **ATS (Applicant Tracking System)**. Nếu không biết **cách viết cv tiếng Anh chuẩn ats**, nhiều hồ sơ ứng viên sẽ bị loại ngay từ vòng quét đầu tiên chỉ vì định dạng lỗi hoặc thiếu từ khóa cốt lõi, dù ứng viên có năng lực chuyên môn rất tốt.
 
 Một bản CV tiếng Anh chuyên nghiệp không đòi hỏi thiết kế đồ họa hoa mỹ hay màu sắc sặc sỡ. Ngược lại, điều các thuật toán ATS và nhà tuyển dụng quốc tế đánh giá cao nhất là cấu trúc rõ ràng, nội dung súc tích, định dạng tương thích và các động từ hành động (*Action Verbs*) thể hiện kết quả định lượng cụ thể. Để làm giàu thêm vốn từ chuyên môn cho hồ sơ, bạn có thể tham khảo [từ vựng tiếng Anh theo chủ đề](/tu-vung/) của chúng tôi.
 
@@ -32,7 +32,7 @@ Cơ chế xử lý của hệ thống ATS bao gồm 3 bước chính:
 
 ![Thẻ học smartLearn trên Lexkite cho cụm come up with kèm nghĩa ví dụ và mẹo nhớ](media:practice-learn "Thẻ học smartLearn với ví dụ và mẹo nhớ giúp ghi nhớ các động từ hành động chuẩn xác")
 
-## Hướng dẫn cách viết cv tiếng anh chuẩn ats chi tiết từng phần
+## Hướng dẫn cách viết cv tiếng Anh chuẩn ats chi tiết từng phần
 
 Một bản CV tiếng Anh chuẩn quốc tế dành cho thị trường chuyên nghiệp thường tuân theo cấu trúc thời gian đảo ngược (*Reverse-Chronological Format*) với các phần cố định sau:
 

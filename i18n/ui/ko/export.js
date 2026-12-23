@@ -4,7 +4,7 @@
 "Bảng tính Excel (.xlsx)":"Excel 스프레드시트 (.xlsx)",
 "Danh sách từ khổ A4 – trong hộp in chọn “Lưu thành PDF”":"A4 단어 목록 – 인쇄 창에서 “PDF로 저장” 선택",
 "Dữ liệu của bạn":"내 데이터",
-"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị giam giữ.":"데이터는 당신의 것 – 언제든 내보낼 수 있고 묶이지 않아요.",
+"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị ràng buộc.":"데이터는 당신의 것 – 언제든 내보낼 수 있고 묶이지 않아요.",
 "Gói .apkg, văn bản Anki hoặc CSV":".apkg 패키지, Anki 텍스트 또는 CSV",
 "In / Lưu PDF":"인쇄 / PDF 저장",
 "Lần ôn tới":"다음 복습",

@@ -42,7 +42,7 @@ Lặp lại ngắt quãng (tiếng Anh: *spaced repetition*) là cách ôn một
 
 Nó đối lập với **học dồn** (*cramming*): đọc đi đọc lại cùng một nội dung trong một buổi, thường là đêm trước hôm kiểm tra. Học dồn giúp bạn qua bài kiểm tra ngày mai, nhưng phần lớn kiến thức trôi đi chỉ sau ít ngày.
 
-## Vì sao ôn cách quãng lại hiệu quả hơn
+## Vì sao ôn ngắt quãng lại hiệu quả hơn
 
 Có ba cơ chế tâm lý học được nghiên cứu rộng rãi giải thích điều này.
 

@@ -7,7 +7,7 @@
 "Làm lại {n} lỗi sai vừa rồi":"Refaites vos {n} erreurs récentes",
 "Phần yếu nhất – 15 phút, làm xong xem lời giải":"Votre point le plus faible : 15 minutes, puis lisez les corrections",
 "Phần yếu thứ hai – 10 phút, làm xong xem lời giải":"Votre deuxième point faible : 10 minutes, puis lisez les corrections",
-"Tự nhớ lại đáp án – ôn cách quãng trong Sổ lỗi sai":"Retrouvez chaque réponse de mémoire : révision espacée dans votre carnet d’erreurs",
+"Tự nhớ lại đáp án – ôn ngắt quãng trong Sổ lỗi sai":"Retrouvez chaque réponse de mémoire : révision espacée dans votre carnet d’erreurs",
 "Xem dạng câu hỏi yếu nhất":"Voir votre type de question le plus faible",
 "mục tiêu {b}":"objectif {b}",
 "Đặt ngày thi & mục tiêu":"Fixez la date d’examen et votre objectif",
