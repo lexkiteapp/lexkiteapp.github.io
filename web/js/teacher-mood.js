@@ -72,7 +72,7 @@
     if (ms && LS.get('lk.d10ms') !== String(n)) { LS.set('lk.d10ms', String(n)); return { ctx: 'ms', n }; }
     if (!ds.has(dkey(now))) {
       let gap = 0; const d = new Date(now); for (let i = 1; i <= 800; i++) { d.setDate(d.getDate() - 1); if (ds.has(dkey(d))) { gap = i; break; } }
-      const ep = LS.get('lk.d10gap'), key = dkey(new Date(now.getTime() - gap * 864e5));
+      const ep = LS.get('lk.d10gap'), key = dkey(d); // d = ngày học gần nhất (vòng trên đã lùi theo lịch)
       let prior = 0; if (gap === 2) { const e = new Date(now); e.setDate(e.getDate() - 2); while (ds.has(dkey(e)) && prior < 400) { prior++; e.setDate(e.getDate() - 1); } }
       const lost = gap === 2 && prior >= 2; // lỡ chuỗi: hôm nay + hôm qua trống, trước đó ≥ 2 ngày học liền (tính tại chỗ, không phụ thuộc App.streakLost)
       if ((lost || gap >= 3) && ep !== key) { LS.set('lk.d10gap', key); return { ctx: lost ? 'lost' : gap >= 14 ? 'back14' : gap >= 7 ? 'back7' : 'back3' }; }

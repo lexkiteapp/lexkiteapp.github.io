@@ -37,7 +37,7 @@
   function stats(acc) {
     const A = g.App || {}, s = A.state || {}, Co = g.Core || {}, key = x => (Co.todayKey ? Co.todayKey(x) : new Date(x).toISOString().slice(0, 10));
     const days = (s.game && s.game.days) || {}, set = s.settings || {};
-    let week = 0; for (let i = 0; i < 7; i++) week += +((days[key(new Date(Date.now() - i * 864e5))] || {}).xp) || 0;
+    let week = 0; for (let i = 0, d = new Date(); i < 7; i++, d.setDate(d.getDate() - 1)) week += +((days[key(d)] || {}).xp) || 0; // lùi theo ngày LỊCH (trừ 24 giờ lệch 1 ngày quanh hôm đổi giờ)
     const ex = A.exam ? A.exam() : '', X = (A.EXAMS || {})[ex];
     return {
       streak: A.streak ? A.streak() : 0,

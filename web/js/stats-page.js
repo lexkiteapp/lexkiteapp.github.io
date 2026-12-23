@@ -86,7 +86,7 @@
       }
     }
     // Ôn tập 14 ngày
-    const past = Array.from({ length: 14 }, (_, i) => { const d = new Date(Date.now() - (13 - i) * DAY); return { d, n: state.stats.days[todayKey(d)] || 0 }; });
+    const past = Array.from({ length: 14 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - (13 - i)); return { d, n: state.stats.days[todayKey(d)] || 0 }; });
     const pmax = Math.max(1, ...past.map(x => x.n));
     // Dự báo 14 ngày tới
     const fc = Array.from({ length: 14 }, (_, i) => {
