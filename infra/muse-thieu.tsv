@@ -1480,6 +1480,26 @@ w/bat.wav	thu-lai	bat	ASR thứ hai cũng không khớp: WER 1.00: "That."
 w/been.wav	thu-lai	been	ASR thứ hai cũng không khớp: WER 1.00: "Bean"
 w/buck.wav	thu-lai	buck	ASR thứ hai cũng không khớp: WER 1.00: "Fuck."
 w/clothe.wav	thu-lai	clothe	ASR thứ hai cũng không khớp: WER 1.00: "Clothes"
+w/cnc1-013.wav	loi	Did you take any good photos at the park?	lỗi ValueError: nhiễu nền SNR 15 dB
+w/cnc1-049.wav	thu-lai	What about Sofia?	ASR thứ hai cũng không khớp: WER 0.33: "What about Sophia?"
+w/cnc1-057.wav	loi	How many people watched your first video?	lỗi ValueError: nhiễu nền SNR 25 dB
+w/cnc1-075.wav	loi	A double room is fine.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/cnc1-108.wav	loi	How do you feel before a race?	lỗi ValueError: nhiễu nền SNR 22 dB
+w/cnc1-176.wav	loi	Speaker Four.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/cnc1-199.wav	thu-lai	Really? I thought the staff were so friendly.	ASR thứ hai cũng không khớp: WER 0.12: "Really? I thought the staff was so friendly."
+w/cnc1-227.wav	thu-lai	Two. You hear a message on an answerphone. Why is the receptionist calling?	ASR thứ hai cũng không khớp: WER 0.15: "2. You hear a message on an answer phone. Why is the recepti"
+w/cnc1-245.wav	loi	Good morning, everyone, and welcome to the Autumn Foraging Walk. My name is Gareth Lowe, and I've been collecting wild mushrooms in these woods for over thirty years. Before we begin, a few rules.	độ dài 15.14s
+w/cnc2-061.wav	loi	The biggest early problem was weight. Engineers warned us that wet soil is extremely heavy, so we switched to a lightweight growing mixture made mostly from coconut fibre, which weighs about a quarter as much.	độ dài 15.22s
+w/cnc2-072.wav	loi	Part Four. Task One. You will hear five people talking about volunteering abroad. What did each of them find most rewarding?	nghỉ giữa câu 0.87s
+w/cnc2-108.wav	thu-lai	And?	ASR thứ hai cũng không khớp: WER 1.00: "And..."
+w/cnc2-136.wav	loi	I'd feared the same, but the trial in the Leeds office suggested otherwise. Results were quite balanced. What did change was that people started to discuss problems earlier, because they knew they'd be asked about them.	độ dài 15.05s
+w/cnc2-190.wav	loi	Extract one. You hear two council officers discussing a proposed tram line.	nghỉ giữa câu 0.82s
+w/cnc2-222.wav	loi	Relaxed-ish. For years I avoided holidays near water and told myself lessons were for children. A friend offered to teach me, and my doctor had mentioned exercise, but neither pushed me into it.	độ dài 15.47s
+w/cnc2-237.wav	loi	What does the design process look like once you have an idea?	lỗi ValueError: nhiễu nền SNR 22 dB
+w/cnc2-270.wav	thu-lai	Part Two. You will hear a woman called Helena Pryce giving a talk about the restoration of a Victorian glasshouse.	ASR thứ hai cũng không khớp: WER 0.15: "Part 2. You will hear a woman called Helena Price giving a t"
+w/cnc3-037.wav	loi	Task two. You will hear five people talking about a hobby that they gave up. For questions twenty-six to thirty, choose from the list why each speaker gave it up.	nghỉ giữa câu 0.85s
+w/cnc3-123.wav	loi	Our first speaker is a delivery driver.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/cnc3-126.wav	thu-lai	Our fourth speaker follows a changing rota.	ASR thứ hai cũng không khớp: WER 0.14: "Our fourth speaker follows a changing rotor."
 w/goi043.wav	thu-lai	You should check out the farmers market. It's great.	ASR thứ hai cũng không khớp: WER 0.20: "You should check out the farmer's market. It's great!"
 w/goi100.wav	thu-lai	We have 3:15 p.m. tomorrow. Is that better?	ASR thứ hai cũng không khớp: WER 0.22: "We have 3.15 PM tomorrow. Is that better?"
 w/goi118.wav	thu-lai	How long would you like the lease to be?	ASR thứ hai cũng không khớp: WER 0.11: "How long would you like the least to be?"
@@ -1501,6 +1521,111 @@ w/gr3199.wav	thu-lai	The staff are unhappy about the new rota.	ASR thứ hai cũ
 w/gr3257.wav	thu-lai	My tutor suggested that I (should) read more editorials.	ASR thứ hai cũng không khớp: WER 0.12: "My tutor suggested that I should read more editorials."
 w/gr3258.wav	thu-lai	My tutor suggested that I (should) read more editorials.	ASR thứ hai cũng không khớp: WER 0.12: "My tutor suggested that I should read more editorials."
 w/graze.wav	thu-lai	graze	ASR thứ hai cũng không khớp: WER 1.00: "Greys"
+w/grc1-025.wav	loi	She wears a small silver ring.	lỗi ValueError: nhiễu nền SNR 14 dB
+w/grc1-032.wav	thu-lai	She's flying to Hue tomorrow.	ASR thứ hai cũng không khớp: WER 0.17: "She's flying to here tomorrow."
+w/grc1-033.wav	thu-lai	She's flying to Hue tomorrow.	ASR thứ hai cũng không khớp: WER 0.17: "She's flying to HU tomorrow."
+w/grc1-037.wav	loi	Her dog is small and cute.	lỗi ValueError: nhiễu nền SNR 15 dB
+w/grc1-039.wav	loi	The soup is very hot.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc1-055.wav	loi	The bus is less comfortable than the train.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/grc1-066.wav	thu-lai	My home town is smaller than Hue, but it is not as quiet as people think.	ASR thứ hai cũng không khớp: WER 0.12: "My hometown is smaller than Hue, but it is not as quiet as p"
+w/grc1-067.wav	thu-lai	My home town is smaller than Hue, but it is not as quiet as people think.	ASR thứ hai cũng không khớp: WER 0.12: "My hometown is smaller than Hue, but it is not as quiet as p"
+w/grc1-071.wav	loi	This is my sister's room.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/grc1-085.wav	loi	I live in my parents' house, and my favourite place is the living room.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/grc1-111.wav	loi	The shop was closed, so we went home.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/grc1-113.wav	loi	When my dad comes home, we have dinner.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/grc1-120.wav	loi	I missed the bus, so I took a taxi.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/grc1-121.wav	loi	I missed the bus, so I took a taxi.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/grc1-127.wav	loi	I have to get up at six.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc1-137.wav	thu-lai	My mum has to work on Saturdays.	ASR thứ hai cũng không khớp: WER 0.14: "My mom has to work on Saturdays."
+w/grc1-157.wav	loi	Cities need more green space.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc1-159.wav	loi	She runs a fast-growing online clothing store.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/grc1-168.wav	thu-lai	My birthday is on the fifth of May.	ASR thứ hai cũng không khớp: WER 0.12: "My birthday is on the 5th of May"
+w/grc1-169.wav	thu-lai	My birthday is on the fifth of May.	ASR thứ hai cũng không khớp: WER 0.12: "My birthday is on the 5th of May."
+w/grc1-170.wav	thu-lai	My friend Minh lives in Hue.	ASR thứ hai cũng không khớp: WER 0.17: "My friend Ming lives in Hue."
+w/grc1-171.wav	thu-lai	My friend Minh lives in Hue.	ASR thứ hai cũng không khớp: WER 0.33: "My friend Ming lives in Hui."
+w/grc1-173.wav	loi	The class starts at seven o'clock.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/grc1-181.wav	loi	I usually get up at half past six and my birthday is in August.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/grc1-189.wav	loi	It was raining and the streets were quiet.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/grc1-205.wav	loi	I slept during the flight until six.	lỗi ValueError: nhiễu nền SNR 16 dB
+w/grc1-208.wav	loi	Be careful when you walk across the road.	lỗi ValueError: nhiễu nền SNR 14 dB
+w/grc1-237.wav	loi	We'll walk unless it rains.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/grc1-242.wav	loi	I wish I had more free time.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/grc1-250.wav	loi	I wish my flat were bigger.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/grc1-256.wav	thu-lai	Did you use to play football?	ASR thứ hai cũng không khớp: WER 0.17: "Did you used to play football?"
+w/grc1-257.wav	thu-lai	Did you use to play football?	ASR thứ hai cũng không khớp: WER 0.17: "Did you used to play football?"
+w/grc1-259.wav	loi	She has never flown in a plane.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/grc1-270.wav	loi	I want to learn French.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/grc1-279.wav	loi	You need to sleep more.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/grc1-285.wav	loi	I get up early to run in the park.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc2-008.wav	loi	Look at those clouds.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/grc2-010.wav	loi	It's going to rain.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc2-012.wav	loi	We are going to visit Grandma on Sunday.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/grc2-013.wav	thu-lai	I'm going to visit Hue this summer.	ASR thứ hai cũng không khớp: WER 0.12: "I'm going to visit Hugh this summer."
+w/grc2-014.wav	thu-lai	I'm going to visit Hue this summer.	ASR thứ hai cũng không khớp: WER 0.12: "I'm going to visit Hugh this summer."
+w/grc2-026.wav	loi	It's a lovely day, isn't it?	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc2-036.wav	loi	"Yes, I do."	lỗi ValueError: nhiễu nền SNR 20 dB
+w/grc2-043.wav	thu-lai	The baby weighs three point five kilos.	ASR thứ hai cũng không khớp: WER 0.20: "The baby weighs 3.5 kilos"
+w/grc2-044.wav	thu-lai	The baby weighs three point five kilos.	ASR thứ hai cũng không khớp: WER 0.20: "The baby weighs 3.5 kilos."
+w/grc2-046.wav	loi	Half of our class has a pet.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/grc2-050.wav	loi	This laptop costs one thousand five hundred dollars.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/grc2-058.wav	loi	He hadn't been sleeping well before the exam.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/grc2-085.wav	thu-lai	Minh might not know the new address.	ASR thứ hai cũng không khớp: WER 0.14: "Min might not know the new address."
+w/grc2-100.wav	thu-lai	We walked around Lake Hoan Kiem last night.	ASR thứ hai cũng không khớp: WER 0.25: "We walked around Lake Hwan Kiam last night."
+w/grc2-122.wav	loi	Can you tell me whether this seat is free?	lỗi ValueError: nhiễu nền SNR 22 dB
+w/grc2-134.wav	loi	I will never forget seeing the Mekong at sunrise.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/grc2-136.wav	loi	She forgot to send the report on Friday.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/grc2-140.wav	loi	If you can't sleep, try reading for a while.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc2-160.wav	loi	What we want is a safer road to school.	lỗi ValueError: nhiễu nền SNR 16 dB
+w/grc2-166.wav	loi	I was wondering if you could help me.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/grc2-182.wav	loi	It's high time the council fixed this road.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/grc2-197.wav	loi	The thing is, we simply cannot afford it.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc2-208.wav	thu-lai	Hue is nowhere near as busy as Hanoi.	ASR thứ hai cũng không khớp: WER 0.12: "Hugh is nowhere near as busy as Hanoi."
+w/grc2-220.wav	loi	Rice is by far the most important crop here.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/grc2-228.wav	loi	The rise in prices led to lower demand.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/grc2-232.wav	loi	The idea that money buys happiness is popular.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/grc2-258.wav	loi	Are you free?	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc2-287.wav	thu-lai	Another headline says:	ASR thứ hai cũng không khớp: WER 0.33: "Another headline says..."
+w/grc2-288.wav	thu-lai	Another headline says:	ASR thứ hai cũng không khớp: WER 2.00: "Another headline says, current events have real world conseq"
+w/grc2-291.wav	thu-lai	Minh read it again.	ASR thứ hai cũng không khớp: WER 0.25: "Min read it again."
+w/grc2-292.wav	thu-lai	Minh read it again.	ASR thứ hai cũng không khớp: WER 0.25: "Min read it again."
+w/grc3-002.wav	loi	A tiger needs a large territory to survive.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/grc3-011.wav	thu-lai	A certain Mr Hai phoned you this morning.	ASR thứ hai cũng không khớp: WER 0.12: "A certain Mr High phoned you this morning."
+w/grc3-064.wav	thu-lai	Minh googled the address before leaving the hotel.	ASR thứ hai cũng không khớp: WER 0.12: "Min googled the address before leaving the hotel."
+w/grc3-065.wav	thu-lai	Minh googled the address before leaving the hotel.	ASR thứ hai cũng không khớp: WER 0.12: "Min googled the address before leaving the hotel."
+w/grc3-071.wav	loi	The minister announced a major shake-up of the health service.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/grc3-076.wav	loi	The board plays a quasi-official role in the city.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/grc3-080.wav	thu-lai	We will arrive sevenish, if the traffic allows it.	ASR thứ hai cũng không khớp: WER 0.22: "We will arrive seven-ish if the traffic allows it."
+w/grc3-081.wav	thu-lai	We will arrive sevenish, if the traffic allows it.	ASR thứ hai cũng không khớp: WER 0.22: "We will arrive seven-ish if the traffic allows it."
+w/grc3-083.wav	loi	The city declared an outbreak of dengue fever last month.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/grc3-101.wav	loi	Whisk the eggs and then fold in the flour gently.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/grc3-109.wav	loi	Rents rose faster than did wages.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/grc3-125.wav	loi	Round the corner came a lorry the size of a house.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/grc3-141.wav	loi	A fresh start is what we need.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/grc3-143.wav	loi	It is surprising how few people voted.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/grc3-147.wav	loi	"Was it the price?"	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc3-151.wav	loi	What the report lacks is a clear recommendation.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/grc3-175.wav	loi	The committee recommended that the fee be waived.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/grc3-183.wav	loi	Suffice it to say that the project failed.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc3-188.wav	thu-lai	Should you happen to see her, tell her…	ASR thứ hai cũng không khớp: WER 0.11: "Should you happen to see her, tell her."
+w/grc3-189.wav	thu-lai	Should you happen to see her, tell her…	ASR thứ hai cũng không khớp: WER 0.11: "Should you happen to see her, tell her."
+w/grc3-193.wav	loi	Given more time, we could have finished.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/grc3-215.wav	loi	She can sing and dance.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/grc3-232.wav	loi	He didn't apologise, nor did she.	lỗi ValueError: nhiễu nền SNR 15 dB
+w/grc3-233.wav	thu-lai	(It) sounds good.	ASR thứ hai cũng không khớp: WER 0.50: "It sounds good."
+w/grc3-234.wav	thu-lai	(It) sounds good.	ASR thứ hai cũng không khớp: WER 0.50: "It sounds good."
+w/grc3-235.wav	thu-lai	(I) hope you're well.	ASR thứ hai cũng không khớp: WER 0.25: "I hope you're well."
+w/grc3-236.wav	thu-lai	(I) hope you're well.	ASR thứ hai cũng không khớp: WER 0.25: "I hope you're well."
+w/grc3-237.wav	thu-lai	(Have you) seen Anna?	ASR thứ hai cũng không khớp: WER 1.00: "Have you seen Anna?"
+w/grc3-238.wav	thu-lai	(Have you) seen Anna?	ASR thứ hai cũng không khớp: WER 1.00: "Have you seen Anna?"
+w/grc3-250.wav	loi	/ It's lovely, that.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc3-252.wav	loi	Let's grab a coffee or something.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/grc3-256.wav	loi	"Do you think children should use phones?"	lỗi ValueError: nhiễu nền SNR 24 dB
+w/grc3-262.wav	loi	It would seem that the data are flawed.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/grc3-265.wav	thu-lai	It is conceivable that…	ASR thứ hai cũng không khớp: WER 0.20: "It is conceivable that..."
+w/grc3-266.wav	loi	It is conceivable that…	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grc3-275.wav	loi	I was wondering if you might have a moment.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/grc3-286.wav	loi	The alleged fraud involved millions.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/grc3-295.wav	loi	Finishing was no mean feat.	lỗi ValueError: nhiễu nền SNR 17 dB
 w/gx1-092.flac	loi	She sings in addition to dancing.	lỗi ValueError: nhiễu nền SNR 23 dB
 w/gx1-125.flac	loi	My teacher's advice was very useful.	lỗi ValueError: nhiễu nền SNR 23 dB
 w/gx1-178.flac	loi	My boss allowed me to leave early.	lỗi ValueError: nhiễu nền SNR 21 dB
@@ -1511,8 +1636,215 @@ w/gx2-050.flac	loi	I assume you have read the email.	lỗi ValueError: nhiễu n
 w/gx2-151.flac	loi	I beg you to listen.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/gx2-178.flac	loi	Her bicycle is red.	lỗi ValueError: nhiễu nền SNR 18 dB
 w/gx2-277.flac	thu-lai	I bought a gift for my mum.	ASR thứ hai cũng không khớp: WER 0.14: "I bought a gift for my mom."
+w/gxc1-004.wav	thu-lai	I got ten dollars cashback.	ASR thứ hai cũng không khớp: WER 0.50: "I got $10 cash back."
+w/gxc1-005.wav	thu-lai	I got ten dollars cashback.	ASR thứ hai cũng không khớp: WER 0.50: "I got $10 cash back."
+w/gxc1-012.wav	loi	The rain ceased at noon.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/gxc1-014.wav	loi	They ceased to exist.	lỗi ValueError: nhiễu nền SNR 15 dB
+w/gxc1-023.wav	loi	Please sit on the chair.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/gxc1-047.wav	thu-lai	We check out at 11 a.	ASR thứ hai cũng không khớp: WER 0.17: "We check out at 11am."
+w/gxc1-048.wav	thu-lai	We check out at 11 a.	ASR thứ hai cũng không khớp: WER 0.17: "We check out at 11 a.m."
+w/gxc1-068.wav	loi	They claim that it is safe.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/gxc1-081.wav	thu-lai	They climbed Fansipan.	ASR thứ hai cũng không khớp: WER 0.33: "They climbed Fancypan."
+w/gxc1-082.wav	loi	They climbed Fansipan.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc1-124.wav	loi	We're committed to saving energy.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/gxc1-128.wav	loi	The compass points north.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/gxc1-129.wav	loi	The compass points north.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/gxc1-143.wav	loi	Is it compatible with Windows?	lỗi ValueError: nhiễu nền SNR 19 dB
+w/gxc1-161.wav	loi	There were many complaints.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc1-175.wav	loi	Failure to comply is an offence.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/gxc1-181.wav	loi	Wearing a seat belt is compulsory.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/gxc1-187.wav	loi	There is growing concern about prices.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/gxc1-210.wav	loi	I want to confirm my booking.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/gxc1-233.wav	loi	Congratulations on passing!	lỗi ValueError: nhiễu nền SNR 20 dB
+w/gxc1-242.wav	loi	They agreed by consent.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc1-246.wav	loi	The park supports forest conservation.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/gxc1-249.wav	loi	She considered taking a taxi.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/gxc1-251.wav	loi	It took considerable effort.	lỗi ValueError: nhiễu nền SNR 15 dB
+w/gxc1-254.wav	loi	He is a considerate driver.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc1-271.wav	loi	The file contains your details.	lỗi ValueError: nhiễu nền SNR 16 dB
+w/gxc1-279.wav	loi	It snowed continuously.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/gxc1-293.wav	loi	Stress can contribute to illness.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/gxc1-296.wav	loi	His contribution to science was huge.	lỗi ValueError: nhiễu nền SNR 16 dB
+w/gxc2-032.wav	loi	France is a beautiful country.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/gxc2-038.wav	loi	Of course you can.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc2-054.wav	thu-lai	Crime has gone down in this city.	ASR thứ hai cũng không khớp: WER 0.14: "Crime has gone down in the city."
+w/gxc2-073.wav	loi	This is a crucial decision.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/gxc2-099.wav	loi	The river is full of danger.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc2-124.wav	loi	We decided to stay in.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/gxc2-137.wav	loi	They defeated the champions.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/gxc2-157.wav	loi	She denied breaking the glass.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/gxc2-164.wav	thu-lai	Go to the departure gate.	ASR thứ hai cũng không khớp: WER 0.20: "Go to the departure gates."
+w/gxc2-178.wav	loi	The children were deprived of food.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/gxc2-184.wav	loi	He derives joy from music.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/gxc2-210.wav	loi	We paid detention charges.	lỗi ValueError: nhiễu nền SNR 14 dB
+w/gxc2-234.wav	loi	A healthy diet has lots of vegetables.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/gxc2-243.wav	loi	I see no difference between the two.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/gxc2-257.wav	loi	We flew direct to Paris.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/gxc2-275.wav	loi	Students get a discount here.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/gxc2-281.wav	loi	Who invented the phone?	lỗi ValueError: nhiễu nền SNR 24 dB
+w/gxc2-291.wav	loi	They discussed the trip for an hour.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc3-005.wav	loi	The beach is within walking distance.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/gxc3-051.wav	loi	She dreams of living in Spain.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/gxc3-065.wav	loi	The rent is due on Friday.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/gxc3-079.wav	loi	I gained useful experience.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/gxc3-086.wav	loi	A small car is more economical.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/gxc3-203.wav	loi	One mile equals 1.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/gxc3-204.wav	thu-lai	One mile equals 1.	ASR thứ hai cũng không khớp: WER 0.25: "One mile equals 1.00"
+w/gxc3-214.wav	loi	The course equips you with useful skills.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/gxc3-231.wav	loi	Our teacher marked the essays.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/gxc3-269.wav	loi	All except me left.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc4-024.wav	loi	Let's explore the island.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/gxc4-026.wav	loi	Workers were exposed to chemicals.	lỗi ValueError: nhiễu nền SNR 16 dB
+w/gxc4-027.wav	loi	Travel exposes you to new ideas.	lỗi ValueError: nhiễu nền SNR 15 dB
+w/gxc4-028.wav	loi	Travel exposes you to new ideas.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/gxc4-043.wav	loi	She is faced with a choice.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/gxc4-045.wav	loi	The faucet is leaking.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/gxc4-049.wav	loi	In fact, it was easy.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc4-054.wav	loi	This fabric is very soft.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc4-060.wav	loi	Failure to pay leads to a fine.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/gxc4-061.wav	loi	The project was a failure.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/gxc4-076.wav	thu-lai	Da Lat is famous for flowers.	ASR thứ hai cũng không khớp: WER 0.33: "Dalat is famous for flowers."
+w/gxc4-077.wav	loi	Da Lat is famous for flowers.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/gxc4-083.wav	thu-lai	Air fares went up.	ASR thứ hai cũng không khớp: WER 0.50: "Airfares went up."
+w/gxc4-084.wav	thu-lai	Air fares went up.	ASR thứ hai cũng không khớp: WER 0.50: "Airfares went up."
+w/gxc4-092.wav	loi	She is fascinated by birds.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc4-110.wav	loi	Fear of failure stops many people.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/gxc4-118.wav	loi	I feel like eating pizza.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/gxc4-134.wav	loi	Doctors fight disease.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/gxc4-140.wav	thu-lai	Open the file.	ASR thứ hai cũng không khớp: WER 0.33: "Open the files."
+w/gxc4-142.wav	loi	I saved the file twice.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc4-154.wav	loi	She paid a fine for parking there.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/gxc4-163.wav	loi	At first I did not know.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/gxc4-164.wav	loi	There are many fish here.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/gxc4-173.wav	loi	Blow out the flame on the candle.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/gxc4-177.wav	loi	They bought a small flat.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/gxc4-195.wav	loi	Flu shots are free here.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/gxc4-200.wav	loi	I have flown twice this year.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/gxc4-208.wav	loi	Follow the signs.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/gxc4-210.wav	loi	She's fond of old movies.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/gxc4-216.wav	loi	I love spicy food.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc4-222.wav	loi	The law forbids smoking here.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/gxc4-223.wav	loi	The law forbids smoking here.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxc4-237.wav	loi	She made a fortune in oil.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/gxc4-240.wav	loi	They gave out free samples of coffee.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/gxc4-246.wav	loi	The fridge is full.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/gxc4-247.wav	loi	The fridge is full.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/gxc4-255.wav	loi	They are very friendly.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/gxc4-257.wav	loi	He gave a friendly smile.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/gxc4-269.wav	loi	We had fun at the beach.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/gxc4-277.wav	loi	A fund was set up.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/gxc4-284.wav	loi	I need a piece of furniture for my desk.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/gxc4-294.wav	loi	He gained weight.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/hire.wav	thu-lai	hire	ASR thứ hai cũng không khớp: WER 1.00: "Higher."
 w/hum.wav	thu-lai	hum	ASR thứ hai cũng không khớp: WER 1.00: "Hmm..."
+w/idc1-012.wav	loi	Nevertheless, it would be morally unacceptable to reduce care for those who are already sick.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/idc1-016.wav	loi	Moreover, the benefits of campaigns take years to materialise, so hospitals still need adequate funding in the meantime.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/idc1-020.wav	loi	However, this should be achieved without compromising care for existing patients.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/idc1-037.wav	loi	Children need teachers to guide their learning, explain difficult concepts and help them distinguish reliable sources from misleading ones.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/idc1-055.wav	loi	A growing number of young people are choosing to pursue their degrees overseas.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/idc1-078.wav	loi	For example, a Vietnamese student who completes an engineering degree in Australia gains not only up-to-date technical knowledge but also a network of contacts that may lead to job opportunities at home and abroad.	độ dài 15.78s
+w/idc1-080.wav	loi	In conclusion, while studying abroad requires considerable financial and emotional investment, the linguistic, personal and professional benefits make it a worthwhile choice for those who have the opportunity.	độ dài 15.25s
+w/idc1-083.wav	loi	If tuition were free, a talented teenager from a poor rural family could attend a top university instead of leaving school early to support her parents.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/idc1-117.wav	loi	During the pandemic, many children from low-income families fell behind because they had to share one smartphone with siblings and had no reliable internet connection.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/idc1-145.wav	loi	With a smartphone, a pupil can look up unfamiliar words, practise vocabulary with flashcard apps and watch short science videos to support classroom learning.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/idc1-149.wav	loi	Many teenagers spend over six hours a day on their phones, often scrolling social media late at night instead of sleeping or doing homework.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/idc1-159.wav	loi	A fifty-year-old factory worker replaced by robots may find it extremely hard to retrain as a software developer or data analyst.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/idc1-171.wav	loi	By sharing their interests online, people with rare hobbies or medical conditions can find supportive communities that do not exist in their local area.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/idc1-211.wav	loi	Metro projects frequently run years behind schedule and far over budget, as seen in several Asian cities where construction disrupted traffic for a decade.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/idc1-225.wav	loi	Rangers now use drones and GPS collars to track elephants and detect poachers, while captive breeding programmes release healthy animals back into the wild.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/idc1-241.wav	loi	Workplace health checks that detect high blood pressure early help employees stay healthy, reducing sick leave and boosting national productivity.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/idc1-259.wav	loi	Fast-food companies spend billions advertising to children, so it is unrealistic to expect young people to resist without restrictions on such marketing.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/idc2-081.wav	loi	Good care homes organise exercise classes, music and games, allowing residents to make friends of their own age rather than staying home alone all day.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/idc2-295.wav	loi	A single technical failure or cyberattack could prevent millions of people from buying food or paying for transport until the system is restored.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/irc1-019.wav	thu-lai	be, was, been.	ASR thứ hai cũng không khớp: WER 0.67: "B was Bend."
+w/irc1-023.wav	thu-lai	bear, bore, borne.	ASR thứ hai cũng không khớp: WER 0.67: "Bear, Boar, Born"
+w/irc1-024.wav	thu-lai	bear, bore, borne.	ASR thứ hai cũng không khớp: WER 0.33: "Bear, bore, born."
+w/irc1-056.wav	loi	The project has been beset by delays.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/irc1-065.wav	loi	She bid fifty pounds for the clock yesterday.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/irc1-081.wav	thu-lai	blow, blew, blown.	ASR thứ hai cũng không khớp: WER 0.33: "blow, blue, blown"
+w/irc1-082.wav	thu-lai	blow, blew, blown.	ASR thứ hai cũng không khớp: WER 0.33: "Blow, blue, blown."
+w/irc1-095.wav	thu-lai	breed, bred, bred.	ASR thứ hai cũng không khớp: WER 0.67: "Breed. Bread. Bread."
+w/irc1-096.wav	thu-lai	breed, bred, bred.	ASR thứ hai cũng không khớp: WER 0.67: "Breed. Bread. Bread."
+w/irc1-098.wav	loi	Farmers bred these sheep for their wool.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/irc1-125.wav	loi	I bought fresh bread this morning.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/irc1-146.wav	thu-lai	My cousin came to visit on Sunday.	ASR thứ hai cũng không khớp: WER 0.14: "My cousin came to visit on Sundays."
+w/irc1-150.wav	loi	The ticket cost ten pounds last week.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/irc1-159.wav	loi	cut, cut, cut.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/irc1-169.wav	loi	The children dug a deep hole in the sand.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/irc1-227.wav	loi	The new boots fitted him well yesterday.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/irc1-229.wav	thu-lai	flee, fled, fled.	ASR thứ hai cũng không khớp: WER 0.33: "flea fled fled"
+w/irc1-231.wav	loi	The villagers had fled before the flood.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/irc1-234.wav	loi	He flung his bag onto the bed.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/irc1-236.wav	loi	The window had been flung wide open.	lỗi ValueError: nhiễu nền SNR 15 dB
+w/irc1-246.wav	loi	Swimming in the lake has been forbidden.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/irc1-251.wav	thu-lai	foresee, foresaw, foreseen.	ASR thứ hai cũng không khớp: WER 0.33: "Forsee, foresaw, foreseen."
+w/irc1-253.wav	loi	Nobody foresaw the sudden change in weather.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/irc1-273.wav	thu-lai	He forwent his holiday to save money.	ASR thứ hai cũng không khớp: WER 0.14: "He forewent his holiday to save money."
+w/irc2-003.wav	thu-lai	The flour has been ground very fine.	ASR thứ hai cũng không khớp: WER 0.14: "The flower has been ground very fine."
+w/irc2-004.wav	thu-lai	The flour has been ground very fine.	ASR thứ hai cũng không khớp: WER 0.14: "The flower has been ground very fine."
+w/irc2-008.wav	loi	Her son has grown very tall this year.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/irc2-045.wav	loi	I have kept all your letters.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/irc2-046.wav	thu-lai	kneel, knelt, knelt.	ASR thứ hai cũng không khớp: WER 0.33: "kneel, knelt, pelt"
+w/irc2-052.wav	loi	My grandmother knitted this warm scarf.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/irc2-053.wav	loi	My grandmother knitted this warm scarf.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/irc2-054.wav	loi	This scarf has been knitted by hand.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/irc2-055.wav	thu-lai	know, knew, known.	ASR thứ hai cũng không khớp: WER 0.67: "No. New. Known."
+w/irc2-056.wav	thu-lai	know, knew, known.	ASR thứ hai cũng không khớp: WER 0.67: "No. New. Known."
+w/irc2-059.wav	loi	We have known each other for years.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/irc2-071.wav	loi	The cat leaped onto the shelf.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/irc2-086.wav	thu-lai	lie, lay, lain.	ASR thứ hai cũng không khớp: WER 0.67: "lye, lay, lane"
+w/irc2-087.wav	thu-lai	lie, lay, lain.	ASR thứ hai cũng không khớp: WER 0.33: "LIE, LAY, LANE"
+w/irc2-104.wav	loi	mean, meant, meant.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/irc2-115.wav	thu-lai	mishear, misheard, misheard.	ASR thứ hai cũng không khớp: WER 2.00: "Miss here, miss heard, miss heard."
+w/irc2-116.wav	thu-lai	mishear, misheard, misheard.	ASR thứ hai cũng không khớp: WER 2.00: "Miss here, miss heard, miss heard."
+w/irc2-132.wav	thu-lai	misread, misread, misread.	ASR thứ hai cũng không khớp: WER 2.00: "Miss Red, Miss Red, Miss Red."
+w/irc2-137.wav	thu-lai	misspell, misspelled, misspelled.	ASR thứ hai cũng không khớp: WER 0.33: "misspelled misspelled misspelled"
+w/irc2-152.wav	thu-lai	mow, mowed, mown.	ASR thứ hai cũng không khớp: WER 0.33: "mow, mowed, moan"
+w/irc2-153.wav	thu-lai	mow, mowed, mown.	ASR thứ hai cũng không khớp: WER 1.00: "Mo, mode, moan."
+w/irc2-156.wav	loi	The grass has been mown this morning.	lỗi ValueError: nhiễu nền SNR 16 dB
+w/irc2-168.wav	loi	The younger team outdid us in speed.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/irc2-171.wav	loi	My son outgrew his shoes in months.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/irc2-172.wav	loi	He has outgrown all his old jackets.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/irc2-194.wav	thu-lai	overeat, overate, overeaten.	ASR thứ hai cũng không khớp: WER 0.33: "overeat, overeat, overeaten"
+w/irc2-199.wav	thu-lai	overhear, overheard, overheard.	ASR thứ hai cũng không khớp: WER 0.67: "Over here, overheard, overheard"
+w/irc2-200.wav	loi	overhear, overheard, overheard.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/irc2-209.wav	loi	She has been overpaid by ten pounds.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/irc2-229.wav	loi	overtake, overtook, overtaken.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/irc2-234.wav	thu-lai	overthrow, overthrew, overthrown.	ASR thứ hai cũng không khớp: WER 0.33: "Overthrow, overthrow, overthrown."
+w/irc2-259.wav	loi	She proofread the essay before class.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/irc2-267.wav	loi	put, put, put.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/irc2-282.wav	thu-lai	rebuild, rebuilt, rebuilt.	ASR thứ hai cũng không khớp: WER 0.67: "Rebuild, Rebuild, Rebuild"
+w/irc3-001.wav	loi	The old film has been rerun on TV.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/irc3-007.wav	loi	The tickets have been resold.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/irc3-008.wav	loi	reset, reset, reset.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/irc3-022.wav	loi	The team has rethought its whole plan.	lỗi ValueError: nhiễu nền SNR 16 dB
+w/irc3-025.wav	loi	She rewrote the story with a new ending.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/irc3-028.wav	loi	The song has been rewritten twice.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/irc3-033.wav	loi	She has rid her room of old toys.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/irc3-034.wav	thu-lai	ride, rode, ridden.	ASR thứ hai cũng không khớp: WER 0.67: "Right, road, ridden."
+w/irc3-035.wav	thu-lai	ride, rode, ridden.	ASR thứ hai cũng không khớp: WER 0.33: "ride, road, ridden"
+w/irc3-054.wav	loi	He said goodbye at the door.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/irc3-056.wav	loi	She has said sorry twice.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/irc3-086.wav	thu-lai	shear, sheared, shorn.	ASR thứ hai cũng không khớp: WER 0.33: "Sheer, sheared, shorn."
+w/irc3-094.wav	loi	The snake has shed its old skin.	lỗi ValueError: nhiễu nền SNR 16 dB
+w/irc3-096.wav	loi	The sun shone brightly over the beach.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/irc3-107.wav	thu-lai	shrink, shrank, shrunk.	ASR thứ hai cũng không khớp: WER 0.33: "shrink, shrink, shrunk."
+w/irc3-110.wav	thu-lai	These jeans have shrunk in the dryer.	ASR thứ hai cũng không khớp: WER 0.14: "These genes have shrunk in the dryer."
+w/irc3-121.wav	loi	She has sung in the choir for years.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/irc3-128.wav	loi	sit, sat, sat.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/irc3-134.wav	loi	The knight has slain the dragon.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/irc3-137.wav	loi	I have slept badly this week.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/irc3-141.wav	loi	The boy slid down the slope.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/irc3-168.wav	thu-lai	sow, sowed, sown.	ASR thứ hai cũng không khớp: WER 1.00: "Sew Sewed Sewn"
+w/irc3-169.wav	thu-lai	sow, sowed, sown.	ASR thứ hai cũng không khớp: WER 1.00: "Sew, sewed, sewn."
+w/irc3-173.wav	loi	The seeds have been sown.	lỗi ValueError: nhiễu nền SNR 15 dB
+w/irc3-183.wav	loi	The train had sped through the tunnel.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/irc3-205.wav	loi	The camel spat at the visitor.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/irc3-234.wav	thu-lai	steal, stole, stolen.	ASR thứ hai cũng không khớp: WER 0.33: "steel stole stolen"
+w/irc3-235.wav	thu-lai	steal, stole, stolen.	ASR thứ hai cũng không khớp: WER 0.33: "steel, stole, stolen."
+w/irc3-249.wav	loi	The old fish stank in the hot sun.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/irc3-255.wav	loi	The giant had stridden across the whole valley.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/irc3-265.wav	loi	Lights have been strung across the street.	lỗi ValueError: nhiễu nền SNR 19 dB
 w/jar.wav	thu-lai	jar	ASR thứ hai cũng không khớp: WER 1.00: "jaw"
 w/jeer.wav	thu-lai	jeer	ASR thứ hai cũng không khớp: WER 1.00: "GEA"
 w/led.wav	thu-lai	led	ASR thứ hai cũng không khớp: WER 1.00: "Lead"
@@ -1537,6 +1869,57 @@ w/ls3142.wav	loi	Interestingly, the same dance language is used in a quite diffe
 w/ls3161.wav	thu-lai	My mobile's best. It's 0, 7, 9, 1, 2 – 6, 4, 8, 3, 3, 0.	ASR thứ hai cũng không khớp: WER 0.33: "My mobile's best. It's 07912648330."
 w/ls3214.wav	loi	Part 3. You will hear two students, Hannah and Marcus, discussing their assignment on urban noise pollution with their tutor, Dr Whitcombe. First, you have some time to look at questions 21 to 26.	độ dài 18.23s
 w/ls3268.wav	loi	In one study, volunteers chose a new daily behaviour and reported each day how automatic it felt. The average was over two months, but the range was enormous.	độ dài 15.14s
+w/lsc1-006.wav	loi	Questions 59 through 61 refer to the following conversation with three speakers.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/lsc1-029.wav	thu-lai	Hi, I'm calling about an order I placed on your Web site. It was supposed to arrive yesterday.	ASR thứ hai cũng không khớp: WER 0.11: "Hi, I'm calling about an order I placed on your website. It "
+w/lsc1-035.wav	thu-lai	You're welcome. I'll e-mail you a new tracking number within the hour.	ASR thứ hai cũng không khớp: WER 0.13: "You're welcome. I'll email you a new tracking number within "
+w/lsc1-036.wav	loi	Part 4. In this part, you will hear several short talks given by a single speaker. After each talk, answer the three questions printed in your test book.	nghỉ giữa câu 1.04s
+w/lsc1-040.wav	loi	We do have the same model in dark oak, which we could deliver this Friday at no extra charge.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/lsc1-111.wav	loi	What time does the hardware store close on Sundays?	lỗi ValueError: nhiễu nền SNR 24 dB
+w/lsc1-118.wav	thu-lai	C. Yes, it was approved.	ASR thứ hai cũng không khớp: WER 0.20: "Yes, it was approved."
+w/lsc1-127.wav	thu-lai	Did you send the contract to Halvorsen Logistics?	ASR thứ hai cũng không khớp: WER 0.12: "Did you send the contract to Halverson Logistics?"
+w/lsc1-142.wav	loi	C. Yes, several times.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsc1-187.wav	thu-lai	Would you like the report printed or sent by e-mail?	ASR thứ hai cũng không khớp: WER 0.18: "Would you like the report printed or sent by email?"
+w/lsc1-266.wav	loi	Good afternoon. I've just started a small bakery, and I'd like to open a business account.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/lsc1-268.wav	loi	Yes, here it is. And here's my passport.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/lsc1-273.wav	loi	Questions 59 through 61 refer to the following conversation.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/lsc2-020.wav	loi	Good evening, and welcome to the annual Small Business Awards dinner, hosted by the Westbrook Chamber of Commerce.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/lsc2-026.wav	loi	Good morning, shoppers, and welcome to Voltmart Electronics.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/lsc2-047.wav	thu-lai	If your staff card doesn't work on Monday, just send a quick e-mail to Rhona at the help desk, and she'll fix it for you.	ASR thứ hai cũng không khớp: WER 0.11: "If your staff card doesn't work on Monday, just send a quick"
+w/lsc2-049.wav	thu-lai	Good afternoon, Ms. Lindqvist. This is Wesley from Copperline Print Studio, returning your e-mail about the business cards for your design firm.	ASR thứ hai cũng không khớp: WER 0.22: "Good afternoon, Ms. Lindquist. This is Wesley from Copper Li"
+w/lsc2-121.wav	thu-lai	A. Actually, the deadline was extended to Friday.	ASR thứ hai cũng không khớp: WER 0.12: "Actually, the deadline was extended to Friday."
+w/lsc2-149.wav	loi	A. By express mail.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsc2-152.wav	loi	Why is the front entrance closed?	lỗi ValueError: nhiễu nền SNR 20 dB
+w/lsc2-166.wav	thu-lai	A. It's broken again.	ASR thứ hai cũng không khớp: WER 0.20: "Hey, it's broken again."
+w/lsc2-186.wav	loi	The client wants the samples by Friday.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/lsc2-213.wav	loi	Questions 41 through 43 refer to the following conversation with three speakers.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/lsc2-230.wav	loi	That's right. Does that mean I have to buy a new one?	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsc2-232.wav	loi	Oh, good. Will I still have a reserved seat?	lỗi ValueError: nhiễu nền SNR 24 dB
+w/lsc2-263.wav	loi	Thursday at two is perfect. I'll put together a few samples.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsc2-272.wav	thu-lai	Zara Hussein, from Brightline Stores.	ASR thứ hai cũng không khớp: WER 0.20: "Zara Hussain from Brightline Stores."
+w/lsc2-286.wav	loi	Excellent. And remember, the weather in April can be unpredictable, so I'll arrange for a backup date just in case.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/lsc2-300.wav	thu-lai	Applications for the program will open next week on the college's Web site.	ASR thứ hai cũng không khớp: WER 0.14: "Applications for the program will open next week on the coll"
+w/lsc3-020.wav	thu-lai	Visit saffronstreet dot com to see the full schedule.	ASR thứ hai cũng không khớp: WER 0.11: "Visit saffronstreet.com to see the full schedule."
+w/lsc3-072.wav	loi	A. He finalized the deal.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsc3-082.wav	loi	C. Talk to Ms. Delacroix in the design team.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsc3-108.wav	thu-lai	A. Sure, I'll e-mail them right away.	ASR thứ hai cũng không khớp: WER 0.22: "Eh, sure, I'll email them right away."
+w/lsc3-121.wav	loi	B. The airport is very busy today.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsc3-163.wav	loi	The printer on the third floor is out of toner.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/lsc3-212.wav	loi	My sister's getting married that day. I only found out the date last week.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsc3-217.wav	thu-lai	Right. I'll e-mail her as soon as we finish here.	ASR thứ hai cũng không khớp: WER 0.17: "Right. I'll email her as soon as we finish here."
+w/lsc3-223.wav	thu-lai	It's ninety euros per day. I'll prepare a full quote and e-mail it to you this evening.	ASR thứ hai cũng không khớp: WER 0.11: "It's 90 euros per day. I'll prepare a full quote and email i"
+w/lsc3-295.wav	thu-lai	Well, we've added three more six A.M. spin classes each week.	ASR thứ hai cũng không khớp: WER 0.15: "Well, we've added three more 6am spin classes each week."
+w/lsc4-018.wav	loi	(A) Passengers are waiting in line at a counter.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsc4-120.wav	thu-lai	A. Yes, quite a few.	ASR thứ hai cũng không khớp: WER 0.20: "Yes, quite a few."
+w/lsc4-122.wav	loi	C. In the hotel lobby.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsc4-123.wav	loi	Should I book the flight now, or wait until the price drops?	lỗi ValueError: nhiễu nền SNR 16 dB
+w/lsc4-132.wav	thu-lai	A. They're in the storage room.	ASR thứ hai cũng không khớp: WER 0.29: "A. There in the storage room."
+w/lsc4-143.wav	thu-lai	We do. I'll e-mail you our catering menu along with the rental contract.	ASR thứ hai cũng không khớp: WER 0.13: "We do. I'll email you our catering menu along with the renta"
+w/lsc4-178.wav	loi	The tables are set, and the florist is bringing the centerpieces at four.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/lsc4-206.wav	loi	Yes, under Hazel Kim. I booked a compact car for five days.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsc4-210.wav	loi	My credit card already covers rental cars.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/lsc4-212.wav	thu-lai	So, we've visited three coworking spaces this week. Quentin, Rhys, which one did you like best?	ASR thứ hai cũng không khớp: WER 0.12: "So, we've visited three co-working spaces this week. Quentin"
+w/lsc4-232.wav	thu-lai	On Wednesday, the water will be shut off from nine A.M. to one P.M. so that a plumber can replace the main pipe in the basement.	ASR thứ hai cũng không khớp: WER 0.14: "On Wednesday, the water will be shut off from 9am to 1pm so "
+w/lsc4-247.wav	loi	This exhibition brings together more than sixty paintings of rivers, lakes and harbors, borrowed from collections in eleven different countries.	lỗi ValueError: nhiễu nền SNR 24 dB
 w/lt1-002.flac	loi	Perfect!	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/lt1-005.flac	thu-lai	ad-ver-TISE-ment	ASR thứ hai cũng không khớp: WER 1.00: "advertisement"
 w/lt1-008.flac	thu-lai	an-es-THE-sia	ASR thứ hai cũng không khớp: WER 1.00: "Anne S. Theia."
@@ -1552,6 +1935,65 @@ w/lt1-224.flac	loi	Would you like a cup of coffee?	lỗi ValueError: độ to kh
 w/lt1-257.flac	thu-lai	com-pe-TI-tion	đánh vần thay vì đọc từ
 w/lt1-258.flac	thu-lai	com-pe-TI-tion	ASR thứ hai cũng không khớp: WER 1.00: "kam-pi-taishin"
 w/lt1-293.flac	loi	People often confuse me with my twin.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/ltc1-001.wav	loi	The lab is equipped with new computers.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/ltc1-030.wav	loi	Please excuse me for being late.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/ltc1-075.wav	loi	There are five people in my family.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/ltc1-092.wav	loi	Can you do me a favour?	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/ltc1-094.wav	loi	She has a great fear of spiders.	lỗi ValueError: nhiễu nền SNR 15 dB
+w/ltc1-099.wav	loi	I feel like sleeping.	lỗi ValueError: nhiễu nền SNR 25 dB
+w/ltc1-114.wav	loi	Finally, we found a solution.	lỗi ValueError: nhiễu nền SNR 21 dB
+w/ltc1-118.wav	loi	The house is on fire!	lỗi ValueError: nhiễu nền SNR 24 dB
+w/ltc1-130.wav	loi	The keys fell on the floor.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/ltc1-134.wav	loi	I need to get a flu shot.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/ltc1-135.wav	loi	She is fluent in French.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/ltc1-140.wav	loi	Please follow me.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/ltc1-143.wav	loi	The market sells many kinds of fresh food.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/ltc1-146.wav	loi	I lived there for three years.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/ltc1-148.wav	loi	The school forbids using phones.	lỗi ValueError: nhiễu nền SNR 18 dB
+w/ltc1-161.wav	loi	Can I try a free sample?	lỗi ValueError: nhiễu nền SNR 21 dB
+w/ltc1-162.wav	loi	People want to be free.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/ltc1-171.wav	loi	Our car is running out of fuel.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/ltc1-174.wav	loi	Learning English is fun.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/ltc1-177.wav	loi	She was furious with me.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/ltc1-184.wav	loi	I have gained five kilos.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/ltc1-189.wav	thu-lai	GAR-den-er	ASR thứ hai cũng không khớp: WER 0.67: "gar dinner"
+w/ltc1-202.wav	thu-lai	gee-pee-AY	đánh vần thay vì đọc từ
+w/ltc1-213.wav	loi	They put flowers on the grave.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/ltc1-215.wav	loi	Cars make greenhouse gases.	lỗi ValueError: nhiễu nền SNR 16 dB
+w/ltc1-217.wav	loi	I grew up in Hue.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/ltc1-255.wav	loi	Smoking is harmful to health.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/ltc2-016.wav	loi	I'm afraid the room is full.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/ltc2-017.wav	loi	I'm afraid the room is full.	lỗi ValueError: nhiễu nền SNR 15 dB
+w/ltc2-022.wav	loi	If it rains, we will stay home.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/ltc2-028.wav	loi	She is recovering from a serious illness.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/ltc2-030.wav	loi	The company wants to improve its image.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/ltc2-037.wav	thu-lai	im-mi-GRA-tion	ASR thứ hai cũng không khớp: WER 2.25: "M-I-G-R-A-T-I-O-N."
+w/ltc2-038.wav	thu-lai	im-mi-GRA-tion	đánh vần thay vì đọc từ
+w/ltc2-040.wav	loi	He gets impatient with the kids.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/ltc2-048.wav	loi	That was impulse buying.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/ltc2-050.wav	loi	We work in compliance with the rules.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/ltc2-053.wav	loi	The price includes breakfast.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/ltc2-059.wav	thu-lai	in-di-VI-du-al	ASR thứ hai cũng không khớp: WER 1.00: "Individual."
+w/ltc2-060.wav	thu-lai	in-di-VI-du-al	ASR thứ hai cũng không khớp: WER 1.00: "individe dual."
+w/ltc2-075.wav	loi	He insisted on paying for dinner.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/ltc2-091.wav	loi	I have a job interview on Monday.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/ltc2-095.wav	loi	He invested all his money in a small farm.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/ltc2-106.wav	loi	It's time that is the problem, not money.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/ltc2-119.wav	thu-lai	The cat jumped on to the table.	ASR thứ hai cũng không khớp: WER 0.29: "The cat jumped onto the table."
+w/ltc2-120.wav	thu-lai	The cat jumped on to the table.	ASR thứ hai cũng không khớp: WER 0.29: "The cat jumped onto the table."
+w/ltc2-121.wav	loi	jus-ti-fi-CA-tion	lỗi ValueError: nhiễu nền SNR 25 dB
+w/ltc2-122.wav	loi	jus-ti-fi-CA-tion	lỗi ValueError: nhiễu nền SNR 22 dB
+w/ltc2-127.wav	thu-lai	My key card doesn't work.	ASR thứ hai cũng không khớp: WER 0.33: "My keycard doesn't work."
+w/ltc2-128.wav	thu-lai	My key card doesn't work.	ASR thứ hai cũng không khớp: WER 0.33: "My keycard doesn't work."
+w/ltc2-135.wav	loi	She has a lot of knowledge about computers.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/ltc2-141.wav	loi	Please stay in your lane.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/ltc2-144.wav	thu-lai	I visited Hue last week.	ASR thứ hai cũng không khớp: WER 0.20: "I visited Hugh last week."
+w/ltc2-149.wav	loi	LA-ten-cy	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/ltc2-150.wav	thu-lai	LA-ten-cy	ASR thứ hai cũng không khớp: WER 1.00: "L.A. 10C."
+w/ltc2-163.wav	loi	I have been taking piano lessons for three years.	lỗi ValueError: nhiễu nền SNR 22 dB
+w/ltc2-183.wav	loi	We asked a local for directions.	lỗi ValueError: nhiễu nền SNR 23 dB
+w/ltc2-196.wav	loi	I was lucky to find a job.	lỗi ValueError: nhiễu nền SNR 20 dB
+w/ltc2-263.wav	loi	I made a mistake in the test.	lỗi ValueError: nhiễu nền SNR 19 dB
 w/mat.wav	thu-lai	mat	ASR thứ hai cũng không khớp: WER 1.00: "Matte"
 w/p001.wav	thu-lai	I start with the decision I want players to face, not with the theme. The theme may come later and can even change completely; a game about trading spices might end up being about exploring islands, provided the underlying decisions still make sense to players. I make a rough prototype from cardboard and borrowed pieces, because spending money on attractive artwork too early makes me reluctant to throw away rules that don't work. A good game, for me, gives players interesting choices without forcing them to remember endless exceptions,	ASR thứ hai cũng không khớp: WER 0.72: "I start with away rules that don't work. A good game for me "
 w/p002.wav	loi	Essential, but you have to watch rather than explain. If I sit there correcting players, I learn nothing about whether the rules are clear. I keep a notebook beside me and note where people hesitate, where they look bored, and whether one strategy always wins. Friends are encouraging, which is lovely, but strangers at conventions are far more honest, so their reactions are usually more useful. They have no reason to protect my feelings, and if the first ten minutes confuse them, they say so immediately.	độ dài 38.13s
