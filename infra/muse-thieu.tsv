@@ -1626,6 +1626,39 @@ w/grc3-266.wav	loi	It is conceivable that…	lỗi ValueError: độ to không �
 w/grc3-275.wav	loi	I was wondering if you might have a moment.	lỗi ValueError: nhiễu nền SNR 24 dB
 w/grc3-286.wav	loi	The alleged fraud involved millions.	lỗi ValueError: nhiễu nền SNR 17 dB
 w/grc3-295.wav	loi	Finishing was no mean feat.	lỗi ValueError: nhiễu nền SNR 17 dB
+w/grd1-045.wav	thu-lai	The gain was real, albeit modest.	ASR thứ hai cũng không khớp: WER 0.17: "The game was real, albeit modest."
+w/grd1-073.wav	thu-lai	for the moment, it suffices to note…	ASR thứ hai cũng không khớp: WER 0.12: "For the moment it suffices to note."
+w/grd1-074.wav	thu-lai	for the moment, it suffices to note…	ASR thứ hai cũng không khớp: WER 0.12: "For the moment it suffices to note."
+w/grd1-077.wav	thu-lai	This stagnation fuelled resentment.	ASR thứ hai cũng không khớp: WER 0.25: "This stagnation fueled resentment."
+w/grd1-078.wav	thu-lai	This stagnation fuelled resentment.	ASR thứ hai cũng không khớp: WER 0.25: "This stagnation fueled resentment."
+w/grd1-084.wav	loi	He can't have been working;	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grd1-087.wav	thu-lai	We needn't have rushed (we rushed, unnecessarily).	ASR thứ hai cũng không khớp: WER 0.60: "We needn't have rushed we rushed unnecessarily."
+w/grd1-088.wav	thu-lai	We needn't have rushed (we rushed, unnecessarily).	ASR thứ hai cũng không khớp: WER 0.60: "We needn't have rushed we rushed unnecessarily."
+w/grd1-097.wav	thu-lai	He was to have signed on Friday (but did not).	ASR thứ hai cũng không khớp: WER 0.43: "He was to have signed on Friday but did not."
+w/grd1-098.wav	thu-lai	He was to have signed on Friday (but did not).	ASR thứ hai cũng không khớp: WER 0.43: "He was to have signed on Friday but did not."
+w/grd1-111.wav	thu-lai	(He is not normally rude.)	ASR thứ hai cũng không khớp: WER 5.00: "He is not normally rude."
+w/grd1-112.wav	thu-lai	(He is not normally rude.)	ASR thứ hai cũng không khớp: WER 5.00: "He is not normally rude."
+w/grd1-119.wav	thu-lai	The library opens at 8 a.	ASR thứ hai cũng không khớp: WER 0.17: "The library opens at 8am."
+w/grd1-120.wav	thu-lai	The library opens at 8 a.	ASR thứ hai cũng không khớp: WER 0.17: "The library opens at 8 a.m."
+w/grd1-190.wav	thu-lai	The exam starts at 9 a.	ASR thứ hai cũng không khớp: WER 0.17: "The exam starts at 9am."
+w/grd1-191.wav	thu-lai	The exam starts at 9 a.	ASR thứ hai cũng không khớp: WER 0.17: "The exam starts at 9 a.m."
+w/grd2-085.wav	thu-lai	She usually has tea.	ASR thứ hai cũng không khớp: WER 0.25: "She usually has teeth."
+w/grd2-157.wav	thu-lai	This is my friend Hoa.	ASR thứ hai cũng không khớp: WER 0.20: "This is my friend Hua."
+w/grd2-158.wav	thu-lai	This is my friend Hoa.	ASR thứ hai cũng không khớp: WER 0.20: "This is my friend Hua."
+w/grd2-164.wav	thu-lai	That is Lan's umbrella.	ASR thứ hai cũng không khớp: WER 0.20: "That is Lon's umbrella."
+w/grd3-123.wav	thu-lai	At 8 p.	ASR thứ hai cũng không khớp: WER 0.33: "at 8pm."
+w/grd3-124.wav	thu-lai	At 8 p.	ASR thứ hai cũng không khớp: WER 0.33: "at 8 p.m."
+w/grd3-134.wav	loi	I was cycling to work when it started to pour.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/grd3-185.wav	thu-lai	I'm meeting my tutor at 3 p.	ASR thứ hai cũng không khớp: WER 0.12: "I'm meeting my tutor at 3pm."
+w/grd3-186.wav	thu-lai	I'm meeting my tutor at 3 p.	ASR thứ hai cũng không khớp: WER 0.12: "I'm meeting my tutor at 3pm."
+w/grd3-206.wav	thu-lai	Did your town use to have a cinema?	ASR thứ hai cũng không khớp: WER 0.12: "Did your town used to have a cinema?"
+w/grd3-207.wav	thu-lai	Did your town use to have a cinema?	ASR thứ hai cũng không khớp: WER 0.12: "Did your town used to have a cinema?"
+w/grd4-041.wav	thu-lai	If water reaches 100°C, it boils.	ASR thứ hai cũng không khớp: WER 0.29: "If water reaches 100 degrees Celsius, it boils."
+w/grd4-042.wav	thu-lai	If water reaches 100°C, it boils.	ASR thứ hai cũng không khớp: WER 0.29: "If water reaches 100 degrees Celsius, it boils."
+w/grd4-043.wav	thu-lai	If I drink coffee after 4 p.	ASR thứ hai cũng không khớp: WER 0.14: "If I drink coffee after 4pm"
+w/grd4-044.wav	thu-lai	If I drink coffee after 4 p.	ASR thứ hai cũng không khớp: WER 0.14: "If I drink coffee after 4 p.m."
+w/grd4-095.wav	thu-lai	He told me (that) he had lost his passport.	ASR thứ hai cũng không khớp: WER 0.12: "He told me that he had lost his passport."
+w/grd4-096.wav	thu-lai	He told me (that) he had lost his passport.	ASR thứ hai cũng không khớp: WER 0.12: "He told me that he had lost his passport"
 w/gx1-092.flac	loi	She sings in addition to dancing.	lỗi ValueError: nhiễu nền SNR 23 dB
 w/gx1-125.flac	loi	My teacher's advice was very useful.	lỗi ValueError: nhiễu nền SNR 23 dB
 w/gx1-178.flac	loi	My boss allowed me to leave early.	lỗi ValueError: nhiễu nền SNR 21 dB
@@ -1735,6 +1768,24 @@ w/gxc4-269.wav	loi	We had fun at the beach.	lỗi ValueError: nhiễu nền SNR 
 w/gxc4-277.wav	loi	A fund was set up.	lỗi ValueError: nhiễu nền SNR 22 dB
 w/gxc4-284.wav	loi	I need a piece of furniture for my desk.	lỗi ValueError: nhiễu nền SNR 20 dB
 w/gxc4-294.wav	loi	He gained weight.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxd2-117.wav	thu-lai	It was my mom who called.	ASR thứ hai cũng không khớp: WER 0.17: "It was my mum who called."
+w/gxd2-147.wav	thu-lai	Do not jump the queue.	ASR thứ hai cũng không khớp: WER 0.20: "Do not jump the cue."
+w/gxd2-157.wav	thu-lai	Here is your key card.	ASR thứ hai cũng không khớp: WER 0.40: "Here is your keycard."
+w/gxd3-033.wav	loi	Let me make up for it with dinner.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxd3-042.wav	thu-lai	He is married to Ann.	ASR thứ hai cũng không khớp: WER 0.20: "He is married to Anne."
+w/gxd3-043.wav	thu-lai	He is married to Ann.	ASR thứ hai cũng không khớp: WER 0.20: "He is married to Anne."
+w/gxd3-110.wav	thu-lai	I took water from the minibar.	ASR thứ hai cũng không khớp: WER 0.33: "I took water from the mini bar."
+w/gxd3-169.wav	thu-lai	You must wear a seat belt.	ASR thứ hai cũng không khớp: WER 0.33: "You must wear a seatbelt."
+w/gxd3-177.wav	thu-lai	His name is Minh.	ASR thứ hai cũng không khớp: WER 0.25: "His name is Ming."
+w/gxd3-178.wav	thu-lai	His name is Minh.	ASR thứ hai cũng không khớp: WER 0.25: "His name is Ming."
+w/gxd4-292.wav	thu-lai	Mum gave me a recipe.	ASR thứ hai cũng không khớp: WER 0.20: "Mom gave me a recipe."
+w/gxd5-095.wav	loi	They carried out research on diet.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxd5-096.wav	thu-lai	She resembles her mom.	ASR thứ hai cũng không khớp: WER 0.25: "She resembles her mum."
+w/gxd5-278.wav	loi	Take a bath.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxd6-034.wav	thu-lai	We found a solution to the problem.	ASR thứ hai cũng không khớp: WER 0.14: "We've found a solution to the problem."
+w/gxd6-091.wav	thu-lai	She walked on to the stage.	ASR thứ hai cũng không khớp: WER 0.33: "She walked onto the stage."
+w/gxd6-180.wav	loi	She was surprised by the gift.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/gxd6-236.wav	loi	Thank God.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/hire.wav	thu-lai	hire	ASR thứ hai cũng không khớp: WER 1.00: "Higher."
 w/hum.wav	thu-lai	hum	ASR thứ hai cũng không khớp: WER 1.00: "Hmm..."
 w/idc1-012.wav	loi	Nevertheless, it would be morally unacceptable to reduce care for those who are already sick.	lỗi ValueError: nhiễu nền SNR 19 dB
@@ -1756,6 +1807,7 @@ w/idc1-241.wav	loi	Workplace health checks that detect high blood pressure early
 w/idc1-259.wav	loi	Fast-food companies spend billions advertising to children, so it is unrealistic to expect young people to resist without restrictions on such marketing.	lỗi ValueError: nhiễu nền SNR 24 dB
 w/idc2-081.wav	loi	Good care homes organise exercise classes, music and games, allowing residents to make friends of their own age rather than staying home alone all day.	lỗi ValueError: nhiễu nền SNR 24 dB
 w/idc2-295.wav	loi	A single technical failure or cyberattack could prevent millions of people from buying food or paying for transport until the system is restored.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/idd1-049.wav	loi	Technologies developed for space travel, such as advanced materials and water purification systems, often find valuable uses in everyday life on Earth.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/irc1-019.wav	thu-lai	be, was, been.	ASR thứ hai cũng không khớp: WER 0.67: "B was Bend."
 w/irc1-023.wav	thu-lai	bear, bore, borne.	ASR thứ hai cũng không khớp: WER 0.67: "Bear, Boar, Born"
 w/irc1-024.wav	thu-lai	bear, bore, borne.	ASR thứ hai cũng không khớp: WER 0.33: "Bear, bore, born."
@@ -1845,6 +1897,14 @@ w/irc3-235.wav	thu-lai	steal, stole, stolen.	ASR thứ hai cũng không khớp: 
 w/irc3-249.wav	loi	The old fish stank in the hot sun.	lỗi ValueError: nhiễu nền SNR 23 dB
 w/irc3-255.wav	loi	The giant had stridden across the whole valley.	lỗi ValueError: nhiễu nền SNR 22 dB
 w/irc3-265.wav	loi	Lights have been strung across the street.	lỗi ValueError: nhiễu nền SNR 19 dB
+w/ird1-019.wav	loi	think, thought, thought.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/ird1-029.wav	thu-lai	throw, threw, thrown.	ASR thứ hai cũng không khớp: WER 0.67: "Throw through throne."
+w/ird1-030.wav	thu-lai	throw, threw, thrown.	ASR thứ hai cũng không khớp: WER 0.33: "throw, through, thrown."
+w/ird1-043.wav	loi	undercut, undercut, undercut.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/ird1-053.wav	thu-lai	underlie, underlay, underlain.	ASR thứ hai cũng không khớp: WER 0.33: "Underlie, underlay, underlaying."
+w/ird1-092.wav	thu-lai	wear, wore, worn.	ASR thứ hai cũng không khớp: WER 0.67: "Wear, war, warn."
+w/ird1-138.wav	thu-lai	wring, wrung, wrung.	ASR thứ hai cũng không khớp: WER 1.00: "Ring, rung, rung"
+w/ird1-139.wav	thu-lai	wring, wrung, wrung.	ASR thứ hai cũng không khớp: WER 1.00: "ring rung rung"
 w/jar.wav	thu-lai	jar	ASR thứ hai cũng không khớp: WER 1.00: "jaw"
 w/jeer.wav	thu-lai	jeer	ASR thứ hai cũng không khớp: WER 1.00: "GEA"
 w/led.wav	thu-lai	led	ASR thứ hai cũng không khớp: WER 1.00: "Lead"
@@ -1920,6 +1980,96 @@ w/lsc4-210.wav	loi	My credit card already covers rental cars.	lỗi ValueError: 
 w/lsc4-212.wav	thu-lai	So, we've visited three coworking spaces this week. Quentin, Rhys, which one did you like best?	ASR thứ hai cũng không khớp: WER 0.12: "So, we've visited three co-working spaces this week. Quentin"
 w/lsc4-232.wav	thu-lai	On Wednesday, the water will be shut off from nine A.M. to one P.M. so that a plumber can replace the main pipe in the basement.	ASR thứ hai cũng không khớp: WER 0.14: "On Wednesday, the water will be shut off from 9am to 1pm so "
 w/lsc4-247.wav	loi	This exhibition brings together more than sixty paintings of rivers, lakes and harbors, borrowed from collections in eleven different countries.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/lsd1-037.wav	loi	B. I'll put up a sign and call the repair company.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsd1-066.wav	loi	C. We had record crowds.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsd1-068.wav	loi	A. Within five business days.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsd1-090.wav	loi	C. They're about average for this area.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsd1-136.wav	thu-lai	Certainly. What's your e-mail address?	ASR thứ hai cũng không khớp: WER 0.29: "Certainly. What's your email address?"
+w/lsd1-170.wav	thu-lai	Yes, please e-mail it in its original format, and I'll send you a quote within an hour.	ASR thứ hai cũng không khớp: WER 0.11: "Yes, please email it in its original format and I'll send yo"
+w/lsd1-178.wav	thu-lai	Bradley, Nina, have you looked at the new Web site design the agency sent us?	ASR thứ hai cũng không khớp: WER 0.13: "Bradley, Nina, have you looked at the new website design the"
+w/lsd1-201.wav	thu-lai	If you have any questions, please call me at five five five, oh one six two. Thank you.	ASR thứ hai cũng không khớp: WER 0.17: "If you have any questions, please call me at 555-0162. Thank"
+w/lsd1-207.wav	thu-lai	All right, if everyone is ready, please follow me.	ASR thứ hai cũng không khớp: WER 0.22: "Alright, if everyone is ready, please follow me."
+w/lsd1-216.wav	thu-lai	This month, new customers get their first visit at half price. Sparkhill Home Services: we clean, you relax.	ASR thứ hai cũng không khớp: WER 0.11: "This month, new customers get their first visit at half pric"
+w/lsd1-281.wav	thu-lai	A. That's Ms. Okonjo's job.	ASR thứ hai cũng không khớp: WER 0.14: "Eh, that's Ms Oconjo's job."
+w/lsd1-295.wav	thu-lai	C. I sent them an e-mail yesterday.	ASR thứ hai cũng không khớp: WER 0.25: "C. I sent them an email yesterday."
+w/lsd2-020.wav	loi	The courier already picked up the contracts, didn't he?	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsd2-035.wav	loi	C. We're closed on weekends.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsd2-121.wav	thu-lai	Sure. It's oh-four-one-two, five-five-five, eight-nine-one.	ASR thứ hai cũng không khớp: WER 0.75: "Sure, it's 0412 555 891."
+w/lsd2-161.wav	thu-lai	All right, let's have a safe and productive week.	ASR thứ hai cũng không khớp: WER 0.20: "Alright, let's have a safe and productive week."
+w/lsd2-163.wav	thu-lai	I'm calling about your appointment with Dr. Lyndhurst on Thursday at two P.M. Unfortunately, Dr. Lyndhurst will be away at a training course that day, so we need to change your appointment.	ASR thứ hai cũng không khớp: WER 0.12: "I'm calling about your appointment with Dr Lindhurst on Thur"
+w/lsd2-190.wav	thu-lai	Questions 89 through 91 refer to the following announcement.	ASR thứ hai cũng không khớp: WER 0.11: "Questions 89 through 91 refer to the following announcements"
+w/lsd2-209.wav	loi	This year, our team has been invited to help at the Coral Bay Beach clean-up on Saturday the twelfth of October.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsd2-239.wav	thu-lai	A. Yes, the desk is by the elevator.	ASR thứ hai cũng không khớp: WER 0.12: "Yes, the desk is by the elevator."
+w/lsd2-247.wav	thu-lai	A. Any branch can print one for you.	ASR thứ hai cũng không khớp: WER 0.12: "Any branch can print one for you."
+w/lsd2-260.wav	thu-lai	B. By e-mail, I think.	ASR thứ hai cũng không khớp: WER 0.33: "B. By email, I think."
+w/lsd2-263.wav	thu-lai	A. Please check the minibar.	ASR thứ hai cũng không khớp: WER 0.40: "A. Please check the mini bar."
+w/lsd3-038.wav	thu-lai	Good evening, Harborview Hotel front desk. Odile speaking.	ASR thứ hai cũng không khớp: WER 0.12: "Good evening, Harbourview Hotel front desk, Odile speaking."
+w/lsd3-040.wav	loi	I'm so sorry, Mr. Marsh. A wedding reception is taking place up there until eleven. If you'd like, I can move you to a room on the second floor, which is much quieter.	độ dài 15.04s
+w/lsd3-050.wav	loi	Hi, Rory. I'm Imani Okafor, and I run the accounts office at Brightwell Plumbing. Since yesterday's update, our invoice program freezes every time we try to print.	độ dài 15.14s
+w/lsd3-127.wav	thu-lai	It'll be deducted from next month's rent, and I'll send you an e-mail confirmation tomorrow.	ASR thứ hai cũng không khớp: WER 0.11: "It'll be deducted from next month's rent, and I'll send you "
+w/lsd3-130.wav	loi	Drivers carrying hazardous materials must also stop at the inspection office and show their certification before unloading. Anyone arriving without the proper papers will be asked to wait in the parking area.	độ dài 15.36s
+w/lsd3-132.wav	loi	Hello, this message is for Ms. Dunmore. This is Katrin from the billing department at Ashgrove Hospital. I'm calling about the invoice for your recent visit to the emergency room.	độ dài 15.05s
+w/lsd3-169.wav	thu-lai	(C) A television is being mounted on a wall.	ASR thứ hai cũng không khớp: WER 0.12: "See, television is being mounted on a wall."
+w/lsd3-187.wav	loi	A. A one-way ticket, please.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsd3-195.wav	thu-lai	A. The deadline is Friday.	ASR thứ hai cũng không khớp: WER 0.20: "The deadline is Friday."
+w/lsd3-200.wav	thu-lai	B. About a hundred and twenty.	ASR thứ hai cũng không khớp: WER 0.25: "B, about 120."
+w/lsd3-204.wav	loi	A. The market opens at eight.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsd3-230.wav	thu-lai	C. Sure, I'll e-mail it after lunch.	ASR thứ hai cũng không khớp: WER 0.22: "C. Sure, I'll email it after lunch."
+w/lsd4-002.wav	thu-lai	Skip the printing. They told us they prefer receiving files by e-mail.	ASR thứ hai cũng không khớp: WER 0.15: "Skip the printing. They told us they prefer receiving files "
+w/lsd4-024.wav	thu-lai	It's A K four seven one nine.	ASR thứ hai cũng không khớp: WER 0.40: "It's AK4719."
+w/lsd4-041.wav	thu-lai	That's all right for one order. Go ahead and place it.	ASR thứ hai cũng không khớp: WER 0.17: "That's alright for one order. Go ahead and place it."
+w/lsd4-064.wav	loi	Finally, please download the summit app, where you can view the schedule, rate each session, and message other attendees. Our first speaker, Dr. Hallett, will take the stage in ten minutes.	độ dài 15.25s
+w/lsd4-072.wav	thu-lai	Welcome to Aldermoor University's new student services building. I'm Gabriela, and I'll be your guide today.	ASR thứ hai cũng không khớp: WER 0.11: "Welcome to Aldermore University's new Student Services build"
+w/lsd4-078.wav	thu-lai	Customers who experience a total loss of water should call the authority's help line. It's open twenty-four hours a day. Now, over to Ben with the traffic report.	ASR thứ hai cũng không khớp: WER 0.13: "Customers who experience a total loss of water should call t"
+w/lsd4-086.wav	loi	All other trains are running on time. Please be aware that Platform two is closed for cleaning, so passengers for that platform should follow the signs to the temporary waiting area near the main entrance.	độ dài 15.31s
+w/lsd4-088.wav	loi	Hi, this is Tamara from the Lakeview Lodge, returning your call about booking the lodge for your company's training retreat in October. I'm happy to say we have availability for the weekend of the eleventh.	độ dài 15.41s
+w/lsd4-105.wav	thu-lai	(D) A server is clearing some dishes.	ASR thứ hai cũng không khớp: WER 0.17: "D. Server is clearing some dishes."
+w/lsd4-187.wav	thu-lai	A. Brandt Furniture, by about ten percent.	ASR thứ hai cũng không khớp: WER 0.17: "A, brand furniture by about 10%."
+w/lsd4-208.wav	thu-lai	C. Yes, it's a lovely design.	ASR thứ hai cũng không khớp: WER 0.14: "Yes, it's a lovely design."
+w/lsd4-214.wav	thu-lai	No problem. I'll send an e-mail to the whole staff today.	ASR thứ hai cũng không khớp: WER 0.15: "No problem. I'll send an email to the whole staff today."
+w/lsd4-230.wav	thu-lai	Joan's right. Let's place the order today. Rafael, could you ask the author about doing a few bookstore events?	ASR thứ hai cũng không khớp: WER 0.19: "Joneswright, let's place the order today. Raphael, could you"
+w/lsd4-247.wav	thu-lai	Hi, we reserved a midsize car for four days under the name Okafor.	ASR thứ hai cũng không khớp: WER 0.15: "Hi, we reserved a mid-sized car for four days under the name"
+w/lsd4-274.wav	thu-lai	Thank you for calling Halden Insurance. This is Odile.	ASR thứ hai cũng không khớp: WER 0.22: "Thank you for calling Halden Insurance. This is O'Deal."
+w/lsd4-285.wav	thu-lai	Prentiss Office Supply, this is Gwen.	ASR thứ hai cũng không khớp: WER 0.17: "Prentice Office Supply. This is Gwen."
+w/lsd4-291.wav	thu-lai	Great. I'll e-mail you the revised invoice in a few minutes.	ASR thứ hai cũng không khớp: WER 0.15: "Great, I'll email you the revised invoice in a few minutes."
+w/lsd5-040.wav	thu-lai	Any questions can be sent to me by e-mail.	ASR thứ hai cũng không khớp: WER 0.20: "Any questions can be sent to me by email."
+w/lsd5-073.wav	loi	There isn't time before the deadline. Instead, write up your results honestly and add a section discussing the heating vent as a possible source of error. Suggest how a future experiment could control for it.	độ dài 15.25s
+w/lsd5-094.wav	thu-lai	Would it be all right if I turned in the assignment a day late?	ASR thứ hai cũng không khớp: WER 0.14: "Would it be alright if I turned in the assignment a day late"
+w/lsd5-113.wav	loi	Beginning Monday, December first, the main library will extend its hours for final exams. It will stay open until two a.m. from Sunday through Thursday, and until midnight on Friday and Saturday.	độ dài 15.60s
+w/lsd5-120.wav	loi	So how do designers control it? Hard, smooth surfaces such as glass, stone, and polished wood reflect sound and lengthen reverberation. Soft, porous materials such as carpet, curtains, and padded seats absorb sound and shorten it.	độ dài 19.58s
+w/lsd5-129.wav	loi	Right, it's working with our charger, so your charger is the problem, not the laptop. That's good news. The warranty doesn't matter here, because we can lend you a charger for a week, free of charge.	độ dài 16.30s
+w/lsd5-151.wav	loi	Let me check. Thursday at eleven is open, but that tutor, Ms. Duarte, usually works with graduate courses. Oh, wait – it says she also covers introductory statistics. Would that work?	độ dài 15.99s
+w/lsd5-153.wav	loi	Got it. Thanks!	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/lsd5-170.wav	loi	Now, I should add a caution. Sleep is not magic. If you never studied the material, sleeping won't teach it to you, and the benefit is largest for material you understood well in the first place.	độ dài 16.23s
+w/lsd5-223.wav	loi	Anchoring matters in negotiations too. Whoever names the first number often sets the range for the whole discussion. That's why many negotiation experts advise making the first offer yourself, if you've done your research.	độ dài 15.86s
+w/lsd5-225.wav	loi	Today we're looking at what ecologists call ecosystem engineers – animals that physically change their environment in ways that affect many other species. And the classic example is the beaver.	độ dài 16.67s
+w/lsd5-243.wav	loi	There's also some good news. Because so many students have asked for it, buses will now run every ten minutes during the busiest hours, from eight to ten in the morning, instead of every fifteen.	độ dài 15.47s
+w/lsd5-270.wav	loi	I'd start with the list of high school awards. They're impressive, but they're quite old now. Your university project on solar panels is much more relevant to an engineering firm, so give that more space.	độ dài 15.04s
+w/lsd5-272.wav	loi	Yes, but focus on results. Instead of writing that you 'worked on' the panels, say what you achieved – for example, that your design improved efficiency by twelve percent. Numbers catch a recruiter's eye.	độ dài 16.00s
+w/lsd5-281.wav	loi	When the alarm sounds, leave your room immediately and use the stairs, not the elevators. Please don't stop to collect your belongings. Close your door behind you, since a closed door slows the spread of smoke.	độ dài 15.03s
+w/lsd5-284.wav	loi	The difficulty was keeping the home-port time. Pendulum clocks, the most accurate clocks of the period, simply didn't work on a rolling ship. And changes in temperature and humidity made other clocks run fast or slow.	độ dài 17.17s
+w/lsd6-001.wav	thu-lai	OK. What's happened?	ASR thứ hai cũng không khớp: WER 0.25: "Okay, what's happened?"
+w/lsd6-009.wav	loi	During this time, the toilets and sinks in the building won't work, and laboratory experiments that need running water must not take place. Lab classes scheduled for Wednesday afternoon have been moved to Friday morning.	độ dài 16.65s
+w/lsd6-029.wav	loi	Sure. RAs live in the residence halls and support a floor of about thirty students. You'd organize social events, help solve problems between roommates, and be on call some evenings in case of emergencies.	độ dài 16.30s
+w/lsd6-051.wav	loi	Students who have already paid for a spring membership will receive a full refund automatically – you don't need to apply for it. Part-time students and staff can still buy memberships at the front desk.	độ dài 15.31s
+w/lsd6-065.wav	loi	On Monday, new colour-coded bins will appear in every residence hall. Blue bins are for paper and cardboard, green bins are for plastic and cans, and food waste goes into the brown bins.	độ dài 17.18s
+w/lsd6-066.wav	loi	On Wednesday, you can bring broken electronics to the Student Union lobby. Technicians will repair what they can, and the rest will be sent to a company that recycles the metals inside.	độ dài 15.17s
+w/lsd6-072.wav	loi	Not necessarily. If the department approves your credits this week, the system will let you register automatically. I'd suggest emailing the department adviser today and attaching your syllabus from the community college.	độ dài 16.43s
+w/lsd6-077.wav	loi	So how can we avoid this trap? One strategy is to ask, "If I were starting from zero today, would I choose this option?" If the answer is no, it may be time to stop.	độ dài 15.03s
+w/lsd6-078.wav	loi	Of course, this does not mean past investments never matter. Sometimes they tell us something useful, like how much a project really costs. The fallacy is when the past cost is the only reason for continuing.	độ dài 17.27s
+w/lsd6-090.wav	loi	Tasks include planting vegetables, building new wooden boxes for flowers, and clearing weeds. You don't need any experience. Just wear old clothes and closed shoes. We will provide gloves, tools, and a sandwich lunch.	độ dài 16.90s
+w/lsd6-106.wav	loi	Second, the evening shuttle, which used to stop at midnight, will now run until one a.m. on Thursday, Friday and Saturday. This should make things safer for students who study late or work off campus.	độ dài 15.63s
+w/lsd6-107.wav	loi	Finally, printed schedules will no longer be available at the bus stops. Please download the free campus app, where you can see exactly where each shuttle is, or check the transportation website.	độ dài 15.19s
+w/lsd6-118.wav	loi	Good afternoon, everyone. The Student Health Center is holding a free flu vaccine clinic next week, from Tuesday to Thursday, in the student union ballroom. No appointment is needed, but please bring your student ID card.	độ dài 19.19s
+w/lsd6-125.wav	loi	No, report what you measured yourself. If your results differ, mention it in the discussion and suggest a reason, such as a small error in timing. Graders like honest explanations more than perfect numbers.	độ dài 16.71s
+w/lsd6-163.wav	loi	Today I'd like to look at a question people often ask volcanologists: can we predict eruptions? The honest answer is that we can often say an eruption is likely, but we usually can't say exactly when.	độ dài 18.29s
+w/lsd6-170.wav	loi	Not exactly bothering. It's just that I've started a six a.m. lab, so I have to be in bed by ten. And you usually study at your desk until after midnight, with the big lamp on.	độ dài 15.85s
+w/lsd6-184.wav	thu-lai	Would it be all right if I turned in the lab summary a day late?	ASR thứ hai cũng không khớp: WER 0.13: "Would it be alright if I turned in the lab summary a day lat"
+w/lsd6-217.wav	loi	Good afternoon, students. The Fall Club Showcase will take place this Thursday from noon to four on the central lawn. Over eighty student organizations will have tables, from the chess club to the robotics team.	độ dài 15.32s
+w/lsd6-221.wav	loi	Finally, the equipment checkout desk will close at nine every night. Please return any borrowed items, such as basketballs and jump ropes, before then to avoid a late fee of two dollars per item.	độ dài 15.38s
+w/lsd6-223.wav	loi	Then, the next week, shoppers go back to normal. Now everyone in the chain is holding too much yogurt, and orders collapse. The factory may even have to throw away product that spoils.	độ dài 15.50s
+w/lsd6-224.wav	loi	Why does this happen? Mostly because each company sees only the orders from the company directly below it, not what customers are actually buying. And each one adds a safety margin, so the margins pile up.	độ dài 18.47s
+w/lsd6-226.wav	loi	Last time we saw that corals bleach when the water gets too warm. Today's question: can we put reefs back together? One technique is called coral gardening, and it works a bit like a plant nursery.	độ dài 15.60s
 w/lt1-002.flac	loi	Perfect!	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/lt1-005.flac	thu-lai	ad-ver-TISE-ment	ASR thứ hai cũng không khớp: WER 1.00: "advertisement"
 w/lt1-008.flac	thu-lai	an-es-THE-sia	ASR thứ hai cũng không khớp: WER 1.00: "Anne S. Theia."
@@ -2071,6 +2221,80 @@ w/mdc1-296.wav	thu-lai	Yes, the password is on your key card.	ASR thứ hai cũn
 w/mdc1-298.wav	thu-lai	What time is check-out?	ASR thứ hai cũng không khớp: WER 0.40: "What time is checkout?"
 w/mdc1-299.wav	thu-lai	And what time is check-out on Friday?	ASR thứ hai cũng không khớp: WER 0.25: "And what time is checkout on Friday?"
 w/mdc1-300.wav	thu-lai	Check-out is at eleven in the morning.	ASR thứ hai cũng không khớp: WER 0.25: "Checkout is at 11 in the morning."
+w/mdd1-007.wav	thu-lai	Check-out is at eleven.	ASR thứ hai cũng không khớp: WER 0.40: "Checkout is at 11."
+w/mdd1-049.wav	loi	I owe you one.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/mdd1-087.wav	thu-lai	serial	ASR thứ hai cũng không khớp: WER 1.00: "Cereal"
+w/mdd1-088.wav	thu-lai	serial	ASR thứ hai cũng không khớp: WER 1.00: "Cereal"
+w/mdd1-089.wav	thu-lai	sew	ASR thứ hai cũng không khớp: WER 1.00: "So,"
+w/mdd1-090.wav	thu-lai	sew	ASR thứ hai cũng không khớp: WER 2.00: "So..."
+w/mdd1-131.wav	thu-lai	mower	ASR thứ hai cũng không khớp: WER 1.00: "MOA"
+w/mdd1-133.wav	thu-lai	sedan	ASR thứ hai cũng không khớp: WER 2.00: "Sir Dunn"
+w/mdd1-144.wav	thu-lai	liter	ASR thứ hai cũng không khớp: WER 1.00: "Leader."
+w/mdd1-155.wav	thu-lai	dam	ASR thứ hai cũng không khớp: WER 1.00: "Damn."
+w/mdd1-156.wav	thu-lai	dam	ASR thứ hai cũng không khớp: WER 1.00: "Damn."
+w/mdd1-162.wav	thu-lai	deaf	ASR thứ hai cũng không khớp: WER 1.00: "death"
+w/mdd1-168.wav	thu-lai	deer	ASR thứ hai cũng không khớp: WER 1.00: "Dear."
+w/mdd1-169.wav	thu-lai	deer	ASR thứ hai cũng không khớp: WER 1.00: "Dear."
+w/mdd1-172.wav	thu-lai	hay	ASR thứ hai cũng không khớp: WER 1.00: "Hey!"
+w/mdd1-173.wav	thu-lai	hay	ASR thứ hai cũng không khớp: WER 1.00: "Hey."
+w/mdd1-177.wav	thu-lai	prose	ASR thứ hai cũng không khớp: WER 1.00: "Pros"
+w/mdd1-181.wav	thu-lai	duel	ASR thứ hai cũng không khớp: WER 1.00: "dual"
+w/mdd1-182.wav	thu-lai	rite	ASR thứ hai cũng không khớp: WER 1.00: "Right."
+w/mdd1-183.wav	thu-lai	rite	ASR thứ hai cũng không khớp: WER 1.00: "Right."
+w/mdd1-186.wav	thu-lai	prophet	ASR thứ hai cũng không khớp: WER 1.00: "profit"
+w/mdd1-189.wav	thu-lai	honk	ASR thứ hai cũng không khớp: WER 1.00: "Hulk"
+w/mdd1-190.wav	thu-lai	ore	ASR thứ hai cũng không khớp: WER 2.00: "Or..."
+w/mdd1-191.wav	thu-lai	ore	ASR thứ hai cũng không khớp: WER 2.00: "Or..."
+w/mdd1-192.wav	thu-lai	eighth	ASR thứ hai cũng không khớp: WER 1.00: "eights"
+w/mdd1-193.wav	thu-lai	eighth	ASR thứ hai cũng không khớp: WER 1.00: "Peeps."
+w/mdd1-194.wav	thu-lai	inn	ASR thứ hai cũng không khớp: WER 1.00: "In."
+w/mdd1-195.wav	thu-lai	inn	ASR thứ hai cũng không khớp: WER 1.00: "In."
+w/mdd1-196.wav	thu-lai	ninth	ASR thứ hai cũng không khớp: WER 1.00: "9th"
+w/mdd1-197.wav	thu-lai	ninth	ASR thứ hai cũng không khớp: WER 1.00: "9th"
+w/mdd1-199.wav	thu-lai	cannon	ASR thứ hai cũng không khớp: WER 1.00: "Canon"
+w/mdd1-200.wav	thu-lai	cannon	ASR thứ hai cũng không khớp: WER 1.00: "Canon."
+w/mdd1-201.wav	thu-lai	yang	ASR thứ hai cũng không khớp: WER 1.00: "young"
+w/mdd1-203.wav	thu-lai	chord	ASR thứ hai cũng không khớp: WER 1.00: "cord"
+w/mdd1-206.wav	thu-lai	stalk	ASR thứ hai cũng không khớp: WER 1.00: "STOCK?"
+w/mdd1-208.wav	thu-lai	bald	ASR thứ hai cũng không khớp: WER 1.00: "BOLD"
+w/mdd1-209.wav	thu-lai	axe	ASR thứ hai cũng không khớp: WER 1.00: "Thanks."
+w/mdd1-214.wav	thu-lai	countryman	ASR thứ hai cũng không khớp: WER 2.00: "Countrymen's."
+w/mdd1-215.wav	thu-lai	armor	ASR thứ hai cũng không khớp: WER 1.00: "Alma."
+w/mdd1-220.wav	thu-lai	nun	ASR thứ hai cũng không khớp: WER 1.00: "None."
+w/mdd1-221.wav	thu-lai	nun	ASR thứ hai cũng không khớp: WER 1.00: "None."
+w/mdd1-222.wav	thu-lai	hymn	ASR thứ hai cũng không khớp: WER 1.00: "Him."
+w/mdd1-223.wav	thu-lai	hymn	ASR thứ hai cũng không khớp: WER 1.00: "Him."
+w/mdd1-234.wav	thu-lai	mist	ASR thứ hai cũng không khớp: WER 1.00: "Missed"
+w/mdd1-235.wav	thu-lai	mist	ASR thứ hai cũng không khớp: WER 1.00: "Missed."
+w/mdd1-239.wav	thu-lai	advantageous	ASR thứ hai cũng không khớp: WER 1.00: "Advantages?"
+w/mdd1-242.wav	thu-lai	hundred	ASR thứ hai cũng không khớp: WER 1.00: "A hundred."
+w/mdd1-243.wav	thu-lai	reign	ASR thứ hai cũng không khớp: WER 1.00: "Rain."
+w/mdd1-244.wav	thu-lai	reign	ASR thứ hai cũng không khớp: WER 1.00: "RAIN"
+w/mdd1-248.wav	thu-lai	ware	ASR thứ hai cũng không khớp: WER 1.00: "Where?"
+w/mdd1-249.wav	thu-lai	ware	ASR thứ hai cũng không khớp: WER 1.00: "where"
+w/mdd1-251.wav	thu-lai	populace	ASR thứ hai cũng không khớp: WER 1.00: "Populous."
+w/mdd1-252.wav	thu-lai	populace	ASR thứ hai cũng không khớp: WER 1.00: "Populous"
+w/mdd1-255.wav	thu-lai	wile	ASR thứ hai cũng không khớp: WER 2.00: "while you"
+w/mdd1-256.wav	thu-lai	wile	ASR thứ hai cũng không khớp: WER 1.00: "while"
+w/mdd1-259.wav	thu-lai	assent	ASR thứ hai cũng không khớp: WER 1.00: "Ascent"
+w/mdd1-260.wav	thu-lai	assent	ASR thứ hai cũng không khớp: WER 2.00: "A scent?"
+w/mdd1-262.wav	thu-lai	forthright	ASR thứ hai cũng không khớp: WER 2.00: "4th right"
+w/mdd1-263.wav	thu-lai	flue	ASR thứ hai cũng không khớp: WER 1.00: "Flu"
+w/mdd1-264.wav	thu-lai	flue	ASR thứ hai cũng không khớp: WER 1.00: "FLU"
+w/mdd1-265.wav	thu-lai	sate	ASR thứ hai cũng không khớp: WER 1.00: "Seat."
+w/mdd1-267.wav	thu-lai	hydrolyze	ASR thứ hai cũng không khớp: WER 1.00: "Hydralize."
+w/mdd1-268.wav	thu-lai	doff	ASR thứ hai cũng không khớp: WER 1.00: "Doth."
+w/mdd1-269.wav	thu-lai	doff	ASR thứ hai cũng không khớp: WER 1.00: "Doth?"
+w/mdd1-272.wav	thu-lai	counterfeiter	ASR thứ hai cũng không khớp: WER 2.00: "Counter Fighter."
+w/mdd1-277.wav	thu-lai	incise	ASR thứ hai cũng không khớp: WER 2.00: "in size"
+w/mdd1-278.wav	thu-lai	incise	ASR thứ hai cũng không khớp: WER 2.00: "in size"
+w/mdd1-284.wav	thu-lai	misconstrue	ASR thứ hai cũng không khớp: WER 1.00: "Misconstrued?"
+w/mdd1-292.wav	thu-lai	herd	ASR thứ hai cũng không khớp: WER 1.00: "Heard."
+w/mdd1-293.wav	thu-lai	herd	ASR thứ hai cũng không khớp: WER 1.00: "Heard."
+w/mdd1-296.wav	thu-lai	tacit	ASR thứ hai cũng không khớp: WER 1.00: "TASSET"
+w/mdd1-297.wav	thu-lai	tacit	ASR thứ hai cũng không khớp: WER 1.00: "tasset"
+w/mdd1-299.wav	thu-lai	bloc	ASR thứ hai cũng không khớp: WER 1.00: "Block."
+w/mdd1-300.wav	thu-lai	bloc	ASR thứ hai cũng không khớp: WER 1.00: "Block."
 w/p001.wav	thu-lai	I start with the decision I want players to face, not with the theme. The theme may come later and can even change completely; a game about trading spices might end up being about exploring islands, provided the underlying decisions still make sense to players. I make a rough prototype from cardboard and borrowed pieces, because spending money on attractive artwork too early makes me reluctant to throw away rules that don't work. A good game, for me, gives players interesting choices without forcing them to remember endless exceptions,	ASR thứ hai cũng không khớp: WER 0.72: "I start with away rules that don't work. A good game for me "
 w/p002.wav	loi	Essential, but you have to watch rather than explain. If I sit there correcting players, I learn nothing about whether the rules are clear. I keep a notebook beside me and note where people hesitate, where they look bored, and whether one strategy always wins. Friends are encouraging, which is lovely, but strangers at conventions are far more honest, so their reactions are usually more useful. They have no reason to protect my feelings, and if the first ten minutes confuse them, they say so immediately.	độ dài 38.13s
 w/p003.wav	loi	A cooperative game about restoring a nature reserve, where players win or lose together. It's a change from my competitive games, and I'm still unsure whether the ending creates enough tension, because cooperative games can become too easy once players discover a reliable strategy that works every time. After that, I'd like to run workshops for teenagers, not necessarily to produce designers, but to show how much maths, writing and negotiation goes into something that looks like simple fun.	độ dài 38.02s
