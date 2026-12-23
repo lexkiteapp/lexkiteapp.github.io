@@ -40,7 +40,7 @@
 "Chốt thời hạn và cảm ơn":"Bir son tarih belirleyin ve teşekkür edin",
 "Cách nói này rõ ý và tự nhiên hơn.":"Bu şekilde söylemek daha açık ve doğal.",
 "Công sở":"İş yerinde",
-"Cảm ơn người đã giúp bạn":"Sana yardım eden kişiye teşekkür et",
+"Cảm ơn người đã giúp bạn":"Size yardım eden kişiye teşekkür edin",
 "Cảm ơn và chốt ngày hẹn gặp lại":"Teşekkür edin ve tekrar buluşmak için bir tarih belirleyin",
 "Cảm ơn và hẹn trao đổi tiếp":"Teşekkür edin ve yeniden görüşmek için sözleşin",
 "Cảm ơn và hỏi có email xác nhận không":"Teşekkür edin ve onay e-postası alıp almayacağınızı sorun",

@@ -1,6 +1,6 @@
 /* UI hi – lvideo (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["hi"] = Object.assign(D["hi"] || {}, {
-"Chưa đúng. Đáp án: {a} – đã thêm vào thẻ ôn.":"सही नहीं। उत्तर: {a} – रिव्यू कार्ड में जोड़ दिया गया।",
+"Chưa đúng. Đáp án: {a} – đã thêm vào thẻ ôn.":"सही नहीं। उत्तर: {a} – दोहराव वाले कार्ड में जोड़ दिया गया।",
 "Các phần của video":"वीडियो के अध्याय",
 "Câu hỏi nhanh":"झटपट सवाल",
 "Không phát được video – thử lại sau.":"वीडियो नहीं चल सका – बाद में फिर कोशिश करें।",

@@ -24,6 +24,6 @@
 "Xong mục tiêu hôm nay!":"ทำเป้าหมายวันนี้สำเร็จ!",
 "Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé":"บันทึกรูปแล้ว – คัดลอกลิงก์แล้ว วางลงในโพสต์ได้เลย",
 "🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 เพื่อนชวนคุณมา! รับ +{xp} XP และที่หยุดสตรีค 1 ครั้ง",
-"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 เพื่อนที่คุณชวน {n} คนเรียนบทแรกจบแล้ว – คุณได้รับ +{xp} XP และที่หยุดสตรีค 1 ครั้ง",
+"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 เพื่อนที่คุณชวน {n} คนเรียนบทแรกจบแล้ว – คุณได้รับ +{xp} XP และตัวรักษาสตรีค 1 ตัว",
 });
 })(typeof self !== 'undefined' ? self : this);

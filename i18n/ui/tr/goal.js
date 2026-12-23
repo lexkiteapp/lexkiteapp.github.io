@@ -19,7 +19,7 @@
 "Trọng tâm:":"Odak:",
 "Tối thiểu":"Min.",
 "Tối đa":"Maks.",
-"{n} chọn cho bạn":"{n} senin için seçti",
+"{n} chọn cho bạn":"{n} sizin için seçti",
 "{p}% sẵn sàng":"%{p} hazır",
 "~{h} giờ luyện còn lại":"~{h} saat çalışma kaldı",
 "Điểm ước tính":"Tahmini puan",

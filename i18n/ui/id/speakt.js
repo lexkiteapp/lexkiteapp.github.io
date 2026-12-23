@@ -25,7 +25,7 @@
 "Nghề thủ công":"Kerajinan tangan",
 "Nghệ thuật & Bảo tàng":"Seni & museum",
 "Ngày lễ truyền thống":"Hari libur tradisional",
-"Người lớn tuổi mà bạn ngưỡng mộ":"Orang lanjut usia yang Anda kagumi",
+"Người lớn tuổi mà bạn ngưỡng mộ":"Orang lanjut usia yang kamu kagumi",
 "Nhà cửa & Nội thất":"Rumah dan perabot",
 "Nấu ăn tại nhà":"Memasak di rumah",
 "Phương tiện công cộng":"Transportasi umum",

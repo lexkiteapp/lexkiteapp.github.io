@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ar"] = Object.assign(D["ar"] || {}, {
 "Bài viết dưới {m} từ – chưa chấm phần viết.":"نصّك أقل من {m} كلمة – لم يتم تقييم جزء الكتابة.",
 "Bài viết mới có {n} từ. Nộp luôn chứ? Phần viết cần ít nhất {m} từ để được chấm.":"نصّك يحتوي على {n} كلمة فقط. هل تريد الإرسال رغم ذلك؟ يحتاج تقييم الكتابة إلى {m} كلمة على الأقل.",
-"Bài đo đầu vào: nói + viết":"اختبار البداية: speaking + writing",
+"Bài đo đầu vào: nói + viết":"اختبار تحديد خط الأساس: التحدث + الكتابة",
 "Bài đo: nói + viết (~12 phút)":"اختبار التقدّم: speaking + writing (~12 دقيقة)",
 "Bạn mới nói {s} giây. Dừng thật chứ? Nói lâu hơn giúp đo chính xác hơn.":"تحدّثت {s} ثانية فقط. هل تريد التوقف الآن؟ كلما تحدّثت أطول كانت النتيجة أدق.",
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"اضغط ابدأ ثم تحدّث بصوت عالٍ وواضح. اضغط مرة أخرى عند الانتهاء.",
