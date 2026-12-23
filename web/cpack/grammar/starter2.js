@@ -682,7 +682,7 @@ quiz: [
 { q: 'There is ___ milk in the fridge.', options: ['a', 'an', 'some', 'many'], answer: 2, explain: 'Milk không đếm được, câu khẳng định → some milk. a / an dùng với số ít; many cần đếm được.' },
 { q: 'We don\'t have ___ bread.', options: ['any', 'some', 'a', 'an'], answer: 0, explain: 'Phủ định → any bread. some thường dùng trong khẳng định; a / an không đi với bread.' },
 { q: 'Do you have ___ brothers?', options: ['some', 'a', 'an', 'any'], answer: 3, explain: 'Câu hỏi với số nhiều → any brothers. some dùng khẳng định; a / an chỉ số ít.' },
-{ q: 'Would you like ___ coffee?', options: ['any', 'some', 'a', 'the'], answer: 1, explain: 'Lời mời dùng some: Would you like some coffee? any dùng cho câu hỏi thông tin; a / the không phù hợp.' },
+{ q: 'Would you like ___ coffee?', options: ['any', 'some', 'many', 'the'], answer: 1, explain: 'Lời mời dùng some: Would you like some coffee? any dùng cho câu hỏi thông tin; many chỉ đi với danh từ đếm được số nhiều; the chỉ thứ đã xác định.' },
 { q: 'Câu nào đúng?', options: ['I don\'t have some money.', 'I don\'t have a money.', 'I don\'t have any money.', 'I don\'t have the some money.'], answer: 2, explain: 'Phủ định → any money. Các câu khác dùng some / a / the some sai.' },
 { q: 'Câu nào đúng?', options: ['The life is beautiful.', 'A life is beautiful.', 'Life is beautiful.', 'Lives is beautiful.'], answer: 2, explain: 'Nói chung chung không dùng the: Life is beautiful. Các câu khác sai.' },
 { q: 'Câu nào đúng?', options: ['I bought a apple and an orange.', 'I bought an apple and a orange.', 'I bought apple and orange.', 'I bought an apple and an orange.'], answer: 3, explain: 'Apple và orange đều bắt đầu bằng nguyên âm → an apple, an orange. Các câu khác sai a / an hoặc thiếu mạo từ.' },

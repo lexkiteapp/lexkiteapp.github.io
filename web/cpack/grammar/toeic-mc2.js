@@ -94,7 +94,7 @@
       { q: 'Ms. Hall ___ the staff about the new schedule.', options: ['said', 'spoke', 'talked', 'told'], answer: 3, explain: '"tell" là ngoại động từ có tân ngữ chỉ người: "told the staff". "said" không đi với tân ngữ người, "spoke" và "talked" là nội động từ cần "to/with".' },
       { q: 'The product launch ___ next month.', options: ['will occur', 'will be occurred', 'is occurred', 'has been occurred'], answer: 0, explain: '"occur" là nội động từ nên không dùng bị động. Chỉ "will occur" đúng, các dạng "be occurred" đều sai.' },
       { q: 'Please ___ the form and return it to HR.', options: ['filled out', 'filling out', 'fill out', 'to fill out'], answer: 2, explain: 'Sau "Please" dùng động từ nguyên mẫu "fill out" (cụm động từ có tân ngữ). "filled out" là quá khứ, "filling out" là V-ing, "to fill out" có "to" thừa.' },
-      { q: 'The new manager ___ very friendly.', options: ['seemingly', 'seems to', 'is seemingly', 'seems'], answer: 3, explain: '"seem" là liên động từ, theo sau là tính từ: "seems very friendly". "seems to" cần động từ, "seemingly" là trạng từ, "is seemingly" sai nghĩa và cấu trúc.' },
+      { q: 'The new manager ___ very friendly.', options: ['seemingly', 'seems to', 'seeming', 'seems'], answer: 3, explain: '"seem" là liên động từ, theo sau là tính từ: "seems very friendly". "seems to" cần động từ, "seemingly" là trạng từ, "seeming" là V-ing nên câu thiếu động từ chính.' },
       { q: 'Mr. Ito ___ the documents on the desk and left.', options: ['lay', 'laid', 'lied', 'lain'], answer: 1, explain: '"lay" (đặt) là ngoại động từ, quá khứ "laid" có tân ngữ "the documents". "lay" là quá khứ của "lie" (nằm), "lied" là nói dối, "lain" là phân từ của "lie".' }
     ]
   };
