@@ -475,6 +475,16 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
   try { execFileSync(process.execPath, ['scripts/target/px-pack.mjs', 'ja', '--check'], { stdio: 'pipe' }); ok(true); } catch (e) { ok(false, 'web/packs/tl/ja/px* lệch nguồn: ' + String(e.stderr)); }
   ok(!/px\.js|JAX/.test(rd('web/cpack/tl-app/tl-pick.js')) && /--pron/.test(rd('.github/workflows/target-content.yml')), 'gói px ja ngoài cpack; CI đối chiếu OpenJTalk'); }
 
+// 🇩🇪 Hạ tầng tiếng Đức (Muse đợt 28, code trước dữ liệu): de-g2p.mjs sinh IPA bằng luật, TLX.de + 8 chủ đề, placement-pack nhận de (AWAIT tới khi có placement.json), calls-check có dòng CK de, mix du|Sie
+{ const G = await import('../target/de-g2p.mjs'), P = await import('../target/px-lib.mjs'), PP = await import('../target/placement-pack.mjs'), fsx = await import('node:fs'), cc = fsx.readFileSync('scripts/target/calls-check.mjs', 'utf8');
+  const I = G.ipa; ok(I('Haus') === '/haʊ̯s/' && I('Kind') === '/kɪnt/' && I('Hund') === '/hʊnt/' && I('Tisch') === '/tɪʃ/' && I('ich') === '/ɪç/' && I('Bach') === '/bax/', 'de-g2p: ch ç/x, sch, Auslautverhärtung d→t, au');
+  ok(I('Straße') === '/ˈʃtʁaːsə/' && I('sprechen') === '/ˈʃpʁɛçən/' && I('Hase') === '/ˈhaːzə/' && I('Mutter') === '/ˈmʊtɐ/' && I('Brücke') === '/ˈbʁʏkə/' && I('schön') === '/ʃøːn/' && I('Tag') === '/taːk/', 'de-g2p: st/sp đầu gốc, s→z, dài/ngắn theo âm tiết, -er→ɐ, ü ö, g cuối→k');
+  ok(I('verstehen') === '/fɛɐ̯ˈʃteːən/' && I('Gebäude') === '/ɡəˈbɔʏ̯də/' && I('Freund') === '/fʁɔʏ̯nt/' && I('Vogel') === '/ˈfoːɡəl/' && I('zwei') === '/tsvaɪ̯/', 'de-g2p: tiền tố không nhấn, eu/ei, v→f, z→ts');
+  let thrown = false; try { I('Café1'); } catch { thrown = true; } ok(thrown, 'de-g2p: ký tự lạ → lỗi (không đoán)');
+  ok(P.TLX.de && P.TLX.de.topics.length === 8 && new Set(P.TLX.de.topics).size === 8 && P.TLX.de.ipa({ ipa: { Buch: '/buːx/' } })('Buch') === '/buːx/' && P.TLX.de.ipa({})('Haus') === '/haʊ̯s/', 'TLX.de: 8 chủ đề, IPA sinh bằng de-g2p, pron.json → ipa ưu tiên cho từ ngoại lệ');
+  ok(PP.TLS.includes('de') && PP.AWAIT.every(t => !fsx.existsSync(`content/target/${t}/placement.json`)), 'placement-pack: de trong TLS; dữ liệu đã vào thì xoá khỏi AWAIT (để cổng kiểm 40 câu)');
+  ok(/de: \{ name: 'de'/.test(cc) && TL_RULES.de.mix.informal.test('Wie heißt du?') && !TL_RULES.de.mix.informal.test('Wie heißen Sie?') && TL_RULES.de.mix.formal.test('Wie heißen Sie?') && TL_RULES.de.mix.formal.test('Ich danke Ihnen.') && !TL_RULES.de.mix.formal.test('Sie ist müde.') && !TL_RULES.de.mix.formal.test('Du bist müde.'), 'calls-check: dòng CK de; mix du|Sie (Sie đầu câu không bị tính nhầm)'); }
+
 // W4 ja: 24 cuộc gọi – engine THẬT (web/js/call/engine.js, bảng TLX.ja): đi hết từng cuộc bằng câu mẫu, nhánh đúng chữ/kana/katakana/bán độ rộng, câu mẫu đạt min từ, gói khớp nguồn
 { const evm = vm.createContext({ self: {} }); evm.self = evm; vm.runInContext(rd('web/js/call/engine.js'), evm); evm.CallX = { UNSAFE_X: {}, SAFE_SAY: {} }; vm.runInContext(rd('web/packs/tl/ja/cl.js'), evm); const E = evm.CallEngine; // bảng ja nằm trong gói cl.js (ngoài web/js)
   const calls = fs.readdirSync('content/target/ja/calls').filter(f => /^calls-\d+\.json$/.test(f)).sort().flatMap(f => readJSON('content/target/ja/calls/' + f).map(c => ({ ...c, tl: 'ja' })));

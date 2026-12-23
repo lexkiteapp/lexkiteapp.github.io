@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const TLS = ['es', 'fr', 'pt', 'ja', 'ko', 'zh', 'fi'], PACKS = ['es', 'fr', 'pt'], // PACKS = ngôn ngữ đã có màn (tlpl.js); ja/ko chỉ kiểm dữ liệu, dựng gói khi mở khóa
+export const TLS = ['es', 'fr', 'pt', 'ja', 'ko', 'zh', 'fi', 'de'], AWAIT = ['de'], PACKS = ['es', 'fr', 'pt'], // PACKS = ngôn ngữ đã có màn (tlpl.js); ja/ko chỉ kiểm dữ liệu, dựng gói khi mở khóa
    LEVELS = ['A1', 'A2', 'B1', 'B2'], PER_LEVEL = 10, PASS = 0.8;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const passes = (right, total) => total > 0 && right / total >= PASS - 1e-9; // 8/10 qua, 7/10 trượt
@@ -41,6 +41,7 @@ export function build(tl) {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const check = process.argv.includes('--check'); let bad = 0;
   for (const tl of TLS) {
+    if (AWAIT.includes(tl) && !fs.existsSync(path.join(ROOT, `content/target/${tl}/placement.json`))) { console.log(`… ${tl}: chờ placement.json (Muse đợt 28)`); continue; }
     const b = build(tl); b.errs.forEach(e => { console.log('✗', e); bad++; });
     if (check && PACKS.includes(tl)) { if (!fs.existsSync(b.file) || fs.readFileSync(b.file, 'utf8') !== b.text) { console.log(`✗ ${tl}: web/cpack/tl-placement/${tl}.js cũ – chạy node scripts/target/placement-pack.mjs`); bad++; } }
     else if (!check && PACKS.includes(tl) && !b.errs.length) { fs.mkdirSync(path.dirname(b.file), { recursive: true }); fs.writeFileSync(b.file, b.text); }

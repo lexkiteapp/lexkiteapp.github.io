@@ -60,7 +60,7 @@ ja: { noGender: true, sub: true, kana: true, derive: deriveJa, end: /(です|ま
 // pt-BR (target-language.md): chuẩn Brazil — câu chính không dùng từ/cấu trúc riêng Bồ Đào Nha (autocarro, telemóvel, casa de banho, "estou a + inf"…); danh từ có giống + số nhiều
 TL_RULES.pt = { lint: [/(?<!\p{L})(autocarros?|telem[óo]ve(l|is)|casa(s)? de banho|pequeno-almo[çc]os?|raparigas?|mi[úu]d[oa]s?|comboios?|ecr[ãa]s?|equipas?|frigor[íi]fic[oa]s?|estou a|estás a|est[aá] a|estamos a|estão a)(?!\p{L})/iu] };
 // de (german-course.md): chuẩn Đức (Hochdeutsch) – giống der/die/das + số nhiều bắt buộc, danh từ viết hoa; lint = dạng riêng Áo/Thụy Sĩ trong câu chính
-TL_RULES.de = { plural: true, genders: ['m', 'f', 'n'], nounCap: true, lint: [/(?<!\p{L})(Jänner|Feber|Paradeiser|Erdapfel|Erdäpfel|Marille[n]?|Velo|parkieren|grillieren|heuer)(?!\p{L})/iu] };
+TL_RULES.de = { plural: true, genders: ['m', 'f', 'n'], nounCap: true, mix: { informal: INFORMAL.de, formal: /(?<=\p{L}[ ,;:])(Sie|Ihnen|Ihr|Ihre[mnrs]?)(?!\p{L})|(?<!\p{L})Ihnen(?!\p{L})/u }, lint: [/(?<!\p{L})(Jänner|Feber|Paradeiser|Erdapfel|Erdäpfel|Marille[n]?|Velo|parkieren|grillieren|heuer)(?!\p{L})/iu] };
 // zh (chinese-course.md): giản thể, không giống/số nhiều, chữ không cách từ (sub), pinyin có dấu thanh bắt buộc, IPA kèm chữ thanh điệu (tone); lint = chữ Latin/số trong câu
 TL_RULES.zh = { noGender: true, sub: true, pinyin: true, tone: true, lint: [/[A-Za-z0-9]/u] };
 // fi (finnish-course.md): không giống, danh từ bắt buộc số nhiều (nominatif); biến cách → exForm
