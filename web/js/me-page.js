@@ -53,7 +53,7 @@
     view.innerHTML = `<div class="set-wrap">` + head(t('Tôi'), '')
       + `<div class="card me-head">
           <div class="me-avatar-wrap">
-            <span class="avatar lg">${u && u.photoURL ? `<img src="${esc(u.photoURL)}" alt="" referrerpolicy="no-referrer">` : esc(((u && (u.displayName || u.email)) || 'L')[0].toUpperCase())}</span>
+            <span class="avatar lg">${u && u.photoURL ? `<img decoding="async" src="${esc(u.photoURL)}" alt="" referrerpolicy="no-referrer">` : esc(((u && (u.displayName || u.email)) || 'L')[0].toUpperCase())}</span>
             ${streak > 0 ? `<span class="me-streak-flame" role="img" aria-label="${t('Chuỗi {n} ngày', { n: streak })}" title="${t('Chuỗi {n} ngày', { n: streak })}"><span aria-hidden="true">${UI.icon('flame')} ${streak}</span></span>` : ''}${freezeLeft ? `<button type="button" class="streak-freeze-badge" data-streak-freeze aria-label="${t('{n} lượt đóng băng chuỗi', { n: freezeLeft })}" title="${t('Đóng băng chuỗi: còn {n}/{max} lượt', { n: freezeLeft, max: fi.max || 2 })}">${UI.icon('snowflake')}×${freezeLeft}</button>` : ''}
           </div>
           <div class="me-tx">

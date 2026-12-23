@@ -147,7 +147,7 @@ body.call-on{overflow:hidden}
     const groups = ['all', 'ielts', 'toeic', 'everyday'];
     view.innerHTML = `<div class="page-head"><div><h1>📞 ${t('Gọi cho {a} & {b}', { a: Chars.name('ama'), b: Chars.name('carlos') })}</h1><p class="muted">${t('Cuộc gọi video luyện nói: giáo viên hỏi, bạn trả lời bằng giọng nói. Câu hỏi rẽ nhánh theo câu trả lời, lỗi được sửa nhẹ nhàng, cuối cuộc gọi có tổng kết và luyện lại câu yếu.')}</p></div></div>
       ${TLC !== 'en' ? '' : `<div class="call-flt" role="group" aria-label="${t('Lọc theo kỳ thi')}">${groups.map(gr => `<button type="button" class="chip ${flt === gr ? 'on' : ''}" data-g="${gr}" aria-pressed="${flt === gr}">${gr === 'all' ? t('Tất cả') : GROUP[gr]()}</button>`).join('')}</div>`}
-      <div class="call-grid">${list.filter(x => flt === 'all' || groupOf(x) === flt).map(x => `<a class="call-card" href="#/call/${x.id}"><img data-po="${Chars.name(x.who)}" src="${poster(x.who)}" alt="" width="56" height="56" loading="lazy"><span><b>${x.em} ${esc(nameOf(x))}</b><span class="tiny muted"><span class="chip lv">${x.lv}</span> ${Chars.name(x.who)} · <span lang="${TLG}">${esc(x.title)}</span></span></span></a>`).join('')}</div>
+      <div class="call-grid">${list.filter(x => flt === 'all' || groupOf(x) === flt).map(x => `<a class="call-card" href="#/call/${x.id}"><img decoding="async" data-po="${Chars.name(x.who)}" src="${poster(x.who)}" alt="" width="56" height="56" loading="lazy"><span><b>${x.em} ${esc(nameOf(x))}</b><span class="tiny muted"><span class="chip lv">${x.lv}</span> ${Chars.name(x.who)} · <span lang="${TLG}">${esc(x.title)}</span></span></span></a>`).join('')}</div>
       <p class="tiny muted" style="margin-top:1rem"><span id="callPriv">${PRIV.ask()}</span>${pref('asr') ? ` <button type="button" class="btn sm ghost" id="callAsr">${t('Đổi cách nhận dạng')}</button>` : ''}</p>`;
     const ab = $('#callAsr'); if (ab) ab.onclick = () => { try { localStorage.removeItem('vb.call.asr'); } catch (e) { /* bỏ qua */ } toast(t('Lần gọi sau Lexkite sẽ hỏi lại cách nhận dạng.')); routes.call(); };
     poFix(view);
@@ -159,7 +159,7 @@ body.call-on{overflow:hidden}
   function ring(c) {
     const nm = Chars.name(c.who);
     view.innerHTML = `<div class="page-head"><div><h1>📞 ${esc(nameOf(c))}</h1><p class="muted"><span class="chip lv">${c.lv}</span> <span lang="${TLG}">${esc(c.title)}</span></p></div></div>
-      <div class="card center"><img class="call-rp" data-po style="border-radius:0 0 50% 50%/0 0 7% 7%" src="${poster(c.who)}" alt="${nm}" width="120" height="160"><p><b>${nm}</b> – <span lang="${TLG}">${esc(c.role)}</span></p>
+      <div class="card center"><img decoding="async" class="call-rp" data-po style="border-radius:0 0 50% 50%/0 0 7% 7%" src="${poster(c.who)}" alt="${nm}" width="120" height="160"><p><b>${nm}</b> – <span lang="${TLG}">${esc(c.role)}</span></p>
       <p class="tiny muted" id="callPriv">${PRIV.ask()}</p>
       <div class="row center" style="gap:.6rem;flex-wrap:wrap"><button class="btn primary lg" id="callGo">📞 ${t('Gọi ngay')}</button><a class="btn" href="#/call">${t('Cuộc gọi khác')}</a></div></div>`;
     poFix(view);
@@ -204,7 +204,7 @@ body.call-on{overflow:hidden}
       const kb = $('#cKb', ov), tw = $('#cTypeW', ov); kb.onclick = () => { const open = tw.hidden; tw.hidden = !open; kb.setAttribute('aria-expanded', String(open)); if (open) $('#cIn', ov).focus(); };
       $('#cPrivB', ov).onclick = () => toast($('#cPriv', ov).textContent, 5000);
     } else ov.innerHTML = `<div class="call-top"><span id="cPriv">${(PRIV[mode()] || PRIV.ask)()}</span><span id="cT" aria-live="off">00:00</span></div>
-      <div class="call-av" id="cAv"><img class="call-po" data-po src="${poster(c.who)}" alt="${nm}" width="210" height="280"></div>
+      <div class="call-av" id="cAv"><img decoding="async" class="call-po" data-po src="${poster(c.who)}" alt="${nm}" width="210" height="280"></div>
       <div class="call-name">${nm}</div><div class="call-sub" lang="${TLG}">${esc(c.role)}</div>
       <div style="margin-top:.4rem"><span class="call-st" id="cSt" role="status" aria-live="polite"><i aria-hidden="true"><b></b><b></b><b></b></i><span id="cStT"></span></span></div>
       <div class="call-cap" id="cCap" aria-live="polite"><div class="l1" lang="${TLG}" id="cL1"></div><div class="l2" id="cL2"></div></div>

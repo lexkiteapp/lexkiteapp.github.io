@@ -161,7 +161,7 @@
     $('#lkrNo').onchange = () => { $('#lkrEmW').hidden = !$('#lkrNo').checked; if ($('#lkrNo').checked) $('#lkrEm').focus(); };
     const setShot = async f => {
       err(''); if (!f) return;
-      try { shot = await shrink(f); $('#lkrPrev').innerHTML = `<img src="${shot}" alt="${esc(t('Ảnh chụp màn hình (không bắt buộc)'))}"><button type="button" class="btn ghost sm" id="lkrRm">${esc(t('Gỡ ảnh'))}</button>`; $('#lkrRm').onclick = () => { shot = ''; $('#lkrPrev').innerHTML = ''; $('#lkrFile').value = ''; }; }
+      try { shot = await shrink(f); $('#lkrPrev').innerHTML = `<img decoding="async" src="${shot}" alt="${esc(t('Ảnh chụp màn hình (không bắt buộc)'))}"><button type="button" class="btn ghost sm" id="lkrRm">${esc(t('Gỡ ảnh'))}</button>`; $('#lkrRm').onclick = () => { shot = ''; $('#lkrPrev').innerHTML = ''; $('#lkrFile').value = ''; }; }
       catch (e) { shot = ''; err(t('Ảnh quá lớn hoặc không đọc được.')); }
     };
     $('#lkrFile').onchange = e => setShot(e.target.files && e.target.files[0]);

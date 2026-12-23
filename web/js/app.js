@@ -99,7 +99,7 @@
     if (App.retTrack) App.retTrack(st); // đo D7 nhóm bật/đối chứng của cờ ret (1–2 lượt ghi/máy, cả đời)
     if (App.ux1Track) App.ux1Track(st); // đo D1/D7 nhóm bật/đối chứng của cờ ux1 (≤ 3 lượt ghi/máy, cả đời)
   }
-  const avatarInner = () => state.user && state.user.photoURL ? `<img src="${esc(state.user.photoURL)}" alt="" referrerpolicy="no-referrer">` : esc((state.user && (state.user.displayName || state.user.email) || 'L')[0].toUpperCase());
+  const avatarInner = () => state.user && state.user.photoURL ? `<img decoding="async" src="${esc(state.user.photoURL)}" alt="" referrerpolicy="no-referrer">` : esc((state.user && (state.user.displayName || state.user.email) || 'L')[0].toUpperCase());
   const avatarHtml = () => `<span class="avatar">${avatarInner()}</span>`;
 
   // ---------- Theme ----------

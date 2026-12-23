@@ -394,7 +394,7 @@
     show();
   }
 
-  const swImg = (img, alt) => `<img src="img/toeic/${img}.jpg" width="800" height="533" loading="lazy" alt="${esc(alt)}" style="display:block;width:100%;max-width:560px;max-height:60vh;object-fit:contain;margin:.6rem auto;border-radius:12px">`;
+  const swImg = (img, alt) => `<img decoding="async" src="img/toeic/${img}.jpg" width="800" height="533" loading="lazy" alt="${esc(alt)}" style="display:block;width:100%;max-width:560px;max-height:60vh;object-fit:contain;margin:.6rem auto;border-radius:12px">`;
   // Mô tả tranh (Speaking câu 3–4): mỗi ảnh = một lượt như Express an Opinion (chuẩn bị 45 s + nói 30 s); bảng tiêu chí hiện ở ảnh cuối
   function swPic(u, body, T1, qi = 0) {
     const n = u.questions.length, go = d => { swStop(); swPic(u, body, T1, qi + d); };

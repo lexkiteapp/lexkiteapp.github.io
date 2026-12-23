@@ -68,7 +68,7 @@
     const snd = d.sounds.map(s => {
       const how = hasVi() ? (s.how || s.howEn) : (s.howEn || ''), tip = s.mouth || s.tip;
       return `<section class="wd-s"><h4 lang="en" translate="no">${esc(s.ipa)}</h4>
-        ${s.img ? `<img src="${esc(s.img)}" alt="" loading="lazy" class="wd-img">` : ''}
+        ${s.img ? `<img decoding="async" src="${esc(s.img)}" alt="" loading="lazy" class="wd-img">` : ''}
         ${how ? `<p class="small"><b>${t('Khẩu hình')}:</b> ${esc(how)}</p>` : ''}
         ${tip ? `<p class="small wd-tip"><b>${t('Mẹo cho người nói tiếng mẹ đẻ của bạn')}:</b> <span>${esc(tip)}</span></p>` : ''}
         ${s.pairs.length ? `<div class="wd-pairs"><span class="small muted">${t('Cặp dễ nhầm')}:</span> ${s.pairs.map(p => pill(p[0]) + pill(p[1])).join('')}</div>` : ''}</section>`;
