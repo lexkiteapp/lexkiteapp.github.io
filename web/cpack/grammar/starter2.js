@@ -357,7 +357,7 @@ blocks: [
 { type: 'ielts', text: 'Speaking Part 1 hỏi về kỹ năng (Can you cook? Can you play an instrument?). Trả lời bằng can / can\'t rồi thêm ví dụ.', ex: 'Yes, I [[can]]. I [[can cook]] fried rice and soup, but I [[can\'t bake]].' }
 ],
 quiz: [
-{ q: 'My brother ___ play the piano.', options: ['can', 'cans', 'is can', 'cans to'], answer: 0, explain: 'Can không thêm -s: He can play. cans và cans to sai; is can sai vì can đã là trợ động từ.' },
+{ q: 'My brother ___ play the piano.', options: ['can', 'cans', 'is can', 'cans to'], answer: 0, explain: 'Can không thêm -s: He can play. cans và cans to sai; is can sai vì can đã là động từ khuyết thiếu.' },
 { q: 'I can ___ a bike.', options: ['to ride', 'riding', 'rides', 'ride'], answer: 3, explain: 'Sau can là nguyên mẫu không to: ride. to ride, riding và rides đều sai.' },
 { q: '___ you swim?', options: ['Can', 'Are', 'Does', 'Do'], answer: 0, explain: 'Câu hỏi về khả năng: Can you swim? Do / Does / Are không đi với can theo cách này.' },
 { q: 'She ___ drive. She is only fourteen.', options: ['can', 'can\'t', 'doesn\'t', 'not'], answer: 1, explain: 'Mười bốn tuổi chưa lái xe được → can\'t. can ngược nghĩa; doesn\'t và not không đứng trực tiếp trước drive để thành câu đúng.' },

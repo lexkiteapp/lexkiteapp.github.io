@@ -7,7 +7,7 @@
 "Số lần ôn": "Times reviewed",
 "Mức độ nhớ": "Memory level",
 "Dữ liệu của bạn": "Your data",
-"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị giam giữ.": "Your data belongs to you – export it anytime, no lock-in.",
+"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị ràng buộc.": "Your data belongs to you – export it anytime, no lock-in.",
 "Đang lọc: {name} ({n})": "Filtered: {name} ({n})",
 "Toàn bộ sổ từ ({n})": "All my words ({n})",
 "Bảng tính Excel (.xlsx)": "Excel spreadsheet (.xlsx)",

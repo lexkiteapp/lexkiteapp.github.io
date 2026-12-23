@@ -7,7 +7,7 @@
 "Làm lại {n} lỗi sai vừa rồi":"Refaça seus {n} erros recentes",
 "Phần yếu nhất – 15 phút, làm xong xem lời giải":"Sua área mais fraca: 15 minutos e depois leia as explicações",
 "Phần yếu thứ hai – 10 phút, làm xong xem lời giải":"Sua segunda área mais fraca: 10 minutos e depois leia as explicações",
-"Tự nhớ lại đáp án – ôn cách quãng trong Sổ lỗi sai":"Lembre cada resposta por conta própria: revisão espaçada no seu caderno de erros",
+"Tự nhớ lại đáp án – ôn ngắt quãng trong Sổ lỗi sai":"Lembre cada resposta por conta própria: revisão espaçada no seu caderno de erros",
 "Xem dạng câu hỏi yếu nhất":"Ver seu tipo de questão mais fraco",
 "mục tiêu {b}":"meta {b}",
 "Đặt ngày thi & mục tiêu":"Defina a data da prova e sua meta",

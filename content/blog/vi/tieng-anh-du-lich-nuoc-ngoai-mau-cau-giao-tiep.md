@@ -1,6 +1,6 @@
 ---
 title: "Tiếng Anh Du Lịch Nước Ngoài: Mẫu Câu Giao Tiếp Thực Tế"
-description: "Cẩm nang tiếng anh du lịch nước ngoài thực chiến: từ sân bay, thủ tục hải quan, đặt phòng khách sạn, gọi món nhà hàng đến xử lý sự cố khẩn cấp tự tin."
+description: "Cẩm nang tiếng Anh du lịch nước ngoài thực chiến: từ sân bay, thủ tục hải quan, đặt phòng khách sạn, gọi món nhà hàng đến xử lý sự cố khẩn cấp tự tin."
 slug: tieng-anh-du-lich-nuoc-ngoai-mau-cau-giao-tiep
 lang: vi
 translationKey: tieng-anh-du-lich-nuoc-ngoai
@@ -16,11 +16,11 @@ status: ready
 qualityScore: 95
 ---
 
-Đi du lịch nước ngoài là một trải nghiệm tuyệt vời, nhưng nỗi sợ rào cản ngôn ngữ thường khiến nhiều du khách cảm thấy e dè, lúng túng khi đặt chân đến sân bay quốc tế hay nhận phòng khách sạn. Nắm vững **tiếng anh du lịch nước ngoài** không đòi hỏi bạn phải có ngữ pháp hàn lâm hay vốn từ vựng quá cao siêu. Điều quan trọng nhất là làm chủ các mẫu câu giao tiếp tình huống thực tế, ngắn gọn, lịch sự và dễ hiểu để tự tin giải quyết mọi nhu cầu sinh hoạt từ đi lại, ăn uống cho đến các trường hợp phát sinh đột xuất. Nếu làm trong ngành dịch vụ, xem [tiếng Anh nhà hàng khách sạn](/vi/blog/tieng-anh-nha-hang-khach-san/).
+Đi du lịch nước ngoài là một trải nghiệm tuyệt vời, nhưng nỗi sợ rào cản ngôn ngữ thường khiến nhiều du khách cảm thấy e dè, lúng túng khi đặt chân đến sân bay quốc tế hay nhận phòng khách sạn. Nắm vững **tiếng Anh du lịch nước ngoài** không đòi hỏi bạn phải có ngữ pháp hàn lâm hay vốn từ vựng quá cao siêu. Điều quan trọng nhất là làm chủ các mẫu câu giao tiếp tình huống thực tế, ngắn gọn, lịch sự và dễ hiểu để tự tin giải quyết mọi nhu cầu sinh hoạt từ đi lại, ăn uống cho đến các trường hợp phát sinh đột xuất. Nếu làm trong ngành dịch vụ, xem [tiếng Anh nhà hàng khách sạn](/vi/blog/tieng-anh-nha-hang-khach-san/).
 
 Chỉ cần trang bị sẵn một bộ khung hội thoại thực chiến, bạn hoàn toàn có thể tự túc khám phá thế giới mà không cần lo lắng về việc bị lạc đường hay hiểu lầm thông tin. Để tích lũy thêm các cấu trúc giao tiếp hàng ngày hữu ích trước chuyến bay, bạn cũng có thể tham khảo chuyên mục [học từ vựng tiếng Anh](/tu-vung/) của chúng tôi.
 
-## Tại sao học tiếng anh du lịch nước ngoài theo tình huống lại hiệu quả nhất?
+## Tại sao học tiếng Anh du lịch nước ngoài theo tình huống lại hiệu quả nhất?
 
 Trong các chuyến du lịch, hầu hết các cuộc hội thoại đều diễn ra theo những kịch bản cố định với số lượng từ vựng lặp đi lặp lại:
 
@@ -30,7 +30,7 @@ Trong các chuyến du lịch, hầu hết các cuộc hội thoại đều di�
 
 ![Màn hình luyện phát âm của Lexkite với cụm cut down on nút micro và chấm điểm](media:practice-speak "Tập đọc to các mẫu câu giao tiếp du lịch vào micro để kiểm tra điểm phát âm chuẩn xác")
 
-## Cẩm nang mẫu câu tiếng anh du lịch nước ngoài theo từng chặng hành trình
+## Cẩm nang mẫu câu tiếng Anh du lịch nước ngoài theo từng chặng hành trình
 
 Dưới đây là các mẫu câu đắt giá nhất được phân loại chi tiết theo từng tình huống thực tế mà bất kỳ du khách nào cũng sẽ trải qua:
 
@@ -88,7 +88,7 @@ Trong các tình huống phát sinh ngoài dự kiến:
 | *Repeat! / What?* | *Pardon me, could you say that again slowly?* | Xin lỗi, bạn có thể nói lại chậm một chút được không? |
 | *Where is toilet?* | *Excuse me, where are the restrooms located?* | Xin lỗi, nhà vệ sinh nằm ở hướng nào ạ? |
 
-Để nâng cao khả năng phản xạ và xử lý tình huống, bạn cũng nên rèn luyện thêm vốn câu giao tiếp qua bài viết [tiếng anh giao tiếp hàng ngày mẫu câu thông dụng](/vi/blog/tieng-anh-giao-tiep-hang-ngay-mau-cau-thong-dung/) và bổ sung các [thành ngữ tiếng Anh giao tiếp](/vi/blog/idiom-ielts-speaking/).
+Để nâng cao khả năng phản xạ và xử lý tình huống, bạn cũng nên rèn luyện thêm vốn câu giao tiếp qua bài viết [tiếng Anh giao tiếp hàng ngày mẫu câu thông dụng](/vi/blog/tieng-anh-giao-tiep-hang-ngay-mau-cau-thong-dung/) và bổ sung các [thành ngữ tiếng Anh giao tiếp](/vi/blog/idiom-ielts-speaking/).
 
 Bên cạnh đó, việc nắm vững cách chào hỏi lịch thiệp sẽ giúp bạn dễ dàng hòa nhập. Bạn có thể tham khảo thêm [cách viết email tiếng Anh](/vi/blog/cach-viet-email-tieng-anh/) khi cần liên hệ xác nhận đặt chỗ trước với các đối tác lữ hành quốc tế, cũng như cách học từ vựng hiệu quả qua bài viết [học từ vựng tiếng Anh theo ngữ cảnh](/vi/blog/hoc-tu-vung-qua-ngu-canh/).
 

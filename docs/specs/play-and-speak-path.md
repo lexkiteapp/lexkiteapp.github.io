@@ -51,7 +51,7 @@ Chỉ số lưu loát lưu trong hồ sơ: số từ/phút, tỉ lệ ngắt dà
 
 | Kỳ thi | Phạm vi |
 |---|---|
-| **TOEIC** | Part 5: 30 câu hòan thành câu. Part 6: 16 câu, 4 đoạn văn. Gồm từ loại, thì, giới từ, liên từ, mệnh đề quan hệ, bị động, so sánh, đại từ. |
+| **TOEIC** | Part 5: 30 câu hoàn thành câu. Part 6: 16 câu, 4 đoạn văn. Gồm từ loại, thì, giới từ, liên từ, mệnh đề quan hệ, bị động, so sánh, đại từ. |
 | **IELTS** | Writing/Speaking chấm theo tiêu chí Grammatical Range & Accuracy của band descriptors: câu phức, mệnh đề, điều kiện, bị động, mạo từ, hòa hợp, theo dải band 5–8. |
 | **TOEFL iBT (từ 01/2026)** | Build a Sentence, Write an Email, Academic Discussion, Listen and Repeat; thang 1–6. |
 

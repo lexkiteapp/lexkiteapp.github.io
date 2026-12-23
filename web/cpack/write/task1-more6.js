@@ -94,7 +94,7 @@
     m('chores', 179, 'Tổng quan nêu phụ nữ làm việc nhà nhiều hơn hẳn, trừ sửa chữa và làm vườn; đủ số phút của cả năm việc cho hai giới, có tổng 186 so với 108 phút.',
       'Thân bài 1 ba việc chênh lệch lớn theo hướng nữ, thân bài 2 mua sắm, ngoại lệ và tổng; nối bằng also, By contrast, In total, therefore.',
       'Từ vựng chính xác: the most time-consuming task, more than twice, the widest gap, in relative terms, shared more evenly, the equivalent figure.',
-      'So sánh bội số (over three times the 7 minutes), phân từ quá khứ (recorded for men), whereas và with + V-ing để đối chiếu; không lỗi.',
+      'So sánh bội số (over three times the 7 minutes), quá khứ phân từ (recorded for men), whereas và with + V-ing để đối chiếu; không lỗi.',
       `<<Mở bài>> The table [[compares|so sánh]] how long men and women in one country spent each day on five domestic tasks in 2023.
 
 <<Tổng quan>> {{Overall}}, women [[devoted considerably more time|dành nhiều thời gian hơn hẳn]] to housework than men. Repairs and gardening was the only activity in which this pattern was reversed.

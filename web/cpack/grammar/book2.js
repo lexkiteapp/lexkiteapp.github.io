@@ -194,7 +194,7 @@ blocks: [
 ] },
 { type: 'uses', items: [
 { title: 'Phân từ hiện tại (-ing): đang diễn ra, mang nghĩa chủ động', ex: '[[Rising sea levels]] threaten many coastal cities.', vi: 'Mực nước biển dâng đe dọa nhiều thành phố ven biển.' },
-{ title: 'Phân từ quá khứ (-ed / V3): bị tác động hoặc đã hoàn tất', ex: 'Many of [[the stolen paintings]] were never recovered.', vi: 'Nhiều bức tranh bị đánh cắp không bao giờ được tìm lại.' },
+{ title: 'Quá khứ phân từ (-ed / V3): bị tác động hoặc đã hoàn tất', ex: 'Many of [[the stolen paintings]] were never recovered.', vi: 'Nhiều bức tranh bị đánh cắp không bao giờ được tìm lại.' },
 { title: 'Danh từ đứng trước danh từ đóng vai trò tính từ', ex: 'The [[city council]] approved a new [[parking garage]].', vi: 'Hội đồng thành phố đã duyệt một bãi đỗ xe mới.' },
 { title: 'Tính từ bắt đầu bằng a- chỉ đứng sau động từ; trước danh từ phải đổi từ (asleep → sleeping, alive → living)', ex: 'The baby is [[asleep]], so please keep quiet.', vi: 'Em bé đang ngủ, vì vậy hãy giữ yên lặng. (trước danh từ: a sleeping baby)' },
 { title: 'Một số tính từ đổi nghĩa theo vị trí: the people concerned (người liên quan) ≠ concerned people (người lo lắng)', ex: 'The manager spoke to [[the staff concerned]].', vi: 'Quản lý đã nói chuyện với những nhân viên có liên quan.' }
@@ -233,7 +233,7 @@ quiz: [
 ],
 drills: [
 { t: 'form', q: 'Many charities provide free meals for ___ in winter. (HOMELESS)', a: ['the homeless'], ex: 'The + tính từ = nhóm người: the homeless.' },
-{ t: 'form', q: 'The police found the ___ car abandoned in a parking lot. (STEAL)', a: ['stolen'], ex: 'Chiếc xe bị đánh cắp (bị động) → phân từ quá khứ stolen.' },
+{ t: 'form', q: 'The police found the ___ car abandoned in a parking lot. (STEAL)', a: ['stolen'], ex: 'Chiếc xe bị đánh cắp (bị động) → quá khứ phân từ stolen.' },
 { t: 'form', q: 'A ___ number of students are choosing online courses. (GROW)', a: ['growing'], ex: 'Số lượng đang tăng → phân từ hiện tại growing.' },
 { t: 'rewrite', q: 'The walk to the station takes five minutes.', start: 'It is a', a: ['It is a five-minute walk to the station.', 'It is a five minute walk to the station.'], ex: 'Tính từ ghép số + danh từ số ít: a five-minute walk.' },
 { t: 'rewrite', q: 'People who have no job need more support from the state.', start: 'The', a: ['The unemployed need more support from the state.', 'The jobless need more support from the state.'], ex: 'The + tính từ (unemployed) + động từ số nhiều need.' },
