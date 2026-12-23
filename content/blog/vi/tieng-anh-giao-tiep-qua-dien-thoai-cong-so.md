@@ -1,6 +1,6 @@
 ---
 title: "Tiếng Anh Giao Tiếp Qua Điện Thoại: Mẫu Câu Công Sở Chuẩn Xác"
-description: "Cẩm nang tiếng anh giao tiếp qua điện thoại nơi công sở: cách chào hỏi, chuyển máy, ghi lại tin nhắn, xử lý đường truyền kém và kết thúc cuộc gọi lịch thiệp."
+description: "Cẩm nang tiếng Anh giao tiếp qua điện thoại nơi công sở: cách chào hỏi, chuyển máy, ghi lại tin nhắn, xử lý đường truyền kém và kết thúc cuộc gọi lịch thiệp."
 slug: tieng-anh-giao-tiep-qua-dien-thoai-cong-so
 lang: vi
 translationKey: tieng-anh-giao-tiep-qua-dien-thoai
@@ -18,7 +18,7 @@ qualityScore: 95
 
 Trong môi trường làm việc đa quốc gia, nhận hoặc thực hiện một cuộc gọi trao đổi công việc với đối tác quốc tế luôn là thử thách tâm lý lớn đối với nhiều nhân sự. Khác với giao tiếp trực tiếp mặt đối mặt, khi nói chuyện qua ống nghe hoặc tai nghe, bạn hoàn toàn không thể quan sát khẩu hình miệng, ánh mắt hay ngôn ngữ cơ thể của người đối diện. Yếu tố này kết hợp cùng tốc độ nói nhanh của người bản xứ và tạp âm đường truyền rất dễ gây ra cảm giác hoang mang, bối rối.
 
-Trang bị bài bản kỹ năng **tiếng anh giao tiếp qua điện thoại** sẽ giúp bạn hoàn toàn làm chủ mọi tình huống đối thoại công việc thường nhật. Gọi điện thoại trong kinh doanh không đòi hỏi những cấu trúc ngữ pháp quá hoa mỹ, mà tập trung vào sự ngắn gọn, rõ ràng, lịch sự và độ chính xác tuyệt đối trong việc tiếp nhận thông tin. Để mở rộng thêm phản xạ giao tiếp trong văn phòng, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/tu-vung/) của chúng tôi. Với vốn từ ngành công nghệ, xem [từ vựng tiếng Anh chuyên ngành IT](/vi/blog/tu-vung-tieng-anh-chuyen-nganh-it/).
+Trang bị bài bản kỹ năng **tiếng Anh giao tiếp qua điện thoại** sẽ giúp bạn hoàn toàn làm chủ mọi tình huống đối thoại công việc thường nhật. Gọi điện thoại trong kinh doanh không đòi hỏi những cấu trúc ngữ pháp quá hoa mỹ, mà tập trung vào sự ngắn gọn, rõ ràng, lịch sự và độ chính xác tuyệt đối trong việc tiếp nhận thông tin. Để mở rộng thêm phản xạ giao tiếp trong văn phòng, bạn có thể tham khảo [từ vựng tiếng Anh chuyên đề](/tu-vung/) của chúng tôi. Với vốn từ ngành công nghệ, xem [từ vựng tiếng Anh chuyên ngành IT](/vi/blog/tu-vung-tieng-anh-chuyen-nganh-it/).
 
 ## Cấu trúc chuẩn 5 giai đoạn của một cuộc gọi công việc quốc tế
 
@@ -32,7 +32,7 @@ Mọi cuộc đàm thoại công vụ chuyên nghiệp đều tuân thủ một 
 
 ![Tra cứu từ vựng resilient trên Lexkite hiển thị phiên âm UK US và các cụm từ collocation đi kèm](media:dict "Tra cứu từ vựng và các thuật ngữ chuyên môn công sở trên từ điển Lexkite giúp bạn tự tin diễn đạt qua điện thoại")
 
-## Tuyển tập mẫu câu tiếng anh giao tiếp qua điện thoại theo từng tình huống
+## Tuyển tập mẫu câu tiếng Anh giao tiếp qua điện thoại theo từng tình huống
 
 Dưới đây là bộ mẫu câu thực chiến được sử dụng phổ biến nhất tại các doanh nghiệp toàn cầu:
 

@@ -7,7 +7,7 @@
 "Làm lại {n} lỗi sai vừa rồi":"Die {n} letzten Fehler noch einmal bearbeiten",
 "Phần yếu nhất – 15 phút, làm xong xem lời giải":"Schwächster Bereich: 15 Minuten, danach die Erklärungen lesen",
 "Phần yếu thứ hai – 10 phút, làm xong xem lời giải":"Zweitschwächster Bereich: 10 Minuten, danach die Erklärungen lesen",
-"Tự nhớ lại đáp án – ôn cách quãng trong Sổ lỗi sai":"Antworten selbst abrufen – verteiltes Wiederholen im Fehlerheft",
+"Tự nhớ lại đáp án – ôn ngắt quãng trong Sổ lỗi sai":"Antworten selbst abrufen – verteiltes Wiederholen im Fehlerheft",
 "Xem dạng câu hỏi yếu nhất":"Schwächsten Fragetyp ansehen",
 "mục tiêu {b}":"Ziel {b}",
 "Đặt ngày thi & mục tiêu":"Prüfungstermin und Ziel festlegen",

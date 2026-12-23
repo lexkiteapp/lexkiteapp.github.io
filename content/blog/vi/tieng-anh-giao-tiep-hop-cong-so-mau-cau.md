@@ -1,6 +1,6 @@
 ---
 title: "Tiếng Anh Giao Tiếp Họp Công Sở: Mẫu Câu Chuyên Nghiệp"
-description: "Cẩm nang tiếng anh giao tiếp họp công sở thực chiến: phát biểu ý kiến lịch sự, ngắt lời khéo léo, xử lý bất đồng và tổng kết biên bản cuộc họp chuyên nghiệp."
+description: "Cẩm nang tiếng Anh giao tiếp họp công sở thực chiến: phát biểu ý kiến lịch sự, ngắt lời khéo léo, xử lý bất đồng và tổng kết biên bản cuộc họp chuyên nghiệp."
 slug: tieng-anh-giao-tiep-hop-cong-so-mau-cau
 lang: vi
 translationKey: tieng-anh-giao-tiep-hop-cong-so
@@ -18,7 +18,7 @@ qualityScore: 95
 
 Trong môi trường làm việc tại các công ty đa quốc gia hoặc các doanh nghiệp có đối tác nước ngoài, tham gia các cuộc họp trực tuyến và trực tiếp bằng tiếng Anh là một phần tất yếu của công việc. Tuy nhiên, không ít nhân sự dù có chuyên môn rất giỏi nhưng lại thường xuyên rơi vào cảnh e ngại, ngồi im lặng từ đầu đến cuối buổi họp vì không biết cách chen lời, ngại ngùng khi phản biện hoặc lo sợ bị đánh giá là bất lịch sự. Nếu làm trong ngành công nghệ, đọc thêm [tiếng Anh cho dân IT](/vi/blog/tieng-anh-cho-dan-it/).
 
-Nắm vững nghệ thuật **tiếng anh giao tiếp họp công sở** sẽ giúp bạn phá vỡ rào cản tâm lý này. Cuộc họp quốc tế không phải là nơi thi thố ngữ pháp cầu kỳ, mà là không gian để trao đổi thông tin mạch lạc, bảo vệ quan điểm với thái độ tôn trọng và thúc đẩy hiệu quả công việc chung. Để mở rộng thêm các từ vựng nghề nghiệp, bạn cũng có thể tham khảo [từ vựng tiếng Anh chuyên ngành](/tu-vung/) của chúng tôi.
+Nắm vững nghệ thuật **tiếng Anh giao tiếp họp công sở** sẽ giúp bạn phá vỡ rào cản tâm lý này. Cuộc họp quốc tế không phải là nơi thi thố ngữ pháp cầu kỳ, mà là không gian để trao đổi thông tin mạch lạc, bảo vệ quan điểm với thái độ tôn trọng và thúc đẩy hiệu quả công việc chung. Để mở rộng thêm các từ vựng nghề nghiệp, bạn cũng có thể tham khảo [từ vựng tiếng Anh chuyên ngành](/tu-vung/) của chúng tôi.
 
 ## Tại sao giao tiếp trong cuộc họp cần những mẫu câu chuyên dụng?
 
@@ -30,7 +30,7 @@ Giao tiếp công sở đòi hỏi sự cân bằng tinh tế giữa tính quy�
 
 ![Luyện phát âm có chấm điểm trong Lexkite dùng micro để nói mẫu câu công sở](media:practice-speak "Tập đọc to các mẫu câu giao tiếp họp công sở vào micro và kiểm tra điểm phát âm chuẩn xác")
 
-## Cẩm nang mẫu câu tiếng anh giao tiếp họp công sở theo từng giai đoạn
+## Cẩm nang mẫu câu tiếng Anh giao tiếp họp công sở theo từng giai đoạn
 
 Dưới đây là các cấu trúc diễn đạt chuẩn mực được phân loại theo tiến trình tự nhiên của một cuộc họp:
 

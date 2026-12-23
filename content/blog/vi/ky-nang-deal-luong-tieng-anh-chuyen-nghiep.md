@@ -16,13 +16,13 @@ status: ready
 qualityScore: 95
 ---
 
-Khi ứng tuyển vào các tập đoàn đa quốc gia hoặc các kỳ đánh giá hiệu suất thường niên (annual performance review), làm chủ **kỹ năng deal lương tiếng anh** (English salary negotiation) là yếu tố quyết định giúp bạn nhận được mức thu nhập xứng đáng với năng lực chuyên môn mà không tạo cảm giác tham lam hay đòi hỏi thiếu căn cứ.
+Khi ứng tuyển vào các tập đoàn đa quốc gia hoặc các kỳ đánh giá hiệu suất thường niên (annual performance review), làm chủ **kỹ năng deal lương tiếng Anh** (English salary negotiation) là yếu tố quyết định giúp bạn nhận được mức thu nhập xứng đáng với năng lực chuyên môn mà không tạo cảm giác tham lam hay đòi hỏi thiếu căn cứ.
 
 Rất nhiều kỹ sư, chuyên viên và quản lý Việt Nam thường rơi vào thế bị động: hoặc chấp nhận ngay mức đề xuất (offer) đầu tiên của nhà tuyển dụng vì sợ mất cơ hội, hoặc đưa ra con số đòi hỏi quá thẳng thừng gây mất thiện cảm. Trên thực tế, các nhà quản lý quốc tế luôn kỳ vọng ứng viên sẽ thương lượng một cách chuyên nghiệp dựa trên giá trị thị trường và dữ liệu định lượng. Để tự tin mở rộng vốn từ vựng tài chính và nhân sự, bạn có thể tham khảo thêm kho [từ vựng tiếng Anh trên Lexkite](/tu-vung/).
 
 Trong bài viết chuyên sâu này, chúng tôi sẽ chia sẻ quy trình 4 giai đoạn đàm phán đãi ngộ, các cấu trúc câu phản hồi offer tinh tế nhất, cùng một kịch bản thương lượng thực chiến giữa một kỹ sư trưởng điện toán đám mây và giám đốc nhân sự toàn cầu.
 
-## Khung 4 giai đoạn chuẩn hóa kỹ năng deal lương tiếng anh
+## Khung 4 giai đoạn chuẩn hóa kỹ năng deal lương tiếng Anh
 
 Một cuộc thương lượng thu nhập thành công không chỉ dừng lại ở con số lương cứng (base salary). Nó đòi hỏi bạn phải có cái nhìn toàn diện về gói đãi ngộ tổng thể (total compensation package) bao gồm thưởng hiệu suất (performance bonus), cổ phiếu thưởng (equity/RSUs), ngân sách đào tạo và chế độ làm việc linh hoạt (remote flexibility).
 

@@ -4,7 +4,7 @@
 "Bảng tính Excel (.xlsx)":"Excel スプレッドシート (.xlsx)",
 "Danh sách từ khổ A4 – trong hộp in chọn “Lưu thành PDF”":"A4サイズの単語リスト – 印刷画面で「PDFとして保存」を選択",
 "Dữ liệu của bạn":"あなたのデータ",
-"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị giam giữ.":"データはあなたのもの。いつでもエクスポートでき、囲い込みはありません。",
+"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị ràng buộc.":"データはあなたのもの。いつでもエクスポートでき、囲い込みはありません。",
 "Gói .apkg, văn bản Anki hoặc CSV":".apkg パッケージ、Anki テキスト、CSV",
 "In / Lưu PDF":"印刷 / PDF保存",
 "Lần ôn tới":"次の復習",

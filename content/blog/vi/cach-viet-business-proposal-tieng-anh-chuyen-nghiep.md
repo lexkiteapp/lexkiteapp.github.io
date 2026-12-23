@@ -16,13 +16,13 @@ status: ready
 qualityScore: 95
 ---
 
-Trong môi trường kinh doanh toàn cầu và các dự án hợp tác đa quốc gia, làm chủ **cách viết business proposal tiếng anh** (đề xuất kinh doanh tiếng Anh) là năng lực then chốt giúp các doanh nghiệp, công ty khởi nghiệp và chuyên gia tư vấn thuyết phục khách hàng, huy động nguồn vốn đầu tư và ký kết những hợp đồng thương mại giá trị cao.
+Trong môi trường kinh doanh toàn cầu và các dự án hợp tác đa quốc gia, làm chủ **cách viết business proposal tiếng Anh** (đề xuất kinh doanh tiếng Anh) là năng lực then chốt giúp các doanh nghiệp, công ty khởi nghiệp và chuyên gia tư vấn thuyết phục khách hàng, huy động nguồn vốn đầu tư và ký kết những hợp đồng thương mại giá trị cao.
 
 Một bản đề xuất kinh doanh yếu kém thường mắc phải những sai lầm kinh điển: tập trung quá nhiều vào việc tự khen ngợi công ty mình, phân tích bài toán kỹ thuật rườm rà thiếu định lượng tài chính, hoặc trình bày phần tóm tắt điều hành (Executive Summary) mơ hồ khiến ban lãnh đạo đối tác mất kiên nhẫn ngay từ trang đầu tiên. Để nâng cao năng lực diễn đạt học thuật và kinh doanh trước khi soạn thảo tài liệu, bạn có thể tham khảo thêm kho [từ vựng tiếng Anh trên Lexkite](/tu-vung/).
 
 Trong cẩm nang toàn diện này, chúng tôi sẽ hướng dẫn chi tiết khung cấu trúc 6 phần tiêu chuẩn quốc tế của một bản Business Proposal, kỹ thuật viết Executive Summary súc tích, phân tích một case study dự án triển khai nền tảng AI thị giác máy tính thực tế, và bộ mẫu câu tiếng Anh thương mại giúp bản đề xuất của bạn luôn nổi bật trước hội đồng thẩm định.
 
-## Chuẩn mực cách viết business proposal tiếng anh qua cấu trúc 6 phần
+## Chuẩn mực cách viết business proposal tiếng Anh qua cấu trúc 6 phần
 
 Một bản đề xuất kinh doanh thành công không phải là một tập tài liệu tiếp thị chung chung, mà là một giải pháp kinh doanh mang tính giải quyết vấn đề (problem-solving instrument). Cấu trúc chuẩn mực gồm 6 phần logic sau:
 

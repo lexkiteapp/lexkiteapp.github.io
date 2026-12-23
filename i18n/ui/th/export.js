@@ -4,7 +4,7 @@
 "Bảng tính Excel (.xlsx)":"สเปรดชีต Excel (.xlsx)",
 "Danh sách từ khổ A4 – trong hộp in chọn “Lưu thành PDF”":"รายการคำขนาด A4 – เลือก “บันทึกเป็น PDF” ในหน้าต่างพิมพ์",
 "Dữ liệu của bạn":"ข้อมูลของคุณ",
-"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị giam giữ.":"ข้อมูลเป็นของคุณ – ส่งออกได้ทุกเมื่อ ไม่ถูกผูกมัด",
+"Dữ liệu là của bạn – xuất bất cứ lúc nào, không bị ràng buộc.":"ข้อมูลเป็นของคุณ – ส่งออกได้ทุกเมื่อ ไม่ถูกผูกมัด",
 "Gói .apkg, văn bản Anki hoặc CSV":"แพ็กเกจ .apkg, ข้อความ Anki หรือ CSV",
 "In / Lưu PDF":"พิมพ์ / บันทึก PDF",
 "Lần ôn tới":"ทบทวนครั้งถัดไป",

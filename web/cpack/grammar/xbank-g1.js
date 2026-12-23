@@ -417,7 +417,7 @@ const B = {
 {"q":"Lucas would rather stay in, ___?","options":["hadn't he","doesn't he","wouldn't he","didn't he"],"answer":2,"explain":"'would rather' dùng would nên đuôi là wouldn't he. Had, does, did không phải trợ động từ của cụm này."},
 {"q":"Everybody has got a ticket, ___?","options":["hasn't they","don't they","haven't they","isn't it"],"answer":2,"explain":"Everybody được nhắc lại bằng they, động từ has got nên haven't they. 'hasn't they' sai hợp số."},
 {"q":"\"Do you think it will snow?\" – \"I hope ___.\"","options":["not","no","don't","it not"],"answer":0,"explain":"Trả lời ngắn phủ định sau hope là I hope not. No, don't và 'it not' không đứng được sau hope."},
-{"q":"You'd seen that play before, ___?","options":["wouldn't you","didn't you","hadn't you","haven't you"],"answer":2,"explain":"'d trước phân từ seen là had, nên đuôi hadn't you. Would cần động từ nguyên mẫu; did, have không khớp."},
+{"q":"You'd seen that play before, ___?","options":["wouldn't you","didn't you","hadn't you","haven't you"],"answer":2,"explain":"'d trước quá khứ phân từ seen là had, nên đuôi hadn't you. Would cần động từ nguyên mẫu; did, have không khớp."},
 {"q":"\"I don't eat meat.\" – \"Really? ___.\"","options":["I do","So do I","Neither do I","I am"],"answer":0,"explain":"Really? cho thấy người đáp có thói quen ngược lại: I do. So do I không dùng sau câu phủ định; Neither do I là đồng tình nên không hợp với vẻ ngạc nhiên; I am sai trợ động từ."}
 ], d: [
 {"t":"fill","q":"It's a lovely evening, ___ it?","a":["isn't"],"ex":"It's = It is, câu khẳng định nên đuôi là isn't it."},
