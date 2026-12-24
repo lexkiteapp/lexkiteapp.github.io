@@ -1,0 +1,5700 @@
+{
+ "v": 1,
+ "tl": "fr",
+ "status": "cho-dich",
+ "note": "Từ Muse (nạp bằng scripts/muse/ingest-lang-words.mjs), chờ CI điền gl 15 ngôn ngữ + IPA rồi chuyển thành core-NN.json. Không phải core-*.json nên app/test chưa nạp.",
+ "words": [
+  {
+   "word": "abricot",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "apricot",
+   "ex": "Elle achète des abricots au marché.",
+   "exEn": "She buys apricots at the market.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "adresse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "address",
+   "ex": "Écris ton adresse sur cette enveloppe.",
+   "exEn": "Write your address on this envelope.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "affiche",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "poster",
+   "ex": "Une affiche annonce le concert de samedi.",
+   "exEn": "A poster announces the Saturday concert.",
+   "cefr": "A2",
+   "topic": "culture"
+  },
+  {
+   "word": "agenda",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "diary, planner",
+   "ex": "Je note le rendez-vous dans mon agenda.",
+   "exEn": "I write the appointment in my planner.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "ajouter",
+   "pos": "verb",
+   "gl": "to add",
+   "ex": "Ajoute du sel à la soupe.",
+   "exEn": "Add some salt to the soup.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "ampoule",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "light bulb",
+   "ex": "L'ampoule du salon ne marche plus.",
+   "exEn": "The living room light bulb no longer works.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "ananas",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "pineapple",
+   "ex": "Cet ananas est mûr et très sucré.",
+   "exEn": "This pineapple is ripe and very sweet.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "attraper",
+   "pos": "verb",
+   "gl": "to catch",
+   "ex": "Le chat veut attraper le papillon.",
+   "exEn": "The cat wants to catch the butterfly.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "bagage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "luggage",
+   "ex": "Pose ton bagage près de la porte.",
+   "exEn": "Put your luggage near the door.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "baignoire",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bathtub",
+   "ex": "La baignoire se remplit lentement.",
+   "exEn": "The bathtub is filling slowly.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "balcon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "balcony",
+   "ex": "Nous prenons le café sur le balcon.",
+   "exEn": "We have coffee on the balcony.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "basket",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "trainer, sneaker",
+   "ex": "Ses baskets sont pleines de boue.",
+   "exEn": "His trainers are covered in mud.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "bavarder",
+   "pos": "verb",
+   "gl": "to chat",
+   "ex": "Elles bavardent devant l'école.",
+   "exEn": "They are chatting in front of the school.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "beurre",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "butter",
+   "ex": "Mets un peu de beurre sur ton pain.",
+   "exEn": "Put a little butter on your bread.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "bonbon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "sweet, candy",
+   "ex": "L'enfant mange un bonbon à la fraise.",
+   "exEn": "The child is eating a strawberry candy.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "bouteille",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bottle",
+   "ex": "Cette bouteille d'eau est presque vide.",
+   "exEn": "This bottle of water is almost empty.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "calculer",
+   "pos": "verb",
+   "gl": "to calculate",
+   "ex": "Calcule le prix total, s'il te plaît.",
+   "exEn": "Calculate the total price, please.",
+   "cefr": "A2",
+   "topic": "education"
+  },
+  {
+   "word": "carte",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "map",
+   "ex": "Regarde la carte pour trouver la rue.",
+   "exEn": "Look at the map to find the street.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "cerise",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "cherry",
+   "ex": "Ces cerises viennent du jardin de ma tante.",
+   "exEn": "These cherries come from my aunt's garden.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "chambre",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bedroom",
+   "ex": "Sa chambre donne sur le jardin.",
+   "exEn": "Her bedroom looks onto the garden.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "chausson",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "slipper",
+   "ex": "Mes chaussons sont sous le lit.",
+   "exEn": "My slippers are under the bed.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "chemise",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "shirt",
+   "ex": "Il porte une chemise blanche aujourd'hui.",
+   "exEn": "He is wearing a white shirt today.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "chercher",
+   "pos": "verb",
+   "gl": "to look for",
+   "ex": "Je cherche mes clés depuis dix minutes.",
+   "exEn": "I have been looking for my keys for ten minutes.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "citron",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "lemon",
+   "ex": "Ajoute un citron dans la salade.",
+   "exEn": "Add a lemon to the salad.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "classe",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "class",
+   "ex": "Notre classe compte vingt élèves.",
+   "exEn": "Our class has twenty pupils.",
+   "cefr": "A2",
+   "topic": "education"
+  },
+  {
+   "word": "clou",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "nail",
+   "ex": "Ce clou dépasse du mur.",
+   "exEn": "This nail is sticking out of the wall.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "coton",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "cotton",
+   "ex": "Ce tee-shirt en coton est très doux.",
+   "exEn": "This cotton T-shirt is very soft.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "coucher",
+   "pos": "verb",
+   "gl": "to put to bed",
+   "ex": "Elle couche son bébé à huit heures.",
+   "exEn": "She puts her baby to bed at eight o'clock.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "croissant",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "croissant",
+   "ex": "Un croissant chaud, s'il vous plaît.",
+   "exEn": "A warm croissant, please.",
+   "cefr": "A2",
+   "topic": "culture"
+  },
+  {
+   "word": "crêpe",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "pancake",
+   "ex": "Je prépare une crêpe au sucre.",
+   "exEn": "I am making a sugar pancake.",
+   "cefr": "A2",
+   "topic": "culture"
+  },
+  {
+   "word": "abandon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "abandonment",
+   "ex": "L'abandon des villages inquiète les maires.",
+   "exEn": "The abandonment of villages worries mayors.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "abondant",
+   "pos": "adj",
+   "gl": "plentiful",
+   "ex": "La récolte de blé est abondante cette année.",
+   "exEn": "The wheat harvest is plentiful this year.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "abriter",
+   "pos": "verb",
+   "gl": "to shelter",
+   "ex": "Cet arbre nous abrite de la pluie.",
+   "exEn": "This tree shelters us from the rain.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "absurde",
+   "pos": "adj",
+   "gl": "absurd",
+   "ex": "Cette règle absurde fâche tout le monde.",
+   "exEn": "This absurd rule angers everyone.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "accueil",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "reception, welcome",
+   "ex": "L'accueil de l'hôtel est ouvert toute la nuit.",
+   "exEn": "The hotel reception is open all night.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "accuser",
+   "pos": "verb",
+   "gl": "to accuse",
+   "ex": "On accuse le suspect de vol.",
+   "exEn": "The suspect is accused of theft.",
+   "cefr": "B1",
+   "topic": "law"
+  },
+  {
+   "word": "achat",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "purchase",
+   "ex": "Cet achat dépasse notre budget.",
+   "exEn": "This purchase exceeds our budget.",
+   "cefr": "B1",
+   "topic": "business"
+  },
+  {
+   "word": "acide",
+   "pos": "adj",
+   "gl": "acidic, sour",
+   "ex": "Ce citron a un goût très acide.",
+   "exEn": "This lemon has a very sour taste.",
+   "cefr": "B1",
+   "topic": "science"
+  },
+  {
+   "word": "actif",
+   "pos": "adj",
+   "gl": "active",
+   "ex": "Elle reste active malgré son âge.",
+   "exEn": "She remains active despite her age.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "actualité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "current events",
+   "ex": "Je lis l'actualité chaque matin.",
+   "exEn": "I read the news every morning.",
+   "cefr": "B1",
+   "topic": "news"
+  },
+  {
+   "word": "admirer",
+   "pos": "verb",
+   "gl": "to admire",
+   "ex": "Nous admirons ce tableau depuis longtemps.",
+   "exEn": "We have admired this painting for a long time.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "adolescent",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "teenager",
+   "ex": "Cet adolescent joue au football tous les jours.",
+   "exEn": "This teenager plays football every day.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "adopter",
+   "pos": "verb",
+   "gl": "to adopt",
+   "ex": "Ils veulent adopter un enfant.",
+   "exEn": "They want to adopt a child.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "afficher",
+   "pos": "verb",
+   "gl": "to display, post",
+   "ex": "La mairie affiche les résultats demain.",
+   "exEn": "The town hall will post the results tomorrow.",
+   "cefr": "B1",
+   "topic": "news"
+  },
+  {
+   "word": "affirmer",
+   "pos": "verb",
+   "gl": "to claim, state",
+   "ex": "Le ministre affirme que tout va bien.",
+   "exEn": "The minister claims that everything is fine.",
+   "cefr": "B1",
+   "topic": "news"
+  },
+  {
+   "word": "agacer",
+   "pos": "verb",
+   "gl": "to annoy",
+   "ex": "Ce bruit commence à m'agacer.",
+   "exEn": "This noise is starting to annoy me.",
+   "cefr": "B1",
+   "topic": "psychology"
+  },
+  {
+   "word": "agile",
+   "pos": "adj",
+   "gl": "agile",
+   "ex": "Le chat agile saute sur le toit.",
+   "exEn": "The agile cat jumps onto the roof.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "agité",
+   "pos": "adj",
+   "gl": "restless, agitated",
+   "ex": "L'enfant agité ne dort pas.",
+   "exEn": "The restless child is not sleeping.",
+   "cefr": "B1",
+   "topic": "psychology"
+  },
+  {
+   "word": "agricole",
+   "pos": "adj",
+   "gl": "agricultural",
+   "ex": "Cette région agricole produit du maïs.",
+   "exEn": "This agricultural region produces corn.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "aigu",
+   "pos": "adj",
+   "gl": "sharp, acute",
+   "ex": "Il ressent une douleur aiguë au dos.",
+   "exEn": "He feels a sharp pain in his back.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "air",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "air",
+   "ex": "L'air de la montagne est pur.",
+   "exEn": "The mountain air is pure.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "aisé",
+   "pos": "adj",
+   "gl": "well-off, easy",
+   "ex": "Cette famille aisée vit en centre-ville.",
+   "exEn": "This well-off family lives in the city centre.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "ajuster",
+   "pos": "verb",
+   "gl": "to adjust",
+   "ex": "Ajuste ton siège avant de conduire.",
+   "exEn": "Adjust your seat before driving.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "algue",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "seaweed, algae",
+   "ex": "Des algues couvrent les rochers.",
+   "exEn": "Algae cover the rocks.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "alliance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "alliance",
+   "ex": "Cette alliance regroupe trois pays.",
+   "exEn": "This alliance brings together three countries.",
+   "cefr": "B1",
+   "topic": "politics"
+  },
+  {
+   "word": "alléger",
+   "pos": "verb",
+   "gl": "to lighten, relieve",
+   "ex": "Ce médicament allège la douleur.",
+   "exEn": "This medicine relieves the pain.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "alphabet",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "alphabet",
+   "ex": "L'enfant apprend l'alphabet en chantant.",
+   "exEn": "The child learns the alphabet by singing.",
+   "cefr": "B1",
+   "topic": "education"
+  },
+  {
+   "word": "altitude",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "altitude",
+   "ex": "À cette altitude, l'air est rare.",
+   "exEn": "At this altitude, the air is thin.",
+   "cefr": "B1",
+   "topic": "science"
+  },
+  {
+   "word": "amande",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "almond",
+   "ex": "Ces amandes sont grillées et salées.",
+   "exEn": "These almonds are roasted and salted.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "amateur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "amateur",
+   "ex": "Ce photographe amateur expose ses images.",
+   "exEn": "This amateur photographer exhibits his pictures.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "amener",
+   "pos": "verb",
+   "gl": "to bring",
+   "ex": "Amène ton frère à la fête.",
+   "exEn": "Bring your brother to the party.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "amincir",
+   "pos": "verb",
+   "gl": "to slim down",
+   "ex": "Ce régime peut amincir en douceur.",
+   "exEn": "This diet can slim you down gently.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "amorcer",
+   "pos": "verb",
+   "gl": "to start, initiate",
+   "ex": "Ils amorcent une discussion difficile.",
+   "exEn": "They are starting a difficult discussion.",
+   "cefr": "B1",
+   "topic": "business"
+  },
+  {
+   "word": "ample",
+   "pos": "adj",
+   "gl": "ample, wide",
+   "ex": "Cette pièce ample reçoit beaucoup de lumière.",
+   "exEn": "This spacious room receives a lot of light.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "amuser",
+   "pos": "verb",
+   "gl": "to amuse",
+   "ex": "Ce clown amuse les enfants.",
+   "exEn": "This clown amuses the children.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "aménager",
+   "pos": "verb",
+   "gl": "to fit out, arrange",
+   "ex": "Ils aménagent un bureau dans le garage.",
+   "exEn": "They are fitting out an office in the garage.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "anarchie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "anarchy",
+   "ex": "L'anarchie menace la stabilité du pays.",
+   "exEn": "Anarchy threatens the stability of the country.",
+   "cefr": "B1",
+   "topic": "politics"
+  },
+  {
+   "word": "ancre",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "anchor",
+   "ex": "Le bateau jette l'ancre près du port.",
+   "exEn": "The boat drops anchor near the harbour.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "angle",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "angle, corner",
+   "ex": "Mesure l'angle avec cette règle.",
+   "exEn": "Measure the angle with this ruler.",
+   "cefr": "B1",
+   "topic": "science"
+  },
+  {
+   "word": "animal",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "animal",
+   "ex": "Chaque animal mérite du respect.",
+   "exEn": "Every animal deserves respect.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "animateur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "host, presenter",
+   "ex": "L'animateur présente le jeu télévisé.",
+   "exEn": "The host presents the television game.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "animation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "animation, activity",
+   "ex": "L'animation du quartier attire les familles.",
+   "exEn": "The neighbourhood activity attracts families.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "animer",
+   "pos": "verb",
+   "gl": "to lead, host",
+   "ex": "Elle anime un atelier de peinture.",
+   "exEn": "She leads a painting workshop.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "anniversaire",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "birthday",
+   "ex": "Son anniversaire tombe un dimanche.",
+   "exEn": "His birthday falls on a Sunday.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "annuaire",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "directory",
+   "ex": "Cherche son numéro dans l'annuaire.",
+   "exEn": "Look for his number in the directory.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "antenne",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "antenna, aerial",
+   "ex": "L'antenne capte mal le signal ici.",
+   "exEn": "The aerial picks up the signal badly here.",
+   "cefr": "B1",
+   "topic": "technology"
+  },
+  {
+   "word": "baguette",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "baguette, stick",
+   "ex": "Une baguette croustillante pour le dîner.",
+   "exEn": "A crusty baguette for dinner.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "baignade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "swimming, bathing",
+   "ex": "La baignade est interdite ici.",
+   "exEn": "Swimming is forbidden here.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "baigner",
+   "pos": "verb",
+   "gl": "to bathe",
+   "ex": "Elle baigne son bébé le soir.",
+   "exEn": "She bathes her baby in the evening.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "balance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "scales, balance",
+   "ex": "La balance indique deux kilos.",
+   "exEn": "The scales show two kilos.",
+   "cefr": "B1",
+   "topic": "science"
+  },
+  {
+   "word": "balayer",
+   "pos": "verb",
+   "gl": "to sweep",
+   "ex": "Balaye la cuisine avant midi.",
+   "exEn": "Sweep the kitchen before noon.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "balle",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "ball, bullet",
+   "ex": "La balle roule sous la table.",
+   "exEn": "The ball rolls under the table.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "banc",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "bench",
+   "ex": "Ils s'assoient sur un banc du parc.",
+   "exEn": "They sit on a park bench.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "banderole",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "banner",
+   "ex": "Les manifestants portent une banderole.",
+   "exEn": "The demonstrators carry a banner.",
+   "cefr": "B1",
+   "topic": "politics"
+  },
+  {
+   "word": "banquet",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "banquet",
+   "ex": "Un banquet réunit cent invités.",
+   "exEn": "A banquet brings together a hundred guests.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "banquier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "banker",
+   "ex": "Le banquier refuse ce prêt.",
+   "exEn": "The banker refuses this loan.",
+   "cefr": "B1",
+   "topic": "business"
+  },
+  {
+   "word": "baptême",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "baptism",
+   "ex": "Le baptême aura lieu dimanche.",
+   "exEn": "The baptism will take place on Sunday.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "barre",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bar, rod",
+   "ex": "Cette barre de fer est lourde.",
+   "exEn": "This iron bar is heavy.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "basculer",
+   "pos": "verb",
+   "gl": "to tip over",
+   "ex": "Le vase risque de basculer.",
+   "exEn": "The vase might tip over.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "base",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "base, basis",
+   "ex": "La base de cette théorie est solide.",
+   "exEn": "The basis of this theory is solid.",
+   "cefr": "B1",
+   "topic": "science"
+  },
+  {
+   "word": "bateau",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "boat",
+   "ex": "Le bateau quitte le port à l'aube.",
+   "exEn": "The boat leaves the harbour at dawn.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "bavard",
+   "pos": "adj",
+   "gl": "talkative",
+   "ex": "Mon voisin bavard parle sans arrêt.",
+   "exEn": "My talkative neighbour talks nonstop.",
+   "cefr": "B1",
+   "topic": "psychology"
+  },
+  {
+   "word": "beau-frère",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "brother-in-law",
+   "ex": "Mon beau-frère habite à Lyon.",
+   "exEn": "My brother-in-law lives in Lyon.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "bercer",
+   "pos": "verb",
+   "gl": "to rock, cradle",
+   "ex": "Elle berce l'enfant pour l'endormir.",
+   "exEn": "She rocks the child to get him to sleep.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "berge",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bank, shore",
+   "ex": "La berge de la rivière est glissante.",
+   "exEn": "The river bank is slippery.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "berger",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "shepherd",
+   "ex": "Le berger surveille ses moutons.",
+   "exEn": "The shepherd watches his sheep.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "besogne",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "task, chore",
+   "ex": "Cette besogne prend toute la matinée.",
+   "exEn": "This task takes the whole morning.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "bicyclette",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bicycle",
+   "ex": "Sa bicyclette est rouge et neuve.",
+   "exEn": "Her bicycle is red and new.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "bidon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "can, container",
+   "ex": "Ce bidon contient de l'huile.",
+   "exEn": "This can contains oil.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "bien-être",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "well-being",
+   "ex": "Le sport améliore le bien-être.",
+   "exEn": "Sport improves well-being.",
+   "cefr": "B1",
+   "topic": "psychology"
+  },
+  {
+   "word": "bienfait",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "benefit",
+   "ex": "Les bienfaits du sommeil sont connus.",
+   "exEn": "The benefits of sleep are well known.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "bienveillance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "kindness",
+   "ex": "Elle écoute avec bienveillance.",
+   "exEn": "She listens with kindness.",
+   "cefr": "B1",
+   "topic": "psychology"
+  },
+  {
+   "word": "bifteck",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "steak",
+   "ex": "Ce bifteck est trop cuit.",
+   "exEn": "This steak is overcooked.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "bijoutier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "jeweller",
+   "ex": "Le bijoutier répare ma montre.",
+   "exEn": "The jeweller repairs my watch.",
+   "cefr": "B1",
+   "topic": "business"
+  },
+  {
+   "word": "biographie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "biography",
+   "ex": "Cette biographie raconte sa jeunesse.",
+   "exEn": "This biography tells of his youth.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "bise",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "kiss on the cheek",
+   "ex": "Elle lui fait la bise en arrivant.",
+   "exEn": "She kisses him on the cheek on arrival.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "bistrot",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "small cafe",
+   "ex": "Ce bistrot sert un bon café.",
+   "exEn": "This small cafe serves good coffee.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "blanc",
+   "pos": "adj",
+   "gl": "white",
+   "ex": "Il porte un pantalon blanc.",
+   "exEn": "He wears white trousers.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "blanchir",
+   "pos": "verb",
+   "gl": "to whiten",
+   "ex": "Ce produit blanchit les dents.",
+   "exEn": "This product whitens teeth.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "bloc",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "block",
+   "ex": "Un bloc de pierre bloque la route.",
+   "exEn": "A block of stone blocks the road.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "blocage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "blockage",
+   "ex": "Le blocage des négociations inquiète.",
+   "exEn": "The blockage in negotiations is worrying.",
+   "cefr": "B1",
+   "topic": "politics"
+  },
+  {
+   "word": "blé",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "wheat",
+   "ex": "Le blé mûrit sous le soleil.",
+   "exEn": "The wheat ripens under the sun.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "bâtir",
+   "pos": "verb",
+   "gl": "to build",
+   "ex": "Ils bâtissent une école neuve.",
+   "exEn": "They are building a new school.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "bâton",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "stick",
+   "ex": "Le chien rapporte un bâton.",
+   "exEn": "The dog brings back a stick.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "bénévole",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "volunteer",
+   "ex": "Chaque bénévole aide deux heures par semaine.",
+   "exEn": "Each volunteer helps two hours a week.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "béquille",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "crutch",
+   "ex": "Il marche avec une béquille.",
+   "exEn": "He walks with a crutch.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "bétail",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "livestock",
+   "ex": "Le bétail rentre à l'étable le soir.",
+   "exEn": "The livestock returns to the stable in the evening.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "cabane",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "hut, cabin",
+   "ex": "Ils dorment dans une cabane en bois.",
+   "exEn": "They sleep in a wooden hut.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "cadre",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "manager",
+   "ex": "Ce cadre dirige une équipe de dix personnes.",
+   "exEn": "This manager leads a team of ten people.",
+   "cefr": "B1",
+   "topic": "business"
+  },
+  {
+   "word": "caféine",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "caffeine",
+   "ex": "La caféine empêche certains de dormir.",
+   "exEn": "Caffeine prevents some people from sleeping.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "calcaire",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "limestone",
+   "ex": "Le calcaire forme ces falaises blanches.",
+   "exEn": "Limestone forms these white cliffs.",
+   "cefr": "B1",
+   "topic": "science"
+  },
+  {
+   "word": "camionnette",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "van",
+   "ex": "La camionnette livre les colis le matin.",
+   "exEn": "The van delivers parcels in the morning.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "campagnard",
+   "pos": "adj",
+   "gl": "rural, country",
+   "ex": "La vie campagnarde lui plaît beaucoup.",
+   "exEn": "Country life pleases him a lot.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "canal",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "canal, channel",
+   "ex": "Le canal traverse la plaine.",
+   "exEn": "The canal crosses the plain.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "caractère",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "character",
+   "ex": "Son caractère calme rassure les enfants.",
+   "exEn": "His calm character reassures the children.",
+   "cefr": "B1",
+   "topic": "psychology"
+  },
+  {
+   "word": "carbone",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "carbon",
+   "ex": "Le carbone réchauffe la planète.",
+   "exEn": "Carbon warms the planet.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "carnet",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "notebook",
+   "ex": "Elle note tout dans un carnet.",
+   "exEn": "She writes everything in a notebook.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "carotte",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "carrot",
+   "ex": "Ces carottes sont douces et croquantes.",
+   "exEn": "These carrots are sweet and crunchy.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "carrefour",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "crossroads",
+   "ex": "Tourne à gauche au carrefour.",
+   "exEn": "Turn left at the crossroads.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "casque",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "helmet, headphones",
+   "ex": "Porte un casque à vélo.",
+   "exEn": "Wear a helmet when cycling.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "catalogue",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "catalogue",
+   "ex": "Le catalogue présente les nouveaux modèles.",
+   "exEn": "The catalogue presents the new models.",
+   "cefr": "B1",
+   "topic": "business"
+  },
+  {
+   "word": "cathédrale",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "cathedral",
+   "ex": "La cathédrale domine la vieille ville.",
+   "exEn": "The cathedral overlooks the old town.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "cause",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "cause",
+   "ex": "La cause de l'incendie reste inconnue.",
+   "exEn": "The cause of the fire remains unknown.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "causer",
+   "pos": "verb",
+   "gl": "to cause",
+   "ex": "La pluie cause des retards.",
+   "exEn": "The rain causes delays.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "cellule",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "cell",
+   "ex": "Chaque cellule contient de l'ADN.",
+   "exEn": "Each cell contains DNA.",
+   "cefr": "B1",
+   "topic": "science"
+  },
+  {
+   "word": "cendre",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "ash",
+   "ex": "La cendre couvre encore le sol.",
+   "exEn": "Ash still covers the ground.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "censurer",
+   "pos": "verb",
+   "gl": "to censor",
+   "ex": "Le régime censure les journaux critiques.",
+   "exEn": "The regime censors critical newspapers.",
+   "cefr": "B1",
+   "topic": "politics"
+  },
+  {
+   "word": "centrale",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "power station",
+   "ex": "La centrale produit de l'électricité.",
+   "exEn": "The power station produces electricity.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "cerf",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "deer, stag",
+   "ex": "Un cerf traverse la forêt.",
+   "exEn": "A deer crosses the forest.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "cerveau",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "brain",
+   "ex": "Le cerveau consomme beaucoup d'énergie.",
+   "exEn": "The brain uses a lot of energy.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "cesser",
+   "pos": "verb",
+   "gl": "to stop, cease",
+   "ex": "La pluie cesse enfin de tomber.",
+   "exEn": "The rain finally stops falling.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "champ",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "field",
+   "ex": "Le champ de tournesols est immense.",
+   "exEn": "The sunflower field is huge.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "changement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "change",
+   "ex": "Ce changement surprend tout le monde.",
+   "exEn": "This change surprises everyone.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "chantier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "building site",
+   "ex": "Le chantier emploie cinquante ouvriers.",
+   "exEn": "The building site employs fifty workers.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "charbon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "coal",
+   "ex": "Le charbon pollue davantage que le gaz.",
+   "exEn": "Coal pollutes more than gas.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "charger",
+   "pos": "verb",
+   "gl": "to load, charge",
+   "ex": "Charge ton téléphone avant de partir.",
+   "exEn": "Charge your phone before leaving.",
+   "cefr": "B1",
+   "topic": "technology"
+  },
+  {
+   "word": "charrue",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "plough",
+   "ex": "La charrue retourne la terre.",
+   "exEn": "The plough turns over the soil.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "chauffeur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "driver",
+   "ex": "Le chauffeur attend devant la gare.",
+   "exEn": "The driver waits in front of the station.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "chaîne",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "chain, channel",
+   "ex": "Cette chaîne diffuse les informations.",
+   "exEn": "This channel broadcasts the news.",
+   "cefr": "B1",
+   "topic": "technology"
+  },
+  {
+   "word": "cheminée",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "chimney, fireplace",
+   "ex": "La cheminée fume depuis ce matin.",
+   "exEn": "The chimney has been smoking since this morning.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "chirurgie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "surgery",
+   "ex": "La chirurgie a duré trois heures.",
+   "exEn": "The surgery lasted three hours.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "chute",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "fall",
+   "ex": "Sa chute lui a cassé le bras.",
+   "exEn": "His fall broke his arm.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "châtaigne",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "chestnut",
+   "ex": "Les châtaignes tombent en automne.",
+   "exEn": "Chestnuts fall in autumn.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "chêne",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "oak",
+   "ex": "Ce chêne a plus de cent ans.",
+   "exEn": "This oak is over a hundred years old.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "circulation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "traffic, circulation",
+   "ex": "La circulation est dense ce soir.",
+   "exEn": "Traffic is heavy this evening.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "civil",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "civilian",
+   "ex": "Chaque civil doit être protégé.",
+   "exEn": "Every civilian must be protected.",
+   "cefr": "B1",
+   "topic": "law"
+  },
+  {
+   "word": "clavier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "keyboard",
+   "ex": "Ce clavier est très silencieux.",
+   "exEn": "This keyboard is very quiet.",
+   "cefr": "B1",
+   "topic": "technology"
+  },
+  {
+   "word": "climat",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "climate",
+   "ex": "Le climat change rapidement ici.",
+   "exEn": "The climate is changing quickly here.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "clinique",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "clinic",
+   "ex": "Cette clinique accueille les urgences.",
+   "exEn": "This clinic receives emergencies.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "collège",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "middle school",
+   "ex": "Le collège ouvre à huit heures.",
+   "exEn": "The middle school opens at eight o'clock.",
+   "cefr": "B1",
+   "topic": "education"
+  },
+  {
+   "word": "compréhension",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "understanding",
+   "ex": "La compréhension du texte demande du temps.",
+   "exEn": "Understanding the text takes time.",
+   "cefr": "B1",
+   "topic": "education"
+  },
+  {
+   "word": "concentration",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "concentration",
+   "ex": "La concentration baisse après midi.",
+   "exEn": "Concentration drops after noon.",
+   "cefr": "B1",
+   "topic": "psychology"
+  },
+  {
+   "word": "conclure",
+   "pos": "verb",
+   "gl": "to conclude",
+   "ex": "Ils concluent un accord demain.",
+   "exEn": "They conclude an agreement tomorrow.",
+   "cefr": "B1",
+   "topic": "business"
+  },
+  {
+   "word": "conclusion",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "conclusion",
+   "ex": "Ta conclusion résume bien le texte.",
+   "exEn": "Your conclusion sums up the text well.",
+   "cefr": "B1",
+   "topic": "education"
+  },
+  {
+   "word": "condamner",
+   "pos": "verb",
+   "gl": "to condemn, sentence",
+   "ex": "Le juge condamne l'accusé à deux ans.",
+   "exEn": "The judge sentences the accused to two years.",
+   "cefr": "B1",
+   "topic": "law"
+  },
+  {
+   "word": "conflit",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "conflict",
+   "ex": "Ce conflit dure depuis dix ans.",
+   "exEn": "This conflict has lasted ten years.",
+   "cefr": "B1",
+   "topic": "politics"
+  },
+  {
+   "word": "contrôle",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "control, check",
+   "ex": "Le contrôle des passeports est lent.",
+   "exEn": "Passport control is slow.",
+   "cefr": "B1",
+   "topic": "law"
+  },
+  {
+   "word": "coup",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "blow, hit",
+   "ex": "Il reçoit un coup sur l'épaule.",
+   "exEn": "He receives a blow on the shoulder.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "courage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "courage",
+   "ex": "Son courage inspire toute l'équipe.",
+   "exEn": "Her courage inspires the whole team.",
+   "cefr": "B1",
+   "topic": "psychology"
+  },
+  {
+   "word": "cours",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "course, lesson",
+   "ex": "Ce cours commence à neuf heures.",
+   "exEn": "This lesson starts at nine o'clock.",
+   "cefr": "B1",
+   "topic": "education"
+  },
+  {
+   "word": "course",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "race, errand",
+   "ex": "La course attire des milliers de coureurs.",
+   "exEn": "The race attracts thousands of runners.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "creuser",
+   "pos": "verb",
+   "gl": "to dig",
+   "ex": "Ils creusent un puits dans le village.",
+   "exEn": "They dig a well in the village.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "croissance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "growth",
+   "ex": "La croissance économique ralentit.",
+   "exEn": "Economic growth is slowing down.",
+   "cefr": "B1",
+   "topic": "business"
+  },
+  {
+   "word": "crèche",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nursery",
+   "ex": "La crèche accueille trente bébés.",
+   "exEn": "The nursery welcomes thirty babies.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "cuillère",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "spoon",
+   "ex": "Prends une cuillère pour la soupe.",
+   "exEn": "Take a spoon for the soup.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "cuisinier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "cook",
+   "ex": "Le cuisinier goûte la sauce.",
+   "exEn": "The cook tastes the sauce.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "culture",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "culture",
+   "ex": "La culture locale attire les visiteurs.",
+   "exEn": "Local culture attracts visitors.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "curieux",
+   "pos": "adj",
+   "gl": "curious",
+   "ex": "Cet enfant curieux pose mille questions.",
+   "exEn": "This curious child asks a thousand questions.",
+   "cefr": "B1",
+   "topic": "psychology"
+  },
+  {
+   "word": "céder",
+   "pos": "verb",
+   "gl": "to give in, yield",
+   "ex": "Le gouvernement refuse de céder.",
+   "exEn": "The government refuses to give in.",
+   "cefr": "B1",
+   "topic": "politics"
+  },
+  {
+   "word": "côte",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "coast",
+   "ex": "La côte rocheuse est magnifique.",
+   "exEn": "The rocky coast is magnificent.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "abaisser",
+   "pos": "verb",
+   "gl": "to lower",
+   "ex": "La banque abaisse ses taux d'intérêt.",
+   "exEn": "The bank lowers its interest rates.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "absorption",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "absorption",
+   "ex": "L'absorption de l'eau par les racines est lente.",
+   "exEn": "Absorption of water by the roots is slow.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "académique",
+   "pos": "adj",
+   "gl": "academic",
+   "ex": "Son parcours académique est brillant.",
+   "exEn": "His academic record is brilliant.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "accidentel",
+   "pos": "adj",
+   "gl": "accidental",
+   "ex": "Cette blessure accidentelle exige des soins.",
+   "exEn": "This accidental injury requires care.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "accroître",
+   "pos": "verb",
+   "gl": "to increase",
+   "ex": "Cette mesure accroît les inégalités.",
+   "exEn": "This measure increases inequalities.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "accélération",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "acceleration",
+   "ex": "L'accélération du véhicule surprend le conducteur.",
+   "exEn": "The vehicle's acceleration surprises the driver.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "acheteur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "buyer",
+   "ex": "L'acheteur négocie le prix de la maison.",
+   "exEn": "The buyer negotiates the price of the house.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "acoustique",
+   "pos": "adj",
+   "gl": "acoustic",
+   "ex": "L'acoustique de cette salle est excellente.",
+   "exEn": "The acoustics of this hall are excellent.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "acquisition",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "acquisition",
+   "ex": "L'acquisition de cette entreprise est récente.",
+   "exEn": "The acquisition of this company is recent.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "acquitter",
+   "pos": "verb",
+   "gl": "to acquit",
+   "ex": "Le tribunal acquitte le prévenu faute de preuves.",
+   "exEn": "The court acquits the defendant for lack of evidence.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "additionnel",
+   "pos": "adj",
+   "gl": "additional",
+   "ex": "Un coût additionnel s'ajoute au devis.",
+   "exEn": "An additional cost is added to the quote.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "adhérer",
+   "pos": "verb",
+   "gl": "to join, adhere",
+   "ex": "Beaucoup de jeunes adhèrent à ce club.",
+   "exEn": "Many young people join this club.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "adjacent",
+   "pos": "adj",
+   "gl": "adjacent",
+   "ex": "La chambre adjacente est libre.",
+   "exEn": "The adjacent room is free.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "affectif",
+   "pos": "adj",
+   "gl": "emotional",
+   "ex": "Le lien affectif entre eux est fort.",
+   "exEn": "The emotional bond between them is strong.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "afflux",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "influx",
+   "ex": "Un afflux de touristes sature la ville.",
+   "exEn": "An influx of tourists saturates the city.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "aisance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "ease, fluency",
+   "ex": "Elle parle en public avec aisance.",
+   "exEn": "She speaks in public with ease.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "allaiter",
+   "pos": "verb",
+   "gl": "to breastfeed",
+   "ex": "Elle allaite son bébé depuis trois mois.",
+   "exEn": "She has been breastfeeding her baby for three months.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "allouer",
+   "pos": "verb",
+   "gl": "to allocate",
+   "ex": "La ville alloue des fonds aux écoles.",
+   "exEn": "The city allocates funds to schools.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "alourdir",
+   "pos": "verb",
+   "gl": "to make heavier",
+   "ex": "Cette taxe alourdit les charges des entreprises.",
+   "exEn": "This tax increases the burden on companies.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "altérer",
+   "pos": "verb",
+   "gl": "to alter, impair",
+   "ex": "La chaleur altère le goût du vin.",
+   "exEn": "Heat alters the taste of the wine.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "aluminium",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "aluminium",
+   "ex": "L'aluminium est léger et recyclable.",
+   "exEn": "Aluminium is light and recyclable.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "amnésie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "amnesia",
+   "ex": "Après le choc, il souffre d'amnésie.",
+   "exEn": "After the shock, he suffers from amnesia.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "amortir",
+   "pos": "verb",
+   "gl": "to cushion, amortise",
+   "ex": "Ce prêt s'amortit sur dix ans.",
+   "exEn": "This loan is amortised over ten years.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "anesthésie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "anaesthesia",
+   "ex": "L'anesthésie dure environ une heure.",
+   "exEn": "The anaesthesia lasts about an hour.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "anomalie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "anomaly",
+   "ex": "Les médecins détectent une anomalie.",
+   "exEn": "The doctors detect an anomaly.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "antibiotique",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "antibiotic",
+   "ex": "Le médecin prescrit un antibiotique.",
+   "exEn": "The doctor prescribes an antibiotic.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "anticiper",
+   "pos": "verb",
+   "gl": "to anticipate",
+   "ex": "Il faut anticiper la hausse des prix.",
+   "exEn": "We must anticipate the rise in prices.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "antipathie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "antipathy",
+   "ex": "Son antipathie pour ce collègue est visible.",
+   "exEn": "His antipathy towards this colleague is visible.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "anémique",
+   "pos": "adj",
+   "gl": "anaemic",
+   "ex": "Le patient anémique se sent très fatigué.",
+   "exEn": "The anaemic patient feels very tired.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "apaisement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "calming, easing",
+   "ex": "L'apaisement des tensions prend du temps.",
+   "exEn": "Easing tensions takes time.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "apparence",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "appearance",
+   "ex": "L'apparence ne dit pas tout.",
+   "exEn": "Appearance does not say everything.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "appartenir",
+   "pos": "verb",
+   "gl": "to belong",
+   "ex": "Ce terrain peut appartenir à la commune.",
+   "exEn": "This land may belong to the municipality.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "appliquer",
+   "pos": "verb",
+   "gl": "to apply",
+   "ex": "Le juge applique la loi strictement.",
+   "exEn": "The judge applies the law strictly.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "apprenti",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "apprentice",
+   "ex": "L'apprenti apprend le métier de menuisier.",
+   "exEn": "The apprentice learns the carpentry trade.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "appréciation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "appraisal",
+   "ex": "Son appréciation annuelle est excellente.",
+   "exEn": "His annual appraisal is excellent.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "aptitude",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "aptitude, ability",
+   "ex": "Son aptitude pour les langues impressionne.",
+   "exEn": "His aptitude for languages is impressive.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "apéritif",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "aperitif",
+   "ex": "Nous prenons un apéritif avant le repas.",
+   "exEn": "We have an aperitif before the meal.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "arbitraire",
+   "pos": "adj",
+   "gl": "arbitrary",
+   "ex": "Une décision arbitraire provoque la colère.",
+   "exEn": "An arbitrary decision provokes anger.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "arc",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "arch",
+   "ex": "L'arc de pierre enjambe la rivière.",
+   "exEn": "The stone arch spans the river.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "archaïque",
+   "pos": "adj",
+   "gl": "archaic",
+   "ex": "Ce mot archaïque n'est plus utilisé.",
+   "exEn": "This archaic word is no longer used.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "architecture",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "architecture",
+   "ex": "L'architecture moderne transforme le quartier.",
+   "exEn": "Modern architecture transforms the district.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "archéologie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "archaeology",
+   "ex": "L'archéologie révèle les cités anciennes.",
+   "exEn": "Archaeology reveals ancient cities.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "ardent",
+   "pos": "adj",
+   "gl": "ardent, fervent",
+   "ex": "C'est un défenseur ardent de la liberté.",
+   "exEn": "He is an ardent defender of freedom.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "ardoise",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "slate",
+   "ex": "Le toit en ardoise brille après la pluie.",
+   "exEn": "The slate roof shines after the rain.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "argile",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "clay",
+   "ex": "L'argile sert à fabriquer des pots.",
+   "exEn": "Clay is used to make pots.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "aride",
+   "pos": "adj",
+   "gl": "arid",
+   "ex": "Ce sol aride produit peu de récoltes.",
+   "exEn": "This arid soil produces few crops.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "armoire",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "wardrobe",
+   "ex": "Range tes vêtements dans l'armoire.",
+   "exEn": "Put your clothes away in the wardrobe.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "aromate",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "aromatic herb",
+   "ex": "Cet aromate parfume la sauce.",
+   "exEn": "This aromatic herb flavours the sauce.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "arracher",
+   "pos": "verb",
+   "gl": "to tear out",
+   "ex": "Le vent arrache les tuiles du toit.",
+   "exEn": "The wind tears tiles from the roof.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "arrondir",
+   "pos": "verb",
+   "gl": "to round off",
+   "ex": "Arrondis le total à l'euro supérieur.",
+   "exEn": "Round the total up to the nearest euro.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "arroser",
+   "pos": "verb",
+   "gl": "to water",
+   "ex": "Arrose les plantes pendant la canicule.",
+   "exEn": "Water the plants during the heatwave.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "articulation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "joint, articulation",
+   "ex": "Cette articulation du genou est douloureuse.",
+   "exEn": "This knee joint is painful.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "artisan",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "craftsman",
+   "ex": "Cet artisan fabrique des meubles sur mesure.",
+   "exEn": "This craftsman makes made-to-measure furniture.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "aspirateur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "vacuum cleaner",
+   "ex": "Passe l'aspirateur dans le salon.",
+   "exEn": "Vacuum the living room.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "assainir",
+   "pos": "verb",
+   "gl": "to clean up, sanitise",
+   "ex": "La ville assainit l'eau potable.",
+   "exEn": "The city sanitises drinking water.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "assaut",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "assault",
+   "ex": "L'assaut contre la caserne a échoué.",
+   "exEn": "The assault on the barracks failed.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "assembler",
+   "pos": "verb",
+   "gl": "to assemble",
+   "ex": "Ils assemblent les pièces de la machine.",
+   "exEn": "They assemble the machine parts.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "assemblée",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "assembly",
+   "ex": "L'assemblée vote la nouvelle loi.",
+   "exEn": "The assembly votes on the new law.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "assidu",
+   "pos": "adj",
+   "gl": "diligent, regular",
+   "ex": "Un élève assidu progresse vite.",
+   "exEn": "A diligent pupil progresses quickly.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "assigner",
+   "pos": "verb",
+   "gl": "to assign",
+   "ex": "Le chef assigne chaque tâche clairement.",
+   "exEn": "The boss assigns each task clearly.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "assortiment",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "assortment",
+   "ex": "Cet assortiment de thés plaît aux clients.",
+   "exEn": "This assortment of teas pleases customers.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "assouplir",
+   "pos": "verb",
+   "gl": "to soften, relax",
+   "ex": "Le gouvernement assouplit les règles.",
+   "exEn": "The government relaxes the rules.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "assumer",
+   "pos": "verb",
+   "gl": "to take on, assume",
+   "ex": "Il assume ses erreurs sans fuir.",
+   "exEn": "He takes responsibility for his mistakes without fleeing.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "assurance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "insurance",
+   "ex": "Cette assurance couvre les dégâts des eaux.",
+   "exEn": "This insurance covers water damage.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "asymétrie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "asymmetry",
+   "ex": "L'asymétrie du visage est naturelle.",
+   "exEn": "Facial asymmetry is natural.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "athlète",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "athlete",
+   "ex": "Chaque athlète s'entraîne chaque jour.",
+   "exEn": "Each athlete trains every day.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "atome",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "atom",
+   "ex": "Un atome contient un noyau central.",
+   "exEn": "An atom contains a central nucleus.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "atomique",
+   "pos": "adj",
+   "gl": "atomic",
+   "ex": "L'énergie atomique divise l'opinion.",
+   "exEn": "Atomic energy divides opinion.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "atout",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "asset, advantage",
+   "ex": "Sa patience est un atout majeur.",
+   "exEn": "His patience is a major asset.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "atroce",
+   "pos": "adj",
+   "gl": "atrocious",
+   "ex": "Ce crime atroce choque le pays.",
+   "exEn": "This atrocious crime shocks the country.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "attirer",
+   "pos": "verb",
+   "gl": "to attract",
+   "ex": "Ce prix bas attire les clients.",
+   "exEn": "This low price attracts customers.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "attitude",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "attitude",
+   "ex": "Son attitude positive aide l'équipe.",
+   "exEn": "Her positive attitude helps the team.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "attribuer",
+   "pos": "verb",
+   "gl": "to attribute, award",
+   "ex": "On attribue cette victoire à la chance.",
+   "exEn": "This victory is attributed to luck.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "aubaine",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "windfall, bargain",
+   "ex": "Cette baisse de prix est une aubaine.",
+   "exEn": "This price drop is a bargain.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "audace",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "boldness",
+   "ex": "Son audace étonne ses collègues.",
+   "exEn": "His boldness amazes his colleagues.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "audacieux",
+   "pos": "adj",
+   "gl": "bold, daring",
+   "ex": "Un plan audacieux peut réussir.",
+   "exEn": "A bold plan can succeed.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "audience",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "hearing, audience",
+   "ex": "L'audience commence à dix heures.",
+   "exEn": "The hearing starts at ten o'clock.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "auditeur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "listener",
+   "ex": "Chaque auditeur peut poser une question.",
+   "exEn": "Each listener can ask a question.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "aumône",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "alms",
+   "ex": "Elle donne l'aumône aux plus pauvres.",
+   "exEn": "She gives alms to the poorest.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "aurore",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "dawn",
+   "ex": "L'aurore colore le ciel en rose.",
+   "exEn": "Dawn colours the sky pink.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "aussitôt",
+   "pos": "adv",
+   "gl": "immediately",
+   "ex": "Il part aussitôt après le repas.",
+   "exEn": "He leaves immediately after the meal.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "austère",
+   "pos": "adj",
+   "gl": "austere",
+   "ex": "Ce moine austère vit sans confort.",
+   "exEn": "This austere monk lives without comfort.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "autocollant",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "sticker",
+   "ex": "L'enfant colle un autocollant sur son cahier.",
+   "exEn": "The child sticks a sticker on his notebook.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "autonome",
+   "pos": "adj",
+   "gl": "autonomous",
+   "ex": "Cette région autonome gère son budget.",
+   "exEn": "This autonomous region manages its budget.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "autonomie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "autonomy",
+   "ex": "L'autonomie des universités augmente.",
+   "exEn": "University autonomy is increasing.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "avalanche",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "avalanche",
+   "ex": "Une avalanche bloque la route de montagne.",
+   "exEn": "An avalanche blocks the mountain road.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "avant-garde",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "avant-garde",
+   "ex": "L'avant-garde artistique bouscule les codes.",
+   "exEn": "The artistic avant-garde shakes up conventions.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "avare",
+   "pos": "adj",
+   "gl": "stingy",
+   "ex": "Un homme avare refuse de partager.",
+   "exEn": "A stingy man refuses to share.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "avarie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "damage, breakdown",
+   "ex": "Une avarie retarde le départ du navire.",
+   "exEn": "Damage delays the ship's departure.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "avertissement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "warning",
+   "ex": "Le conducteur reçoit un avertissement.",
+   "exEn": "The driver receives a warning.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "aveugle",
+   "pos": "adj",
+   "gl": "blind",
+   "ex": "Une personne aveugle lit en braille.",
+   "exEn": "A blind person reads in braille.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "avide",
+   "pos": "adj",
+   "gl": "greedy, eager",
+   "ex": "Il est avide de connaissances.",
+   "exEn": "He is eager for knowledge.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "aviron",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "rowing",
+   "ex": "L'aviron renforce le dos et les bras.",
+   "exEn": "Rowing strengthens the back and arms.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "avoine",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "oats",
+   "ex": "L'avoine nourrit les chevaux.",
+   "exEn": "Oats feed the horses.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "axe",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "axis, focus",
+   "ex": "L'axe de la Terre est incliné.",
+   "exEn": "The Earth's axis is tilted.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "babiole",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "trinket",
+   "ex": "Cette babiole ne vaut presque rien.",
+   "exEn": "This trinket is worth almost nothing.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "banditisme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "banditry",
+   "ex": "Le banditisme recule dans la région.",
+   "exEn": "Banditry is declining in the region.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "baptiser",
+   "pos": "verb",
+   "gl": "to baptise, name",
+   "ex": "Ils baptisent le bateau avant le départ.",
+   "exEn": "They name the boat before departure.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "bascule",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "seesaw, switch",
+   "ex": "Les enfants jouent sur la bascule.",
+   "exEn": "The children play on the seesaw.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "basilique",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "basilica",
+   "ex": "La basilique attire des pèlerins.",
+   "exEn": "The basilica attracts pilgrims.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "bastion",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "bastion, stronghold",
+   "ex": "Cette ville est un bastion conservateur.",
+   "exEn": "This city is a conservative stronghold.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "beau-père",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "father-in-law",
+   "ex": "Son beau-père cultive des tomates.",
+   "exEn": "His father-in-law grows tomatoes.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "belle-mère",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mother-in-law",
+   "ex": "Sa belle-mère cuisine très bien.",
+   "exEn": "His mother-in-law cooks very well.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "bergerie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "sheepfold",
+   "ex": "La bergerie abrite cent moutons.",
+   "exEn": "The sheepfold shelters a hundred sheep.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "bestiole",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "small creature",
+   "ex": "Une bestiole grimpe sur la feuille.",
+   "exEn": "A small creature climbs on the leaf.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "bibelot",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "knick-knack",
+   "ex": "Ce bibelot vient de ma grand-mère.",
+   "exEn": "This knick-knack comes from my grandmother.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "bibliographie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bibliography",
+   "ex": "La bibliographie cite vingt ouvrages.",
+   "exEn": "The bibliography cites twenty works.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "biche",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "doe, hind",
+   "ex": "Une biche traverse la clairière.",
+   "exEn": "A doe crosses the clearing.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "bienfaiteur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "benefactor",
+   "ex": "Ce bienfaiteur finance la bibliothèque.",
+   "exEn": "This benefactor funds the library.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "bilatéral",
+   "pos": "adj",
+   "gl": "bilateral",
+   "ex": "Un accord bilatéral lie les deux pays.",
+   "exEn": "A bilateral agreement binds the two countries.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "bile",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bile",
+   "ex": "La bile aide à digérer les graisses.",
+   "exEn": "Bile helps digest fats.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "binôme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "pair, partner",
+   "ex": "Chaque binôme présente son projet.",
+   "exEn": "Each pair presents its project.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "biologiste",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "biologist",
+   "ex": "Cette biologiste étudie les algues.",
+   "exEn": "This biologist studies algae.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "blaireau",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "badger",
+   "ex": "Le blaireau creuse un terrier profond.",
+   "exEn": "The badger digs a deep burrow.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "blasphème",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "blasphemy",
+   "ex": "Ce blasphème choque les croyants.",
+   "exEn": "This blasphemy shocks believers.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "blindage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "armour, shielding",
+   "ex": "Le blindage protège le véhicule.",
+   "exEn": "The armour protects the vehicle.",
+   "cefr": "B2",
+   "topic": "security"
+  },
+  {
+   "word": "blindé",
+   "pos": "adj",
+   "gl": "armoured",
+   "ex": "Un véhicule blindé escorte le convoi.",
+   "exEn": "An armoured vehicle escorts the convoy.",
+   "cefr": "B2",
+   "topic": "security"
+  },
+  {
+   "word": "bobine",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "spool, reel",
+   "ex": "Cette bobine de fil est presque vide.",
+   "exEn": "This spool of thread is almost empty.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "bocage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "hedged farmland",
+   "ex": "Le bocage abrite de nombreux oiseaux.",
+   "exEn": "Hedged farmland shelters many birds.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "bocal",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "jar",
+   "ex": "Ce bocal contient des olives.",
+   "exEn": "This jar contains olives.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "boisson",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "drink",
+   "ex": "Cette boisson gazeuse est trop sucrée.",
+   "exEn": "This fizzy drink is too sweet.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "boiter",
+   "pos": "verb",
+   "gl": "to limp",
+   "ex": "Après sa chute, il boite légèrement.",
+   "exEn": "After his fall, he limps slightly.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "bombardement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "bombardment",
+   "ex": "Le bombardement a détruit le pont.",
+   "exEn": "The bombardment destroyed the bridge.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "bond",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "leap, jump",
+   "ex": "Le chat fait un bond sur le mur.",
+   "exEn": "The cat makes a leap onto the wall.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "bondir",
+   "pos": "verb",
+   "gl": "to leap",
+   "ex": "Le chien bondit vers son maître.",
+   "exEn": "The dog leaps towards its master.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "bonnet",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "hat, cap",
+   "ex": "Mets un bonnet, il fait froid.",
+   "exEn": "Put on a hat, it is cold.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "bonté",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "goodness, kindness",
+   "ex": "Sa bonté envers les inconnus touche tout le monde.",
+   "exEn": "Her kindness towards strangers touches everyone.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "bordure",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "border, edge",
+   "ex": "La bordure du champ est fleurie.",
+   "exEn": "The edge of the field is flowery.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "bosse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bump, hump",
+   "ex": "Une bosse apparaît sur son front.",
+   "exEn": "A bump appears on his forehead.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "bosser",
+   "pos": "verb",
+   "gl": "to work hard",
+   "ex": "Elle bosse tard pour finir le projet.",
+   "exEn": "She works late to finish the project.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "botanique",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "botany",
+   "ex": "La botanique étudie les plantes.",
+   "exEn": "Botany studies plants.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "botte",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "boot",
+   "ex": "Ces bottes protègent de la boue.",
+   "exEn": "These boots protect against mud.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "bottine",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "ankle boot",
+   "ex": "Ces bottines en cuir sont confortables.",
+   "exEn": "These leather ankle boots are comfortable.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "boue",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mud",
+   "ex": "La boue colle à ses chaussures.",
+   "exEn": "Mud sticks to his shoes.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "bouffée",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "puff, surge",
+   "ex": "Une bouffée de chaleur la saisit.",
+   "exEn": "A surge of heat seizes her.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "bouillir",
+   "pos": "verb",
+   "gl": "to boil",
+   "ex": "L'eau commence à bouillir.",
+   "exEn": "The water is starting to boil.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "bouillon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "broth",
+   "ex": "Ce bouillon de légumes réchauffe.",
+   "exEn": "This vegetable broth warms you up.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "boulanger",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "baker",
+   "ex": "Le boulanger se lève à quatre heures.",
+   "exEn": "The baker gets up at four o'clock.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "boulot",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "job, work",
+   "ex": "Son nouveau boulot lui plaît beaucoup.",
+   "exEn": "He likes his new job a lot.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "bouquet",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "bouquet",
+   "ex": "Ce bouquet de roses parfume la pièce.",
+   "exEn": "This bouquet of roses scents the room.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "bourbier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "quagmire",
+   "ex": "Ce scandale devient un bourbier politique.",
+   "exEn": "This scandal becomes a political quagmire.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "bourdon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "bumblebee",
+   "ex": "Un bourdon butine les fleurs.",
+   "exEn": "A bumblebee gathers nectar from flowers.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "bourg",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "small town",
+   "ex": "Ce bourg compte trois mille habitants.",
+   "exEn": "This small town has three thousand inhabitants.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "bourgeois",
+   "pos": "adj",
+   "gl": "bourgeois, middle-class",
+   "ex": "Ce quartier bourgeois est très calme.",
+   "exEn": "This middle-class district is very quiet.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "bourgeon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "bud",
+   "ex": "Chaque bourgeon annonce le printemps.",
+   "exEn": "Each bud heralds spring.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "bourse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "stock exchange, grant",
+   "ex": "La bourse chute après l'annonce.",
+   "exEn": "The stock exchange falls after the announcement.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "bousculer",
+   "pos": "verb",
+   "gl": "to jostle, shake up",
+   "ex": "Cette réforme bouscule les habitudes.",
+   "exEn": "This reform shakes up habits.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "boutique",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "shop",
+   "ex": "Cette boutique vend des produits locaux.",
+   "exEn": "This shop sells local products.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "boutonnière",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "buttonhole",
+   "ex": "La boutonnière de sa veste est déchirée.",
+   "exEn": "The buttonhole of his jacket is torn.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "bouée",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "buoy",
+   "ex": "La bouée flotte près du bateau.",
+   "exEn": "The buoy floats near the boat.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "boxe",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "boxing",
+   "ex": "La boxe exige endurance et discipline.",
+   "exEn": "Boxing requires endurance and discipline.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "boxeur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "boxer",
+   "ex": "Ce boxeur s'entraîne six jours par semaine.",
+   "exEn": "This boxer trains six days a week.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "boycott",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "boycott",
+   "ex": "Le boycott vise les produits importés.",
+   "exEn": "The boycott targets imported products.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "boycotter",
+   "pos": "verb",
+   "gl": "to boycott",
+   "ex": "Ils boycottent cette marque depuis mars.",
+   "exEn": "They have boycotted this brand since March.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "branche",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "branch",
+   "ex": "Une branche casse sous la neige.",
+   "exEn": "A branch breaks under the snow.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "brandir",
+   "pos": "verb",
+   "gl": "to brandish",
+   "ex": "Il brandit un couteau devant la foule.",
+   "exEn": "He brandishes a knife in front of the crowd.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "braquer",
+   "pos": "verb",
+   "gl": "to aim, rob",
+   "ex": "Deux hommes braquent la banque.",
+   "exEn": "Two men rob the bank.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "brassage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mixing, brewing",
+   "ex": "Le brassage des cultures enrichit la ville.",
+   "exEn": "The mixing of cultures enriches the city.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "brasserie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "brewery, brasserie",
+   "ex": "Cette brasserie sert jusqu'à minuit.",
+   "exEn": "This brasserie serves until midnight.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "brebis",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "ewe",
+   "ex": "La brebis nourrit son agneau.",
+   "exEn": "The ewe feeds her lamb.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "breuvage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "beverage, potion",
+   "ex": "Ce breuvage amer surprend les invités.",
+   "exEn": "This bitter beverage surprises the guests.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "bricolage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "DIY, tinkering",
+   "ex": "Le bricolage occupe ses week-ends.",
+   "exEn": "DIY occupies his weekends.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "bricoler",
+   "pos": "verb",
+   "gl": "to tinker, do DIY",
+   "ex": "Il bricole dans son garage le samedi.",
+   "exEn": "He tinkers in his garage on Saturdays.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "bride",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bridle, strap",
+   "ex": "La bride du cheval est en cuir.",
+   "exEn": "The horse's bridle is made of leather.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "brigade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "brigade, squad",
+   "ex": "La brigade patrouille dans le quartier.",
+   "exEn": "The squad patrols the district.",
+   "cefr": "B2",
+   "topic": "security"
+  },
+  {
+   "word": "brigand",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "brigand, robber",
+   "ex": "Le brigand fuit dans la forêt.",
+   "exEn": "The robber flees into the forest.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "brin",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "strand, sprig",
+   "ex": "Un brin d'herbe dépasse du mur.",
+   "exEn": "A blade of grass sticks out of the wall.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "brocante",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "flea market",
+   "ex": "La brocante attire les collectionneurs.",
+   "exEn": "The flea market attracts collectors.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "brochet",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "pike",
+   "ex": "Le brochet chasse dans la rivière.",
+   "exEn": "The pike hunts in the river.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "brochure",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "brochure",
+   "ex": "Cette brochure décrit les séjours proposés.",
+   "exEn": "This brochure describes the stays on offer.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "broder",
+   "pos": "verb",
+   "gl": "to embroider",
+   "ex": "Elle brode des fleurs sur la nappe.",
+   "exEn": "She embroiders flowers on the tablecloth.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "broderie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "embroidery",
+   "ex": "Cette broderie demande beaucoup de patience.",
+   "exEn": "This embroidery requires a lot of patience.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "bronze",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "bronze",
+   "ex": "Cette statue en bronze date de 1900.",
+   "exEn": "This bronze statue dates from 1900.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "bronzer",
+   "pos": "verb",
+   "gl": "to tan",
+   "ex": "Elle bronze vite au soleil.",
+   "exEn": "She tans quickly in the sun.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "brouette",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "wheelbarrow",
+   "ex": "La brouette transporte du terreau.",
+   "exEn": "The wheelbarrow carries potting soil.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "brouillard",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "fog",
+   "ex": "Le brouillard ralentit la circulation.",
+   "exEn": "Fog slows down traffic.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "brouillon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "draft",
+   "ex": "Ce brouillon contient ses premières idées.",
+   "exEn": "This draft contains his first ideas.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "brousse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bush, scrubland",
+   "ex": "La brousse s'étend à perte de vue.",
+   "exEn": "The bush stretches as far as the eye can see.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "broyer",
+   "pos": "verb",
+   "gl": "to crush, grind",
+   "ex": "Cette machine peut broyer les grains de café.",
+   "exEn": "This machine can grind coffee beans.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "bru",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "daughter-in-law",
+   "ex": "Sa bru travaille comme infirmière.",
+   "exEn": "His daughter-in-law works as a nurse.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "brume",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mist, haze",
+   "ex": "La brume couvre la vallée le matin.",
+   "exEn": "Mist covers the valley in the morning.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "brun",
+   "pos": "adj",
+   "gl": "brown",
+   "ex": "Il a les cheveux bruns et courts.",
+   "exEn": "He has short brown hair.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "brutal",
+   "pos": "adj",
+   "gl": "brutal",
+   "ex": "Un acte brutal choque les témoins.",
+   "exEn": "A brutal act shocks the witnesses.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "brutalité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "brutality",
+   "ex": "La brutalité policière est dénoncée.",
+   "exEn": "Police brutality is denounced.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "brèche",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "breach, gap",
+   "ex": "Une brèche ouvre le mur d'enceinte.",
+   "exEn": "A breach opens the surrounding wall.",
+   "cefr": "B2",
+   "topic": "security"
+  },
+  {
+   "word": "brûlure",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "burn",
+   "ex": "Cette brûlure nécessite un pansement.",
+   "exEn": "This burn requires a dressing.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "buanderie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "laundry room",
+   "ex": "La buanderie se trouve au sous-sol.",
+   "exEn": "The laundry room is in the basement.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "buffet",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "buffet, sideboard",
+   "ex": "Le buffet propose des plats chauds.",
+   "exEn": "The buffet offers hot dishes.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "buisson",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "bush",
+   "ex": "Un buisson de roses borde l'allée.",
+   "exEn": "A rose bush borders the path.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "bulbe",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "bulb",
+   "ex": "Le bulbe de tulipe se plante en automne.",
+   "exEn": "Tulip bulbs are planted in autumn.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "bulle",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bubble",
+   "ex": "Une bulle d'air remonte à la surface.",
+   "exEn": "An air bubble rises to the surface.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "bulletin",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "report, bulletin",
+   "ex": "Son bulletin scolaire est excellent.",
+   "exEn": "His school report is excellent.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "bureaucratie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bureaucracy",
+   "ex": "La bureaucratie ralentit les démarches.",
+   "exEn": "Bureaucracy slows down procedures.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "buste",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "bust, torso",
+   "ex": "Ce buste en marbre représente un poète.",
+   "exEn": "This marble bust represents a poet.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "but",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "goal, aim",
+   "ex": "Son but est de devenir médecin.",
+   "exEn": "Her goal is to become a doctor.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "butin",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "loot",
+   "ex": "Le butin est retrouvé dans un garage.",
+   "exEn": "The loot is found in a garage.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "butte",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mound, hillock",
+   "ex": "Une butte domine la plaine.",
+   "exEn": "A mound overlooks the plain.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "buvable",
+   "pos": "adj",
+   "gl": "drinkable",
+   "ex": "Cette eau est buvable sans risque.",
+   "exEn": "This water is safe to drink.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "buvette",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "refreshment stall",
+   "ex": "La buvette vend des boissons fraîches.",
+   "exEn": "The refreshment stall sells cold drinks.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "buée",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "condensation, mist",
+   "ex": "La buée couvre le pare-brise.",
+   "exEn": "Condensation covers the windscreen.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "bâcler",
+   "pos": "verb",
+   "gl": "to botch, rush",
+   "ex": "Ne bâcle pas ce rapport important.",
+   "exEn": "Do not rush this important report.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "bénir",
+   "pos": "verb",
+   "gl": "to bless",
+   "ex": "Le prêtre bénit les fidèles.",
+   "exEn": "The priest blesses the faithful.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "bûche",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "log",
+   "ex": "Une bûche brûle dans la cheminée.",
+   "exEn": "A log burns in the fireplace.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "bûcheron",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "lumberjack",
+   "ex": "Le bûcheron coupe les arbres morts.",
+   "exEn": "The lumberjack cuts dead trees.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "capillaire",
+   "pos": "adj",
+   "gl": "capillary",
+   "ex": "Les vaisseaux capillaires sont très fins.",
+   "exEn": "Capillary vessels are very thin.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "carence",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "deficiency",
+   "ex": "Une carence en fer fatigue le corps.",
+   "exEn": "An iron deficiency tires the body.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "caresser",
+   "pos": "verb",
+   "gl": "to stroke, caress",
+   "ex": "Elle caresse le chat doucement.",
+   "exEn": "She strokes the cat gently.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "certifier",
+   "pos": "verb",
+   "gl": "to certify",
+   "ex": "Le notaire certifie la signature.",
+   "exEn": "The notary certifies the signature.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "charmer",
+   "pos": "verb",
+   "gl": "to charm",
+   "ex": "Son sourire charme les invités.",
+   "exEn": "Her smile charms the guests.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "chauffer",
+   "pos": "verb",
+   "gl": "to heat",
+   "ex": "Le soleil chauffe la terrasse.",
+   "exEn": "The sun heats the terrace.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "chavirer",
+   "pos": "verb",
+   "gl": "to capsize",
+   "ex": "Le bateau chavire près du port.",
+   "exEn": "The boat capsizes near the harbour.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "chuchoter",
+   "pos": "verb",
+   "gl": "to whisper",
+   "ex": "Elle chuchote un secret à son amie.",
+   "exEn": "She whispers a secret to her friend.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "circuler",
+   "pos": "verb",
+   "gl": "to circulate, move",
+   "ex": "Les bus circulent jusqu'à minuit.",
+   "exEn": "Buses run until midnight.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "clarifier",
+   "pos": "verb",
+   "gl": "to clarify",
+   "ex": "Le porte-parole clarifie la position du gouvernement.",
+   "exEn": "The spokesperson clarifies the government's position.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "classer",
+   "pos": "verb",
+   "gl": "to classify, file",
+   "ex": "Classe ces documents par date.",
+   "exEn": "File these documents by date.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "cligner",
+   "pos": "verb",
+   "gl": "to blink",
+   "ex": "Il cligne des yeux sous la lumière.",
+   "exEn": "He blinks in the light.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "climatiser",
+   "pos": "verb",
+   "gl": "to air-condition",
+   "ex": "Ils climatisent les bureaux en été.",
+   "exEn": "They air-condition the offices in summer.",
+   "cefr": "B2",
+   "topic": "technology"
+  },
+  {
+   "word": "collaborer",
+   "pos": "verb",
+   "gl": "to collaborate",
+   "ex": "Nos équipes collaborent depuis janvier.",
+   "exEn": "Our teams have collaborated since January.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "collectionner",
+   "pos": "verb",
+   "gl": "to collect",
+   "ex": "Il collectionne les timbres anciens.",
+   "exEn": "He collects old stamps.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "combattre",
+   "pos": "verb",
+   "gl": "to fight",
+   "ex": "Ils combattent la corruption ensemble.",
+   "exEn": "They fight corruption together.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "commenter",
+   "pos": "verb",
+   "gl": "to comment on",
+   "ex": "Les journalistes commentent l'élection.",
+   "exEn": "Journalists comment on the election.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "commercialiser",
+   "pos": "verb",
+   "gl": "to market, sell",
+   "ex": "Ils commercialisent ce produit en Europe.",
+   "exEn": "They market this product in Europe.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "communiquer",
+   "pos": "verb",
+   "gl": "to communicate",
+   "ex": "Elle communique avec ses clients par courriel.",
+   "exEn": "She communicates with her clients by email.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "comparer",
+   "pos": "verb",
+   "gl": "to compare",
+   "ex": "Compare ces deux textes attentivement.",
+   "exEn": "Compare these two texts carefully.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "concevoir",
+   "pos": "verb",
+   "gl": "to design, conceive",
+   "ex": "Ils vont concevoir un nouveau modèle.",
+   "exEn": "They are going to design a new model.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "configurer",
+   "pos": "verb",
+   "gl": "to configure",
+   "ex": "Configure ton compte avant midi.",
+   "exEn": "Configure your account before noon.",
+   "cefr": "B2",
+   "topic": "technology"
+  },
+  {
+   "word": "connecter",
+   "pos": "verb",
+   "gl": "to connect",
+   "ex": "Connecte l'imprimante au réseau.",
+   "exEn": "Connect the printer to the network.",
+   "cefr": "B2",
+   "topic": "technology"
+  },
+  {
+   "word": "consoler",
+   "pos": "verb",
+   "gl": "to console",
+   "ex": "Elle console son amie en pleurs.",
+   "exEn": "She consoles her crying friend.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "consommer",
+   "pos": "verb",
+   "gl": "to consume",
+   "ex": "Les ménages consomment moins d'énergie.",
+   "exEn": "Households consume less energy.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "constater",
+   "pos": "verb",
+   "gl": "to observe, note",
+   "ex": "Les médecins constatent une amélioration.",
+   "exEn": "Doctors note an improvement.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "constituer",
+   "pos": "verb",
+   "gl": "to constitute, form",
+   "ex": "Ils constituent un nouveau gouvernement.",
+   "exEn": "They form a new government.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "construire",
+   "pos": "verb",
+   "gl": "to build, construct",
+   "ex": "Ils construisent un pont sur la rivière.",
+   "exEn": "They build a bridge over the river.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "contenir",
+   "pos": "verb",
+   "gl": "to contain",
+   "ex": "Ce flacon peut contenir un litre de liquide.",
+   "exEn": "This bottle can contain a litre of liquid.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "contester",
+   "pos": "verb",
+   "gl": "to contest, challenge",
+   "ex": "Ils contestent le résultat des élections.",
+   "exEn": "They challenge the election result.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "contraster",
+   "pos": "verb",
+   "gl": "to contrast",
+   "ex": "Ces couleurs contrastent fortement.",
+   "exEn": "These colours contrast strongly.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "contribuer",
+   "pos": "verb",
+   "gl": "to contribute",
+   "ex": "Chacun contribue selon ses moyens.",
+   "exEn": "Everyone contributes according to their means.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "convertir",
+   "pos": "verb",
+   "gl": "to convert",
+   "ex": "Convertis ces euros en dollars.",
+   "exEn": "Convert these euros into dollars.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "convoquer",
+   "pos": "verb",
+   "gl": "to summon, convene",
+   "ex": "Le juge convoque les témoins.",
+   "exEn": "The judge summons the witnesses.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "coopérer",
+   "pos": "verb",
+   "gl": "to cooperate",
+   "ex": "Les deux pays coopèrent sur le climat.",
+   "exEn": "The two countries cooperate on climate.",
+   "cefr": "B2",
+   "topic": "politics"
+  },
+  {
+   "word": "coordonner",
+   "pos": "verb",
+   "gl": "to coordinate",
+   "ex": "Elle coordonne les secours sur place.",
+   "exEn": "She coordinates relief on site.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "coudre",
+   "pos": "verb",
+   "gl": "to sew",
+   "ex": "Elle coud une robe pour sa fille.",
+   "exEn": "She sews a dress for her daughter.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "couler",
+   "pos": "verb",
+   "gl": "to flow, sink",
+   "ex": "La rivière coule vers la mer.",
+   "exEn": "The river flows towards the sea.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "courber",
+   "pos": "verb",
+   "gl": "to bend",
+   "ex": "Courbe les genoux en soulevant la caisse.",
+   "exEn": "Bend your knees when lifting the crate.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "coûter",
+   "pos": "verb",
+   "gl": "to cost",
+   "ex": "Ce projet coûte deux millions d'euros.",
+   "exEn": "This project costs two million euros.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "croiser",
+   "pos": "verb",
+   "gl": "to cross, meet",
+   "ex": "Je croise souvent mon voisin le matin.",
+   "exEn": "I often meet my neighbour in the morning.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "croquer",
+   "pos": "verb",
+   "gl": "to bite into, crunch",
+   "ex": "Elle croque une pomme verte.",
+   "exEn": "She bites into a green apple.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "croître",
+   "pos": "verb",
+   "gl": "to grow, increase",
+   "ex": "La population croît rapidement ici.",
+   "exEn": "The population grows rapidly here.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "créditer",
+   "pos": "verb",
+   "gl": "to credit",
+   "ex": "La banque crédite son compte demain.",
+   "exEn": "The bank credits his account tomorrow.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "cueillir",
+   "pos": "verb",
+   "gl": "to pick, gather",
+   "ex": "Ils cueillent des champignons en forêt.",
+   "exEn": "They pick mushrooms in the forest.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "culminer",
+   "pos": "verb",
+   "gl": "to culminate, peak",
+   "ex": "La température culmine à midi.",
+   "exEn": "The temperature peaks at noon.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "abject",
+   "pos": "adj",
+   "gl": "abject, despicable",
+   "ex": "Ce crime abject révolte la population.",
+   "exEn": "This despicable crime revolts the population.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "abondamment",
+   "pos": "adv",
+   "gl": "abundantly",
+   "ex": "Il pleut abondamment depuis hier.",
+   "exEn": "It has been raining abundantly since yesterday.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "abstrait",
+   "pos": "adj",
+   "gl": "abstract",
+   "ex": "Ce tableau abstrait divise les visiteurs.",
+   "exEn": "This abstract painting divides visitors.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "accru",
+   "pos": "adj",
+   "gl": "increased",
+   "ex": "Une demande accrue fait monter les prix.",
+   "exEn": "Increased demand drives prices up.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "acquiescer",
+   "pos": "verb",
+   "gl": "to acquiesce",
+   "ex": "Il finit par acquiescer à la demande.",
+   "exEn": "He finally acquiesces to the request.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "adroit",
+   "pos": "adj",
+   "gl": "skilful, dexterous",
+   "ex": "Un artisan adroit répare la montre.",
+   "exEn": "A skilful craftsman repairs the watch.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "affable",
+   "pos": "adj",
+   "gl": "affable",
+   "ex": "Un hôte affable accueille les invités.",
+   "exEn": "An affable host welcomes the guests.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "affranchir",
+   "pos": "verb",
+   "gl": "to free, emancipate",
+   "ex": "Ils affranchissent les esclaves par décret.",
+   "exEn": "They free the slaves by decree.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "agraire",
+   "pos": "adj",
+   "gl": "agrarian",
+   "ex": "Une réforme agraire redistribue les terres.",
+   "exEn": "An agrarian reform redistributes land.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "alarmant",
+   "pos": "adj",
+   "gl": "alarming",
+   "ex": "Un taux alarmant de chômage inquiète.",
+   "exEn": "An alarming unemployment rate causes concern.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "alarmer",
+   "pos": "verb",
+   "gl": "to alarm",
+   "ex": "Cette annonce alarme les investisseurs.",
+   "exEn": "This announcement alarms investors.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "alentour",
+   "pos": "adv",
+   "gl": "around, nearby",
+   "ex": "Les villages alentour sont déserts.",
+   "exEn": "The villages around are deserted.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "alluvial",
+   "pos": "adj",
+   "gl": "alluvial",
+   "ex": "Une plaine alluviale borde le fleuve.",
+   "exEn": "An alluvial plain borders the river.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "alterner",
+   "pos": "verb",
+   "gl": "to alternate",
+   "ex": "Ils alternent travail et repos.",
+   "exEn": "They alternate work and rest.",
+   "cefr": "C1",
+   "topic": "daily"
+  },
+  {
+   "word": "altier",
+   "pos": "adj",
+   "gl": "haughty",
+   "ex": "Un regard altier méprise la foule.",
+   "exEn": "A haughty gaze scorns the crowd.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "ambulant",
+   "pos": "adj",
+   "gl": "travelling, itinerant",
+   "ex": "Un marchand ambulant traverse le village.",
+   "exEn": "A travelling merchant crosses the village.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "amnistier",
+   "pos": "verb",
+   "gl": "to grant amnesty",
+   "ex": "Le président amnistie les manifestants.",
+   "exEn": "The president grants amnesty to demonstrators.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "amovible",
+   "pos": "adj",
+   "gl": "removable",
+   "ex": "Une pièce amovible facilite la réparation.",
+   "exEn": "A removable part makes repair easier.",
+   "cefr": "C1",
+   "topic": "technology"
+  },
+  {
+   "word": "amplement",
+   "pos": "adv",
+   "gl": "amply, fully",
+   "ex": "Il a amplement le temps de finir.",
+   "exEn": "He has ample time to finish.",
+   "cefr": "C1",
+   "topic": "daily"
+  },
+  {
+   "word": "amputer",
+   "pos": "verb",
+   "gl": "to amputate",
+   "ex": "Les chirurgiens amputent la jambe blessée.",
+   "exEn": "Surgeons amputate the injured leg.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "analphabète",
+   "pos": "adj",
+   "gl": "illiterate",
+   "ex": "Une personne analphabète peine à lire les panneaux.",
+   "exEn": "An illiterate person struggles to read signs.",
+   "cefr": "C1",
+   "topic": "education"
+  },
+  {
+   "word": "anatomique",
+   "pos": "adj",
+   "gl": "anatomical",
+   "ex": "Un modèle anatomique montre les muscles.",
+   "exEn": "An anatomical model shows the muscles.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "anguleux",
+   "pos": "adj",
+   "gl": "angular",
+   "ex": "Un visage anguleux marque ce portrait.",
+   "exEn": "An angular face marks this portrait.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "annonciateur",
+   "pos": "adj",
+   "gl": "heralding",
+   "ex": "Un signe annonciateur précède la crise.",
+   "exEn": "A heralding sign precedes the crisis.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "annoter",
+   "pos": "verb",
+   "gl": "to annotate",
+   "ex": "Elle annote son texte en marge.",
+   "exEn": "She annotates her text in the margin.",
+   "cefr": "C1",
+   "topic": "education"
+  },
+  {
+   "word": "antibrouillard",
+   "pos": "adj",
+   "gl": "fog, anti-fog",
+   "ex": "Un phare antibrouillard éclaire la route.",
+   "exEn": "A fog light illuminates the road.",
+   "cefr": "C1",
+   "topic": "technology"
+  },
+  {
+   "word": "antiseptique",
+   "pos": "adj",
+   "gl": "antiseptic",
+   "ex": "Un produit antiseptique nettoie la plaie.",
+   "exEn": "An antiseptic product cleans the wound.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "anxieux",
+   "pos": "adj",
+   "gl": "anxious",
+   "ex": "Un patient anxieux attend les résultats.",
+   "exEn": "An anxious patient awaits the results.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "anéantir",
+   "pos": "verb",
+   "gl": "to annihilate",
+   "ex": "La tempête anéantit les récoltes.",
+   "exEn": "The storm annihilates the crops.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "aphone",
+   "pos": "adj",
+   "gl": "voiceless, hoarse",
+   "ex": "Après le concert, elle est aphone.",
+   "exEn": "After the concert, she is voiceless.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "appareiller",
+   "pos": "verb",
+   "gl": "to set sail, equip",
+   "ex": "Le voilier appareille à l'aube.",
+   "exEn": "The sailboat sets sail at dawn.",
+   "cefr": "C1",
+   "topic": "daily"
+  },
+  {
+   "word": "apparent",
+   "pos": "adj",
+   "gl": "apparent, visible",
+   "ex": "Un défaut apparent signale un problème.",
+   "exEn": "An apparent flaw signals a problem.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "appesantir",
+   "pos": "verb",
+   "gl": "to weigh down",
+   "ex": "La fatigue appesantit ses pas.",
+   "exEn": "Fatigue weighs down his steps.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "applicable",
+   "pos": "adj",
+   "gl": "applicable",
+   "ex": "Cette règle applicable dès demain change tout.",
+   "exEn": "This rule applicable from tomorrow changes everything.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "approbateur",
+   "pos": "adj",
+   "gl": "approving",
+   "ex": "Un sourire approbateur encourage l'enfant.",
+   "exEn": "An approving smile encourages the child.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "approfondir",
+   "pos": "verb",
+   "gl": "to deepen, explore",
+   "ex": "Ils approfondissent le sujet en cours.",
+   "exEn": "They explore the subject in depth in class.",
+   "cefr": "C1",
+   "topic": "education"
+  },
+  {
+   "word": "approximativement",
+   "pos": "adv",
+   "gl": "approximately",
+   "ex": "Il y a approximativement cent personnes.",
+   "exEn": "There are approximately a hundred people.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "arable",
+   "pos": "adj",
+   "gl": "arable",
+   "ex": "Une terre arable nourrit le village.",
+   "exEn": "Arable land feeds the village.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "arbitrer",
+   "pos": "verb",
+   "gl": "to arbitrate, referee",
+   "ex": "Elle arbitre le match de dimanche.",
+   "exEn": "She referees Sunday's match.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "ardemment",
+   "pos": "adv",
+   "gl": "ardently",
+   "ex": "Elle souhaite ardemment réussir cet examen.",
+   "exEn": "She ardently wishes to pass this exam.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "ardu",
+   "pos": "adj",
+   "gl": "arduous",
+   "ex": "Une tâche ardue attend les secours.",
+   "exEn": "An arduous task awaits the rescue services.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "aristocratique",
+   "pos": "adj",
+   "gl": "aristocratic",
+   "ex": "Une famille aristocratique habite ce manoir.",
+   "exEn": "An aristocratic family lives in this manor.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "armer",
+   "pos": "verb",
+   "gl": "to arm",
+   "ex": "Ils arment les soldats avant la mission.",
+   "exEn": "They arm the soldiers before the mission.",
+   "cefr": "C1",
+   "topic": "security"
+  },
+  {
+   "word": "arrimer",
+   "pos": "verb",
+   "gl": "to stow, secure",
+   "ex": "Ils arriment la cargaison avant le départ.",
+   "exEn": "They secure the cargo before departure.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "arrondi",
+   "pos": "adj",
+   "gl": "rounded",
+   "ex": "Un nombre arrondi simplifie le calcul.",
+   "exEn": "A rounded number simplifies the calculation.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "ascensionnel",
+   "pos": "adj",
+   "gl": "upward, rising",
+   "ex": "Un courant ascensionnel soulève le planeur.",
+   "exEn": "An upward current lifts the glider.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "asocial",
+   "pos": "adj",
+   "gl": "asocial",
+   "ex": "Un adolescent asocial évite ses camarades.",
+   "exEn": "An asocial teenager avoids his classmates.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "asphyxier",
+   "pos": "verb",
+   "gl": "to asphyxiate, suffocate",
+   "ex": "La fumée asphyxie les occupants.",
+   "exEn": "Smoke suffocates the occupants.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "assidûment",
+   "pos": "adv",
+   "gl": "diligently",
+   "ex": "Elle étudie assidûment chaque soir.",
+   "exEn": "She studies diligently every evening.",
+   "cefr": "C1",
+   "topic": "education"
+  },
+  {
+   "word": "assisté",
+   "pos": "adj",
+   "gl": "assisted",
+   "ex": "Une conduite assistée réduit les accidents.",
+   "exEn": "Assisted driving reduces accidents.",
+   "cefr": "C1",
+   "topic": "technology"
+  },
+  {
+   "word": "associer",
+   "pos": "verb",
+   "gl": "to associate, involve",
+   "ex": "Ils associent les salariés aux décisions.",
+   "exEn": "They involve employees in decisions.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "assorti",
+   "pos": "adj",
+   "gl": "matching",
+   "ex": "Un sac assorti à ses chaussures complète la tenue.",
+   "exEn": "A bag matching her shoes completes the outfit.",
+   "cefr": "C1",
+   "topic": "daily"
+  },
+  {
+   "word": "assoupir",
+   "pos": "verb",
+   "gl": "to doze, lull",
+   "ex": "La chaleur assoupit les voyageurs.",
+   "exEn": "Heat makes travellers doze.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "asséner",
+   "pos": "verb",
+   "gl": "to deal, deliver",
+   "ex": "Il assène un coup violent à la porte.",
+   "exEn": "He deals a violent blow to the door.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "asthmatique",
+   "pos": "adj",
+   "gl": "asthmatic",
+   "ex": "Un enfant asthmatique évite la poussière.",
+   "exEn": "An asthmatic child avoids dust.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "astronomique",
+   "pos": "adj",
+   "gl": "astronomical",
+   "ex": "Une distance astronomique sépare les étoiles.",
+   "exEn": "An astronomical distance separates the stars.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "astucieusement",
+   "pos": "adv",
+   "gl": "cleverly",
+   "ex": "Elle répond astucieusement à la question piège.",
+   "exEn": "She cleverly answers the trick question.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "athée",
+   "pos": "adj",
+   "gl": "atheist",
+   "ex": "Un philosophe athée débat avec un prêtre.",
+   "exEn": "An atheist philosopher debates with a priest.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "atmosphérique",
+   "pos": "adj",
+   "gl": "atmospheric",
+   "ex": "La pression atmosphérique baisse avant l'orage.",
+   "exEn": "Atmospheric pressure drops before the storm.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "atomiser",
+   "pos": "verb",
+   "gl": "to atomise, spray",
+   "ex": "Ce spray atomise le parfum en fines gouttes.",
+   "exEn": "This spray atomises perfume into fine drops.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "attachant",
+   "pos": "adj",
+   "gl": "endearing",
+   "ex": "Un personnage attachant émeut les lecteurs.",
+   "exEn": "An endearing character moves readers.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "attacher",
+   "pos": "verb",
+   "gl": "to attach, fasten",
+   "ex": "Attache ta ceinture avant de partir.",
+   "exEn": "Fasten your seatbelt before leaving.",
+   "cefr": "C1",
+   "topic": "daily"
+  },
+  {
+   "word": "attentif",
+   "pos": "adj",
+   "gl": "attentive",
+   "ex": "Un élève attentif retient la leçon.",
+   "exEn": "An attentive pupil remembers the lesson.",
+   "cefr": "C1",
+   "topic": "education"
+  },
+  {
+   "word": "atterrer",
+   "pos": "verb",
+   "gl": "to dismay, floor",
+   "ex": "Cette nouvelle atterre les employés.",
+   "exEn": "This news dismays employees.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "attrayant",
+   "pos": "adj",
+   "gl": "attractive, appealing",
+   "ex": "Un prix attrayant séduit les clients.",
+   "exEn": "An attractive price seduces customers.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "atypique",
+   "pos": "adj",
+   "gl": "atypical",
+   "ex": "Un symptôme atypique complique le diagnostic.",
+   "exEn": "An atypical symptom complicates diagnosis.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "au-devant",
+   "pos": "adv",
+   "gl": "to meet, ahead",
+   "ex": "Ils vont au-devant des invités.",
+   "exEn": "They go to meet the guests.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "aucunement",
+   "pos": "adv",
+   "gl": "in no way",
+   "ex": "Il n'est aucunement responsable de l'erreur.",
+   "exEn": "He is in no way responsible for the error.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "auditif",
+   "pos": "adj",
+   "gl": "auditory",
+   "ex": "Un trouble auditif gêne sa compréhension.",
+   "exEn": "An auditory disorder hinders his comprehension.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "ausculter",
+   "pos": "verb",
+   "gl": "to auscultate, examine",
+   "ex": "Le médecin ausculte le patient.",
+   "exEn": "The doctor examines the patient.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "autiste",
+   "pos": "adj",
+   "gl": "autistic",
+   "ex": "Un enfant autiste suit un accompagnement adapté.",
+   "exEn": "An autistic child receives adapted support.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "autrui",
+   "pos": "pron",
+   "gl": "others",
+   "ex": "Le respect d'autrui fonde la politesse.",
+   "exEn": "Respect for others founds politeness.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "aventureux",
+   "pos": "adj",
+   "gl": "adventurous",
+   "ex": "Un voyageur aventureux explore la jungle.",
+   "exEn": "An adventurous traveller explores the jungle.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "avidement",
+   "pos": "adv",
+   "gl": "eagerly, greedily",
+   "ex": "Elle lit avidement chaque nouveau roman.",
+   "exEn": "She eagerly reads each new novel.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "avilissant",
+   "pos": "adj",
+   "gl": "degrading",
+   "ex": "Un traitement avilissant viole la dignité.",
+   "exEn": "Degrading treatment violates dignity.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "avorter",
+   "pos": "verb",
+   "gl": "to abort, miscarry",
+   "ex": "Elle décide d'avorter après réflexion.",
+   "exEn": "She decides to have an abortion after reflection.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "balbutier",
+   "pos": "verb",
+   "gl": "to stammer",
+   "ex": "Il balbutie une excuse devant le juge.",
+   "exEn": "He stammers an excuse before the judge.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "banaliser",
+   "pos": "verb",
+   "gl": "to trivialise",
+   "ex": "Les médias banalisent parfois la violence.",
+   "exEn": "The media sometimes trivialise violence.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "banqueroute",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bankruptcy",
+   "ex": "La banqueroute de la banque secoue les marchés.",
+   "exEn": "The bank's bankruptcy shakes the markets.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "barbarie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "barbarity",
+   "ex": "La barbarie de cet acte révolte le monde.",
+   "exEn": "The barbarity of this act revolts the world.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "barricade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "barricade",
+   "ex": "Une barricade bloque la rue principale.",
+   "exEn": "A barricade blocks the main street.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "bassesse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "baseness, meanness",
+   "ex": "Sa bassesse envers ses employés choque.",
+   "exEn": "His meanness towards his employees shocks.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "batailler",
+   "pos": "verb",
+   "gl": "to battle, struggle",
+   "ex": "Ils bataillent pour sauver l'hôpital local.",
+   "exEn": "They struggle to save the local hospital.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "belliqueux",
+   "pos": "adj",
+   "gl": "bellicose",
+   "ex": "Un discours belliqueux menace la paix.",
+   "exEn": "A bellicose speech threatens peace.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "bestial",
+   "pos": "adj",
+   "gl": "bestial",
+   "ex": "Un crime bestial est jugé aux assises.",
+   "exEn": "A bestial crime is tried at the assizes.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "biaiser",
+   "pos": "verb",
+   "gl": "to skew, be biased",
+   "ex": "Cet échantillon biaise les résultats.",
+   "exEn": "This sample skews the results.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "bienséance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "propriety, decorum",
+   "ex": "La bienséance exige une tenue correcte.",
+   "exEn": "Propriety requires correct dress.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "bifurquer",
+   "pos": "verb",
+   "gl": "to fork, branch off",
+   "ex": "La route bifurque vers le village.",
+   "exEn": "The road forks towards the village.",
+   "cefr": "C1",
+   "topic": "daily"
+  },
+  {
+   "word": "bigarré",
+   "pos": "adj",
+   "gl": "motley, variegated",
+   "ex": "Un tissu bigarré couvre le canapé.",
+   "exEn": "A motley fabric covers the sofa.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "biomasse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "biomass",
+   "ex": "La biomasse produit de l'énergie renouvelable.",
+   "exEn": "Biomass produces renewable energy.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "béat",
+   "pos": "adj",
+   "gl": "blissful",
+   "ex": "Un sourire béat éclaire son visage.",
+   "exEn": "A blissful smile lights up her face.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "bégayer",
+   "pos": "verb",
+   "gl": "to stutter",
+   "ex": "Il peut bégayer quand il est nerveux.",
+   "exEn": "He may stutter when he is nervous.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "bénéficiaire",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "beneficiary",
+   "ex": "Chaque bénéficiaire reçoit une aide au logement.",
+   "exEn": "Each beneficiary receives housing help.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "bétonner",
+   "pos": "verb",
+   "gl": "to concrete over",
+   "ex": "Ils bétonnent les berges de la rivière.",
+   "exEn": "They concrete over the river banks.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "cabale",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "cabal, intrigue",
+   "ex": "Une cabale vise le ministre depuis des mois.",
+   "exEn": "A cabal has targeted the minister for months.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "cacophonie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "cacophony",
+   "ex": "Une cacophonie de klaxons remplit la rue.",
+   "exEn": "A cacophony of horns fills the street.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "caduc",
+   "pos": "adj",
+   "gl": "lapsed, obsolete",
+   "ex": "Ce contrat caduc ne vaut plus rien.",
+   "exEn": "This lapsed contract is no longer valid.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "cafouiller",
+   "pos": "verb",
+   "gl": "to bungle, mess up",
+   "ex": "Il cafouille dans ses explications.",
+   "exEn": "He bungles his explanations.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "calamité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "calamity",
+   "ex": "Une calamité naturelle ravage la région.",
+   "exEn": "A natural calamity ravages the region.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "calomnie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "calumny, slander",
+   "ex": "Cette calomnie détruit sa réputation.",
+   "exEn": "This slander destroys his reputation.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "camaraderie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "camaraderie",
+   "ex": "La camaraderie soude l'équipe de secours.",
+   "exEn": "Camaraderie binds the rescue team.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "cambriolage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "burglary",
+   "ex": "Un cambriolage a lieu pendant les vacances.",
+   "exEn": "A burglary takes place during the holidays.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "camoufler",
+   "pos": "verb",
+   "gl": "to camouflage",
+   "ex": "Ils camouflent le véhicule sous des filets.",
+   "exEn": "They camouflage the vehicle under nets.",
+   "cefr": "C1",
+   "topic": "security"
+  },
+  {
+   "word": "canaliser",
+   "pos": "verb",
+   "gl": "to channel",
+   "ex": "Ils canalisent la rivière pour irriguer.",
+   "exEn": "They channel the river to irrigate.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "candeur",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "candour, innocence",
+   "ex": "Sa candeur désarme les plus méfiants.",
+   "exEn": "Her candour disarms the most suspicious.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "capituler",
+   "pos": "verb",
+   "gl": "to capitulate",
+   "ex": "L'armée capitule après un long siège.",
+   "exEn": "The army capitulates after a long siege.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "captiver",
+   "pos": "verb",
+   "gl": "to captivate",
+   "ex": "Ce roman captive les lecteurs dès la première page.",
+   "exEn": "This novel captivates readers from the first page.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "carapace",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "shell, carapace",
+   "ex": "La carapace de la tortue la protège.",
+   "exEn": "The turtle's shell protects it.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "caricature",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "caricature",
+   "ex": "Cette caricature moque le président.",
+   "exEn": "This caricature mocks the president.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "carnage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "carnage",
+   "ex": "Le carnage de la bataille hante les survivants.",
+   "exEn": "The carnage of the battle haunts survivors.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "cartographier",
+   "pos": "verb",
+   "gl": "to map",
+   "ex": "Ils cartographient les fonds marins.",
+   "exEn": "They map the seabed.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "cassation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "cassation, quashing",
+   "ex": "La cassation annule le jugement précédent.",
+   "exEn": "Cassation quashes the previous judgement.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "cataclysme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "cataclysm",
+   "ex": "Un cataclysme climatique menace les côtes.",
+   "exEn": "A climatic cataclysm threatens the coasts.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "cataloguer",
+   "pos": "verb",
+   "gl": "to catalogue",
+   "ex": "Ils cataloguent les livres anciens.",
+   "exEn": "They catalogue the old books.",
+   "cefr": "C1",
+   "topic": "education"
+  },
+  {
+   "word": "catégoriquement",
+   "pos": "adv",
+   "gl": "categorically",
+   "ex": "Il refuse catégoriquement cette proposition.",
+   "exEn": "He categorically refuses this proposal.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "cauchemardesque",
+   "pos": "adj",
+   "gl": "nightmarish",
+   "ex": "Cette nuit cauchemardesque le hante encore.",
+   "exEn": "This nightmarish night still haunts him.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "cautionner",
+   "pos": "verb",
+   "gl": "to endorse, guarantee",
+   "ex": "La banque cautionne ce prêt immobilier.",
+   "exEn": "The bank guarantees this property loan.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "cavité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "cavity",
+   "ex": "Une cavité dentaire exige un soin rapide.",
+   "exEn": "A dental cavity requires prompt treatment.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "centraliser",
+   "pos": "verb",
+   "gl": "to centralise",
+   "ex": "L'État centralise les décisions importantes.",
+   "exEn": "The state centralises important decisions.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "cerner",
+   "pos": "verb",
+   "gl": "to identify, pinpoint",
+   "ex": "Il faut cerner le vrai problème.",
+   "exEn": "We must pinpoint the real problem.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "chanceler",
+   "pos": "verb",
+   "gl": "to stagger",
+   "ex": "Le blessé chancelle en marchant.",
+   "exEn": "The injured man staggers as he walks.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "chevaucher",
+   "pos": "verb",
+   "gl": "to ride, straddle",
+   "ex": "Elle chevauche un cheval blanc.",
+   "exEn": "She rides a white horse.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "chiffrer",
+   "pos": "verb",
+   "gl": "to quantify, encrypt",
+   "ex": "Ils chiffrent les pertes du trimestre.",
+   "exEn": "They quantify the quarter's losses.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "châtier",
+   "pos": "verb",
+   "gl": "to punish",
+   "ex": "La loi châtie les fraudeurs.",
+   "exEn": "The law punishes fraudsters.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "cicatriser",
+   "pos": "verb",
+   "gl": "to heal, scar over",
+   "ex": "La plaie cicatrise lentement.",
+   "exEn": "The wound heals slowly.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "civiliser",
+   "pos": "verb",
+   "gl": "to civilise",
+   "ex": "L'école civilise les mœurs, dit-on.",
+   "exEn": "School civilises manners, it is said.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "clore",
+   "pos": "verb",
+   "gl": "to close, conclude",
+   "ex": "Le juge clôt le débat.",
+   "exEn": "The judge closes the debate.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "codifier",
+   "pos": "verb",
+   "gl": "to codify",
+   "ex": "Le parlement codifie ces règles anciennes.",
+   "exEn": "Parliament codifies these old rules.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "coexister",
+   "pos": "verb",
+   "gl": "to coexist",
+   "ex": "Deux cultures coexistent dans ce quartier.",
+   "exEn": "Two cultures coexist in this district.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "coloniser",
+   "pos": "verb",
+   "gl": "to colonise",
+   "ex": "Des puissances colonisent alors ces terres.",
+   "exEn": "Powers then colonise these lands.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "combler",
+   "pos": "verb",
+   "gl": "to fill, fulfil",
+   "ex": "Ce voyage comble ses attentes.",
+   "exEn": "This trip fulfils her expectations.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "commanditer",
+   "pos": "verb",
+   "gl": "to commission, sponsor",
+   "ex": "La marque commandite le festival.",
+   "exEn": "The brand sponsors the festival.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "compiler",
+   "pos": "verb",
+   "gl": "to compile",
+   "ex": "Ils compilent les données du recensement.",
+   "exEn": "They compile census data.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "comploter",
+   "pos": "verb",
+   "gl": "to plot",
+   "ex": "Ils complotent contre le président.",
+   "exEn": "They plot against the president.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "comporter",
+   "pos": "verb",
+   "gl": "to include, comprise",
+   "ex": "Ce contrat comporte trois clauses.",
+   "exEn": "This contract includes three clauses.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "compresser",
+   "pos": "verb",
+   "gl": "to compress",
+   "ex": "Compresse ce fichier avant l'envoi.",
+   "exEn": "Compress this file before sending.",
+   "cefr": "C1",
+   "topic": "technology"
+  },
+  {
+   "word": "compromettre",
+   "pos": "verb",
+   "gl": "to compromise, jeopardise",
+   "ex": "Ce scandale peut compromettre sa carrière.",
+   "exEn": "This scandal may jeopardise his career.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "concilier",
+   "pos": "verb",
+   "gl": "to reconcile",
+   "ex": "Elle concilie travail et famille.",
+   "exEn": "She reconciles work and family.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "concorder",
+   "pos": "verb",
+   "gl": "to agree, match",
+   "ex": "Ces résultats concordent avec la théorie.",
+   "exEn": "These results agree with the theory.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "concourir",
+   "pos": "verb",
+   "gl": "to compete, contribute",
+   "ex": "Plusieurs facteurs concourent à ce succès.",
+   "exEn": "Several factors contribute to this success.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "concéder",
+   "pos": "verb",
+   "gl": "to concede",
+   "ex": "Le ministre concède une erreur.",
+   "exEn": "The minister concedes a mistake.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "condenser",
+   "pos": "verb",
+   "gl": "to condense",
+   "ex": "La vapeur se condense sur la vitre.",
+   "exEn": "Steam condenses on the window.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "conditionner",
+   "pos": "verb",
+   "gl": "to condition, package",
+   "ex": "Ils conditionnent les produits en usine.",
+   "exEn": "They package products in the factory.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "confisquer",
+   "pos": "verb",
+   "gl": "to confiscate",
+   "ex": "La douane confisque les marchandises.",
+   "exEn": "Customs confiscates the goods.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "confluer",
+   "pos": "verb",
+   "gl": "to converge, flow together",
+   "ex": "Deux rivières confluent près du village.",
+   "exEn": "Two rivers flow together near the village.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "confronter",
+   "pos": "verb",
+   "gl": "to confront",
+   "ex": "Il confronte ses peurs enfin.",
+   "exEn": "He finally confronts his fears.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "conférer",
+   "pos": "verb",
+   "gl": "to confer, grant",
+   "ex": "Ce diplôme confère un titre officiel.",
+   "exEn": "This diploma confers an official title.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "congédier",
+   "pos": "verb",
+   "gl": "to dismiss",
+   "ex": "L'entreprise congédie vingt employés.",
+   "exEn": "The company dismisses twenty employees.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "conjuguer",
+   "pos": "verb",
+   "gl": "to conjugate, combine",
+   "ex": "Conjugue ce verbe au passé composé.",
+   "exEn": "Conjugate this verb in the perfect tense.",
+   "cefr": "C1",
+   "topic": "education"
+  },
+  {
+   "word": "conquérir",
+   "pos": "verb",
+   "gl": "to conquer",
+   "ex": "Ils veulent conquérir la ville en trois jours.",
+   "exEn": "They want to conquer the city in three days.",
+   "cefr": "C1",
+   "topic": "politics"
+  },
+  {
+   "word": "consacrer",
+   "pos": "verb",
+   "gl": "to devote",
+   "ex": "Elle consacre son temps à la peinture.",
+   "exEn": "She devotes her time to painting.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "conscientiser",
+   "pos": "verb",
+   "gl": "to raise awareness",
+   "ex": "Cette campagne conscientise les jeunes.",
+   "exEn": "This campaign raises awareness among young people.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "consentir",
+   "pos": "verb",
+   "gl": "to consent",
+   "ex": "Le patient consent à l'opération.",
+   "exEn": "The patient consents to the operation.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "consigner",
+   "pos": "verb",
+   "gl": "to record, deposit",
+   "ex": "Le greffier consigne les témoignages.",
+   "exEn": "The clerk records the testimonies.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "consister",
+   "pos": "verb",
+   "gl": "to consist",
+   "ex": "Ce mélange consiste en eau et sel.",
+   "exEn": "This mixture consists of water and salt.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "consumer",
+   "pos": "verb",
+   "gl": "to consume, burn up",
+   "ex": "Le feu consume la forêt sèche.",
+   "exEn": "Fire consumes the dry forest.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "contenter",
+   "pos": "verb",
+   "gl": "to satisfy",
+   "ex": "Ce salaire contente à peine la famille.",
+   "exEn": "This salary barely satisfies the family.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "contracter",
+   "pos": "verb",
+   "gl": "to contract, take out",
+   "ex": "Elle contracte un prêt sur vingt ans.",
+   "exEn": "She takes out a twenty-year loan.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "contrarier",
+   "pos": "verb",
+   "gl": "to upset, thwart",
+   "ex": "Cette nouvelle contrarie ses plans.",
+   "exEn": "This news thwarts his plans.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "corroborer",
+   "pos": "verb",
+   "gl": "to corroborate",
+   "ex": "Ces preuves corroborent son récit.",
+   "exEn": "This evidence corroborates his account.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "corrompre",
+   "pos": "verb",
+   "gl": "to corrupt, bribe",
+   "ex": "Il tente de corrompre un fonctionnaire.",
+   "exEn": "He tries to bribe an official.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "cotiser",
+   "pos": "verb",
+   "gl": "to contribute, pay dues",
+   "ex": "Les membres cotisent chaque mois.",
+   "exEn": "Members pay dues every month.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "couver",
+   "pos": "verb",
+   "gl": "to brood, incubate",
+   "ex": "La poule couve ses œufs.",
+   "exEn": "The hen broods over her eggs.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "cribler",
+   "pos": "verb",
+   "gl": "to riddle, screen",
+   "ex": "Ils criblent le sable pour le laver.",
+   "exEn": "They screen the sand to wash it.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "crisper",
+   "pos": "verb",
+   "gl": "to tense, annoy",
+   "ex": "Ce retard crispe les voyageurs.",
+   "exEn": "This delay annoys travellers.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "croupir",
+   "pos": "verb",
+   "gl": "to stagnate, languish",
+   "ex": "Il croupit en prison depuis des années.",
+   "exEn": "He has languished in prison for years.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "culpabiliser",
+   "pos": "verb",
+   "gl": "to make feel guilty",
+   "ex": "Ne culpabilise pas ton enfant ainsi.",
+   "exEn": "Do not make your child feel guilty like that.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "cumuler",
+   "pos": "verb",
+   "gl": "to accumulate, combine",
+   "ex": "Il cumule deux emplois à temps partiel.",
+   "exEn": "He combines two part-time jobs.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "curer",
+   "pos": "verb",
+   "gl": "to clean out, dredge",
+   "ex": "Ils curent le canal chaque printemps.",
+   "exEn": "They dredge the canal every spring.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "âcre",
+   "pos": "adj",
+   "gl": "acrid, pungent",
+   "ex": "Une odeur âcre remplit le laboratoire.",
+   "exEn": "An acrid smell fills the laboratory.",
+   "cefr": "C1",
+   "topic": "science"
+  }
+ ]
+}
