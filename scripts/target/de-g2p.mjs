@@ -114,4 +114,3 @@ export function ipa(word) {
 }
 const base0 = g => g[0];
 function prevVowel(T, i) { for (let k = i - 1; k >= 0; k--) if (T[k].t === 'v') return T[k].g; return null; }
-function vowelsAfter(T, i) { return T.slice(i + 1).filter(x => x.t === 'v').length; }
