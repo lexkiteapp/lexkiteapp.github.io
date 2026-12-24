@@ -1,0 +1,5783 @@
+{
+ "v": 1,
+ "tl": "fr",
+ "status": "cho-dich",
+ "note": "Từ Muse (nạp bằng scripts/muse/ingest-lang-words.mjs), chờ CI điền gl 15 ngôn ngữ + IPA rồi chuyển thành core-NN.json. Không phải core-*.json nên app/test chưa nạp.",
+ "words": [
+  {
+   "word": "dame",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "lady",
+   "ex": "La dame attend le bus devant la pharmacie.",
+   "exEn": "The lady is waiting for the bus in front of the pharmacy.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "décembre",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "December",
+   "ex": "En décembre, les magasins ferment plus tard.",
+   "exEn": "In December, the shops close later.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "dîner",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dinner",
+   "ex": "Le dîner est prêt, viens à table !",
+   "exEn": "Dinner is ready, come to the table!",
+   "cefr": "A2",
+   "topic": "kitchen"
+  },
+  {
+   "word": "droite",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "right side",
+   "ex": "Tournez à droite après le pont.",
+   "exEn": "Turn right after the bridge.",
+   "cefr": "A2",
+   "topic": "transport"
+  },
+  {
+   "word": "épicerie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "grocery store",
+   "ex": "Je passe à l'épicerie acheter du lait.",
+   "exEn": "I am stopping at the grocery store to buy milk.",
+   "cefr": "A2",
+   "topic": "shopping"
+  },
+  {
+   "word": "escalier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "stairs",
+   "ex": "Prenez l'escalier, l'ascenseur est en panne.",
+   "exEn": "Take the stairs, the lift is broken.",
+   "cefr": "A2",
+   "topic": "housing"
+  },
+  {
+   "word": "examen",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "exam",
+   "ex": "Mon examen de conduite a lieu lundi matin.",
+   "exEn": "My driving test takes place on Monday morning.",
+   "cefr": "A2",
+   "topic": "school"
+  },
+  {
+   "word": "exemple",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "example",
+   "ex": "Donnez un exemple simple pour chaque mot.",
+   "exEn": "Give a simple example for each word.",
+   "cefr": "A2",
+   "topic": "school"
+  },
+  {
+   "word": "facteur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "postman",
+   "ex": "Le facteur dépose les colis devant la porte.",
+   "exEn": "The postman leaves the parcels in front of the door.",
+   "cefr": "A2",
+   "topic": "services"
+  },
+  {
+   "word": "faim",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "hunger",
+   "ex": "Après la randonnée, j'avais très faim.",
+   "exEn": "After the hike, I was very hungry.",
+   "cefr": "A2",
+   "topic": "food"
+  },
+  {
+   "word": "fatigué",
+   "pos": "adj",
+   "gl": "tired",
+   "ex": "Il est fatigué après sa longue journée.",
+   "exEn": "He is tired after his long day.",
+   "cefr": "A2",
+   "topic": "health"
+  },
+  {
+   "word": "février",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "February",
+   "ex": "En février, il neige souvent dans les Alpes.",
+   "exEn": "In February, it often snows in the Alps.",
+   "cefr": "A2",
+   "topic": "weather"
+  },
+  {
+   "word": "froid",
+   "pos": "adj",
+   "gl": "cold",
+   "ex": "Le vent est froid ce matin, couvre-toi bien.",
+   "exEn": "The wind is cold this morning, wrap up well.",
+   "cefr": "A2",
+   "topic": "weather"
+  },
+  {
+   "word": "frère",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "brother",
+   "ex": "Mon frère habite près de la gare.",
+   "exEn": "My brother lives near the station.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "gare",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "station",
+   "ex": "La gare est à dix minutes à pied.",
+   "exEn": "The station is a ten-minute walk away.",
+   "cefr": "A2",
+   "topic": "transport"
+  },
+  {
+   "word": "gauche",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "left side",
+   "ex": "La banque se trouve sur la gauche.",
+   "exEn": "The bank is on the left.",
+   "cefr": "A2",
+   "topic": "transport"
+  },
+  {
+   "word": "gens",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "people",
+   "ex": "Les gens attendent calmement leur tour.",
+   "exEn": "People are waiting calmly for their turn.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "glace",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "ice cream",
+   "ex": "Les enfants veulent une glace à la fraise.",
+   "exEn": "The children want a strawberry ice cream.",
+   "cefr": "A2",
+   "topic": "food"
+  },
+  {
+   "word": "gomme",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "eraser",
+   "ex": "Prête-moi ta gomme, s'il te plaît.",
+   "exEn": "Lend me your eraser, please.",
+   "cefr": "A2",
+   "topic": "school"
+  },
+  {
+   "word": "hiver",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "winter",
+   "ex": "En hiver, le lac gèle presque chaque année.",
+   "exEn": "In winter, the lake freezes almost every year.",
+   "cefr": "A2",
+   "topic": "weather"
+  },
+  {
+   "word": "horaire",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "timetable",
+   "ex": "Consulte l'horaire des trains avant de partir.",
+   "exEn": "Check the train timetable before leaving.",
+   "cefr": "A2",
+   "topic": "transport"
+  },
+  {
+   "word": "janvier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "January",
+   "ex": "Les soldes commencent en janvier.",
+   "exEn": "The sales start in January.",
+   "cefr": "A2",
+   "topic": "shopping"
+  },
+  {
+   "word": "juillet",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "July",
+   "ex": "Nous partons en vacances début juillet.",
+   "exEn": "We are going on holiday at the start of July.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "jusqu'à",
+   "pos": "prep",
+   "gl": "until, up to",
+   "ex": "Le magasin reste ouvert jusqu'à vingt heures.",
+   "exEn": "The shop stays open until eight in the evening.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "facile",
+   "pos": "adj",
+   "gl": "easy",
+   "ex": "Cet exercice est facile pour les débutants.",
+   "exEn": "This exercise is easy for beginners.",
+   "cefr": "A2",
+   "topic": "school"
+  },
+  {
+   "word": "intéressant",
+   "pos": "adj",
+   "gl": "interesting",
+   "ex": "Ce documentaire sur les océans est intéressant.",
+   "exEn": "This documentary about the oceans is interesting.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "dans",
+   "pos": "prep",
+   "gl": "in, inside",
+   "ex": "Les clés sont dans le tiroir de la cuisine.",
+   "exEn": "The keys are in the kitchen drawer.",
+   "cefr": "A2",
+   "topic": "home"
+  },
+  {
+   "word": "garder",
+   "pos": "verb",
+   "gl": "to keep",
+   "ex": "Gardez votre ticket jusqu'à la sortie.",
+   "exEn": "Keep your ticket until the exit.",
+   "cefr": "A2",
+   "topic": "transport"
+  },
+  {
+   "word": "imaginer",
+   "pos": "verb",
+   "gl": "to imagine",
+   "ex": "Imaginez une maison au bord de la mer.",
+   "exEn": "Imagine a house by the sea.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "en retard",
+   "pos": "phrase",
+   "gl": "late",
+   "ex": "Le train est en retard de vingt minutes.",
+   "exEn": "The train is twenty minutes late.",
+   "cefr": "A2",
+   "topic": "transport"
+  },
+  {
+   "word": "d'accord",
+   "pos": "phrase",
+   "gl": "agreed, okay",
+   "ex": "D'accord, on se retrouve devant le cinéma.",
+   "exEn": "Okay, we will meet in front of the cinema.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "débrancher",
+   "pos": "verb",
+   "gl": "to unplug",
+   "ex": "Débranchez l'appareil avant de le nettoyer.",
+   "exEn": "Unplug the appliance before cleaning it.",
+   "cefr": "B1",
+   "topic": "home"
+  },
+  {
+   "word": "défaire",
+   "pos": "verb",
+   "gl": "to undo, to unpack",
+   "ex": "Elle défait sa valise dès son arrivée.",
+   "exEn": "She unpacks her suitcase as soon as she arrives.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "définir",
+   "pos": "verb",
+   "gl": "to define",
+   "ex": "Définissez vos objectifs avant de commencer.",
+   "exEn": "Define your goals before you start.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "délai",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "deadline, time limit",
+   "ex": "Le délai de paiement est de trente jours.",
+   "exEn": "The payment deadline is thirty days.",
+   "cefr": "B1",
+   "topic": "banking"
+  },
+  {
+   "word": "démarche",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "procedure, step",
+   "ex": "Cette démarche se fait entièrement en ligne.",
+   "exEn": "This procedure is done entirely online.",
+   "cefr": "B1",
+   "topic": "admin"
+  },
+  {
+   "word": "demande",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "request, application",
+   "ex": "Votre demande sera traitée sous deux semaines.",
+   "exEn": "Your application will be processed within two weeks.",
+   "cefr": "B1",
+   "topic": "admin"
+  },
+  {
+   "word": "dépôt",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "deposit",
+   "ex": "Le dépôt de garantie est remboursé au départ.",
+   "exEn": "The security deposit is refunded when you leave.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "découvert",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "overdraft",
+   "ex": "Évitez le découvert, les frais sont élevés.",
+   "exEn": "Avoid going overdrawn, the fees are high.",
+   "cefr": "B1",
+   "topic": "banking"
+  },
+  {
+   "word": "duplicata",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "duplicate copy",
+   "ex": "Demandez un duplicata de votre facture perdue.",
+   "exEn": "Ask for a duplicate copy of your lost invoice.",
+   "cefr": "B1",
+   "topic": "admin"
+  },
+  {
+   "word": "expédier",
+   "pos": "verb",
+   "gl": "to send, to ship",
+   "ex": "Nous expédions votre commande sous vingt-quatre heures.",
+   "exEn": "We ship your order within twenty-four hours.",
+   "cefr": "B1",
+   "topic": "shopping"
+  },
+  {
+   "word": "inscription",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "registration",
+   "ex": "L'inscription au cours se fait sur le site.",
+   "exEn": "Registration for the course is done on the website.",
+   "cefr": "B1",
+   "topic": "school"
+  },
+  {
+   "word": "justificatif",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "supporting document",
+   "ex": "Joignez un justificatif de domicile récent.",
+   "exEn": "Attach a recent proof of address.",
+   "cefr": "B1",
+   "topic": "admin"
+  },
+  {
+   "word": "encaisser",
+   "pos": "verb",
+   "gl": "to cash, to collect",
+   "ex": "La banque encaisse le chèque sous deux jours.",
+   "exEn": "The bank cashes the cheque within two days.",
+   "cefr": "B1",
+   "topic": "banking"
+  },
+  {
+   "word": "endetté",
+   "pos": "adj",
+   "gl": "in debt",
+   "ex": "Il est endetté depuis l'achat de sa voiture.",
+   "exEn": "He has been in debt since buying his car.",
+   "cefr": "B1",
+   "topic": "banking"
+  },
+  {
+   "word": "financer",
+   "pos": "verb",
+   "gl": "to finance",
+   "ex": "La banque finance une partie des travaux.",
+   "exEn": "The bank finances part of the renovation work.",
+   "cefr": "B1",
+   "topic": "banking"
+  },
+  {
+   "word": "garant",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "guarantor",
+   "ex": "Le propriétaire demande un garant pour la location.",
+   "exEn": "The landlord asks for a guarantor for the rental.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "hypothèque",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mortgage",
+   "ex": "Ils ont pris une hypothèque sur vingt ans.",
+   "exEn": "They took out a mortgage over twenty years.",
+   "cefr": "B1",
+   "topic": "banking"
+  },
+  {
+   "word": "impayé",
+   "pos": "adj",
+   "gl": "unpaid",
+   "ex": "Cette facture impayée date du mois dernier.",
+   "exEn": "This unpaid invoice dates from last month.",
+   "cefr": "B1",
+   "topic": "banking"
+  },
+  {
+   "word": "indemnité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "compensation, allowance",
+   "ex": "L'indemnité couvre les dégâts causés par l'eau.",
+   "exEn": "The compensation covers the damage caused by water.",
+   "cefr": "B1",
+   "topic": "insurance"
+  },
+  {
+   "word": "dégâts",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "damage",
+   "ex": "Les dégâts après la tempête sont importants.",
+   "exEn": "The damage after the storm is considerable.",
+   "cefr": "B1",
+   "topic": "insurance"
+  },
+  {
+   "word": "franchise",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "deductible, excess",
+   "ex": "La franchise reste à votre charge en cas de sinistre.",
+   "exEn": "The deductible remains payable by you in case of a claim.",
+   "cefr": "B1",
+   "topic": "insurance"
+  },
+  {
+   "word": "garage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "garage",
+   "ex": "La voiture dort dans le garage en hiver.",
+   "exEn": "The car stays in the garage in winter.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "immeuble",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "building, block of flats",
+   "ex": "Notre immeuble compte six étages sans ascenseur.",
+   "exEn": "Our building has six floors with no lift.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "isolation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "insulation",
+   "ex": "Une bonne isolation réduit la facture de chauffage.",
+   "exEn": "Good insulation reduces the heating bill.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "état des lieux",
+   "pos": "phrase",
+   "gl": "inventory of fixtures",
+   "ex": "L'état des lieux se signe le jour de l'entrée.",
+   "exEn": "The inventory of fixtures is signed on the day you move in.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "dépannage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "repair service, breakdown help",
+   "ex": "Le dépannage arrive dans l'heure pour la chaudière.",
+   "exEn": "The repair service will arrive within the hour for the boiler.",
+   "cefr": "B1",
+   "topic": "services"
+  },
+  {
+   "word": "entretien",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "maintenance, interview",
+   "ex": "L'entretien de la chaudière est obligatoire chaque année.",
+   "exEn": "Boiler maintenance is compulsory every year.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "facturation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "billing",
+   "ex": "La facturation se fait à la fin du mois.",
+   "exEn": "Billing takes place at the end of the month.",
+   "cefr": "B1",
+   "topic": "services"
+  },
+  {
+   "word": "hébergement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "accommodation",
+   "ex": "L'hébergement comprend le petit déjeuner et le wifi.",
+   "exEn": "The accommodation includes breakfast and wifi.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "embarquement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "boarding",
+   "ex": "L'embarquement commence trente minutes avant le départ.",
+   "exEn": "Boarding starts thirty minutes before departure.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "douane",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "customs",
+   "ex": "À la douane, présentez votre passeport et vos bagages.",
+   "exEn": "At customs, show your passport and your luggage.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "escapade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "short trip, getaway",
+   "ex": "Une escapade de deux jours à la campagne nous fera du bien.",
+   "exEn": "A two-day getaway in the countryside will do us good.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "dessert",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dessert",
+   "ex": "En dessert, je prendrai une tarte aux pommes.",
+   "exEn": "For dessert, I will have an apple tart.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "ingrédient",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "ingredient",
+   "ex": "Vérifiez chaque ingrédient avant de cuisiner.",
+   "exEn": "Check every ingredient before cooking.",
+   "cefr": "B1",
+   "topic": "kitchen"
+  },
+  {
+   "word": "griller",
+   "pos": "verb",
+   "gl": "to grill, to toast",
+   "ex": "Grillez le pain quelques minutes au four.",
+   "exEn": "Toast the bread for a few minutes in the oven.",
+   "cefr": "B1",
+   "topic": "kitchen"
+  },
+  {
+   "word": "éplucher",
+   "pos": "verb",
+   "gl": "to peel",
+   "ex": "Épluchez les pommes de terre avant de les cuire.",
+   "exEn": "Peel the potatoes before cooking them.",
+   "cefr": "B1",
+   "topic": "kitchen"
+  },
+  {
+   "word": "décongeler",
+   "pos": "verb",
+   "gl": "to defrost",
+   "ex": "Décongelez le poulet la veille au réfrigérateur.",
+   "exEn": "Defrost the chicken the day before in the fridge.",
+   "cefr": "B1",
+   "topic": "kitchen"
+  },
+  {
+   "word": "évier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "sink",
+   "ex": "L'évier est plein de vaisselle sale.",
+   "exEn": "The sink is full of dirty dishes.",
+   "cefr": "B1",
+   "topic": "kitchen"
+  },
+  {
+   "word": "encombrant",
+   "pos": "adj",
+   "gl": "bulky",
+   "ex": "Ce colis encombrant ne rentre pas dans le coffre.",
+   "exEn": "This bulky parcel does not fit in the boot.",
+   "cefr": "B1",
+   "topic": "shopping"
+  },
+  {
+   "word": "expéditeur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "sender",
+   "ex": "L'expéditeur doit écrire son adresse au dos.",
+   "exEn": "The sender must write their address on the back.",
+   "cefr": "B1",
+   "topic": "services"
+  },
+  {
+   "word": "destinataire",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "recipient",
+   "ex": "Le destinataire a reçu le colis hier matin.",
+   "exEn": "The recipient received the parcel yesterday morning.",
+   "cefr": "B1",
+   "topic": "services"
+  },
+  {
+   "word": "emballage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "packaging",
+   "ex": "L'emballage cadeau est offert en décembre.",
+   "exEn": "Gift wrapping is free in December.",
+   "cefr": "B1",
+   "topic": "shopping"
+  },
+  {
+   "word": "épuisé",
+   "pos": "adj",
+   "gl": "sold out, exhausted",
+   "ex": "Ce modèle est épuisé dans toutes les tailles.",
+   "exEn": "This model is sold out in every size.",
+   "cefr": "B1",
+   "topic": "shopping"
+  },
+  {
+   "word": "essayage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "fitting, trying on",
+   "ex": "Les cabines d'essayage sont au fond du magasin.",
+   "exEn": "The fitting rooms are at the back of the shop.",
+   "cefr": "B1",
+   "topic": "shopping"
+  },
+  {
+   "word": "foule",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "crowd",
+   "ex": "La foule attend devant les portes du stade.",
+   "exEn": "The crowd is waiting in front of the stadium gates.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "équipe",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "team",
+   "ex": "Notre équipe joue à domicile dimanche prochain.",
+   "exEn": "Our team plays at home next Sunday.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "échauffement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "warm-up",
+   "ex": "Un bon échauffement évite les blessures.",
+   "exEn": "A good warm-up prevents injuries.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "endurance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "endurance, stamina",
+   "ex": "La course améliore l'endurance semaine après semaine.",
+   "exEn": "Running improves endurance week after week.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "équitation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "horse riding",
+   "ex": "Elle fait de l'équitation tous les samedis matin.",
+   "exEn": "She goes horse riding every Saturday morning.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "escalade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "climbing",
+   "ex": "L'escalade demande de la force et de la patience.",
+   "exEn": "Climbing requires strength and patience.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "gymnastique",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "gymnastics",
+   "ex": "La gymnastique commence à dix-huit heures au gymnase.",
+   "exEn": "Gymnastics starts at six in the evening at the gym.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "défaite",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "defeat",
+   "ex": "Malgré la défaite, les supporters applaudissent l'équipe.",
+   "exEn": "Despite the defeat, the supporters applaud the team.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "emploi",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "job, employment",
+   "ex": "Elle cherche un emploi dans la restauration.",
+   "exEn": "She is looking for a job in catering.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "entretien d'embauche",
+   "pos": "phrase",
+   "gl": "job interview",
+   "ex": "Son entretien d'embauche dure une heure demain.",
+   "exEn": "His job interview lasts an hour tomorrow.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "diplôme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "diploma, degree",
+   "ex": "Elle a obtenu son diplôme en juin dernier.",
+   "exEn": "She obtained her degree last June.",
+   "cefr": "B1",
+   "topic": "school"
+  },
+  {
+   "word": "épreuve",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "test, exam paper",
+   "ex": "L'épreuve écrite dure trois heures sans pause.",
+   "exEn": "The written test lasts three hours without a break.",
+   "cefr": "B1",
+   "topic": "school"
+  },
+  {
+   "word": "échec",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "failure",
+   "ex": "L'échec à un examen n'est pas une fin en soi.",
+   "exEn": "Failing an exam is not an end in itself.",
+   "cefr": "B1",
+   "topic": "school"
+  },
+  {
+   "word": "devoirs",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "homework",
+   "ex": "Les enfants font leurs devoirs avant le dîner.",
+   "exEn": "The children do their homework before dinner.",
+   "cefr": "B1",
+   "topic": "school"
+  },
+  {
+   "word": "domicile",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "home address, residence",
+   "ex": "Indiquez votre domicile actuel sur le formulaire.",
+   "exEn": "State your current home address on the form.",
+   "cefr": "B1",
+   "topic": "admin"
+  },
+  {
+   "word": "d'abord",
+   "pos": "adv",
+   "gl": "first of all",
+   "ex": "D'abord, lisez bien les consignes du formulaire.",
+   "exEn": "First of all, read the form instructions carefully.",
+   "cefr": "B1",
+   "topic": "admin"
+  },
+  {
+   "word": "décourager",
+   "pos": "verb",
+   "gl": "to discourage",
+   "ex": "Ne découragez pas les débutants avec trop de règles.",
+   "exEn": "Do not discourage beginners with too many rules.",
+   "cefr": "B1",
+   "topic": "school"
+  },
+  {
+   "word": "déchirer",
+   "pos": "verb",
+   "gl": "to tear",
+   "ex": "Il a déchiré l'enveloppe sans regarder l'adresse.",
+   "exEn": "He tore the envelope without looking at the address.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "décider",
+   "pos": "verb",
+   "gl": "to decide",
+   "ex": "Nous avons décidé de partir tôt demain matin.",
+   "exEn": "We decided to leave early tomorrow morning.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "décrocher",
+   "pos": "verb",
+   "gl": "to pick up, to obtain",
+   "ex": "Elle a décroché un emploi dans une grande banque.",
+   "exEn": "She landed a job in a large bank.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "déduire",
+   "pos": "verb",
+   "gl": "to deduct",
+   "ex": "Déduisez les frais de port du montant total.",
+   "exEn": "Deduct the postage costs from the total amount.",
+   "cefr": "B1",
+   "topic": "banking"
+  },
+  {
+   "word": "déplacer",
+   "pos": "verb",
+   "gl": "to move",
+   "ex": "Déplacez la réunion à jeudi après-midi.",
+   "exEn": "Move the meeting to Thursday afternoon.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "déplier",
+   "pos": "verb",
+   "gl": "to unfold",
+   "ex": "Dépliez la carte pour voir tout l'itinéraire.",
+   "exEn": "Unfold the map to see the whole route.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "déranger",
+   "pos": "verb",
+   "gl": "to disturb",
+   "ex": "Pardon, je ne voulais pas vous déranger.",
+   "exEn": "Sorry, I did not mean to disturb you.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "désigner",
+   "pos": "verb",
+   "gl": "to designate, to point to",
+   "ex": "Désignez un responsable pour chaque équipe.",
+   "exEn": "Designate a person in charge for each team.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "détester",
+   "pos": "verb",
+   "gl": "to hate",
+   "ex": "Je déteste attendre dans les files interminables.",
+   "exEn": "I hate waiting in endless queues.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "éclairer",
+   "pos": "verb",
+   "gl": "to light up",
+   "ex": "Cette lampe éclaire bien le bureau le soir.",
+   "exEn": "This lamp lights the desk well in the evening.",
+   "cefr": "B1",
+   "topic": "home"
+  },
+  {
+   "word": "écraser",
+   "pos": "verb",
+   "gl": "to crush",
+   "ex": "Écrasez les pommes de terre avec un peu de beurre.",
+   "exEn": "Mash the potatoes with a little butter.",
+   "cefr": "B1",
+   "topic": "kitchen"
+  },
+  {
+   "word": "élever",
+   "pos": "verb",
+   "gl": "to raise",
+   "ex": "Ils élèvent leurs enfants à la campagne.",
+   "exEn": "They are raising their children in the countryside.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "éloigner",
+   "pos": "verb",
+   "gl": "to move away",
+   "ex": "Éloignez les produits dangereux des enfants.",
+   "exEn": "Keep dangerous products away from children.",
+   "cefr": "B1",
+   "topic": "home"
+  },
+  {
+   "word": "empêcher",
+   "pos": "verb",
+   "gl": "to prevent",
+   "ex": "La pluie nous empêche de jouer dehors.",
+   "exEn": "The rain is preventing us from playing outside.",
+   "cefr": "B1",
+   "topic": "weather"
+  },
+  {
+   "word": "employer",
+   "pos": "verb",
+   "gl": "to employ, to use",
+   "ex": "Cette usine va employer deux cents personnes de plus.",
+   "exEn": "This factory is going to employ two hundred more people.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "encourager",
+   "pos": "verb",
+   "gl": "to encourage",
+   "ex": "Encouragez vos collègues avant la présentation.",
+   "exEn": "Encourage your colleagues before the presentation.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "endormir",
+   "pos": "verb",
+   "gl": "to put to sleep",
+   "ex": "Une chanson douce aide à endormir le bébé le soir.",
+   "exEn": "A gentle song helps to put the baby to sleep in the evening.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "essuyer",
+   "pos": "verb",
+   "gl": "to wipe",
+   "ex": "Essuyez la table après le repas, s'il vous plaît.",
+   "exEn": "Wipe the table after the meal, please.",
+   "cefr": "B1",
+   "topic": "kitchen"
+  },
+  {
+   "word": "estimer",
+   "pos": "verb",
+   "gl": "to estimate",
+   "ex": "Estimez le coût des travaux avant de signer.",
+   "exEn": "Estimate the cost of the work before signing.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "étonner",
+   "pos": "verb",
+   "gl": "to surprise, to amaze",
+   "ex": "Son calme pendant l'examen m'étonne beaucoup.",
+   "exEn": "His calm during the exam amazes me a lot.",
+   "cefr": "B1",
+   "topic": "school"
+  },
+  {
+   "word": "étouffer",
+   "pos": "verb",
+   "gl": "to suffocate, to muffle",
+   "ex": "La fumée épaisse peut étouffer les habitants.",
+   "exEn": "Thick smoke can suffocate the residents.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "évaluer",
+   "pos": "verb",
+   "gl": "to assess, to evaluate",
+   "ex": "Évaluez vos progrès chaque semaine avec un test.",
+   "exEn": "Assess your progress every week with a test.",
+   "cefr": "B1",
+   "topic": "school"
+  },
+  {
+   "word": "examiner",
+   "pos": "verb",
+   "gl": "to examine",
+   "ex": "Le médecin examine le patient avec attention.",
+   "exEn": "The doctor examines the patient carefully.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "excuser",
+   "pos": "verb",
+   "gl": "to excuse",
+   "ex": "Excusez mon retard, le bus était bloqué.",
+   "exEn": "Excuse my lateness, the bus was stuck.",
+   "cefr": "B1",
+   "topic": "transport"
+  },
+  {
+   "word": "exporter",
+   "pos": "verb",
+   "gl": "to export",
+   "ex": "La région exporte du vin vers de nombreux pays.",
+   "exEn": "The region exports wine to many countries.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "expulser",
+   "pos": "verb",
+   "gl": "to expel, to evict",
+   "ex": "Le propriétaire ne peut pas expulser sans décision.",
+   "exEn": "The landlord cannot evict without a court decision.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "fâcher",
+   "pos": "verb",
+   "gl": "to anger, to upset",
+   "ex": "Ce retard risque de fâcher les clients.",
+   "exEn": "This delay may anger the customers.",
+   "cefr": "B1",
+   "topic": "services"
+  },
+  {
+   "word": "faciliter",
+   "pos": "verb",
+   "gl": "to make easier",
+   "ex": "Cette application facilite la réservation des billets.",
+   "exEn": "This app makes booking tickets easier.",
+   "cefr": "B1",
+   "topic": "transport"
+  },
+  {
+   "word": "fatiguer",
+   "pos": "verb",
+   "gl": "to tire out",
+   "ex": "Les longs trajets fatiguent beaucoup les conducteurs.",
+   "exEn": "Long journeys tire drivers out a lot.",
+   "cefr": "B1",
+   "topic": "transport"
+  },
+  {
+   "word": "féliciter",
+   "pos": "verb",
+   "gl": "to congratulate",
+   "ex": "Félicitez l'équipe pour sa belle victoire.",
+   "exEn": "Congratulate the team on its fine victory.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "feindre",
+   "pos": "verb",
+   "gl": "to pretend, to feign",
+   "ex": "Il aime feindre de ne pas entendre la question.",
+   "exEn": "He likes to pretend not to hear the question.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "filmer",
+   "pos": "verb",
+   "gl": "to film",
+   "ex": "Filmez la scène avec votre téléphone, doucement.",
+   "exEn": "Film the scene with your phone, slowly.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "filtrer",
+   "pos": "verb",
+   "gl": "to filter",
+   "ex": "Filtrez l'eau avant de la boire en randonnée.",
+   "exEn": "Filter the water before drinking it on a hike.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "fixer",
+   "pos": "verb",
+   "gl": "to fix, to set",
+   "ex": "Fixez une date limite pour chaque étape.",
+   "exEn": "Set a deadline for each stage.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "flatter",
+   "pos": "verb",
+   "gl": "to flatter",
+   "ex": "Ne flattez pas le client, soyez simplement honnête.",
+   "exEn": "Do not flatter the customer, just be honest.",
+   "cefr": "B1",
+   "topic": "services"
+  },
+  {
+   "word": "fondre",
+   "pos": "verb",
+   "gl": "to melt",
+   "ex": "La neige fond vite sous le soleil de mars.",
+   "exEn": "The snow melts quickly under the March sun.",
+   "cefr": "B1",
+   "topic": "weather"
+  },
+  {
+   "word": "fournir",
+   "pos": "verb",
+   "gl": "to provide",
+   "ex": "Fournissez une copie de votre passeport en pièce jointe.",
+   "exEn": "Provide a copy of your passport as an attachment.",
+   "cefr": "B1",
+   "topic": "admin"
+  },
+  {
+   "word": "franchir",
+   "pos": "verb",
+   "gl": "to cross",
+   "ex": "Franchissez le pont puis tournez à gauche.",
+   "exEn": "Cross the bridge then turn left.",
+   "cefr": "B1",
+   "topic": "transport"
+  },
+  {
+   "word": "frapper",
+   "pos": "verb",
+   "gl": "to knock, to hit",
+   "ex": "Frappez à la porte avant d'entrer dans le bureau.",
+   "exEn": "Knock on the door before entering the office.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "freiner",
+   "pos": "verb",
+   "gl": "to brake",
+   "ex": "Freinez doucement sur la route mouillée.",
+   "exEn": "Brake gently on the wet road.",
+   "cefr": "B1",
+   "topic": "transport"
+  },
+  {
+   "word": "frire",
+   "pos": "verb",
+   "gl": "to fry",
+   "ex": "Faites frire les oignons dans un peu d'huile.",
+   "exEn": "Fry the onions in a little oil.",
+   "cefr": "B1",
+   "topic": "kitchen"
+  },
+  {
+   "word": "frissonner",
+   "pos": "verb",
+   "gl": "to shiver",
+   "ex": "Elle frissonne de froid près de la fenêtre ouverte.",
+   "exEn": "She is shivering with cold near the open window.",
+   "cefr": "B1",
+   "topic": "weather"
+  },
+  {
+   "word": "fusionner",
+   "pos": "verb",
+   "gl": "to merge",
+   "ex": "Les deux banques vont fusionner l'an prochain.",
+   "exEn": "The two banks are going to merge next year.",
+   "cefr": "B1",
+   "topic": "banking"
+  },
+  {
+   "word": "gâcher",
+   "pos": "verb",
+   "gl": "to spoil, to waste",
+   "ex": "Ne gâchez pas la fête avec vos soucis.",
+   "exEn": "Do not spoil the party with your worries.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "garantir",
+   "pos": "verb",
+   "gl": "to guarantee",
+   "ex": "Nous garantissons une livraison sous quarante-huit heures.",
+   "exEn": "We guarantee delivery within forty-eight hours.",
+   "cefr": "B1",
+   "topic": "shopping"
+  },
+  {
+   "word": "garer",
+   "pos": "verb",
+   "gl": "to park",
+   "ex": "Garez la voiture dans le parking souterrain.",
+   "exEn": "Park the car in the underground car park.",
+   "cefr": "B1",
+   "topic": "transport"
+  },
+  {
+   "word": "gaspiller",
+   "pos": "verb",
+   "gl": "to waste",
+   "ex": "Évitez de gaspiller l'eau pendant la sécheresse.",
+   "exEn": "Avoid wasting water during the drought.",
+   "cefr": "B1",
+   "topic": "weather"
+  },
+  {
+   "word": "gratter",
+   "pos": "verb",
+   "gl": "to scratch",
+   "ex": "Le chat gratte la porte pour sortir.",
+   "exEn": "The cat scratches the door to go out.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "graver",
+   "pos": "verb",
+   "gl": "to engrave",
+   "ex": "Gravez votre nom sur la médaille du tournoi.",
+   "exEn": "Engrave your name on the tournament medal.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "grincer",
+   "pos": "verb",
+   "gl": "to squeak, to creak",
+   "ex": "La porte grince chaque fois qu'on l'ouvre.",
+   "exEn": "The door squeaks every time it is opened.",
+   "cefr": "B1",
+   "topic": "home"
+  },
+  {
+   "word": "gronder",
+   "pos": "verb",
+   "gl": "to scold",
+   "ex": "Ne grondez pas l'enfant pour une petite erreur.",
+   "exEn": "Do not scold the child for a small mistake.",
+   "cefr": "B1",
+   "topic": "school"
+  },
+  {
+   "word": "habiller",
+   "pos": "verb",
+   "gl": "to dress",
+   "ex": "Elle habille son fils avant de partir à l'école.",
+   "exEn": "She dresses her son before leaving for school.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "habituer",
+   "pos": "verb",
+   "gl": "to accustom",
+   "ex": "Habituez votre corps à se lever tôt chaque jour.",
+   "exEn": "Accustom your body to getting up early every day.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "hésiter",
+   "pos": "verb",
+   "gl": "to hesitate",
+   "ex": "N'hésitez pas à demander de l'aide au guichet.",
+   "exEn": "Do not hesitate to ask for help at the counter.",
+   "cefr": "B1",
+   "topic": "services"
+  },
+  {
+   "word": "héberger",
+   "pos": "verb",
+   "gl": "to accommodate, to host",
+   "ex": "Nous hébergeons des étudiants étrangers cet été.",
+   "exEn": "We are hosting foreign students this summer.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "honorer",
+   "pos": "verb",
+   "gl": "to honour",
+   "ex": "La ville honore ses champions chaque année.",
+   "exEn": "The town honours its champions every year.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "hurler",
+   "pos": "verb",
+   "gl": "to yell, to howl",
+   "ex": "Le vent hurle entre les immeubles ce soir.",
+   "exEn": "The wind is howling between the buildings tonight.",
+   "cefr": "B1",
+   "topic": "weather"
+  },
+  {
+   "word": "illuminer",
+   "pos": "verb",
+   "gl": "to illuminate",
+   "ex": "Les guirlandes illuminent la rue principale en décembre.",
+   "exEn": "The fairy lights illuminate the main street in December.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "impatient",
+   "pos": "adj",
+   "gl": "impatient",
+   "ex": "Les voyageurs impatients regardent l'écran des départs.",
+   "exEn": "Impatient travellers are looking at the departures screen.",
+   "cefr": "B1",
+   "topic": "transport"
+  },
+  {
+   "word": "importer",
+   "pos": "verb",
+   "gl": "to import, to matter",
+   "ex": "Ce magasin importe des produits du monde entier.",
+   "exEn": "This shop imports products from all over the world.",
+   "cefr": "B1",
+   "topic": "shopping"
+  },
+  {
+   "word": "imprimer",
+   "pos": "verb",
+   "gl": "to print",
+   "ex": "Imprimez le billet avant d'aller à la gare.",
+   "exEn": "Print the ticket before going to the station.",
+   "cefr": "B1",
+   "topic": "transport"
+  },
+  {
+   "word": "inclure",
+   "pos": "verb",
+   "gl": "to include",
+   "ex": "Le prix inclut le petit déjeuner et les taxes.",
+   "exEn": "The price includes breakfast and taxes.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "influencer",
+   "pos": "verb",
+   "gl": "to influence",
+   "ex": "La météo influence le choix des vêtements.",
+   "exEn": "The weather influences the choice of clothes.",
+   "cefr": "B1",
+   "topic": "weather"
+  },
+  {
+   "word": "inscrire",
+   "pos": "verb",
+   "gl": "to register, to write down",
+   "ex": "Inscrivez votre nom sur la liste des participants.",
+   "exEn": "Write your name on the list of participants.",
+   "cefr": "B1",
+   "topic": "school"
+  },
+  {
+   "word": "inspecter",
+   "pos": "verb",
+   "gl": "to inspect",
+   "ex": "Inspectez le logement avant de signer le bail.",
+   "exEn": "Inspect the accommodation before signing the lease.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "intéresser",
+   "pos": "verb",
+   "gl": "to interest",
+   "ex": "Ce poste peut intéresser les jeunes diplômés.",
+   "exEn": "This position may interest young graduates.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "jaillir",
+   "pos": "verb",
+   "gl": "to spring out, to gush",
+   "ex": "L'eau jaillit du tuyau cassé dans la rue.",
+   "exEn": "Water is gushing from the broken pipe in the street.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "jeûner",
+   "pos": "verb",
+   "gl": "to fast",
+   "ex": "Certains sportifs jeûnent avant une compétition importante.",
+   "exEn": "Some athletes fast before an important competition.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "jongler",
+   "pos": "verb",
+   "gl": "to juggle",
+   "ex": "Il jongle avec trois balles devant les enfants.",
+   "exEn": "He juggles three balls in front of the children.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "jouir",
+   "pos": "verb",
+   "gl": "to enjoy, to benefit from",
+   "ex": "Vous jouissez d'une belle vue depuis ce balcon.",
+   "exEn": "You enjoy a fine view from this balcony.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "décollage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "take-off",
+   "ex": "Le décollage est retardé à cause du brouillard.",
+   "exEn": "Take-off is delayed because of the fog.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "démarrage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "start-up, starting",
+   "ex": "Le démarrage du chantier est prévu en avril.",
+   "exEn": "The start of the building work is planned for April.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "déneigement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "snow clearing",
+   "ex": "Le déneigement des routes commence à cinq heures.",
+   "exEn": "Snow clearing on the roads starts at five.",
+   "cefr": "B1",
+   "topic": "weather"
+  },
+  {
+   "word": "déplacement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "travel, trip, movement",
+   "ex": "Les frais de déplacement sont remboursés par l'entreprise.",
+   "exEn": "Travel expenses are reimbursed by the company.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "dépôt-vente",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "consignment shop",
+   "ex": "Ce dépôt-vente vend des meubles d'occasion en bon état.",
+   "exEn": "This consignment shop sells second-hand furniture in good condition.",
+   "cefr": "B1",
+   "topic": "shopping"
+  },
+  {
+   "word": "dessinateur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "designer, draughtsman",
+   "ex": "Le dessinateur prépare les plans de la nouvelle école.",
+   "exEn": "The draughtsman is preparing the plans for the new school.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "déviation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "diversion, detour",
+   "ex": "Une déviation contourne le centre-ville en travaux.",
+   "exEn": "A diversion bypasses the town centre under construction.",
+   "cefr": "B1",
+   "topic": "transport"
+  },
+  {
+   "word": "échéancier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "payment schedule",
+   "ex": "L'échéancier du prêt indique chaque mensualité.",
+   "exEn": "The loan payment schedule shows each monthly payment.",
+   "cefr": "B1",
+   "topic": "banking"
+  },
+  {
+   "word": "éclairage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "lighting",
+   "ex": "L'éclairage de la rue reste allumé toute la nuit.",
+   "exEn": "The street lighting stays on all night.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "éducation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "education",
+   "ex": "L'éducation des enfants commence à la maison.",
+   "exEn": "Children's education begins at home.",
+   "cefr": "B1",
+   "topic": "school"
+  },
+  {
+   "word": "effort",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "effort",
+   "ex": "Un effort régulier vaut mieux qu'un sprint.",
+   "exEn": "Regular effort is better than a sprint.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "électroménager",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "household appliance",
+   "ex": "L'électroménager consomme moins d'énergie qu'avant.",
+   "exEn": "Household appliances use less energy than before.",
+   "cefr": "B1",
+   "topic": "home"
+  },
+  {
+   "word": "encombrement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "congestion, clutter",
+   "ex": "L'encombrement du couloir gêne le passage des valises.",
+   "exEn": "The clutter in the hallway blocks the suitcases.",
+   "cefr": "B1",
+   "topic": "housing"
+  },
+  {
+   "word": "envoi",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "shipment, sending",
+   "ex": "L'envoi du colis est confirmé par courriel.",
+   "exEn": "The shipment of the parcel is confirmed by email.",
+   "cefr": "B1",
+   "topic": "shopping"
+  },
+  {
+   "word": "équipement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "equipment",
+   "ex": "L'équipement de ski se loue près des pistes.",
+   "exEn": "Ski equipment can be rented near the slopes.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "espace",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "space",
+   "ex": "Cet espace de travail accueille dix personnes.",
+   "exEn": "This workspace accommodates ten people.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "établissement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "establishment, institution",
+   "ex": "Cet établissement scolaire accueille mille élèves.",
+   "exEn": "This school establishment accommodates a thousand pupils.",
+   "cefr": "B1",
+   "topic": "school"
+  },
+  {
+   "word": "étape",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "stage, step",
+   "ex": "Chaque étape du voyage est notée sur la carte.",
+   "exEn": "Each stage of the journey is marked on the map.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "d'emblée",
+   "pos": "adv",
+   "gl": "straight away",
+   "ex": "D'emblée, le directeur a annoncé une baisse des prix.",
+   "exEn": "Straight away, the manager announced a price cut.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "débours",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "outlay, disbursement",
+   "ex": "Les débours du chantier dépassent le budget prévu.",
+   "exEn": "The outlays for the building work exceed the planned budget.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "débrouillard",
+   "pos": "adj",
+   "gl": "resourceful",
+   "ex": "Un voyageur débrouillard trouve toujours une solution.",
+   "exEn": "A resourceful traveller always finds a solution.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "décennie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "decade",
+   "ex": "Cette décennie a vu naître le commerce en ligne.",
+   "exEn": "This decade saw the birth of online shopping.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "déchirure",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "tear, rip",
+   "ex": "Une déchirure au genou l'empêche de courir.",
+   "exEn": "A tear in his knee prevents him from running.",
+   "cefr": "B2",
+   "topic": "sport"
+  },
+  {
+   "word": "déclassement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "downgrading, reclassification",
+   "ex": "Le déclassement de l'hôtel a fait chuter les réservations.",
+   "exEn": "The downgrading of the hotel made bookings fall.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "décompte",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "count, statement",
+   "ex": "Le décompte des voix commence après la fermeture.",
+   "exEn": "The counting of the votes begins after closing.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "déconnexion",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disconnection",
+   "ex": "Une déconnexion prolongée peut nuire au travail à distance.",
+   "exEn": "A prolonged disconnection can harm remote work.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "découragement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "discouragement",
+   "ex": "Le découragement gagne les étudiants avant les résultats.",
+   "exEn": "Discouragement is taking hold of the students before the results.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "décrue",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "fall in water level",
+   "ex": "La décrue du fleuve rassure les habitants du quartier.",
+   "exEn": "The fall in the river level reassures local residents.",
+   "cefr": "B2",
+   "topic": "weather"
+  },
+  {
+   "word": "dédouanement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "customs clearance",
+   "ex": "Le dédouanement du colis prend deux jours ouvrés.",
+   "exEn": "Customs clearance of the parcel takes two working days.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "déduction",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "deduction",
+   "ex": "Une déduction fiscale récompense les dons aux associations.",
+   "exEn": "A tax deduction rewards donations to charities.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "défavorisé",
+   "pos": "adj",
+   "gl": "disadvantaged",
+   "ex": "Ce quartier défavorisé reçoit une aide supplémentaire.",
+   "exEn": "This disadvantaged neighbourhood receives extra help.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "déferlement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "surge, flood",
+   "ex": "Un déferlement de commandes a saturé le site hier.",
+   "exEn": "A surge of orders saturated the website yesterday.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "défiance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "distrust",
+   "ex": "La défiance envers les banques reste forte après la crise.",
+   "exEn": "Distrust of banks remains strong after the crisis.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "déficience",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "deficiency, impairment",
+   "ex": "Une déficience en fer provoque une grande fatigue.",
+   "exEn": "An iron deficiency causes great tiredness.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "déficit",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "deficit",
+   "ex": "Le déficit du budget inquiète les élus locaux.",
+   "exEn": "The budget deficit worries local elected officials.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "défilé",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "parade, procession",
+   "ex": "Le défilé traverse la ville chaque quatorze juillet.",
+   "exEn": "The parade crosses the town every fourteenth of July.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "défiscalisation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "tax relief scheme",
+   "ex": "La défiscalisation encourage l'investissement locatif.",
+   "exEn": "The tax relief scheme encourages rental investment.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "défrayer",
+   "pos": "verb",
+   "gl": "to pay the expenses of",
+   "ex": "L'entreprise va défrayer les repas pendant les déplacements.",
+   "exEn": "The company pays for meals during business trips.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "dégel",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "thaw",
+   "ex": "Le dégel rend les routes glissantes le matin.",
+   "exEn": "The thaw makes the roads slippery in the morning.",
+   "cefr": "B2",
+   "topic": "weather"
+  },
+  {
+   "word": "dégivrage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "de-icing, defrosting",
+   "ex": "Le dégivrage de l'avion retarde le départ d'une heure.",
+   "exEn": "De-icing the plane delays departure by an hour.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "dégoût",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "disgust",
+   "ex": "Le dégoût du gaspillage pousse à cuisiner les restes.",
+   "exEn": "Disgust at waste encourages cooking leftovers.",
+   "cefr": "B2",
+   "topic": "kitchen"
+  },
+  {
+   "word": "dégrèvement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "tax relief",
+   "ex": "Un dégrèvement partiel allège la taxe d'habitation.",
+   "exEn": "Partial tax relief reduces the housing tax.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "déguisement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "disguise, costume",
+   "ex": "Son déguisement de pirate a amusé toute la classe.",
+   "exEn": "His pirate costume amused the whole class.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "délaissement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "neglect, abandonment",
+   "ex": "Le délaissement des petites gares pénalise les villages.",
+   "exEn": "The neglect of small stations penalises villages.",
+   "cefr": "B2",
+   "topic": "transport"
+  },
+  {
+   "word": "délégation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "delegation",
+   "ex": "Une délégation d'élèves rencontre la direction demain.",
+   "exEn": "A delegation of pupils meets the management tomorrow.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "délibération",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "deliberation",
+   "ex": "Après une longue délibération, le jury rend son verdict.",
+   "exEn": "After a long deliberation, the jury gives its verdict.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "délinquance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "delinquency, crime",
+   "ex": "La délinquance baisse dans les quartiers rénovés.",
+   "exEn": "Crime is falling in the renovated neighbourhoods.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "délivrance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "issue, delivery",
+   "ex": "La délivrance du permis prend environ trois semaines.",
+   "exEn": "Issuing the licence takes about three weeks.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "délocalisation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "relocation, offshoring",
+   "ex": "La délocalisation de l'usine menace deux cents emplois.",
+   "exEn": "The relocation of the factory threatens two hundred jobs.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "demandeur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "applicant, claimant",
+   "ex": "Chaque demandeur reçoit un numéro de dossier personnel.",
+   "exEn": "Each applicant receives a personal file number.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "démantèlement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dismantling",
+   "ex": "Le démantèlement du réseau a pris plusieurs mois.",
+   "exEn": "Dismantling the network took several months.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "démarchage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "canvassing, cold calling",
+   "ex": "Le démarchage téléphonique agace de nombreux clients.",
+   "exEn": "Cold calling annoys many customers.",
+   "cefr": "B2",
+   "topic": "services"
+  },
+  {
+   "word": "démenti",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "denial",
+   "ex": "La banque publie un démenti après la rumeur de faillite.",
+   "exEn": "The bank publishes a denial after the bankruptcy rumour.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "démesure",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "excess, disproportion",
+   "ex": "La démesure des prix décourage les jeunes acheteurs.",
+   "exEn": "The excess of prices discourages young buyers.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "démissionnaire",
+   "pos": "adj",
+   "gl": "resigning",
+   "ex": "Le ministre démissionnaire quitte son bureau vendredi.",
+   "exEn": "The resigning minister leaves his office on Friday.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "démolition",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "demolition",
+   "ex": "La démolition de l'ancien gymnase commence lundi.",
+   "exEn": "Demolition of the old gym starts on Monday.",
+   "cefr": "B2",
+   "topic": "sport"
+  },
+  {
+   "word": "démonstration",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "demonstration",
+   "ex": "Une démonstration gratuite présente le nouveau logiciel.",
+   "exEn": "A free demonstration presents the new software.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "démontage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dismantling, taking apart",
+   "ex": "Le démontage du meuble demande deux personnes.",
+   "exEn": "Taking the piece of furniture apart requires two people.",
+   "cefr": "B2",
+   "topic": "home"
+  },
+  {
+   "word": "démotivation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "demotivation",
+   "ex": "La démotivation des équipes suit l'annonce des licenciements.",
+   "exEn": "Team demotivation follows the announcement of redundancies.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "dénivellation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "difference in level",
+   "ex": "La dénivellation du parcours fatigue les cyclistes amateurs.",
+   "exEn": "The difference in level on the course tires amateur cyclists.",
+   "cefr": "B2",
+   "topic": "sport"
+  },
+  {
+   "word": "dénombrement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "counting, census",
+   "ex": "Le dénombrement des habitants a lieu tous les cinq ans.",
+   "exEn": "The census of inhabitants takes place every five years.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "dénonciation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "reporting, denunciation",
+   "ex": "La dénonciation des fraudes protège les consommateurs.",
+   "exEn": "Reporting fraud protects consumers.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "dénuement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "destitution",
+   "ex": "Le dénuement de certaines familles appelle une aide urgente.",
+   "exEn": "The destitution of some families calls for urgent help.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "département",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "department, county",
+   "ex": "Notre département compte trois cents communes rurales.",
+   "exEn": "Our department has three hundred rural municipalities.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "dépassement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "exceeding, overtaking",
+   "ex": "Tout dépassement de budget doit être justifié par écrit.",
+   "exEn": "Any exceeding of the budget must be justified in writing.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "dépaysement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "change of scenery",
+   "ex": "Le dépaysement total attend les voyageurs dès l'atterrissage.",
+   "exEn": "A complete change of scenery awaits travellers on landing.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "dépeuplement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "depopulation",
+   "ex": "Le dépeuplement des campagnes ferme des écoles entières.",
+   "exEn": "Depopulation of the countryside is closing whole schools.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "dépliant",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "leaflet",
+   "ex": "Un dépliant présente les horaires et les tarifs du musée.",
+   "exEn": "A leaflet presents the museum opening times and prices.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "dépollution",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "clean-up, depollution",
+   "ex": "La dépollution de la rivière durera plusieurs années.",
+   "exEn": "The clean-up of the river will last several years.",
+   "cefr": "B2",
+   "topic": "weather"
+  },
+  {
+   "word": "déportation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "deportation",
+   "ex": "La déportation sans jugement choque les associations.",
+   "exEn": "Deportation without trial shocks charities.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "dépose",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "removal, filing",
+   "ex": "La dépose des bagages se fait avant le contrôle.",
+   "exEn": "Bag drop takes place before the security check.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "dépouillement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "counting of votes",
+   "ex": "Le dépouillement des bulletins commence à vingt heures.",
+   "exEn": "Counting of the ballot papers starts at eight in the evening.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "dépréciation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "depreciation",
+   "ex": "La dépréciation de la monnaie renchérit les importations.",
+   "exEn": "Depreciation of the currency makes imports more expensive.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "déprime",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "low spirits, depression",
+   "ex": "La déprime hivernale touche beaucoup de gens du Nord.",
+   "exEn": "Winter low spirits affect many people in the north.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "déracinement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "uprooting",
+   "ex": "Le déracinement des jeunes ruraux vide les villages.",
+   "exEn": "The uprooting of young country people empties the villages.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "dérapage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "skid, slip-up",
+   "ex": "Un dérapage sur le verglas a bloqué la route.",
+   "exEn": "A skid on black ice blocked the road.",
+   "cefr": "B2",
+   "topic": "transport"
+  },
+  {
+   "word": "dérèglement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "disruption, disorder",
+   "ex": "Le dérèglement climatique aggrave les sécheresses estivales.",
+   "exEn": "Climate disruption worsens summer droughts.",
+   "cefr": "B2",
+   "topic": "weather"
+  },
+  {
+   "word": "dérivation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "diversion, derivation",
+   "ex": "Une dérivation de la rivière alimente le moulin.",
+   "exEn": "A diversion of the river feeds the mill.",
+   "cefr": "B2",
+   "topic": "weather"
+  },
+  {
+   "word": "dérive",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "drift",
+   "ex": "La dérive des prix inquiète les ménages modestes.",
+   "exEn": "The drift in prices worries modest households.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "dérogation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "exemption, derogation",
+   "ex": "Une dérogation permet d'ouvrir le dimanche en décembre.",
+   "exEn": "An exemption allows opening on Sundays in December.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "déroulement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "course, unfolding",
+   "ex": "Le déroulement de la journée est affiché à l'entrée.",
+   "exEn": "The programme for the day is displayed at the entrance.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "désaffection",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disaffection",
+   "ex": "La désaffection pour les transports en commun grandit.",
+   "exEn": "Disaffection with public transport is growing.",
+   "cefr": "B2",
+   "topic": "transport"
+  },
+  {
+   "word": "désagrément",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "inconvenience",
+   "ex": "Excusez ce désagrément, les travaux finissent vendredi.",
+   "exEn": "Sorry for this inconvenience, the work finishes on Friday.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "désarmement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "disarmament",
+   "ex": "Le désarmement progressif rassure les pays voisins.",
+   "exEn": "Gradual disarmament reassures neighbouring countries.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "désastre",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "disaster",
+   "ex": "Le désastre écologique menace les pêcheurs de la côte.",
+   "exEn": "The ecological disaster threatens fishermen on the coast.",
+   "cefr": "B2",
+   "topic": "weather"
+  },
+  {
+   "word": "désavantage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "disadvantage",
+   "ex": "Le principal désavantage du train reste son prix.",
+   "exEn": "The main disadvantage of the train remains its price.",
+   "cefr": "B2",
+   "topic": "transport"
+  },
+  {
+   "word": "désaveu",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "disavowal",
+   "ex": "Le désaveu public du directeur a surpris le personnel.",
+   "exEn": "The public disavowal of the director surprised the staff.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "désespoir",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "despair",
+   "ex": "Le désespoir des sinistrés appelle une aide immédiate.",
+   "exEn": "The despair of the disaster victims calls for immediate help.",
+   "cefr": "B2",
+   "topic": "insurance"
+  },
+  {
+   "word": "déshydratation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "dehydration",
+   "ex": "La déshydratation guette les coureurs par forte chaleur.",
+   "exEn": "Dehydration threatens runners in great heat.",
+   "cefr": "B2",
+   "topic": "sport"
+  },
+  {
+   "word": "désignation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "appointment, designation",
+   "ex": "La désignation du nouveau directeur aura lieu jeudi.",
+   "exEn": "The appointment of the new director will take place on Thursday.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "désinformation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "misinformation",
+   "ex": "La désinformation en ligne trompe beaucoup d'électeurs.",
+   "exEn": "Online misinformation deceives many voters.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "désintégration",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disintegration",
+   "ex": "La désintégration du groupe a suivi le départ du chanteur.",
+   "exEn": "The disintegration of the group followed the singer's departure.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "désintéressement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "selflessness",
+   "ex": "Son désintéressement inspire tous les bénévoles de l'association.",
+   "exEn": "His selflessness inspires all the charity volunteers.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "désintoxication",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "detoxification",
+   "ex": "Une cure de désintoxication demande un suivi médical strict.",
+   "exEn": "A detox course requires strict medical supervision.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "désinvestissement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "disinvestment",
+   "ex": "Le désinvestissement de l'État fragilise les petites lignes.",
+   "exEn": "State disinvestment weakens small railway lines.",
+   "cefr": "B2",
+   "topic": "transport"
+  },
+  {
+   "word": "désistement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "withdrawal",
+   "ex": "Le désistement du candidat change la donne électorale.",
+   "exEn": "The candidate's withdrawal changes the electoral situation.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "désobéissance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disobedience",
+   "ex": "La désobéissance civile reste un moyen de protestation pacifique.",
+   "exEn": "Civil disobedience remains a means of peaceful protest.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "désolation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "desolation",
+   "ex": "La désolation des champs brûlés attriste les agriculteurs.",
+   "exEn": "The desolation of the burnt fields saddens the farmers.",
+   "cefr": "B2",
+   "topic": "weather"
+  },
+  {
+   "word": "désorganisation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disorganisation",
+   "ex": "La désorganisation du service retarde toutes les réponses.",
+   "exEn": "The disorganisation of the department delays all replies.",
+   "cefr": "B2",
+   "topic": "services"
+  },
+  {
+   "word": "désorientation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disorientation",
+   "ex": "La désorientation des touristes amuse parfois les habitants.",
+   "exEn": "The disorientation of tourists sometimes amuses the inhabitants.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "désuet",
+   "pos": "adj",
+   "gl": "obsolete, outdated",
+   "ex": "Ce règlement désuet ne correspond plus aux usages actuels.",
+   "exEn": "This outdated regulation no longer matches current practice.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "détaxe",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "duty-free refund",
+   "ex": "La détaxe s'applique aux achats des visiteurs étrangers.",
+   "exEn": "The duty-free refund applies to purchases by foreign visitors.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "détention",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "detention, holding",
+   "ex": "La détention provisoire ne peut dépasser un an.",
+   "exEn": "Pre-trial detention cannot exceed one year.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "détenu",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "prisoner, detainee",
+   "ex": "Chaque détenu peut recevoir une visite par semaine.",
+   "exEn": "Each prisoner can receive one visit per week.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "détérioration",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "deterioration",
+   "ex": "La détérioration des routes aggrave les embouteillages.",
+   "exEn": "The deterioration of the roads worsens traffic jams.",
+   "cefr": "B2",
+   "topic": "transport"
+  },
+  {
+   "word": "détermination",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "determination",
+   "ex": "Sa détermination à réussir impressionne ses professeurs.",
+   "exEn": "Her determination to succeed impresses her teachers.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "détonation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "detonation, bang",
+   "ex": "Une détonation a réveillé tout le quartier cette nuit.",
+   "exEn": "A bang woke the whole neighbourhood last night.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "détour",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "detour",
+   "ex": "Un détour par la côte vaut le voyage en été.",
+   "exEn": "A detour along the coast is worth the trip in summer.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "détournement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "diversion, embezzlement",
+   "ex": "Le détournement de fonds a ruiné la petite entreprise.",
+   "exEn": "The embezzlement of funds ruined the small company.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "détracteur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "critic, detractor",
+   "ex": "Chaque réforme compte ses détracteurs et ses défenseurs.",
+   "exEn": "Every reform has its critics and its defenders.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "détresse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "distress",
+   "ex": "Un signal de détresse a été capté au large des côtes.",
+   "exEn": "A distress signal was picked up off the coast.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "détriment",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "detriment",
+   "ex": "Ce choix se fait au détriment des plus fragiles.",
+   "exEn": "This choice is made to the detriment of the most vulnerable.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "dévaluation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "devaluation",
+   "ex": "La dévaluation de la monnaie relance les exportations.",
+   "exEn": "Devaluation of the currency boosts exports.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "dévalorisation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "loss of value",
+   "ex": "La dévalorisation du diplôme inquiète les étudiants.",
+   "exEn": "The loss of value of the degree worries students.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "devanture",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "shopfront",
+   "ex": "La devanture rénovée attire davantage de clients.",
+   "exEn": "The renovated shopfront attracts more customers.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "déversement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "spill, discharge",
+   "ex": "Un déversement de pétrole menace la faune marine.",
+   "exEn": "An oil spill threatens marine wildlife.",
+   "cefr": "B2",
+   "topic": "weather"
+  },
+  {
+   "word": "dévotion",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "devotion",
+   "ex": "Sa dévotion pour ses élèves force le respect.",
+   "exEn": "Her devotion to her pupils commands respect.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "dévouement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dedication, devotion",
+   "ex": "Le dévouement des infirmiers mérite notre reconnaissance.",
+   "exEn": "The dedication of nurses deserves our gratitude.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "dextérité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "dexterity",
+   "ex": "La dextérité du chirurgien rassure toute l'équipe.",
+   "exEn": "The surgeon's dexterity reassures the whole team.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "diagnostic",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "diagnosis",
+   "ex": "Un diagnostic précoce améliore les chances de guérison.",
+   "exEn": "An early diagnosis improves the chances of recovery.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "diamètre",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "diameter",
+   "ex": "Le diamètre du tuyau doit correspondre à la norme.",
+   "exEn": "The diameter of the pipe must match the standard.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "dictature",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "dictatorship",
+   "ex": "La dictature a fermé les journaux indépendants du pays.",
+   "exEn": "The dictatorship closed the country's independent newspapers.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "diction",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "diction",
+   "ex": "Une diction claire aide les élèves à comprendre.",
+   "exEn": "Clear diction helps pupils to understand.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "didactique",
+   "pos": "adj",
+   "gl": "didactic, educational",
+   "ex": "Ce jeu didactique enseigne les fractions en s'amusant.",
+   "exEn": "This educational game teaches fractions while having fun.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "différend",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dispute, disagreement",
+   "ex": "Un différend oppose les deux voisins depuis des années.",
+   "exEn": "A dispute has divided the two neighbours for years.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "différentiel",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "differential, gap",
+   "ex": "Le différentiel de prix entre les deux villes surprend.",
+   "exEn": "The price gap between the two towns is surprising.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "diffusion",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "broadcast, dissemination",
+   "ex": "La diffusion du match commence à vingt et une heures.",
+   "exEn": "The broadcast of the match starts at nine in the evening.",
+   "cefr": "B2",
+   "topic": "sport"
+  },
+  {
+   "word": "digestion",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "digestion",
+   "ex": "Une marche lente favorise la digestion après le repas.",
+   "exEn": "A slow walk aids digestion after the meal.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "dignitaire",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dignitary",
+   "ex": "Chaque dignitaire étranger est accueilli à l'aéroport.",
+   "exEn": "Each foreign dignitary is welcomed at the airport.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "dilapidation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "squandering",
+   "ex": "La dilapidation des fonds publics scandalise les contribuables.",
+   "exEn": "The squandering of public funds outrages taxpayers.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "dilatation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "expansion, dilation",
+   "ex": "La dilatation des rails pose problème en été.",
+   "exEn": "The expansion of the rails causes problems in summer.",
+   "cefr": "B2",
+   "topic": "transport"
+  },
+  {
+   "word": "diluvien",
+   "pos": "adj",
+   "gl": "torrential",
+   "ex": "Une pluie diluvienne a inondé les rues basses.",
+   "exEn": "Torrential rain flooded the low streets.",
+   "cefr": "B2",
+   "topic": "weather"
+  },
+  {
+   "word": "diminution",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "decrease, reduction",
+   "ex": "La diminution des prix relance la consommation des ménages.",
+   "exEn": "The reduction in prices boosts household consumption.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "diplomatie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "diplomacy",
+   "ex": "La diplomatie évite souvent les conflits entre voisins.",
+   "exEn": "Diplomacy often prevents conflicts between neighbours.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "directive",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "directive, guideline",
+   "ex": "Chaque directive européenne doit être transposée en droit national.",
+   "exEn": "Each European directive must be transposed into national law.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "discorde",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "discord",
+   "ex": "La discorde familiale complique le partage de la maison.",
+   "exEn": "Family discord complicates sharing the house.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "discrédit",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "discredit",
+   "ex": "Le scandale jette le discrédit sur toute la profession.",
+   "exEn": "The scandal brings discredit on the whole profession.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "discrétion",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "discretion",
+   "ex": "La discrétion du personnel rassure les clients de l'hôtel.",
+   "exEn": "The discretion of the staff reassures hotel guests.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "discrimination",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "discrimination",
+   "ex": "La discrimination à l'embauche reste interdite par la loi.",
+   "exEn": "Discrimination in hiring remains forbidden by law.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "disette",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "shortage, famine",
+   "ex": "La disette menace les régions touchées par la sécheresse.",
+   "exEn": "Famine threatens the regions hit by drought.",
+   "cefr": "B2",
+   "topic": "weather"
+  },
+  {
+   "word": "disgrâce",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disgrace",
+   "ex": "Tomber en disgrâce auprès du directeur coûte cher.",
+   "exEn": "Falling into disgrace with the director is costly.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "disjoncteur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "circuit breaker",
+   "ex": "Le disjoncteur coupe le courant en cas de surcharge.",
+   "exEn": "The circuit breaker cuts the power in case of overload.",
+   "cefr": "B2",
+   "topic": "home"
+  },
+  {
+   "word": "dislocation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "dislocation",
+   "ex": "Une dislocation de l'épaule l'éloigne des terrains.",
+   "exEn": "A dislocated shoulder keeps him off the pitches.",
+   "cefr": "B2",
+   "topic": "sport"
+  },
+  {
+   "word": "disparition",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disappearance",
+   "ex": "La disparition des petites librairies attriste le quartier.",
+   "exEn": "The disappearance of small bookshops saddens the neighbourhood.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "disparité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disparity",
+   "ex": "La disparité des salaires entre régions reste marquée.",
+   "exEn": "The disparity in wages between regions remains marked.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "dispensaire",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "clinic, dispensary",
+   "ex": "Le dispensaire du village ouvre trois matins par semaine.",
+   "exEn": "The village clinic opens three mornings a week.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "dispense",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "exemption",
+   "ex": "Une dispense de sport exige un certificat médical.",
+   "exEn": "An exemption from sport requires a medical certificate.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "disponibilité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "availability",
+   "ex": "Vérifiez la disponibilité des chambres avant de réserver.",
+   "exEn": "Check the availability of rooms before booking.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "dispositif",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "system, device",
+   "ex": "Un dispositif d'alerte prévient les habitants en cas d'inondation.",
+   "exEn": "A warning system alerts residents in case of flooding.",
+   "cefr": "B2",
+   "topic": "weather"
+  },
+  {
+   "word": "disproportion",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disproportion",
+   "ex": "La disproportion entre prix et qualité déçoit les acheteurs.",
+   "exEn": "The disproportion between price and quality disappoints buyers.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "disqualification",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disqualification",
+   "ex": "Sa disqualification prive l'équipe de la finale.",
+   "exEn": "His disqualification deprives the team of the final.",
+   "cefr": "B2",
+   "topic": "sport"
+  },
+  {
+   "word": "dissension",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "dissension",
+   "ex": "La dissension au sein du conseil retarde le vote.",
+   "exEn": "Dissension within the council delays the vote.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "dissertation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "essay, dissertation",
+   "ex": "La dissertation de philosophie dure quatre heures.",
+   "exEn": "The philosophy essay lasts four hours.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "dissidence",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "dissidence",
+   "ex": "La dissidence grandit au sein du parti majoritaire.",
+   "exEn": "Dissidence is growing within the majority party.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "dissimulation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "concealment",
+   "ex": "La dissimulation de revenus entraîne de lourdes amendes.",
+   "exEn": "Concealment of income leads to heavy fines.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "dissipation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "dissipation",
+   "ex": "La dissipation du brouillard permet enfin le décollage.",
+   "exEn": "The dissipation of the fog finally allows take-off.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "dissolution",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "dissolution",
+   "ex": "La dissolution de l'assemblée provoque des élections anticipées.",
+   "exEn": "The dissolution of the assembly triggers early elections.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "dissuasion",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "deterrence",
+   "ex": "La dissuasion repose sur la crédibilité des sanctions.",
+   "exEn": "Deterrence rests on the credibility of sanctions.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "distinction",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "distinction",
+   "ex": "La distinction entre les deux formules reste floue.",
+   "exEn": "The distinction between the two packages remains unclear.",
+   "cefr": "B2",
+   "topic": "services"
+  },
+  {
+   "word": "distorsion",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "distortion",
+   "ex": "La distorsion de concurrence nuit aux petits commerces.",
+   "exEn": "Distortion of competition harms small shops.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "distraction",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "distraction, entertainment",
+   "ex": "La moindre distraction au volant peut coûter cher.",
+   "exEn": "The slightest distraction at the wheel can be costly.",
+   "cefr": "B2",
+   "topic": "transport"
+  },
+  {
+   "word": "divergence",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "divergence",
+   "ex": "La divergence des opinions enrichit le débat public.",
+   "exEn": "The divergence of opinions enriches public debate.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "diversification",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "diversification",
+   "ex": "La diversification des revenus sécurise la petite entreprise.",
+   "exEn": "Diversification of income secures the small business.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "dividende",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dividend",
+   "ex": "Chaque actionnaire reçoit un dividende en juin.",
+   "exEn": "Each shareholder receives a dividend in June.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "divination",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "divination, fortune-telling",
+   "ex": "La divination attire encore des clients crédules.",
+   "exEn": "Fortune-telling still attracts gullible customers.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "divulgation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disclosure",
+   "ex": "La divulgation des salaires fait débat dans l'entreprise.",
+   "exEn": "Disclosure of salaries is debated in the company.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "docilité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "docility",
+   "ex": "La docilité du chien facilite son dressage quotidien.",
+   "exEn": "The dog's docility makes its daily training easier.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "doctrine",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "doctrine",
+   "ex": "Cette doctrine économique divise les experts depuis longtemps.",
+   "exEn": "This economic doctrine has divided experts for a long time.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "documentation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "documentation",
+   "ex": "La documentation technique accompagne chaque appareil vendu.",
+   "exEn": "Technical documentation accompanies every appliance sold.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "doléance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "complaint, grievance",
+   "ex": "Chaque doléance reçoit une réponse sous quinze jours.",
+   "exEn": "Each complaint receives a reply within fifteen days.",
+   "cefr": "B2",
+   "topic": "services"
+  },
+  {
+   "word": "domaine",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "field, estate, domain",
+   "ex": "Son domaine de recherche couvre les énergies renouvelables.",
+   "exEn": "His field of research covers renewable energies.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "domiciliation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "domiciliation, direct debit setup",
+   "ex": "La domiciliation des factures évite les oublis de paiement.",
+   "exEn": "Setting up direct debits for bills avoids forgotten payments.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "domination",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "domination",
+   "ex": "La domination d'une seule marque fausse le marché.",
+   "exEn": "The domination of a single brand distorts the market.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "word": "donation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "donation, gift",
+   "ex": "Une donation importante finance la rénovation de l'école.",
+   "exEn": "A large donation finances the school renovation.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "donateur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "donor",
+   "ex": "Chaque donateur reçoit un reçu fiscal officiel.",
+   "exEn": "Each donor receives an official tax receipt.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "dopage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "doping",
+   "ex": "Le dopage fausse les résultats et détruit la santé.",
+   "exEn": "Doping distorts results and destroys health.",
+   "cefr": "B2",
+   "topic": "sport"
+  },
+  {
+   "word": "dosage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dosage, proportion",
+   "ex": "Le dosage du sucre change tout le goût du gâteau.",
+   "exEn": "The proportion of sugar changes the whole taste of the cake.",
+   "cefr": "B2",
+   "topic": "kitchen"
+  },
+  {
+   "word": "dotation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "allocation, endowment",
+   "ex": "La dotation de l'État finance les transports régionaux.",
+   "exEn": "The state allocation finances regional transport.",
+   "cefr": "B2",
+   "topic": "transport"
+  },
+  {
+   "word": "douanier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "customs officer",
+   "ex": "Le douanier contrôle les bagages des voyageurs suspects.",
+   "exEn": "The customs officer checks the luggage of suspicious travellers.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "doublage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dubbing",
+   "ex": "Le doublage du film déçoit les amateurs de version originale.",
+   "exEn": "The dubbing of the film disappoints fans of the original version.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "doublement",
+   "pos": "adv",
+   "gl": "doubly, twice over",
+   "ex": "Ce retard est doublement pénible pour les voyageurs pressés.",
+   "exEn": "This delay is doubly painful for travellers in a hurry.",
+   "cefr": "B2",
+   "topic": "transport"
+  },
+  {
+   "word": "douzaine",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "dozen",
+   "ex": "Une douzaine d'œufs suffit pour la grande omelette.",
+   "exEn": "A dozen eggs is enough for the large omelette.",
+   "cefr": "B2",
+   "topic": "kitchen"
+  },
+  {
+   "word": "doyen",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dean, eldest member",
+   "ex": "Le doyen de l'université accueille les nouveaux étudiants.",
+   "exEn": "The dean of the university welcomes new students.",
+   "cefr": "B2",
+   "topic": "school"
+  },
+  {
+   "word": "drainage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "drainage",
+   "ex": "Le drainage du terrain empêche les inondations du sous-sol.",
+   "exEn": "Drainage of the land prevents basement flooding.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "drapeau",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "flag",
+   "ex": "Le drapeau flotte au-dessus de la mairie du village.",
+   "exEn": "The flag flies above the village town hall.",
+   "cefr": "B2",
+   "topic": "admin"
+  },
+  {
+   "word": "dressage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "training, dressage",
+   "ex": "Le dressage du cheval demande patience et régularité.",
+   "exEn": "Training the horse requires patience and regularity.",
+   "cefr": "B2",
+   "topic": "sport"
+  },
+  {
+   "word": "dresseur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "trainer, tamer",
+   "ex": "Le dresseur récompense le chien après chaque exercice.",
+   "exEn": "The trainer rewards the dog after each exercise.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "droiture",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "uprightness, integrity",
+   "ex": "Sa droiture inspire confiance à tous ses clients.",
+   "exEn": "His integrity inspires confidence in all his customers.",
+   "cefr": "B2",
+   "topic": "services"
+  },
+  {
+   "word": "duché",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dukedom, duchy",
+   "ex": "Le duché voisin a longtemps disputé cette frontière.",
+   "exEn": "The neighbouring duchy long disputed this border.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "duel",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "duel",
+   "ex": "Le duel entre les deux champions passionne le public.",
+   "exEn": "The duel between the two champions thrills the public.",
+   "cefr": "B2",
+   "topic": "sport"
+  },
+  {
+   "word": "duplicité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "duplicity",
+   "ex": "Sa duplicité finit toujours par être découverte.",
+   "exEn": "His duplicity always ends up being discovered.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "durabilité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "sustainability, durability",
+   "ex": "La durabilité des matériaux justifie leur prix élevé.",
+   "exEn": "The durability of the materials justifies their high price.",
+   "cefr": "B2",
+   "topic": "housing"
+  },
+  {
+   "word": "durcissement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "hardening, tightening",
+   "ex": "Le durcissement des règles complique l'obtention du crédit.",
+   "exEn": "The tightening of the rules complicates obtaining credit.",
+   "cefr": "B2",
+   "topic": "banking"
+  },
+  {
+   "word": "durée",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "duration",
+   "ex": "La durée du trajet varie selon la circulation.",
+   "exEn": "The duration of the journey varies with the traffic.",
+   "cefr": "B2",
+   "topic": "transport"
+  },
+  {
+   "word": "dysfonctionnement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "malfunction",
+   "ex": "Un dysfonctionnement du site a bloqué les réservations.",
+   "exEn": "A malfunction of the website blocked bookings.",
+   "cefr": "B2",
+   "topic": "shopping"
+  },
+  {
+   "cefr": "B2",
+   "ex": "La banque va débiter votre compte demain matin.",
+   "exEn": "The bank will debit your account tomorrow morning.",
+   "gl": "to debit an account",
+   "pos": "verb",
+   "topic": "banking",
+   "word": "débiter"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Nous allons décaler la réunion à jeudi après-midi.",
+   "exEn": "We are going to reschedule the meeting to Thursday afternoon.",
+   "gl": "to reschedule, to shift",
+   "pos": "verb",
+   "topic": "work",
+   "word": "décaler"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Ils doivent décharger le camion avant midi.",
+   "exEn": "They have to unload the truck before noon.",
+   "gl": "to unload",
+   "pos": "verb",
+   "topic": "transport",
+   "word": "décharger"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Elle arrive à déchiffrer son écriture difficile.",
+   "exEn": "She can decipher his difficult handwriting.",
+   "gl": "to decipher",
+   "pos": "verb",
+   "topic": "school",
+   "word": "déchiffrer"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Je dois décommander le taxi prévu ce soir.",
+   "exEn": "I have to cancel the taxi booked for tonight.",
+   "gl": "to cancel a booking",
+   "pos": "verb",
+   "topic": "services",
+   "word": "décommander"
+  },
+  {
+   "cefr": "B2",
+   "ex": "L'assurance va dédommager les voyageurs retardés.",
+   "exEn": "The insurance will compensate the delayed travellers.",
+   "gl": "to compensate",
+   "pos": "verb",
+   "topic": "insurance",
+   "word": "dédommager"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un appareil défaillant a coupé le courant.",
+   "exEn": "A faulty device cut the power.",
+   "gl": "faulty; defaulting",
+   "pos": "adj",
+   "topic": "home",
+   "word": "défaillant"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Nous allons déguster ce fromage avec du pain frais.",
+   "exEn": "We are going to taste this cheese with fresh bread.",
+   "gl": "to taste, to savour",
+   "pos": "verb",
+   "topic": "kitchen",
+   "word": "déguster"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Ce bâtiment délabré sera bientôt rénové.",
+   "exEn": "This dilapidated building will soon be renovated.",
+   "gl": "dilapidated",
+   "pos": "adj",
+   "topic": "housing",
+   "word": "délabré"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Il faut déneiger le trottoir devant la maison.",
+   "exEn": "The pavement in front of the house must be cleared of snow.",
+   "gl": "to clear snow from",
+   "pos": "verb",
+   "topic": "weather",
+   "word": "déneiger"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Elle a réussi à dénicher un billet pas cher.",
+   "exEn": "She managed to track down a cheap ticket.",
+   "gl": "to track down, to find",
+   "pos": "verb",
+   "topic": "shopping",
+   "word": "dénicher"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Ce village dépaysant plaît beaucoup aux visiteurs.",
+   "exEn": "Visitors really like this exotic village.",
+   "gl": "exotic, disorienting",
+   "pos": "adj",
+   "topic": "travel",
+   "word": "dépaysant"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Son frère dépensier emprunte souvent de l'argent.",
+   "exEn": "His spendthrift brother often borrows money.",
+   "gl": "spendthrift",
+   "pos": "adj",
+   "topic": "banking",
+   "word": "dépensier"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Le médiateur veut désamorcer le conflit au bureau.",
+   "exEn": "The mediator wants to defuse the conflict at the office.",
+   "gl": "to defuse",
+   "pos": "verb",
+   "topic": "work",
+   "word": "désamorcer"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Nous allons désencombrer le couloir ce week-end.",
+   "exEn": "We are going to declutter the hallway this weekend.",
+   "gl": "to declutter, to clear",
+   "pos": "verb",
+   "topic": "home",
+   "word": "désencombrer"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Il faut désinfecter la plaie avant le pansement.",
+   "exEn": "The wound must be disinfected before the dressing.",
+   "gl": "to disinfect",
+   "pos": "verb",
+   "topic": "health",
+   "word": "désinfecter"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Cet élève refuse de désobéir à son professeur.",
+   "exEn": "This pupil refuses to disobey his teacher.",
+   "gl": "to disobey",
+   "pos": "verb",
+   "topic": "school",
+   "word": "désobéir"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Ce bus va desservir les villages voisins.",
+   "exEn": "This bus will serve the neighbouring villages.",
+   "gl": "to serve an area",
+   "pos": "verb",
+   "topic": "transport",
+   "word": "desservir"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Tu peux détacher la remorque du vélo.",
+   "exEn": "You can detach the trailer from the bicycle.",
+   "gl": "to detach, to unfasten",
+   "pos": "verb",
+   "topic": "transport",
+   "word": "détacher"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Elle va déverrouiller la porte avec son badge.",
+   "exEn": "She will unlock the door with her badge.",
+   "gl": "to unlock",
+   "pos": "verb",
+   "topic": "housing",
+   "word": "déverrouiller"
+  },
+  {
+   "cefr": "B2",
+   "ex": "La mairie va dévoiler le nouveau plan demain.",
+   "exEn": "The town hall will unveil the new plan tomorrow.",
+   "gl": "to unveil, to reveal",
+   "pos": "verb",
+   "topic": "admin",
+   "word": "dévoiler"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Le soleil peut éblouir les conducteurs le matin.",
+   "exEn": "The sun can dazzle drivers in the morning.",
+   "gl": "to dazzle",
+   "pos": "verb",
+   "topic": "transport",
+   "word": "éblouir"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un éboulement bloque la route de montagne.",
+   "exEn": "A landslide is blocking the mountain road.",
+   "gender": "m",
+   "gl": "landslide, rockfall",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "éboulement"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un échafaudage entoure la façade de l'immeuble.",
+   "exEn": "Scaffolding surrounds the facade of the building.",
+   "gender": "m",
+   "gl": "scaffolding",
+   "pos": "noun",
+   "topic": "housing",
+   "word": "échafaudage"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Ajoute une échalote hachée à la sauce.",
+   "exEn": "Add a chopped shallot to the sauce.",
+   "gender": "f",
+   "gl": "shallot",
+   "pos": "noun",
+   "topic": "kitchen",
+   "word": "échalote"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Une éclaircie est prévue en fin de journée.",
+   "exEn": "A sunny interval is forecast for late in the day.",
+   "gender": "f",
+   "gl": "sunny interval",
+   "pos": "noun",
+   "topic": "weather",
+   "word": "éclaircie"
+  },
+  {
+   "cefr": "B2",
+   "ex": "La voiture risque d'éclabousser les piétons.",
+   "exEn": "The car might splash the pedestrians.",
+   "gl": "to splash",
+   "pos": "verb",
+   "topic": "transport",
+   "word": "éclabousser"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Le bateau attend devant l'écluse du canal.",
+   "exEn": "The boat is waiting in front of the canal lock.",
+   "gender": "f",
+   "gl": "lock on a canal",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "écluse"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un conducteur économe consomme moins de carburant.",
+   "exEn": "An economical driver uses less fuel.",
+   "gl": "thrifty, economical",
+   "pos": "adj",
+   "topic": "transport",
+   "word": "économe"
+  },
+  {
+   "cefr": "B2",
+   "ex": "L'écorce de cet arbre est très rugueuse.",
+   "exEn": "The bark of this tree is very rough.",
+   "gender": "f",
+   "gl": "bark of a tree",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "écorce"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Nous devons écourter le séjour à cause du travail.",
+   "exEn": "We must cut the stay short because of work.",
+   "gl": "to shorten, to cut short",
+   "pos": "verb",
+   "topic": "travel",
+   "word": "écourter"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un écouteur est tombé dans le train.",
+   "exEn": "An earbud fell in the train.",
+   "gender": "m",
+   "gl": "earbud, earphone",
+   "pos": "noun",
+   "topic": "shopping",
+   "word": "écouteur"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Elle achète du lait écrémé pour le petit déjeuner.",
+   "exEn": "She buys skimmed milk for breakfast.",
+   "gl": "skimmed",
+   "pos": "adj",
+   "topic": "kitchen",
+   "word": "écrémé"
+  },
+  {
+   "ex": "Prends une écumoire pour retirer la mousse.",
+   "exEn": "Take a skimmer to remove the foam.",
+   "gender": "f",
+   "gl": "skimmer utensil",
+   "pos": "noun",
+   "topic": "kitchen",
+   "word": "écumoire",
+   "cefr": "B2"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un éducateur accompagne les enfants après l'école.",
+   "exEn": "An educator looks after the children after school.",
+   "gender": "m",
+   "gl": "educator, youth worker",
+   "pos": "noun",
+   "topic": "school",
+   "word": "éducateur"
+  },
+  {
+   "cefr": "B2",
+   "ex": "La police enquête sur une effraction au magasin.",
+   "exEn": "The police are investigating a break-in at the shop.",
+   "gender": "f",
+   "gl": "break-in, forced entry",
+   "pos": "noun",
+   "topic": "housing",
+   "word": "effraction"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Il faut égoutter les pâtes avant de servir.",
+   "exEn": "The pasta must be drained before serving.",
+   "gl": "to drain",
+   "pos": "verb",
+   "topic": "kitchen",
+   "word": "égoutter"
+  },
+  {
+   "cefr": "B2",
+   "ex": "La ville va élargir ce trottoir étroit.",
+   "exEn": "The town will widen this narrow pavement.",
+   "gl": "to widen",
+   "pos": "verb",
+   "topic": "transport",
+   "word": "élargir"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Chaque électeur reçoit une carte par courrier.",
+   "exEn": "Each voter receives a card by post.",
+   "gender": "m",
+   "gl": "voter",
+   "pos": "noun",
+   "topic": "admin",
+   "word": "électeur"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un électricien viendra réparer le tableau demain.",
+   "exEn": "An electrician will come to repair the panel tomorrow.",
+   "gender": "m",
+   "gl": "electrician",
+   "pos": "noun",
+   "topic": "services",
+   "word": "électricien"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Ce service facturable apparaît sur votre relevé.",
+   "exEn": "This billable service appears on your statement.",
+   "gl": "billable, chargeable",
+   "pos": "adj",
+   "topic": "banking",
+   "word": "facturable"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Cette assiette en faïence vient du marché.",
+   "exEn": "This earthenware plate comes from the market.",
+   "gender": "f",
+   "gl": "earthenware, faience",
+   "pos": "noun",
+   "topic": "kitchen",
+   "word": "faïence"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Le farniente au bord de la piscine lui plaît.",
+   "exEn": "Doing nothing by the pool pleases him.",
+   "gender": "m",
+   "gl": "idleness, doing nothing",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "farniente"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Le professeur distribue un fascicule d'exercices.",
+   "exEn": "The teacher hands out an exercise booklet.",
+   "gender": "m",
+   "gl": "booklet, instalment",
+   "pos": "noun",
+   "topic": "school",
+   "word": "fascicule"
+  },
+  {
+   "cefr": "B2",
+   "ex": "La faucheuse passe dans le champ voisin.",
+   "exEn": "The mowing machine is going through the neighbouring field.",
+   "gender": "f",
+   "gl": "mowing machine",
+   "pos": "noun",
+   "topic": "work",
+   "word": "faucheuse"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un fauteuil roulant attend près de l'entrée.",
+   "exEn": "A wheelchair is waiting near the entrance.",
+   "gl": "wheelchair",
+   "pos": "phrase",
+   "topic": "health",
+   "word": "fauteuil roulant"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Il cherche un faux-fuyant pour éviter la réunion.",
+   "exEn": "He is looking for an excuse to avoid the meeting.",
+   "gender": "m",
+   "gl": "evasion, excuse",
+   "pos": "noun",
+   "topic": "work",
+   "word": "faux-fuyant"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un féculent accompagne bien ce plat de légumes.",
+   "exEn": "A starchy food goes well with this vegetable dish.",
+   "gender": "m",
+   "gl": "starchy food",
+   "pos": "noun",
+   "topic": "kitchen",
+   "word": "féculent"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un projet fédérateur réunit toutes les équipes.",
+   "exEn": "A unifying project brings all the teams together.",
+   "gl": "unifying, rallying",
+   "pos": "adj",
+   "topic": "work",
+   "word": "fédérateur"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Sa feinte a trompé le défenseur adverse.",
+   "exEn": "His feint fooled the opposing defender.",
+   "gender": "f",
+   "gl": "feint, trick in sport",
+   "pos": "noun",
+   "topic": "sport",
+   "word": "feinte"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Une fêlure traverse le bord du bol.",
+   "exEn": "A crack runs across the rim of the bowl.",
+   "gender": "f",
+   "gl": "crack, flaw",
+   "pos": "noun",
+   "topic": "kitchen",
+   "word": "fêlure"
+  },
+  {
+   "cefr": "B2",
+   "ex": "La ferblanterie du village répare les gouttières.",
+   "exEn": "The village sheet metal workshop repairs gutters.",
+   "gender": "f",
+   "gl": "tinware, sheet metal work",
+   "pos": "noun",
+   "topic": "services",
+   "word": "ferblanterie"
+  },
+  {
+   "cefr": "B2",
+   "ex": "La fermeture éclair de ma veste est coincée.",
+   "exEn": "The zip of my jacket is stuck.",
+   "gl": "zip fastener",
+   "pos": "phrase",
+   "topic": "shopping",
+   "word": "fermeture éclair"
+  },
+  {
+   "cefr": "B2",
+   "ex": "La feuille de route précise les étapes du voyage.",
+   "exEn": "The roadmap sets out the stages of the trip.",
+   "gl": "roadmap, itinerary sheet",
+   "pos": "phrase",
+   "topic": "travel",
+   "word": "feuille de route"
+  },
+  {
+   "cefr": "B2",
+   "ex": "La fiabilité du service compte pour les clients.",
+   "exEn": "The reliability of the service matters to customers.",
+   "gender": "f",
+   "gl": "reliability",
+   "pos": "noun",
+   "topic": "services",
+   "word": "fiabilité"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Il faut ficeler le rôti avant la cuisson.",
+   "exEn": "The roast must be tied up before cooking.",
+   "gl": "to tie up with string",
+   "pos": "verb",
+   "topic": "kitchen",
+   "word": "ficeler"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Le magasin veut fidéliser ses clients en ligne.",
+   "exEn": "The shop wants to retain its online customers.",
+   "gl": "to retain customers",
+   "pos": "verb",
+   "topic": "shopping",
+   "word": "fidéliser"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Une filiale du groupe ouvre un bureau ici.",
+   "exEn": "A subsidiary of the group is opening an office here.",
+   "gender": "f",
+   "gl": "subsidiary company",
+   "pos": "noun",
+   "topic": "work",
+   "word": "filiale"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Le financement du projet est enfin approuvé.",
+   "exEn": "The funding for the project is finally approved.",
+   "gender": "m",
+   "gl": "financing, funding",
+   "pos": "noun",
+   "topic": "banking",
+   "word": "financement"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Le fléchage guide les randonneurs vers le refuge.",
+   "exEn": "The signposting guides hikers towards the refuge.",
+   "gender": "m",
+   "gl": "signposting",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "fléchage"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un flocon fond sur la manche de son manteau.",
+   "exEn": "A snowflake melts on the sleeve of his coat.",
+   "gender": "m",
+   "gl": "snowflake; flake",
+   "pos": "noun",
+   "topic": "weather",
+   "word": "flocon"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un flottement a marqué le début du match.",
+   "exEn": "A spell of hesitation marked the start of the match.",
+   "gender": "m",
+   "gl": "hesitation, wavering",
+   "pos": "noun",
+   "topic": "sport",
+   "word": "flottement"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un trafic fluide facilite le trajet du matin.",
+   "exEn": "Smooth traffic makes the morning journey easier.",
+   "gl": "smooth, fluid",
+   "pos": "adj",
+   "topic": "transport",
+   "word": "fluide"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un marché foisonnant attire les touristes.",
+   "exEn": "A teeming market attracts tourists.",
+   "gl": "abundant, teeming",
+   "pos": "adj",
+   "topic": "shopping",
+   "word": "foisonnant"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un impôt foncier arrive chaque automne.",
+   "exEn": "A land property tax arrives every autumn.",
+   "gl": "relating to land property",
+   "pos": "adj",
+   "topic": "housing",
+   "word": "foncier"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un tarif forfaitaire couvre tout le trajet.",
+   "exEn": "A flat rate covers the whole journey.",
+   "gl": "fixed-rate, flat-rate",
+   "pos": "adj",
+   "topic": "transport",
+   "word": "forfaitaire"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Nous allons formaliser cet accord par écrit.",
+   "exEn": "We are going to formalise this agreement in writing.",
+   "gl": "to formalise",
+   "pos": "verb",
+   "topic": "admin",
+   "word": "formaliser"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Un départ foudroyant a surpris ses rivaux.",
+   "exEn": "A lightning-fast start surprised his rivals.",
+   "gl": "lightning-fast, devastating",
+   "pos": "adj",
+   "topic": "sport",
+   "word": "foudroyant"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Elle porte un foulard rouge en hiver.",
+   "exEn": "She wears a red scarf in winter.",
+   "gender": "m",
+   "gl": "scarf, headscarf",
+   "pos": "noun",
+   "topic": "shopping",
+   "word": "foulard"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Une fourgonnette livre les colis du quartier.",
+   "exEn": "A small van delivers parcels in the neighbourhood.",
+   "gender": "f",
+   "gl": "small van",
+   "pos": "noun",
+   "topic": "services",
+   "word": "fourgonnette"
+  },
+  {
+   "cefr": "B2",
+   "ex": "Le franchissement du pont prend dix minutes.",
+   "exEn": "Crossing the bridge takes ten minutes.",
+   "gender": "m",
+   "gl": "crossing over",
+   "pos": "noun",
+   "topic": "transport",
+   "word": "franchissement"
+  },
+  {
+   "cefr": "B2",
+   "ex": "La sauce commence à frémir dans la casserole.",
+   "exEn": "The sauce is starting to simmer in the pan.",
+   "gl": "to shudder, to simmer",
+   "pos": "verb",
+   "topic": "kitchen",
+   "word": "frémir"
+  },
+  {
+   "cefr": "B2",
+   "ex": "La fréquentation du musée augmente en été.",
+   "exEn": "Visitor numbers at the museum rise in summer.",
+   "gender": "f",
+   "gl": "attendance, visitor numbers",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "fréquentation"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Ils aiment déambuler dans les rues anciennes.",
+   "exEn": "They like strolling through the old streets.",
+   "gl": "to stroll, to wander",
+   "pos": "verb",
+   "topic": "travel",
+   "word": "déambuler"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La débandade des supporters a inquiété la police.",
+   "exEn": "The stampede of supporters worried the police.",
+   "gender": "f",
+   "gl": "rout, stampede",
+   "pos": "noun",
+   "topic": "sport",
+   "word": "débandade"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Il faut désherber le jardin avant les pluies.",
+   "exEn": "The garden must be weeded before the rains.",
+   "gl": "to weed",
+   "pos": "verb",
+   "topic": "home",
+   "word": "désherber"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une débauche de couleurs orne la vitrine.",
+   "exEn": "A profusion of colours decorates the shop window.",
+   "gender": "f",
+   "gl": "excess, profusion",
+   "pos": "noun",
+   "topic": "shopping",
+   "word": "débauche"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un climat débilitant fatigue les voyageurs.",
+   "exEn": "A debilitating climate tires travellers.",
+   "gl": "debilitating",
+   "pos": "adj",
+   "topic": "weather",
+   "word": "débilitant"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Ce déboire financier a retardé le projet.",
+   "exEn": "This financial setback delayed the project.",
+   "gender": "m",
+   "gl": "setback, disappointment",
+   "pos": "noun",
+   "topic": "banking",
+   "word": "déboire"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un enthousiasme débordant anime la classe.",
+   "exEn": "Brimming enthusiasm fills the class.",
+   "gl": "overflowing, brimming",
+   "pos": "adj",
+   "topic": "school",
+   "word": "débordant"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Son air débraillé surprend ses collègues.",
+   "exEn": "His dishevelled look surprises his colleagues.",
+   "gl": "dishevelled, slovenly",
+   "pos": "adj",
+   "topic": "work",
+   "word": "débraillé"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un imaginaire débridé nourrit ses romans.",
+   "exEn": "An unbridled imagination feeds his novels.",
+   "gl": "unbridled, unrestrained",
+   "pos": "adj",
+   "topic": "school",
+   "word": "débridé"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Elle sait débrouiller les dossiers compliqués.",
+   "exEn": "She knows how to sort out complicated files.",
+   "gl": "to sort out, to untangle",
+   "pos": "verb",
+   "topic": "admin",
+   "word": "débrouiller"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le journaliste veut débusquer la vérité.",
+   "exEn": "The journalist wants to unearth the truth.",
+   "gl": "to flush out, to unearth",
+   "pos": "verb",
+   "topic": "work",
+   "word": "débusquer"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Ce diplôme offre un débouché dans le tourisme.",
+   "exEn": "This degree offers a job prospect in tourism.",
+   "gender": "m",
+   "gl": "job prospect, outlet",
+   "pos": "noun",
+   "topic": "work",
+   "word": "débouché"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le décaissement du prêt aura lieu lundi.",
+   "exEn": "The disbursement of the loan will take place on Monday.",
+   "gender": "m",
+   "gl": "disbursement, payout",
+   "pos": "noun",
+   "topic": "banking",
+   "word": "décaissement"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un humour décapant caractérise ce spectacle.",
+   "exEn": "Scathing humour characterises this show.",
+   "gl": "scathing; stripping",
+   "pos": "adj",
+   "topic": "daily",
+   "word": "décapant"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Il risque de déchoir de ses droits au logement.",
+   "exEn": "He risks forfeiting his housing rights.",
+   "gl": "to forfeit rights",
+   "pos": "verb",
+   "topic": "housing",
+   "word": "déchoir"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un défaut décelable apparaît sur la carrosserie.",
+   "exEn": "A detectable fault appears on the bodywork.",
+   "gl": "detectable",
+   "pos": "adj",
+   "topic": "transport",
+   "word": "décelable"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le décèlement précoce aide le traitement.",
+   "exEn": "Early detection helps the treatment.",
+   "gender": "m",
+   "gl": "detection, uncovering",
+   "pos": "noun",
+   "topic": "health",
+   "word": "décèlement"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La décentralisation rapproche les services des habitants.",
+   "exEn": "Decentralisation brings services closer to residents.",
+   "gender": "f",
+   "gl": "decentralisation",
+   "pos": "noun",
+   "topic": "admin",
+   "word": "décentralisation"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le jury va décerner le prix au meilleur élève.",
+   "exEn": "The jury will award the prize to the best pupil.",
+   "gl": "to award a prize",
+   "pos": "verb",
+   "topic": "school",
+   "word": "décerner"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un vent déchaîné secoue les volets.",
+   "exEn": "A raging wind shakes the shutters.",
+   "gl": "raging, unleashed",
+   "pos": "adj",
+   "topic": "weather",
+   "word": "déchaîné"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La décharge publique ouvre le samedi matin.",
+   "exEn": "The public rubbish dump opens on Saturday morning.",
+   "gl": "public rubbish dump",
+   "pos": "phrase",
+   "topic": "services",
+   "word": "décharge publique"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Il marche déchaussé sur le sable chaud.",
+   "exEn": "He walks barefoot on the hot sand.",
+   "gl": "barefoot; loosened",
+   "pos": "adj",
+   "topic": "travel",
+   "word": "déchaussé"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La déchéance du contrat suit un impayé répété.",
+   "exEn": "Forfeiture of the contract follows repeated non-payment.",
+   "gender": "f",
+   "gl": "forfeiture, decline",
+   "pos": "noun",
+   "topic": "insurance",
+   "word": "déchéance"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Elle doit déchevêtrer les câbles du bureau.",
+   "exEn": "She has to disentangle the office cables.",
+   "gl": "to disentangle",
+   "pos": "verb",
+   "topic": "work",
+   "word": "déchevêtrer"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La machine va déchiqueter les vieux dossiers.",
+   "exEn": "The machine will shred the old files.",
+   "gl": "to shred, to tear up",
+   "pos": "verb",
+   "topic": "admin",
+   "word": "déchiqueter"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Elle a décisivement refusé cette offre.",
+   "exEn": "She decisively refused this offer.",
+   "gl": "decisively",
+   "pos": "adv",
+   "topic": "work",
+   "word": "décisivement"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un régime déclaratif simplifie les démarches.",
+   "exEn": "A reporting scheme simplifies the procedures.",
+   "gl": "declaratory; reporting",
+   "pos": "adj",
+   "topic": "admin",
+   "word": "déclaratif"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Chaque déclinaison du produit a son prix.",
+   "exEn": "Each variation of the product has its price.",
+   "gender": "f",
+   "gl": "variation, declension",
+   "pos": "noun",
+   "topic": "shopping",
+   "word": "déclinaison"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Elle va décliner cette invitation poliment.",
+   "exEn": "She will decline this invitation politely.",
+   "gl": "to decline; to state",
+   "pos": "verb",
+   "topic": "daily",
+   "word": "décliner"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La déclivité du chemin fatigue les cyclistes.",
+   "exEn": "The gradient of the path tires the cyclists.",
+   "gender": "f",
+   "gl": "slope, gradient",
+   "pos": "noun",
+   "topic": "sport",
+   "word": "déclivité"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Il sait décocher une flèche avec précision.",
+   "exEn": "He can shoot an arrow accurately.",
+   "gl": "to shoot, to let fly",
+   "pos": "verb",
+   "topic": "sport",
+   "word": "décocher"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Les élèves apprennent à décoder un message.",
+   "exEn": "The pupils are learning to decode a message.",
+   "gl": "to decode",
+   "pos": "verb",
+   "topic": "school",
+   "word": "décoder"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Il arrive décoiffé après la course.",
+   "exEn": "He arrives with messy hair after the run.",
+   "gl": "with messy hair",
+   "pos": "adj",
+   "topic": "sport",
+   "word": "décoiffé"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le décolleté de cette robe reste discret.",
+   "exEn": "The neckline of this dress remains discreet.",
+   "gender": "m",
+   "gl": "low neckline",
+   "pos": "noun",
+   "topic": "shopping",
+   "word": "décolleté"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La décoloration du tissu vient du soleil.",
+   "exEn": "The discolouration of the fabric comes from the sun.",
+   "gender": "f",
+   "gl": "discolouration, bleaching",
+   "pos": "noun",
+   "topic": "home",
+   "word": "décoloration"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un rendez-vous décommandé libère son après-midi.",
+   "exEn": "A cancelled appointment frees up his afternoon.",
+   "gl": "cancelled at short notice",
+   "pos": "adj",
+   "topic": "work",
+   "word": "décommandé"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un ton décomplexé plaît aux jeunes clients.",
+   "exEn": "A relaxed tone pleases young customers.",
+   "gl": "uninhibited, relaxed",
+   "pos": "adj",
+   "topic": "shopping",
+   "word": "décomplexé"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La décomposition du prix figure sur la facture.",
+   "exEn": "The breakdown of the price appears on the invoice.",
+   "gender": "f",
+   "gl": "breakdown, decomposition",
+   "pos": "noun",
+   "topic": "banking",
+   "word": "décomposition"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La banque va décompter les frais du solde.",
+   "exEn": "The bank will deduct the fees from the balance.",
+   "gl": "to deduct, to count down",
+   "pos": "verb",
+   "topic": "banking",
+   "word": "décompter"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un silence déconcertant suit sa question.",
+   "exEn": "A disconcerting silence follows his question.",
+   "gl": "disconcerting",
+   "pos": "adj",
+   "topic": "daily",
+   "word": "déconcertant"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La déconfiture de l'équipe surprend les supporters.",
+   "exEn": "The collapse of the team surprises the supporters.",
+   "gender": "f",
+   "gl": "collapse, rout",
+   "pos": "noun",
+   "topic": "sport",
+   "word": "déconfiture"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La décongélation du poisson prend deux heures.",
+   "exEn": "Defrosting the fish takes two hours.",
+   "gender": "f",
+   "gl": "defrosting, thawing",
+   "pos": "noun",
+   "topic": "kitchen",
+   "word": "décongélation"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le médecin va déconseiller ce régime strict.",
+   "exEn": "The doctor will advise against this strict diet.",
+   "gl": "to advise against",
+   "pos": "verb",
+   "topic": "health",
+   "word": "déconseiller"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Cette erreur risque de déconsidérer le service.",
+   "exEn": "This mistake might discredit the department.",
+   "gl": "to discredit",
+   "pos": "verb",
+   "topic": "work",
+   "word": "déconsidérer"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Sa réponse peut décontenancer le candidat.",
+   "exEn": "His answer may throw the candidate off.",
+   "gl": "to disconcert, to throw off",
+   "pos": "verb",
+   "topic": "work",
+   "word": "décontenancer"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un style décontracté convient au week-end.",
+   "exEn": "A casual style suits the weekend.",
+   "gl": "relaxed, casual",
+   "pos": "adj",
+   "topic": "shopping",
+   "word": "décontracté"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un décorateur conseille les nouveaux locataires.",
+   "exEn": "An interior decorator advises the new tenants.",
+   "gender": "m",
+   "gl": "interior decorator",
+   "pos": "noun",
+   "topic": "housing",
+   "word": "décorateur"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Il faut décortiquer les crevettes avant la cuisson.",
+   "exEn": "The prawns must be shelled before cooking.",
+   "gl": "to shell, to dissect",
+   "pos": "verb",
+   "topic": "kitchen",
+   "word": "décortiquer"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Elle va découdre l'ourlet trop court.",
+   "exEn": "She will unpick the hem that is too short.",
+   "gl": "to unpick stitching",
+   "pos": "verb",
+   "topic": "shopping",
+   "word": "découdre"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le découpage du budget se fait par service.",
+   "exEn": "The budget breakdown is done by department.",
+   "gender": "m",
+   "gl": "cutting out; breakdown",
+   "pos": "noun",
+   "topic": "banking",
+   "word": "découpage"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le découplage des tarifs inquiète les usagers.",
+   "exEn": "The decoupling of fares worries users.",
+   "gender": "m",
+   "gl": "decoupling, separation",
+   "pos": "noun",
+   "topic": "transport",
+   "word": "découplage"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un arbre découronné domine la colline.",
+   "exEn": "A topped tree overlooks the hill.",
+   "gl": "dethroned; topped",
+   "pos": "adj",
+   "topic": "travel",
+   "word": "découronné"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le découvreur du site reçoit un prix.",
+   "exEn": "The discoverer of the site receives a prize.",
+   "gender": "m",
+   "gl": "discoverer",
+   "pos": "noun",
+   "topic": "school",
+   "word": "découvreur"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un mur décrépit borde le vieux jardin.",
+   "exEn": "A decrepit wall borders the old garden.",
+   "gl": "decrepit",
+   "pos": "adj",
+   "topic": "housing",
+   "word": "décrépit"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La décroissance des ventes se confirme.",
+   "exEn": "The decline in sales is being confirmed.",
+   "gender": "f",
+   "gl": "degrowth, decline",
+   "pos": "noun",
+   "topic": "shopping",
+   "word": "décroissance"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un tarif décroissant récompense les fidèles.",
+   "exEn": "A decreasing fare rewards loyal customers.",
+   "gl": "decreasing",
+   "pos": "adj",
+   "topic": "transport",
+   "word": "décroissant"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le décryptage du contrat demande du temps.",
+   "exEn": "Analysing the contract takes time.",
+   "gender": "m",
+   "gl": "decoding, analysis",
+   "pos": "noun",
+   "topic": "admin",
+   "word": "décryptage"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Son dédain pour les règles agace l'équipe.",
+   "exEn": "His disdain for the rules annoys the team.",
+   "gender": "m",
+   "gl": "disdain, scorn",
+   "pos": "noun",
+   "topic": "work",
+   "word": "dédain"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Elle semble dédaigner les offres trop simples.",
+   "exEn": "She seems to scorn offers that are too simple.",
+   "gl": "to disdain, to scorn",
+   "pos": "verb",
+   "topic": "shopping",
+   "word": "dédaigner"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un dédale de ruelles mène au port.",
+   "exEn": "A maze of alleys leads to the harbour.",
+   "gender": "m",
+   "gl": "maze, labyrinth",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "dédale"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un fabliau amuse encore les étudiants.",
+   "exEn": "A medieval comic tale still amuses students.",
+   "gender": "m",
+   "gl": "medieval comic tale",
+   "pos": "noun",
+   "topic": "school",
+   "word": "fabliau"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le fabricant garantit la pièce deux ans.",
+   "exEn": "The manufacturer guarantees the part for two years.",
+   "gender": "m",
+   "gl": "manufacturer",
+   "pos": "noun",
+   "topic": "shopping",
+   "word": "fabricant"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Sa facétie a détendu toute la classe.",
+   "exEn": "His jest relaxed the whole class.",
+   "gender": "f",
+   "gl": "jest, prank",
+   "pos": "noun",
+   "topic": "school",
+   "word": "facétie"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un ton facétieux allège la réunion.",
+   "exEn": "A facetious tone lightens the meeting.",
+   "gl": "mischievous, facetious",
+   "pos": "adj",
+   "topic": "work",
+   "word": "facétieux"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le train arrive fâcheusement en retard.",
+   "exEn": "The train is annoyingly late.",
+   "gl": "regrettably, annoyingly",
+   "pos": "adv",
+   "topic": "transport",
+   "word": "fâcheusement"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un facilitateur guide les discussions du groupe.",
+   "exEn": "A facilitator guides the group discussions.",
+   "gender": "m",
+   "gl": "facilitator",
+   "pos": "noun",
+   "topic": "work",
+   "word": "facilitateur"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le façonnage du pain demande de la patience.",
+   "exEn": "Shaping the bread requires patience.",
+   "gender": "m",
+   "gl": "shaping, fashioning",
+   "pos": "noun",
+   "topic": "kitchen",
+   "word": "façonnage"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un décor factice trompe les visiteurs.",
+   "exEn": "An artificial set deceives visitors.",
+   "gl": "artificial, fake",
+   "pos": "adj",
+   "topic": "travel",
+   "word": "factice"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le factotum de l'hôtel répare tout.",
+   "exEn": "The hotel handyman repairs everything.",
+   "gender": "m",
+   "gl": "handyman, factotum",
+   "pos": "noun",
+   "topic": "services",
+   "word": "factotum"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un cours facultatif a lieu le vendredi.",
+   "exEn": "An optional class takes place on Friday.",
+   "gl": "optional",
+   "pos": "adj",
+   "topic": "school",
+   "word": "facultatif"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La fadeur du plat déçoit les invités.",
+   "exEn": "The blandness of the dish disappoints the guests.",
+   "gender": "f",
+   "gl": "blandness",
+   "pos": "noun",
+   "topic": "kitchen",
+   "word": "fadeur"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La lampe éclaire faiblement le couloir.",
+   "exEn": "The lamp lights the hallway faintly.",
+   "gl": "weakly, faintly",
+   "pos": "adv",
+   "topic": "home",
+   "word": "faiblement"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Sa faiblesse en calcul se corrige vite.",
+   "exEn": "His weakness in arithmetic is improving quickly.",
+   "gender": "f",
+   "gl": "weakness",
+   "pos": "noun",
+   "topic": "school",
+   "word": "faiblesse"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La faïencerie emploie cinquante artisans.",
+   "exEn": "The earthenware factory employs fifty craftspeople.",
+   "gender": "f",
+   "gl": "earthenware factory",
+   "pos": "noun",
+   "topic": "work",
+   "word": "faïencerie"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un commerçant failli ferme sa boutique.",
+   "exEn": "A bankrupt shopkeeper closes his shop.",
+   "gl": "bankrupt",
+   "pos": "adj",
+   "topic": "shopping",
+   "word": "failli"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un témoin faillible peut se tromper.",
+   "exEn": "A fallible witness can be mistaken.",
+   "gl": "fallible",
+   "pos": "adj",
+   "topic": "admin",
+   "word": "faillible"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La faillite du magasin inquiète le quartier.",
+   "exEn": "The bankruptcy of the shop worries the neighbourhood.",
+   "gender": "f",
+   "gl": "bankruptcy",
+   "pos": "noun",
+   "topic": "shopping",
+   "word": "faillite"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Sa fainéantise retarde tous les travaux.",
+   "exEn": "His laziness delays all the work.",
+   "gender": "f",
+   "gl": "laziness, idleness",
+   "pos": "noun",
+   "topic": "work",
+   "word": "fainéantise"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un faire-part annonce la naissance du bébé.",
+   "exEn": "An announcement card announces the baby's birth.",
+   "gender": "m",
+   "gl": "announcement card",
+   "pos": "noun",
+   "topic": "daily",
+   "word": "faire-part"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La faisabilité du projet reste à prouver.",
+   "exEn": "The feasibility of the project remains to be proven.",
+   "gender": "f",
+   "gl": "feasibility",
+   "pos": "noun",
+   "topic": "work",
+   "word": "faisabilité"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un faisceau de lumière traverse la brume.",
+   "exEn": "A beam of light cuts through the mist.",
+   "gender": "m",
+   "gl": "beam; bundle",
+   "pos": "noun",
+   "topic": "weather",
+   "word": "faisceau"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un faiseur de miracles attire la foule.",
+   "exEn": "A miracle maker attracts the crowd.",
+   "gender": "m",
+   "gl": "maker, doer",
+   "pos": "noun",
+   "topic": "daily",
+   "word": "faiseur"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La falaise domine la plage sauvage.",
+   "exEn": "The cliff overlooks the wild beach.",
+   "gender": "f",
+   "gl": "cliff",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "falaise"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un argument fallacieux trompe les lecteurs.",
+   "exEn": "A fallacious argument misleads readers.",
+   "gl": "fallacious, misleading",
+   "pos": "adj",
+   "topic": "school",
+   "word": "fallacieux"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le falsificateur de billets a été arrêté.",
+   "exEn": "The banknote forger has been arrested.",
+   "gender": "m",
+   "gl": "forger, falsifier",
+   "pos": "noun",
+   "topic": "banking",
+   "word": "falsificateur"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La falsification de signature est un délit.",
+   "exEn": "Forging a signature is an offence.",
+   "gender": "f",
+   "gl": "forgery, falsification",
+   "pos": "noun",
+   "topic": "admin",
+   "word": "falsification"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Il ne faut jamais falsifier un document officiel.",
+   "exEn": "One must never falsify an official document.",
+   "gl": "to falsify, to forge",
+   "pos": "verb",
+   "topic": "admin",
+   "word": "falsifier"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un voyageur famélique cherche une boulangerie.",
+   "exEn": "A famished traveller looks for a bakery.",
+   "gl": "famished, starving",
+   "pos": "adj",
+   "topic": "travel",
+   "word": "famélique"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le stage va familiariser les recrues au logiciel.",
+   "exEn": "The training will familiarise recruits with the software.",
+   "gl": "to familiarise",
+   "pos": "verb",
+   "topic": "work",
+   "word": "familiariser"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Sa familiarité avec les clients rassure.",
+   "exEn": "His familiarity with customers is reassuring.",
+   "gender": "f",
+   "gl": "familiarity",
+   "pos": "noun",
+   "topic": "services",
+   "word": "familiarité"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Il parle familièrement avec ses voisins.",
+   "exEn": "He speaks informally with his neighbours.",
+   "gl": "familiarly, informally",
+   "pos": "adv",
+   "topic": "daily",
+   "word": "familièrement"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La famine menace les régions sèches.",
+   "exEn": "Famine threatens the dry regions.",
+   "gender": "f",
+   "gl": "famine",
+   "pos": "noun",
+   "topic": "weather",
+   "word": "famine"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Il est fana de football depuis l'enfance.",
+   "exEn": "He has been keen on football since childhood.",
+   "gl": "keen, fanatical about",
+   "pos": "adj",
+   "topic": "sport",
+   "word": "fana"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un supporter fanatique suit tous les matchs.",
+   "exEn": "A fanatical supporter follows every match.",
+   "gl": "fanatical",
+   "pos": "adj",
+   "topic": "sport",
+   "word": "fanatique"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le fanatisme sportif nuit au fair-play.",
+   "exEn": "Sporting fanaticism harms fair play.",
+   "gender": "m",
+   "gl": "fanaticism",
+   "pos": "noun",
+   "topic": "sport",
+   "word": "fanatisme"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La fane des carottes se met au compost.",
+   "exEn": "Carrot tops go into the compost.",
+   "gender": "f",
+   "gl": "leafy top of vegetables",
+   "pos": "noun",
+   "topic": "kitchen",
+   "word": "fane"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le soleil va faner les rideaux colorés.",
+   "exEn": "The sun will fade the coloured curtains.",
+   "gl": "to fade, to wilt",
+   "pos": "verb",
+   "topic": "home",
+   "word": "faner"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La fanfare joue sur la place du village.",
+   "exEn": "The brass band plays in the village square.",
+   "gender": "f",
+   "gl": "brass band; fanfare",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "fanfare"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Ce fanfaron raconte ses exploits partout.",
+   "exEn": "This braggart tells of his exploits everywhere.",
+   "gender": "m",
+   "gl": "braggart",
+   "pos": "noun",
+   "topic": "daily",
+   "word": "fanfaron"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Sa fanfaronnade amuse ses collègues.",
+   "exEn": "His bragging amuses his colleagues.",
+   "gender": "f",
+   "gl": "bragging, boast",
+   "pos": "noun",
+   "topic": "work",
+   "word": "fanfaronnade"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La fange du chemin salit les bottes.",
+   "exEn": "The mire of the path dirties the boots.",
+   "gender": "f",
+   "gl": "mire, mud",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "fange"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un prix fantaisiste décourage les acheteurs.",
+   "exEn": "A fanciful price discourages buyers.",
+   "gl": "whimsical, fanciful",
+   "pos": "adj",
+   "topic": "shopping",
+   "word": "fantaisiste"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une fantasmagorie de lumières anime la fête.",
+   "exEn": "A phantasmagoria of lights enlivens the festival.",
+   "gender": "f",
+   "gl": "phantasmagoria",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "fantasmagorie"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un temps fantasque complique les prévisions.",
+   "exEn": "Unpredictable weather complicates the forecast.",
+   "gl": "whimsical, unpredictable",
+   "pos": "adj",
+   "topic": "weather",
+   "word": "fantasque"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un village fantomatique borde la route.",
+   "exEn": "A ghostly village borders the road.",
+   "gl": "ghostly",
+   "pos": "adj",
+   "topic": "travel",
+   "word": "fantomatique"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une farandole d'enfants traverse la cour.",
+   "exEn": "A string of children crosses the yard.",
+   "gender": "f",
+   "gl": "farandole dance; string",
+   "pos": "noun",
+   "topic": "school",
+   "word": "farandole"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un loyer faramineux écarte les étudiants.",
+   "exEn": "A staggering rent puts students off.",
+   "gl": "colossal, staggering",
+   "pos": "adj",
+   "topic": "housing",
+   "word": "faramineux"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Ce farceur cache les clés de ses amis.",
+   "exEn": "This prankster hides his friends' keys.",
+   "gender": "m",
+   "gl": "joker, prankster",
+   "pos": "noun",
+   "topic": "daily",
+   "word": "farceur"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un poivron farci cuit au four.",
+   "exEn": "A stuffed pepper is cooking in the oven.",
+   "gl": "stuffed",
+   "pos": "adj",
+   "topic": "kitchen",
+   "word": "farci"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un fard léger suffit pour la soirée.",
+   "exEn": "Light makeup is enough for the evening.",
+   "gender": "m",
+   "gl": "makeup, blusher",
+   "pos": "noun",
+   "topic": "health",
+   "word": "fard"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Elle aime farder ses joues le matin.",
+   "exEn": "She likes applying makeup to her cheeks in the morning.",
+   "gl": "to apply makeup; to gloss over",
+   "pos": "verb",
+   "topic": "health",
+   "word": "farder"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un projet farfelu amuse le directeur.",
+   "exEn": "A harebrained project amuses the manager.",
+   "gl": "harebrained, wacky",
+   "pos": "adj",
+   "topic": "work",
+   "word": "farfelu"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Il aime farfouiller dans les brocantes.",
+   "exEn": "He likes rummaging in flea markets.",
+   "gl": "to rummage",
+   "pos": "verb",
+   "topic": "shopping",
+   "word": "farfouiller"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Cette faribole ne convainc personne.",
+   "exEn": "This nonsense convinces nobody.",
+   "gender": "f",
+   "gl": "trifle, nonsense",
+   "pos": "noun",
+   "topic": "daily",
+   "word": "faribole"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un fardier transportait les pierres du chantier.",
+   "exEn": "A heavy wagon carried the stones for the site.",
+   "gender": "m",
+   "gl": "heavy wagon",
+   "pos": "noun",
+   "topic": "transport",
+   "word": "fardier"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un goût farineux trahit la sauce ratée.",
+   "exEn": "A floury taste betrays the failed sauce.",
+   "gl": "floury, starchy",
+   "pos": "adj",
+   "topic": "kitchen",
+   "word": "farineux"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Elle défend farouchement son titre de championne.",
+   "exEn": "She fiercely defends her champion title.",
+   "gl": "fiercely",
+   "pos": "adv",
+   "topic": "sport",
+   "word": "farouchement"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une concurrence farouche secoue le marché.",
+   "exEn": "Fierce competition shakes the market.",
+   "gl": "fierce, shy",
+   "pos": "adj",
+   "topic": "shopping",
+   "word": "farouche"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Sa fascination pour les trains grandit.",
+   "exEn": "His fascination with trains is growing.",
+   "gender": "f",
+   "gl": "fascination",
+   "pos": "noun",
+   "topic": "transport",
+   "word": "fascination"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un public fasciné écoute le conférencier.",
+   "exEn": "A fascinated audience listens to the speaker.",
+   "gl": "fascinated",
+   "pos": "adj",
+   "topic": "school",
+   "word": "fasciné"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une gabardine beige protège de la pluie.",
+   "exEn": "A beige gabardine coat protects from the rain.",
+   "gender": "f",
+   "gl": "gabardine fabric",
+   "pos": "noun",
+   "topic": "shopping",
+   "word": "gabardine"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le gabarit du colis dépasse la limite.",
+   "exEn": "The size of the parcel exceeds the limit.",
+   "gender": "m",
+   "gl": "size, gauge, template",
+   "pos": "noun",
+   "topic": "services",
+   "word": "gabarit"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La gâchette du pistolet à colle est dure.",
+   "exEn": "The trigger of the glue gun is stiff.",
+   "gender": "f",
+   "gl": "trigger",
+   "pos": "noun",
+   "topic": "home",
+   "word": "gâchette"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Terminer à temps relève de la gageure.",
+   "exEn": "Finishing on time is a real challenge.",
+   "gender": "f",
+   "gl": "challenge, wager",
+   "pos": "noun",
+   "topic": "work",
+   "word": "gageure"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un accord gagnant-gagnant satisfait les deux parties.",
+   "exEn": "A win-win agreement satisfies both parties.",
+   "gl": "win-win",
+   "pos": "adj",
+   "topic": "work",
+   "word": "gagnant-gagnant"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un gaillard déménageur porte le canapé.",
+   "exEn": "A sturdy removal man carries the sofa.",
+   "gl": "sturdy, strapping",
+   "pos": "adj",
+   "topic": "housing",
+   "word": "gaillard"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Sa gaillardise fait rire la tablée.",
+   "exEn": "His sauciness makes the table laugh.",
+   "gender": "f",
+   "gl": "bawdiness, sauciness",
+   "pos": "noun",
+   "topic": "daily",
+   "word": "gaillardise"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le gaillet pousse au bord du chemin.",
+   "exEn": "Bedstraw grows at the edge of the path.",
+   "gender": "m",
+   "gl": "bedstraw plant",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "gaillet"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Ce raccourci offre un vrai gain de temps.",
+   "exEn": "This shortcut offers a real time saving.",
+   "gl": "time saving",
+   "pos": "phrase",
+   "topic": "transport",
+   "word": "gain de temps"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une gaine technique traverse le mur.",
+   "exEn": "A service duct runs through the wall.",
+   "gender": "f",
+   "gl": "sheath, duct, girdle",
+   "pos": "noun",
+   "topic": "housing",
+   "word": "gaine"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un gala de charité réunit les donateurs.",
+   "exEn": "A charity gala brings donors together.",
+   "gender": "m",
+   "gl": "gala event",
+   "pos": "noun",
+   "topic": "services",
+   "word": "gala"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Il a galamment cédé sa place dans le bus.",
+   "exEn": "He gallantly gave up his seat on the bus.",
+   "gl": "gallantly, courteously",
+   "pos": "adv",
+   "topic": "transport",
+   "word": "galamment"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Sa galanterie plaît aux clientes âgées.",
+   "exEn": "His courtesy pleases elderly customers.",
+   "gender": "f",
+   "gl": "gallantry, courtesy",
+   "pos": "noun",
+   "topic": "services",
+   "word": "galanterie"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le galbe du vase attire l'oeil.",
+   "exEn": "The curve of the vase catches the eye.",
+   "gender": "m",
+   "gl": "curve, contour",
+   "pos": "noun",
+   "topic": "home",
+   "word": "galbe"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un fauteuil galbé meuble le salon.",
+   "exEn": "A shapely armchair furnishes the living room.",
+   "gl": "curved, shapely",
+   "pos": "adj",
+   "topic": "home",
+   "word": "galbé"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Ce déménagement fut une vraie galère.",
+   "exEn": "This move was a real ordeal.",
+   "gender": "f",
+   "gl": "ordeal, hassle",
+   "pos": "noun",
+   "topic": "housing",
+   "word": "galère"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Il travaille comme un galérien chaque été.",
+   "exEn": "He works like a drudge every summer.",
+   "gender": "m",
+   "gl": "galley slave; drudge",
+   "pos": "noun",
+   "topic": "work",
+   "word": "galérien"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La galerie marchande ferme à vingt heures.",
+   "exEn": "The shopping arcade closes at eight in the evening.",
+   "gl": "shopping arcade",
+   "pos": "phrase",
+   "topic": "shopping",
+   "word": "galerie marchande"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un galet lisse roule dans la vague.",
+   "exEn": "A smooth pebble rolls in the wave.",
+   "gender": "m",
+   "gl": "pebble",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "galet"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une galette aux pommes sort du four.",
+   "exEn": "An apple galette comes out of the oven.",
+   "gender": "f",
+   "gl": "flat cake, galette",
+   "pos": "noun",
+   "topic": "kitchen",
+   "word": "galette"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La galette des rois cache une fève.",
+   "exEn": "The kings cake hides a charm.",
+   "gl": "kings cake for Epiphany",
+   "pos": "phrase",
+   "topic": "kitchen",
+   "word": "galette des rois"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un chien galeux erre près du marché.",
+   "exEn": "A mangy dog wanders near the market.",
+   "gl": "mangy, scabby",
+   "pos": "adj",
+   "topic": "daily",
+   "word": "galeux"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Ce galimatias administratif décourage les usagers.",
+   "exEn": "This administrative gibberish discourages users.",
+   "gender": "m",
+   "gl": "gibberish, nonsense",
+   "pos": "noun",
+   "topic": "admin",
+   "word": "galimatias"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une galipette amuse les enfants du parc.",
+   "exEn": "A somersault amuses the children in the park.",
+   "gender": "f",
+   "gl": "somersault, tumble",
+   "pos": "noun",
+   "topic": "sport",
+   "word": "galipette"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une galle déforme la feuille du chêne.",
+   "exEn": "A gall deforms the oak leaf.",
+   "gender": "f",
+   "gl": "gall on a plant",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "galle"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un gallicisme émaille sa traduction anglaise.",
+   "exEn": "A Gallicism peppers his English translation.",
+   "gender": "m",
+   "gl": "Gallicism",
+   "pos": "noun",
+   "topic": "school",
+   "word": "gallicisme"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un gallinacé picore dans la cour.",
+   "exEn": "A gallinaceous bird pecks in the yard.",
+   "gender": "m",
+   "gl": "gallinaceous bird",
+   "pos": "noun",
+   "topic": "kitchen",
+   "word": "gallinacé"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un gallon d'essence coûte plus cher ici.",
+   "exEn": "A gallon of petrol costs more here.",
+   "gender": "m",
+   "gl": "gallon",
+   "pos": "noun",
+   "topic": "transport",
+   "word": "gallon"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une galoche protège la chaussure de la boue.",
+   "exEn": "An overshoe protects the shoe from mud.",
+   "gender": "f",
+   "gl": "overshoe, clog",
+   "pos": "noun",
+   "topic": "weather",
+   "word": "galoche"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un galon doré orne sa manche.",
+   "exEn": "A gold braid decorates his sleeve.",
+   "gender": "m",
+   "gl": "braid, stripe of rank",
+   "pos": "noun",
+   "topic": "shopping",
+   "word": "galon"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un officier galonné inspecte la caserne.",
+   "exEn": "A high-ranking officer inspects the barracks.",
+   "gl": "braided; high-ranking",
+   "pos": "adj",
+   "topic": "admin",
+   "word": "galonné"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le galop du cheval soulève la poussière.",
+   "exEn": "The gallop of the horse raises the dust.",
+   "gender": "m",
+   "gl": "gallop",
+   "pos": "noun",
+   "topic": "sport",
+   "word": "galop"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une galopade épuise le jeune cheval.",
+   "exEn": "A galloping run exhausts the young horse.",
+   "gender": "f",
+   "gl": "galloping run",
+   "pos": "noun",
+   "topic": "sport",
+   "word": "galopade"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une inflation galopante rogne les salaires.",
+   "exEn": "Rampant inflation eats into wages.",
+   "gl": "galloping, rampant",
+   "pos": "adj",
+   "topic": "banking",
+   "word": "galopant"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le cheval aime galoper dans la plaine.",
+   "exEn": "The horse likes galloping across the plain.",
+   "gl": "to gallop",
+   "pos": "verb",
+   "topic": "sport",
+   "word": "galoper"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Ce galopin grimpe sur les toits.",
+   "exEn": "This rascal climbs on the roofs.",
+   "gender": "m",
+   "gl": "urchin, rascal",
+   "pos": "noun",
+   "topic": "daily",
+   "word": "galopin"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un étui en galuchat protège le bijou.",
+   "exEn": "A shagreen case protects the jewel.",
+   "gender": "m",
+   "gl": "shagreen leather",
+   "pos": "noun",
+   "topic": "shopping",
+   "word": "galuchat"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La galvanisation protège la tôle de la rouille.",
+   "exEn": "Galvanisation protects sheet metal from rust.",
+   "gender": "f",
+   "gl": "galvanisation",
+   "pos": "noun",
+   "topic": "housing",
+   "word": "galvanisation"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le discours va galvaniser les bénévoles.",
+   "exEn": "The speech will rouse the volunteers.",
+   "gl": "to galvanise; to rouse",
+   "pos": "verb",
+   "topic": "work",
+   "word": "galvaniser"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Le galvanomètre mesure un faible courant.",
+   "exEn": "The galvanometer measures a weak current.",
+   "gender": "m",
+   "gl": "galvanometer",
+   "pos": "noun",
+   "topic": "school",
+   "word": "galvanomètre"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une gambade de l'agneau amuse les enfants.",
+   "exEn": "A frolic by the lamb amuses the children.",
+   "gender": "f",
+   "gl": "frolic, caper",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "gambade"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Les chevreaux aiment gambader dans le pré.",
+   "exEn": "The kids like gambolling in the meadow.",
+   "gl": "to frolic, to gambol",
+   "pos": "verb",
+   "topic": "travel",
+   "word": "gambader"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une gamelle en métal sert au camping.",
+   "exEn": "A metal mess tin is used for camping.",
+   "gender": "f",
+   "gl": "mess tin, bowl",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "gamelle"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un gamète porte la moitié du patrimoine.",
+   "exEn": "A gamete carries half of the genetic material.",
+   "gender": "m",
+   "gl": "gamete",
+   "pos": "noun",
+   "topic": "health",
+   "word": "gamète"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Sa gaminerie agace parfois ses collègues.",
+   "exEn": "His childishness sometimes annoys his colleagues.",
+   "gender": "f",
+   "gl": "childishness, prank",
+   "pos": "noun",
+   "topic": "work",
+   "word": "gaminerie"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La gamme de prix couvre tous les budgets.",
+   "exEn": "The price range covers all budgets.",
+   "gender": "f",
+   "gl": "range, scale",
+   "pos": "noun",
+   "topic": "shopping",
+   "word": "gamme"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une ganache au chocolat garnit le gâteau.",
+   "exEn": "A chocolate ganache tops the cake.",
+   "gender": "f",
+   "gl": "ganache; fool",
+   "pos": "noun",
+   "topic": "kitchen",
+   "word": "ganache"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Une gandoura légère convient au désert.",
+   "exEn": "A light gandoura robe suits the desert.",
+   "gender": "f",
+   "gl": "gandoura robe",
+   "pos": "noun",
+   "topic": "travel",
+   "word": "gandoura"
+  },
+  {
+   "cefr": "C1",
+   "ex": "Un ganglion gonflé signale une infection.",
+   "exEn": "A swollen lymph node signals an infection.",
+   "gender": "m",
+   "gl": "lymph node, ganglion",
+   "pos": "noun",
+   "topic": "health",
+   "word": "ganglion"
+  },
+  {
+   "cefr": "C1",
+   "ex": "La gangrène exige un traitement urgent.",
+   "exEn": "Gangrene requires urgent treatment.",
+   "gender": "f",
+   "gl": "gangrene",
+   "pos": "noun",
+   "topic": "health",
+   "word": "gangrène"
+  }
+ ]
+}

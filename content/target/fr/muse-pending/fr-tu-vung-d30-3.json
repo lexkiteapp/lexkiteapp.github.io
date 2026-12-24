@@ -1,0 +1,5737 @@
+{
+ "v": 1,
+ "tl": "fr",
+ "status": "cho-dich",
+ "note": "Từ Muse (nạp bằng scripts/muse/ingest-lang-words.mjs), chờ CI điền gl 15 ngôn ngữ + IPA rồi chuyển thành core-NN.json. Không phải core-*.json nên app/test chưa nạp.",
+ "words": [
+  {
+   "word": "kangourou",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "kangaroo",
+   "ex": "Le kangourou saute très loin en un bond.",
+   "exEn": "The kangaroo jumps very far in one leap.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "kayak",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "kayak",
+   "ex": "Nous avons loué un kayak pour descendre la rivière.",
+   "exEn": "We rented a kayak to go down the river.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "kilogramme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "kilogram",
+   "ex": "Ce colis pèse presque un kilogramme entier.",
+   "exEn": "This parcel weighs almost a whole kilogram.",
+   "cefr": "B1",
+   "topic": "quantity"
+  },
+  {
+   "word": "kilt",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "kilt",
+   "ex": "Il portait un kilt lors de la fête écossaise.",
+   "exEn": "He wore a kilt at the Scottish party.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "kimono",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "kimono",
+   "ex": "Elle a acheté un kimono en soie bleue.",
+   "exEn": "She bought a blue silk kimono.",
+   "cefr": "B1",
+   "topic": "art"
+  },
+  {
+   "word": "kiosque",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "kiosk, newsstand",
+   "ex": "Elle achète son journal au kiosque du coin.",
+   "exEn": "She buys her newspaper at the corner kiosk.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "kiwi",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "kiwi fruit",
+   "ex": "Je mange un kiwi frais au petit déjeuner.",
+   "exEn": "I eat a fresh kiwi for breakfast.",
+   "cefr": "A2",
+   "topic": "food"
+  },
+  {
+   "word": "koala",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "koala",
+   "ex": "Le koala dort presque toute la journée.",
+   "exEn": "The koala sleeps almost all day.",
+   "cefr": "A2",
+   "topic": "nature"
+  },
+  {
+   "word": "là-haut",
+   "pos": "adv",
+   "gl": "up there",
+   "ex": "Regarde là-haut, un avion passe dans les nuages.",
+   "exEn": "Look up there, a plane is passing through the clouds.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "labourer",
+   "pos": "verb",
+   "gl": "to plough, to till",
+   "ex": "Le fermier laboure son champ au printemps.",
+   "exEn": "The farmer ploughs his field in spring.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "lâcheté",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "cowardice",
+   "ex": "Sa lâcheté a déçu tous ses anciens amis.",
+   "exEn": "His cowardice disappointed all his old friends.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "lacune",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "gap, shortcoming",
+   "ex": "Il comble ses lacunes en grammaire chaque soir.",
+   "exEn": "He fills his gaps in grammar every evening.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "laine",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "wool",
+   "ex": "Ce pull en laine tient très chaud en hiver.",
+   "exEn": "This wool sweater keeps you very warm in winter.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "laitier",
+   "pos": "adj",
+   "gl": "dairy",
+   "ex": "Les produits laitiers sont au fond du magasin.",
+   "exEn": "The dairy products are at the back of the shop.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "laminer",
+   "pos": "verb",
+   "gl": "to roll out, to laminate",
+   "ex": "On lamine la pâte avant de la découper.",
+   "exEn": "We roll out the dough before cutting it.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "languir",
+   "pos": "verb",
+   "gl": "to languish, to pine",
+   "ex": "Il languit loin de sa famille depuis des mois.",
+   "exEn": "He has been pining away from his family for months.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "largeur",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "width",
+   "ex": "La largeur de la porte suffit pour le canapé.",
+   "exEn": "The width of the door is enough for the sofa.",
+   "cefr": "B1",
+   "topic": "quantity"
+  },
+  {
+   "word": "latéral",
+   "pos": "adj",
+   "gl": "side, lateral",
+   "ex": "La porte latérale donne sur le petit jardin.",
+   "exEn": "The side door opens onto the small garden.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "laurier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "laurel, bay tree",
+   "ex": "Un laurier pousse près de la fenêtre de cuisine.",
+   "exEn": "A bay tree grows near the kitchen window.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "lavande",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "lavender",
+   "ex": "La lavande parfume tout le jardin en juillet.",
+   "exEn": "Lavender scents the whole garden in July.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "lecteur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "reader; player device",
+   "ex": "Chaque lecteur reçoit un marque-page gratuit.",
+   "exEn": "Each reader receives a free bookmark.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "légal",
+   "pos": "adj",
+   "gl": "legal, lawful",
+   "ex": "Ce contrat est parfaitement légal et signé.",
+   "exEn": "This contract is perfectly legal and signed.",
+   "cefr": "B1",
+   "topic": "law"
+  },
+  {
+   "word": "légèreté",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "lightness",
+   "ex": "Elle danse avec une légèreté étonnante.",
+   "exEn": "She dances with astonishing lightness.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "législatif",
+   "pos": "adj",
+   "gl": "legislative",
+   "ex": "Le pouvoir législatif vote les nouvelles lois.",
+   "exEn": "The legislative power votes on new laws.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "légitimer",
+   "pos": "verb",
+   "gl": "to legitimise, to justify",
+   "ex": "Ce vote légitime la décision du conseil.",
+   "exEn": "This vote legitimises the council's decision.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "légume",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "vegetable",
+   "ex": "Ce légume pousse bien dans notre jardin.",
+   "exEn": "This vegetable grows well in our garden.",
+   "cefr": "A2",
+   "topic": "food"
+  },
+  {
+   "word": "légumineuse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "legume, pulse",
+   "ex": "Cette légumineuse se conserve des mois au placard.",
+   "exEn": "This legume keeps for months in the cupboard.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "lentement",
+   "pos": "adv",
+   "gl": "slowly",
+   "ex": "Marchez lentement sur le sol mouillé, s'il vous plaît.",
+   "exEn": "Walk slowly on the wet floor, please.",
+   "cefr": "B1",
+   "topic": "movement"
+  },
+  {
+   "word": "lenteur",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "slowness",
+   "ex": "La lenteur du service agace les clients pressés.",
+   "exEn": "The slowness of the service annoys hurried customers.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "léser",
+   "pos": "verb",
+   "gl": "to harm, to wrong",
+   "ex": "Cette clause peut léser les petits clients.",
+   "exEn": "This clause can harm small customers.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "lésion",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "lesion, injury",
+   "ex": "La lésion au genou demande du repos complet.",
+   "exEn": "The knee injury requires complete rest.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "lessive",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "laundry; washing powder",
+   "ex": "Je fais une lessive tous les dimanches matin.",
+   "exEn": "I do a load of laundry every Sunday morning.",
+   "cefr": "A2",
+   "topic": "home"
+  },
+  {
+   "word": "lestement",
+   "pos": "adv",
+   "gl": "nimbly, briskly",
+   "ex": "Elle a sauté lestement par-dessus la flaque.",
+   "exEn": "She nimbly jumped over the puddle.",
+   "cefr": "B2",
+   "topic": "movement"
+  },
+  {
+   "word": "léthargie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "lethargy",
+   "ex": "Une grande léthargie suivit le repas copieux.",
+   "exEn": "Great lethargy followed the hearty meal.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "levier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "lever",
+   "ex": "Tirez le levier pour ouvrir la trappe.",
+   "exEn": "Pull the lever to open the hatch.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "lévrier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "greyhound",
+   "ex": "Le lévrier court plus vite que les autres chiens.",
+   "exEn": "The greyhound runs faster than the other dogs.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "levure",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "yeast",
+   "ex": "Ajoutez la levure à la farine tiède.",
+   "exEn": "Add the yeast to the warm flour.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "lexique",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "lexicon, glossary",
+   "ex": "Le lexique du manuel aide les débutants.",
+   "exEn": "The textbook glossary helps beginners.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "liasse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bundle, wad",
+   "ex": "Il a trouvé une liasse de billets anciens.",
+   "exEn": "He found a bundle of old banknotes.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "libéral",
+   "pos": "adj",
+   "gl": "liberal, generous",
+   "ex": "Il défend des idées libérales en économie.",
+   "exEn": "He defends liberal ideas in economics.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "libérer",
+   "pos": "verb",
+   "gl": "to free, to release",
+   "ex": "Ils ont libéré les otages sans violence.",
+   "exEn": "They freed the hostages without violence.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "librairie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bookshop",
+   "ex": "La librairie du quartier ferme à dix-neuf heures.",
+   "exEn": "The neighbourhood bookshop closes at seven in the evening.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "licence",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "licence; bachelor's degree",
+   "ex": "Elle prépare une licence de lettres modernes.",
+   "exEn": "She is studying for a degree in modern literature.",
+   "cefr": "B1",
+   "topic": "education"
+  },
+  {
+   "word": "licite",
+   "pos": "adj",
+   "gl": "lawful, permitted",
+   "ex": "Cette pratique est licite dans notre pays.",
+   "exEn": "This practice is lawful in our country.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "ligne",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "line",
+   "ex": "Tracez une ligne droite sous le titre.",
+   "exEn": "Draw a straight line under the title.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "limiter",
+   "pos": "verb",
+   "gl": "to limit, to restrict",
+   "ex": "Nous limitons les dépenses inutiles ce mois-ci.",
+   "exEn": "We are limiting unnecessary spending this month.",
+   "cefr": "B1",
+   "topic": "quantity"
+  },
+  {
+   "word": "limonade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "lemonade",
+   "ex": "Les enfants boivent une limonade bien fraîche.",
+   "exEn": "The children drink a nice cold lemonade.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "lin",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "linen; flax",
+   "ex": "Sa chemise en lin est parfaite pour l'été.",
+   "exEn": "His linen shirt is perfect for summer.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "linge",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "linen, laundry",
+   "ex": "Le linge propre sèche sur le balcon ensoleillé.",
+   "exEn": "The clean laundry is drying on the sunny balcony.",
+   "cefr": "B1",
+   "topic": "home"
+  },
+  {
+   "word": "lion",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "lion",
+   "ex": "Le lion dort à l'ombre du grand arbre.",
+   "exEn": "The lion sleeps in the shade of the big tree.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "lisse",
+   "pos": "adj",
+   "gl": "smooth, sleek",
+   "ex": "La surface lisse du bois brille au soleil.",
+   "exEn": "The smooth surface of the wood shines in the sun.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "liste",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "list",
+   "ex": "J'ai écrit la liste des courses sur un papier.",
+   "exEn": "I wrote the shopping list on a piece of paper.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "litige",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dispute, litigation",
+   "ex": "Le litige entre voisins dure depuis deux ans.",
+   "exEn": "The dispute between neighbours has lasted two years.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "littéral",
+   "pos": "adj",
+   "gl": "literal",
+   "ex": "Le sens littéral du mot est différent ici.",
+   "exEn": "The literal meaning of the word is different here.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "littérature",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "literature",
+   "ex": "Elle étudie la littérature française à l'université.",
+   "exEn": "She studies French literature at university.",
+   "cefr": "B1",
+   "topic": "art"
+  },
+  {
+   "word": "livret",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "booklet, savings book",
+   "ex": "Il dépose cent euros sur son livret chaque mois.",
+   "exEn": "He puts a hundred euros into his savings book each month.",
+   "cefr": "B1",
+   "topic": "finance"
+  },
+  {
+   "word": "locataire",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "tenant",
+   "ex": "Le nouveau locataire emménage samedi prochain.",
+   "exEn": "The new tenant moves in next Saturday.",
+   "cefr": "B1",
+   "topic": "home"
+  },
+  {
+   "word": "locomotive",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "locomotive, engine",
+   "ex": "La locomotive tire douze wagons de marchandises.",
+   "exEn": "The locomotive pulls twelve freight wagons.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "loge",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "box, lodge; dressing room",
+   "ex": "Nous avons réservé une loge pour l'opéra.",
+   "exEn": "We booked a box for the opera.",
+   "cefr": "B1",
+   "topic": "art"
+  },
+  {
+   "word": "loger",
+   "pos": "verb",
+   "gl": "to house, to accommodate",
+   "ex": "Cet hôtel peut loger cinquante voyageurs.",
+   "exEn": "This hotel can accommodate fifty travellers.",
+   "cefr": "B1",
+   "topic": "home"
+  },
+  {
+   "word": "logique",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "logic",
+   "ex": "Sa logique est claire et facile à suivre.",
+   "exEn": "His logic is clear and easy to follow.",
+   "cefr": "B1",
+   "topic": "logic"
+  },
+  {
+   "word": "logistique",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "logistics",
+   "ex": "La logistique du festival demande six mois.",
+   "exEn": "The festival logistics take six months.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "loin",
+   "pos": "adv",
+   "gl": "far, far away",
+   "ex": "La gare n'est pas loin de chez nous.",
+   "exEn": "The station is not far from our home.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "loisir",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "leisure, free-time activity",
+   "ex": "La lecture est son loisir préféré le soir.",
+   "exEn": "Reading is her favourite leisure activity in the evening.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "longtemps",
+   "pos": "adv",
+   "gl": "for a long time",
+   "ex": "Nous avons attendu longtemps devant le cinéma.",
+   "exEn": "We waited for a long time in front of the cinema.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "longuement",
+   "pos": "adv",
+   "gl": "at length, for long",
+   "ex": "Ils ont longuement discuté du nouveau projet.",
+   "exEn": "They discussed the new project at length.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "loquet",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "latch",
+   "ex": "Fermez le loquet de la porte du jardin.",
+   "exEn": "Close the latch on the garden door.",
+   "cefr": "B1",
+   "topic": "home"
+  },
+  {
+   "word": "lot",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "batch; prize, lot",
+   "ex": "Ce lot de livres sera vendu aux enchères.",
+   "exEn": "This lot of books will be sold at auction.",
+   "cefr": "B1",
+   "topic": "quantity"
+  },
+  {
+   "word": "loterie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "lottery",
+   "ex": "Il joue à la loterie une fois par mois.",
+   "exEn": "He plays the lottery once a month.",
+   "cefr": "B1",
+   "topic": "finance"
+  },
+  {
+   "word": "louable",
+   "pos": "adj",
+   "gl": "praiseworthy, commendable",
+   "ex": "Son effort louable mérite nos félicitations.",
+   "exEn": "His praiseworthy effort deserves our congratulations.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "louange",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "praise",
+   "ex": "Le film a reçu des louanges de la critique.",
+   "exEn": "The film received praise from the critics.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "loufoque",
+   "pos": "adj",
+   "gl": "zany, eccentric",
+   "ex": "Son idée loufoque a fait rire toute l'équipe.",
+   "exEn": "His zany idea made the whole team laugh.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "loup",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "wolf",
+   "ex": "Le loup hurle parfois la nuit dans la forêt.",
+   "exEn": "The wolf sometimes howls at night in the forest.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "lourd",
+   "pos": "adj",
+   "gl": "heavy",
+   "ex": "Ce sac est trop lourd pour un enfant.",
+   "exEn": "This bag is too heavy for a child.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "lourdement",
+   "pos": "adv",
+   "gl": "heavily",
+   "ex": "Il est tombé lourdement sur le trottoir mouillé.",
+   "exEn": "He fell heavily on the wet pavement.",
+   "cefr": "B1",
+   "topic": "movement"
+  },
+  {
+   "word": "lourdeur",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "heaviness",
+   "ex": "Une lourdeur étrange pesait sur la réunion.",
+   "exEn": "A strange heaviness weighed on the meeting.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "lubrifiant",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "lubricant",
+   "ex": "Appliquez un lubrifiant sur la chaîne du vélo.",
+   "exEn": "Apply a lubricant to the bicycle chain.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "lucarne",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "dormer window, skylight",
+   "ex": "La lucarne éclaire la petite chambre sous le toit.",
+   "exEn": "The dormer window lights the small attic room.",
+   "cefr": "B2",
+   "topic": "home"
+  },
+  {
+   "word": "lueur",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "gleam, glimmer",
+   "ex": "Une lueur pâle apparaissait à l'horizon lointain.",
+   "exEn": "A pale gleam appeared on the distant horizon.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "lugubre",
+   "pos": "adj",
+   "gl": "gloomy, dismal",
+   "ex": "La maison lugubre effrayait les enfants du village.",
+   "exEn": "The gloomy house frightened the village children.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "lumineux",
+   "pos": "adj",
+   "gl": "bright, luminous",
+   "ex": "Son appartement lumineux donne sur la place.",
+   "exEn": "His bright flat overlooks the square.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "lunaire",
+   "pos": "adj",
+   "gl": "lunar, moon",
+   "ex": "Le calendrier lunaire guide certaines fêtes.",
+   "exEn": "The lunar calendar guides certain festivals.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "lustre",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "chandelier; lustre",
+   "ex": "Un lustre en cristal pend au-dessus de la table.",
+   "exEn": "A crystal chandelier hangs above the table.",
+   "cefr": "B1",
+   "topic": "home"
+  },
+  {
+   "word": "lutter",
+   "pos": "verb",
+   "gl": "to fight, to struggle",
+   "ex": "Ils luttent contre la pauvreté dans leur ville.",
+   "exEn": "They fight against poverty in their town.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "luxueux",
+   "pos": "adj",
+   "gl": "luxurious",
+   "ex": "Cet hôtel luxueux possède un spa immense.",
+   "exEn": "This luxurious hotel has a huge spa.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "lycée",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "high school",
+   "ex": "Mon fils entre au lycée en septembre prochain.",
+   "exEn": "My son starts high school next September.",
+   "cefr": "A2",
+   "topic": "education"
+  },
+  {
+   "word": "lyrique",
+   "pos": "adj",
+   "gl": "lyrical, opera",
+   "ex": "La saison lyrique commence en octobre prochain.",
+   "exEn": "The opera season begins next October.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "mâcher",
+   "pos": "verb",
+   "gl": "to chew",
+   "ex": "Mâchez lentement pour bien digérer le repas.",
+   "exEn": "Chew slowly to digest the meal well.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "maçon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "bricklayer, mason",
+   "ex": "Le maçon répare le mur du jardin ce matin.",
+   "exEn": "The mason is repairing the garden wall this morning.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "magistral",
+   "pos": "adj",
+   "gl": "masterly, magistral",
+   "ex": "Son discours magistral a impressionné la salle.",
+   "exEn": "His masterly speech impressed the hall.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "maigre",
+   "pos": "adj",
+   "gl": "thin, skinny; lean",
+   "ex": "Il est devenu maigre après sa longue maladie.",
+   "exEn": "He became thin after his long illness.",
+   "cefr": "A2",
+   "topic": "health"
+  },
+  {
+   "word": "maigreur",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "thinness, leanness",
+   "ex": "Sa maigreur inquiète un peu sa famille.",
+   "exEn": "His thinness worries his family a little.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "maigrir",
+   "pos": "verb",
+   "gl": "to lose weight, to get thinner",
+   "ex": "Il a maigri de cinq kilos en deux mois.",
+   "exEn": "He lost five kilos in two months.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "maille",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "stitch, mesh",
+   "ex": "Une maille de son pull s'est défaite hier.",
+   "exEn": "A stitch in her sweater came undone yesterday.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "maillon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "link in a chain",
+   "ex": "Un maillon de la chaîne est complètement rouillé.",
+   "exEn": "One link of the chain is completely rusty.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "maintenir",
+   "pos": "verb",
+   "gl": "to maintain, to keep",
+   "ex": "Nous maintenons le contact avec nos voisins.",
+   "exEn": "We keep in touch with our neighbours.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "maintien",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "maintenance, upkeep",
+   "ex": "Le maintien du bâtiment coûte très cher.",
+   "exEn": "The upkeep of the building costs a lot.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "malaise",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "unease, discomfort",
+   "ex": "Un malaise s'est installé pendant la réunion.",
+   "exEn": "Unease settled in during the meeting.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "malchance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bad luck",
+   "ex": "Quelle malchance, le train est encore annulé !",
+   "exEn": "What bad luck, the train is cancelled again!",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "malhonnête",
+   "pos": "adj",
+   "gl": "dishonest",
+   "ex": "Un vendeur malhonnête a trompé plusieurs clients.",
+   "exEn": "A dishonest seller deceived several customers.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "malice",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mischief, malice",
+   "ex": "Ses yeux pétillaient de malice en souriant.",
+   "exEn": "His eyes sparkled with mischief as he smiled.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "malicieux",
+   "pos": "adj",
+   "gl": "mischievous",
+   "ex": "L'enfant malicieux cache les clés de son père.",
+   "exEn": "The mischievous child hides his father's keys.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "malin",
+   "pos": "adj",
+   "gl": "clever, cunning",
+   "ex": "C'est un garçon malin qui comprend vite.",
+   "exEn": "He is a clever boy who understands quickly.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "malle",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "trunk, suitcase",
+   "ex": "La vieille malle contient des lettres de famille.",
+   "exEn": "The old trunk contains family letters.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "malpoli",
+   "pos": "adj",
+   "gl": "rude, impolite",
+   "ex": "Il est malpoli de couper la parole aux autres.",
+   "exEn": "It is rude to interrupt other people.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "malsain",
+   "pos": "adj",
+   "gl": "unhealthy",
+   "ex": "Ce régime malsain fatigue le corps rapidement.",
+   "exEn": "This unhealthy diet tires the body quickly.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "maltraiter",
+   "pos": "verb",
+   "gl": "to mistreat, to ill-treat",
+   "ex": "Il ne faut jamais maltraiter les animaux.",
+   "exEn": "One must never mistreat animals.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "malveillance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "ill will, malice",
+   "ex": "Sa malveillance envers ses collègues est évidente.",
+   "exEn": "His ill will towards his colleagues is obvious.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "malveillant",
+   "pos": "adj",
+   "gl": "malicious, ill-intentioned",
+   "ex": "Un commentaire malveillant peut blesser durablement.",
+   "exEn": "A malicious comment can hurt for a long time.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "mammifère",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mammal",
+   "ex": "La baleine est un mammifère marin géant.",
+   "exEn": "The whale is a giant marine mammal.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "manchot",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "penguin",
+   "ex": "Le manchot nage avec une grande agilité.",
+   "exEn": "The penguin swims with great agility.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "mandarine",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mandarin, tangerine",
+   "ex": "Elle épluche une mandarine pour son goûter.",
+   "exEn": "She peels a mandarin for her snack.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "manette",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "controller, lever",
+   "ex": "La manette de la console ne répond plus.",
+   "exEn": "The console controller no longer responds.",
+   "cefr": "B1",
+   "topic": "tech"
+  },
+  {
+   "word": "maniable",
+   "pos": "adj",
+   "gl": "handy, easy to handle",
+   "ex": "Cet outil maniable convient aux débutants.",
+   "exEn": "This handy tool suits beginners.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "manie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mania, habit, craze",
+   "ex": "Sa manie de tout ranger amuse sa famille.",
+   "exEn": "His habit of tidying everything amuses his family.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "manier",
+   "pos": "verb",
+   "gl": "to handle, to wield",
+   "ex": "Apprenez à manier cet outil avec prudence.",
+   "exEn": "Learn to handle this tool with care.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "manipulation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "handling; manipulation",
+   "ex": "La manipulation des foules inquiète les journalistes.",
+   "exEn": "The manipulation of crowds worries journalists.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "manipuler",
+   "pos": "verb",
+   "gl": "to handle; to manipulate",
+   "ex": "Manipulez les verres fragiles avec douceur.",
+   "exEn": "Handle the fragile glasses gently.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "manivelle",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "crank, handle",
+   "ex": "Tournez la manivelle pour remonter le store.",
+   "exEn": "Turn the crank to raise the blind.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "mannequin",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "model; mannequin",
+   "ex": "Le mannequin présente la nouvelle collection.",
+   "exEn": "The model presents the new collection.",
+   "cefr": "B1",
+   "topic": "art"
+  },
+  {
+   "word": "manœuvrer",
+   "pos": "verb",
+   "gl": "to manoeuvre, to operate",
+   "ex": "Il manœuvre le bateau vers le petit port.",
+   "exEn": "He manoeuvres the boat towards the small harbour.",
+   "cefr": "B2",
+   "topic": "movement"
+  },
+  {
+   "word": "manoir",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "manor house",
+   "ex": "Le vieux manoir domine la vallée verdoyante.",
+   "exEn": "The old manor house overlooks the green valley.",
+   "cefr": "B1",
+   "topic": "home"
+  },
+  {
+   "word": "manque",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "lack, shortage",
+   "ex": "Le manque d'eau menace les récoltes d'été.",
+   "exEn": "The lack of water threatens the summer crops.",
+   "cefr": "B1",
+   "topic": "quantity"
+  },
+  {
+   "word": "manquement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "breach, failure",
+   "ex": "Ce manquement au règlement sera sanctionné.",
+   "exEn": "This breach of the rules will be punished.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "manufacture",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "factory, manufacture",
+   "ex": "La manufacture produit des tissus depuis 1900.",
+   "exEn": "The factory has produced fabrics since 1900.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "manutention",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "handling, warehousing",
+   "ex": "La manutention des colis commence à six heures.",
+   "exEn": "Parcel handling begins at six o'clock.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "marbré",
+   "pos": "adj",
+   "gl": "marbled",
+   "ex": "Le papier marbré orne la couverture du livre.",
+   "exEn": "Marbled paper decorates the book cover.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "marchandage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "haggling, bargaining",
+   "ex": "Le marchandage a duré presque une heure entière.",
+   "exEn": "The haggling lasted almost a whole hour.",
+   "cefr": "B2",
+   "topic": "finance"
+  },
+  {
+   "word": "marchander",
+   "pos": "verb",
+   "gl": "to haggle, to bargain",
+   "ex": "Elle aime marchander au marché du dimanche.",
+   "exEn": "She likes to haggle at the Sunday market.",
+   "cefr": "B1",
+   "topic": "finance"
+  },
+  {
+   "word": "marchandise",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "goods, merchandise",
+   "ex": "La marchandise arrive demain par camion frigorifique.",
+   "exEn": "The goods arrive tomorrow by refrigerated lorry.",
+   "cefr": "B1",
+   "topic": "finance"
+  },
+  {
+   "word": "marche",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "step; walk, hike",
+   "ex": "La première marche de l'escalier est cassée.",
+   "exEn": "The first step of the staircase is broken.",
+   "cefr": "A2",
+   "topic": "movement"
+  },
+  {
+   "word": "marchepied",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "step, running board",
+   "ex": "Utilisez le marchepied pour monter dans le train.",
+   "exEn": "Use the step to get into the train.",
+   "cefr": "B2",
+   "topic": "travel"
+  },
+  {
+   "word": "marécage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "marshland, swamp",
+   "ex": "Le marécage abrite des grenouilles et des hérons.",
+   "exEn": "The marshland is home to frogs and herons.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "marginal",
+   "pos": "adj",
+   "gl": "marginal, fringe",
+   "ex": "Ce parti marginal obtient peu de voix aux élections.",
+   "exEn": "This fringe party gets few votes in elections.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "marguerite",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "daisy",
+   "ex": "Une marguerite blanche pousse près du chemin.",
+   "exEn": "A white daisy grows near the path.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "marinade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "marinade",
+   "ex": "La marinade parfume le poulet toute la nuit.",
+   "exEn": "The marinade flavours the chicken all night.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "mariner",
+   "pos": "verb",
+   "gl": "to marinate",
+   "ex": "Laissez mariner la viande deux heures au frais.",
+   "exEn": "Leave the meat to marinate for two hours in the fridge.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "marital",
+   "pos": "adj",
+   "gl": "marital, married",
+   "ex": "Leur vie maritale semble paisible et heureuse.",
+   "exEn": "Their married life seems peaceful and happy.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "maritime",
+   "pos": "adj",
+   "gl": "maritime, sea",
+   "ex": "Le transport maritime reste moins cher que l'avion.",
+   "exEn": "Sea transport remains cheaper than flying.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "marmelade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "marmalade, jam",
+   "ex": "Elle tartine sa marmelade d'orange sur du pain.",
+   "exEn": "She spreads her orange marmalade on bread.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "marmite",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "cooking pot",
+   "ex": "La soupe mijote doucement dans la marmite.",
+   "exEn": "The soup simmers gently in the cooking pot.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "marmonner",
+   "pos": "verb",
+   "gl": "to mutter, to mumble",
+   "ex": "Il marmonne des excuses en regardant le sol.",
+   "exEn": "He mutters excuses while looking at the floor.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "marmotte",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "marmot",
+   "ex": "La marmotte siffle pour avertir ses petits.",
+   "exEn": "The marmot whistles to warn its young.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "marquant",
+   "pos": "adj",
+   "gl": "striking, memorable",
+   "ex": "Ce voyage marquant a changé sa vision du monde.",
+   "exEn": "This memorable trip changed his view of the world.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "marquer",
+   "pos": "verb",
+   "gl": "to mark, to score",
+   "ex": "Marquez la page avec un petit signet rouge.",
+   "exEn": "Mark the page with a small red bookmark.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "marqueur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "marker pen; scorer",
+   "ex": "Écrivez le titre au marqueur noir épais.",
+   "exEn": "Write the title with a thick black marker.",
+   "cefr": "B1",
+   "topic": "education"
+  },
+  {
+   "word": "marraine",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "godmother",
+   "ex": "Sa marraine lui offre un livre chaque Noël.",
+   "exEn": "Her godmother gives her a book every Christmas.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "masque",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mask",
+   "ex": "Les enfants portent un masque pour le carnaval.",
+   "exEn": "The children wear a mask for carnival.",
+   "cefr": "B1",
+   "topic": "art"
+  },
+  {
+   "word": "masquer",
+   "pos": "verb",
+   "gl": "to mask, to hide",
+   "ex": "Un rideau masque la fenêtre de la cuisine.",
+   "exEn": "A curtain hides the kitchen window.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "masser",
+   "pos": "verb",
+   "gl": "to massage; to gather",
+   "ex": "Elle masse doucement les épaules de sa mère.",
+   "exEn": "She gently massages her mother's shoulders.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "massif",
+   "pos": "adj",
+   "gl": "massive, solid",
+   "ex": "Un mur massif entoure le vieux château fort.",
+   "exEn": "A massive wall surrounds the old castle.",
+   "cefr": "B1",
+   "topic": "quantity"
+  },
+  {
+   "word": "massivement",
+   "pos": "adv",
+   "gl": "massively, in large numbers",
+   "ex": "Les habitants ont massivement voté dimanche dernier.",
+   "exEn": "Residents voted in large numbers last Sunday.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "matelot",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "sailor",
+   "ex": "Le matelot nettoie le pont du navire chaque matin.",
+   "exEn": "The sailor cleans the ship's deck every morning.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "maternel",
+   "pos": "adj",
+   "gl": "maternal, motherly",
+   "ex": "Son ton maternel rassure les petits enfants.",
+   "exEn": "Her motherly tone reassures the small children.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "maternité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "maternity; maternity ward",
+   "ex": "Elle travaille à la maternité de l'hôpital central.",
+   "exEn": "She works in the maternity ward of the central hospital.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "matinée",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "morning",
+   "ex": "Nous passerons la matinée au musée d'art moderne.",
+   "exEn": "We will spend the morning at the modern art museum.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "matraque",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "baton, truncheon",
+   "ex": "Le policier porte une matraque à sa ceinture.",
+   "exEn": "The policeman carries a baton on his belt.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "matrice",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "matrix, mould",
+   "ex": "La matrice sert à fabriquer des pièces identiques.",
+   "exEn": "The mould is used to make identical parts.",
+   "cefr": "B2",
+   "topic": "tech"
+  },
+  {
+   "word": "maturité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "maturity, ripeness",
+   "ex": "Sa maturité impressionne ses professeurs depuis longtemps.",
+   "exEn": "His maturity has long impressed his teachers.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "maudire",
+   "pos": "verb",
+   "gl": "to curse",
+   "ex": "Il maudit la pluie qui gâche son pique-nique.",
+   "exEn": "He curses the rain that spoils his picnic.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "maussade",
+   "pos": "adj",
+   "gl": "sullen, gloomy",
+   "ex": "Son humeur maussade rend la soirée pesante.",
+   "exEn": "His sullen mood makes the evening heavy.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "mauvais",
+   "pos": "adj",
+   "gl": "bad, poor",
+   "ex": "Le temps est mauvais depuis trois jours.",
+   "exEn": "The weather has been bad for three days.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "maximal",
+   "pos": "adj",
+   "gl": "maximum, maximal",
+   "ex": "La vitesse maximale est limitée sur cette route.",
+   "exEn": "The maximum speed is limited on this road.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "maxime",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "maxim, saying",
+   "ex": "Cette maxime ancienne guide encore ses choix.",
+   "exEn": "This old maxim still guides his choices.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "mazout",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "fuel oil",
+   "ex": "La chaudière au mazout chauffe toute la maison.",
+   "exEn": "The oil boiler heats the whole house.",
+   "cefr": "B2",
+   "topic": "home"
+  },
+  {
+   "word": "mécanicien",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mechanic",
+   "ex": "Le mécanicien répare notre voiture depuis hier.",
+   "exEn": "The mechanic has been repairing our car since yesterday.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "méchamment",
+   "pos": "adv",
+   "gl": "wickedly, nastily",
+   "ex": "Il a méchamment répandu une fausse rumeur.",
+   "exEn": "He nastily spread a false rumour.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "méchanceté",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "wickedness, nastiness",
+   "ex": "Sa méchanceté gratuite blesse tout le monde.",
+   "exEn": "His gratuitous nastiness hurts everyone.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "mèche",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "wick; lock of hair; drill bit",
+   "ex": "Une mèche blonde tombe sur son front pâle.",
+   "exEn": "A blond lock of hair falls on her pale forehead.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "méconnaître",
+   "pos": "verb",
+   "gl": "to disregard, to fail to recognise",
+   "ex": "Il méconnaît les efforts de toute son équipe.",
+   "exEn": "He disregards the efforts of his whole team.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "mécontent",
+   "pos": "adj",
+   "gl": "displeased, dissatisfied",
+   "ex": "Les clients mécontents demandent un remboursement rapide.",
+   "exEn": "Dissatisfied customers are asking for a quick refund.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "mécontentement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "discontent, dissatisfaction",
+   "ex": "Le mécontentement grandit parmi les employés fatigués.",
+   "exEn": "Discontent is growing among the tired employees.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "médaillon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "medallion, locket",
+   "ex": "Elle porte un médaillon en argent autour du cou.",
+   "exEn": "She wears a silver locket around her neck.",
+   "cefr": "B1",
+   "topic": "art"
+  },
+  {
+   "word": "média",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "media outlet, medium",
+   "ex": "Ce média local couvre les événements du quartier.",
+   "exEn": "This local media outlet covers neighbourhood events.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "médian",
+   "pos": "adj",
+   "gl": "median, middle",
+   "ex": "Le revenu médian augmente lentement chaque année.",
+   "exEn": "The median income rises slowly each year.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "médiateur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mediator",
+   "ex": "Un médiateur aide les deux parties à dialoguer.",
+   "exEn": "A mediator helps the two sides to talk.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "médiation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mediation",
+   "ex": "La médiation a permis d'éviter un long procès.",
+   "exEn": "Mediation made it possible to avoid a long trial.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "médical",
+   "pos": "adj",
+   "gl": "medical",
+   "ex": "Un certificat médical est exigé pour le sport.",
+   "exEn": "A medical certificate is required for sport.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "médiocrité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mediocrity",
+   "ex": "La médiocrité du service déçoit les voyageurs.",
+   "exEn": "The mediocrity of the service disappoints travellers.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "médire",
+   "pos": "verb",
+   "gl": "to speak ill, to slander",
+   "ex": "Il médit de ses voisins sans aucune preuve.",
+   "exEn": "He speaks ill of his neighbours without any proof.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "méditation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "meditation",
+   "ex": "La méditation du matin calme son esprit agité.",
+   "exEn": "Morning meditation calms his restless mind.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "méditer",
+   "pos": "verb",
+   "gl": "to meditate, to ponder",
+   "ex": "Elle médite dix minutes avant de commencer sa journée.",
+   "exEn": "She meditates for ten minutes before starting her day.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "médium",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "medium, psychic",
+   "ex": "Le médium prétend parler aux esprits des morts.",
+   "exEn": "The psychic claims to speak to the spirits of the dead.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "méfait",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "misdeed, harmful effect",
+   "ex": "Les méfaits de la pollution sont bien connus.",
+   "exEn": "The harmful effects of pollution are well known.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "méfiance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "distrust, wariness",
+   "ex": "Sa méfiance envers les inconnus est ancienne.",
+   "exEn": "His distrust of strangers is long-standing.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "méfiant",
+   "pos": "adj",
+   "gl": "distrustful, wary",
+   "ex": "Le chat méfiant observe les visiteurs de loin.",
+   "exEn": "The wary cat watches visitors from afar.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "mégaphone",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "megaphone",
+   "ex": "Elle annonce le départ au mégaphone sur la place.",
+   "exEn": "She announces the departure by megaphone in the square.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "mégarde",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "inadvertence, oversight",
+   "ex": "Par mégarde, il a envoyé le message au mauvais groupe.",
+   "exEn": "Inadvertently, he sent the message to the wrong group.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "mégot",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "cigarette butt",
+   "ex": "Un mégot traîne près de l'entrée du café.",
+   "exEn": "A cigarette butt lies near the cafe entrance.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "mélancolique",
+   "pos": "adj",
+   "gl": "melancholic, melancholy",
+   "ex": "Une musique mélancolique accompagne le film lent.",
+   "exEn": "Melancholy music accompanies the slow film.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "mélanger",
+   "pos": "verb",
+   "gl": "to mix, to blend",
+   "ex": "Mélangez la farine et le sucre dans un grand bol.",
+   "exEn": "Mix the flour and sugar in a large bowl.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "mêlée",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "scrum, melee",
+   "ex": "La mêlée devant la porte a duré quelques minutes.",
+   "exEn": "The scrum in front of the door lasted a few minutes.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "mêler",
+   "pos": "verb",
+   "gl": "to mix, to involve",
+   "ex": "Ne mêlez pas vos affaires personnelles au travail.",
+   "exEn": "Do not mix your personal affairs with work.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "mélodieux",
+   "pos": "adj",
+   "gl": "melodious, tuneful",
+   "ex": "Sa voix mélodieuse enchante le public entier.",
+   "exEn": "Her melodious voice enchants the whole audience.",
+   "cefr": "B1",
+   "topic": "art"
+  },
+  {
+   "word": "mélodrame",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "melodrama",
+   "ex": "Ce mélodrame ancien fait pleurer les spectateurs.",
+   "exEn": "This old melodrama makes spectators cry.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "membrane",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "membrane",
+   "ex": "La membrane protège les cellules du corps humain.",
+   "exEn": "The membrane protects the cells of the human body.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "mémoriser",
+   "pos": "verb",
+   "gl": "to memorise",
+   "ex": "Elle mémorise dix mots nouveaux chaque jour.",
+   "exEn": "She memorises ten new words every day.",
+   "cefr": "B1",
+   "topic": "education"
+  },
+  {
+   "word": "menaçant",
+   "pos": "adj",
+   "gl": "threatening, menacing",
+   "ex": "Un nuage menaçant approche au-dessus des collines.",
+   "exEn": "A threatening cloud is approaching over the hills.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "ménage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "household; housework",
+   "ex": "Le ménage du samedi prend deux heures environ.",
+   "exEn": "Saturday housework takes about two hours.",
+   "cefr": "B1",
+   "topic": "home"
+  },
+  {
+   "word": "ménager",
+   "pos": "verb",
+   "gl": "to spare, to treat carefully",
+   "ex": "Ménagez vos forces pour la longue randonnée.",
+   "exEn": "Save your strength for the long hike.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "mendiant",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "beggar",
+   "ex": "Un mendiant demande quelques pièces près de la gare.",
+   "exEn": "A beggar asks for a few coins near the station.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "mendier",
+   "pos": "verb",
+   "gl": "to beg",
+   "ex": "Il mendie devant la boulangerie chaque matin.",
+   "exEn": "He begs in front of the bakery every morning.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "menottes",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "handcuffs",
+   "ex": "Le policier lui a passé les menottes aux poignets.",
+   "exEn": "The policeman put handcuffs on his wrists.",
+   "cefr": "B1",
+   "topic": "law"
+  },
+  {
+   "word": "mensonger",
+   "pos": "adj",
+   "gl": "false, lying",
+   "ex": "Cette publicité mensongère trompe les consommateurs.",
+   "exEn": "This false advertising deceives consumers.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "mentalité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mentality, mindset",
+   "ex": "La mentalité des jeunes change avec les réseaux sociaux.",
+   "exEn": "Young people's mindset changes with social networks.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "menthe",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mint",
+   "ex": "La menthe fraîche parfume la salade d'été.",
+   "exEn": "Fresh mint flavours the summer salad.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "mentionner",
+   "pos": "verb",
+   "gl": "to mention",
+   "ex": "Mentionnez votre nom dans le courriel de candidature.",
+   "exEn": "Mention your name in the application email.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "mentor",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mentor",
+   "ex": "Son mentor le guide dans ses débuts professionnels.",
+   "exEn": "His mentor guides him in his professional beginnings.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "menu",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "menu",
+   "ex": "Le serveur nous apporte le menu du jour.",
+   "exEn": "The waiter brings us the menu of the day.",
+   "cefr": "A2",
+   "topic": "food"
+  },
+  {
+   "word": "menuiserie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "carpentry, joinery",
+   "ex": "L'atelier de menuiserie sent bon le bois frais.",
+   "exEn": "The carpentry workshop smells of fresh wood.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "menuisier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "carpenter, joiner",
+   "ex": "Le menuisier fabrique une table en chêne massif.",
+   "exEn": "The carpenter makes a solid oak table.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "mépris",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "contempt, scorn",
+   "ex": "Son mépris pour les règles agace ses collègues.",
+   "exEn": "His contempt for the rules annoys his colleagues.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "méprisable",
+   "pos": "adj",
+   "gl": "despicable, contemptible",
+   "ex": "Un acte méprisable ne mérite aucune excuse.",
+   "exEn": "A despicable act deserves no excuse.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "méprisant",
+   "pos": "adj",
+   "gl": "scornful, contemptuous",
+   "ex": "Son sourire méprisant a vexé la jeune stagiaire.",
+   "exEn": "His scornful smile upset the young intern.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "mépriser",
+   "pos": "verb",
+   "gl": "to despise, to scorn",
+   "ex": "Elle méprise les mensonges et les faux-semblants.",
+   "exEn": "She despises lies and pretence.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "mer",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "sea",
+   "ex": "Les enfants jouent près de la mer calme.",
+   "exEn": "The children play near the calm sea.",
+   "cefr": "A2",
+   "topic": "nature"
+  },
+  {
+   "word": "mercenaire",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mercenary",
+   "ex": "Le mercenaire combat pour celui qui le paie.",
+   "exEn": "The mercenary fights for whoever pays him.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "mercerie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "haberdashery, sewing shop",
+   "ex": "La mercerie vend des boutons de toutes les couleurs.",
+   "exEn": "The sewing shop sells buttons of all colours.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "mercure",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mercury",
+   "ex": "Le mercure est un métal liquide et toxique.",
+   "exEn": "Mercury is a liquid and toxic metal.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "méridional",
+   "pos": "adj",
+   "gl": "southern",
+   "ex": "Le climat méridional attire de nombreux retraités.",
+   "exEn": "The southern climate attracts many retirees.",
+   "cefr": "B1",
+   "topic": "travel"
+  },
+  {
+   "word": "mérite",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "merit, worth",
+   "ex": "Son mérite principal est sa grande patience.",
+   "exEn": "His main merit is his great patience.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "merveilleux",
+   "pos": "adj",
+   "gl": "wonderful, marvellous",
+   "ex": "Nous avons passé un week-end merveilleux à la campagne.",
+   "exEn": "We had a wonderful weekend in the countryside.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "mésaventure",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mishap, misadventure",
+   "ex": "Sa mésaventure en train nous a fait rire.",
+   "exEn": "His mishap on the train made us laugh.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "mésentente",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "disagreement, discord",
+   "ex": "Une mésentente durable divise les deux frères.",
+   "exEn": "Lasting discord divides the two brothers.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "mesquin",
+   "pos": "adj",
+   "gl": "petty, mean",
+   "ex": "Un esprit mesquin refuse tout partage généreux.",
+   "exEn": "A petty mind refuses all generous sharing.",
+   "cefr": "B1",
+   "topic": "feelings"
+  },
+  {
+   "word": "message",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "message",
+   "ex": "Je vous envoie un message dès mon arrivée.",
+   "exEn": "I will send you a message as soon as I arrive.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "messager",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "messenger",
+   "ex": "Le messager apporte une lettre urgente au directeur.",
+   "exEn": "The messenger brings an urgent letter to the director.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "messagerie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "messaging service, inbox",
+   "ex": "Sa messagerie contient cinquante courriels non lus.",
+   "exEn": "His inbox contains fifty unread emails.",
+   "cefr": "B1",
+   "topic": "media"
+  },
+  {
+   "word": "messe",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mass, church service",
+   "ex": "La messe du dimanche rassemble tout le village.",
+   "exEn": "Sunday mass brings together the whole village.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "mesuré",
+   "pos": "adj",
+   "gl": "measured, moderate",
+   "ex": "Sa réponse mesurée a calmé le débat houleux.",
+   "exEn": "His measured reply calmed the heated debate.",
+   "cefr": "B1",
+   "topic": "quantity"
+  },
+  {
+   "word": "métaphorique",
+   "pos": "adj",
+   "gl": "metaphorical",
+   "ex": "Son récit métaphorique cache une critique sociale.",
+   "exEn": "His metaphorical tale hides a social criticism.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "météorite",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "meteorite",
+   "ex": "Une météorite a traversé le ciel hier soir.",
+   "exEn": "A meteorite crossed the sky last night.",
+   "cefr": "C1",
+   "topic": "nature"
+  },
+  {
+   "word": "méthodique",
+   "pos": "adj",
+   "gl": "methodical",
+   "ex": "Une approche méthodique évite beaucoup d'erreurs.",
+   "exEn": "A methodical approach avoids many mistakes.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "méthodiquement",
+   "pos": "adv",
+   "gl": "methodically",
+   "ex": "Elle classe méthodiquement chaque document reçu.",
+   "exEn": "She methodically files every document received.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "métrage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "footage; measurement in metres",
+   "ex": "Le métrage du film dépasse deux heures entières.",
+   "exEn": "The film footage exceeds two whole hours.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "mètre",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "metre",
+   "ex": "La table mesure un mètre de large.",
+   "exEn": "The table is one metre wide.",
+   "cefr": "A2",
+   "topic": "quantity"
+  },
+  {
+   "word": "métrique",
+   "pos": "adj",
+   "gl": "metric",
+   "ex": "Le système métrique est utilisé dans ce pays.",
+   "exEn": "The metric system is used in this country.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "métro",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "underground, subway",
+   "ex": "Je prends le métro pour aller au travail.",
+   "exEn": "I take the underground to go to work.",
+   "cefr": "A2",
+   "topic": "travel"
+  },
+  {
+   "word": "métropole",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "metropolis, major city",
+   "ex": "Cette métropole attire les jeunes diplômés du pays.",
+   "exEn": "This metropolis attracts the country's young graduates.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "métropolitain",
+   "pos": "adj",
+   "gl": "metropolitan",
+   "ex": "Le réseau métropolitain compte quatorze lignes de métro.",
+   "exEn": "The metropolitan network has fourteen underground lines.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "mets",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "dish, course",
+   "ex": "Ce mets raffiné demande trois heures de préparation.",
+   "exEn": "This refined dish takes three hours to prepare.",
+   "cefr": "B2",
+   "topic": "food"
+  },
+  {
+   "word": "meuble",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "piece of furniture",
+   "ex": "Ce meuble en bois vient de ma grand-mère.",
+   "exEn": "This wooden piece of furniture comes from my grandmother.",
+   "cefr": "A2",
+   "topic": "home"
+  },
+  {
+   "word": "meugler",
+   "pos": "verb",
+   "gl": "to moo, to bellow",
+   "ex": "Les vaches meuglent dans le pré au crépuscule.",
+   "exEn": "The cows moo in the meadow at dusk.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "meule",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "millstone; haystack",
+   "ex": "La meule de foin attend le tracteur du fermier.",
+   "exEn": "The haystack awaits the farmer's tractor.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "meunier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "miller",
+   "ex": "Le meunier moud le blé pour tout le village.",
+   "exEn": "The miller grinds wheat for the whole village.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "meurtrir",
+   "pos": "verb",
+   "gl": "to bruise, to batter",
+   "ex": "La chute a meurtri son épaule gauche hier.",
+   "exEn": "The fall bruised his left shoulder yesterday.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "meurtrissure",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bruise",
+   "ex": "Une meurtrissure bleue marque son bras droit.",
+   "exEn": "A blue bruise marks his right arm.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "microscopique",
+   "pos": "adj",
+   "gl": "microscopic",
+   "ex": "Des algues microscopiques colorent l'eau du lac.",
+   "exEn": "Microscopic algae colour the lake water.",
+   "cefr": "C1",
+   "topic": "quantity"
+  },
+  {
+   "word": "midi",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "midday, noon",
+   "ex": "Nous déjeunons ensemble à midi précises.",
+   "exEn": "We have lunch together at noon sharp.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "miel",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "honey",
+   "ex": "Elle met du miel dans son thé chaud.",
+   "exEn": "She puts honey in her hot tea.",
+   "cefr": "A2",
+   "topic": "food"
+  },
+  {
+   "word": "mieux",
+   "pos": "adv",
+   "gl": "better",
+   "ex": "Il parle français mieux que l'an dernier.",
+   "exEn": "He speaks French better than last year.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "militant",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "activist, campaigner",
+   "ex": "Chaque militant distribue des tracts au marché.",
+   "exEn": "Each activist hands out leaflets at the market.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "militer",
+   "pos": "verb",
+   "gl": "to campaign, to be active",
+   "ex": "Elle milite pour la protection des forêts anciennes.",
+   "exEn": "She campaigns for the protection of old forests.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "millénaire",
+   "pos": "adj",
+   "gl": "thousand-year-old, millennial",
+   "ex": "Une tradition millénaire unit les habitants du village.",
+   "exEn": "A thousand-year-old tradition unites the village inhabitants.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "milligramme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "milligram",
+   "ex": "La dose contient cinq milligrammes de vitamine.",
+   "exEn": "The dose contains five milligrams of vitamin.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "millimètre",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "millimetre",
+   "ex": "Un millimètre de pluie est tombé cette nuit.",
+   "exEn": "One millimetre of rain fell last night.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "millionnaire",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "millionaire",
+   "ex": "Le millionnaire finance une école dans son village natal.",
+   "exEn": "The millionaire funds a school in his home village.",
+   "cefr": "B2",
+   "topic": "finance"
+  },
+  {
+   "word": "mimique",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "facial expression, mimicry",
+   "ex": "Sa mimique surprise a fait rire toute la classe.",
+   "exEn": "His surprised facial expression made the whole class laugh.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "minable",
+   "pos": "adj",
+   "gl": "shabby, pathetic",
+   "ex": "Ce résultat minable déçoit tous les supporters.",
+   "exEn": "This pathetic result disappoints all the supporters.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "minceur",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "slimness, thinness",
+   "ex": "La minceur extrême des mannequins inquiète les médecins.",
+   "exEn": "The extreme thinness of models worries doctors.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "mincir",
+   "pos": "verb",
+   "gl": "to slim down, to thin",
+   "ex": "Elle a minci grâce à la marche quotidienne.",
+   "exEn": "She slimmed down thanks to daily walking.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "miner",
+   "pos": "verb",
+   "gl": "to mine; to undermine",
+   "ex": "La corruption mine la confiance des citoyens.",
+   "exEn": "Corruption undermines citizens' trust.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "minerai",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "ore",
+   "ex": "Le minerai de fer arrive par train chaque semaine.",
+   "exEn": "Iron ore arrives by train every week.",
+   "cefr": "C1",
+   "topic": "nature"
+  },
+  {
+   "word": "minéral",
+   "pos": "adj",
+   "gl": "mineral",
+   "ex": "Cette eau minérale contient beaucoup de calcium.",
+   "exEn": "This mineral water contains a lot of calcium.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "mineur",
+   "pos": "adj",
+   "gl": "minor, lesser; underage",
+   "ex": "Un incident mineur a retardé le train de nuit.",
+   "exEn": "A minor incident delayed the night train.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "miniature",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "miniature",
+   "ex": "Cette miniature représente un port au siècle dernier.",
+   "exEn": "This miniature depicts a harbour in the last century.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "minimal",
+   "pos": "adj",
+   "gl": "minimal",
+   "ex": "Le risque minimal ne doit pas nous arrêter.",
+   "exEn": "The minimal risk must not stop us.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "minimiser",
+   "pos": "verb",
+   "gl": "to minimise, to play down",
+   "ex": "Ne minimisez pas la gravité de cette erreur.",
+   "exEn": "Do not play down the seriousness of this mistake.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "minoritaire",
+   "pos": "adj",
+   "gl": "minority",
+   "ex": "Un groupe minoritaire demande plus de représentation.",
+   "exEn": "A minority group is asking for more representation.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "minorité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "minority",
+   "ex": "La minorité linguistique défend ses écoles locales.",
+   "exEn": "The linguistic minority defends its local schools.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "minuit",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "midnight",
+   "ex": "Le train arrive à minuit à la gare.",
+   "exEn": "The train arrives at midnight at the station.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "minutie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "meticulousness, care",
+   "ex": "Elle prépare le dossier avec une grande minutie.",
+   "exEn": "She prepares the file with great meticulousness.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "minutieusement",
+   "pos": "adv",
+   "gl": "meticulously",
+   "ex": "Il a minutieusement vérifié chaque chiffre du rapport.",
+   "exEn": "He meticulously checked every figure in the report.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "miraculeux",
+   "pos": "adj",
+   "gl": "miraculous",
+   "ex": "Sa guérison miraculeuse étonne même les médecins.",
+   "exEn": "His miraculous recovery amazes even the doctors.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "mirage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mirage, illusion",
+   "ex": "Un mirage tremblait au-dessus du sable brûlant.",
+   "exEn": "A mirage shimmered above the burning sand.",
+   "cefr": "C1",
+   "topic": "nature"
+  },
+  {
+   "word": "miroir",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mirror",
+   "ex": "Elle se regarde dans le miroir avant de sortir.",
+   "exEn": "She looks at herself in the mirror before going out.",
+   "cefr": "A2",
+   "topic": "home"
+  },
+  {
+   "word": "miroiter",
+   "pos": "verb",
+   "gl": "to shimmer, to glisten",
+   "ex": "Le lac miroitait sous le soleil du matin.",
+   "exEn": "The lake shimmered under the morning sun.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "mise",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "putting, placing; stake",
+   "ex": "Sa mise de départ était de cinquante euros.",
+   "exEn": "His initial stake was fifty euros.",
+   "cefr": "B2",
+   "topic": "finance"
+  },
+  {
+   "word": "miser",
+   "pos": "verb",
+   "gl": "to bet, to bank on",
+   "ex": "Ils misent sur la croissance du commerce en ligne.",
+   "exEn": "They are banking on the growth of online trade.",
+   "cefr": "B2",
+   "topic": "finance"
+  },
+  {
+   "word": "misérable",
+   "pos": "adj",
+   "gl": "miserable, wretched",
+   "ex": "Un salaire misérable ne suffit pas pour vivre.",
+   "exEn": "A miserable wage is not enough to live on.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "misère",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "poverty, misery",
+   "ex": "La misère touche encore de nombreuses familles rurales.",
+   "exEn": "Poverty still affects many rural families.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "miséricorde",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mercy, compassion",
+   "ex": "Il implore la miséricorde du juge pour son frère.",
+   "exEn": "He begs the judge's mercy for his brother.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "missile",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "missile",
+   "ex": "Le missile a été intercepté au-dessus de la mer.",
+   "exEn": "The missile was intercepted over the sea.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "mission",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mission, assignment",
+   "ex": "Sa mission consiste à former les nouveaux employés.",
+   "exEn": "His assignment is to train the new employees.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "missionnaire",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "missionary",
+   "ex": "Le missionnaire a vécu vingt ans dans ce village.",
+   "exEn": "The missionary lived twenty years in this village.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "missive",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "missive, letter",
+   "ex": "Une longue missive attendait sur son bureau fermé.",
+   "exEn": "A long missive was waiting on his closed desk.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "mitiger",
+   "pos": "verb",
+   "gl": "to mitigate, to temper",
+   "ex": "Ces mesures mitigent les effets de la sécheresse.",
+   "exEn": "These measures mitigate the effects of the drought.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "mitoyen",
+   "pos": "adj",
+   "gl": "shared, party-wall",
+   "ex": "Le mur mitoyen sépare les deux maisons voisines.",
+   "exEn": "The shared wall separates the two neighbouring houses.",
+   "cefr": "C1",
+   "topic": "home"
+  },
+  {
+   "word": "mitraille",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "grapeshot, machine-gun fire",
+   "ex": "La mitraille a criblé la façade du bâtiment.",
+   "exEn": "Machine-gun fire riddled the building facade.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "mitrailler",
+   "pos": "verb",
+   "gl": "to machine-gun; to bombard",
+   "ex": "Les journalistes le mitraillent de questions difficiles.",
+   "exEn": "Journalists bombard him with difficult questions.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "mixage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mixing, sound mixing",
+   "ex": "Le mixage du film se termine cette semaine.",
+   "exEn": "The film's sound mixing finishes this week.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "mixité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "diversity, coeducation",
+   "ex": "La mixité sociale enrichit les écoles du quartier.",
+   "exEn": "Social diversity enriches the neighbourhood schools.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "mixte",
+   "pos": "adj",
+   "gl": "mixed, coeducational",
+   "ex": "Cette école mixte accueille filles et garçons ensemble.",
+   "exEn": "This coeducational school welcomes girls and boys together.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "mobile",
+   "pos": "adj",
+   "gl": "mobile, movable",
+   "ex": "Un bureau mobile facilite le travail à distance.",
+   "exEn": "A mobile office makes remote work easier.",
+   "cefr": "B2",
+   "topic": "movement"
+  },
+  {
+   "word": "mobilier",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "furniture",
+   "ex": "Le mobilier ancien sera vendu avec la maison.",
+   "exEn": "The old furniture will be sold with the house.",
+   "cefr": "B2",
+   "topic": "home"
+  },
+  {
+   "word": "mobilisation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mobilisation",
+   "ex": "La mobilisation des habitants a sauvé la bibliothèque.",
+   "exEn": "Residents' mobilisation saved the library.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "mobiliser",
+   "pos": "verb",
+   "gl": "to mobilise, to rally",
+   "ex": "Le maire mobilise les bénévoles pour le nettoyage.",
+   "exEn": "The mayor is mobilising volunteers for the clean-up.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "mobilité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mobility",
+   "ex": "La mobilité douce transforme les centres-villes européens.",
+   "exEn": "Soft mobility is transforming European city centres.",
+   "cefr": "B2",
+   "topic": "movement"
+  },
+  {
+   "word": "modalité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "modality, procedure",
+   "ex": "Chaque modalité de paiement est expliquée ici.",
+   "exEn": "Each payment procedure is explained here.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "mode",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "fashion; mode, way",
+   "ex": "La mode change vite mais le style reste.",
+   "exEn": "Fashion changes fast but style remains.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "modeler",
+   "pos": "verb",
+   "gl": "to shape, to model",
+   "ex": "Elle modèle l'argile avec des gestes précis.",
+   "exEn": "She shapes the clay with precise gestures.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "modérateur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "moderator, host",
+   "ex": "Le modérateur distribue la parole aux invités.",
+   "exEn": "The moderator gives the floor to the guests.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "modération",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "moderation",
+   "ex": "Buvez avec modération pendant les fêtes de famille.",
+   "exEn": "Drink in moderation during family celebrations.",
+   "cefr": "C1",
+   "topic": "quantity"
+  },
+  {
+   "word": "modéré",
+   "pos": "adj",
+   "gl": "moderate",
+   "ex": "Un prix modéré attire davantage de jeunes clients.",
+   "exEn": "A moderate price attracts more young customers.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "modérer",
+   "pos": "verb",
+   "gl": "to moderate, to restrain",
+   "ex": "Modérez vos propos pendant le débat public.",
+   "exEn": "Moderate your remarks during the public debate.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "moderniser",
+   "pos": "verb",
+   "gl": "to modernise",
+   "ex": "La ville modernise son réseau de bus électrique.",
+   "exEn": "The city is modernising its electric bus network.",
+   "cefr": "B2",
+   "topic": "tech"
+  },
+  {
+   "word": "modernité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "modernity",
+   "ex": "La modernité bouscule les habitudes des villages isolés.",
+   "exEn": "Modernity shakes up the habits of isolated villages.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "modestie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "modesty",
+   "ex": "Sa modestie cache un talent vraiment exceptionnel.",
+   "exEn": "His modesty hides a truly exceptional talent.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "modification",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "modification, change",
+   "ex": "Toute modification du contrat exige une signature.",
+   "exEn": "Any modification of the contract requires a signature.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "modifier",
+   "pos": "verb",
+   "gl": "to modify, to change",
+   "ex": "Vous pouvez modifier votre réservation en ligne.",
+   "exEn": "You can change your booking online.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "modique",
+   "pos": "adj",
+   "gl": "modest, small amount",
+   "ex": "Une somme modique suffit pour commencer l'épargne.",
+   "exEn": "A modest sum is enough to start saving.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "module",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "module, unit",
+   "ex": "Ce module de formation dure trois semaines complètes.",
+   "exEn": "This training module lasts three full weeks.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "moduler",
+   "pos": "verb",
+   "gl": "to modulate, to adjust",
+   "ex": "L'entreprise module les horaires selon la saison.",
+   "exEn": "The company adjusts schedules according to the season.",
+   "cefr": "C1",
+   "topic": "quantity"
+  },
+  {
+   "word": "moelleux",
+   "pos": "adj",
+   "gl": "soft, mellow, tender",
+   "ex": "Ce gâteau moelleux fond littéralement en bouche.",
+   "exEn": "This soft cake literally melts in the mouth.",
+   "cefr": "B2",
+   "topic": "food"
+  },
+  {
+   "word": "mœurs",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "customs, morals",
+   "ex": "Les mœurs évoluent lentement dans les petites villes.",
+   "exEn": "Customs evolve slowly in small towns.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "moignon",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "stump",
+   "ex": "Le moignon cicatrise bien après l'opération récente.",
+   "exEn": "The stump is healing well after the recent operation.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "moine",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "monk",
+   "ex": "Le moine se lève avant l'aube pour prier.",
+   "exEn": "The monk gets up before dawn to pray.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "moisissure",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mould, mildew",
+   "ex": "La moisissure envahit le mur humide de la cave.",
+   "exEn": "Mould is invading the damp cellar wall.",
+   "cefr": "C1",
+   "topic": "home"
+  },
+  {
+   "word": "moisson",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "harvest",
+   "ex": "La moisson du blé commence dès le mois de juillet.",
+   "exEn": "The wheat harvest begins as early as July.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "moissonner",
+   "pos": "verb",
+   "gl": "to harvest, to reap",
+   "ex": "Ils moissonnent le champ avant les pluies d'automne.",
+   "exEn": "They harvest the field before the autumn rains.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "moite",
+   "pos": "adj",
+   "gl": "damp, clammy",
+   "ex": "Ses mains moites trahissaient sa grande nervosité.",
+   "exEn": "His clammy hands betrayed his great nervousness.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "moiteur",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "dampness, clamminess",
+   "ex": "La moiteur de l'air annonce un orage proche.",
+   "exEn": "The dampness of the air heralds a coming storm.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "moitié",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "half",
+   "ex": "La moitié des élèves a déjà rendu le devoir.",
+   "exEn": "Half of the pupils have already handed in the homework.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "molécule",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "molecule",
+   "ex": "Une molécule d'eau contient deux atomes d'hydrogène.",
+   "exEn": "A water molecule contains two hydrogen atoms.",
+   "cefr": "B2",
+   "topic": "tech"
+  },
+  {
+   "word": "mollesse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "softness, limpness",
+   "ex": "La mollesse du matelas gêne son dos fragile.",
+   "exEn": "The softness of the mattress bothers his fragile back.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "momentané",
+   "pos": "adj",
+   "gl": "momentary, temporary",
+   "ex": "Un silence momentané suivit l'annonce surprenante.",
+   "exEn": "A momentary silence followed the surprising announcement.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "momentanément",
+   "pos": "adv",
+   "gl": "temporarily, for the moment",
+   "ex": "Le magasin est momentanément fermé pour travaux.",
+   "exEn": "The shop is temporarily closed for renovation.",
+   "cefr": "C1",
+   "topic": "daily"
+  },
+  {
+   "word": "monarchie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "monarchy",
+   "ex": "La monarchie constitutionnelle limite le pouvoir du roi.",
+   "exEn": "The constitutional monarchy limits the king's power.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "monarchique",
+   "pos": "adj",
+   "gl": "monarchical",
+   "ex": "Un régime monarchique gouvernait le pays autrefois.",
+   "exEn": "A monarchical regime governed the country in the past.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "monastère",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "monastery",
+   "ex": "Le monastère accueille les voyageurs fatigués gratuitement.",
+   "exEn": "The monastery welcomes tired travellers free of charge.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "mondain",
+   "pos": "adj",
+   "gl": "worldly, society",
+   "ex": "Les soirées mondaines l'ennuient profondément en général.",
+   "exEn": "Society evenings generally bore him deeply.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "mondialisation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "globalisation",
+   "ex": "La mondialisation transforme les emplois industriels locaux.",
+   "exEn": "Globalisation is transforming local industrial jobs.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "monétaire",
+   "pos": "adj",
+   "gl": "monetary",
+   "ex": "La politique monétaire influence les taux d'intérêt.",
+   "exEn": "Monetary policy influences interest rates.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "monopole",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "monopoly",
+   "ex": "Le monopole de cette entreprise inquiète les consommateurs.",
+   "exEn": "This company's monopoly worries consumers.",
+   "cefr": "B2",
+   "topic": "finance"
+  },
+  {
+   "word": "monopoliser",
+   "pos": "verb",
+   "gl": "to monopolise",
+   "ex": "Il monopolise la conversation depuis une heure entière.",
+   "exEn": "He has been monopolising the conversation for a whole hour.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "monotone",
+   "pos": "adj",
+   "gl": "monotonous, monotone",
+   "ex": "Un travail monotone fatigue même les plus patients.",
+   "exEn": "Monotonous work tires even the most patient.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "monotonie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "monotony",
+   "ex": "La monotonie des journées pesait sur son moral.",
+   "exEn": "The monotony of the days weighed on his morale.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "monsieur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "gentleman, sir, Mr",
+   "ex": "Ce monsieur attend le directeur depuis vingt minutes.",
+   "exEn": "This gentleman has been waiting for the director for twenty minutes.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "monstrueux",
+   "pos": "adj",
+   "gl": "monstrous, huge",
+   "ex": "Un embouteillage monstrueux bloque l'autoroute entière.",
+   "exEn": "A monstrous traffic jam is blocking the whole motorway.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "monstruosité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "monstrosity",
+   "ex": "Cette tour de béton est une monstruosité urbaine.",
+   "exEn": "This concrete tower is an urban monstrosity.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "montage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "assembly; film editing",
+   "ex": "Le montage du documentaire prendra deux semaines.",
+   "exEn": "Editing the documentary will take two weeks.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "montagneux",
+   "pos": "adj",
+   "gl": "mountainous",
+   "ex": "Un paysage montagneux entoure le petit village isolé.",
+   "exEn": "A mountainous landscape surrounds the small isolated village.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "montant",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "amount, sum",
+   "ex": "Le montant total dépasse mille euros cette année.",
+   "exEn": "The total amount exceeds a thousand euros this year.",
+   "cefr": "B2",
+   "topic": "finance"
+  },
+  {
+   "word": "montée",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "rise, climb, ascent",
+   "ex": "La montée des prix inquiète les familles modestes.",
+   "exEn": "The rise in prices worries low-income families.",
+   "cefr": "B2",
+   "topic": "movement"
+  },
+  {
+   "word": "montrer",
+   "pos": "verb",
+   "gl": "to show",
+   "ex": "Montrez-moi le chemin vers la gare centrale, s'il vous plaît.",
+   "exEn": "Show me the way to the central station, please.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "monture",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mount; frame of glasses",
+   "ex": "La monture de ses lunettes est en métal doré.",
+   "exEn": "The frame of his glasses is made of gilded metal.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "monumental",
+   "pos": "adj",
+   "gl": "monumental, huge",
+   "ex": "Une erreur monumentale a faussé tout le calcul.",
+   "exEn": "A monumental error skewed the whole calculation.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "moquerie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mockery, teasing",
+   "ex": "Sa moquerie constante finit par blesser ses camarades.",
+   "exEn": "His constant mockery ends up hurting his classmates.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "moralement",
+   "pos": "adv",
+   "gl": "morally",
+   "ex": "Ce choix est moralement difficile à défendre publiquement.",
+   "exEn": "This choice is morally difficult to defend publicly.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "moraliser",
+   "pos": "verb",
+   "gl": "to moralise, to lecture",
+   "ex": "Il moralise sans cesse au lieu d'écouter les autres.",
+   "exEn": "He constantly moralises instead of listening to others.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "moralité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "morality, moral",
+   "ex": "La moralité de cette fable reste très actuelle.",
+   "exEn": "The moral of this fable remains very relevant.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "moratoire",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "moratorium",
+   "ex": "Un moratoire suspend les expulsions pendant l'hiver.",
+   "exEn": "A moratorium suspends evictions during winter.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "morbidité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "morbidity",
+   "ex": "La morbidité augmente avec le vieillissement de la population.",
+   "exEn": "Morbidity increases with the ageing of the population.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "morceler",
+   "pos": "verb",
+   "gl": "to split up, to fragment",
+   "ex": "Ils morcellent le terrain en petites parcelles vendables.",
+   "exEn": "They split the land into small saleable plots.",
+   "cefr": "C1",
+   "topic": "quantity"
+  },
+  {
+   "word": "mordant",
+   "pos": "adj",
+   "gl": "biting, scathing",
+   "ex": "Sa critique mordante a secoué le monde du théâtre.",
+   "exEn": "His scathing criticism shook the theatre world.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "mordiller",
+   "pos": "verb",
+   "gl": "to nibble",
+   "ex": "Le lapin mordille une feuille de salade fraîche.",
+   "exEn": "The rabbit nibbles a fresh lettuce leaf.",
+   "cefr": "B2",
+   "topic": "food"
+  },
+  {
+   "word": "moribond",
+   "pos": "adj",
+   "gl": "dying, moribund",
+   "ex": "Un commerce moribond ferme ses portes ce mois-ci.",
+   "exEn": "A dying business is closing its doors this month.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "morne",
+   "pos": "adj",
+   "gl": "dismal, dreary",
+   "ex": "Une journée morne s'annonce sous un ciel gris.",
+   "exEn": "A dreary day is ahead under a grey sky.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "morose",
+   "pos": "adj",
+   "gl": "morose, gloomy",
+   "ex": "Son humeur morose inquiète ses proches depuis lundi.",
+   "exEn": "His morose mood has worried his family since Monday.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "morosité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "gloom, moroseness",
+   "ex": "La morosité économique freine les investissements des entreprises.",
+   "exEn": "Economic gloom is holding back business investment.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "morphologie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "morphology",
+   "ex": "La morphologie du verbe varie selon le temps choisi.",
+   "exEn": "The morphology of the verb varies with the chosen tense.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "mortalité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mortality",
+   "ex": "La mortalité infantile recule dans la plupart des pays.",
+   "exEn": "Infant mortality is declining in most countries.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "mortellement",
+   "pos": "adv",
+   "gl": "mortally, fatally",
+   "ex": "Il a été mortellement blessé dans l'accident de voiture.",
+   "exEn": "He was fatally injured in the car accident.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "mortuaire",
+   "pos": "adj",
+   "gl": "funerary, death",
+   "ex": "Le registre mortuaire consigne les décès du village.",
+   "exEn": "The death register records the village deaths.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "mosaïque",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mosaic",
+   "ex": "Une mosaïque colorée décore le sol de la fontaine.",
+   "exEn": "A colourful mosaic decorates the fountain floor.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "motion",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "motion, proposal",
+   "ex": "La motion a été adoptée à une large majorité.",
+   "exEn": "The motion was adopted by a large majority.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "motiver",
+   "pos": "verb",
+   "gl": "to motivate, to justify",
+   "ex": "Un bon manager sait motiver son équipe durablement.",
+   "exEn": "A good manager knows how to motivate his team lastingly.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "motricité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "motor skills",
+   "ex": "La motricité fine se développe par le dessin quotidien.",
+   "exEn": "Fine motor skills develop through daily drawing.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "mou",
+   "pos": "adj",
+   "gl": "soft, limp",
+   "ex": "Un oreiller mou convient mieux à son cou fragile.",
+   "exEn": "A soft pillow suits his fragile neck better.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "mouchoir",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "handkerchief, tissue",
+   "ex": "Il garde un mouchoir propre dans sa poche.",
+   "exEn": "He keeps a clean handkerchief in his pocket.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "mouture",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "grinding; version",
+   "ex": "La nouvelle mouture du texte circule depuis hier.",
+   "exEn": "The new version of the text has been circulating since yesterday.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "mouvance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "movement, sphere of influence",
+   "ex": "Ce journal appartient à la mouvance écologiste locale.",
+   "exEn": "This newspaper belongs to the local green movement.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "mouvement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "movement, motion",
+   "ex": "Le mouvement lent des vagues apaise les promeneurs.",
+   "exEn": "The slow movement of the waves soothes walkers.",
+   "cefr": "B2",
+   "topic": "movement"
+  },
+  {
+   "word": "mouvoir",
+   "pos": "verb",
+   "gl": "to move, to drive",
+   "ex": "Un ressort silencieux peut mouvoir l'horloge de la tour ancienne.",
+   "exEn": "A silent spring can move the old tower clock.",
+   "cefr": "B2",
+   "topic": "movement"
+  },
+  {
+   "word": "moyennant",
+   "pos": "prep",
+   "gl": "in return for, by means of",
+   "ex": "Moyennant un supplément, le petit déjeuner est inclus.",
+   "exEn": "For a supplement, breakfast is included.",
+   "cefr": "B2",
+   "topic": "finance"
+  },
+  {
+   "word": "muet",
+   "pos": "adj",
+   "gl": "mute, silent",
+   "ex": "Il est resté muet devant cette question inattendue.",
+   "exEn": "He remained silent before this unexpected question.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "mugir",
+   "pos": "verb",
+   "gl": "to low, to bellow, to roar",
+   "ex": "Le vent mugit entre les falaises abruptes la nuit.",
+   "exEn": "The wind roars between the steep cliffs at night.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "mugissement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "lowing, roaring",
+   "ex": "Le mugissement des vaches réveille la ferme entière.",
+   "exEn": "The lowing of the cows wakes the whole farm.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "multiple",
+   "pos": "adj",
+   "gl": "multiple, many",
+   "ex": "Des raisons multiples expliquent ce retard inhabituel.",
+   "exEn": "Multiple reasons explain this unusual delay.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "multiplication",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "multiplication",
+   "ex": "La multiplication des fractions demande de l'attention.",
+   "exEn": "Multiplying fractions requires attention.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "multiplier",
+   "pos": "verb",
+   "gl": "to multiply",
+   "ex": "Multipliez ce nombre par trois pour obtenir le total.",
+   "exEn": "Multiply this number by three to get the total.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "multitude",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "multitude, crowd",
+   "ex": "Une multitude de visiteurs envahit la place centrale.",
+   "exEn": "A multitude of visitors invades the central square.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "municipal",
+   "pos": "adj",
+   "gl": "municipal, town",
+   "ex": "Le conseil municipal vote le budget ce soir même.",
+   "exEn": "The town council votes on the budget this very evening.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "municipalité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "municipality, town council",
+   "ex": "La municipalité finance la rénovation de la piscine.",
+   "exEn": "The municipality funds the swimming-pool renovation.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "munir",
+   "pos": "verb",
+   "gl": "to equip, to provide with",
+   "ex": "Munissez-vous d'une lampe pour la visite nocturne.",
+   "exEn": "Equip yourself with a lamp for the night visit.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "munition",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "ammunition",
+   "ex": "Les munitions sont stockées dans un dépôt sécurisé.",
+   "exEn": "The ammunition is stored in a secure depot.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "mûr",
+   "pos": "adj",
+   "gl": "ripe, mature",
+   "ex": "Ce fruit mûr sent bon le soleil et le sucre.",
+   "exEn": "This ripe fruit smells of sun and sugar.",
+   "cefr": "B2",
+   "topic": "food"
+  },
+  {
+   "word": "muraille",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "great wall, rampart",
+   "ex": "La muraille ancienne protégeait la cité médiévale.",
+   "exEn": "The ancient rampart protected the medieval city.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "mural",
+   "pos": "adj",
+   "gl": "wall, mural",
+   "ex": "Une peinture murale couvre la façade de l'école.",
+   "exEn": "A mural painting covers the school facade.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "mûre",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "blackberry",
+   "ex": "Elle cueille des mûres le long du chemin creux.",
+   "exEn": "She picks blackberries along the hollow lane.",
+   "cefr": "B2",
+   "topic": "food"
+  },
+  {
+   "word": "mûrement",
+   "pos": "adv",
+   "gl": "maturely, carefully",
+   "ex": "Réfléchissez mûrement avant de signer ce contrat important.",
+   "exEn": "Think carefully before signing this important contract.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "mûrir",
+   "pos": "verb",
+   "gl": "to ripen, to mature",
+   "ex": "Les tomates mûrissent vite sous le soleil d'août.",
+   "exEn": "Tomatoes ripen quickly under the August sun.",
+   "cefr": "B2",
+   "topic": "food"
+  },
+  {
+   "word": "murmurer",
+   "pos": "verb",
+   "gl": "to murmur, to whisper",
+   "ex": "Elle murmure un secret à l'oreille de son amie.",
+   "exEn": "She whispers a secret in her friend's ear.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "muscle",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "muscle",
+   "ex": "Ce muscle du dos travaille pendant la natation.",
+   "exEn": "This back muscle works during swimming.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "musclé",
+   "pos": "adj",
+   "gl": "muscular, muscly",
+   "ex": "Un bras musclé soulève facilement la lourde valise.",
+   "exEn": "A muscular arm easily lifts the heavy suitcase.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "muscler",
+   "pos": "verb",
+   "gl": "to build up muscles",
+   "ex": "La natation muscle le dos sans abîmer les articulations.",
+   "exEn": "Swimming builds up the back without damaging joints.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "musculaire",
+   "pos": "adj",
+   "gl": "muscular",
+   "ex": "Une douleur musculaire suit souvent un effort inhabituel.",
+   "exEn": "Muscle pain often follows unusual exertion.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "musculature",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "musculature, build",
+   "ex": "Sa musculature impressionne les autres athlètes du club.",
+   "exEn": "His build impresses the other athletes at the club.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "muse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "muse",
+   "ex": "La muse inspire le poète pendant ses nuits blanches.",
+   "exEn": "The muse inspires the poet during his sleepless nights.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "musée",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "museum",
+   "ex": "Le musée ouvre ses portes à neuf heures.",
+   "exEn": "The museum opens its doors at nine o'clock.",
+   "cefr": "A2",
+   "topic": "art"
+  },
+  {
+   "word": "musical",
+   "pos": "adj",
+   "gl": "musical",
+   "ex": "Son oreille musicale repère chaque fausse note.",
+   "exEn": "His musical ear spots every wrong note.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "musicien",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "musician",
+   "ex": "Le musicien accorde sa guitare avant le concert.",
+   "exEn": "The musician tunes his guitar before the concert.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "mutation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mutation; transfer",
+   "ex": "Sa mutation à Lyon prend effet le mois prochain.",
+   "exEn": "His transfer to Lyon takes effect next month.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "mutiler",
+   "pos": "verb",
+   "gl": "to mutilate, to maim",
+   "ex": "L'accident a mutilé sa main droite gravement.",
+   "exEn": "The accident seriously maimed his right hand.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "mutin",
+   "pos": "adj",
+   "gl": "mischievous, cheeky",
+   "ex": "Son sourire mutin annonce une nouvelle farce.",
+   "exEn": "His mischievous smile heralds a new prank.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "mutinerie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mutiny",
+   "ex": "La mutinerie des marins a duré trois jours entiers.",
+   "exEn": "The sailors' mutiny lasted three whole days.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "mutisme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "silence, mutism",
+   "ex": "Son mutisme pendant l'interrogatoire intrigue les enquêteurs.",
+   "exEn": "His silence during questioning intrigues the investigators.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "mutuel",
+   "pos": "adj",
+   "gl": "mutual, reciprocal",
+   "ex": "Un respect mutuel fonde leur longue amitié sincère.",
+   "exEn": "Mutual respect underpins their long sincere friendship.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "myopie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "short-sightedness, myopia",
+   "ex": "La myopie progresse souvent pendant l'adolescence rapide.",
+   "exEn": "Short-sightedness often progresses during rapid adolescence.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "myriade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "myriad",
+   "ex": "Une myriade d'étoiles brillait au-dessus du désert silencieux.",
+   "exEn": "A myriad of stars shone above the silent desert.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "mysticisme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "mysticism",
+   "ex": "Le mysticisme médiéval fascine encore les historiens modernes.",
+   "exEn": "Medieval mysticism still fascinates modern historians.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "mystifier",
+   "pos": "verb",
+   "gl": "to mystify, to hoax",
+   "ex": "Un faux communiqué a mystifié plusieurs rédactions locales.",
+   "exEn": "A fake press release hoaxed several local newsrooms.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "mystique",
+   "pos": "adj",
+   "gl": "mystical, mystic",
+   "ex": "Une expérience mystique a bouleversé sa vie entière.",
+   "exEn": "A mystical experience turned his whole life upside down.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "mythologie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "mythology",
+   "ex": "La mythologie grecque nourrit de nombreux romans contemporains.",
+   "exEn": "Greek mythology feeds many contemporary novels.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "mythologique",
+   "pos": "adj",
+   "gl": "mythological",
+   "ex": "Ce héros mythologique affronte des monstres terrifiants.",
+   "exEn": "This mythological hero faces terrifying monsters.",
+   "cefr": "B2",
+   "topic": "art"
+  },
+  {
+   "word": "naguère",
+   "pos": "adv",
+   "gl": "not long ago, formerly",
+   "ex": "Naguère, ce village comptait trois boulangeries actives.",
+   "exEn": "Not long ago, this village had three busy bakeries.",
+   "cefr": "C1",
+   "topic": "daily"
+  },
+  {
+   "word": "naissant",
+   "pos": "adj",
+   "gl": "nascent, emerging",
+   "ex": "Une industrie naissante recrute dans la région entière.",
+   "exEn": "A nascent industry is recruiting across the whole region.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "naïveté",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "naivety, innocence",
+   "ex": "Sa naïveté touchante désarme même les plus cyniques.",
+   "exEn": "Her touching naivety disarms even the most cynical.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "nanti",
+   "pos": "adj",
+   "gl": "well-off, wealthy",
+   "ex": "Les familles nanties inscrivent leurs enfants à l'étranger.",
+   "exEn": "Wealthy families enrol their children abroad.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "nantir",
+   "pos": "verb",
+   "gl": "to provide, to endow with",
+   "ex": "La fondation nantit la bibliothèque de livres rares.",
+   "exEn": "The foundation endows the library with rare books.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "nappe",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "tablecloth; sheet, layer",
+   "ex": "Une nappe blanche couvre la table du dîner festif.",
+   "exEn": "A white tablecloth covers the festive dinner table.",
+   "cefr": "B2",
+   "topic": "home"
+  },
+  {
+   "word": "narcissique",
+   "pos": "adj",
+   "gl": "narcissistic",
+   "ex": "Son comportement narcissique épuise son entourage proche.",
+   "exEn": "His narcissistic behaviour exhausts those close to him.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "narcotique",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "narcotic",
+   "ex": "Ce narcotique puissant exige une ordonnance spéciale.",
+   "exEn": "This powerful narcotic requires a special prescription.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "narquois",
+   "pos": "adj",
+   "gl": "mocking, sardonic",
+   "ex": "Un sourire narquois accueillit sa proposition audacieuse.",
+   "exEn": "A sardonic smile greeted his bold proposal.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "narrateur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "narrator",
+   "ex": "Le narrateur omniscient connaît les pensées de chacun.",
+   "exEn": "The omniscient narrator knows everyone's thoughts.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "narration",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "narration, storytelling",
+   "ex": "La narration alterne passé et présent avec habileté.",
+   "exEn": "The narration alternates past and present skilfully.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "narrer",
+   "pos": "verb",
+   "gl": "to narrate, to recount",
+   "ex": "Elle narre ses voyages avec un humour délicieux.",
+   "exEn": "She recounts her travels with delightful humour.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "natalité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "birth rate",
+   "ex": "La natalité baisse dans la plupart des pays riches.",
+   "exEn": "The birth rate is falling in most rich countries.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "nationaliser",
+   "pos": "verb",
+   "gl": "to nationalise",
+   "ex": "L'État nationalise la banque en difficulté financière grave.",
+   "exEn": "The state nationalises the bank in serious financial difficulty.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "nationalisme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "nationalism",
+   "ex": "Le nationalisme exacerbé menace la paix entre voisins.",
+   "exEn": "Exacerbated nationalism threatens peace between neighbours.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "nationaliste",
+   "pos": "adj",
+   "gl": "nationalist",
+   "ex": "Un discours nationaliste séduit une partie des électeurs déçus.",
+   "exEn": "A nationalist speech appeals to some disappointed voters.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "nationalité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nationality, citizenship",
+   "ex": "Elle a obtenu la nationalité après dix ans de résidence.",
+   "exEn": "She obtained citizenship after ten years of residence.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "naturalisation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "naturalisation",
+   "ex": "Sa naturalisation a été célébrée en famille dimanche dernier.",
+   "exEn": "Her naturalisation was celebrated with family last Sunday.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "naturaliser",
+   "pos": "verb",
+   "gl": "to naturalise",
+   "ex": "Le décret naturalise cinquante nouveaux citoyens cette année.",
+   "exEn": "The decree naturalises fifty new citizens this year.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "naturaliste",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "naturalist",
+   "ex": "Le naturaliste observe les oiseaux migrateurs depuis trente ans.",
+   "exEn": "The naturalist has observed migratory birds for thirty years.",
+   "cefr": "C1",
+   "topic": "nature"
+  },
+  {
+   "word": "naufrage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "shipwreck, wreck",
+   "ex": "Le naufrage du cargo a pollué toute la côte rocheuse.",
+   "exEn": "The cargo shipwreck polluted the whole rocky coast.",
+   "cefr": "C1",
+   "topic": "travel"
+  },
+  {
+   "word": "naufragé",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "shipwrecked person, castaway",
+   "ex": "Le naufragé a survécu dix jours sur un radeau fragile.",
+   "exEn": "The castaway survived ten days on a fragile raft.",
+   "cefr": "C1",
+   "topic": "travel"
+  },
+  {
+   "word": "nauséabond",
+   "pos": "adj",
+   "gl": "nauseating, foul-smelling",
+   "ex": "Une odeur nauséabonde s'échappait de la benne ouverte.",
+   "exEn": "A nauseating smell escaped from the open skip.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "nausée",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nausea",
+   "ex": "La nausée la saisit dès le début du voyage en bateau.",
+   "exEn": "Nausea seized her from the start of the boat trip.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "nautique",
+   "pos": "adj",
+   "gl": "nautical, water sports",
+   "ex": "Les activités nautiques attirent les touristes chaque été.",
+   "exEn": "Water sports attract tourists every summer.",
+   "cefr": "C1",
+   "topic": "travel"
+  },
+  {
+   "word": "naval",
+   "pos": "adj",
+   "gl": "naval, shipbuilding",
+   "ex": "Le chantier naval emploie deux mille ouvriers qualifiés.",
+   "exEn": "The shipyard employs two thousand skilled workers.",
+   "cefr": "C1",
+   "topic": "travel"
+  },
+  {
+   "word": "navigable",
+   "pos": "adj",
+   "gl": "navigable",
+   "ex": "Cette rivière navigable transporte du sable depuis des siècles.",
+   "exEn": "This navigable river has carried sand for centuries.",
+   "cefr": "C1",
+   "topic": "travel"
+  },
+  {
+   "word": "navigateur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "sailor, navigator; browser",
+   "ex": "Le navigateur affiche la page en moins d'une seconde.",
+   "exEn": "The browser displays the page in under a second.",
+   "cefr": "C1",
+   "topic": "tech"
+  },
+  {
+   "word": "navire",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "ship, vessel",
+   "ex": "Le navire marchand quitte le port à marée haute.",
+   "exEn": "The merchant ship leaves the port at high tide.",
+   "cefr": "C1",
+   "topic": "travel"
+  },
+  {
+   "word": "navrant",
+   "pos": "adj",
+   "gl": "distressing, deplorable",
+   "ex": "Un spectacle navrant s'offrait aux secouristes arrivés tôt.",
+   "exEn": "A distressing sight greeted the rescuers who arrived early.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "navrer",
+   "pos": "verb",
+   "gl": "to distress, to grieve",
+   "ex": "Cette nouvelle navre profondément toute la famille réunie.",
+   "exEn": "This news deeply distresses the whole gathered family.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "néant",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "nothingness, void",
+   "ex": "Le philosophe médite sur le néant et l'existence humaine.",
+   "exEn": "The philosopher meditates on nothingness and human existence.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "nébuleuse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nebula",
+   "ex": "Une nébuleuse lointaine brille dans le télescope géant.",
+   "exEn": "A distant nebula shines in the giant telescope.",
+   "cefr": "C1",
+   "topic": "nature"
+  },
+  {
+   "word": "nébuleux",
+   "pos": "adj",
+   "gl": "nebulous, hazy",
+   "ex": "Son projet nébuleux manque de chiffres précis et vérifiables.",
+   "exEn": "His nebulous project lacks precise verifiable figures.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "nécessairement",
+   "pos": "adv",
+   "gl": "necessarily",
+   "ex": "Un prix élevé n'est pas nécessairement un gage de qualité.",
+   "exEn": "A high price is not necessarily a guarantee of quality.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "nécessité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "necessity, need",
+   "ex": "La nécessité de réformer le système devient évidente partout.",
+   "exEn": "The need to reform the system is becoming obvious everywhere.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "nécessiter",
+   "pos": "verb",
+   "gl": "to require, to necessitate",
+   "ex": "Ce poste nécessite une expérience de cinq ans minimum.",
+   "exEn": "This post requires at least five years of experience.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "nécrologie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "obituary column, necrology",
+   "ex": "La nécrologie du journal rend hommage à l'écrivain disparu.",
+   "exEn": "The newspaper obituary column pays tribute to the late writer.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "néfaste",
+   "pos": "adj",
+   "gl": "harmful, disastrous",
+   "ex": "Un effet néfaste se fait sentir sur la santé publique.",
+   "exEn": "A harmful effect is felt on public health.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "négation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "negation, denial",
+   "ex": "La négation des faits ne change pas la réalité observée.",
+   "exEn": "Denying the facts does not change observed reality.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "négativement",
+   "pos": "adv",
+   "gl": "negatively",
+   "ex": "Il répond négativement à toutes les propositions raisonnables présentées.",
+   "exEn": "He responds negatively to all reasonable proposals presented.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "négligeable",
+   "pos": "adj",
+   "gl": "negligible, insignificant",
+   "ex": "Une différence négligeable sépare les deux devis reçus hier.",
+   "exEn": "A negligible difference separates the two quotes received yesterday.",
+   "cefr": "C1",
+   "topic": "quantity"
+  },
+  {
+   "word": "négligeant",
+   "pos": "adj",
+   "gl": "negligent, careless",
+   "ex": "Un employé négligeant a perdu le dossier du client important.",
+   "exEn": "A negligent employee lost the important client's file.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "négligence",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "negligence, carelessness",
+   "ex": "La négligence du conducteur a causé l'accident grave.",
+   "exEn": "The driver's negligence caused the serious accident.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "négligent",
+   "pos": "adj",
+   "gl": "negligent, neglectful",
+   "ex": "Un propriétaire négligent laisse le toit fuir depuis des mois.",
+   "exEn": "A negligent owner has let the roof leak for months.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "négliger",
+   "pos": "verb",
+   "gl": "to neglect, to overlook",
+   "ex": "Ne négligez pas votre santé pour votre carrière professionnelle.",
+   "exEn": "Do not neglect your health for your professional career.",
+   "cefr": "C1",
+   "topic": "daily"
+  },
+  {
+   "word": "négoce",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "trade, trading",
+   "ex": "Le négoce du vin fait vivre toute la région viticole.",
+   "exEn": "The wine trade supports the whole wine-growing region.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "négociable",
+   "pos": "adj",
+   "gl": "negotiable",
+   "ex": "Le prix affiché reste négociable pour les acheteurs sérieux.",
+   "exEn": "The displayed price remains negotiable for serious buyers.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "négociant",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "merchant, trader",
+   "ex": "Le négociant en grains visite les fermes chaque automne.",
+   "exEn": "The grain merchant visits the farms every autumn.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "négociateur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "negotiator",
+   "ex": "Un négociateur expérimenté mène les discussions salariales annuelles.",
+   "exEn": "An experienced negotiator leads the annual salary talks.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "négociation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "negotiation",
+   "ex": "La négociation salariale reprendra lundi matin à neuf heures.",
+   "exEn": "The salary negotiation will resume on Monday morning at nine.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "neige",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "snow",
+   "ex": "La neige recouvre les toits du village endormi.",
+   "exEn": "Snow covers the roofs of the sleeping village.",
+   "cefr": "B1",
+   "topic": "nature"
+  },
+  {
+   "word": "néologisme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "neologism, new word",
+   "ex": "Ce néologisme amusant circule sur les réseaux sociaux francophones.",
+   "exEn": "This amusing neologism is circulating on French-speaking social networks.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "nervosité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nervousness, irritability",
+   "ex": "Sa nervosité grandit à l'approche de l'examen oral final.",
+   "exEn": "His nervousness grows as the final oral exam approaches.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "nettement",
+   "pos": "adv",
+   "gl": "clearly, distinctly",
+   "ex": "Les ventes augmentent nettement depuis le début du printemps.",
+   "exEn": "Sales have risen clearly since the beginning of spring.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "netteté",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "sharpness, clarity",
+   "ex": "La netteté de l'image impressionne les photographes professionnels présents.",
+   "exEn": "The sharpness of the image impresses the professional photographers present.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "neurologie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "neurology",
+   "ex": "La neurologie étudie les maladies du système nerveux central.",
+   "exEn": "Neurology studies diseases of the central nervous system.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "neurologique",
+   "pos": "adj",
+   "gl": "neurological",
+   "ex": "Un examen neurologique complet rassure la patiente inquiète.",
+   "exEn": "A complete neurological examination reassures the worried patient.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "neurologue",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "neurologist",
+   "ex": "Le neurologue suit son traitement depuis deux ans déjà.",
+   "exEn": "The neurologist has followed his treatment for two years already.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "neutraliser",
+   "pos": "verb",
+   "gl": "to neutralise",
+   "ex": "Les démineurs neutralisent l'engin explosif avec une extrême prudence.",
+   "exEn": "Bomb disposal experts neutralise the explosive device with extreme caution.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "neutralité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "neutrality",
+   "ex": "La neutralité du médiateur garantit un débat équitable et serein.",
+   "exEn": "The mediator's neutrality guarantees a fair and calm debate.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "neveu",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "nephew",
+   "ex": "Mon neveu fête ses dix ans samedi prochain.",
+   "exEn": "My nephew celebrates his tenth birthday next Saturday.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "névrose",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "neurosis",
+   "ex": "Sa névrose ancienne resurgit dans les périodes de stress intense.",
+   "exEn": "His old neurosis resurfaces in periods of intense stress.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "névrosé",
+   "pos": "adj",
+   "gl": "neurotic",
+   "ex": "Un perfectionnisme névrosé l'empêche de terminer ses projets personnels.",
+   "exEn": "Neurotic perfectionism prevents him from finishing his personal projects.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "niais",
+   "pos": "adj",
+   "gl": "silly, simple-minded",
+   "ex": "Un sourire niais accueillit la plaisanterie pourtant médiocre du soir.",
+   "exEn": "A silly smile greeted the evening's admittedly mediocre joke.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "nihilisme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "nihilism",
+   "ex": "Le nihilisme de ce roman dérange certains lecteurs sensibles.",
+   "exEn": "The nihilism of this novel disturbs some sensitive readers.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "nivellement",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "levelling",
+   "ex": "Le nivellement des revenus reste un objectif politique discuté.",
+   "exEn": "Levelling incomes remains a debated political objective.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "noblement",
+   "pos": "adv",
+   "gl": "nobly",
+   "ex": "Il a noblement reconnu son erreur devant toute l'assemblée réunie.",
+   "exEn": "He nobly acknowledged his mistake before the whole assembled gathering.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "noblesse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nobility, nobleness",
+   "ex": "La noblesse de son geste a touché tous les témoins présents.",
+   "exEn": "The nobleness of his gesture touched all the witnesses present.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "nocif",
+   "pos": "adj",
+   "gl": "harmful, noxious",
+   "ex": "Un produit nocif doit rester loin des enfants en bas âge.",
+   "exEn": "A harmful product must stay away from young children.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "nocivité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "harmfulness, noxiousness",
+   "ex": "La nocivité de ce solvant est prouvée depuis longtemps déjà.",
+   "exEn": "The harmfulness of this solvent has long been proven.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "nocturne",
+   "pos": "adj",
+   "gl": "nocturnal, night",
+   "ex": "Un animal nocturne chasse pendant que le village dort profondément.",
+   "exEn": "A nocturnal animal hunts while the village sleeps deeply.",
+   "cefr": "C1",
+   "topic": "nature"
+  },
+  {
+   "word": "noirceur",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "blackness, darkness",
+   "ex": "La noirceur de ses pensées l'effrayait lui-même certaines nuits.",
+   "exEn": "The darkness of his thoughts frightened even himself some nights.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "nomade",
+   "pos": "adj",
+   "gl": "nomadic",
+   "ex": "Un peuple nomade traverse le désert avec ses troupeaux fatigués.",
+   "exEn": "A nomadic people crosses the desert with its tired herds.",
+   "cefr": "C1",
+   "topic": "travel"
+  },
+  {
+   "word": "nominal",
+   "pos": "adj",
+   "gl": "nominal, in name",
+   "ex": "Le taux nominal ne tient pas compte de l'inflation annuelle.",
+   "exEn": "The nominal rate does not take annual inflation into account.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "nominatif",
+   "pos": "adj",
+   "gl": "nominative, named",
+   "ex": "Un titre nominatif protège mieux le petit actionnaire prudent.",
+   "exEn": "A registered security better protects the prudent small shareholder.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "nomination",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "appointment, nomination",
+   "ex": "Sa nomination au poste de directrice surprend agréablement ses collègues.",
+   "exEn": "Her appointment as director pleasantly surprises her colleagues.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "nonchalance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nonchalance, casualness",
+   "ex": "Sa nonchalance apparente cache une grande ambition professionnelle secrète.",
+   "exEn": "His apparent nonchalance hides a great secret professional ambition.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "nonchalant",
+   "pos": "adj",
+   "gl": "nonchalant, casual",
+   "ex": "Un geste nonchalant suffit à écarter la question gênante posée.",
+   "exEn": "A casual gesture suffices to dismiss the awkward question asked.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "nonobstant",
+   "pos": "prep",
+   "gl": "notwithstanding, despite",
+   "ex": "Nonobstant la pluie, la cérémonie aura lieu en plein air.",
+   "exEn": "Notwithstanding the rain, the ceremony will take place outdoors.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "nordique",
+   "pos": "adj",
+   "gl": "Nordic, northern",
+   "ex": "Le climat nordique exige des maisons très bien isolées thermiquement.",
+   "exEn": "The Nordic climate requires very well insulated houses.",
+   "cefr": "C1",
+   "topic": "travel"
+  },
+  {
+   "word": "normalisation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "normalisation, standardisation",
+   "ex": "La normalisation des formats facilite les échanges entre administrations publiques.",
+   "exEn": "Standardisation of formats facilitates exchanges between public administrations.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "normaliser",
+   "pos": "verb",
+   "gl": "to normalise, to standardise",
+   "ex": "Ils normalisent les procédures dans toutes les agences du réseau.",
+   "exEn": "They standardise procedures in all the network's agencies.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "normalité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "normality",
+   "ex": "Le retour à la normalité prendra plusieurs mois après la crise.",
+   "exEn": "The return to normality will take several months after the crisis.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "normé",
+   "pos": "adj",
+   "gl": "standardised, regulated",
+   "ex": "Un produit normé garantit une qualité constante aux consommateurs exigeants.",
+   "exEn": "A standardised product guarantees consistent quality to demanding consumers.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "nostalgie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nostalgia, homesickness",
+   "ex": "La nostalgie de son enfance le saisit devant la maison familiale.",
+   "exEn": "Nostalgia for his childhood seizes him before the family home.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "nostalgique",
+   "pos": "adj",
+   "gl": "nostalgic",
+   "ex": "Une chanson nostalgique rappelle les étés de son adolescence lointaine.",
+   "exEn": "A nostalgic song recalls the summers of his distant adolescence.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "notable",
+   "pos": "adj",
+   "gl": "notable, noteworthy",
+   "ex": "Une amélioration notable se voit après trois semaines d'entraînement régulier.",
+   "exEn": "A notable improvement is seen after three weeks of regular training.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "notaire",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "notary",
+   "ex": "Le notaire authentifie la vente de la maison familiale héritée.",
+   "exEn": "The notary authenticates the sale of the inherited family house.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "notation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "notation, rating, marking",
+   "ex": "La notation financière de l'entreprise vient d'être abaissée publiquement.",
+   "exEn": "The company's financial rating has just been publicly lowered.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "notification",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "notification",
+   "ex": "Une notification automatique confirme chaque paiement reçu sur le compte.",
+   "exEn": "An automatic notification confirms each payment received into the account.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "notifier",
+   "pos": "verb",
+   "gl": "to notify, to give notice",
+   "ex": "Ils notifient la décision aux candidats par courrier recommandé officiel.",
+   "exEn": "They notify the decision to candidates by official registered mail.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "notoire",
+   "pos": "adj",
+   "gl": "notorious, well-known",
+   "ex": "Un fraudeur notoire vient d'être arrêté à la frontière voisine.",
+   "exEn": "A notorious fraudster has just been arrested at the nearby border.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "notoriété",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "notoriety, fame",
+   "ex": "Sa notoriété internationale attire des étudiants du monde entier.",
+   "exEn": "His international fame attracts students from all over the world.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "nouer",
+   "pos": "verb",
+   "gl": "to tie, to knot; to form",
+   "ex": "Ils nouent des liens durables avec leurs voisins de palier.",
+   "exEn": "They form lasting bonds with their neighbours on the landing.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "noueux",
+   "pos": "adj",
+   "gl": "knotty, gnarled",
+   "ex": "Un tronc noueux marque l'entrée du vieux verger abandonné.",
+   "exEn": "A gnarled trunk marks the entrance to the old abandoned orchard.",
+   "cefr": "C1",
+   "topic": "nature"
+  },
+  {
+   "word": "nourricier",
+   "pos": "adj",
+   "gl": "nourishing, foster",
+   "ex": "Un repas nourricier redonne des forces aux randonneurs épuisés du soir.",
+   "exEn": "A nourishing meal restores strength to the exhausted evening hikers.",
+   "cefr": "C1",
+   "topic": "food"
+  },
+  {
+   "word": "nourrisson",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "infant, baby",
+   "ex": "Le nourrisson dort paisiblement dans les bras de sa mère attentive.",
+   "exEn": "The infant sleeps peacefully in the arms of his attentive mother.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "nouveauté",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "novelty, new product",
+   "ex": "Cette nouveauté technologique séduit les jeunes utilisateurs connectés du monde entier.",
+   "exEn": "This technological novelty appeals to young connected users worldwide.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "noyau",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "stone, pit; core, nucleus",
+   "ex": "Le noyau dur du projet reste inchangé malgré les critiques publiques.",
+   "exEn": "The hard core of the project remains unchanged despite public criticism.",
+   "cefr": "C1",
+   "topic": "nature"
+  },
+  {
+   "word": "nuance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nuance, shade",
+   "ex": "Une nuance importante distingue ces deux propositions presque identiques en apparence.",
+   "exEn": "An important nuance distinguishes these two seemingly almost identical proposals.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "nuancé",
+   "pos": "adj",
+   "gl": "nuanced, subtle",
+   "ex": "Son avis nuancé évite les jugements trop rapides et définitifs.",
+   "exEn": "His nuanced opinion avoids overly hasty definitive judgements.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "nucléaire",
+   "pos": "adj",
+   "gl": "nuclear",
+   "ex": "L'énergie nucléaire divise profondément l'opinion publique du pays entier.",
+   "exEn": "Nuclear energy deeply divides public opinion across the whole country.",
+   "cefr": "C1",
+   "topic": "tech"
+  },
+  {
+   "word": "nuisible",
+   "pos": "adj",
+   "gl": "harmful, damaging",
+   "ex": "Un insecte nuisible ravage les jeunes pousses du potager familial.",
+   "exEn": "A harmful insect ravages the young shoots of the family vegetable garden.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "nullement",
+   "pos": "adv",
+   "gl": "not at all, in no way",
+   "ex": "Je ne suis nullement d'accord avec cette interprétation hâtive du texte.",
+   "exEn": "I do not agree at all with this hasty interpretation of the text.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "nullité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nullity, worthlessness",
+   "ex": "La nullité du contrat a été prononcée par le tribunal compétent.",
+   "exEn": "The nullity of the contract was pronounced by the competent court.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "numérotation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "numbering",
+   "ex": "La numérotation des maisons suit l'ordre de construction historique du quartier.",
+   "exEn": "House numbering follows the historical building order of the neighbourhood.",
+   "cefr": "C1",
+   "topic": "daily"
+  },
+  {
+   "word": "nutritif",
+   "pos": "adj",
+   "gl": "nutritious, nutritional",
+   "ex": "Un petit déjeuner nutritif soutient l'attention pendant toute la matinée scolaire.",
+   "exEn": "A nutritious breakfast sustains attention throughout the school morning.",
+   "cefr": "C1",
+   "topic": "food"
+  },
+  {
+   "word": "nutrition",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nutrition",
+   "ex": "Une bonne nutrition commence par des produits frais et variés chaque jour.",
+   "exEn": "Good nutrition starts with fresh varied products every day.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "obéissance",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "obedience",
+   "ex": "L'obéissance aveugle ne remplace pas le jugement personnel réfléchi.",
+   "exEn": "Blind obedience does not replace thoughtful personal judgement.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "obéissant",
+   "pos": "adj",
+   "gl": "obedient",
+   "ex": "Un enfant obéissant écoute les consignes sans protester constamment.",
+   "exEn": "An obedient child listens to instructions without constantly protesting.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "objecter",
+   "pos": "verb",
+   "gl": "to object, to raise an objection",
+   "ex": "Elle objecte que le budget ne permet pas cette dépense supplémentaire.",
+   "exEn": "She objects that the budget does not allow this extra expense.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "objectivement",
+   "pos": "adv",
+   "gl": "objectively",
+   "ex": "Évaluez objectivement les résultats avant de prendre une décision définitive.",
+   "exEn": "Evaluate the results objectively before making a final decision.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "objectivité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "objectivity",
+   "ex": "L'objectivité du journaliste renforce la confiance de ses lecteurs fidèles.",
+   "exEn": "The journalist's objectivity strengthens the trust of his loyal readers.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "obligation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "obligation, duty; bond",
+   "ex": "Cette obligation rapporte un intérêt fixe chaque année sans risque majeur.",
+   "exEn": "This bond yields a fixed interest each year without major risk.",
+   "cefr": "B2",
+   "topic": "finance"
+  },
+  {
+   "word": "obligatoirement",
+   "pos": "adv",
+   "gl": "compulsorily, necessarily",
+   "ex": "Le casque est obligatoirement porté sur ce chantier de construction dangereux.",
+   "exEn": "A helmet is compulsorily worn on this dangerous construction site.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "obligeant",
+   "pos": "adj",
+   "gl": "obliging, helpful",
+   "ex": "Un voisin obligeant arrose nos plantes pendant les longues vacances estivales.",
+   "exEn": "A helpful neighbour waters our plants during the long summer holidays.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "oblique",
+   "pos": "adj",
+   "gl": "oblique, slanting",
+   "ex": "Une lumière oblique traverse la pièce en fin d'après-midi ensoleillée.",
+   "exEn": "Slanting light crosses the room in the late sunny afternoon.",
+   "cefr": "B2",
+   "topic": "movement"
+  },
+  {
+   "word": "obscur",
+   "pos": "adj",
+   "gl": "dark, obscure",
+   "ex": "Un passage obscur du contrat mérite une explication claire et précise.",
+   "exEn": "An obscure passage of the contract deserves a clear precise explanation.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "obscurcir",
+   "pos": "verb",
+   "gl": "to darken, to obscure",
+   "ex": "Les nuages obscurcissent soudain le ciel au-dessus de la vallée verte.",
+   "exEn": "Clouds suddenly darken the sky above the green valley.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "obsédant",
+   "pos": "adj",
+   "gl": "haunting, obsessive",
+   "ex": "Une mélodie obsédante revient sans cesse dans sa tête fatiguée.",
+   "exEn": "A haunting melody keeps returning in his tired head.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "obséder",
+   "pos": "verb",
+   "gl": "to obsess, to haunt",
+   "ex": "Cette question obsède les chercheurs depuis plusieurs décennies de travail acharné.",
+   "exEn": "This question has obsessed researchers for several decades of hard work.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "obsession",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "obsession",
+   "ex": "Son obsession du détail ralentit parfois tout le projet collectif entier.",
+   "exEn": "His obsession with detail sometimes slows the whole collective project.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "obstiné",
+   "pos": "adj",
+   "gl": "stubborn, obstinate",
+   "ex": "Un refus obstiné bloque la négociation depuis trois semaines déjà.",
+   "exEn": "A stubborn refusal has blocked the negotiation for three weeks already.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "obstinément",
+   "pos": "adv",
+   "gl": "stubbornly, obstinately",
+   "ex": "Il refuse obstinément de reconnaître la moindre erreur dans son raisonnement.",
+   "exEn": "He stubbornly refuses to acknowledge the slightest error in his reasoning.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "obstruer",
+   "pos": "verb",
+   "gl": "to obstruct, to block",
+   "ex": "Un camion en panne obstrue la rue étroite du centre historique.",
+   "exEn": "A broken-down lorry obstructs the narrow street of the historic centre.",
+   "cefr": "B2",
+   "topic": "movement"
+  },
+  {
+   "word": "obtenir",
+   "pos": "verb",
+   "gl": "to obtain, to get",
+   "ex": "Elle a obtenu le poste après deux entretiens très exigeants.",
+   "exEn": "She obtained the post after two very demanding interviews.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "occasionnel",
+   "pos": "adj",
+   "gl": "occasional, casual",
+   "ex": "Un travail occasionnel complète ses revenus pendant les mois d'été.",
+   "exEn": "Casual work supplements his income during the summer months.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "occasionnellement",
+   "pos": "adv",
+   "gl": "occasionally",
+   "ex": "Nous dînons occasionnellement dans ce petit restaurant familial du quartier.",
+   "exEn": "We occasionally have dinner in this small family restaurant in the neighbourhood.",
+   "cefr": "B2",
+   "topic": "daily"
+  },
+  {
+   "word": "occasionner",
+   "pos": "verb",
+   "gl": "to cause, to occasion",
+   "ex": "La tempête occasionne des retards importants sur tout le réseau ferroviaire.",
+   "exEn": "The storm causes major delays across the whole rail network.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "occupant",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "occupant, occupant of a vehicle",
+   "ex": "Chaque occupant de l'immeuble reçoit une clé du local commun.",
+   "exEn": "Each occupant of the building receives a key to the shared room.",
+   "cefr": "B2",
+   "topic": "home"
+  },
+  {
+   "word": "occupation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "occupation, activity; occupancy",
+   "ex": "Son occupation principale consiste à former les nouveaux arrivants du service.",
+   "exEn": "His main occupation is training newcomers to the department.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "occuper",
+   "pos": "verb",
+   "gl": "to occupy, to take up",
+   "ex": "Ce dossier occupe toute mon attention depuis lundi matin dernier.",
+   "exEn": "This file has occupied all my attention since last Monday morning.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "octroyer",
+   "pos": "verb",
+   "gl": "to grant, to award",
+   "ex": "La banque a octroyé un prêt aux jeunes entrepreneurs du quartier.",
+   "exEn": "The bank granted a loan to young entrepreneurs in the neighbourhood.",
+   "cefr": "B2",
+   "topic": "finance"
+  },
+  {
+   "word": "olive",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "olive",
+   "ex": "Elle ajoute une olive verte à chaque assiette.",
+   "exEn": "She adds a green olive to each plate.",
+   "cefr": "B1",
+   "topic": "food"
+  },
+  {
+   "word": "on",
+   "pos": "pron",
+   "gl": "one, we, people",
+   "ex": "On parle français dans cette classe tous les matins ensemble.",
+   "exEn": "We speak French in this class every morning together.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "oncle",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "uncle",
+   "ex": "Mon oncle habite près de la mer depuis longtemps.",
+   "exEn": "My uncle has lived near the sea for a long time.",
+   "cefr": "B1",
+   "topic": "society"
+  },
+  {
+   "word": "opinion",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "opinion, view",
+   "ex": "L'opinion publique évolue lentement sur cette question sensible et complexe.",
+   "exEn": "Public opinion evolves slowly on this sensitive complex question.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "opportun",
+   "pos": "adj",
+   "gl": "opportune, timely, appropriate",
+   "ex": "Un rappel opportun évite un oubli coûteux pour toute l'équipe projet.",
+   "exEn": "A timely reminder avoids a costly oversight for the whole project team.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "opportunément",
+   "pos": "adv",
+   "gl": "opportunely, at the right moment",
+   "ex": "Elle intervient opportunément pour calmer le débat qui s'envenimait rapidement.",
+   "exEn": "She intervenes at the right moment to calm the rapidly worsening debate.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "opportuniste",
+   "pos": "adj",
+   "gl": "opportunistic",
+   "ex": "Un comportement opportuniste nuit durablement à la confiance entre partenaires commerciaux.",
+   "exEn": "Opportunistic behaviour lastingly harms trust between business partners.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "opportunité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "opportunity, appropriateness",
+   "ex": "Une opportunité rare se présente pour les jeunes diplômés motivés du pays.",
+   "exEn": "A rare opportunity presents itself for motivated young graduates in the country.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "opposant",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "opponent",
+   "ex": "Chaque opposant au projet peut exprimer son avis en réunion publique.",
+   "exEn": "Each opponent of the project can express his view at a public meeting.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "opposer",
+   "pos": "verb",
+   "gl": "to oppose, to set against",
+   "ex": "Ces deux visions opposent durablement les membres du conseil municipal élu.",
+   "exEn": "These two visions lastingly divide members of the elected town council.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "oppressant",
+   "pos": "adj",
+   "gl": "oppressive, stifling",
+   "ex": "Une chaleur oppressante écrase la ville depuis le début de juillet.",
+   "exEn": "Oppressive heat has crushed the city since the beginning of July.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "oppression",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "oppression",
+   "ex": "L'oppression politique pousse de nombreux écrivains vers l'exil forcé lointain.",
+   "exEn": "Political oppression pushes many writers towards forced distant exile.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "opprimer",
+   "pos": "verb",
+   "gl": "to oppress",
+   "ex": "Un régime autoritaire opprime les minorités sans aucun scrupule moral apparent.",
+   "exEn": "An authoritarian regime oppresses minorities without any apparent moral scruple.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "opter",
+   "pos": "verb",
+   "gl": "to opt, to choose",
+   "ex": "Nous optons pour la solution la plus simple et la moins coûteuse.",
+   "exEn": "We opt for the simplest and least costly solution.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "optimisme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "optimism",
+   "ex": "Son optimisme contagieux motive toute l'équipe pendant les périodes difficiles.",
+   "exEn": "His contagious optimism motivates the whole team during difficult periods.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "optimiste",
+   "pos": "adj",
+   "gl": "optimistic",
+   "ex": "Une prévision optimiste annonce une reprise dès le printemps prochain ensoleillé.",
+   "exEn": "An optimistic forecast announces a recovery from next sunny spring.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "orateur",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "speaker, orator",
+   "ex": "L'orateur captive la salle par des exemples concrets et vivants.",
+   "exEn": "The speaker captivates the hall with concrete lively examples.",
+   "cefr": "B2",
+   "topic": "media"
+  },
+  {
+   "word": "ordonner",
+   "pos": "verb",
+   "gl": "to order, to arrange",
+   "ex": "Ordonnez les documents par date avant de les archiver définitivement ici.",
+   "exEn": "Arrange the documents by date before filing them permanently here.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "palabre",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "palaver, long discussion",
+   "ex": "Une longue palabre précède chaque décision importante du conseil des anciens.",
+   "exEn": "A long discussion precedes each important decision of the council of elders.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "palmarès",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "list of winners, track record",
+   "ex": "Son palmarès sportif compte déjà trois titres nationaux prestigieux remportés brillamment.",
+   "exEn": "His sporting track record already includes three prestigious national titles brilliantly won.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "palpable",
+   "pos": "adj",
+   "gl": "palpable, tangible",
+   "ex": "Une tension palpable régnait dans la salle avant l'annonce des résultats.",
+   "exEn": "Palpable tension reigned in the hall before the results announcement.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "panache",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "panache, plume; flair",
+   "ex": "Il mène le projet avec un panache qui séduit tous les partenaires.",
+   "exEn": "He leads the project with a flair that wins over all partners.",
+   "cefr": "C1",
+   "topic": "art"
+  },
+  {
+   "word": "pandémie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "pandemic",
+   "ex": "La pandémie a transformé durablement nos habitudes de travail quotidien partagé.",
+   "exEn": "The pandemic lastingly transformed our shared daily working habits.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "panorama",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "panorama, overview",
+   "ex": "Un panorama magnifique s'étend depuis le sommet de la colline boisée.",
+   "exEn": "A magnificent panorama stretches from the top of the wooded hill.",
+   "cefr": "B2",
+   "topic": "nature"
+  },
+  {
+   "word": "parabole",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "parable",
+   "ex": "Cette parabole ancienne éclaire encore nos choix moraux contemporains difficiles.",
+   "exEn": "This ancient parable still illuminates our difficult contemporary moral choices.",
+   "cefr": "C1",
+   "topic": "media"
+  },
+  {
+   "word": "parallèle",
+   "pos": "adj",
+   "gl": "parallel",
+   "ex": "Deux rues parallèles longent la rivière jusqu'au vieux pont de pierre.",
+   "exEn": "Two parallel streets run along the river to the old stone bridge.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "parallèlement",
+   "pos": "adv",
+   "gl": "in parallel, at the same time",
+   "ex": "Parallèlement, une enquête interne examine les comptes de l'association locale.",
+   "exEn": "At the same time, an internal inquiry is examining the local association's accounts.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "parallélisme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "parallelism",
+   "ex": "Le parallélisme des deux récits renforce l'effet dramatique du roman entier.",
+   "exEn": "The parallelism of the two narratives strengthens the dramatic effect of the whole novel.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "paralysie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "paralysis",
+   "ex": "Une paralysie partielle affecte son bras gauche depuis l'accident de voiture.",
+   "exEn": "Partial paralysis has affected his left arm since the car accident.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "parcimonie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "parsimony, sparingness",
+   "ex": "Il distribue les compliments avec une parcimonie presque comique parfois.",
+   "exEn": "He distributes compliments with an almost comical sparingness at times.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "parcourir",
+   "pos": "verb",
+   "gl": "to travel through, to cover; to skim",
+   "ex": "Ils parcourent le pays en train pendant tout le mois d'août.",
+   "exEn": "They travel through the country by train throughout August.",
+   "cefr": "B2",
+   "topic": "movement"
+  },
+  {
+   "word": "parcours",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "route, journey, career path",
+   "ex": "Son parcours professionnel inspire les étudiants de notre école de commerce.",
+   "exEn": "His career path inspires students at our business school.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "pardonner",
+   "pos": "verb",
+   "gl": "to forgive, to pardon",
+   "ex": "Elle pardonne difficilement les mensonges répétés de son ancien associé commercial.",
+   "exEn": "She finds it hard to forgive her former business partner's repeated lies.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "pareil",
+   "pos": "adj",
+   "gl": "same, alike, such",
+   "ex": "Un pareil retard ne doit plus se reproduire pendant les examens officiels.",
+   "exEn": "Such a delay must not happen again during official examinations.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "parenté",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "kinship, relationship",
+   "ex": "Un lien de parenté unit ces deux familles depuis plusieurs générations anciennes.",
+   "exEn": "A kinship link unites these two families for several old generations.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "paresse",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "laziness, idleness",
+   "ex": "La paresse du dimanche matin a son charme après une semaine chargée.",
+   "exEn": "Sunday morning laziness has its charm after a busy week.",
+   "cefr": "B2",
+   "topic": "feelings"
+  },
+  {
+   "word": "parmi",
+   "pos": "prep",
+   "gl": "among, amid",
+   "ex": "Parmi les candidats, trois possèdent une expérience internationale vraiment solide.",
+   "exEn": "Among the candidates, three have truly solid international experience.",
+   "cefr": "B2",
+   "topic": "quantity"
+  },
+  {
+   "word": "paroxysme",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "paroxysm, climax",
+   "ex": "La crise atteint son paroxysme pendant la nuit la plus froide.",
+   "exEn": "The crisis reaches its climax during the coldest night.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "parsemer",
+   "pos": "verb",
+   "gl": "to sprinkle, to scatter",
+   "ex": "Des fleurs sauvages parsèment la prairie jusqu'à l'horizon lointain verdoyant.",
+   "exEn": "Wild flowers scatter the meadow to the distant green horizon.",
+   "cefr": "C1",
+   "topic": "nature"
+  },
+  {
+   "word": "partage",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "sharing, division",
+   "ex": "Le partage des tâches allège le travail de chacun dans la maison.",
+   "exEn": "Sharing tasks lightens everyone's work in the house.",
+   "cefr": "B2",
+   "topic": "society"
+  },
+  {
+   "word": "partant",
+   "pos": "adv",
+   "gl": "therefore, consequently",
+   "ex": "Le prix augmente, partant la demande risque de baisser sensiblement bientôt.",
+   "exEn": "The price rises, therefore demand risks falling noticeably soon.",
+   "cefr": "B2",
+   "topic": "logic"
+  },
+  {
+   "word": "partenariat",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "partnership",
+   "ex": "Un partenariat durable unit l'université et les entreprises de la région.",
+   "exEn": "A lasting partnership unites the university and businesses in the region.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "participation",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "participation, involvement; share",
+   "ex": "Sa participation au capital dépasse désormais vingt pour cent du total.",
+   "exEn": "His share in the capital now exceeds twenty per cent of the total.",
+   "cefr": "C1",
+   "topic": "finance"
+  },
+  {
+   "word": "particularité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "particularity, peculiarity",
+   "ex": "Chaque région possède une particularité culinaire que les visiteurs apprécient beaucoup.",
+   "exEn": "Each region has a culinary peculiarity that visitors greatly appreciate.",
+   "cefr": "C1",
+   "topic": "logic"
+  },
+  {
+   "word": "passivité",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "passivity",
+   "ex": "La passivité des témoins a choqué les enquêteurs chargés du dossier sensible.",
+   "exEn": "The witnesses' passivity shocked the investigators in charge of the sensitive case.",
+   "cefr": "C1",
+   "topic": "feelings"
+  },
+  {
+   "word": "patrie",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "homeland, native country",
+   "ex": "Il retrouve sa patrie après vingt ans d'exil volontaire à l'étranger.",
+   "exEn": "He returns to his homeland after twenty years of voluntary exile abroad.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "patriote",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "patriot",
+   "ex": "Un patriote sincère critique aussi les défauts de son propre pays.",
+   "exEn": "A sincere patriot also criticises the flaws of his own country.",
+   "cefr": "C1",
+   "topic": "society"
+  },
+  {
+   "word": "patronat",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "employers, management side",
+   "ex": "Le patronat négocie les salaires avec les syndicats chaque année civile.",
+   "exEn": "Employers negotiate wages with unions every calendar year.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "pendant que",
+   "pos": "phrase",
+   "gl": "while, whilst",
+   "ex": "Pendant que tu prépares le dîner, je mets la table du salon.",
+   "exEn": "While you prepare dinner, I set the living-room table.",
+   "cefr": "B1",
+   "topic": "logic"
+  },
+  {
+   "word": "place",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "place, square, seat",
+   "ex": "Il reste une place libre près de la fenêtre.",
+   "exEn": "There is a free seat near the window.",
+   "cefr": "A2",
+   "topic": "daily"
+  },
+  {
+   "word": "puisque",
+   "pos": "conj",
+   "gl": "since, as, because",
+   "ex": "Puisque tu es fatigué, repose-toi un moment avant de repartir.",
+   "exEn": "Since you are tired, rest a while before setting off again.",
+   "cefr": "B1",
+   "topic": "logic"
+  }
+ ]
+}

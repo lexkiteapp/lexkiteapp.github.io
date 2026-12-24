@@ -1,0 +1,1921 @@
+{
+ "v": 1,
+ "tl": "pt",
+ "status": "cho-dich",
+ "note": "Từ Muse (nạp bằng scripts/muse/ingest-lang-words.mjs), chờ CI điền gl 15 ngôn ngữ + IPA rồi chuyển thành core-NN.json. Không phải core-*.json nên app/test chưa nạp.",
+ "words": [
+  {
+   "word": "brechó",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "thrift shop",
+   "ex": "Comprei esta jaqueta num brechó do centro.",
+   "exEn": "I bought this jacket at a thrift shop downtown.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "cartório",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "registry office",
+   "ex": "Ele registrou o contrato no cartório ontem.",
+   "exEn": "He registered the contract at the registry office yesterday.",
+   "cefr": "B1",
+   "topic": "law"
+  },
+  {
+   "word": "censo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "census",
+   "ex": "O censo mostrou que a cidade cresceu muito.",
+   "exEn": "The census showed that the city grew a lot.",
+   "cefr": "B1",
+   "topic": "news"
+  },
+  {
+   "word": "devedor",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "debtor",
+   "ex": "O devedor pediu mais prazo para pagar.",
+   "exEn": "The debtor asked for more time to pay.",
+   "cefr": "B1",
+   "topic": "business"
+  },
+  {
+   "word": "entrave",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "obstacle",
+   "ex": "A burocracia é um entrave para o projeto.",
+   "exEn": "Bureaucracy is an obstacle for the project.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "fisioterapia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "physiotherapy",
+   "ex": "Ela faz fisioterapia duas vezes por semana.",
+   "exEn": "She does physiotherapy twice a week.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "gabarito",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "answer key",
+   "ex": "O gabarito da prova saiu hoje de manhã.",
+   "exEn": "The answer key for the test came out this morning.",
+   "cefr": "B1",
+   "topic": "education"
+  },
+  {
+   "word": "gestante",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "pregnant woman",
+   "ex": "A gestante deve fazer exames regulares.",
+   "exEn": "The pregnant woman should have regular checkups.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "hemograma",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "blood test",
+   "ex": "O médico pediu um hemograma completo.",
+   "exEn": "The doctor ordered a complete blood test.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "iniciante",
+   "pos": "noun",
+   "gender": "mf",
+   "gl": "beginner",
+   "ex": "Como iniciante, ele ainda comete muitos erros.",
+   "exEn": "As a beginner, he still makes many mistakes.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "jejum",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "fasting",
+   "ex": "Ele ficou em jejum antes do exame de sangue.",
+   "exEn": "He remained fasting before the blood test.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "lacuna",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "gap",
+   "ex": "Há uma lacuna grande nos dados da pesquisa.",
+   "exEn": "There is a large gap in the research data.",
+   "cefr": "B1",
+   "topic": "science"
+  },
+  {
+   "word": "lavoura",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "crop farming",
+   "ex": "A lavoura de milho sofreu com a seca.",
+   "exEn": "The corn crop suffered from the drought.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "locatário",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "tenant",
+   "ex": "O locatário atrasou o aluguel este mês.",
+   "exEn": "The tenant was late with the rent this month.",
+   "cefr": "B1",
+   "topic": "law"
+  },
+  {
+   "word": "mutirão",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "collective effort",
+   "ex": "Os vizinhos fizeram um mutirão para limpar a praça.",
+   "exEn": "The neighbors held a collective effort to clean the square.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "boicotar",
+   "pos": "verb",
+   "gl": "to boycott",
+   "ex": "Os consumidores decidiram boicotar a empresa.",
+   "exEn": "Consumers decided to boycott the company.",
+   "cefr": "B1",
+   "topic": "news"
+  },
+  {
+   "word": "mapear",
+   "pos": "verb",
+   "gl": "to map",
+   "ex": "A equipe vai mapear as áreas de risco.",
+   "exEn": "The team will map the risk areas.",
+   "cefr": "B1",
+   "topic": "science"
+  },
+  {
+   "word": "migrar",
+   "pos": "verb",
+   "gl": "to migrate",
+   "ex": "Muitas famílias precisaram migrar para o sul.",
+   "exEn": "Many families had to migrate to the south.",
+   "cefr": "B1",
+   "topic": "news"
+  },
+  {
+   "word": "falho",
+   "pos": "adj",
+   "gl": "flawed",
+   "ex": "O plano é falho e precisa de revisão.",
+   "exEn": "The plan is flawed and needs revision.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "genérico",
+   "pos": "adj",
+   "gl": "generic",
+   "ex": "Comprei o remédio genérico, que é mais barato.",
+   "exEn": "I bought the generic medicine, which is cheaper.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "assédio",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "harassment",
+   "ex": "O assédio no trabalho deve ser denunciado.",
+   "exEn": "Harassment at work must be reported.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "auditoria",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "audit",
+   "ex": "A auditoria encontrou erros nas contas.",
+   "exEn": "The audit found errors in the accounts.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "bioma",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "biome",
+   "ex": "A Amazônia é um bioma muito rico.",
+   "exEn": "The Amazon is a very rich biome.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "boicote",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "boycott",
+   "ex": "O boicote reduziu as vendas da marca.",
+   "exEn": "The boycott reduced the sales of the brand.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "captação",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "fundraising",
+   "ex": "A captação de recursos superou a meta.",
+   "exEn": "Fundraising exceeded the target.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "coligação",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "coalition",
+   "ex": "A coligação venceu as eleições municipais.",
+   "exEn": "The coalition won the municipal elections.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "competitividade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "competitiveness",
+   "ex": "A empresa busca mais competitividade no mercado.",
+   "exEn": "The company seeks more competitiveness in the market.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "compostagem",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "composting",
+   "ex": "A compostagem transforma restos em adubo.",
+   "exEn": "Composting turns scraps into fertilizer.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "conciliação",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "conciliation",
+   "ex": "A conciliação evitou um processo longo.",
+   "exEn": "Conciliation avoided a long lawsuit.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "consórcio",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "consortium",
+   "ex": "As empresas formaram um consórcio para a obra.",
+   "exEn": "The companies formed a consortium for the project.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "consultoria",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "consultancy",
+   "ex": "Ela abriu uma consultoria para pequenas empresas.",
+   "exEn": "She opened a consultancy for small businesses.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "criminalidade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "crime",
+   "ex": "A criminalidade caiu no bairro este ano.",
+   "exEn": "Crime fell in the neighborhood this year.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "desinformação",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "misinformation",
+   "ex": "A desinformação confunde os eleitores.",
+   "exEn": "Misinformation confuses voters.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "endividamento",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "indebtedness",
+   "ex": "O endividamento das famílias aumentou.",
+   "exEn": "Household indebtedness increased.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "equidade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "equity",
+   "ex": "A equidade deve guiar as políticas públicas.",
+   "exEn": "Equity should guide public policies.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "escolaridade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "schooling",
+   "ex": "A escolaridade média da região subiu.",
+   "exEn": "Average schooling in the region rose.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "faturamento",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "revenue",
+   "ex": "O faturamento da loja dobrou em dezembro.",
+   "exEn": "The revenue of the store doubled in December.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "feminicídio",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "femicide",
+   "ex": "O feminicídio é um crime grave no país.",
+   "exEn": "Femicide is a serious crime in the country.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "governança",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "governance",
+   "ex": "Boa governança atrai investimentos.",
+   "exEn": "Good governance attracts investment.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "imunização",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "immunization",
+   "ex": "A imunização protege as crianças de doenças.",
+   "exEn": "Immunization protects children from diseases.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "alavancar",
+   "pos": "verb",
+   "gl": "to leverage",
+   "ex": "Ela quer alavancar as vendas com marketing digital.",
+   "exEn": "She wants to leverage sales with digital marketing.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "auditar",
+   "pos": "verb",
+   "gl": "to audit",
+   "ex": "Contrataram uma firma para auditar as contas.",
+   "exEn": "They hired a firm to audit the accounts.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "blindar",
+   "pos": "verb",
+   "gl": "to shield",
+   "ex": "O contrato serve para blindar a empresa de riscos.",
+   "exEn": "The contract serves to shield the company from risks.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "cercear",
+   "pos": "verb",
+   "gl": "to restrict",
+   "ex": "A nova regra pode cercear a liberdade de imprensa.",
+   "exEn": "The new rule may restrict press freedom.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "chantagear",
+   "pos": "verb",
+   "gl": "to blackmail",
+   "ex": "Ele tentou chantagear o antigo sócio.",
+   "exEn": "He tried to blackmail his former partner.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "descentralizar",
+   "pos": "verb",
+   "gl": "to decentralize",
+   "ex": "O governo quer descentralizar os serviços de saúde.",
+   "exEn": "The government wants to decentralize health services.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "desvalorizar",
+   "pos": "verb",
+   "gl": "to devalue",
+   "ex": "A crise pode desvalorizar a moeda local.",
+   "exEn": "The crisis may devalue the local currency.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "disseminar",
+   "pos": "verb",
+   "gl": "to disseminate",
+   "ex": "É preciso disseminar informações corretas.",
+   "exEn": "It is necessary to disseminate correct information.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "diversificar",
+   "pos": "verb",
+   "gl": "to diversify",
+   "ex": "A empresa decidiu diversificar seus produtos.",
+   "exEn": "The company decided to diversify its products.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "empoderar",
+   "pos": "verb",
+   "gl": "to empower",
+   "ex": "O curso busca empoderar mulheres empreendedoras.",
+   "exEn": "The course seeks to empower women entrepreneurs.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "erradicar",
+   "pos": "verb",
+   "gl": "to eradicate",
+   "ex": "A campanha quer erradicar a doença da região.",
+   "exEn": "The campaign wants to eradicate the disease from the region.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "flexibilizar",
+   "pos": "verb",
+   "gl": "to make more flexible",
+   "ex": "A empresa vai flexibilizar os horários de trabalho.",
+   "exEn": "The company will make work schedules more flexible.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "fomentar",
+   "pos": "verb",
+   "gl": "to promote",
+   "ex": "O programa visa fomentar pequenas empresas.",
+   "exEn": "The program aims to promote small businesses.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "formalizar",
+   "pos": "verb",
+   "gl": "to formalize",
+   "ex": "Ela precisa formalizar o contrato com o cliente.",
+   "exEn": "She needs to formalize the contract with the client.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "hospitalizar",
+   "pos": "verb",
+   "gl": "to hospitalize",
+   "ex": "Foi preciso hospitalizar o paciente com urgência.",
+   "exEn": "It was necessary to hospitalize the patient urgently.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "autossuficiente",
+   "pos": "adj",
+   "gl": "self-sufficient",
+   "ex": "A fazenda é autossuficiente em energia.",
+   "exEn": "The farm is self-sufficient in energy.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "compulsório",
+   "pos": "adj",
+   "gl": "compulsory",
+   "ex": "O ensino básico é compulsório no país.",
+   "exEn": "Basic education is compulsory in the country.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "consensual",
+   "pos": "adj",
+   "gl": "consensual",
+   "ex": "Eles chegaram a um acordo consensual.",
+   "exEn": "They reached a consensual agreement.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "controverso",
+   "pos": "adj",
+   "gl": "controversial",
+   "ex": "O tema é controverso e divide opiniões.",
+   "exEn": "The topic is controversial and divides opinions.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "demográfico",
+   "pos": "adj",
+   "gl": "demographic",
+   "ex": "O crescimento demográfico desacelerou.",
+   "exEn": "Demographic growth slowed down.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "elegível",
+   "pos": "adj",
+   "gl": "eligible",
+   "ex": "Ela é elegível para a bolsa de estudos.",
+   "exEn": "She is eligible for the scholarship.",
+   "cefr": "B2",
+   "topic": "education"
+  },
+  {
+   "word": "escasso",
+   "pos": "adj",
+   "gl": "scarce",
+   "ex": "A água é um recurso escasso na região.",
+   "exEn": "Water is a scarce resource in the region.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "estagnado",
+   "pos": "adj",
+   "gl": "stagnant",
+   "ex": "O mercado está estagnado há meses.",
+   "exEn": "The market has been stagnant for months.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "gradativamente",
+   "pos": "adv",
+   "gl": "gradually",
+   "ex": "Ele melhorou gradativamente após a cirurgia.",
+   "exEn": "He gradually improved after the surgery.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "mutuamente",
+   "pos": "adv",
+   "gl": "mutually",
+   "ex": "Eles se respeitam mutuamente no trabalho.",
+   "exEn": "They mutually respect each other at work.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "alíquota",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "tax rate",
+   "ex": "A alíquota do imposto subiu para vinte por cento.",
+   "exEn": "The tax rate rose to twenty percent.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "anistia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "amnesty",
+   "ex": "O congresso debateu uma anistia para os presos.",
+   "exEn": "Congress debated an amnesty for the prisoners.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "arborização",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "tree planting",
+   "ex": "A arborização das ruas melhora o ar da cidade.",
+   "exEn": "Tree planting on the streets improves the city air.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "austeridade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "austerity",
+   "ex": "A austeridade fiscal cortou gastos sociais.",
+   "exEn": "Fiscal austerity cut social spending.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "bioética",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bioethics",
+   "ex": "A bioética discute os limites da pesquisa médica.",
+   "exEn": "Bioethics discusses the limits of medical research.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "clientelismo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "clientelism",
+   "ex": "O clientelismo enfraquece a democracia local.",
+   "exEn": "Clientelism weakens local democracy.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "contingenciamento",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "budget freeze",
+   "ex": "O contingenciamento afetou as universidades públicas.",
+   "exEn": "The budget freeze affected public universities.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "coronelismo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "local political boss rule",
+   "ex": "O coronelismo marcou a política do interior.",
+   "exEn": "Local political boss rule marked inland politics.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "debênture",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "debenture",
+   "ex": "A empresa emitiu uma debênture para captar recursos.",
+   "exEn": "The company issued a debenture to raise funds.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "deflação",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "deflation",
+   "ex": "A deflação preocupa os economistas do país.",
+   "exEn": "Deflation worries the economists of the country.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "desregulamentação",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "deregulation",
+   "ex": "A desregulamentação atraiu novas empresas ao setor.",
+   "exEn": "Deregulation attracted new companies to the sector.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "epidemiologia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "epidemiology",
+   "ex": "A epidemiologia estuda a propagação de doenças.",
+   "exEn": "Epidemiology studies the spread of diseases.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "estelionato",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "fraud",
+   "ex": "Ele foi preso por estelionato contra idosos.",
+   "exEn": "He was arrested for fraud against elderly people.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "eutanásia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "euthanasia",
+   "ex": "A eutanásia gera debates éticos intensos.",
+   "exEn": "Euthanasia generates intense ethical debates.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "extrativismo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "extractivism",
+   "ex": "O extrativismo ameaça as florestas da região.",
+   "exEn": "Extractivism threatens the forests of the region.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "apaziguar",
+   "pos": "verb",
+   "gl": "to appease",
+   "ex": "Ela tentou apaziguar os ânimos na reunião.",
+   "exEn": "She tried to calm tempers at the meeting.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "arrecadar",
+   "pos": "verb",
+   "gl": "to collect revenue",
+   "ex": "O município espera arrecadar mais impostos.",
+   "exEn": "The municipality expects to collect more taxes.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "confiscar",
+   "pos": "verb",
+   "gl": "to confiscate",
+   "ex": "A polícia pode confiscar bens do crime organizado.",
+   "exEn": "The police may confiscate assets from organized crime.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "criminalizar",
+   "pos": "verb",
+   "gl": "to criminalize",
+   "ex": "A proposta quer criminalizar a conduta nas redes sociais.",
+   "exEn": "The proposal wants to criminalize the conduct on social media.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "deflagrar",
+   "pos": "verb",
+   "gl": "to trigger",
+   "ex": "A notícia pode deflagrar uma crise política.",
+   "exEn": "The news may trigger a political crisis.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "desapropriar",
+   "pos": "verb",
+   "gl": "to expropriate",
+   "ex": "O governo pode desapropriar terrenos para a estrada.",
+   "exEn": "The government may expropriate land for the road.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "destituir",
+   "pos": "verb",
+   "gl": "to remove from office",
+   "ex": "O conselho pode destituir o diretor do cargo.",
+   "exEn": "The council may remove the director from office.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "difamar",
+   "pos": "verb",
+   "gl": "to defame",
+   "ex": "É crime difamar alguém nas redes sociais.",
+   "exEn": "It is a crime to defame someone on social media.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "extraditar",
+   "pos": "verb",
+   "gl": "to extradite",
+   "ex": "O país decidiu extraditar o suspeito procurado.",
+   "exEn": "The country decided to extradite the wanted suspect.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "incinerar",
+   "pos": "verb",
+   "gl": "to incinerate",
+   "ex": "O hospital precisa incinerar o lixo contaminado.",
+   "exEn": "The hospital needs to incinerate contaminated waste.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "indiciar",
+   "pos": "verb",
+   "gl": "to indict",
+   "ex": "A polícia vai indiciar os envolvidos no esquema.",
+   "exEn": "The police will indict those involved in the scheme.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "interditar",
+   "pos": "verb",
+   "gl": "to close down",
+   "ex": "A prefeitura pode interditar o prédio inseguro.",
+   "exEn": "The city hall may close down the unsafe building.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "admissível",
+   "pos": "adj",
+   "gl": "admissible",
+   "ex": "A prova não é admissível no tribunal.",
+   "exEn": "The evidence is not admissible in court.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "ambivalente",
+   "pos": "adj",
+   "gl": "ambivalent",
+   "ex": "O sentimento dele é ambivalente quanto à mudança.",
+   "exEn": "His feeling is ambivalent about the change.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "antiético",
+   "pos": "adj",
+   "gl": "unethical",
+   "ex": "Cobrar propina é um ato antiético e ilegal.",
+   "exEn": "Charging a bribe is an unethical and illegal act.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "arbitrário",
+   "pos": "adj",
+   "gl": "arbitrary",
+   "ex": "O ato foi arbitrário e sem justificativa.",
+   "exEn": "The act was arbitrary and without justification.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "coercitivo",
+   "pos": "adj",
+   "gl": "coercive",
+   "ex": "O método era coercitivo e gerou protestos.",
+   "exEn": "The method was coercive and sparked protests.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "discricionário",
+   "pos": "adj",
+   "gl": "discretionary",
+   "ex": "O juiz tem poder discricionário nesse caso.",
+   "exEn": "The judge has discretionary power in this case.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "fitossanitário",
+   "pos": "adj",
+   "gl": "phytosanitary",
+   "ex": "O controle fitossanitário protege as lavouras.",
+   "exEn": "Phytosanitary control protects the crops.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "judicialmente",
+   "pos": "adv",
+   "gl": "judicially",
+   "ex": "O caso será resolvido judicialmente.",
+   "exEn": "The case will be resolved judicially.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "noivado",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "engagement",
+   "ex": "O noivado foi anunciado durante o jantar em família.",
+   "exEn": "The engagement was announced during the family dinner.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "nutrição",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nutrition",
+   "ex": "A nutrição adequada ajuda na recuperação do paciente.",
+   "exEn": "Proper nutrition helps in the patient's recovery.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "nítido",
+   "pos": "adj",
+   "gl": "clear",
+   "ex": "O texto ficou nítido depois da revisão final.",
+   "exEn": "The text became clear after the final review.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "ombro",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "shoulder",
+   "ex": "Ele sente dor no ombro depois do treino pesado.",
+   "exEn": "He feels pain in his shoulder after the heavy workout.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "operação",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "operation",
+   "ex": "A operação durou três horas no hospital central.",
+   "exEn": "The operation lasted three hours at the central hospital.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "orientação",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "guidance",
+   "ex": "A equipe recebeu orientação antes do início do projeto.",
+   "exEn": "The team received guidance before the project started.",
+   "cefr": "B1",
+   "topic": "work"
+  },
+  {
+   "word": "pecuária",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "livestock farming",
+   "ex": "A pecuária é importante para a economia da região.",
+   "exEn": "Livestock farming is important for the region's economy.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "penalidade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "penalty",
+   "ex": "A penalidade foi aplicada após a infração no jogo.",
+   "exEn": "The penalty was applied after the foul in the game.",
+   "cefr": "B1",
+   "topic": "sport"
+  },
+  {
+   "word": "percepção",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "perception",
+   "ex": "A percepção do risco mudou depois do relatório.",
+   "exEn": "The perception of risk changed after the report.",
+   "cefr": "B1",
+   "topic": "psychology"
+  },
+  {
+   "word": "poluição",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "pollution",
+   "ex": "A poluição do rio preocupa os moradores da cidade.",
+   "exEn": "The river pollution worries the city's residents.",
+   "cefr": "B1",
+   "topic": "environment"
+  },
+  {
+   "word": "prevenção",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "prevention",
+   "ex": "A prevenção de doenças começa com hábitos saudáveis.",
+   "exEn": "Disease prevention starts with healthy habits.",
+   "cefr": "B1",
+   "topic": "health"
+  },
+  {
+   "word": "prioridade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "priority",
+   "ex": "A educação deve ser prioridade no orçamento público.",
+   "exEn": "Education should be a priority in the public budget.",
+   "cefr": "B1",
+   "topic": "news"
+  },
+  {
+   "word": "privacidade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "privacy",
+   "ex": "A empresa promete proteger a privacidade dos usuários.",
+   "exEn": "The company promises to protect users' privacy.",
+   "cefr": "B1",
+   "topic": "technology"
+  },
+  {
+   "word": "produtividade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "productivity",
+   "ex": "A produtividade aumentou com a nova organização da equipe.",
+   "exEn": "Productivity increased with the team's new organization.",
+   "cefr": "B1",
+   "topic": "business"
+  },
+  {
+   "word": "protesto",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "protest",
+   "ex": "O protesto reuniu milhares de pessoas na avenida.",
+   "exEn": "The protest gathered thousands of people on the avenue.",
+   "cefr": "B1",
+   "topic": "news"
+  },
+  {
+   "word": "publicidade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "advertising",
+   "ex": "A publicidade digital alcança jovens em várias plataformas.",
+   "exEn": "Digital advertising reaches young people on several platforms.",
+   "cefr": "B1",
+   "topic": "business"
+  },
+  {
+   "word": "radical",
+   "pos": "adj",
+   "gl": "radical",
+   "ex": "Ele propôs uma mudança radical no sistema de ensino.",
+   "exEn": "He proposed a radical change in the education system.",
+   "cefr": "B1",
+   "topic": "news"
+  },
+  {
+   "word": "sozinho",
+   "pos": "adj",
+   "gl": "alone",
+   "ex": "Ele mora sozinho desde que entrou na universidade.",
+   "exEn": "He has lived alone since he started university.",
+   "cefr": "B1",
+   "topic": "daily"
+  },
+  {
+   "word": "tatuar",
+   "pos": "verb",
+   "gl": "tattoo",
+   "ex": "Ela decidiu tatuar uma flor pequena no braço.",
+   "exEn": "She decided to tattoo a small flower on her arm.",
+   "cefr": "B1",
+   "topic": "culture"
+  },
+  {
+   "word": "variado",
+   "pos": "adj",
+   "gl": "varied",
+   "ex": "O cardápio variado atende clientes com gostos diferentes.",
+   "exEn": "The varied menu serves customers with different tastes.",
+   "cefr": "B1",
+   "topic": "business"
+  },
+  {
+   "word": "obsoleto",
+   "pos": "adj",
+   "gl": "obsolete",
+   "ex": "O equipamento obsoleto foi substituído por modelos novos.",
+   "exEn": "The obsolete equipment was replaced by new models.",
+   "cefr": "B2",
+   "topic": "technology"
+  },
+  {
+   "word": "oneroso",
+   "pos": "adj",
+   "gl": "costly",
+   "ex": "O empréstimo oneroso comprometeu o orçamento da família.",
+   "exEn": "The costly loan compromised the family's budget.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "oprimir",
+   "pos": "verb",
+   "gl": "oppress",
+   "ex": "Nenhum governo deve oprimir a população com violência.",
+   "exEn": "No government should oppress the population with violence.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "outorgar",
+   "pos": "verb",
+   "gl": "grant",
+   "ex": "O tribunal pode outorgar a autorização solicitada.",
+   "exEn": "The court may grant the requested authorization.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "perpetuar",
+   "pos": "verb",
+   "gl": "perpetuate",
+   "ex": "A escola não deve perpetuar preconceitos antigos.",
+   "exEn": "The school must not perpetuate old prejudices.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "polemizar",
+   "pos": "verb",
+   "gl": "stir controversy",
+   "ex": "Ele gosta de polemizar sobre política nas reuniões.",
+   "exEn": "He likes to stir controversy about politics at meetings.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "postergar",
+   "pos": "verb",
+   "gl": "postpone",
+   "ex": "A empresa decidiu postergar o lançamento do produto.",
+   "exEn": "The company decided to postpone the product launch.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "predominar",
+   "pos": "verb",
+   "gl": "predominate",
+   "ex": "A calma deve predominar durante a negociação difícil.",
+   "exEn": "Calm should predominate during the difficult negotiation.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "presenciar",
+   "pos": "verb",
+   "gl": "witness",
+   "ex": "Ela pôde presenciar a cerimônia de abertura ontem.",
+   "exEn": "She was able to witness the opening ceremony yesterday.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "prevalecer",
+   "pos": "verb",
+   "gl": "prevail",
+   "ex": "A justiça deve prevalecer mesmo em tempos difíceis.",
+   "exEn": "Justice must prevail even in difficult times.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "priorizar",
+   "pos": "verb",
+   "gl": "prioritize",
+   "ex": "Precisamos priorizar a saúde das crianças na cidade.",
+   "exEn": "We need to prioritize children's health in the city.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "propiciar",
+   "pos": "verb",
+   "gl": "foster",
+   "ex": "O programa quer propiciar o diálogo entre gerações.",
+   "exEn": "The program wants to foster dialogue between generations.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "qualificação",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "qualification",
+   "ex": "A qualificação profissional abre portas no mercado de trabalho.",
+   "exEn": "Professional qualification opens doors in the job market.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "queixa",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "complaint",
+   "ex": "A queixa dos clientes foi registrada pela empresa.",
+   "exEn": "The customers' complaint was recorded by the company.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "questionamento",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "questioning",
+   "ex": "O questionamento dos dados melhorou a pesquisa.",
+   "exEn": "Questioning the data improved the research.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "química",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "chemistry",
+   "ex": "A química estuda as transformações da matéria.",
+   "exEn": "Chemistry studies the transformations of matter.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "raiz",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "root",
+   "ex": "A raiz da planta absorve água do solo seco.",
+   "exEn": "The plant's root absorbs water from the dry soil.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "ratificar",
+   "pos": "verb",
+   "gl": "ratify",
+   "ex": "O congresso vai ratificar o acordo internacional amanhã.",
+   "exEn": "Congress will ratify the international agreement tomorrow.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "recurso",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "resource",
+   "ex": "Cada recurso da escola deve ser bem utilizado.",
+   "exEn": "Every school resource must be well used.",
+   "cefr": "B2",
+   "topic": "work"
+  },
+  {
+   "word": "redução",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "reduction",
+   "ex": "A redução de custos ajudou a pequena empresa.",
+   "exEn": "The cost reduction helped the small company.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "referência",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "reference",
+   "ex": "O artigo é uma referência importante para pesquisadores.",
+   "exEn": "The article is an important reference for researchers.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "relacionamento",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "relationship",
+   "ex": "O relacionamento entre vizinhos melhorou com o diálogo.",
+   "exEn": "The relationship between neighbors improved with dialogue.",
+   "cefr": "B2",
+   "topic": "psychology"
+  },
+  {
+   "word": "religião",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "religion",
+   "ex": "A religião influencia tradições de muitas comunidades.",
+   "exEn": "Religion influences the traditions of many communities.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "remanejar",
+   "pos": "verb",
+   "gl": "reallocate",
+   "ex": "A prefeitura vai remanejar verbas para a saúde pública.",
+   "exEn": "The city hall will reallocate funds to public health.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "reserva",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "reserve",
+   "ex": "A reserva florestal protege animais de várias espécies.",
+   "exEn": "The forest reserve protects animals of several species.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "resistência",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "resistance",
+   "ex": "A resistência do material foi testada em laboratório.",
+   "exEn": "The material's resistance was tested in a laboratory.",
+   "cefr": "B2",
+   "topic": "science"
+  },
+  {
+   "word": "resolução",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "resolution",
+   "ex": "A resolução do conflito exigiu meses de negociação.",
+   "exEn": "The conflict resolution required months of negotiation.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "roubo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "theft",
+   "ex": "O roubo do carro foi registrado na delegacia.",
+   "exEn": "The car theft was reported at the police station.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "saneamento",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "sanitation",
+   "ex": "O saneamento básico ainda falta em alguns bairros.",
+   "exEn": "Basic sanitation is still lacking in some neighborhoods.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "sanção",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "sanction",
+   "ex": "A sanção foi aplicada à empresa que poluiu o rio.",
+   "exEn": "The sanction was applied to the company that polluted the river.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "sazonal",
+   "pos": "adj",
+   "gl": "seasonal",
+   "ex": "O trabalho sazonal aumenta durante a colheita de frutas.",
+   "exEn": "Seasonal work increases during the fruit harvest.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "sentença",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "court sentence",
+   "ex": "A sentença foi lida pelo juiz na audiência final.",
+   "exEn": "The court sentence was read by the judge at the final hearing.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "setor",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "sector",
+   "ex": "O setor agrícola emprega milhões de trabalhadores.",
+   "exEn": "The agricultural sector employs millions of workers.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "sigiloso",
+   "pos": "adj",
+   "gl": "confidential",
+   "ex": "O documento sigiloso não pode sair da repartição.",
+   "exEn": "The confidential document cannot leave the office.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "significado",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "meaning",
+   "ex": "O significado da palavra muda conforme o contexto.",
+   "exEn": "The meaning of the word changes according to the context.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "simultâneo",
+   "pos": "adj",
+   "gl": "simultaneous",
+   "ex": "O evento simultâneo ocorreu em três cidades diferentes.",
+   "exEn": "The simultaneous event took place in three different cities.",
+   "cefr": "B2",
+   "topic": "culture"
+  },
+  {
+   "word": "sobrevivência",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "survival",
+   "ex": "A sobrevivência da espécie depende da preservação da mata.",
+   "exEn": "The species' survival depends on preserving the forest.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "sondagem",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "survey",
+   "ex": "A sondagem indica vantagem para o candidato da oposição.",
+   "exEn": "The survey indicates an advantage for the opposition candidate.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "subsídio",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "subsidy",
+   "ex": "O subsídio ajuda agricultores a comprar sementes.",
+   "exEn": "The subsidy helps farmers buy seeds.",
+   "cefr": "B2",
+   "topic": "environment"
+  },
+  {
+   "word": "sucumbir",
+   "pos": "verb",
+   "gl": "succumb",
+   "ex": "A empresa não deve sucumbir à pressão dos credores.",
+   "exEn": "The company must not succumb to pressure from creditors.",
+   "cefr": "B2",
+   "topic": "business"
+  },
+  {
+   "word": "suscitar",
+   "pos": "verb",
+   "gl": "provoke",
+   "ex": "A proposta pode suscitar dúvidas entre os moradores.",
+   "exEn": "The proposal may provoke doubts among residents.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "tensão",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "tension",
+   "ex": "A tensão entre os dois países preocupa a diplomacia.",
+   "exEn": "The tension between the two countries worries diplomacy.",
+   "cefr": "B2",
+   "topic": "news"
+  },
+  {
+   "word": "terapia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "therapy",
+   "ex": "A terapia ajudou o paciente a lidar com a ansiedade.",
+   "exEn": "Therapy helped the patient deal with anxiety.",
+   "cefr": "B2",
+   "topic": "health"
+  },
+  {
+   "word": "território",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "territory",
+   "ex": "O território indígena deve ser protegido por lei.",
+   "exEn": "Indigenous territory must be protected by law.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "testemunha",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "witness",
+   "ex": "A testemunha relatou o acidente à polícia local.",
+   "exEn": "The witness reported the accident to the local police.",
+   "cefr": "B2",
+   "topic": "law"
+  },
+  {
+   "word": "natalidade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "birth rate",
+   "ex": "A natalidade caiu nas grandes cidades brasileiras.",
+   "exEn": "The birth rate fell in large Brazilian cities.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "nepotismo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "nepotism",
+   "ex": "O nepotismo prejudica a confiança nas instituições públicas.",
+   "exEn": "Nepotism harms trust in public institutions.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "neurociência",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "neuroscience",
+   "ex": "A neurociência investiga como o cérebro forma memórias.",
+   "exEn": "Neuroscience investigates how the brain forms memories.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "neutralidade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "neutrality",
+   "ex": "A neutralidade do juiz é essencial no julgamento.",
+   "exEn": "The judge's neutrality is essential in the trial.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "nulidade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "nullity",
+   "ex": "O advogado alegou a nulidade do contrato assinado.",
+   "exEn": "The lawyer alleged the nullity of the signed contract.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "oncologia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "oncology",
+   "ex": "A oncologia avançou com novos tratamentos contra o câncer.",
+   "exEn": "Oncology has advanced with new cancer treatments.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "opacidade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "opacity",
+   "ex": "A opacidade das contas públicas gera desconfiança.",
+   "exEn": "The opacity of public accounts generates distrust.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "oportunismo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "opportunism",
+   "ex": "O oportunismo político enfraquece o debate democrático.",
+   "exEn": "Political opportunism weakens democratic debate.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "outrossim",
+   "pos": "adv",
+   "gl": "furthermore",
+   "ex": "A medida reduz custos; outrossim, melhora a qualidade do serviço.",
+   "exEn": "The measure reduces costs; furthermore, it improves service quality.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "ouvidoria",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "ombudsman office",
+   "ex": "A ouvidoria recebeu reclamações sobre o atendimento hospitalar.",
+   "exEn": "The ombudsman office received complaints about hospital care.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "oxigenação",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "oxygenation",
+   "ex": "A oxigenação do sangue melhorou após o tratamento.",
+   "exEn": "Blood oxygenation improved after the treatment.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "paisagismo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "landscaping",
+   "ex": "O paisagismo do parque valoriza plantas nativas da região.",
+   "exEn": "The park landscaping highlights native plants of the region.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "paleontologia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "paleontology",
+   "ex": "A paleontologia estuda fósseis de animais extintos.",
+   "exEn": "Paleontology studies fossils of extinct animals.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "paradoxo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "paradox",
+   "ex": "O paradoxo do crescimento sem empregos preocupa economistas.",
+   "exEn": "The paradox of growth without jobs worries economists.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "paralisação",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "shutdown",
+   "ex": "A paralisação dos ônibus afetou milhares de passageiros.",
+   "exEn": "The bus shutdown affected thousands of passengers.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "parcialidade",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "bias",
+   "ex": "A parcialidade da cobertura foi criticada pelos leitores.",
+   "exEn": "The bias of the coverage was criticized by readers.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "parcimônia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "thrift",
+   "ex": "A parcimônia nos gastos salvou a pequena empresa.",
+   "exEn": "Thrift in spending saved the small company.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "partidarismo",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "partisanship",
+   "ex": "O partidarismo excessivo trava decisões importantes no congresso.",
+   "exEn": "Excessive partisanship blocks important decisions in congress.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "patriarcado",
+   "pos": "noun",
+   "gender": "m",
+   "gl": "patriarchy",
+   "ex": "O patriarcado ainda influencia relações de trabalho e família.",
+   "exEn": "Patriarchy still influences work and family relations.",
+   "cefr": "C1",
+   "topic": "psychology"
+  },
+  {
+   "word": "pejorativo",
+   "pos": "adj",
+   "gl": "pejorative",
+   "ex": "O termo pejorativo foi retirado do documento oficial.",
+   "exEn": "The pejorative term was removed from the official document.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "penúria",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "destitution",
+   "ex": "Muitas famílias vivem em penúria apesar do trabalho diário.",
+   "exEn": "Many families live in destitution despite daily work.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "peregrinação",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "pilgrimage",
+   "ex": "A peregrinação reuniu fiéis de várias cidades do país.",
+   "exEn": "The pilgrimage gathered faithful from several cities in the country.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "perfuração",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "drilling",
+   "ex": "A perfuração do poço encontrou água a grande profundidade.",
+   "exEn": "Drilling the well found water at great depth.",
+   "cefr": "C1",
+   "topic": "environment"
+  },
+  {
+   "word": "porquanto",
+   "pos": "conj",
+   "gl": "since",
+   "ex": "O projeto foi adiado, porquanto faltavam recursos para executá-lo.",
+   "exEn": "The project was postponed, since resources to carry it out were lacking.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "remunerar",
+   "pos": "verb",
+   "gl": "pay",
+   "ex": "A prefeitura deve remunerar os profissionais em dia.",
+   "exEn": "The city hall must pay the professionals on time.",
+   "cefr": "C1",
+   "topic": "work"
+  },
+  {
+   "word": "subversivo",
+   "pos": "adj",
+   "gl": "subversive",
+   "ex": "O grupo subversivo planejava derrubar o governo eleito.",
+   "exEn": "The subversive group planned to overthrow the elected government.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "suscetível",
+   "pos": "adj",
+   "gl": "susceptible",
+   "ex": "Idosos são mais suscetíveis a infecções respiratórias graves.",
+   "exEn": "Older people are more susceptible to serious respiratory infections.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "tendencioso",
+   "pos": "adj",
+   "gl": "biased",
+   "ex": "O relatório tendencioso distorceu os dados da pesquisa.",
+   "exEn": "The biased report distorted the research data.",
+   "cefr": "C1",
+   "topic": "news"
+  },
+  {
+   "word": "terceirizar",
+   "pos": "verb",
+   "gl": "outsource",
+   "ex": "A empresa decidiu terceirizar o atendimento ao cliente.",
+   "exEn": "The company decided to outsource customer service.",
+   "cefr": "C1",
+   "topic": "business"
+  },
+  {
+   "word": "transigir",
+   "pos": "verb",
+   "gl": "compromise",
+   "ex": "As partes precisam transigir para encerrar o conflito.",
+   "exEn": "The parties need to compromise to end the conflict.",
+   "cefr": "C1",
+   "topic": "law"
+  },
+  {
+   "word": "ubíquo",
+   "pos": "adj",
+   "gl": "ubiquitous",
+   "ex": "O celular se tornou ubíquo na vida urbana contemporânea.",
+   "exEn": "The cell phone has become ubiquitous in contemporary urban life.",
+   "cefr": "C1",
+   "topic": "culture"
+  },
+  {
+   "word": "uniformizar",
+   "pos": "verb",
+   "gl": "standardize",
+   "ex": "É preciso uniformizar os critérios de avaliação nacional.",
+   "exEn": "It is necessary to standardize the national evaluation criteria.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "veicular",
+   "pos": "verb",
+   "gl": "disseminate",
+   "ex": "A campanha vai veicular mensagens de prevenção nas rádios.",
+   "exEn": "The campaign will disseminate prevention messages on the radio.",
+   "cefr": "C1",
+   "topic": "health"
+  },
+  {
+   "word": "vigésimo",
+   "pos": "num",
+   "gl": "twentieth",
+   "ex": "O vigésimo capítulo resume os resultados da pesquisa.",
+   "exEn": "The twentieth chapter summarizes the research results.",
+   "cefr": "C1",
+   "topic": "science"
+  },
+  {
+   "word": "xenofobia",
+   "pos": "noun",
+   "gender": "f",
+   "gl": "xenophobia",
+   "ex": "A xenofobia ameaça a convivência em sociedades diversas.",
+   "exEn": "Xenophobia threatens coexistence in diverse societies.",
+   "cefr": "C1",
+   "topic": "psychology"
+  }
+ ]
+}
