@@ -569,7 +569,7 @@ const B = {
 {"t":"error","parts":["According to the forecast,","by 2050","half of all cars","were electric."],"w":3,"fix":"will be electric.","ex":"by 2050 là tương lai nên không dùng were."}
 ] },
 "countable-uncountable": { q: [
-{"q":"Can you give me some ___ about hotels near the beach?","options":["informations","detail","suggestion","information"],"answer":3,"explain":"information không đếm được nên đi với some và không thêm s. detail và suggestion đếm được, sau some phải ở số nhiều; informations không tồn tại."},
+{"q":"Can you give me some ___ about hotels near the beach?","options":["informations","tip","suggestion","information"],"answer":3,"explain":"information không đếm được nên đi với some và không thêm s. tip và suggestion đếm được, sau some phải ở số nhiều; informations không tồn tại."},
 {"q":"How ___ luggage are you taking on the trip?","options":["much","many","few","a few"],"answer":0,"explain":"luggage không đếm được nên hỏi bằng How much. many, few và a few chỉ đi với danh từ đếm được số nhiều."},
 {"q":"How ___ eggs do we need for the cake?","options":["much","many","little","a little"],"answer":1,"explain":"eggs đếm được số nhiều nên hỏi bằng How many. much, little và a little dùng cho danh từ không đếm được."},
 {"q":"The soup is a bit plain. Add ___ salt.","options":["a few","many","a little","a"],"answer":2,"explain":"salt không đếm được, ý là thêm một chút: a little. a few và many đi với số nhiều; a không đi với salt."},
@@ -810,7 +810,7 @@ const B = {
 {"t":"fill","q":"Dad usually listens to the radio ___ he is cooking.","a":["while","when","as","whenever","whilst"],"ex":"while / when + mệnh đề chỉ hành động cùng lúc."},
 {"t":"fill","q":"He can't swim, ___ can he dive.","a":["nor","neither"],"ex":"Sau mệnh đề phủ định, nor / neither + đảo ngữ."},
 {"t":"rewrite","q":"The task was long, but we finished it before lunch.","start":"Although","a":["Although the task was long, we finished it before lunch.","Although it was long, we finished the task before lunch."],"ex":"Dùng Although thì bỏ but."},
-{"t":"rewrite","q":"You can take the exam in June. You can also take it in September.","start":"You can take the exam either","a":["You can take the exam either in June or in September.","You can take the exam either in June or September.","You can take the exam either in June or take it in September."],"ex":"either … or cho hai lựa chọn."},
+{"t":"rewrite","q":"You can take the exam in June. You can also take it in September.","start":"You can take the exam either","a":["You can take the exam either in June or in September.","You can take the exam either in June or September."],"ex":"either … or cho hai lựa chọn."},
 {"t":"rewrite","q":"The room has no window, and it has no fan.","start":"The room has neither","a":["The room has neither a window nor a fan."],"ex":"neither … nor = không… cũng không."},
 {"t":"combine","q":"The app is free. It is easy to use.","start":"The app is both","a":["The app is both free and easy to use."],"ex":"both … and nối hai tính từ."},
 {"t":"combine","q":"I will send you the address. I will do this when I arrive.","start":"When","hint":"when","a":["When I arrive, I will send you the address.","When I arrive, I will send the address to you."],"ex":"Mệnh đề When đứng đầu: dùng hiện tại, có dấu phẩy."},
@@ -840,7 +840,7 @@ const B = {
 {"t":"error","parts":["The class starts","in 7.30","every","Tuesday evening."],"w":1,"fix":"at 7.30","ex":"Giờ cụ thể dùng at."},
 {"t":"error","parts":["Our success","depends of","how well","we work together."],"w":1,"fix":"depends on","ex":"depend đi với on."},
 {"t":"error","parts":["I am going","to visit my aunt","in next week."],"w":2,"fix":"next week.","ex":"Không dùng giới từ trước next week."},
-{"t":"error","parts":["Many farmers","have benefited","by the new","irrigation system."],"w":2,"fix":"from the new","ex":"benefit đi với from."}
+{"t":"error","parts":["Many farmers","have benefited","of the new","irrigation system."],"w":2,"fix":"from the new","ex":"benefit đi với from."}
 ] },
 "noun-clauses": { q: [
 {"q":"Could you explain ___ this coffee machine works?","options":["what","which","how","whom"],"answer":2,"explain":"how mở mệnh đề danh từ chỉ cách thức: how this machine works. what, which, whom không hợp vì works không thiếu tân ngữ."},

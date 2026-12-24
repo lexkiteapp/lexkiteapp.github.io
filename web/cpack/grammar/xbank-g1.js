@@ -85,7 +85,7 @@ const B = {
 "past-simple": { q: [
 {"q":"My aunt ___ me this scarf when I turned eighteen.","options":["give","giving","has given","gave"],"answer":3,"explain":"When I turned eighteen là mốc đã qua nên dùng gave. give là hiện tại; has given không đi với mốc quá khứ xác định; giving thiếu trợ động từ."},
 {"q":"Did Marco ___ the train this morning? (buổi sáng đã qua)","options":["catching","caught","catch","catches"],"answer":2,"explain":"Sau Did động từ ở nguyên mẫu catch. caught và catches đã chia thì; catching không đứng sau Did."},
-{"q":"The shop ___ open yesterday because of the storm.","options":["wasn't","isn't","weren't","didn't"],"answer":0,"explain":"Open là tính từ nên phủ định bằng be; the shop số ít, yesterday cho wasn't. didn't cần động từ; weren't sai số; isn't là hiện tại."},
+{"q":"The shop ___ open yesterday because of the storm.","options":["wasn't","isn't","weren't","hasn't"],"answer":0,"explain":"Open là tính từ nên phủ định bằng be; the shop số ít, yesterday cho wasn't. hasn't sai thì với yesterday; weren't sai số; isn't là hiện tại."},
 {"q":"We ___ the tickets online last Friday.","options":["buyed","buy","have bought","bought"],"answer":3,"explain":"Last Friday là mốc đã kết thúc, buy bất quy tắc thành bought. buyed không tồn tại; have bought và buy sai thì."},
 {"q":"How much ___ your new headphones cost?","options":["was","have","did","were"],"answer":2,"explain":"Cost là động từ thường nên câu hỏi quá khứ dùng did. were, was và have không đứng trước cost nguyên mẫu theo cấu trúc này."},
 {"q":"The Wright brothers ___ their first powered flight in 1903.","options":["made","make","have made","were make"],"answer":0,"explain":"Năm 1903 xác định rõ trong quá khứ: made. make là hiện tại; have made không đi với năm cụ thể; were make sai cấu trúc."},
@@ -448,7 +448,7 @@ const B = {
 {"q":"How about we ___ at six instead?","options":["to meet","meet","meeting to","will meeting"],"answer":1,"explain":"How about + mệnh đề: we meet. To meet không đi sau chủ ngữ we, hai dạng còn lại sai cấu trúc."}
 ], d: [
 {"t":"fill","q":"___'s take a short break; we've worked for two hours.","a":["Let"],"ex":"Lời rủ có cả người nói dùng Let's, nên điền Let."},
-{"t":"fill","q":"Why ___ you ask the librarian for help?","a":["don't","can't"],"ex":"Khuôn đề nghị Why don't you / Why can't you + V; với you không dùng doesn't."},
+{"t":"fill","q":"Why ___ you ask the librarian for help?","a":["don't","can't","didn't","won't"],"ex":"Khuôn đề nghị Why don't you / Why can't you + V; với you không dùng doesn't."},
 {"t":"fill","q":"___ about inviting Mei to the barbecue?","a":["How","What"],"ex":"How about và What about đều đi với V-ing inviting."},
 {"t":"verb","q":"Please ___ (not / park) in front of this gate.","a":["don't park","do not park"],"ex":"Biển yêu cầu phủ định: don't/do not + park."},
 {"t":"verb","q":"What about ___ (paint) the kitchen yellow?","a":["painting"],"ex":"About là giới từ nên paint thành painting."},
@@ -466,7 +466,7 @@ const B = {
 {"q":"The shop opened on ___ May.","options":["three of","the third of","the three of","third from"],"answer":1,"explain":"Ngày dùng số thứ tự: the third of May. Three là số đếm; 'third from May' không chỉ ngày."},
 {"q":"Two ___ people took part in the survey.","options":["hundreds","hundred of","hundred","hundreds of"],"answer":2,"explain":"Có con số cụ thể đứng trước thì hundred không thêm -s và không có of. Hundreds of chỉ dùng cho số không xác định."},
 {"q":"Sales fell from 900 units to 300, a drop of two ___.","options":["third","thirds","three","halves"],"answer":1,"explain":"Giảm 600 trên 900 là hai phần ba: two thirds, tử số lớn hơn 1 nên mẫu số thêm -s. Two halves nghĩa là toàn bộ."},
-{"q":"The ___ of cars on the road has increased.","options":["number","amount","quantity","level"],"answer":0,"explain":"Cars đếm được nên dùng the number of. Amount dùng cho danh từ không đếm được; hai cụm kia tạo ra 'of the of'."},
+{"q":"The ___ of cars on the road has increased.","options":["number","amount","deal","level"],"answer":0,"explain":"Cars đếm được nên dùng the number of. Amount và deal dùng cho danh từ không đếm được; level không đi với cars."},
 {"q":"Unemployment stood ___ 7% in March.","options":["in","on","to","at"],"answer":3,"explain":"Stand at + con số để nêu mức tại một thời điểm. In, on, to không đi với stood theo nghĩa này."},
 {"q":"Profits rose ___ 15% last year, from $200,000 to $230,000.","options":["to","by","at","of"],"answer":1,"explain":"Mức chênh lệch dùng by; 30.000 là 15% của 200.000. To nêu con số cuối, at và of không chỉ mức tăng."},
 {"q":"How do we say 0.75?","options":["zero point seventy-five","zero comma seven five","zero point seven five","zero and seven five"],"answer":2,"explain":"Chữ số sau dấu thập phân đọc từng số một và dấu chấm đọc là point. Tiếng Anh không đọc comma hay and ở đây."},
@@ -479,7 +479,7 @@ const B = {
 {"t":"fill","q":"Rents increased ___ 10%, from $500 to $550.","a":["by"],"ex":"50 đô là mức tăng thêm, diễn đạt bằng by + phần trăm."},
 {"t":"form","q":"Visitor numbers saw a ___ rise, from 50 to 200. (FOUR)","a":["fourfold","four-fold"],"ex":"200 gấp bốn lần 50, ghép four với -fold."},
 {"t":"form","q":"He finished in ___ place out of thirty runners. (TWO)","a":["second"],"ex":"Thứ hạng cần số thứ tự: second."},
-{"t":"form","q":"___, 200 people attended the fair. (APPROXIMATE)","a":["Approximately"],"ex":"Trạng từ Approximately đứng đầu câu để báo con số ước lượng."},
+{"t":"form","q":"___ 200 people attended the fair. (APPROXIMATE)","a":["Approximately"],"ex":"Trạng từ Approximately đứng đầu câu để báo con số ước lượng."},
 {"t":"error","parts":["Three","thousands","fans","filled the hall."],"w":1,"fix":"thousand","ex":"Sau số three, thousand không thêm -s."},
 {"t":"error","parts":["The amount","of students","in the club","has grown."],"w":0,"fix":"The number","ex":"Students đếm được nên phải là The number."},
 {"t":"error","parts":["Over two","fifth","of the budget","went on salaries."],"w":1,"fix":"fifths","ex":"Tử số two nên mẫu số phải số nhiều: fifths."},
@@ -578,7 +578,7 @@ const B = {
 {"q":"You'd better not ___ the boss waiting.","options":["to keep","keep","keeping","kept"],"answer":1,"explain":"Phủ định là had better not + V nguyên mẫu: keep."},
 {"q":"It's high time you ___ an eye test.","options":["have had to","will have","having","had"],"answer":3,"explain":"High time + chủ ngữ + quá khứ: you had. Will và having không dùng được."},
 {"q":"I'd rather not ___ about my salary.","options":["talk","to talk","talking","talked"],"answer":0,"explain":"Would rather not + V nguyên mẫu."},
-{"q":"\"Shall I open the window?\" – \"I'd rather you ___; I've got a cold.\"","options":["don't","didn't","won't","haven't"],"answer":1,"explain":"Từ chối lịch sự: I'd rather you didn't (quá khứ giả định). Don't, won't sai thì; not thiếu động từ."},
+{"q":"\"Shall I open the window?\" – \"I'd rather you ___; I've got a cold.\"","options":["don't","didn't","won't","haven't"],"answer":1,"explain":"Từ chối lịch sự: I'd rather you didn't (quá khứ giả định). Don't, won't, haven't đều sai thì."},
 {"q":"It's time ___ the children to bed.","options":["put","we putting","for putting","to put"],"answer":3,"explain":"It's time + to V khi không nêu chủ ngữ."},
 {"q":"We'd prefer to eat early rather than ___ until nine.","options":["wait","waiting to","waited","to waiting"],"answer":0,"explain":"Sau rather than trong would prefer to V rather than V dùng động từ nguyên mẫu wait."}
 ], d: [
@@ -593,7 +593,7 @@ const B = {
 {"t":"error","parts":["It's high time","the school","fixes","the heating."],"w":2,"fix":"fixed","ex":"High time + chủ ngữ phải dùng quá khứ fixed."},
 {"t":"rewrite","q":"You should really apologise to her.","start":"You had better","a":["You had better apologise to her.","You had better apologize to her."],"ex":"Lời khuyên mạnh chuyển thành had better + apologise."},
 {"t":"rewrite","q":"Please don't wear shoes in the house. (nói điều bạn muốn người đó làm)","start":"I'd rather you","a":["I'd rather you didn't wear shoes in the house.","I'd rather you did not wear shoes in the house.","I'd rather you didn't wear your shoes in the house.","I'd rather you didn't wear shoes indoors."],"ex":"Mong muốn về người khác: would rather + quá khứ phủ định."},
-{"t":"rewrite","q":"I like swimming more than jogging.","start":"I prefer","a":["I prefer swimming to jogging."],"ex":"Like A more than B tương đương prefer A to B."}
+{"t":"rewrite","q":"I like swimming more than jogging.","start":"I prefer","a":["I prefer swimming to jogging.","I prefer to swim rather than jog."],"ex":"Like A more than B tương đương prefer A to B."}
 ] },
 "reference-substitution": { q: [
 {"q":"I've lost my umbrella, so I need to buy a new ___.","options":["it","some","one","that"],"answer":2,"explain":"One thay cho một danh từ đếm được số ít đứng sau a new. It, some, that không đi sau mạo từ và tính từ."},
@@ -760,7 +760,7 @@ const B = {
 "nouns": { q: [
 {"q":"The doctor studied two unusual ___ of the disease in one week.","options":["case","cases","case's","casis"],"answer":1,"explain":"Sau “two” cần số nhiều thường: cases. case còn số ít, case's là sở hữu, casis viết sai."},
 {"q":"The chemist wrote up three different ___ of the data.","options":["analysises","analysis's","analyses","analysis"],"answer":2,"explain":"analysis → analyses (-is thành -es). Dạng gốc là số ít; analysises sai; ’s chỉ sở hữu."},
-{"q":"Our staff ___ all been trained in first aid.","options":["having","was","have","is"],"answer":2,"explain":"“all” cho thấy staff được hiểu là từng người nên dùng have been. has/is/was số ít không hợp với “all” đứng sau trong nghĩa này."},
+{"q":"Our staff ___ all been trained in first aid.","options":["having","was","have","is"],"answer":2,"explain":"“all” cho thấy staff được hiểu là từng người nên dùng have been. is/was số ít không hợp với “all” đứng sau trong nghĩa này."},
 {"q":"She bought a ___ ticket to Osaka and back.","options":["two-ways","twos-way","two way's","two-way"],"answer":3,"explain":"Tính từ ghép trước danh từ dùng danh từ số ít, có gạch nối. Các dạng thêm -s hay ’s đều sai."},
 {"q":"I need to find a ___ stop near the library.","options":["busses'","bus","buses","bus's"],"answer":1,"explain":"Danh từ ghép “bus stop”: danh từ đầu ở số ít, không sở hữu. Ba dạng còn lại thêm đuôi thừa."},
 {"q":"The ___ of the table is covered in scratches.","options":["surface's","surfaced","surfaces'","surface"],"answer":3,"explain":"Cấu trúc the N of N cần danh từ nguyên dạng. Các dạng sở hữu thừa vì đã có of; surfaced là động từ."},
@@ -820,9 +820,9 @@ const B = {
 {"q":"___ quietly the cat moves!","options":["Such","How","What a","What"],"answer":1,"explain":"How + trạng từ + S + V. What/What a cần danh từ; Such không dùng trước trạng từ."},
 {"q":"“Where did you park the car?” là câu:","options":["trần thuật","nghi vấn","mệnh lệnh","cảm thán"],"answer":1,"explain":"Có từ hỏi Where, đảo trợ động từ did và dấu hỏi. Không ra lệnh, không cảm thán, không khẳng định."},
 {"q":"Câu nào đúng?","options":["What awful weather it is!","What awful weather is it!","How awful weather it is!","What an awful weather it is!"],"answer":0,"explain":"weather không đếm được nên không có an; có danh từ thì dùng What; câu cảm thán giữ trật tự S + V."},
-{"q":"Câu nào đúng?","options":["I was hungry, I made a sandwich.","I was hungry, so that made I a sandwich.","I was hungry, so I made a sandwich.","Because I was hungry, so I made a sandwich."],"answer":2,"explain":"so nối hai mệnh đề độc lập. Chỉ phẩy là comma splice; because và so không đi cùng; câu cuối sai trật tự."},
+{"q":"Câu nào đúng?","options":["I was hungry, I made a sandwich.","I was hungry, so that made I a sandwich.","I was hungry, so I made a sandwich.","Because I was hungry, so I made a sandwich."],"answer":2,"explain":"so nối hai mệnh đề độc lập. Chỉ phẩy là comma splice; because và so không đi cùng; câu so that made I sai trật tự."},
 {"q":"Câu nào đúng?","options":["Never leave a candle burning.","Never leaves a candle burning.","Never you leaving a candle burning.","Never to leave a candle burning."],"answer":0,"explain":"Câu mệnh lệnh bắt đầu bằng V nguyên mẫu. to V, V-ing và V-s đều không dùng để ra lệnh."},
-{"q":"Câu nào cùng nghĩa (câu phức)? “It was late. We went home.”","options":["Because it was late, we went home.","It was late, and we went home.","Being at home, it was late.","It was late; we went home."],"answer":0,"explain":"Câu phức cần mệnh đề phụ: because. Hai câu giữa là câu ghép; câu cuối sai chủ ngữ và đổi nghĩa."},
+{"q":"Câu nào cùng nghĩa (câu phức)? “It was late. We went home.”","options":["Because it was late, we went home.","It was late, and we went home.","Being at home, it was late.","It was late; we went home."],"answer":0,"explain":"Câu phức cần mệnh đề phụ: because. Câu and và câu chấm phẩy là câu ghép; câu Being sai chủ ngữ và đổi nghĩa."},
 {"q":"Why does using different sentence types help an IELTS essay?","options":["It makes the word limit no longer apply.","It lets the writer skip all punctuation.","It shows control of a range of structures.","It guarantees that every idea is correct."],"answer":2,"explain":"Giám khảo đánh giá sự đa dạng và kiểm soát cấu trúc. Đa dạng câu không bỏ được dấu câu, không bảo đảm ý đúng, cũng không đổi giới hạn từ."}
 ], d: [
 {"t":"fill","q":"___ a clever idea that is!","a":["What"],"ex":"What a + adj + danh từ đếm được số ít."},
@@ -900,7 +900,7 @@ const B = {
 {"q":"There were ___ complaints this month than last month.","options":["little","fewer","few","less"],"answer":1,"explain":"complaints đếm được và có than nên dùng fewer. less cho không đếm được; little/few không đi với than."},
 {"q":"It was the most moving speech I have ___ heard.","options":["yet not","still","never","ever"],"answer":3,"explain":"so sánh nhất + I have ever V3. never làm ngược nghĩa; “yet not”, still không hợp."},
 {"q":"Câu nào đúng?","options":["Rents are three times as higher as in 2010.","Rents are three time higher than in 2010.","Rents are three times higher than in 2010.","Rents are three times more higher than in 2010."],"answer":2,"explain":"times số nhiều + higher than. time thiếu s; “more higher” thừa; as…as cần dạng nguyên."},
-{"q":"Câu nào đúng?","options":["My elder sister is a vet.","My eldest of two sister is a vet.","My elder than sister is a vet.","My sister is elder than me."],"answer":0,"explain":"elder đứng trước danh từ. Không dùng elder than; câu cuối sai trật tự và số."},
+{"q":"Câu nào đúng?","options":["My elder sister is a vet.","My eldest of two sister is a vet.","My elder than sister is a vet.","My sister is elder than me."],"answer":0,"explain":"elder đứng trước danh từ. Không dùng elder than; câu eldest of two sister sai trật tự và số."},
 {"q":"Câu nào đúng?","options":["Hers is the same colour than mine.","Hers is the same colour as mine.","Hers is same colour as mine.","Hers is the same colour like mine."],"answer":1,"explain":"the same + N + as. Thiếu the, dùng than hoặc like đều sai."},
 {"q":"Câu nào đúng?","options":["Today is very warmer than yesterday.","Today is slight warmer than yesterday.","Today is slightly warm than yesterday.","Today is slightly warmer than yesterday."],"answer":3,"explain":"Trạng từ slightly + so sánh hơn. warm thiếu đuôi; slight là tính từ; very không bổ nghĩa so sánh hơn."},
 {"q":"Câu nào cùng nghĩa? “Film A cost $2 million; Film B cost $4 million.”","options":["Film A cost as much as Film B.","Film A cost twice as much as Film B.","Film B cost twice as much as Film A.","Film B cost half as much as Film A."],"answer":2,"explain":"4 triệu gấp đôi 2 triệu và thuộc phim B. Ba câu còn lại đảo hoặc coi bằng nhau."},
