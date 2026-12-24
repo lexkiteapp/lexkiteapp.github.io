@@ -27,7 +27,7 @@
         { n: 110, q: 'Ms. Lindqvist is responsible for ------- the company\'s social media accounts.', options: ['managing', 'manage', 'managed', 'manages'], a: 0, cue: 'is responsible for',
           explain: 'Sau giới từ "for" (be responsible for) động từ phải ở dạng V-ing → "managing". Các dạng nguyên mẫu, quá khứ, chia ngôi thứ ba không đứng sau giới từ.' },
         { n: 111, q: 'The hotel offers a free airport shuttle service for all ------- guests.', options: ['registers', 'registering', 'registration', 'registered'], a: 3, cue: 'guests',
-          explain: 'Trước danh từ "guests" cần tính từ; khách "được đăng ký" (mang nghĩa bị động) → phân từ II "registered" (khách đã đăng ký lưu trú). "registering" mang nghĩa chủ động, không hợp; "registers/registration" không bổ nghĩa cho danh từ theo cách này.' },
+          explain: 'Trước danh từ "guests" cần tính từ; khách "được đăng ký" (mang nghĩa bị động) → quá khứ phân từ "registered" (khách đã đăng ký lưu trú). "registering" mang nghĩa chủ động, không hợp; "registers/registration" không bổ nghĩa cho danh từ theo cách này.' },
         { n: 112, q: 'Our technicians are available ------- the clock to answer questions about your Internet service.', options: ['through', 'along', 'over', 'around'], a: 3, cue: 'the clock',
           explain: 'Thành ngữ cố định "around the clock" = suốt ngày đêm, 24/7. Các giới từ khác không tạo thành cụm có nghĩa với "the clock".' },
         { n: 113, q: 'The marketing team has ------- completed its analysis of last year\'s sales data.', options: ['already', 'still', 'ever', 'yet'], a: 0, cue: 'has ------- completed',

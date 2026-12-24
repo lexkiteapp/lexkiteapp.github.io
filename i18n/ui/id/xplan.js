@@ -7,7 +7,7 @@
 "Làm lại {n} lỗi sai vừa rồi":"Ulangi {n} kesalahan terakhir Anda",
 "Phần yếu nhất – 15 phút, làm xong xem lời giải":"Bagian terlemah: 15 menit, lalu baca pembahasannya",
 "Phần yếu thứ hai – 10 phút, làm xong xem lời giải":"Bagian terlemah kedua: 10 menit, lalu baca pembahasannya",
-"Tự nhớ lại đáp án – ôn cách quãng trong Sổ lỗi sai":"Ingat sendiri setiap jawaban – ulasan berjeda di buku kesalahan",
+"Tự nhớ lại đáp án – ôn ngắt quãng trong Sổ lỗi sai":"Ingat sendiri setiap jawaban – ulasan berjeda di buku kesalahan",
 "Xem dạng câu hỏi yếu nhất":"Lihat jenis soal terlemah Anda",
 "mục tiêu {b}":"target {b}",
 "Đặt ngày thi & mục tiêu":"Atur tanggal ujian dan target Anda",

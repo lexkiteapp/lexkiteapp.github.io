@@ -35,7 +35,7 @@
   g.MODELS = (g.MODELS || []).concat([
     { id: 't1-birdcounts', task: 1, ref: 'birdcounts', band: '8.0', words: 194,
       notes: {
-          "TA": "Tổng quan nêu chim sơn ca vẫn đông nhất dù giảm gần một nửa, hai loài chim săn mồi phục hồi và diều đỏ vượt cú lợn; số liệu đầu, giữa, cuối kì chính xác, có bội số và thời điểm giao nhau.",
+          "TA": "Tổng quan nêu chim sơn ca vẫn đông nhất dù giảm gần một nửa, hai loài chim săn mồi phục hồi và diều đỏ vượt cú lợn; số liệu đầu, giữa, cuối kỳ chính xác, có bội số và thời điểm giao nhau.",
           "CC": "Thân bài 1 xuất phát điểm và sơn ca, thân bài 2 hai loài tăng; nối bằng Over the next quarter of a century, meanwhile, As a result.",
           "LR": "Từ vựng chính xác: by far the most numerous, almost absent, made a remarkable recovery, dipped, thirty times.",
           "GRA": "So sánh bội số (nearly eight times), bị động (was overtaken by) và phân từ (dropping, reaching); không lỗi."

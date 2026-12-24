@@ -7,7 +7,7 @@
 "Làm lại {n} lỗi sai vừa rồi":"Son {n} yanlışınızı yeniden çözün",
 "Phần yếu nhất – 15 phút, làm xong xem lời giải":"En zayıf alan: 15 dakika, ardından açıklamaları okuyun",
 "Phần yếu thứ hai – 10 phút, làm xong xem lời giải":"İkinci zayıf alan: 10 dakika, ardından açıklamaları okuyun",
-"Tự nhớ lại đáp án – ôn cách quãng trong Sổ lỗi sai":"Her cevabı kendiniz hatırlayın – hata defterinde aralıklı tekrar",
+"Tự nhớ lại đáp án – ôn ngắt quãng trong Sổ lỗi sai":"Her cevabı kendiniz hatırlayın – hata defterinde aralıklı tekrar",
 "Xem dạng câu hỏi yếu nhất":"En zayıf soru türünüzü görün",
 "mục tiêu {b}":"hedef {b}",
 "Đặt ngày thi & mục tiêu":"Sınav tarihini ve hedefinizi belirleyin",

@@ -18,7 +18,7 @@ qualityScore: 95
 
 Trong môi trường doanh nghiệp đa quốc gia và các nhóm công nghệ phân tán toàn cầu, bất đồng quan điểm là điều tất yếu. Tuy nhiên, rào cản ngôn ngữ và sự khác biệt về phong cách giao tiếp văn hóa thường biến những tranh luận chuyên môn thành căng thẳng cá nhân kéo dài. Làm lễ tân thì có bài riêng về [tiếng Anh lễ tân khách sạn](/vi/blog/tieng-anh-le-tan-khach-san/).
 
-Nắm vững **kỹ năng giải quyết xung đột bằng tiếng anh** (workplace conflict resolution) không chỉ giúp bạn bảo vệ tiến độ dự án mà còn xây dựng vị thế của một nhà lãnh đạo có tư duy thấu cảm và bản lĩnh. Để chuẩn bị nền tảng từ vựng giao tiếp vững chắc, bạn có thể tra cứu thêm tại [kho từ vựng tiếng Anh chuyên đề](/tu-vung/).
+Nắm vững **kỹ năng giải quyết xung đột bằng tiếng Anh** (workplace conflict resolution) không chỉ giúp bạn bảo vệ tiến độ dự án mà còn xây dựng vị thế của một nhà lãnh đạo có tư duy thấu cảm và bản lĩnh. Để chuẩn bị nền tảng từ vựng giao tiếp vững chắc, bạn có thể tra cứu thêm tại [kho từ vựng tiếng Anh chuyên đề](/tu-vung/).
 
 Nhiều nhân sự khi gặp mâu thuẫn thường rơi vào hai thái cực sai lầm: hoặc im lặng chịu đựng (passive-aggressive) khiến công việc đình trệ, hoặc phản ứng bộc phát với ngôn từ gay gắt làm đổ vỡ quan hệ hợp tác. Bài viết này sẽ phân tích mô hình Thomas-Kilmann (TKI), cung cấp bộ mẫu câu tiếng Anh ngoại giao giúp hạ nhiệt căng thẳng, cùng kịch bản đối thoại mẫu thực tế.
 

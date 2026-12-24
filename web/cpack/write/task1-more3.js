@@ -58,7 +58,7 @@
     { id: 't1-smartwatch', task: 1, ref: 'smartwatch', band: '8.0', words: 185,
       notes: {
           "TA": "Tổng quan nêu tăng ở mọi nhóm, nhóm trẻ dẫn đầu và nhóm lớn tuổi tăng nhanh nhất về tỉ lệ; số liệu các mốc 2015, 2019, 2021, 2025 được chọn chính xác, ghi nhận cả sự chậm lại ở nhóm trẻ.",
-          "CC": "Thân bài 1 nói về xuất phát điểm và hai nhóm đầu, thân bài 2 nhóm lớn tuổi rồi kết quả cuối kì; nối bằng By contrast, as against.",
+          "CC": "Thân bài 1 nói về xuất phát điểm và hai nhóm đầu, thân bài 2 nhóm lớn tuổi rồi kết quả cuối kỳ; nối bằng By contrast, as against.",
           "LR": "Từ vựng chính xác: wearable devices, climbed steeply, followed a similar pattern, in relative terms, slowed noticeably.",
           "GRA": "Mệnh đề so sánh (as against 36%), phân từ và nhượng bộ chính xác; câu dài vẫn mạch lạc."
       },
@@ -127,7 +127,7 @@
 <<Thân bài 2>> Spending on leisure [[rose from|tăng từ]] 10% to 15% over the period. {{By comparison}}, the proportion allocated to transport changed [[only slightly|chỉ một chút]], from 14% to 15%, {{and}} the share of other items [[dipped marginally|giảm nhẹ]] from 18% to 16%. {{In other words}}, families in 2024 devoted [[a far larger share|một tỷ lệ lớn hơn nhiều]] of their income to a place to live than to food, {{which was the reverse of}} the situation in 2000.` },
     { id: 't1-library', task: 1, ref: 'library', band: '8.0', words: 168,
       notes: {
-          "TA": "Overall nêu đúng thay đổi vai trò (sách nhường chỗ học tập, sự kiện tăng); số liệu hai năm của năm hạng mục rõ ràng, có kết luận suy luận hợp lí.",
+          "TA": "Overall nêu đúng thay đổi vai trò (sách nhường chỗ học tập, sự kiện tăng); số liệu hai năm của năm hạng mục rõ ràng, có kết luận suy luận hợp lý.",
           "CC": "Đoạn thân 1 mô tả 2010, đoạn thân 2 mô tả 2024 theo cùng thứ tự; liên kết bằng whereas, Taken together.",
           "LR": "Từ vựng chính xác: borrow, markedly, more than halved, more than tripled, a minor reason, valued more as a place to study.",
           "GRA": "Cấu trúc đa dạng, gồm mệnh đề nhượng bộ và hệ quả; thì chính xác."
@@ -144,7 +144,7 @@
           "TA": "Tổng quan nêu mối liên hệ giữa tiền thuê và thời gian đi làm cùng thành phố cao và thấp nhất; số liệu ba tiêu chí cho năm thành phố đầy đủ, theo thứ hạng.",
           "CC": "Đoạn 1 hai thành phố đắt nhất, đoạn 2 ba thành phố còn lại theo thứ tự giảm; liên kết bằng At the other end of the scale, whereas.",
           "LR": "Từ vựng chính xác cho dữ liệu: average monthly rent, rent-to-income ratio, journey to work, occupied a middle position.",
-          "GRA": "Dùng đúng chuỗi so sánh bậc nhất và phân từ; cấu trúc liệt kê ba số liệu gọn, không lỗi."
+          "GRA": "Dùng đúng chuỗi so sánh nhất và phân từ; cấu trúc liệt kê ba số liệu gọn, không lỗi."
       },
       text: `<<Mở bài>> The table [[provides data on|cung cấp số liệu về]] average monthly rent, the percentage of income that rent [[represents|chiếm]] and the typical journey to work in five cities in 2024.
 
@@ -200,7 +200,7 @@
           "TA": "Tổng quan nêu bảy giai đoạn và hai ý chính (tạo hình, sấy rồi nung); đầy đủ số liệu thời gian và nhiệt độ ở các giai đoạn.",
           "CC": "Đoạn 1 khai thác đến cắt, đoạn 2 sấy, nung và giao hàng; nối bằng At the beginning, then, Following this, Once.",
           "LR": "Từ vựng sản xuất chính xác: quarry, uniform mixture, drying chamber, kiln, pallets, building sites.",
-          "GRA": "Bị động nhất quán, mệnh đề quan hệ và mệnh đề lí do (since the stages cannot be rushed) chính xác."
+          "GRA": "Bị động nhất quán, mệnh đề quan hệ và mệnh đề lý do (since the stages cannot be rushed) chính xác."
       },
       text: `<<Mở bài>> The diagram [[illustrates|minh họa]] how bricks are manufactured in a factory.
 

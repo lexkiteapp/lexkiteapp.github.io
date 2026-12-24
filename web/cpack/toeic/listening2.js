@@ -376,7 +376,7 @@ items: [
 { n: 47, q: g.TQL[50], options: ['At a fitness center', 'At a travel agency', 'At a bank', 'At a medical clinic'], a: 0, cue: 'personal training sessions',
 explain: 'Có "membership", "monthly fee", "personal training sessions" → phòng tập thể hình. "Working overseas" chỉ là lý do tạm ngưng thẻ, không phải công ty du lịch.' },
 { n: 48, q: 'Why does the woman want to freeze her membership?', options: ['She is moving to a new city.', 'She has an injury.', 'She will be working abroad.', 'She thinks the fee is too high.'], a: 2, cue: "I'm going to be working overseas for three months",
-explain: '"working overseas for three months" = làm việc ở nước ngoài ba tháng → abroad = overseas. Không có chấn thương hay than phí cao.' },
+explain: '"working overseas for three months" = làm việc ở nước ngoài ba tháng → abroad = overseas. Không có chấn thương hay phàn nàn về phí cao.' },
 { n: 49, q: 'What does the man ask the woman to show him?', options: ['Photo identification', 'A membership card', 'A training schedule', 'A credit card'], a: 0, cue: 'show me some photo ID',
 explain: 'Anh yêu cầu điền mẫu đơn và "show me some photo ID" → giấy tờ tùy thân có ảnh; cô đưa bằng lái xe.' },
 ] },
@@ -624,7 +624,7 @@ explain: 'Cầu Kingsmead đóng hai chiều từ 10 giờ tối đến 6 giờ 
 { n: 87, q: 'What does the speaker say about the roadworks on Fenton Hill?', options: ['They have been delayed.', 'They will start next week.', 'They were completed early.', 'They are causing long delays.'], a: 2, cue: 'the roadworks on Fenton Hill have finished a week early',
 explain: '"have finished a week early" = đã xong sớm một tuần, mọi làn xe đã thông → công trình hoàn thành sớm.' },
 { n: 88, q: 'What does the speaker imply when he says, "the car park was nearly full an hour ago"?', options: ['Listeners should find another way to get to the concert.', 'The arena needs more staff.', 'Parking fees will increase.', 'The concert has been canceled.'], a: 0, cue: 'the car park was nearly full an hour ago',
-explain: 'Nói với người định đi xem hòa nhạc rằng bãi đỗ xe gần đầy từ một tiếng trước → hàm ý họ khó tìm chỗ đỗ, nên tính cách khác để đến (đi xe buýt, đi sớm…). Không có thông tin hủy buổi diễn hay tăng phí.' },
+explain: 'Nói với người định đi xem hòa nhạc rằng bãi đỗ xe gần đầy từ một tiếng trước → hàm ý họ khó tìm chỗ đỗ, nên tìm cách khác để đến (đi xe buýt, đi sớm…). Không có thông tin hủy buổi diễn hay tăng phí.' },
 ] },
 { type: 'mcq', instr: g.TQL[35],
 items: [

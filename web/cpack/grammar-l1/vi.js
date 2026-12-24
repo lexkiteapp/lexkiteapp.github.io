@@ -148,7 +148,7 @@ window.GRAMMAR_L1 = { lang: "vi", title: "Lỗi hay gặp của người Việt"
 "present-perfect": [
 ["I have met him yesterday.","I met him yesterday.","Trong «Hôm qua tôi đã gặp» chữ «đã» đi được với cả mốc thời gian rõ như «hôm qua». Tiếng Anh dùng quá khứ đơn với mốc xác định: I met him yesterday.","Hôm qua tôi đã gặp anh ấy → \"Yesterday I have met him\""],
 ["I live here since 2020.","I have lived here since 2020.","Trong «sống ở đây từ năm 2020» động từ «sống» ở nguyên dạng, không có thì riêng. Tiếng Anh dùng hiện tại hoàn thành với since: have lived.","Tôi sống ở đây từ năm 2020 → \"I live here since 2020\""],
-["Have you ever eat sushi?","Have you ever eaten sushi?","Trong «đã bao giờ ăn sushi chưa» động từ «ăn» không đổi dạng. Tiếng Anh cần phân từ quá khứ sau have: eaten.","Bạn đã bao giờ ăn sushi chưa → \"You have ever eat sushi yet\""]
+["Have you ever eat sushi?","Have you ever eaten sushi?","Trong «đã bao giờ ăn sushi chưa» động từ «ăn» không đổi dạng. Tiếng Anh cần quá khứ phân từ sau have: eaten.","Bạn đã bao giờ ăn sushi chưa → \"You have ever eat sushi yet\""]
 ],
 "present-perfect-continuous": [
 ["I am waiting for you since nine.","I have been waiting for you since nine.","Trong «đang đợi bạn từ chín giờ» «đang» đi cùng «từ» mà không đổi dạng gì. Tiếng Anh dùng have been waiting với since/for chứ không dùng am waiting.","Tôi đang đợi bạn từ chín giờ → \"I am waiting for you since nine o'clock\""],
@@ -156,7 +156,7 @@ window.GRAMMAR_L1 = { lang: "vi", title: "Lỗi hay gặp của người Việt"
 ["How long do you learn English?","How long have you been learning English?","Trong «học tiếng Anh được bao lâu rồi» câu hỏi thời lượng vẫn dùng động từ «học» như thường. Tiếng Anh cần have you been learning để hỏi khoảng thời gian kéo dài đến nay.","Bạn học tiếng Anh được bao lâu rồi → \"You learn English how long already\""]
 ],
 "past-simple": [
-["Yesterday I not go to school.","Yesterday I did not go to school.","Trong «không đi học» phủ định chỉ cần «không», không có trợ từ quá khứ. Tiếng Anh phải dùng did not + động từ nguyên mẫu: I did not go.","Hôm qua tôi không đi học → \"Yesterday I not go to school\""],
+["Yesterday I not go to school.","Yesterday I did not go to school.","Trong «không đi học» phủ định chỉ cần «không», không có trợ động từ quá khứ. Tiếng Anh phải dùng did not + động từ nguyên mẫu: I did not go.","Hôm qua tôi không đi học → \"Yesterday I not go to school\""],
 ["I born in 1995.","I was born in 1995.","Trong «Tôi sinh năm» chỉ có động từ «sinh», không có từ nào như được hay bị. Tiếng Anh dùng dạng bị động: was born.","Tôi sinh năm 1995 → \"I born in 1995\""],
 ["I came here three years before.","I came here three years ago.","Trong «ba năm trước» chữ «trước» đặt sau cụm thời gian. Tiếng Anh dùng ago sau cụm thời gian, không dùng before: three years ago.","Tôi đến đây ba năm trước → \"I came here three years before\""]
 ],
@@ -166,7 +166,7 @@ window.GRAMMAR_L1 = { lang: "vi", title: "Lỗi hay gặp của người Việt"
 ["The sky was raining when I got home.","It was raining when I got home.","Trong «Trời đang mưa» chủ ngữ «trời» có nghĩa là bầu trời. Tiếng Anh dùng it làm chủ ngữ cho thời tiết: It was raining.","Trời đang mưa khi tôi về đến nhà → \"The sky was raining when I got home\""]
 ],
 "past-perfect": [
-["When I arrived, the film had already start.","When I arrived, the film had already started.","Trong «đã bắt đầu rồi» động từ «bắt đầu» không đổi dạng sau «đã». Tiếng Anh sau had cần phân từ quá khứ: had already started.","Khi tôi đến, phim đã bắt đầu rồi → \"When I arrived, the film had already start\""],
+["When I arrived, the film had already start.","When I arrived, the film had already started.","Trong «đã bắt đầu rồi» động từ «bắt đầu» không đổi dạng sau «đã». Tiếng Anh sau had cần quá khứ phân từ: had already started.","Khi tôi đến, phim đã bắt đầu rồi → \"When I arrived, the film had already start\""],
 ["Last summer I had visited Hue with my family.","Last summer I visited Hue with my family.","Trong «tôi đã đi thăm» chữ «đã» dùng cho mọi việc trong quá khứ, kể cả khi chỉ có một việc. Tiếng Anh chỉ dùng had khi có mốc quá khứ khác xảy ra trước đó.","Mùa hè năm ngoái tôi đã đi thăm Huế cùng gia đình → \"Last summer I had visited Hue with my family\""],
 ["When I got home, I realized I have lost my keys.","When I got home, I realized I had lost my keys.","Trong «tôi đã làm mất» chữ «đã» đứng một mình, không phân biệt mất từ trước hay vừa mới mất. Tiếng Anh sau realized ở quá khứ, việc xảy ra trước đó cần had lost.","Khi về đến nhà, tôi nhận ra tôi đã làm mất chìa khóa của mình → \"When I got home, I realized I have lost my keys\""]
 ],
@@ -180,7 +180,7 @@ window.GRAMMAR_L1 = { lang: "vi", title: "Lỗi hay gặp của người Việt"
 ["Next week I will can help you.","Next week I will be able to help you.","Trong «sẽ có thể» hai từ chỉ tương lai và khả năng đứng liền nhau. Tiếng Anh không dùng will cạnh can; phải nói will be able to.","Tuần sau tôi sẽ có thể giúp bạn → \"Next week I will can help you\""]
 ],
 "future-continuous-perfect": [
-["Next year we will have married for twenty years.","Next year we will have been married for twenty years.","Trong «cưới nhau được hai mươi năm» khoảng thời gian được nêu bằng «được», không có trợ từ nào như have been. Tiếng Anh cần will have been married.","Sang năm chúng tôi sẽ cưới nhau được hai mươi năm → \"Next year we will have married for twenty years\""],
+["Next year we will have married for twenty years.","Next year we will have been married for twenty years.","Trong «cưới nhau được hai mươi năm» khoảng thời gian được nêu bằng «được», không có trợ động từ nào như have been. Tiếng Anh cần will have been married.","Sang năm chúng tôi sẽ cưới nhau được hai mươi năm → \"Next year we will have married for twenty years\""],
 ["By the time you arrive, I will already cook dinner.","By the time you arrive, I will have cooked dinner.","Trong «tôi sẽ nấu xong cơm rồi» việc hoàn tất được diễn đạt bằng «xong cơm rồi», động từ «nấu» không đổi. Tiếng Anh cần will have cooked.","Đến lúc bạn tới, tôi sẽ nấu xong cơm rồi → \"By the time you arrive, I will already cook dinner\""]
 ],
 "used-to-would": [
