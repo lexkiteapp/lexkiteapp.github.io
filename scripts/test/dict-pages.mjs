@@ -80,6 +80,7 @@ for (const mode of ['', 'all']) {
       r = await go('/vi/words/zz-chua-mo', { DICT: R2, DICT_INDEX: '', ASSETS }); ok(r.status === 200 && (await r.text()) === 'pages', 'worker: /words/ chưa mở → đi tiếp tới Pages');
       globalThis.fetch = realFetch; }
     ok(parse('/vi/tu-dien/make/').slug === 'make' && parse('/vi/tu-dien/%3Cx%3E/') === null, 'worker: parse');
+    { let v, r; try { v = parse('/vi/tu-dien/%zz/'); } catch (e) { v = e; } ok(v === null, 'worker: mã % hỏng không ném lỗi (trước đây URIError → 500): ' + v); r = await go('/vi/tu-dien/%E0%A4%A/', { DICT: R2, DICT_INDEX: '' }).catch(e => ({ status: 'ném ' + e.name })); ok(r.status === 404, `worker: URL mã % hỏng → 404 (${r.status})`); }
     void be;
   }
 }

@@ -17,7 +17,8 @@ export function parse(pathname) {
     const rest = pathname.slice(base.length);
     const m = rest.match(/^([^/]+)(\/?)$/);
     if (!m) return null;
-    const raw = decodeURIComponent(m[1]), slug = raw.toLowerCase();
+    let raw; try { raw = decodeURIComponent(m[1]); } catch { return null; } // mã % hỏng (/%zz/) → 404, không ném URIError thành 500
+    const slug = raw.toLowerCase();
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) return null;
     if (slug !== raw || !m[2]) return { redirect: `${base}${slug}/` }; // 1 URL chuẩn: chữ thường + gạch chéo cuối
     return { lang, slug };
