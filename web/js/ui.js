@@ -749,5 +749,19 @@
     return h;
   }
 
-  g.UI = { confirm: (m, o) => g.LXDialog.confirm(m, o), prompt: (m, d, o) => g.LXDialog.prompt(m, d, o), alert: (m, o) => g.LXDialog.alert(m, o), whisperModel, sayBtn, ipaOf, ipaTag, ipaHtml, pronHtml, accOrder, weakOf, WEAK, audioFor, fillIpa, icon, glyph, addIcons, paintIcons: paint, skel, skelPage, dev, human, humanHdr, quotaText, quota: j => { toast(quotaText(j), 6000); if (g.Ads && g.Ads.quota) g.Ads.quota(j); }, ctxBox, recUrl, clearRecs, $, $$, esc, shuffle, wordRegex, highlight, cloze, clozeAnswer, similarity, toast, modal, closeModal, xpFloat, speak, tts, ttsClean, stopSpeak, recognize, micParallel, MIC, stopRecognize, recErrorText, whisperWarm: p => whisper(p), voicesFor, pickVoice, splitSentences, pic, levelChip, posChip, posLabel, masteryDots, ring, download };
+  // ♿ prefers-reduced-motion: cuộn "mượt" do JS gọi (scrollIntoView/scrollTo/scrollBy với behavior:'smooth') → nhảy thẳng.
+  // CSS không chặn được behavior:'smooth' truyền từ JS và trình duyệt không tự bỏ; chặn ở MỘT chỗ thay vì sửa từng lời gọi (kể cả gói tải lười sau này).
+  function calmScroll(w) {
+    let mq = null; try { mq = w.matchMedia('(prefers-reduced-motion: reduce)'); } catch (e) { return false; }
+    const fix = o => (o && typeof o === 'object' && o.behavior === 'smooth' && mq && mq.matches ? { ...o, behavior: 'auto' } : o);
+    const EP = w.Element && w.Element.prototype;
+    for (const [P, k] of [[EP, 'scrollIntoView'], [EP, 'scrollTo'], [EP, 'scrollBy'], [w, 'scrollTo'], [w, 'scrollBy']]) {
+      const f = P && P[k]; if (typeof f !== 'function' || f.lkCalm) continue;
+      P[k] = function (a, ...r) { return f.call(this, fix(a), ...r); }; P[k].lkCalm = true;
+    }
+    return true;
+  }
+  if (g.document && g.matchMedia) calmScroll(g);
+
+  g.UI = { confirm: (m, o) => g.LXDialog.confirm(m, o), prompt: (m, d, o) => g.LXDialog.prompt(m, d, o), alert: (m, o) => g.LXDialog.alert(m, o), calmScroll, whisperModel, sayBtn, ipaOf, ipaTag, ipaHtml, pronHtml, accOrder, weakOf, WEAK, audioFor, fillIpa, icon, glyph, addIcons, paintIcons: paint, skel, skelPage, dev, human, humanHdr, quotaText, quota: j => { toast(quotaText(j), 6000); if (g.Ads && g.Ads.quota) g.Ads.quota(j); }, ctxBox, recUrl, clearRecs, $, $$, esc, shuffle, wordRegex, highlight, cloze, clozeAnswer, similarity, toast, modal, closeModal, xpFloat, speak, tts, ttsClean, stopSpeak, recognize, micParallel, MIC, stopRecognize, recErrorText, whisperWarm: p => whisper(p), voicesFor, pickVoice, splitSentences, pic, levelChip, posChip, posLabel, masteryDots, ring, download };
 })(typeof self !== 'undefined' ? self : this);
