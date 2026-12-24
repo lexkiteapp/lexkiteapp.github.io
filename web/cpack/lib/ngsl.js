@@ -2174,7 +2174,7 @@ add('ngsl8', 'Từ cốt lõi 1968–2248', '🧱', 'Từ trung cao cấp – t�
 ['scare', '/skeə/', 'v', 'làm sợ', 'to make someone feel frightened or worried', 'Loud thunder scares my dog.', '', '', 'B2', '😱', '/sker/'],
 ['badly', '/ˈbædli/', 'adv', 'tệ, nặng', 'not in a good way; not as wanted or liked', 'The house was badly damaged in the storm.', '', '', 'A2', '👎'],
 ['everyday', '/ˈevrideɪ/', 'adj', 'hằng ngày', 'used or seen daily; suitable for daily use; ordinary', 'Learn useful phrases for everyday situations.', '', 'daily|ordinary|usual', 'A2', '📅'],
-['boundary', '/ˈbaʊndri/', 'n', 'ranh giới', 'where one area ends and another begins', 'The river marks the boundary between the two provinces.', '', '', 'C1', '🚧', '/ˈbaʊndəri/'],
+['boundary', '/ˈbaʊndri/', 'n', 'ranh giới', 'where one area ends and another begins', 'The river marks the boundary between the two provinces.', 'cross a boundary|set clear boundaries|boundary between', '', 'C1', '🚧', '/ˈbaʊndəri/'],
 ['ratio', '/ˈreɪʃiəʊ/', 'n', 'tỉ lệ, tỉ số', 'two numbers that show the relationship between two groups of people or things', 'The ratio of students to teachers is twenty to one.', '', '', 'C1', '➗', '/ˈreɪʃioʊ/'],
 ['essay', '/ˈeseɪ/', 'n', 'bài luận', 'short written work that displays someone\'s opinions or beliefs regarding a particular subject', 'I have to write an essay on climate change.', '', 'composition|paper', 'A2', '📝', '/ˈeseɪ/'],
 ['scream', '/skriːm/', 'v', 'hét lên', 'to make a sudden loud cry', 'The children screamed with excitement on the ride.', '', 'call|shout|cry|yell', 'B2', '😱'],
