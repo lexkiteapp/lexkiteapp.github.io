@@ -9,7 +9,7 @@ let bad = 0;
 const ok = (c, m) => { console.log((c ? '✓ ' : '✗ ') + m); if (!c) bad++; };
 const O = 'https://lexkite.com';
 
-async function run(TZ, nowLocal, meta, fires = ['periodicsync']) {
+async function run(TZ, nowLocal, meta, fires = ['periodicsync'], { scope = '/app/', wins = [], clicks = [] } = {}) {
   process.env.TZ = TZ;
   const NOW = nowLocal(); // tính SAU khi đặt TZ
   class FD extends Date { constructor(...a) { if (a.length) super(...a); else super(NOW); } static now() { return NOW; } }
@@ -19,11 +19,12 @@ async function run(TZ, nowLocal, meta, fires = ['periodicsync']) {
     put: async (r, res) => { m.set(typeof r === 'string' ? new URL(r, O).href : r.url, await res.text()); },
     add: async () => {}, delete: async () => true, keys: async () => [...m.keys()].map(url => ({ url })) }; };
   const caches = { open: async n => open(n), has: async n => store.has(n), delete: async n => store.delete(n), keys: async () => [...store.keys()], match: async () => undefined };
-  const shown = [], h = {};
-  const self = { registration: { scope: O + '/app/', periodicSync: null, showNotification: async (t, o) => { shown.push({ t, o }); } }, addEventListener: (t, f) => { h[t] = f; }, skipWaiting: async () => {}, clients: { claim: async () => {}, matchAll: async () => [] } };
+  const shown = [], h = {}; shown.opened = [];
+  const self = { registration: { scope: O + scope, periodicSync: null, showNotification: async (t, o) => { shown.push({ t, o }); } }, addEventListener: (t, f) => { h[t] = f; }, skipWaiting: async () => {}, clients: { claim: async () => {}, matchAll: async () => wins, openWindow: async u => { shown.opened.push(u); } } };
   const fetch = async () => new Response('{}', { status: 200 });
   vm.runInNewContext(SW, { self, caches, fetch, Date: FD, location: new URL(O + '/app/'), URL, Request: class { constructor(u) { this.url = u; } }, Response, setTimeout, clearTimeout, console });
   for (const type of fires) { const ps = []; const ev = { tag: 'vb-daily', waitUntil: p => ps.push(p) }; h[type](ev); await Promise.all(ps); }
+  for (const action of clicks) { const ps = []; h.notificationclick({ action, notification: { close() {}, data: { url: '/app/#/review' } }, waitUntil: p => ps.push(p) }); await Promise.all(ps); }
   return shown;
 }
 const base = { v: 2, on: true, time: '19:30', gen: { title: 'gen', body: 'b', tpl: 'gen1' }, plan: [] };
@@ -58,6 +59,16 @@ const base = { v: 2, on: true, time: '19:30', gen: { title: 'gen', body: 'b', tp
 {
   const s = await run('Asia/Ho_Chi_Minh', () => new Date(2026, 10, 17, 20, 0).getTime(), { ...base, last: '', lastDay: '' }, ['push', 'periodicsync']);
   ok(s.length === 1, `push rồi periodicsync cùng ngày → đúng 1 thông báo (nhận ${s.length})`);
+}
+// App đang mở trước mặt → periodicsync không chen thông báo; bản cài cũ phạm vi "/" (LEGACY) không nhắc (đăng ký /app/ lo) → không nhắc đôi
+{
+  const at = () => new Date(2026, 10, 17, 20, 0).getTime(), fresh = { ...base, last: '', lastDay: '' };
+  ok((await run('UTC', at, fresh, ['periodicsync'], { wins: [{ visibilityState: 'visible' }] })).length === 0, 'app đang hiển thị → không nhắc');
+  ok((await run('UTC', at, fresh, ['periodicsync'], { wins: [{ visibilityState: 'hidden' }] })).length === 1, 'app mở nhưng đang ẩn → vẫn nhắc');
+  ok((await run('UTC', at, fresh, ['push', 'periodicsync'], { scope: '/' })).length === 0, 'bản cài cũ phạm vi "/" → push + periodicsync đều im lặng');
+  // Bấm "Để sau" trên thông báo: chỉ đóng, không mở app; bấm thân thông báo → mở đúng trang ôn
+  ok((await run('UTC', at, fresh, [], { clicks: ['later'] })).opened.length === 0, 'bấm "Để sau" → không mở app');
+  ok((await run('UTC', at, fresh, [], { clicks: [''] })).opened.join() === '/app/#/review', 'bấm thông báo → mở /app/#/review');
 }
 console.log(bad ? `\n${bad} lỗi` : '\nOK');
 process.exit(bad ? 1 : 0);
