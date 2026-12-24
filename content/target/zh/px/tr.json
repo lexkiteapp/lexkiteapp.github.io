@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Mandarin Çince telaffuzu",
+  "pk": "Çalışmak için bir ses seçin",
+  "ex": "Örnekleri dinle",
+  "pp": "En küçük çiftler",
+  "dc": "Dikte",
+  "sy": "Söyle",
+  "qp": "Hangi kelimeyi duyuyorsun?",
+  "qd": "Duyduğunu yaz",
+  "qs": "Mikrofona dokun ve kelimeyi söyle",
+  "mic": "Konuşmak için dokun",
+  "hd": "Duyduğum: “{h}”",
+  "rt": "Anlaşılmadı. Tekrar dene.",
+  "sk": "Atla",
+  "nm": "Burada mikrofon yok. Çiftler veya dikte ile çalış.",
+  "tp": "İpucu"
+ },
+ "tp": {
+  "tones": {
+   "t": "Dört ton ve hafif ton",
+   "x": "Mandarin Çincesinde anlam ses perdesiyle değişir: mā (yüksek düz) 妈 anne, má (yükselen) 麻 kenevir, mǎ (alçalıp yükselen) 马 at, mà (düşen) 骂 azarlamak, ma (hafif ve kısa) 吗 ise soru ekidir. 买 mǎi (satın almak) ve 卖 mài (satmak) sözcüklerini yavaşça, perdeleri belirgin biçimde farklı olacak şekilde söyleyin."
+  },
+  "retroflex": {
+   "t": "Dile geri kıvrık zh, ch, sh, r ile düz z, c, s",
+   "x": "zh, ch, sh ve r sesleri dil ucu damağa doğru geriye kıvrılarak çıkarılır; z, c, s seslerinde ise dil ucu dişlerin arkasında düz kalır. 知 zhī ile 资 zī, 出 chū ile 粗 cū, 书 shū ile 苏 sū farklı sözcüklerdir. 是 shì ve 四 sì sözcüklerini aynanın önünde söyleyin: dil ucu yalnızca 是 için kalkmalıdır."
+  },
+  "jqx": {
+   "t": "i ve ü öncesinde j, q, x",
+   "x": "j, q, x dilin yassı kısmı sert damağa yakın, dudaklar yayık olarak çıkarılır ve asla düz u ile gelmez: 去 qù, 学习 xuéxí ve 家 jiā sözcüklerinde j, q, x sonrasında yazılan u aslında ü sesidir. Bunları zh, ch, sh ile karıştırmayın: 西 xī, 师 shī değildir; 浅 qiǎn de 产 chǎn değildir."
+  },
+  "aspiration": {
+   "t": "Soluklu ve soluksuz ünsüzler",
+   "x": "Mandarin Çincesinde b/p, d/t, g/k (ve z/c, zh/ch, j/q) çiftleri, tonluluk değil bir nefes patlamasıyla ayrılır. 爸 bà soluksuzdur; 怕 pà güçlü bir soluk taşır. Dudaklarınızın önüne bir kâğıt tutun: 怕, 套, 看, 跑 için kıpırdamalı, 爸, 到, 关, 包 için durmalıdır."
+  },
+  "nasals": {
+   "t": "Ön damak -n ve arka damak -ng",
+   "x": "Sondaki -n, dil ucu dişlerin arkasına değerek biter; sondaki -ng ise dilin arka kısmı kalkık ve ağız açıkken, dil ucu hiçbir yere değmeden biter. 饭 fàn (yemek) ile 放 fàng (koymak), 心 xīn ile 星 xīng, 今 jīn ile 京 jīng farklı sözcüklerdir."
+  },
+  "u-umlaut": {
+   "t": "u ve ü",
+   "x": "ü, dudaklar u'daki gibi yuvarlakken dilin i dediği sestir: 绿 lǜ, 女 nǚ, 雨 yǔ, 鱼 yú. Düz u ise 路 lù, 努 nǔ, 五 wǔ sözcüklerindeki arka ünlüdür. j, q, x ve y sonrasında ü noktasız yazılır (去 qù, 学习 xuéxí), ancak n ve l sonrasında noktalar kalır (女 nǚ, 绿 lǜ)."
+  },
+  "tone-sandhi": {
+   "t": "Ton değişimleri (üçüncü ton, 不 ve 一)",
+   "x": "Buradaki pinyin, gerçekte söylediğiniz sesi gösterir. Art arda iki üçüncü tonda ilki yükselen tona dönüşür; bu yüzden 你好 níhǎo, 很好 hénhǎo diye okunur. 不 bù'dur, ancak dördüncü tondan önce bú olur: 不是 búshì, 不对 búduì. 一 tek başına yī'dir, dördüncü tondan önce yí (一样 yíyàng), diğer tonlardan önce yì olur (一起 yìqǐ, 一天 yìtiān)."
+  },
+  "neutral-erhua": {
+   "t": "Hafif ton ve -r eki",
+   "x": "妈妈 māma, 谢谢 xièxie ve 朋友 péngyou gibi sözcüklerde ikinci hece hafif ve kısadır, kendine ait bir tonu yoktur. -r eki (儿化) ayrı bir hece değildir: dil son ünlüde kıvrılır; 花儿 huār, 哪儿 nǎr, 这儿 zhèr, 一点儿 yìdiǎnr gibi. 花 huā ile 花儿 huār'ı karşılaştırın."
+  }
+ }
+}

@@ -475,6 +475,23 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
   try { execFileSync(process.execPath, ['scripts/target/px-pack.mjs', 'ja', '--check'], { stdio: 'pipe' }); ok(true); } catch (e) { ok(false, 'web/packs/tl/ja/px* lệch nguồn: ' + String(e.stderr)); }
   ok(!/px\.js|JAX/.test(rd('web/cpack/tl-app/tl-pick.js')) && /--pron/.test(rd('.github/workflows/target-content.yml')), 'gói px ja ngoài cpack; CI đối chiếu OpenJTalk'); }
 
+// W3 zh + fi (Muse 27b): bài phát âm – 8 chủ đề đúng thứ tự, pinyin đủ cho mọi mục (IPA + chữ thanh SINH từ pinyin bằng zh-pinyin.mjs), fi IPA SINH bằng fi-g2p.mjs (độ dài/ng/trọng âm đầu), cặp tối thiểu KHÁC nhau, đủ 15 ngôn ngữ × 8 chủ đề + 15 nhãn, ví dụ giữ nguyên chữ gốc, gói px khớp nguồn
+for (const [tl, SCR] of [['zh', /\p{Script=Han}/u], ['fi', /[a-zäö]/i]]) {
+  const P = await import('../target/px-lib.mjs'), pr = readJSON(`content/target/${tl}/pron.json`), VN = /[ơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹđă]/i, list = t => [...t.ex, ...t.dict, ...t.say];
+  ok(pr.topics.map(t => t.id).join() === P.TLX[tl].topics.join() && pr.topics.length === 8, `${tl} pron: 8 chủ đề đúng thứ tự`);
+  ok(pr.topics.every(t => t.ex.length >= 8 && t.pairs.length >= 6 && t.dict.length >= 8 && t.say.length >= 6 && [t.ex, t.dict, t.say, t.pairs].every(a => new Set(a).size === a.length) && t.pairs.every(p => { const [a, b] = p.split('/'); return a && b && a !== b; })), `${tl} pron: đủ ex/pairs/dict/say, không trùng, cặp tối thiểu khác nhau`);
+  const src = P.buildPx(tl); ok(src.topics.length === 8 && src.GX_LANGS.length === 15 && src.topics.every(t => t.e.every(x => x[1]) && t.p.every(p => p[1] && p[3] && p[1] !== p[3])), `buildPx ${tl}: IPA sinh cho mọi mục, mỗi cặp tối thiểu có IPA khác nhau`);
+  let miss = [];
+  for (const l of src.GX_LANGS) { const d = readJSON(`content/target/${tl}/px/${l}.json`);
+    for (const k of P.PX_UI) if (!d.ui[k] || (l !== 'vi' && VN.test(d.ui[k]))) miss.push(`${l}.ui.${k}`);
+    for (const t of pr.topics) { const x = d.tp[t.id]; if (!x || !x.t || !x.x) miss.push(`${l}.tp.${t.id}`); else if (l !== 'vi' && VN.test(x.t + x.x)) miss.push(`${l}.tp.${t.id} lẫn tiếng Việt`); else if (!SCR.test(x.x) || ![...list(t), ...t.pairs.flatMap(p => p.split('/'))].some(w => x.x.toLowerCase().includes(w.toLowerCase()))) miss.push(`${l}.tp.${t.id} mất ví dụ ${tl}`); } }
+  ok(!miss.length, `${tl} px: đủ 15 ngôn ngữ × 8 chủ đề + 15 nhãn, ví dụ giữ nguyên` + (miss.length ? ': ' + miss.slice(0, 6).join(', ') : ''));
+  try { execFileSync(process.execPath, ['scripts/target/px-pack.mjs', tl, '--check'], { stdio: 'pipe' }); ok(true); } catch (e) { ok(false, `web/packs/tl/${tl}/px* lệch nguồn: ` + String(e.stderr)); }
+}
+{ const Z = await import('../target/zh-pinyin.mjs'), F = await import('../target/fi-g2p.mjs');
+  ok(Z.ipa('mā') === 'ma˥' && Z.ipa('mǎ') === 'ma˨˩˦' && Z.ipa('shì') === 'ʂɻ̩˥˩' && Z.ipa('sì') === 'sɹ̩˥˩' && Z.ipa('qù') === 'tɕʰy˥˩' && Z.ipa('xièxie') === 'ɕjɛ˥˩.ɕjɛ' && Z.ipa('huār') === 'xwaɻ˥' && Z.ipa("wǎn'ān") === 'wan˨˩˦.an˥', 'zh-pinyin: thanh, cong lưỡi, ü sau jqx, thanh nhẹ, 儿化, dấu tách');
+  ok(F.ipa('tuli') === '/ˈtuli/' && F.ipa('tuuli') === '/ˈtuːli/' && F.ipa('kukka') === '/ˈkukːɑ/' && F.ipa('hänä') === '/ˈhænæ/' && F.ipa('kaupungissa') === '/ˈkɑupuŋːisːɑ/' && F.ipa('yö') === '/yø/', 'fi-g2p: nguyên âm/phụ âm dài, ng, ä/ö/y, song âm một âm tiết, trọng âm đầu'); }
+
 // W4 ja: 24 cuộc gọi – engine THẬT (web/js/call/engine.js, bảng TLX.ja): đi hết từng cuộc bằng câu mẫu, nhánh đúng chữ/kana/katakana/bán độ rộng, câu mẫu đạt min từ, gói khớp nguồn
 { const evm = vm.createContext({ self: {} }); evm.self = evm; vm.runInContext(rd('web/js/call/engine.js'), evm); evm.CallX = { UNSAFE_X: {}, SAFE_SAY: {} }; vm.runInContext(rd('web/packs/tl/ja/cl.js'), evm); const E = evm.CallEngine; // bảng ja nằm trong gói cl.js (ngoài web/js)
   const calls = fs.readdirSync('content/target/ja/calls').filter(f => /^calls-\d+\.json$/.test(f)).sort().flatMap(f => readJSON('content/target/ja/calls/' + f).map(c => ({ ...c, tl: 'ja' })));

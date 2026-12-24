@@ -1,0 +1,53 @@
+{
+ "ui": {
+  "ti": "Pelafalan bahasa Finlandia",
+  "pk": "Pilih bunyi untuk dilatih",
+  "ex": "Dengarkan contoh",
+  "pp": "Pasangan minimal",
+  "dc": "Dikte",
+  "sy": "Ucapkan",
+  "qp": "Kata mana yang kamu dengar?",
+  "qd": "Ketik yang kamu dengar",
+  "qs": "Ketuk mikrofon dan ucapkan kata ini",
+  "mic": "Ketuk untuk bicara",
+  "hd": "Aku mendengar: “{h}”",
+  "rt": "Belum jelas. Coba lagi.",
+  "sk": "Lewati",
+  "nm": "Tidak ada mikrofon di sini. Latihan dengan pasangan kata atau dikte.",
+  "tp": "Tips"
+ },
+ "tp": {
+  "vowel-length": {
+   "t": "Vokal pendek dan panjang",
+   "x": "Dalam bahasa Finlandia, panjang bunyi mengubah kata: tuli (api) pendek, tuuli (angin) panjang; tili (rekening) dan tiili (batu bata); sika (babi) dan siika (ikan putih). Vokal panjang berlangsung sekitar dua kali lebih lama daripada vokal pendek, dengan warna bunyi yang sama. Ucapkan satu (dongeng) dan saatu (diterima) lalu hitung ketukannya."
+  },
+  "aou-aeoey": {
+   "t": "Vokal belakang dan depan: a, o, u dan ä, ö, y",
+   "x": "Bahasa Finlandia memiliki tiga vokal belakang (a, o, u) dan tiga vokal depan (ä, ö, y). ä adalah a lebar seperti dalam kata bahasa Inggris cat, ö adalah e dengan bibir membulat seperti peu dalam bahasa Prancis, y adalah i dengan bibir membulat seperti tu dalam bahasa Prancis. Semuanya mengubah kata: suu (mulut) dan syy (alasan), puu (pohon) dan pyy (ayam hutan), loi (menciptakan) dan löi (memukul)."
+  },
+  "gemination": {
+   "t": "Konsonan tunggal dan ganda",
+   "x": "Konsonan ganda ditahan sekitar dua kali lebih lama: kuka (siapa) dan kukka (bunga), tuli (api) dan tulli (bea cukai), kisa (permainan) dan kissa (kucing), mato (cacing) dan matto (karpet). Jangan melepas bunyi terlalu cepat: tutup mulut untuk kk, tt, ss, tahan, lalu lepaskan."
+  },
+  "trill-r": {
+   "t": "Bunyi r bergetar",
+   "x": "r dalam bahasa Finlandia selalu diucapkan dengan sentuhan atau getaran ujung lidah, tidak pernah seperti r bahasa Inggris atau Prancis: rauta (besi), ranta (tepi pantai), ruoka (makanan), orava (tupai). Bedakan r dan l: väri (warna) dan väli (jarak), rauta (besi) dan lauta (papan), kerro (ceritakan) dan kello (jam)."
+  },
+  "vowel-harmony": {
+   "t": "Harmoni vokal",
+   "x": "Di dalam satu kata, vokal belakang (a, o, u) dan vokal depan (ä, ö, y) tidak bercampur, sehingga akhiran berubah: talossa (di rumah) tetapi kylässä (di desa), koulussa (di sekolah) tetapi työssä (di tempat kerja), taloa tetapi kylää. Ucapkan akhiran dengan posisi mulut yang sama seperti batang katanya."
+  },
+  "diphthongs": {
+   "t": "Diftong dan pasangan vokal",
+   "x": "Dua vokal dalam satu suku kata meluncur bersama: tie (jalan), työ (pekerjaan), yö (malam), suo (rawa), laiva (kapal), leipä (roti). Jangan memisahkannya menjadi dua suku kata. Bandingkan suo (rawa) dan syö (makan), tuo (itu) dan työ (pekerjaan), laiva (kapal) dan laava (lava)."
+  },
+  "first-stress": {
+   "t": "Tekanan selalu pada suku kata pertama",
+   "x": "Bahasa Finlandia menekankan suku kata pertama pada setiap kata, bahkan kata yang panjang, dan tekanan tidak pernah berpindah saat akhiran ditambahkan: RAvintola (restoran), KIRjasto (perpustakaan), YLIopisto (universitas), KOUlu dan KOUlussa. Jaga suku kata berikutnya tetap jelas dan rata, jangan dilemahkan."
+  },
+  "consonant-gradation": {
+   "t": "Gradasi konsonan",
+   "x": "Di dalam kata, konsonan kuat menjadi lemah ketika akhiran menutup suku kata: kukka → kukan (bunga), kuppi → kupin (cangkir), matto → maton (karpet), takki → takin (jaket), kauppa → kaupan (toko), tyttö → tytön (anak perempuan). Ucapkan dulu bunyi kuat yang panjang, lalu bunyi lemah yang lebih pendek."
+  }
+ }
+}
