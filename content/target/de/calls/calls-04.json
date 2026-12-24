@@ -1,0 +1,1106 @@
+[
+ {
+  "em": "🤝",
+  "end": "Vielen Dank für die sachliche Verhandlung. Auf eine gute Zusammenarbeit!",
+  "id": "de-preisverhandlung",
+  "kind": "role",
+  "lv": "B2",
+  "nodes": {
+   "a": {
+    "br": [
+     [
+      "Stückpreis|Angebot|entgegenkommen",
+      "Das verstehe ich. Welche Bestellmenge haben Sie denn für die erste Lieferung vorgesehen?",
+      "b"
+     ]
+    ],
+    "kw": [
+     "Stückpreis",
+     "Angebot",
+     "entgegenkommen"
+    ],
+    "m": "Guten Tag! Sie haben unser Angebot erhalten, das Ihnen letzte Woche zugeschickt wurde. Wie beurteilen Sie den vorgeschlagenen Stückpreis?",
+    "min": 9,
+    "next": "b",
+    "o": [
+     "Der Stückpreis liegt deutlich über dem Rahmen, den wir für dieses Vorhaben vorgesehen haben.",
+     "Ehrlich gesagt ist Ihr Angebot teurer als das Angebot, das wir von einem anderen Lieferanten erhalten haben.",
+     "Die Qualität überzeugt uns, aber beim Preis müssten Sie uns noch entgegenkommen."
+    ],
+    "re": "Sagen Sie zum Beispiel, dass der Preis über Ihrem Rahmen liegt oder dass Sie ein günstigeres Angebot erhalten haben."
+   },
+   "b": {
+    "br": [
+     [
+      "bestellen|Abnahme|Bestellmenge|Menge",
+      "Bei einer solchen Menge lässt sich über einen Nachlass sprechen. Welcher Preis wäre für Sie vertretbar?",
+      "c"
+     ]
+    ],
+    "kw": [
+     "bestellen",
+     "Abnahme",
+     "Bestellmenge"
+    ],
+    "m": "Welche Bestellmenge haben Sie für die erste Lieferung vorgesehen, und ist eine regelmäßige Abnahme geplant?",
+    "min": 10,
+    "next": "c",
+    "o": [
+     "Wir würden zunächst fünfhundert Stück bestellen und die Menge bei guter Zusammenarbeit schrittweise erhöhen.",
+     "Geplant ist eine monatliche Abnahme, sodass über das Jahr eine erhebliche Gesamtmenge zusammenkommt.",
+     "Wenn der Preis stimmt, könnten wir die Bestellmenge gegenüber unserer ersten Anfrage verdoppeln."
+    ],
+    "re": "Nennen Sie eine konkrete Menge und erwähnen Sie, dass eine regelmäßige Abnahme geplant ist."
+   },
+   "c": {
+    "br": [
+     [
+      "Preisnachlass|senken|Prozent",
+      "Zehn Prozent sind schwierig, aber fünf Prozent wären denkbar. Wie sieht es mit dem Zahlungsziel aus?",
+      "d"
+     ]
+    ],
+    "kw": [
+     "Preisnachlass",
+     "senken",
+     "Prozent"
+    ],
+    "m": "Welcher Stückpreis wäre für Sie vertretbar, damit der Vertrag noch in diesem Monat abgeschlossen werden kann?",
+    "min": 10,
+    "next": "d",
+    "o": [
+     "Ein Preisnachlass von zehn Prozent wäre nötig, damit das Angebot für uns wirtschaftlich tragbar wird.",
+     "Wenn Sie den Stückpreis um acht Prozent senken, könnten wir den Vertrag sofort unterschreiben.",
+     "Unser Ziel ist ein Preis, der mindestens fünf Prozent unter Ihrem bisherigen Angebot liegt."
+    ],
+    "re": "Nennen Sie einen konkreten Prozentsatz und begründen Sie, warum dieser Nachlass für Sie nötig ist."
+   },
+   "d": {
+    "br": [
+     [
+      "Zahlungsziel|zahlen|Zahlung|Lieferfrist",
+      "Einverstanden, dreißig Tage sind möglich. Wie wichtig ist Ihnen eine garantierte Lieferfrist?",
+      "e"
+     ]
+    ],
+    "kw": [
+     "Zahlungsziel",
+     "zahlen",
+     "Zahlung"
+    ],
+    "m": "Fünf Prozent Nachlass wären denkbar, wenn die Rechnung innerhalb von vierzehn Tagen beglichen wird. Wäre das für Sie machbar?",
+    "min": 9,
+    "next": "e",
+    "o": [
+     "Ein Zahlungsziel von dreißig Tagen wäre für unsere Buchhaltung deutlich leichter einzuhalten.",
+     "Wenn wir schneller zahlen, müsste der Nachlass allerdings entsprechend höher ausfallen.",
+     "Die Zahlung innerhalb von vierzehn Tagen ist möglich, sofern die Lieferfrist zuverlässig eingehalten wird."
+    ],
+    "re": "Antworten Sie zum Zahlungsziel und verbinden Sie Ihre Zusage gegebenenfalls mit einer Bedingung."
+   },
+   "e": {
+    "br": [
+     [
+      "Lieferfrist|Verspätung|Lieferung|Entschädigung",
+      "Das können wir im Vertrag festhalten. Sind Sie mit dem Gesamtpaket so einverstanden?",
+      "f"
+     ]
+    ],
+    "kw": [
+     "Lieferfrist",
+     "Verspätung",
+     "Lieferung"
+    ],
+    "m": "Wie wichtig ist Ihnen eine garantierte Lieferfrist, und was geschieht aus Ihrer Sicht bei einer verspäteten Lieferung?",
+    "min": 9,
+    "next": "f",
+    "o": [
+     "Die Ware wird für unsere Produktion benötigt, deshalb muss die Lieferfrist vertraglich festgeschrieben werden.",
+     "Bei einer Verspätung, die von Ihnen verursacht wird, erwarten wir eine angemessene Entschädigung.",
+     "Eine zuverlässige Lieferung ist uns wichtiger als ein kleiner zusätzlicher Preisnachlass."
+    ],
+    "re": "Erklären Sie, warum die Lieferfrist wichtig ist und was bei einer Verspätung geschehen sollte."
+   },
+   "f": {
+    "br": [
+     [
+      "einverstanden|Kompromiss|stimme|zustimme",
+      "Wunderbar, dann lasse ich den Vertrag vorbereiten und schicke Ihnen alles schriftlich zu.",
+      "end"
+     ]
+    ],
+    "kw": [
+     "einverstanden",
+     "Kompromiss",
+     "stimme"
+    ],
+    "m": "Sind Sie mit dem Gesamtpaket aus fünf Prozent Nachlass, dreißig Tagen Zahlungsziel und garantierter Lieferfrist einverstanden?",
+    "min": 9,
+    "next": "end",
+    "o": [
+     "Damit bin ich einverstanden, sofern alle Bedingungen im Vertrag eindeutig festgehalten werden.",
+     "Ja, das ist ein fairer Kompromiss, mit dem beide Seiten gut leben können.",
+     "Ich stimme zu und bitte Sie, mir den überarbeiteten Kostenvoranschlag noch heute zuzuschicken."
+    ],
+    "re": "Bestätigen Sie die Einigung und bitten Sie um eine schriftliche Bestätigung aller Bedingungen."
+   }
+  },
+  "phrases": [
+   [
+    "Könnten Sie uns einen Preisnachlass gewähren?",
+    "Could you grant us a price discount?"
+   ],
+   [
+    "Bei einer größeren Bestellmenge müsste der Stückpreis sinken.",
+    "With a larger order quantity, the unit price would have to fall."
+   ],
+   [
+    "Das Angebot liegt deutlich über unserem Kostenrahmen.",
+    "The offer is clearly above our budget."
+   ],
+   [
+    "Wir streben eine langfristige Zusammenarbeit an.",
+    "We are aiming for a long-term collaboration."
+   ],
+   [
+    "Könnten Sie die Bedingungen schriftlich bestätigen?",
+    "Could you confirm the terms in writing?"
+   ]
+  ],
+  "role": "a sales representative from a supplier company",
+  "start": "a",
+  "title": "Preisverhandlung mit einem Lieferanten",
+  "tr": "Negotiating prices with a supplier",
+  "who": "ama",
+  "words": [
+   "Lieferant",
+   "Preisnachlass",
+   "Angebot",
+   "Bestellmenge",
+   "Zahlungsziel",
+   "Vertrag",
+   "Lieferfrist",
+   "Kostenvoranschlag"
+  ]
+ },
+ {
+  "em": "🏠",
+  "end": "Spannende Diskussion! Vielleicht probieren wir die gemischte Lösung einfach aus.",
+  "id": "de-arbeiten-zu-hause",
+  "kind": "chat",
+  "lv": "B2",
+  "nodes": {
+   "a": {
+    "br": [
+     [
+      "zu Hause|Büro|Aufgabe|Arbeitsweg",
+      "Das kenne ich gut. Wie wirkt sich das auf deine Produktivität aus?",
+      "b"
+     ]
+    ],
+    "kw": [
+     "zu Hause",
+     "Büro",
+     "Aufgabe"
+    ],
+    "m": "Sag mal, arbeitest du eigentlich lieber von zu Hause oder im Büro, und was spricht für dich dafür?",
+    "min": 10,
+    "next": "b",
+    "o": [
+     "Ich arbeite lieber von zu Hause, weil der lange Arbeitsweg wegfällt und ich morgens entspannter beginne.",
+     "Im Büro bin ich konzentrierter, weil mich zu Hause ständig Kleinigkeiten ablenken.",
+     "Es hängt von der Aufgabe ab, denn manche Arbeiten erledige ich zu Hause deutlich schneller."
+    ],
+    "re": "Nenne deinen bevorzugten Arbeitsort und begründe deine Wahl mit einem konkreten Vorteil."
+   },
+   "b": {
+    "br": [
+     [
+      "Produktivität|unterbrochen|Freizeit|schaffe",
+      "Interessant. Und was ist mit dem Austausch unter Kollegen, der im Büro ganz nebenbei entsteht?",
+      "c"
+     ]
+    ],
+    "kw": [
+     "Produktivität",
+     "unterbrochen",
+     "Freizeit"
+    ],
+    "m": "Wie wirkt sich das Arbeiten von zu Hause auf deine Produktivität aus? Schaffst du mehr oder weniger?",
+    "min": 10,
+    "next": "c",
+    "o": [
+     "Meine Produktivität steigt, weil ich seltener unterbrochen werde und längere Phasen ungestört arbeiten kann.",
+     "Zu Hause schaffe ich weniger, weil die Grenze zwischen Arbeit und Freizeit schnell verschwimmt.",
+     "Die Menge bleibt gleich, aber ich teile mir die Arbeit über den Tag freier ein."
+    ],
+    "re": "Erkläre, ob du zu Hause mehr oder weniger schaffst, und nenne den Grund dafür."
+   },
+   "c": {
+    "br": [
+     [
+      "Austausch|fehlt|Anwesenheit|Kollegen",
+      "Das sehe ich ähnlich. Wie gut lassen sich Beruf und Familie zu Hause vereinbaren?",
+      "d"
+     ]
+    ],
+    "kw": [
+     "Austausch",
+     "fehlt",
+     "Anwesenheit"
+    ],
+    "m": "Was ist mit dem Austausch unter Kollegen, der im Büro ganz nebenbei entsteht? Fehlt dir das zu Hause?",
+    "min": 10,
+    "next": "d",
+    "o": [
+     "Der spontane Austausch fehlt mir, weil viele gute Ideen im Gespräch an der Kaffeemaschine entstehen.",
+     "Mir fehlt er kaum, da wir uns regelmäßig in Besprechungen sehen und sonst Nachrichten schreiben.",
+     "Für neue Kollegen ist die Anwesenheit im Büro wichtig, weil sie dort schneller Anschluss finden."
+    ],
+    "re": "Sage, ob dir der Austausch fehlt, und begründe deine Einschätzung."
+   },
+   "d": {
+    "br": [
+     [
+      "Vereinbarkeit|pendeln|Familie|Arbeitszeiten",
+      "Stimmt, klare Regeln helfen. Was hältst du von einer gemischten Lösung mit festen Bürotagen?",
+      "e"
+     ]
+    ],
+    "kw": [
+     "Vereinbarkeit",
+     "pendeln",
+     "Arbeitszeiten"
+    ],
+    "m": "Wie gut lassen sich Beruf und Familie vereinbaren, wenn man von zu Hause arbeitet?",
+    "min": 10,
+    "next": "e",
+    "o": [
+     "Die Vereinbarkeit verbessert sich, weil ich die Kinder zwischendurch abholen kann, ohne lange zu pendeln.",
+     "Es wird schwieriger, weil die Familie erwartet, dass man jederzeit ansprechbar ist.",
+     "Mit festen Arbeitszeiten und einer geschlossenen Tür lässt sich beides gut voneinander trennen."
+    ],
+    "re": "Beschreibe einen Vorteil oder eine Schwierigkeit bei der Vereinbarkeit von Beruf und Familie."
+   },
+   "e": {
+    "br": [
+     [
+      "gemischte|Bürotage|Arbeitsweg|Lösung",
+      "Darauf können wir uns einigen. Was wäre dein wichtigster Rat für gutes Arbeiten von zu Hause?",
+      "f"
+     ]
+    ],
+    "kw": [
+     "gemischte",
+     "Bürotage",
+     "Arbeitsweg"
+    ],
+    "m": "Was hältst du von einer gemischten Lösung, bei der alle zwei oder drei Tage pro Woche ins Büro kommen?",
+    "min": 10,
+    "next": "f",
+    "o": [
+     "Eine gemischte Lösung halte ich für sinnvoll, weil sie die Vorteile beider Arbeitsformen miteinander verbindet.",
+     "Feste Bürotage sind gut, sofern sie für gemeinsame Besprechungen und nicht nur für Anwesenheit genutzt werden.",
+     "Ich wäre dagegen, weil der lange Arbeitsweg an diesen Tagen wieder viel Zeit kosten würde."
+    ],
+    "re": "Bewerte die gemischte Lösung und begründe deine Meinung."
+   },
+   "f": {
+    "br": [
+     [
+      "Arbeitszeiten|Schreibtisch|Pausen|Bewegung",
+      "Gute Ratschläge! Damit lässt sich der Arbeitsalltag zu Hause sicher gut gestalten.",
+      "end"
+     ]
+    ],
+    "kw": [
+     "Arbeitszeiten",
+     "Schreibtisch",
+     "Pausen"
+    ],
+    "m": "Was wäre dein wichtigster Rat für jemanden, der neu von zu Hause arbeitet und sich gut organisieren möchte?",
+    "min": 9,
+    "next": "end",
+    "o": [
+     "Man sollte feste Arbeitszeiten einhalten und den Arbeitsplatz am Abend bewusst verlassen.",
+     "Ein eigener Schreibtisch hilft enorm, weil Arbeit und Freizeit dadurch räumlich getrennt werden.",
+     "Regelmäßige Pausen und Bewegung an der frischen Luft sollten fest eingeplant werden."
+    ],
+    "re": "Gib einen konkreten Rat zur Selbstorganisation und erkläre kurz, warum er hilft."
+   }
+  },
+  "phrases": [
+   [
+    "Der Arbeitsweg fällt weg, was viel Zeit spart.",
+    "The commute disappears, which saves a lot of time."
+   ],
+   [
+    "Zu Hause werde ich seltener unterbrochen.",
+    "At home I am interrupted less often."
+   ],
+   [
+    "Der direkte Austausch fehlt mir manchmal.",
+    "I sometimes miss the direct exchange with others."
+   ],
+   [
+    "Es kommt auf die Art der Aufgabe an.",
+    "It depends on the type of task."
+   ],
+   [
+    "Eine gemischte Lösung halte ich für sinnvoll.",
+    "I consider a mixed solution sensible."
+   ]
+  ],
+  "role": "a colleague who enjoys debating workplace topics",
+  "start": "a",
+  "title": "Diskussion über das Arbeiten von zu Hause",
+  "tr": "Discussing working from home",
+  "who": "carlos",
+  "words": [
+   "Pendeln",
+   "Ablenkung",
+   "Produktivität",
+   "Anwesenheit",
+   "Austausch",
+   "Vereinbarkeit",
+   "Arbeitsweg",
+   "Selbstorganisation"
+  ]
+ },
+ {
+  "em": "💡",
+  "end": "Vielen Dank für Ihre Aufmerksamkeit. Ich freue mich auf Ihre Rückmeldung!",
+  "id": "de-projektidee-vorstellen",
+  "kind": "role",
+  "lv": "B2",
+  "nodes": {
+   "a": {
+    "br": [
+     [
+      "Beratungsangebot|Veranstaltungsreihe|Internetseite|Idee",
+      "Klingt vielversprechend. Welches Problem wird dadurch gelöst, und wer profitiert davon?",
+      "b"
+     ]
+    ],
+    "kw": [
+     "Beratungsangebot",
+     "Veranstaltungsreihe",
+     "Internetseite"
+    ],
+    "m": "Guten Tag! Sie wollten mir eine neue Projektidee vorstellen. Worum geht es bei Ihrem Vorhaben genau?",
+    "min": 10,
+    "next": "b",
+    "o": [
+     "Ich möchte ein Beratungsangebot entwickeln, das neuen Kunden den Einstieg in unsere Leistungen erleichtert.",
+     "Meine Idee ist eine Veranstaltungsreihe, durch die unsere Abteilung bekannter und für Kunden sichtbarer wird.",
+     "Geplant ist eine überarbeitete Internetseite, auf der Besucher schneller die gewünschten Informationen finden."
+    ],
+    "re": "Stellen Sie Ihre Idee in einem Satz vor und sagen Sie, was dadurch verbessert wird."
+   },
+   "b": {
+    "br": [
+     [
+      "Kunden|Zielgruppe|Lücke|Problem",
+      "Das leuchtet mir ein. Wie soll die Umsetzung Schritt für Schritt erfolgen?",
+      "c"
+     ]
+    ],
+    "kw": [
+     "Kunden",
+     "Zielgruppe",
+     "Lücke"
+    ],
+    "m": "Welches Problem wird durch Ihr Vorhaben gelöst, und welche Zielgruppe profitiert am meisten davon?",
+    "min": 10,
+    "next": "c",
+    "o": [
+     "Viele Kunden brechen den Einstieg ab, weil die ersten Schritte bisher zu kompliziert erklärt werden.",
+     "Die Zielgruppe sind kleine Unternehmen, denen im Alltag die Zeit für eine lange Einarbeitung fehlt.",
+     "Durch das Angebot wird eine Lücke geschlossen, die von unseren Mitbewerbern bisher nicht bedient wird."
+    ],
+    "re": "Beschreiben Sie das Problem und nennen Sie die Zielgruppe, die am meisten profitiert."
+   },
+   "c": {
+    "br": [
+     [
+      "Entwurf|Umsetzung|Meilenstein|Zeitplan",
+      "Ein klarer Plan. Mit welchem Kostenrahmen rechnen Sie, und wo liegen die Risiken?",
+      "d"
+     ]
+    ],
+    "kw": [
+     "Entwurf",
+     "Umsetzung",
+     "Meilenstein"
+    ],
+    "m": "Wie soll die Umsetzung Schritt für Schritt erfolgen, und welcher Zeitplan ist dafür vorgesehen?",
+    "min": 10,
+    "next": "d",
+    "o": [
+     "Zuerst wird ein Entwurf erstellt, der anschließend mit einer kleinen Gruppe von Kunden getestet wird.",
+     "Die Umsetzung erfolgt in drei Schritten und soll innerhalb von vier Monaten abgeschlossen sein.",
+     "Als erster Meilenstein ist eine Testphase geplant, deren Ergebnisse sorgfältig ausgewertet werden."
+    ],
+    "re": "Erklären Sie die Schritte der Umsetzung und nennen Sie einen Zeitrahmen."
+   },
+   "d": {
+    "br": [
+     [
+      "Kosten|Kostenpunkt|Risiko|Nachfrage",
+      "Das ist ehrlich eingeschätzt. Woran erkennen wir am Ende, ob das Vorhaben erfolgreich war?",
+      "e"
+     ]
+    ],
+    "kw": [
+     "Kosten",
+     "Kostenpunkt",
+     "Risiko"
+    ],
+    "m": "Mit welchem Kostenrahmen rechnen Sie, und welche Risiken müssen bei der Planung berücksichtigt werden?",
+    "min": 10,
+    "next": "e",
+    "o": [
+     "Die Kosten bleiben überschaubar, weil die vorhandene Ausstattung genutzt und nichts neu angeschafft wird.",
+     "Der größte Kostenpunkt ist die Arbeitszeit, die für die Betreuung der Testphase eingeplant werden muss.",
+     "Ein Risiko besteht darin, dass die Nachfrage geringer ausfällt als in unserer Schätzung angenommen."
+    ],
+    "re": "Nennen Sie den Kostenrahmen und ein Risiko, das berücksichtigt werden muss."
+   },
+   "e": {
+    "br": [
+     [
+      "Erfolg|Befragung|Abbruchquote|Zufriedenheit",
+      "Überzeugend. Was brauchen Sie von mir, damit Sie beginnen können?",
+      "f"
+     ]
+    ],
+    "kw": [
+     "Erfolg",
+     "Befragung",
+     "Abbruchquote"
+    ],
+    "m": "Woran erkennen wir am Ende, ob das Vorhaben erfolgreich war? Welche Auswertung ist vorgesehen?",
+    "min": 10,
+    "next": "f",
+    "o": [
+     "Der Erfolg wird an der Zahl der neuen Kunden gemessen, die durch das Angebot gewonnen werden.",
+     "Nach der Testphase wird eine Befragung durchgeführt, deren Ergebnisse in einem Bericht zusammengefasst werden.",
+     "Entscheidend ist, ob die Abbruchquote sinkt und die Zufriedenheit der Kunden messbar steigt."
+    ],
+    "re": "Erklären Sie, woran der Erfolg gemessen wird und wie die Auswertung erfolgt."
+   },
+   "f": {
+    "br": [
+     [
+      "Zustimmung|Kostenrahmen|Zeitplan|einverstanden",
+      "Sie haben meine Zustimmung. Legen Sie mir den Zeitplan bitte bis Freitag vor.",
+      "end"
+     ]
+    ],
+    "kw": [
+     "Zustimmung",
+     "Kostenrahmen",
+     "Zeitplan"
+    ],
+    "m": "Was brauchen Sie von mir, damit Sie mit der Umsetzung beginnen können?",
+    "min": 9,
+    "next": "end",
+    "o": [
+     "Ich bitte um Ihre Zustimmung und um zwei Kollegen, die mich in der Testphase unterstützen.",
+     "Für den Anfang genügt ein begrenzter Kostenrahmen, der nach der Auswertung erneut geprüft werden kann.",
+     "Wenn Sie einverstanden sind, lege ich Ihnen bis Freitag einen ausführlichen Zeitplan vor."
+    ],
+    "re": "Bitten Sie konkret um Zustimmung, Unterstützung oder einen Kostenrahmen für den Anfang."
+   }
+  },
+  "phrases": [
+   [
+    "Ich möchte Ihnen eine Projektidee vorstellen.",
+    "I would like to present a project idea to you."
+   ],
+   [
+    "Das Vorhaben richtet sich an neue Kunden.",
+    "The project is aimed at new customers."
+   ],
+   [
+    "Die Umsetzung erfolgt in drei Schritten.",
+    "The implementation takes place in three steps."
+   ],
+   [
+    "Der Nutzen überwiegt die Kosten deutlich.",
+    "The benefit clearly outweighs the costs."
+   ],
+   [
+    "Ich freue mich auf Ihre Rückmeldung.",
+    "I look forward to your feedback."
+   ]
+  ],
+  "role": "a department head listening to a project proposal",
+  "start": "a",
+  "title": "Eine Projektidee vorstellen",
+  "tr": "Presenting a project idea",
+  "who": "ama",
+  "words": [
+   "Vorhaben",
+   "Zielgruppe",
+   "Umsetzung",
+   "Zeitplan",
+   "Kostenrahmen",
+   "Nutzen",
+   "Meilenstein",
+   "Auswertung"
+  ]
+ },
+ {
+  "em": "📞",
+  "end": "Vielen Dank für Ihre Geduld. Ich sorge persönlich dafür, dass alles wie vereinbart läuft.",
+  "id": "de-kundenbeschwerde",
+  "kind": "role",
+  "lv": "C1",
+  "nodes": {
+   "a": {
+    "br": [
+     [
+      "Ärger|Beschwerde|Entschuldigung|verärgert",
+      "Eine Entschuldigung allein genügt mir nicht. Was gedenken Sie konkret zu unternehmen?",
+      "b"
+     ]
+    ],
+    "kw": [
+     "Ärger",
+     "Beschwerde",
+     "Entschuldigung"
+    ],
+    "m": "Das ist doch nicht zu fassen! Die Lieferung kam schon wieder beschädigt an, obwohl mir fest zugesagt wurde, dass sich so etwas nicht wiederholen werde. Was sagen Sie dazu?",
+    "min": 12,
+    "next": "b",
+    "o": [
+     "Ich verstehe Ihren Ärger vollkommen und nehme Ihre Beschwerde äußerst ernst, zumal Ihnen eine fehlerfreie Lieferung ausdrücklich zugesagt worden war.",
+     "Das entspricht keineswegs dem Anspruch, den wir an uns selbst stellen, und ich bitte Sie aufrichtig um Entschuldigung für diese erneute Panne.",
+     "Sie haben jedes Recht, verärgert zu sein, denn eine zweite beschädigte Lieferung ist schlichtweg nicht hinnehmbar."
+    ],
+    "re": "Zeigen Sie Verständnis, entschuldigen Sie sich aufrichtig und nehmen Sie die Beschwerde ernst."
+   },
+   "b": {
+    "br": [
+     [
+      "prüfen|Ersatzlieferung|persönlich|Ursache",
+      "Das klingt gut, aber mein Schaden bleibt. Die Ware sollte gestern bei meinem Kunden sein.",
+      "c"
+     ]
+    ],
+    "kw": [
+     "prüfen",
+     "Ersatzlieferung",
+     "persönlich"
+    ],
+    "m": "Eine Entschuldigung allein genügt mir nicht. Was gedenken Sie konkret zu unternehmen, damit sich das nicht ein drittes Mal wiederholt?",
+    "min": 12,
+    "next": "c",
+    "o": [
+     "Ich lasse den gesamten Vorgang noch heute prüfen, damit die Ursache gefunden und künftig ausgeschlossen werden kann.",
+     "Die beschädigte Ware wird auf unsere Kosten abgeholt, und eine Ersatzlieferung geht noch heute an Sie heraus.",
+     "Ich übernehme den Fall persönlich und sorge dafür, dass die Verpackung vor dem Versand doppelt kontrolliert wird."
+    ],
+    "re": "Nennen Sie konkrete Schritte: Prüfung der Ursache, Ersatzlieferung und persönliche Betreuung des Falls."
+   },
+   "c": {
+    "br": [
+     [
+      "Wiedergutmachung|Kosten|Gutschrift|Nachlass",
+      "Das ist ein Anfang. Allerdings erwäge ich ernsthaft, den Anbieter zu wechseln.",
+      "d"
+     ]
+    ],
+    "kw": [
+     "Wiedergutmachung",
+     "Kosten",
+     "Gutschrift"
+    ],
+    "m": "Mein Schaden bleibt trotzdem bestehen, denn die Ware sollte bereits gestern bei meinem Kunden eintreffen. Wie wollen Sie das wiedergutmachen?",
+    "min": 11,
+    "next": "d",
+    "o": [
+     "Als Wiedergutmachung erlassen wir Ihnen die Versandkosten und gewähren zusätzlich einen Nachlass auf die nächste Bestellung.",
+     "Wir übernehmen selbstverständlich alle Kosten, die Ihnen durch die verspätete Lieferung entstanden sind.",
+     "Neben der kostenlosen Ersatzlieferung biete ich Ihnen aus Kulanz eine Gutschrift über den Rechnungsbetrag an."
+    ],
+    "re": "Bieten Sie eine konkrete Wiedergutmachung an, etwa Kostenübernahme, Nachlass oder Gutschrift."
+   },
+   "d": {
+    "br": [
+     [
+      "leid|Gelegenheit|Vertrauen|Zusammenarbeit",
+      "Nun gut, eine letzte Gelegenheit. Bis wann liegt mir Ihre schriftliche Zusage vor?",
+      "e"
+     ]
+    ],
+    "kw": [
+     "leid",
+     "Gelegenheit",
+     "Vertrauen"
+    ],
+    "m": "Das ist ein Anfang, allerdings erwäge ich ernsthaft, den Anbieter zu wechseln, es sei denn, Sie überzeugen mich vom Gegenteil.",
+    "min": 11,
+    "next": "e",
+    "o": [
+     "Das täte mir aufrichtig leid, zumal unsere Zusammenarbeit über viele Jahre hinweg reibungslos verlaufen ist.",
+     "Geben Sie uns bitte die Gelegenheit zu beweisen, dass diese Pannen die Ausnahme und nicht die Regel sind.",
+     "Ihr Vertrauen ist uns wichtiger als ein kurzfristiger Gewinn, weshalb ich Ihnen eine dauerhafte Lösung vorschlage."
+    ],
+    "re": "Bitten Sie um eine letzte Gelegenheit und verweisen Sie auf die bisher gute Zusammenarbeit."
+   },
+   "e": {
+    "br": [
+     [
+      "schriftliche|Bestätigung|Zusage|Laufenden",
+      "Einverstanden. Dann erwarte ich Ihre Nachricht und die Ersatzlieferung bis Freitag.",
+      "f"
+     ]
+    ],
+    "kw": [
+     "schriftliche",
+     "Bestätigung",
+     "Zusage"
+    ],
+    "m": "Nun gut, eine letzte Gelegenheit räume ich Ihnen ein. Bis wann liegt mir Ihre schriftliche Zusage mit allen Einzelheiten vor?",
+    "min": 11,
+    "next": "f",
+    "o": [
+     "Sie erhalten meine schriftliche Zusage noch heute Nachmittag, einschließlich aller Fristen und der vereinbarten Gutschrift.",
+     "Ich schicke Ihnen die Bestätigung innerhalb einer Stunde zu, damit Sie sich auf jeden Punkt verlassen können.",
+     "Die Zusage geht Ihnen heute zu, und ich halte Sie persönlich über jeden weiteren Schritt auf dem Laufenden."
+    ],
+    "re": "Nennen Sie eine verbindliche Frist für die schriftliche Zusage."
+   },
+   "f": {
+    "br": [
+     [
+      "verbindlich|verlassen|vergewissern|Selbstverständlich",
+      "Gut, dann sehen wir, ob Sie Ihr Wort halten. Auf Wiederhören!",
+      "end"
+     ]
+    ],
+    "kw": [
+     "verbindlich",
+     "verlassen",
+     "vergewissern"
+    ],
+    "m": "Einverstanden. Dann erwarte ich Ihre schriftliche Zusage heute und die Ersatzlieferung spätestens bis Freitag. Ist das verbindlich?",
+    "min": 11,
+    "next": "end",
+    "o": [
+     "Ja, das ist verbindlich, und sollte sich dennoch etwas verzögern, informiere ich Sie unverzüglich persönlich.",
+     "Darauf können Sie sich verlassen, denn ich habe die Ersatzlieferung bereits mit höchster Dringlichkeit veranlasst.",
+     "Selbstverständlich, und ich melde mich am Freitag bei Ihnen, um mich zu vergewissern, dass alles ordnungsgemäß angekommen ist."
+    ],
+    "re": "Bestätigen Sie die Zusage verbindlich und kündigen Sie eine persönliche Rückmeldung an."
+   }
+  },
+  "phrases": [
+   [
+    "Ich nehme Ihre Beschwerde sehr ernst.",
+    "I take your complaint very seriously."
+   ],
+   [
+    "Das entspricht keineswegs unserem Anspruch.",
+    "That in no way meets our standards."
+   ],
+   [
+    "Ich lasse den Sachverhalt umgehend prüfen.",
+    "I will have the matter examined immediately."
+   ],
+   [
+    "Als Wiedergutmachung biete ich Ihnen Folgendes an.",
+    "As compensation, I offer you the following."
+   ],
+   [
+    "Ich halte Sie persönlich auf dem Laufenden.",
+    "I will personally keep you up to date."
+   ]
+  ],
+  "role": "an angry long-standing customer whose delivery arrived damaged",
+  "start": "a",
+  "title": "Eine schwierige Kundenbeschwerde bearbeiten",
+  "tr": "Handling a difficult customer complaint",
+  "who": "carlos",
+  "words": [
+   "Beschwerde",
+   "Wiedergutmachung",
+   "Kulanz",
+   "Frist",
+   "Entschädigung",
+   "Nachbesserung",
+   "Vertrauensverlust",
+   "Sachverhalt"
+  ]
+ },
+ {
+  "em": "🌱",
+  "end": "Ein anregendes Gespräch, vielen Dank! Die Debatte wird uns sicher noch lange begleiten.",
+  "id": "de-energiewende",
+  "kind": "chat",
+  "lv": "C1",
+  "nodes": {
+   "a": {
+    "br": [
+     [
+      "Ausbau|optimistisch|Fortschritte|Netzausbau",
+      "Da bin ich ganz bei Ihnen. Wie wichtig ist die Versorgungssicherheit in dieser Debatte?",
+      "b"
+     ]
+    ],
+    "kw": [
+     "Ausbau",
+     "optimistisch",
+     "Fortschritte"
+    ],
+    "m": "In den Nachrichten hieß es gestern, die Energiewende komme schneller voran als geplant. Wie schätzen Sie die Lage ein?",
+    "min": 12,
+    "next": "b",
+    "o": [
+     "Der Ausbau erneuerbarer Energien schreitet zwar voran, doch von einem Durchbruch kann meines Erachtens noch keine Rede sein.",
+     "Ich bin vorsichtig optimistisch, zumal die Kosten für Sonnen- und Windenergie in den vergangenen Jahren deutlich gesunken sind.",
+     "Die Fortschritte sind beachtlich, obwohl der Netzausbau weiterhin hinter den selbst gesetzten Zielen zurückbleibt."
+    ],
+    "re": "Schätzen Sie die Lage ein und begründen Sie Ihre Haltung, etwa mit obwohl oder zumal."
+   },
+   "b": {
+    "br": [
+     [
+      "Speichertechnik|Versorgungssicherheit|Experten|Netz",
+      "Ein guter Punkt. Wer soll die erheblichen Kosten des Umbaus eigentlich tragen?",
+      "c"
+     ]
+    ],
+    "kw": [
+     "Speichertechnik",
+     "Versorgungssicherheit",
+     "Experten"
+    ],
+    "m": "Wie wichtig ist Ihrer Ansicht nach die Versorgungssicherheit, wenn Wind und Sonne nicht immer verfügbar sind?",
+    "min": 11,
+    "next": "c",
+    "o": [
+     "Ohne leistungsfähige Speichertechnik bleibt die Versorgung an windstillen Wintertagen ein ernst zu nehmendes Risiko.",
+     "Versorgungssicherheit ist unverzichtbar, weshalb der Übergang sorgfältig geplant und nicht überstürzt werden sollte.",
+     "Experten zufolge sei ein gut ausgebautes Netz wichtiger als jede einzelne Anlage, weil es Schwankungen ausgleichen könne."
+    ],
+    "re": "Erklären Sie die Bedeutung der Versorgungssicherheit und der Speichertechnik."
+   },
+   "c": {
+    "br": [
+     [
+      "Kosten|Verteilung|Investition|Förderung",
+      "Das sehen viele so. Wie steht es um die Akzeptanz vor Ort, etwa bei neuen Windrädern?",
+      "d"
+     ]
+    ],
+    "kw": [
+     "Kosten",
+     "Verteilung",
+     "Investition"
+    ],
+    "m": "Wer soll die erheblichen Kosten des Umbaus tragen: die Verbraucher, die Unternehmen oder der Staat?",
+    "min": 12,
+    "next": "d",
+    "o": [
+     "Die Kosten dürfen nicht einseitig den Haushalten aufgebürdet werden, es sei denn, einkommensschwache Familien werden gezielt entlastet.",
+     "Eine faire Verteilung setzt voraus, dass der Staat die Förderung übernimmt und Unternehmen ihren Beitrag leisten.",
+     "Langfristig zahlt sich die Investition aus, weil fossile Brennstoffe durch steigende Preise ohnehin immer teurer werden."
+    ],
+    "re": "Vertreten Sie eine Position zur Kostenverteilung und begründen Sie sie."
+   },
+   "d": {
+    "br": [
+     [
+      "Akzeptanz|Widerstand|Klimaschutz|Anwohner",
+      "Genau darin liegt die Spannung. Brauchen wir für den Übergang noch fossile Kraftwerke?",
+      "e"
+     ]
+    ],
+    "kw": [
+     "Akzeptanz",
+     "Widerstand",
+     "Klimaschutz"
+    ],
+    "m": "Wie steht es um die Akzeptanz vor Ort, wenn in der Nähe von Wohngebieten neue Windräder errichtet werden sollen?",
+    "min": 11,
+    "next": "e",
+    "o": [
+     "Die Akzeptanz steigt erfahrungsgemäß, sobald die Anwohner an den Einnahmen beteiligt und frühzeitig einbezogen werden.",
+     "Widerstand entsteht vor allem dort, wo Entscheidungen über die Köpfe der Betroffenen hinweg getroffen werden.",
+     "Obwohl fast alle den Klimaschutz befürworten, möchte kaum jemand eine Anlage in unmittelbarer Nachbarschaft haben."
+    ],
+    "re": "Beschreiben Sie, wovon die Akzeptanz vor Ort abhängt."
+   },
+   "e": {
+    "br": [
+     [
+      "Übergangszeit|Verlängerung|Ausstiegsplan|Emissionen",
+      "Ein klarer Plan wäre in der Tat hilfreich. Wie sieht Ihr Fazit zur Energiewende aus?",
+      "f"
+     ]
+    ],
+    "kw": [
+     "Übergangszeit",
+     "Verlängerung",
+     "Ausstiegsplan"
+    ],
+    "m": "Brauchen wir für eine Übergangszeit noch Kraftwerke, die mit fossilen Brennstoffen betrieben werden?",
+    "min": 11,
+    "next": "f",
+    "o": [
+     "Für eine begrenzte Übergangszeit sind sie wohl unvermeidlich, sofern ihr Einsatz schrittweise und verbindlich zurückgefahren wird.",
+     "Jede Verlängerung fossiler Kraftwerke gefährdet die Klimaziele, zumal die Emissionen dadurch über Jahre hinweg hoch bleiben.",
+     "Entscheidend ist ein klarer Ausstiegsplan, damit aus einer Übergangslösung keine Dauerlösung wird."
+    ],
+    "re": "Nehmen Sie Stellung zu fossilen Kraftwerken in der Übergangszeit."
+   },
+   "f": {
+    "br": [
+     [
+      "Herausforderung|Vorsprung|Strang|Chance",
+      "Ein schönes Schlusswort. An einem Strang zu ziehen wäre wohl das Wichtigste.",
+      "end"
+     ]
+    ],
+    "kw": [
+     "Herausforderung",
+     "Vorsprung",
+     "Strang"
+    ],
+    "m": "Wie sieht Ihr Fazit aus: Ist die Energiewende eine Last oder eine Chance für das Land?",
+    "min": 11,
+    "next": "end",
+    "o": [
+     "Sie ist zweifellos eine Herausforderung, aber zugleich eine Chance, unabhängiger von teuren Rohstoffimporten zu werden.",
+     "Wer jetzt entschlossen handelt, verschafft der heimischen Wirtschaft einen Vorsprung, statt später hinterherzulaufen.",
+     "Entscheidend wird sein, ob Politik, Wirtschaft und Bevölkerung an einem Strang ziehen, statt sich gegenseitig zu blockieren."
+    ],
+    "re": "Ziehen Sie ein Fazit und sagen Sie, ob die Energiewende Last oder Chance ist."
+   }
+  },
+  "phrases": [
+   [
+    "Die Energiewende ist eine Aufgabe für Jahrzehnte.",
+    "The energy transition is a task for decades."
+   ],
+   [
+    "Ohne Speichertechnik bleibt die Versorgung unsicher.",
+    "Without storage technology, supply remains uncertain."
+   ],
+   [
+    "Die Kosten dürfen nicht einseitig verteilt werden.",
+    "The costs must not be distributed one-sidedly."
+   ],
+   [
+    "Experten zufolge sei der Netzausbau entscheidend.",
+    "According to experts, grid expansion is said to be decisive."
+   ],
+   [
+    "Es sei denn, die Förderung wird ausgeweitet.",
+    "Unless the funding is expanded."
+   ]
+  ],
+  "role": "a well-informed colleague who follows energy policy closely",
+  "start": "a",
+  "title": "Die Energiewende diskutieren",
+  "tr": "Discussing the energy transition",
+  "who": "ama",
+  "words": [
+   "Energiewende",
+   "Versorgungssicherheit",
+   "Speichertechnik",
+   "Netzausbau",
+   "Förderung",
+   "Akzeptanz",
+   "Emissionen",
+   "Übergang"
+  ]
+ },
+ {
+  "em": "🧭",
+  "end": "Vielen Dank für das offene Gespräch. Ich würde mich freuen, Ihre Abteilung bald zu leiten.",
+  "id": "de-fuehrungsposition",
+  "kind": "role",
+  "lv": "C1",
+  "nodes": {
+   "a": {
+    "br": [
+     [
+      "Verantwortung|befähigen|Mitarbeiterführung|reizt",
+      "Das klingt überzeugend. Wie würden Sie Ihren Führungsstil beschreiben?",
+      "b"
+     ]
+    ],
+    "kw": [
+     "Verantwortung",
+     "befähigen",
+     "Mitarbeiterführung"
+    ],
+    "m": "Guten Tag! Sie bewerben sich um die Leitung unserer Abteilung. Was reizt Sie an dieser Führungsposition besonders?",
+    "min": 12,
+    "next": "b",
+    "o": [
+     "Mich reizt die Möglichkeit, ein ganzes Sachgebiet zu gestalten und dabei Verantwortung für Menschen wie Ergebnisse zu übernehmen.",
+     "Nach Jahren in der Facharbeit möchte ich nun andere befähigen, ihre Stärken einzubringen und gemeinsam Ziele zu erreichen.",
+     "Die Verbindung aus strategischem Denken und täglicher Mitarbeiterführung entspricht genau dem, worin ich meine Zukunft sehe."
+    ],
+    "re": "Erklären Sie, was Sie an der Führungsposition reizt und welche Verantwortung Sie suchen."
+   },
+   "b": {
+    "br": [
+     [
+      "Zielvereinbarungen|Zuhören|Freiräume|Vertrauen",
+      "Einverstanden. Wie gehen Sie mit Konflikten innerhalb Ihrer Abteilung um?",
+      "c"
+     ]
+    ],
+    "kw": [
+     "Zielvereinbarungen",
+     "Zuhören",
+     "Freiräume"
+    ],
+    "m": "Wie würden Sie Ihren Führungsstil beschreiben, und woran erkennen Ihre Mitarbeiterinnen und Mitarbeiter ihn im Alltag?",
+    "min": 11,
+    "next": "c",
+    "o": [
+     "Ich führe durch klare Zielvereinbarungen und Vertrauen, statt jede Kleinigkeit selbst kontrollieren zu wollen.",
+     "Gute Führung beginnt für mich mit Zuhören, weil Entscheidungen ohne die Erfahrung der Beteiligten selten tragfähig sind.",
+     "Ich gebe Freiräume, erwarte im Gegenzug aber Verlässlichkeit und offene Rückmeldung, sobald Schwierigkeiten auftreten."
+    ],
+    "re": "Beschreiben Sie Ihren Führungsstil und nennen Sie ein konkretes Merkmal im Alltag."
+   },
+   "c": {
+    "br": [
+     [
+      "Konflikte|Seiten|Lösung|Meinungsverschiedenheit",
+      "Das ist ein besonnener Ansatz. Wie führen Sie Veränderungen ein, die auf Widerstand stoßen?",
+      "d"
+     ]
+    ],
+    "kw": [
+     "Konflikte",
+     "Seiten",
+     "Lösung"
+    ],
+    "m": "Wie gehen Sie mit Konflikten innerhalb Ihrer Abteilung um, wenn zwei erfahrene Kollegen aneinandergeraten?",
+    "min": 11,
+    "next": "d",
+    "o": [
+     "Ich spreche Konflikte frühzeitig an, bevor aus einer sachlichen Meinungsverschiedenheit ein persönlicher Streit wird.",
+     "Zunächst höre ich beide Seiten getrennt an, damit jede Sichtweise ohne Unterbrechung dargestellt werden kann.",
+     "Entscheidend ist, dass am Ende eine Lösung steht, die von allen Beteiligten mitgetragen werden kann."
+    ],
+    "re": "Erklären Sie Ihre Vorgehensweise bei der Konfliktlösung Schritt für Schritt."
+   },
+   "d": {
+    "br": [
+     [
+      "Veränderung|Widerstand|Erfolge|Bedenken",
+      "Sehr gut. Erzählen Sie mir von einer schwierigen Entscheidung, die Sie treffen mussten.",
+      "e"
+     ]
+    ],
+    "kw": [
+     "Veränderung",
+     "Widerstand",
+     "Erfolge"
+    ],
+    "m": "Wie führen Sie Veränderungen ein, die zunächst auf Widerstand stoßen, obwohl sie für die Abteilung notwendig sind?",
+    "min": 11,
+    "next": "e",
+    "o": [
+     "Ich erkläre offen, warum die Veränderung nötig ist, statt sie lediglich von oben anzuordnen.",
+     "Widerstand nehme ich ernst, zumal er oft auf berechtigte Bedenken hinweist, die in die Planung einfließen sollten.",
+     "Kleine, sichtbare Erfolge zu Beginn schaffen Vertrauen und machen den weiteren Veränderungsprozess erheblich leichter."
+    ],
+    "re": "Beschreiben Sie, wie Sie Widerstand gegen Veränderungen begegnen."
+   },
+   "e": {
+    "br": [
+     [
+      "abbrechen|Risiken|Entscheidung|Gründe",
+      "Das zeugt von Rückgrat. Haben Sie abschließend noch Fragen an uns?",
+      "f"
+     ]
+    ],
+    "kw": [
+     "abbrechen",
+     "Risiken",
+     "Entscheidung"
+    ],
+    "m": "Erzählen Sie mir von einer schwierigen Entscheidung, die Sie treffen mussten, obwohl die Lage unübersichtlich war.",
+    "min": 12,
+    "next": "f",
+    "o": [
+     "Einmal musste ich ein Vorhaben abbrechen, in das bereits viel Arbeit geflossen war, weil die Voraussetzungen sich grundlegend geändert hatten.",
+     "Ich wog die Risiken sorgfältig ab und entschied mich für die Lösung, die langfristig am tragfähigsten erschien.",
+     "Obwohl die Entscheidung unpopulär war, stand ich zu ihr und erklärte der Abteilung meine Gründe ausführlich."
+    ],
+    "re": "Schildern Sie eine schwierige Entscheidung und wie Sie zu ihr gelangt sind."
+   },
+   "f": {
+    "br": [
+     [
+      "messen|Unterstützung|Ziele|interessieren",
+      "Gute Fragen, die ich Ihnen gern ausführlich beantworte. Vielen Dank für das Gespräch!",
+      "end"
+     ]
+    ],
+    "kw": [
+     "messen",
+     "Unterstützung",
+     "Ziele"
+    ],
+    "m": "Haben Sie abschließend noch Fragen an uns, etwa zu den Erwartungen an diese Position?",
+    "min": 11,
+    "next": "end",
+    "o": [
+     "Mich würde interessieren, woran Sie nach dem ersten Jahr messen werden, ob meine Arbeit erfolgreich war.",
+     "Welche Unterstützung erhält die neue Abteilungsleitung, wenn schwierige Entscheidungen gegen Widerstände durchgesetzt werden müssen?",
+     "Könnten Sie mir sagen, welche Ziele für die Abteilung in den kommenden zwei Jahren im Vordergrund stehen?"
+    ],
+    "re": "Stellen Sie eine kluge Rückfrage zu Erwartungen, Zielen oder Unterstützung."
+   }
+  },
+  "phrases": [
+   [
+    "Ich übernehme gern Verantwortung für ein ganzes Sachgebiet.",
+    "I gladly take responsibility for an entire area."
+   ],
+   [
+    "Gute Führung beginnt mit Zuhören.",
+    "Good leadership begins with listening."
+   ],
+   [
+    "Konflikte spreche ich frühzeitig und offen an.",
+    "I address conflicts early and openly."
+   ],
+   [
+    "Klare Ziele schaffen Orientierung für alle.",
+    "Clear goals create orientation for everyone."
+   ],
+   [
+    "Ich führe durch Vertrauen, nicht durch Kontrolle.",
+    "I lead through trust, not through control."
+   ]
+  ],
+  "role": "a senior executive conducting the final interview",
+  "start": "a",
+  "title": "Bewerbungsgespräch für eine Führungsposition",
+  "tr": "Job interview for a leadership position",
+  "who": "carlos",
+  "words": [
+   "Führungsverantwortung",
+   "Abteilungsleitung",
+   "Entscheidungsfindung",
+   "Konfliktlösung",
+   "Zielvereinbarung",
+   "Mitarbeiterführung",
+   "Veränderungsprozess",
+   "Leistungsbeurteilung"
+  ]
+ }
+]

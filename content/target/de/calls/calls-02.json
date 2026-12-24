@@ -1,0 +1,942 @@
+[
+ {
+  "id": "de-hotelzimmer-buchen",
+  "em": "🏨",
+  "lv": "A2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Hotelzimmer buchen",
+  "tr": "Booking a hotel room",
+  "role": "a receptionist at a hotel",
+  "words": [
+   "Hotelzimmer",
+   "buchen",
+   "Doppelzimmer",
+   "Frühstück",
+   "Nacht",
+   "Ankunft",
+   "reservieren",
+   "Preis"
+  ],
+  "phrases": [
+   [
+    "Ich möchte ein Doppelzimmer für zwei Nächte buchen.",
+    "I would like to book a double room for two nights."
+   ],
+   [
+    "Ist das Frühstück im Preis inbegriffen?",
+    "Is breakfast included in the price?"
+   ],
+   [
+    "Wir kommen am Freitag gegen achtzehn Uhr an.",
+    "We arrive on Friday at about six in the evening."
+   ],
+   [
+    "Kann ich das Zimmer bis Sonntag behalten?",
+    "Can I keep the room until Sunday?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Guten Tag, Hotel Seeblick, wie kann ich Ihnen helfen?",
+    "o": [
+     "Guten Tag, ich möchte ein Hotelzimmer buchen.",
+     "Guten Tag, ich brauche ein Doppelzimmer für zwei Nächte.",
+     "Guten Tag, ich möchte am Freitag bei Ihnen übernachten."
+    ],
+    "min": 4,
+    "kw": [
+     "buchen",
+     "Doppelzimmer",
+     "übernachten"
+    ],
+    "br": [
+     [
+      "buchen|Doppelzimmer|übernachten",
+      "Sehr gern. Für wie viele Personen und für wie viele Nächte?",
+      "b"
+     ]
+    ],
+    "re": "Sagen Sie bitte: Ich möchte ein Doppelzimmer buchen.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Für wie viele Personen und für wie viele Nächte brauchen Sie das Zimmer?",
+    "o": [
+     "Wir sind zwei Personen und bleiben zwei Nächte.",
+     "Das Zimmer ist für meine Frau und mich, für drei Nächte.",
+     "Ich bleibe allein und brauche das Zimmer für eine Nacht."
+    ],
+    "min": 5,
+    "kw": [
+     "Personen",
+     "Nächte",
+     "allein"
+    ],
+    "br": [
+     [
+      "Personen|Nächte|allein",
+      "Alles klar. Möchten Sie auch Frühstück bei uns?",
+      "c"
+     ]
+    ],
+    "re": "Antworten Sie zum Beispiel: Wir bleiben zwei Nächte.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Möchten Sie Frühstück im Hotel oder lieber nur das Zimmer?",
+    "o": [
+     "Wir nehmen gern das Frühstück dazu.",
+     "Ich möchte das Zimmer mit Frühstück, bitte.",
+     "Nein danke, wir frühstücken lieber in der Stadt."
+    ],
+    "min": 5,
+    "kw": [
+     "Frühstück",
+     "frühstücken"
+    ],
+    "br": [
+     [
+      "Frühstück|frühstücken",
+      "Gut, ich habe es notiert. Wann kommen Sie am Freitag an?",
+      "d"
+     ]
+    ],
+    "re": "Sagen Sie: Ich möchte das Zimmer mit Frühstück.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Wann kommen Sie an, und wie ist Ihr Name, bitte?",
+    "o": [
+     "Wir kommen am Freitag gegen achtzehn Uhr an, mein Name ist Weber.",
+     "Ich komme um neunzehn Uhr an und heiße Anna Weber.",
+     "Wir fahren um sechzehn Uhr los und sind gegen achtzehn Uhr da, Familie Weber."
+    ],
+    "min": 6,
+    "kw": [
+     "kommen",
+     "heiße",
+     "Name"
+    ],
+    "br": [
+     [
+      "kommen|heiße|Name",
+      "Vielen Dank, Frau Weber. Ich habe das Zimmer für Sie reserviert.",
+      "e"
+     ]
+    ],
+    "re": "Sagen Sie: Wir kommen am Freitag gegen achtzehn Uhr an.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Das Zimmer kostet neunzig Euro pro Nacht. Ist das in Ordnung für Sie?",
+    "o": [
+     "Ja, das ist in Ordnung, ich nehme das Zimmer.",
+     "Gut, ich habe die Buchung verstanden und komme am Freitag.",
+     "Ja, bitte reservieren Sie das Zimmer für uns."
+    ],
+    "min": 6,
+    "kw": [
+     "Ordnung",
+     "nehme",
+     "reservieren"
+    ],
+    "br": [
+     [
+      "Ordnung|nehme|reservieren",
+      "Perfekt, wir freuen uns auf Sie. Auf Wiedersehen und bis Freitag!",
+      "end"
+     ]
+    ],
+    "re": "Sagen Sie: Ja, das ist in Ordnung.",
+    "next": "end"
+   }
+  },
+  "end": "Vielen Dank für Ihre Buchung und bis Freitag!"
+ },
+ {
+  "id": "de-ice-fahrkarte",
+  "em": "🚄",
+  "lv": "A2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "ICE-Fahrkarte kaufen",
+  "tr": "Buying an ICE train ticket",
+  "role": "a ticket clerk at the train station",
+  "words": [
+   "Fahrkarte",
+   "Zug",
+   "Abfahrt",
+   "Ankunft",
+   "Gleis",
+   "Sitzplatz",
+   "Rückfahrt",
+   "Verspätung"
+  ],
+  "phrases": [
+   [
+    "Ich brauche eine Fahrkarte nach München.",
+    "I need a ticket to Munich."
+   ],
+   [
+    "Wann fährt der nächste Zug nach Hamburg ab?",
+    "When does the next train to Hamburg leave?"
+   ],
+   [
+    "Ich möchte einen Sitzplatz am Fenster reservieren.",
+    "I would like to reserve a window seat."
+   ],
+   [
+    "Von welchem Gleis fährt der Zug ab?",
+    "From which platform does the train depart?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Guten Tag, wie kann ich Ihnen helfen?",
+    "o": [
+     "Ich brauche eine Fahrkarte nach München, bitte.",
+     "Guten Tag, ich möchte mit dem ICE nach Hamburg fahren.",
+     "Ich suche einen Zug nach Berlin für morgen früh."
+    ],
+    "min": 5,
+    "kw": [
+     "Fahrkarte",
+     "ICE",
+     "Zug"
+    ],
+    "br": [
+     [
+      "Fahrkarte|ICE|Zug",
+      "Gern. Wann möchten Sie fahren, heute oder morgen?",
+      "b"
+     ]
+    ],
+    "re": "Sagen Sie: Ich brauche eine Fahrkarte nach München.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Wann möchten Sie fahren, und um wie viel Uhr ungefähr?",
+    "o": [
+     "Ich möchte morgen früh gegen acht Uhr fahren.",
+     "Ich fahre heute Nachmittag um fünfzehn Uhr los.",
+     "Am Freitag um neun Uhr passt mir gut."
+    ],
+    "min": 5,
+    "kw": [
+     "morgen",
+     "heute",
+     "Freitag"
+    ],
+    "br": [
+     [
+      "morgen|heute|Freitag",
+      "Um acht Uhr gibt es einen schnellen ICE. Möchten Sie auch eine Rückfahrt?",
+      "c"
+     ]
+    ],
+    "re": "Antworten Sie: Ich möchte morgen früh fahren.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Möchten Sie nur eine einfache Fahrt oder auch eine Rückfahrt?",
+    "o": [
+     "Ich brauche nur eine einfache Fahrt, danke.",
+     "Ich nehme auch eine Rückfahrt am Sonntag.",
+     "Hin und zurück ist besser für mich."
+    ],
+    "min": 4,
+    "kw": [
+     "einfache",
+     "Rückfahrt",
+     "zurück"
+    ],
+    "br": [
+     [
+      "einfache|Rückfahrt|zurück",
+      "Alles klar. Möchten Sie einen Sitzplatz am Fenster reservieren?",
+      "d"
+     ]
+    ],
+    "re": "Sagen Sie: Ich nehme auch eine Rückfahrt.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Möchten Sie einen Sitzplatz am Fenster oder am Gang?",
+    "o": [
+     "Am Fenster, bitte, da kann ich gut lesen.",
+     "Ich möchte gern einen Sitzplatz am Gang.",
+     "Ein Platz am Fenster ist mir lieber."
+    ],
+    "min": 5,
+    "kw": [
+     "Fenster",
+     "Gang",
+     "Sitzplatz"
+    ],
+    "br": [
+     [
+      "Fenster|Gang",
+      "Gut, ich reserviere den Platz für Sie. Die Fahrkarte kostet achtundfünfzig Euro.",
+      "e"
+     ]
+    ],
+    "re": "Sagen Sie: Ich möchte einen Platz am Fenster.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Die Fahrkarte kostet achtundfünfzig Euro. Zahlen Sie mit Karte oder bar?",
+    "o": [
+     "Ich zahle mit Karte, hier bitte.",
+     "Bar ist gut, ich habe das Geld dabei.",
+     "Mit Karte, bitte, das geht schneller."
+    ],
+    "min": 4,
+    "kw": [
+     "Karte",
+     "bar",
+     "zahle"
+    ],
+    "br": [
+     [
+      "Karte|bar|zahle",
+      "Vielen Dank. Ihr Zug fährt von Gleis fünf ab. Gute Reise!",
+      "end"
+     ]
+    ],
+    "re": "Sagen Sie: Ich zahle mit Karte.",
+    "next": "end"
+   }
+  },
+  "end": "Gute Reise und kommen Sie gut an!"
+ },
+ {
+  "id": "de-waschmaschine-kaputt",
+  "em": "🧺",
+  "lv": "A2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Waschmaschine kaputt: Vermieter anrufen",
+  "tr": "Reporting a broken washing machine to the landlord",
+  "role": "your landlord",
+  "words": [
+   "Waschmaschine",
+   "kaputt",
+   "Vermieter",
+   "Wohnung",
+   "Wasser",
+   "reparieren",
+   "Handwerker",
+   "Termin"
+  ],
+  "phrases": [
+   [
+    "Die Waschmaschine ist gestern kaputtgegangen.",
+    "The washing machine broke yesterday."
+   ],
+   [
+    "Aus der Maschine läuft Wasser auf den Boden.",
+    "Water is running out of the machine onto the floor."
+   ],
+   [
+    "Können Sie bitte einen Handwerker schicken?",
+    "Can you please send a tradesperson?"
+   ],
+   [
+    "Wann kann der Handwerker kommen?",
+    "When can the tradesperson come?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Guten Tag, hier ist Frau Sommer, Ihre Vermieterin. Was gibt es?",
+    "o": [
+     "Guten Tag, hier ist Herr Klein, meine Waschmaschine ist kaputt.",
+     "Guten Tag, Frau Sommer, ich habe ein Problem in der Wohnung.",
+     "Guten Tag, die Waschmaschine in meiner Wohnung funktioniert nicht mehr."
+    ],
+    "min": 6,
+    "kw": [
+     "Waschmaschine",
+     "Problem",
+     "funktioniert"
+    ],
+    "br": [
+     [
+      "Waschmaschine|Problem|funktioniert",
+      "Oh, das tut mir leid. Was ist genau passiert?",
+      "b"
+     ]
+    ],
+    "re": "Sagen Sie: Meine Waschmaschine ist kaputt.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Was ist genau passiert, und seit wann ist die Maschine kaputt?",
+    "o": [
+     "Die Maschine ist gestern Abend kaputtgegangen.",
+     "Ich habe gestern gewaschen, und dann ist sie stehen geblieben.",
+     "Seit gestern läuft Wasser aus der Maschine."
+    ],
+    "min": 5,
+    "kw": [
+     "kaputtgegangen",
+     "gewaschen",
+     "Wasser"
+    ],
+    "br": [
+     [
+      "kaputtgegangen|gewaschen|Wasser",
+      "Das ist ärgerlich. Läuft viel Wasser auf den Boden?",
+      "c"
+     ]
+    ],
+    "re": "Antworten Sie: Die Maschine ist gestern kaputtgegangen.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Läuft Wasser auf den Boden, oder ist der Boden trocken?",
+    "o": [
+     "Ja, viel Wasser läuft auf den Boden im Bad.",
+     "Der Boden ist nass, ich habe schon ein Handtuch hingelegt.",
+     "Nein, der Boden ist trocken, aber die Maschine macht laute Geräusche."
+    ],
+    "min": 6,
+    "kw": [
+     "Wasser",
+     "Boden",
+     "Geräusche"
+    ],
+    "br": [
+     [
+      "Wasser|Boden|Geräusche",
+      "Danke für die Information. Ich rufe heute noch einen Handwerker an.",
+      "d"
+     ]
+    ],
+    "re": "Sagen Sie: Wasser läuft auf den Boden.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Ich rufe einen Handwerker an. Wann sind Sie zu Hause?",
+    "o": [
+     "Ich bin morgen den ganzen Tag zu Hause.",
+     "Am Nachmittag bin ich zu Hause, am Vormittag muss ich arbeiten.",
+     "Ich kann am Freitag um zehn Uhr da sein."
+    ],
+    "min": 6,
+    "kw": [
+     "Hause",
+     "Nachmittag",
+     "Freitag"
+    ],
+    "br": [
+     [
+      "Hause|Nachmittag|Freitag",
+      "Gut, ich mache einen Termin für morgen Nachmittag. Ist das in Ordnung?",
+      "e"
+     ]
+    ],
+    "re": "Antworten Sie: Ich bin morgen zu Hause.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Der Handwerker kommt morgen um vierzehn Uhr. Passt Ihnen der Termin?",
+    "o": [
+     "Ja, der Termin passt mir sehr gut, vielen Dank.",
+     "Gut, ich warte morgen um vierzehn Uhr zu Hause.",
+     "Ja, bitte rufen Sie mich vorher kurz an."
+    ],
+    "min": 6,
+    "kw": [
+     "Termin",
+     "passt",
+     "warte"
+    ],
+    "br": [
+     [
+      "Termin|passt|warte",
+      "Perfekt, dann ist alles geregelt. Auf Wiederhören!",
+      "end"
+     ]
+    ],
+    "re": "Sagen Sie: Ja, der Termin passt mir gut.",
+    "next": "end"
+   }
+  },
+  "end": "Vielen Dank für Ihre Hilfe und auf Wiederhören!"
+ },
+ {
+  "id": "de-konzertkarten",
+  "em": "🎵",
+  "lv": "A2",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Konzertkarten kaufen",
+  "tr": "Buying concert tickets and going with a friend",
+  "role": "a friend who loves music",
+  "words": [
+   "Konzert",
+   "Karte",
+   "Musik",
+   "Band",
+   "Bühne",
+   "Freitag",
+   "Freund",
+   "Spaß"
+  ],
+  "phrases": [
+   [
+    "Hast du Lust, mit mir ins Konzert zu gehen?",
+    "Would you like to go to a concert with me?"
+   ],
+   [
+    "Ich habe gestern zwei Karten gekauft.",
+    "I bought two tickets yesterday."
+   ],
+   [
+    "Die Band spielt am Freitag in der Stadthalle.",
+    "The band is playing at the town hall on Friday."
+   ],
+   [
+    "Wir treffen uns um neunzehn Uhr am Eingang.",
+    "We are meeting at seven in the evening at the entrance."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hallo! Hast du am Freitagabend schon etwas vor?",
+    "o": [
+     "Nein, ich habe noch nichts vor, warum fragst du?",
+     "Am Freitag habe ich Zeit, was möchtest du machen?",
+     "Ich muss erst arbeiten, aber abends habe ich Zeit."
+    ],
+    "min": 6,
+    "kw": [
+     "nichts",
+     "Zeit",
+     "arbeiten"
+    ],
+    "br": [
+     [
+      "nichts|Zeit",
+      "Es gibt ein tolles Konzert in der Stadthalle. Hast du Lust?",
+      "b"
+     ]
+    ],
+    "re": "Sag einfach: Ich habe am Freitag Zeit.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Meine Lieblingsband spielt am Freitag. Hast du Lust, mitzukommen?",
+    "o": [
+     "Ja, gern, ich liebe diese Band auch sehr.",
+     "Das klingt toll, ich komme gern mit.",
+     "Ja, ich habe Lust, Musik höre ich immer gern."
+    ],
+    "min": 6,
+    "kw": [
+     "gern",
+     "Band",
+     "Lust"
+    ],
+    "br": [
+     [
+      "gern|Band|Lust",
+      "Super! Ich habe gestern schon zwei Karten im Internet gekauft.",
+      "c"
+     ]
+    ],
+    "re": "Sag einfach: Ja, ich habe Lust.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Ich habe gestern schon zwei Karten im Internet gekauft. Freust du dich?",
+    "o": [
+     "Das ist toll, ich freue mich schon sehr.",
+     "Super, wie viel kosten die Karten denn?",
+     "Danke, ich gebe dir das Geld morgen zurück."
+    ],
+    "min": 6,
+    "kw": [
+     "freue",
+     "kosten",
+     "Geld"
+    ],
+    "br": [
+     [
+      "freue|kosten|Geld",
+      "Eine Karte kostet fünfundzwanzig Euro. Wir treffen uns am Eingang, okay?",
+      "d"
+     ]
+    ],
+    "re": "Sag: Danke, ich gebe dir das Geld zurück.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Wir treffen uns um neunzehn Uhr am Eingang. Passt dir das?",
+    "o": [
+     "Ja, neunzehn Uhr am Eingang passt mir gut.",
+     "Ich komme um neunzehn Uhr und bringe meine Jacke mit.",
+     "Gut, ich fahre mit dem Bus zur Stadthalle."
+    ],
+    "min": 6,
+    "kw": [
+     "Eingang",
+     "komme",
+     "Bus"
+    ],
+    "br": [
+     [
+      "Eingang|komme|Bus",
+      "Perfekt. Nach dem Konzert können wir noch etwas trinken gehen.",
+      "e"
+     ]
+    ],
+    "re": "Sag: Ja, das passt mir gut.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Nach dem Konzert gehen wir noch etwas trinken, einverstanden?",
+    "o": [
+     "Ja, gern, nach dem Konzert habe ich sicher Durst.",
+     "Gute Idee, ich freue mich auf den Abend.",
+     "Ja, aber ich muss am Samstag früh aufstehen."
+    ],
+    "min": 6,
+    "kw": [
+     "gern",
+     "freue",
+     "aufstehen"
+    ],
+    "br": [
+     [
+      "gern|freue|aufstehen",
+      "Abgemacht! Dann bis Freitagabend, ich freue mich.",
+      "end"
+     ]
+    ],
+    "re": "Sag: Gute Idee, ich freue mich.",
+    "next": "end"
+   }
+  },
+  "end": "Bis Freitag, das wird ein toller Abend!"
+ },
+ {
+  "id": "de-paket-verspaetung",
+  "em": "📦",
+  "lv": "B1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Paket kommt zu spät: Lieferdienst anrufen",
+  "tr": "Calling the delivery service about a late parcel",
+  "role": "a customer service agent at a delivery company",
+  "words": [
+   "Paket",
+   "Lieferung",
+   "Verspätung",
+   "Sendungsnummer",
+   "Adresse",
+   "Zustellung",
+   "Beschwerde",
+   "Auskunft"
+  ],
+  "phrases": [
+   [
+    "Mein Paket ist noch nicht angekommen, obwohl es gestern kommen sollte.",
+    "My parcel has not arrived yet, although it was supposed to come yesterday."
+   ],
+   [
+    "Ich rufe an, weil ich seit drei Tagen auf die Lieferung warte.",
+    "I am calling because I have been waiting for the delivery for three days."
+   ],
+   [
+    "Können Sie mir sagen, wo sich das Paket befindet?",
+    "Can you tell me where the parcel is?"
+   ],
+   [
+    "Ich hätte gern gewusst, wann die Zustellung erfolgt.",
+    "I would like to know when the delivery will take place."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Guten Tag, Lieferdienst Schnellpost, mein Name ist Frau Berger. Wie kann ich Ihnen helfen?",
+    "o": [
+     "Guten Tag, ich rufe an, weil mein Paket noch nicht angekommen ist.",
+     "Guten Tag, ich warte seit drei Tagen auf eine Lieferung, die gestern kommen sollte.",
+     "Guten Tag, ich hätte gern eine Auskunft zu meinem Paket, das zu spät kommt."
+    ],
+    "min": 8,
+    "kw": [
+     "Paket",
+     "Lieferung",
+     "Auskunft"
+    ],
+    "br": [
+     [
+      "Paket|Lieferung|Auskunft",
+      "Das tut mir leid. Haben Sie die Sendungsnummer für mich?",
+      "b"
+     ]
+    ],
+    "re": "Sagen Sie zum Beispiel: Ich rufe an, weil mein Paket nicht angekommen ist.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Haben Sie die Sendungsnummer, damit ich das Paket im System finden kann?",
+    "o": [
+     "Ja, die Sendungsnummer steht in der E-Mail, die ich gestern bekommen habe.",
+     "Einen Moment, ich suche die Nummer, die auf dem Zettel steht.",
+     "Ja, ich habe sie mir notiert, weil ich schon gestern anrufen wollte."
+    ],
+    "min": 8,
+    "kw": [
+     "Sendungsnummer",
+     "Nummer",
+     "notiert"
+    ],
+    "br": [
+     [
+      "Sendungsnummer|Nummer|notiert",
+      "Vielen Dank. Ich sehe, dass das Paket noch im Verteilzentrum liegt.",
+      "c"
+     ]
+    ],
+    "re": "Antworten Sie: Die Sendungsnummer steht in der E-Mail.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Das Paket liegt noch im Verteilzentrum, weil es dort einen technischen Fehler gegeben hat.",
+    "o": [
+     "Das ist ärgerlich, weil ich das Paket dringend für meine Arbeit brauche.",
+     "Können Sie mir sagen, wann das Paket endlich bei mir ankommt?",
+     "Ich verstehe nicht, warum mich niemand über die Verspätung informiert hat."
+    ],
+    "min": 8,
+    "kw": [
+     "brauche",
+     "ankommt",
+     "Verspätung"
+    ],
+    "br": [
+     [
+      "brauche|ankommt|Verspätung",
+      "Ich verstehe Ihren Ärger. Die Zustellung erfolgt morgen Vormittag.",
+      "d"
+     ]
+    ],
+    "re": "Fragen Sie: Wann kommt das Paket bei mir an?",
+    "next": "d"
+   },
+   "d": {
+    "m": "Die Zustellung erfolgt morgen Vormittag, wenn alles nach Plan läuft.",
+    "o": [
+     "Gut, aber ich bin vormittags nicht zu Hause, weil ich arbeiten muss.",
+     "Könnte der Bote das Paket bei meiner Nachbarin abgeben, wenn ich nicht da bin?",
+     "Ich hätte gern, dass das Paket am Nachmittag geliefert wird."
+    ],
+    "min": 8,
+    "kw": [
+     "Hause",
+     "Nachbarin",
+     "Nachmittag"
+    ],
+    "br": [
+     [
+      "Hause|Nachbarin|Nachmittag",
+      "Das notiere ich gern. Der Bote gibt das Paket dann bei Ihrer Nachbarin ab.",
+      "e"
+     ]
+    ],
+    "re": "Sagen Sie: Ich hätte gern, dass das Paket nachmittags kommt.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Ist Ihre Adresse noch dieselbe, oder hat sich etwas geändert?",
+    "o": [
+     "Die Adresse ist dieselbe, aber ich hätte gern eine Nachricht, wenn das Paket kommt.",
+     "Es hat sich nichts geändert, sodass der Bote die Adresse leicht findet.",
+     "Ja, alles ist gleich, und ich hoffe, dass es morgen wirklich klappt."
+    ],
+    "min": 8,
+    "kw": [
+     "Adresse",
+     "Nachricht",
+     "klappt"
+    ],
+    "br": [
+     [
+      "Adresse|Nachricht|klappt",
+      "Alles notiert. Sie bekommen eine Nachricht, sobald das Paket unterwegs ist.",
+      "end"
+     ]
+    ],
+    "re": "Antworten Sie: Die Adresse ist dieselbe, aber ich hätte gern eine Nachricht.",
+    "next": "end"
+   }
+  },
+  "end": "Vielen Dank für Ihre Geduld, wir melden uns morgen bei Ihnen."
+ },
+ {
+  "id": "de-fahrrad-mieten",
+  "em": "🚲",
+  "lv": "B1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Fahrrad mieten",
+  "tr": "Renting a bicycle",
+  "role": "an employee at a bicycle rental shop",
+  "words": [
+   "Fahrrad",
+   "mieten",
+   "Verleih",
+   "Helm",
+   "Schloss",
+   "Kaution",
+   "Ausweis",
+   "Rückgabe"
+  ],
+  "phrases": [
+   [
+    "Ich hätte gern ein Fahrrad für das Wochenende.",
+    "I would like a bicycle for the weekend."
+   ],
+   [
+    "Könnten Sie mir ein Schloss und einen Helm dazugeben?",
+    "Could you give me a lock and a helmet as well?"
+   ],
+   [
+    "Was kostet die Miete, wenn ich das Fahrrad drei Tage behalte?",
+    "How much is the rental if I keep the bike for three days?"
+   ],
+   [
+    "Ich bringe das Fahrrad am Sonntagabend zurück.",
+    "I will bring the bicycle back on Sunday evening."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Guten Tag und willkommen in unserem Fahrradverleih. Was darf es sein?",
+    "o": [
+     "Guten Tag, ich hätte gern ein Fahrrad für das Wochenende.",
+     "Guten Tag, könnten Sie mir ein Fahrrad für zwei Tage geben?",
+     "Guten Tag, ich möchte ein Fahrrad mieten, weil ich eine Tour am Fluss plane."
+    ],
+    "min": 8,
+    "kw": [
+     "Fahrrad",
+     "Wochenende",
+     "mieten"
+    ],
+    "br": [
+     [
+      "Fahrrad|mieten",
+      "Sehr gern. Möchten Sie ein normales Fahrrad oder ein E-Bike?",
+      "b"
+     ]
+    ],
+    "re": "Sagen Sie: Ich hätte gern ein Fahrrad für das Wochenende.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Möchten Sie ein normales Fahrrad oder lieber ein E-Bike mit Motor?",
+    "o": [
+     "Ein normales Fahrrad reicht mir, weil die Strecke nicht sehr lang ist.",
+     "Ich hätte gern ein E-Bike, damit ich die Hügel leichter schaffe.",
+     "Könnten Sie mir beide Modelle zeigen, bevor ich mich entscheide?"
+    ],
+    "min": 8,
+    "kw": [
+     "normales",
+     "E-Bike",
+     "Modelle"
+    ],
+    "br": [
+     [
+      "normales|E-Bike|Modelle",
+      "Gern, hier steht ein gutes Modell. Brauchen Sie auch einen Helm und ein Schloss?",
+      "c"
+     ]
+    ],
+    "re": "Antworten Sie: Ein normales Fahrrad reicht mir, weil die Strecke kurz ist.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Brauchen Sie auch einen Helm und ein Schloss, oder haben Sie beides selbst?",
+    "o": [
+     "Könnten Sie mir einen Helm und ein Schloss dazugeben?",
+     "Einen Helm hätte ich gern, aber ein Schloss habe ich schon.",
+     "Ja, bitte, weil ich mein eigenes Schloss zu Hause vergessen habe."
+    ],
+    "min": 7,
+    "kw": [
+     "Helm",
+     "Schloss"
+    ],
+    "br": [
+     [
+      "Helm|Schloss",
+      "Natürlich, beides bekommen Sie dazu. Wie lange möchten Sie das Fahrrad behalten?",
+      "d"
+     ]
+    ],
+    "re": "Fragen Sie: Könnten Sie mir einen Helm dazugeben?",
+    "next": "d"
+   },
+   "d": {
+    "m": "Wie lange möchten Sie das Fahrrad behalten, und wann bringen Sie es zurück?",
+    "o": [
+     "Ich behalte es bis Sonntag und bringe es am Abend zurück.",
+     "Wenn das Wetter gut bleibt, würde ich es gern drei Tage behalten.",
+     "Ich hätte es gern bis Montag, weil ich am Sonntag eine lange Tour mache."
+    ],
+    "min": 8,
+    "kw": [
+     "Sonntag",
+     "Tage",
+     "Montag"
+    ],
+    "br": [
+     [
+      "Sonntag|Tage|Montag",
+      "Das geht. Die Miete kostet zwölf Euro pro Tag, plus fünfzig Euro Kaution.",
+      "e"
+     ]
+    ],
+    "re": "Sagen Sie: Ich bringe das Fahrrad am Sonntagabend zurück.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Die Kaution beträgt fünfzig Euro, und ich brauche Ihren Ausweis. Ist das in Ordnung?",
+    "o": [
+     "Ja, das ist in Ordnung, hier ist mein Ausweis.",
+     "Könnten Sie mir bitte eine Quittung geben, wenn ich die Kaution bezahle?",
+     "Gut, ich bezahle die Kaution mit Karte, falls das möglich ist."
+    ],
+    "min": 7,
+    "kw": [
+     "Ausweis",
+     "Quittung",
+     "Kaution"
+    ],
+    "br": [
+     [
+      "Ausweis|Quittung|Kaution",
+      "Vielen Dank. Dann wünsche ich Ihnen eine schöne Tour am Fluss!",
+      "end"
+     ]
+    ],
+    "re": "Antworten Sie: Ja, das ist in Ordnung, hier ist mein Ausweis.",
+    "next": "end"
+   }
+  },
+  "end": "Viel Spaß bei Ihrer Radtour und fahren Sie vorsichtig!"
+ }
+]

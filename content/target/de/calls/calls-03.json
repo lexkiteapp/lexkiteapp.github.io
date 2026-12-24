@@ -1,0 +1,948 @@
+[
+ {
+  "id": "de-urlaub-beantragen",
+  "em": "🏖️",
+  "lv": "B1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Urlaub beim Chef beantragen",
+  "tr": "Requesting vacation from your boss",
+  "role": "your boss at the office",
+  "words": [
+   "Urlaub",
+   "beantragen",
+   "Chef",
+   "Vertretung",
+   "Übergabe",
+   "genehmigen",
+   "Formular",
+   "Abteilung"
+  ],
+  "phrases": [
+   [
+    "Könnte ich im August zwei Wochen Urlaub nehmen?",
+    "Could I take two weeks of vacation in August?"
+   ],
+   [
+    "Ich beantrage den Urlaub, weil meine Familie in dieser Zeit verreist.",
+    "I am requesting the vacation because my family is travelling during that time."
+   ],
+   [
+    "Meine Kollegin übernimmt meine Aufgaben, während ich weg bin.",
+    "My colleague takes over my tasks while I am away."
+   ],
+   [
+    "Wäre es möglich, dass Sie meinen Antrag diese Woche genehmigen?",
+    "Would it be possible for you to approve my request this week?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Guten Morgen! Sie wollten mit mir sprechen. Worum geht es denn genau?",
+    "o": [
+     "Guten Morgen, ich würde gern im August zwei Wochen Urlaub beantragen.",
+     "Guten Tag, ich möchte fragen, ob ich im September Urlaub nehmen könnte.",
+     "Ich hätte gern zehn Tage Urlaub, weil ich mit meiner Familie verreisen möchte."
+    ],
+    "min": 8,
+    "kw": [
+     "Urlaub",
+     "beantragen",
+     "gern"
+    ],
+    "br": [
+     [
+      "Urlaub|beantragen",
+      "Im August ist viel los. Warum möchten Sie gerade dann Urlaub nehmen?",
+      "b"
+     ]
+    ],
+    "re": "Sagen Sie mir bitte, wann Sie Urlaub nehmen möchten.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Warum möchten Sie gerade in dieser Zeit Urlaub nehmen, und wie lange bleiben Sie weg?",
+    "o": [
+     "Ich möchte zwei Wochen wegfahren, weil meine Schwester in dieser Zeit heiratet.",
+     "Wir haben eine Reise gebucht, deshalb würde ich gern zehn Tage Urlaub nehmen.",
+     "Ich brauche eine Pause, weil ich seit Januar ohne Urlaub gearbeitet habe."
+    ],
+    "min": 9,
+    "kw": [
+     "weil",
+     "Wochen",
+     "Urlaub"
+    ],
+    "br": [
+     [
+      "weil|Wochen",
+      "Das verstehe ich gut. Wer übernimmt Ihre Aufgaben, während Sie weg sind?",
+      "c"
+     ]
+    ],
+    "re": "Erklären Sie bitte kurz, warum Sie Urlaub brauchen.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Wer übernimmt Ihre Aufgaben, während Sie im Urlaub sind?",
+    "o": [
+     "Meine Kollegin übernimmt meine Aufgaben, wenn ich im Urlaub bin.",
+     "Ich bereite eine Übergabe vor, damit meine Vertretung alles Wichtige weiß.",
+     "Mein Kollege kennt die Projekte schon, deshalb kann er mich gut vertreten."
+    ],
+    "min": 8,
+    "kw": [
+     "übernimmt",
+     "Übergabe",
+     "Vertretung"
+    ],
+    "br": [
+     [
+      "übernimmt|Übergabe|Vertretung",
+      "Das klingt gut geplant. Haben Sie das Formular schon ausgefüllt?",
+      "d"
+     ]
+    ],
+    "re": "Nennen Sie bitte eine Person, die Sie vertreten kann.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Haben Sie den Urlaubsantrag schon ausgefüllt und an die Personalabteilung geschickt?",
+    "o": [
+     "Ja, ich habe das Formular gestern ausgefüllt und Ihnen per E-Mail geschickt.",
+     "Nein, ich fülle den Antrag heute aus, sobald Sie mir die Termine bestätigen.",
+     "Könnten Sie den Antrag bitte unterschreiben, wenn alles in Ordnung ist?"
+    ],
+    "min": 8,
+    "kw": [
+     "Formular",
+     "Antrag",
+     "ausgefüllt"
+    ],
+    "br": [
+     [
+      "Formular|Antrag",
+      "Ich prüfe den Antrag heute noch. Gibt es sonst noch etwas Wichtiges?",
+      "e"
+     ]
+    ],
+    "re": "Sagen Sie mir bitte, ob der Antrag schon fertig ist.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Gibt es noch etwas, das ich vor Ihrem Urlaub wissen sollte?",
+    "o": [
+     "Ich melde mich sofort, wenn sich an den Terminen etwas ändert.",
+     "Vor meiner Abreise schreibe ich Ihnen, welche Aufgaben noch offen sind.",
+     "Vielen Dank, dass Sie meinen Urlaub so schnell genehmigt haben."
+    ],
+    "min": 8,
+    "kw": [
+     "Terminen",
+     "Aufgaben",
+     "genehmigt"
+    ],
+    "br": [
+     [
+      "Terminen|Aufgaben|genehmigt",
+      "Gern geschehen. Ich wünsche Ihnen schon jetzt eine erholsame Zeit.",
+      "end"
+     ]
+    ],
+    "re": "Fragen Sie mich gern, wenn noch etwas unklar ist.",
+    "next": "end"
+   }
+  },
+  "end": "Vielen Dank für Ihr Verständnis und die schnelle Rückmeldung."
+ },
+ {
+  "id": "de-deutschkurs-info",
+  "em": "🎓",
+  "lv": "B1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Informationen zum Deutschkurs erfragen",
+  "tr": "Asking for information about a German course",
+  "role": "an advisor at a language school",
+  "words": [
+   "Deutschkurs",
+   "Kursbeginn",
+   "Anmeldung",
+   "Unterricht",
+   "Prüfung",
+   "Gebühr",
+   "Niveau",
+   "Abendkurs"
+  ],
+  "phrases": [
+   [
+    "Könnten Sie mir bitte Informationen zum Deutschkurs geben?",
+    "Could you please give me information about the German course?"
+   ],
+   [
+    "Wann beginnt der nächste Kurs auf dem Niveau B1?",
+    "When does the next B1-level course begin?"
+   ],
+   [
+    "Wie viel kostet der Kurs, und gibt es eine Ermäßigung?",
+    "How much does the course cost, and is there a discount?"
+   ],
+   [
+    "Ich möchte mich anmelden, weil ich bald eine Prüfung machen muss.",
+    "I would like to register because I have to take an exam soon."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Guten Tag und willkommen in unserer Sprachschule. Wie kann ich Ihnen helfen?",
+    "o": [
+     "Guten Tag, ich interessiere mich für einen Deutschkurs auf dem Niveau B1.",
+     "Ich würde gern wissen, wann der nächste Deutschkurs bei Ihnen beginnt.",
+     "Könnten Sie mir bitte sagen, welche Kurse Sie am Abend anbieten?"
+    ],
+    "min": 8,
+    "kw": [
+     "Deutschkurs",
+     "Niveau",
+     "Abend"
+    ],
+    "br": [
+     [
+      "Deutschkurs|Niveau",
+      "Gern. Haben Sie schon Deutsch gelernt, oder fangen Sie ganz neu an?",
+      "b"
+     ]
+    ],
+    "re": "Sagen Sie mir bitte, für welchen Kurs Sie sich interessieren.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Welches Niveau haben Sie schon, und haben Sie früher einen Kurs besucht?",
+    "o": [
+     "Ich habe schon einen A2-Kurs gemacht, weil ich seit einem Jahr Deutsch lerne.",
+     "Mein Niveau ist ungefähr B1, aber ich möchte meine Grammatik noch verbessern.",
+     "Ich spreche schon ziemlich gut, trotzdem brauche ich mehr Übung beim Schreiben."
+    ],
+    "min": 9,
+    "kw": [
+     "Niveau",
+     "Kurs",
+     "lerne"
+    ],
+    "br": [
+     [
+      "Niveau|Kurs",
+      "Dann passt unser B1-Kurs gut zu Ihnen. Wann hätten Sie Zeit für den Unterricht?",
+      "c"
+     ]
+    ],
+    "re": "Beschreiben Sie bitte kurz, wie gut Sie schon Deutsch sprechen.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Der B1-Kurs läuft dienstags und donnerstags abends. Passt Ihnen diese Zeit?",
+    "o": [
+     "Ja, der Abendkurs passt mir gut, weil ich tagsüber arbeiten muss.",
+     "Könnte ich auch am Samstag lernen, wenn ich unter der Woche keine Zeit habe?",
+     "Ich hätte gern einen Kurs am Vormittag, weil ich abends oft müde bin."
+    ],
+    "min": 9,
+    "kw": [
+     "Abendkurs",
+     "Kurs",
+     "Zeit"
+    ],
+    "br": [
+     [
+      "Abendkurs|Kurs|Zeit",
+      "Am Abend sind noch Plätze frei. Möchten Sie auch etwas über die Prüfung wissen?",
+      "d"
+     ]
+    ],
+    "re": "Sagen Sie mir bitte, wann Sie Zeit für den Kurs haben.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Am Ende des Kurses können Sie eine B1-Prüfung machen. Ist das Ihr Ziel?",
+    "o": [
+     "Ja, ich brauche das Zertifikat, weil ich mich für eine Ausbildung bewerben möchte.",
+     "Ich möchte die Prüfung machen, damit ich meine Deutschkenntnisse offiziell nachweisen kann.",
+     "Zuerst möchte ich nur lernen, aber später wäre eine Prüfung auch interessant."
+    ],
+    "min": 9,
+    "kw": [
+     "Prüfung",
+     "Zertifikat",
+     "lernen"
+    ],
+    "br": [
+     [
+      "Prüfung|Zertifikat",
+      "Das ist ein gutes Ziel. Fragen Sie mich gern noch nach den Kosten.",
+      "e"
+     ]
+    ],
+    "re": "Erklären Sie bitte, ob Sie eine Prüfung machen möchten.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Der Kurs kostet zweihundert Euro. Möchten Sie sich gleich anmelden?",
+    "o": [
+     "Könnten Sie mir bitte sagen, ob es eine Ermäßigung für Studenten gibt?",
+     "Ich melde mich heute an, wenn ich die Gebühr in zwei Teilen zahlen kann.",
+     "Vielen Dank, ich denke noch kurz nach und melde mich morgen bei Ihnen."
+    ],
+    "min": 9,
+    "kw": [
+     "Ermäßigung",
+     "melde",
+     "Gebühr"
+    ],
+    "br": [
+     [
+      "Ermäßigung|melde|Gebühr",
+      "Sehr gern. Ich schicke Ihnen alle Informationen per E-Mail zu.",
+      "end"
+     ]
+    ],
+    "re": "Fragen Sie mich gern, wenn Sie noch etwas wissen möchten.",
+    "next": "end"
+   }
+  },
+  "end": "Vielen Dank für die ausführlichen Informationen zum Deutschkurs."
+ },
+ {
+  "id": "de-stromrechnung",
+  "em": "💡",
+  "lv": "B1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Eine zu hohe Stromrechnung reklamieren",
+  "tr": "Complaining about an electricity bill that is too high",
+  "role": "a customer service employee at an electricity provider",
+  "words": [
+   "Stromrechnung",
+   "Verbrauch",
+   "Zählerstand",
+   "reklamieren",
+   "Betrag",
+   "Abschlag",
+   "Kundennummer",
+   "Überprüfung"
+  ],
+  "phrases": [
+   [
+    "Meine Stromrechnung ist viel höher als im letzten Jahr.",
+    "My electricity bill is much higher than last year."
+   ],
+   [
+    "Ich glaube, dass der Zählerstand falsch abgelesen wurde.",
+    "I think the meter reading was read incorrectly."
+   ],
+   [
+    "Könnten Sie die Rechnung bitte noch einmal überprüfen?",
+    "Could you please check the bill once more?"
+   ],
+   [
+    "Ich zahle den Betrag erst, wenn die Rechnung korrigiert wurde.",
+    "I will only pay the amount once the bill has been corrected."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Guten Tag, hier ist der Kundenservice Ihres Stromanbieters. Wie kann ich Ihnen helfen?",
+    "o": [
+     "Guten Tag, ich rufe an, weil meine neue Stromrechnung viel zu hoch ist.",
+     "Ich möchte meine Stromrechnung reklamieren, weil der Betrag nicht stimmen kann.",
+     "Könnten Sie mir bitte erklären, warum ich plötzlich so viel zahlen muss?"
+    ],
+    "min": 9,
+    "kw": [
+     "Stromrechnung",
+     "Betrag",
+     "reklamieren"
+    ],
+    "br": [
+     [
+      "Stromrechnung|Betrag",
+      "Das prüfe ich gern für Sie. Wie lautet Ihre Kundennummer, bitte?",
+      "b"
+     ]
+    ],
+    "re": "Erklären Sie mir bitte kurz, welches Problem Sie mit der Rechnung haben.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Wie hoch ist der Betrag auf der Rechnung, und wie hoch war er früher?",
+    "o": [
+     "Die Rechnung beträgt vierhundert Euro, obwohl ich sonst nur zweihundert Euro zahle.",
+     "Mein Verbrauch ist fast gleich geblieben, deshalb verstehe ich den hohen Betrag nicht.",
+     "Letztes Jahr habe ich viel weniger gezahlt, weil mein Abschlag niedriger war."
+    ],
+    "min": 9,
+    "kw": [
+     "Betrag",
+     "Verbrauch",
+     "Abschlag"
+    ],
+    "br": [
+     [
+      "Betrag|Verbrauch|Abschlag",
+      "Das ist wirklich ein großer Unterschied. Haben Sie Ihren Zählerstand schon kontrolliert?",
+      "c"
+     ]
+    ],
+    "re": "Nennen Sie mir bitte den Betrag, der auf Ihrer Rechnung steht.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Haben Sie den Zählerstand selbst abgelesen und mit der Rechnung verglichen?",
+    "o": [
+     "Ja, der Zählerstand auf der Rechnung ist höher als der Stand an meinem Zähler.",
+     "Ich glaube, dass jemand den Zählerstand falsch abgelesen hat.",
+     "Könnten Sie mir sagen, wie ich den richtigen Zählerstand melden kann?"
+    ],
+    "min": 9,
+    "kw": [
+     "Zählerstand",
+     "Rechnung",
+     "abgelesen"
+    ],
+    "br": [
+     [
+      "Zählerstand|abgelesen",
+      "Dann liegt vielleicht ein Fehler vor. Ich lasse die Rechnung sofort überprüfen.",
+      "d"
+     ]
+    ],
+    "re": "Kontrollieren Sie bitte den Zählerstand und sagen Sie mir die Zahl.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Ich lasse die Rechnung von unserer Abteilung überprüfen. Ist das für Sie in Ordnung?",
+    "o": [
+     "Ja, bitte überprüfen Sie die Rechnung und schicken Sie mir eine neue Abrechnung.",
+     "Ich zahle den Betrag erst, wenn Sie die Rechnung korrigiert haben.",
+     "Könnten Sie mir bitte bestätigen, dass ich jetzt noch nichts zahlen muss?"
+    ],
+    "min": 9,
+    "kw": [
+     "überprüfen",
+     "Rechnung",
+     "Betrag"
+    ],
+    "br": [
+     [
+      "überprüfen|Rechnung",
+      "Natürlich, die Zahlung wird bis zur Klärung gestoppt. Haben Sie noch eine Frage?",
+      "e"
+     ]
+    ],
+    "re": "Sagen Sie mir bitte, ob Sie mit der Überprüfung einverstanden sind.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Gibt es noch etwas, das ich für Sie tun kann?",
+    "o": [
+     "Wie lange dauert die Überprüfung, und wann bekomme ich eine Antwort von Ihnen?",
+     "Bitte schicken Sie mir die korrigierte Rechnung per E-Mail zu.",
+     "Vielen Dank für Ihre Hilfe, ich warte dann auf Ihre Rückmeldung."
+    ],
+    "min": 8,
+    "kw": [
+     "Überprüfung",
+     "Rechnung",
+     "Rückmeldung"
+    ],
+    "br": [
+     [
+      "Überprüfung|Rechnung|Rückmeldung",
+      "Sie erhalten unsere Antwort innerhalb von zwei Wochen. Auf Wiederhören!",
+      "end"
+     ]
+    ],
+    "re": "Fragen Sie mich gern, wenn noch etwas unklar geblieben ist.",
+    "next": "end"
+   }
+  },
+  "end": "Vielen Dank für die Überprüfung und Ihre schnelle Hilfe."
+ },
+ {
+  "id": "de-praktikum-interview",
+  "em": "💼",
+  "lv": "B1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Ein Interview für ein Praktikum führen",
+  "tr": "Doing an internship interview",
+  "role": "an interviewer at a company",
+  "words": [
+   "Praktikum",
+   "Erfahrung",
+   "Bewerbung",
+   "Ausbildung",
+   "Teamarbeit",
+   "Stärken",
+   "Abteilung",
+   "Lebenslauf"
+  ],
+  "phrases": [
+   [
+    "Ich interessiere mich für ein Praktikum in Ihrer Abteilung.",
+    "I am interested in an internship in your department."
+   ],
+   [
+    "Während meiner Ausbildung habe ich schon praktische Erfahrung gesammelt.",
+    "During my training I already gained practical experience."
+   ],
+   [
+    "Ich arbeite gern im Team, weil man dort viel voneinander lernt.",
+    "I like working in a team because you learn a lot from each other there."
+   ],
+   [
+    "Könnten Sie mir bitte sagen, wann das Praktikum beginnen würde?",
+    "Could you please tell me when the internship would begin?"
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Guten Tag, schön, dass Sie da sind. Warum möchten Sie bei uns ein Praktikum machen?",
+    "o": [
+     "Ich möchte ein Praktikum bei Ihnen machen, weil ich mich für Ihre Arbeit interessiere.",
+     "Während meines Studiums habe ich gelernt, wie wichtig praktische Erfahrung ist.",
+     "Ich bewerbe mich bei Ihrer Firma, weil Sie interessante Projekte für Studenten anbieten."
+    ],
+    "min": 9,
+    "kw": [
+     "Praktikum",
+     "Erfahrung",
+     "Firma"
+    ],
+    "br": [
+     [
+      "Praktikum|Erfahrung",
+      "Das klingt gut. Erzählen Sie mir bitte etwas über Ihre bisherigen Erfahrungen.",
+      "b"
+     ]
+    ],
+    "re": "Erklären Sie bitte kurz, warum Sie dieses Praktikum machen möchten.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Welche Erfahrungen haben Sie schon, und was haben Sie bisher gelernt?",
+    "o": [
+     "Ich habe schon in einem Büro gearbeitet und dort E-Mails und Termine organisiert.",
+     "Während meiner Ausbildung habe ich gelernt, wie man gut mit Kunden spricht.",
+     "In meinem letzten Praktikum habe ich Berichte geschrieben und Daten ausgewertet."
+    ],
+    "min": 9,
+    "kw": [
+     "Ausbildung",
+     "Praktikum",
+     "gelernt"
+    ],
+    "br": [
+     [
+      "Ausbildung|Praktikum|gelernt",
+      "Sehr gut. Was sind Ihre größten Stärken bei der Arbeit?",
+      "c"
+     ]
+    ],
+    "re": "Nennen Sie bitte ein Beispiel für Ihre bisherige Erfahrung.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Was sind Ihre Stärken, und arbeiten Sie lieber allein oder im Team?",
+    "o": [
+     "Ich arbeite gern im Team, weil man gemeinsam bessere Lösungen findet.",
+     "Meine Stärke ist, dass ich Aufgaben sorgfältig und pünktlich erledige.",
+     "Ich bin freundlich und geduldig, deshalb arbeite ich gern mit anderen Menschen zusammen."
+    ],
+    "min": 9,
+    "kw": [
+     "Team",
+     "Stärke",
+     "Aufgaben"
+    ],
+    "br": [
+     [
+      "Team|Stärke",
+      "Teamarbeit ist bei uns sehr wichtig. Wann könnten Sie mit dem Praktikum beginnen?",
+      "d"
+     ]
+    ],
+    "re": "Beschreiben Sie bitte kurz, was Sie besonders gut können.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Das Praktikum dauert drei Monate. Wann könnten Sie bei uns anfangen?",
+    "o": [
+     "Ich könnte im nächsten Monat anfangen, wenn das für Sie in Ordnung ist.",
+     "Mein Studium endet im Juni, deshalb wäre ein Beginn im Juli ideal für mich.",
+     "Könnten Sie mir bitte sagen, wie viele Stunden ich pro Woche arbeiten würde?"
+    ],
+    "min": 9,
+    "kw": [
+     "anfangen",
+     "Studium",
+     "Stunden"
+    ],
+    "br": [
+     [
+      "anfangen|Studium",
+      "Ein Beginn im Juli passt uns gut. Haben Sie noch Fragen an mich?",
+      "e"
+     ]
+    ],
+    "re": "Sagen Sie mir bitte, ab wann Sie Zeit für das Praktikum haben.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Haben Sie noch Fragen zum Praktikum oder zu unserer Abteilung?",
+    "o": [
+     "Könnten Sie mir bitte erklären, welche Aufgaben ich in der Abteilung hätte?",
+     "Gibt es eine Person, die mich während des Praktikums betreuen würde?",
+     "Vielen Dank für das Gespräch, ich freue mich auf Ihre Rückmeldung."
+    ],
+    "min": 9,
+    "kw": [
+     "Aufgaben",
+     "Abteilung",
+     "Rückmeldung"
+    ],
+    "br": [
+     [
+      "Aufgaben|Abteilung|Rückmeldung",
+      "Wir melden uns nächste Woche bei Ihnen. Vielen Dank für Ihr Kommen!",
+      "end"
+     ]
+    ],
+    "re": "Fragen Sie mich gern, wenn Sie noch etwas wissen möchten.",
+    "next": "end"
+   }
+  },
+  "end": "Vielen Dank für das freundliche Gespräch und Ihre Zeit."
+ },
+ {
+  "id": "de-wohnung-mieten",
+  "em": "🏠",
+  "lv": "B2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Eine Wohnung mieten: Kaution und Nebenkosten",
+  "tr": "Renting an apartment: deposit and additional costs",
+  "role": "a landlord showing you an apartment",
+  "words": [
+   "Kaution",
+   "Nebenkosten",
+   "Mietvertrag",
+   "Kaltmiete",
+   "Warmmiete",
+   "Kündigung",
+   "Renovierung",
+   "Übergabeprotokoll",
+   "Hausordnung",
+   "Heizkosten"
+  ],
+  "phrases": [
+   [
+    "Die Kaution, die in drei Raten gezahlt werden kann, beträgt drei Kaltmieten.",
+    "The deposit, which can be paid in three instalments, amounts to three months of basic rent."
+   ],
+   [
+    "Welche Kosten sind in den Nebenkosten enthalten, die monatlich abgerechnet werden?",
+    "Which costs are included in the additional costs that are billed monthly?"
+   ],
+   [
+    "Die Wohnung, die letzte Woche renoviert wurde, wird ab März vermietet.",
+    "The apartment, which was renovated last week, is being rented out from March."
+   ],
+   [
+    "Im Mietvertrag wird genau festgelegt, welche Reparaturen vom Mieter übernommen werden müssen.",
+    "The rental contract specifies exactly which repairs must be taken over by the tenant."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Guten Tag, die Wohnung, die Sie sich ansehen, wird ab März frei. Was möchten Sie zuerst wissen?",
+    "o": [
+     "Könnten Sie mir bitte erklären, wie hoch die Kaution für diese Wohnung ist?",
+     "Mich interessiert vor allem, welche Kosten in den Nebenkosten enthalten sind.",
+     "Die Wohnung gefällt mir gut, weil sie hell ist und einen Balkon hat, der nach Süden zeigt."
+    ],
+    "min": 10,
+    "kw": [
+     "Kaution",
+     "Nebenkosten",
+     "Wohnung"
+    ],
+    "br": [
+     [
+      "Kaution|Nebenkosten",
+      "Die Kaution beträgt drei Kaltmieten. Wissen Sie, wie die Zahlung geregelt wird?",
+      "b"
+     ]
+    ],
+    "re": "Fragen Sie mich gern nach der Kaution oder den Nebenkosten.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Die Kaution kann in drei Raten gezahlt werden. Wäre diese Regelung für Sie akzeptabel?",
+    "o": [
+     "Ja, die Ratenzahlung wäre für mich hilfreich, weil der Gesamtbetrag ziemlich hoch ist.",
+     "Könnte die erste Rate erst bei der Schlüsselübergabe überwiesen werden?",
+     "Mir wäre wichtig, dass die Kaution auf einem gesonderten Konto angelegt wird."
+    ],
+    "min": 10,
+    "kw": [
+     "Ratenzahlung",
+     "Rate",
+     "Kaution"
+    ],
+    "br": [
+     [
+      "Ratenzahlung|Rate|Kaution",
+      "Das wird im Mietvertrag genau festgelegt. Möchten Sie nun die Nebenkosten besprechen?",
+      "c"
+     ]
+    ],
+    "re": "Sagen Sie mir bitte, ob die Zahlung in Raten für Sie möglich ist.",
+    "next": "c"
+   },
+   "c": {
+    "m": "In den Nebenkosten sind Wasser, Heizung und Müllabfuhr enthalten. Haben Sie dazu Fragen?",
+    "o": [
+     "Welche Nebenkosten werden am Jahresende noch einmal genau abgerechnet?",
+     "Die Heizkosten, die im Winter entstehen, werden nach Verbrauch berechnet, oder?",
+     "Könnten Sie mir bitte zeigen, welche Posten in der letzten Abrechnung aufgeführt wurden?"
+    ],
+    "min": 9,
+    "kw": [
+     "Nebenkosten",
+     "Heizkosten",
+     "Abrechnung"
+    ],
+    "br": [
+     [
+      "Nebenkosten|Heizkosten|Abrechnung",
+      "Die Abrechnung erhalten Sie jedes Jahr im Frühjahr. Interessiert Sie auch die Renovierung?",
+      "d"
+     ]
+    ],
+    "re": "Fragen Sie mich gern, welche Kosten in den Nebenkosten stecken.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Die Wohnung wurde gerade renoviert und wird sauber übergeben. Was ist Ihnen noch wichtig?",
+    "o": [
+     "Wird bei der Übergabe ein Protokoll erstellt, in dem alle Mängel festgehalten werden?",
+     "Welche Reparaturen müssen vom Mieter übernommen werden, wenn etwas kaputtgeht?",
+     "Die Küche, die neu eingebaut wurde, gehört zur Wohnung und bleibt hier, oder?"
+    ],
+    "min": 10,
+    "kw": [
+     "Protokoll",
+     "Reparaturen",
+     "Küche"
+    ],
+    "br": [
+     [
+      "Protokoll|Reparaturen|Küche",
+      "Alle Details werden im Mietvertrag geregelt. Möchten Sie die Wohnung gern mieten?",
+      "e"
+     ]
+    ],
+    "re": "Sagen Sie mir bitte, welche Punkte zur Übergabe noch unklar sind.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Wenn Sie möchten, wird der Mietvertrag in dieser Woche vorbereitet. Sind Sie einverstanden?",
+    "o": [
+     "Ja, ich würde die Wohnung gern mieten, sofern die Bedingungen im Vertrag fair sind.",
+     "Könnten Sie mir den Vertrag bitte vorher zuschicken, damit ich ihn in Ruhe prüfen kann?",
+     "Bevor ich unterschreibe, möchte ich noch klären, wie die Kündigungsfrist geregelt ist."
+    ],
+    "min": 10,
+    "kw": [
+     "Wohnung",
+     "Vertrag",
+     "Kündigungsfrist"
+    ],
+    "br": [
+     [
+      "Wohnung|Vertrag|Kündigungsfrist",
+      "Ich schicke Ihnen den Vertrag morgen zu. Vielen Dank für Ihr Interesse an der Wohnung.",
+      "end"
+     ]
+    ],
+    "re": "Sagen Sie mir bitte, ob Sie die Wohnung mieten möchten.",
+    "next": "end"
+   }
+  },
+  "end": "Vielen Dank für die ausführlichen Informationen zur Wohnung und zum Mietvertrag."
+ },
+ {
+  "id": "de-gruppenreise-planen",
+  "em": "🧳",
+  "lv": "B2",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Eine Gruppenreise mit Freunden planen",
+  "tr": "Planning a group trip with friends",
+  "role": "a friend planning a group trip with you",
+  "words": [
+   "Gruppenreise",
+   "Unterkunft",
+   "Reisekosten",
+   "Ausflug",
+   "Anreise",
+   "Buchung",
+   "Reiseziel",
+   "Gepäck",
+   "Versicherung",
+   "Wanderung"
+  ],
+  "phrases": [
+   [
+    "Wir sollten ein Reiseziel wählen, das für alle gut erreichbar ist.",
+    "We should choose a destination that is easy for everyone to reach."
+   ],
+   [
+    "Die Unterkunft, die wir gestern gefunden haben, wird von allen gemeinsam bezahlt.",
+    "The accommodation that we found yesterday will be paid for by everyone together."
+   ],
+   [
+    "Es wäre sinnvoll, wenn die Kosten vorher genau aufgeteilt würden.",
+    "It would make sense if the costs were divided up precisely beforehand."
+   ],
+   [
+    "Der Ausflug, der für Samstag geplant ist, kann bei schlechtem Wetter verschoben werden.",
+    "The excursion that is planned for Saturday can be postponed in bad weather."
+   ]
+  ],
+  "start": "a",
+  "nodes": {
+   "a": {
+    "m": "Hallo, wir wollten doch eine Gruppenreise planen. Welches Reiseziel schlägst du vor?",
+    "o": [
+     "Ich schlage ein Reiseziel vor, das mit dem Zug gut erreichbar ist.",
+     "Wir könnten ans Meer fahren, weil dort für jeden etwas dabei wäre.",
+     "Ein Ziel in den Bergen wäre toll, da wir alle gern wandern und die Natur genießen."
+    ],
+    "min": 10,
+    "kw": [
+     "Reiseziel",
+     "Meer",
+     "Bergen"
+    ],
+    "br": [
+     [
+      "Reiseziel|Meer|Bergen",
+      "Ans Meer klingt super. Wie kommen wir am besten dorthin, und was kostet die Anreise?",
+      "b"
+     ]
+    ],
+    "re": "Sag mir bitte, welches Reiseziel du am liebsten hättest.",
+    "next": "b"
+   },
+   "b": {
+    "m": "Wie sollten wir anreisen, damit die Fahrt für alle bequem und günstig wird?",
+    "o": [
+     "Die Anreise mit dem Zug wäre bequem, weil niemand lange Auto fahren müsste.",
+     "Wenn wir früh buchen, werden die Tickets deutlich günstiger für die ganze Gruppe.",
+     "Wir könnten zwei Autos nehmen, sofern sich alle an den Benzinkosten beteiligen."
+    ],
+    "min": 10,
+    "kw": [
+     "Anreise",
+     "Zug",
+     "Tickets"
+    ],
+    "br": [
+     [
+      "Anreise|Zug|Tickets",
+      "Früh buchen ist eine gute Idee. Welche Unterkunft passt am besten zu unserer Gruppe?",
+      "c"
+     ]
+    ],
+    "re": "Überleg bitte kurz, wie wir am günstigsten anreisen können.",
+    "next": "c"
+   },
+   "c": {
+    "m": "Welche Unterkunft sollten wir buchen, damit alle genug Platz und Ruhe haben?",
+    "o": [
+     "Eine Ferienwohnung wäre ideal, weil wir dort gemeinsam kochen und abends zusammensitzen können.",
+     "Die Unterkunft, die du gestern gefunden hast, liegt zentral und wird von allen geteilt.",
+     "Mir wäre ein Hotel lieber, in dem das Frühstück bereits im Preis enthalten ist."
+    ],
+    "min": 11,
+    "kw": [
+     "Ferienwohnung",
+     "Unterkunft",
+     "Hotel"
+    ],
+    "br": [
+     [
+      "Ferienwohnung|Unterkunft|Hotel",
+      "Die Ferienwohnung gefällt mir auch. Wie teilen wir die Kosten gerecht untereinander auf?",
+      "d"
+     ]
+    ],
+    "re": "Sag mir bitte, welche Unterkunft du für die Gruppe bevorzugst.",
+    "next": "d"
+   },
+   "d": {
+    "m": "Wie werden die Kosten aufgeteilt, damit es später keinen Streit in der Gruppe gibt?",
+    "o": [
+     "Die Gesamtkosten sollten vorher berechnet und dann gleichmäßig auf alle verteilt werden.",
+     "Es wäre fair, wenn jeder denselben Betrag in eine gemeinsame Kasse einzahlen würde.",
+     "Die Buchung wird von mir übernommen, aber die Kosten werden von allen getragen."
+    ],
+    "min": 10,
+    "kw": [
+     "Gesamtkosten",
+     "Betrag",
+     "Buchung"
+    ],
+    "br": [
+     [
+      "Gesamtkosten|Betrag|Buchung",
+      "Eine gemeinsame Kasse ist praktisch. Was unternehmen wir während der Reise zusammen?",
+      "e"
+     ]
+    ],
+    "re": "Schlag bitte vor, wie wir die Kosten gerecht aufteilen können.",
+    "next": "e"
+   },
+   "e": {
+    "m": "Welche Ausflüge sollten wir einplanen, damit die Reise für alle abwechslungsreich wird?",
+    "o": [
+     "Ein Ausflug, der für Samstag geplant wird, könnte bei gutem Wetter ans Meer führen.",
+     "Wir sollten auch freie Zeit einplanen, damit jeder etwas Eigenes unternehmen kann.",
+     "Eine Wanderung wäre schön, sofern das Wetter mitspielt und alle fit genug sind."
+    ],
+    "min": 11,
+    "kw": [
+     "Ausflug",
+     "Zeit",
+     "Wanderung"
+    ],
+    "br": [
+     [
+      "Ausflug|Wanderung",
+      "Das klingt nach einem tollen Plan. Dann buchen wir jetzt alles Schritt für Schritt.",
+      "end"
+     ]
+    ],
+    "re": "Nenn mir bitte eine Aktivität, die du unbedingt machen möchtest.",
+    "next": "end"
+   }
+  },
+  "end": "Super, dann wird unsere Gruppenreise bestimmt ein tolles Erlebnis für alle."
+ }
+]

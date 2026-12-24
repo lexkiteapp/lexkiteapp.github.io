@@ -1,0 +1,525 @@
+{
+ "_doc": "Kiểm tra cấp độ khóa de: câu điền từ A1→B2 (Muse AI viết 23/12/2026, 10 câu/cấp). AI-assisted, chưa có giáo viên bản ngữ xác minh độc lập",
+ "items": [
+  {
+   "id": "de-pl-A1-01",
+   "level": "A1",
+   "q": "Wir ___ heute zu Hause.",
+   "a": "sind",
+   "o": [
+    "ist",
+    "sind",
+    "seid",
+    "bin"
+   ],
+   "en": "We are at home today. With 'wir' (we), 'sein' is 'sind'."
+  },
+  {
+   "id": "de-pl-A1-02",
+   "level": "A1",
+   "q": "Er ___ einen kleinen Hund.",
+   "a": "hat",
+   "o": [
+    "hat",
+    "habe",
+    "hast",
+    "haben"
+   ],
+   "en": "He has a small dog. With 'er' (he), 'haben' is 'hat'."
+  },
+  {
+   "id": "de-pl-A1-03",
+   "level": "A1",
+   "q": "Meine Schwester ___ gern Fußball.",
+   "a": "spielt",
+   "o": [
+    "spiele",
+    "spielst",
+    "spielen",
+    "spielt"
+   ],
+   "en": "My sister likes playing football. A singular third person takes the ending -t: 'sie spielt'."
+  },
+  {
+   "id": "de-pl-A1-04",
+   "level": "A1",
+   "q": "___ Apfel auf dem Tisch ist rot.",
+   "a": "Der",
+   "o": [
+    "Die",
+    "Das",
+    "Der",
+    "Den"
+   ],
+   "en": "The apple on the table is red. 'Apfel' is masculine, so the nominative article is 'der'."
+  },
+  {
+   "id": "de-pl-A1-05",
+   "level": "A1",
+   "q": "Ich sehe ___ Mann dort drüben.",
+   "a": "den",
+   "o": [
+    "der",
+    "den",
+    "dem",
+    "das"
+   ],
+   "en": "I see the man over there. After 'sehen' the masculine article changes to the accusative 'den'."
+  },
+  {
+   "id": "de-pl-A1-06",
+   "level": "A1",
+   "q": "___ wohnst du? – In Berlin.",
+   "a": "Wo",
+   "o": [
+    "Wo",
+    "Wann",
+    "Wer",
+    "Warum"
+   ],
+   "en": "Where do you live? – In Berlin. 'Wo' asks about a place."
+  },
+  {
+   "id": "de-pl-A1-07",
+   "level": "A1",
+   "q": "Zwei ___ spielen im Garten.",
+   "a": "Kinder",
+   "o": [
+    "Kind",
+    "Kindes",
+    "Kindern",
+    "Kinder"
+   ],
+   "en": "Two children are playing in the garden. The plural of 'das Kind' is 'die Kinder'."
+  },
+  {
+   "id": "de-pl-A1-08",
+   "level": "A1",
+   "q": "Ich habe heute ___ Zeit.",
+   "a": "keine",
+   "o": [
+    "kein",
+    "keinen",
+    "keine",
+    "nicht"
+   ],
+   "en": "I have no time today. 'Zeit' is feminine, so the negative article in the accusative is 'keine'."
+  },
+  {
+   "id": "de-pl-A1-09",
+   "level": "A1",
+   "q": "Der Kaffee ist ___ heiß.",
+   "a": "nicht",
+   "o": [
+    "nicht",
+    "kein",
+    "keine",
+    "keinen"
+   ],
+   "en": "The coffee is not hot. Use 'nicht' to negate an adjective, not 'kein'."
+  },
+  {
+   "id": "de-pl-A1-10",
+   "level": "A1",
+   "q": "Heute Abend ___ ich ins Kino.",
+   "a": "gehe",
+   "o": [
+    "gehst",
+    "gehe",
+    "geht",
+    "gehen"
+   ],
+   "en": "This evening I am going to the cinema. When the sentence starts with a time expression, the verb still comes second, before 'ich'."
+  },
+  {
+   "id": "de-pl-A2-01",
+   "level": "A2",
+   "q": "Gestern ___ wir nach Hamburg gefahren.",
+   "a": "sind",
+   "o": [
+    "haben",
+    "ist",
+    "sind",
+    "seid"
+   ],
+   "en": "Yesterday we travelled to Hamburg. Verbs of movement like 'fahren' form the Perfekt with 'sein', here 'wir sind'."
+  },
+  {
+   "id": "de-pl-A2-02",
+   "level": "A2",
+   "q": "Ich habe gestern meine Hausaufgaben ___.",
+   "a": "gemacht",
+   "o": [
+    "machen",
+    "gemacht",
+    "machte",
+    "gemachen"
+   ],
+   "en": "I did my homework yesterday. The past participle of 'machen' is 'gemacht'."
+  },
+  {
+   "id": "de-pl-A2-03",
+   "level": "A2",
+   "q": "___ du mir bitte helfen?",
+   "a": "Kannst",
+   "o": [
+    "Kannst",
+    "Kann",
+    "Können",
+    "Könnt"
+   ],
+   "en": "Can you please help me? With 'du', the modal verb 'können' is 'kannst'."
+  },
+  {
+   "id": "de-pl-A2-04",
+   "level": "A2",
+   "q": "Ich stehe jeden Tag um sechs Uhr ___.",
+   "a": "auf",
+   "o": [
+    "mit",
+    "vor",
+    "zu",
+    "auf"
+   ],
+   "en": "I get up at six o'clock every day. 'Aufstehen' is separable, so 'auf' goes to the end of the sentence."
+  },
+  {
+   "id": "de-pl-A2-05",
+   "level": "A2",
+   "q": "Ich gebe ___ Frau das Buch.",
+   "a": "der",
+   "o": [
+    "die",
+    "der",
+    "den",
+    "das"
+   ],
+   "en": "I give the woman the book. The person receiving something is in the dative, so feminine 'die Frau' becomes 'der Frau'."
+  },
+  {
+   "id": "de-pl-A2-06",
+   "level": "A2",
+   "q": "Das Bild hängt ___ Wand.",
+   "a": "an der",
+   "o": [
+    "an die",
+    "auf dem",
+    "an der",
+    "in den"
+   ],
+   "en": "The picture is hanging on the wall. A fixed position takes the dative: 'an der Wand'."
+  },
+  {
+   "id": "de-pl-A2-07",
+   "level": "A2",
+   "q": "Das Geschenk ist ___ meinen Vater.",
+   "a": "für",
+   "o": [
+    "für",
+    "mit",
+    "bei",
+    "von"
+   ],
+   "en": "The present is for my father. 'Für' always takes the accusative, here 'meinen Vater'."
+  },
+  {
+   "id": "de-pl-A2-08",
+   "level": "A2",
+   "q": "Dieses Hotel ist ___ als das andere.",
+   "a": "teurer",
+   "o": [
+    "teuer",
+    "teuerste",
+    "am teuersten",
+    "teurer"
+   ],
+   "en": "This hotel is more expensive than the other one. Before 'als' you need the comparative 'teurer'."
+  },
+  {
+   "id": "de-pl-A2-09",
+   "level": "A2",
+   "q": "Ich bleibe zu Hause, weil ___.",
+   "a": "ich krank bin",
+   "o": [
+    "ich bin krank",
+    "bin ich krank",
+    "ich krank bin",
+    "krank ich bin"
+   ],
+   "en": "I am staying at home because I am ill. In a 'weil' clause the conjugated verb goes to the end."
+  },
+  {
+   "id": "de-pl-A2-10",
+   "level": "A2",
+   "q": "Ich gehe früh ins Bett, ___ ich bin müde.",
+   "a": "denn",
+   "o": [
+    "weil",
+    "denn",
+    "obwohl",
+    "deshalb"
+   ],
+   "en": "I am going to bed early because I am tired. After 'denn' the word order stays normal: subject before verb."
+  },
+  {
+   "id": "de-pl-B1-01",
+   "level": "B1",
+   "q": "Er sagt, ___ er keine Zeit hat.",
+   "a": "dass",
+   "o": [
+    "dass",
+    "ob",
+    "wenn",
+    "obwohl"
+   ],
+   "en": "He says that he has no time. After 'sagen' a statement is introduced with 'dass'."
+  },
+  {
+   "id": "de-pl-B1-02",
+   "level": "B1",
+   "q": "___ es morgen regnet, bleiben wir zu Hause.",
+   "a": "Wenn",
+   "o": [
+    "Als",
+    "Damit",
+    "Sodass",
+    "Wenn"
+   ],
+   "en": "If it rains tomorrow, we will stay at home. For a possible future condition use 'wenn', not 'als'."
+  },
+  {
+   "id": "de-pl-B1-03",
+   "level": "B1",
+   "q": "Er ging zur Arbeit, ___ er krank war.",
+   "a": "obwohl",
+   "o": [
+    "dass",
+    "obwohl",
+    "ob",
+    "damit"
+   ],
+   "en": "He went to work although he was ill. 'Obwohl' introduces a contrast and sends the verb to the end."
+  },
+  {
+   "id": "de-pl-B1-04",
+   "level": "B1",
+   "q": "Das ist der Mann, ___ mir gestern geholfen hat.",
+   "a": "der",
+   "o": [
+    "den",
+    "dem",
+    "der",
+    "das"
+   ],
+   "en": "That is the man who helped me yesterday. The relative pronoun is the subject, so masculine nominative 'der' is needed."
+  },
+  {
+   "id": "de-pl-B1-05",
+   "level": "B1",
+   "q": "Das Haus, in ___ wir wohnen, ist sehr alt.",
+   "a": "dem",
+   "o": [
+    "den",
+    "der",
+    "das",
+    "dem"
+   ],
+   "en": "The house we live in is very old. 'In' for a fixed place takes the dative, so neuter 'das Haus' becomes 'in dem'."
+  },
+  {
+   "id": "de-pl-B1-06",
+   "level": "B1",
+   "q": "Wenn ich mehr Zeit ___, würde ich mehr reisen.",
+   "a": "hätte",
+   "o": [
+    "hätte",
+    "habe",
+    "hatte",
+    "gehabt"
+   ],
+   "en": "If I had more time, I would travel more. An unreal condition uses Konjunktiv II: 'wenn ich ... hätte'."
+  },
+  {
+   "id": "de-pl-B1-07",
+   "level": "B1",
+   "q": "An deiner Stelle ___ ich den Arzt anrufen.",
+   "a": "würde",
+   "o": [
+    "wäre",
+    "würde",
+    "hätte",
+    "sei"
+   ],
+   "en": "In your place I would call the doctor. Advice with an unreal idea uses 'würde' plus the infinitive."
+  },
+  {
+   "id": "de-pl-B1-08",
+   "level": "B1",
+   "q": "Das Auto ___ gerade repariert.",
+   "a": "wird",
+   "o": [
+    "hat",
+    "sei",
+    "wird",
+    "worden"
+   ],
+   "en": "The car is being repaired right now. The present passive is formed with 'werden' plus the past participle: 'wird repariert'."
+  },
+  {
+   "id": "de-pl-B1-09",
+   "level": "B1",
+   "q": "Ich kaufe einen ___ Mantel.",
+   "a": "warmen",
+   "o": [
+    "warmen",
+    "warme",
+    "warmes",
+    "warmer"
+   ],
+   "en": "I am buying a warm coat. After 'einen' a masculine accusative adjective ends in -en."
+  },
+  {
+   "id": "de-pl-B1-10",
+   "level": "B1",
+   "q": "Als Kind ___ sie sehr gut singen.",
+   "a": "konnte",
+   "o": [
+    "kann",
+    "können",
+    "gekonnt",
+    "konnte"
+   ],
+   "en": "As a child she could sing very well. The Präteritum of 'können' is 'konnte'."
+  },
+  {
+   "id": "de-pl-B2-01",
+   "level": "B2",
+   "q": "Die Tür ___ schon seit Stunden geschlossen.",
+   "a": "ist",
+   "o": [
+    "wird",
+    "hat",
+    "wurde",
+    "ist"
+   ],
+   "en": "The door has been closed for hours. A lasting state uses the Zustandspassiv: 'sein' plus past participle."
+  },
+  {
+   "id": "de-pl-B2-02",
+   "level": "B2",
+   "q": "Der Bericht ___ gestern von der Abteilung veröffentlicht.",
+   "a": "wurde",
+   "o": [
+    "ist",
+    "hat",
+    "wurde",
+    "wird"
+   ],
+   "en": "The report was published by the department yesterday. A completed passive action in the past uses 'wurde' plus the past participle."
+  },
+  {
+   "id": "de-pl-B2-03",
+   "level": "B2",
+   "q": "Man ___ das Mehl in eine Schüssel und verrühre es mit Wasser.",
+   "a": "nehme",
+   "o": [
+    "nimmt",
+    "nehme",
+    "nimm",
+    "nähme"
+   ],
+   "en": "Put the flour into a bowl and stir it with water. Recipes use Konjunktiv I with 'man': 'man nehme'."
+  },
+  {
+   "id": "de-pl-B2-04",
+   "level": "B2",
+   "q": "Wenn du früher losgefahren wärst, ___ du den Zug erreicht.",
+   "a": "hättest",
+   "o": [
+    "hättest",
+    "hast",
+    "würdest",
+    "warst"
+   ],
+   "en": "If you had left earlier, you would have caught the train. An unreal past result uses 'hättest' plus the past participle."
+  },
+  {
+   "id": "de-pl-B2-05",
+   "level": "B2",
+   "q": "Der gestern von der Firma ___ Bericht liegt jetzt vor.",
+   "a": "veröffentlichte",
+   "o": [
+    "veröffentlichten",
+    "veröffentlichtem",
+    "veröffentlichte",
+    "veröffentlichter"
+   ],
+   "en": "The report published by the company yesterday is now available. An extended participle phrase stands before the noun and takes the adjective ending -e after 'der'."
+  },
+  {
+   "id": "de-pl-B2-06",
+   "level": "B2",
+   "q": "Die Entscheidung führte zur ___ des Projekts.",
+   "a": "Einstellung",
+   "o": [
+    "Einstellen",
+    "eingestellten",
+    "einzustellen",
+    "Einstellung"
+   ],
+   "en": "The decision led to the project being stopped. After 'zur' you need the feminine noun 'die Einstellung'."
+  },
+  {
+   "id": "de-pl-B2-07",
+   "level": "B2",
+   "q": "Es regnete stark. ___ gingen wir spazieren.",
+   "a": "Dennoch",
+   "o": [
+    "Dennoch",
+    "Folglich",
+    "Sofern",
+    "Weil"
+   ],
+   "en": "It was raining heavily. Nevertheless, we went for a walk. 'Dennoch' expresses a contrast and the verb follows it directly."
+  },
+  {
+   "id": "de-pl-B2-08",
+   "level": "B2",
+   "q": "Die Kosten sind gestiegen. ___ müssen wir die Preise erhöhen.",
+   "a": "Folglich",
+   "o": [
+    "Dennoch",
+    "Folglich",
+    "Sofern",
+    "Obwohl"
+   ],
+   "en": "Costs have risen. Consequently, we must raise prices. 'Folglich' introduces a logical result."
+  },
+  {
+   "id": "de-pl-B2-09",
+   "level": "B2",
+   "q": "Wir liefern morgen, ___ die Ware rechtzeitig ankommt.",
+   "a": "sofern",
+   "o": [
+    "dennoch",
+    "folglich",
+    "trotzdem",
+    "sofern"
+   ],
+   "en": "We will deliver tomorrow provided the goods arrive on time. 'Sofern' introduces a condition and sends the verb to the end."
+  },
+  {
+   "id": "de-pl-B2-10",
+   "level": "B2",
+   "q": "___ des schlechten Wetters fiel das Fest aus.",
+   "a": "Wegen",
+   "o": [
+    "Trotz",
+    "Anstatt",
+    "Wegen",
+    "Innerhalb"
+   ],
+   "en": "Because of the bad weather, the festival was cancelled. 'Wegen' takes the genitive: 'wegen des schlechten Wetters'."
+  }
+ ]
+}

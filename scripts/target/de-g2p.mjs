@@ -25,7 +25,21 @@ function tokens(s) {
 }
 const wt = g => (g.length === 2 && g[0] === g[1]) || ['ck', 'tz', 'ng', 'nk', 'pf', 'chs', 'ss', 'qu'].includes(g) ? 2 : g === '§' ? 0 : 1;
 const FRONT = new Set(['e', 'i', 'ä', 'ö', 'ü', 'y', 'ei', 'ie', 'eu', 'äu', 'ai', 'ey', 'ay', 'ee']);
+// Ngoại lệ/ghép từ mà luật không đủ (từ ghép, tiền tố tách được, vài từ lẻ). Khoá = đúng chuỗi như trong pron.json (kể cả dấu ' trọng âm).
+const LEX = {
+  'Mädchen': 'ˈmɛːtçən', 'Beet': 'beːt', 'Stadt': 'ʃtat',
+  "'Bahnhof": 'ˈbaːnhoːf', "'anrufen": 'ˈanʁuːfən', "um'fahren": 'ʊmˈfaːʁən', "'Flughafen": 'ˈfluːkhaːfən', "'Krankenhaus": 'ˈkʁaŋkənhaʊ̯s',
+  "'Frühstück": 'ˈfʁyːʃtʏk', "ver'stehen": 'fɛɐ̯ˈʃteːən', "'aufstehen": 'ˈaʊ̯fʃteːən', "'Wohnzimmer": 'ˈvoːnˌtsɪmɐ',
+  "'übersetzen": 'ˈyːbɐzɛtsən', "über'setzen": 'yːbɐˈzɛtsən', "'umfahren": 'ˈʊmfaːʁən', "'wiederholen": 'ˈviːdɐhoːlən', "wieder'holen": 'viːdɐˈhoːlən',
+  "'unterstellen": 'ˈʊntɐʃtɛlən', "unter'stellen": 'ʊntɐˈʃtɛlən', "'umstellen": 'ˈʊmʃtɛlən', "um'stellen": 'ʊmˈʃtɛlən',
+  "'durchfahren": 'ˈdʊʁçfaːʁən', "durch'fahren": 'dʊʁçˈfaːʁən',
+};
 export function ipa(word) {
+  if (LEX[word]) return `/${LEX[word]}/`;
+  // dấu ' (hoặc ’) trước âm tiết nhấn (Muse: 'Bahnhof, um'fahren): ghép hai nửa, nửa trái mất ˈ
+  const mk = /^(.+?)['’](.+)$/.exec(String(word));
+  if (mk) return `/${ipa(mk[1]).slice(1, -1).replace('ˈ', '')}${ipa(mk[2]).slice(1, -1)}/`;
+  word = String(word).replace(/^['’]/, '');
   let w = String(word).normalize('NFC').toLowerCase().replace(/ß/g, 'ß'); if (!/^[a-zäöüß]+$/.test(w)) throw new Error(`de: ký tự lạ trong "${word}"`);
   // tiền tố không nhấn (chỉ khi phần còn lại còn nguyên âm); ß = s sau nguyên âm dài
   let pre = null; for (const [p, ph] of PREF) if (w.startsWith(p) && w.length > p.length + 1 && /[aeiouäöüy]/.test(w.slice(p.length)) && w !== p) { pre = [p, ph]; break; }
