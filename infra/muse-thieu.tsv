@@ -1632,7 +1632,7 @@ w/grd1-074.wav	thu-lai	for the moment, it suffices to note…	ASR thứ hai cũn
 w/grd1-077.wav	thu-lai	This stagnation fuelled resentment.	ASR thứ hai cũng không khớp: WER 0.25: "This stagnation fueled resentment."
 w/grd1-078.wav	thu-lai	This stagnation fuelled resentment.	ASR thứ hai cũng không khớp: WER 0.25: "This stagnation fueled resentment."
 w/grd1-084.wav	loi	He can't have been working;	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-w/grd1-087.wav	thu-lai	We needn't have rushed (we rushed, unnecessarily).	ASR thứ hai cũng không khớp: WER 0.60: "We needn't have rushed we rushed unnecessarily."
+w/grd1-087.wav	thu-lai	We needn't have rushed (we rushed, unnecessarily).	ASR thứ hai cũng không khớp: WER 0.60: "We needn't have rushed we rushed, unnecessarily."
 w/grd1-088.wav	thu-lai	We needn't have rushed (we rushed, unnecessarily).	ASR thứ hai cũng không khớp: WER 0.60: "We needn't have rushed we rushed unnecessarily."
 w/grd1-097.wav	thu-lai	He was to have signed on Friday (but did not).	ASR thứ hai cũng không khớp: WER 0.43: "He was to have signed on Friday but did not."
 w/grd1-098.wav	thu-lai	He was to have signed on Friday (but did not).	ASR thứ hai cũng không khớp: WER 0.43: "He was to have signed on Friday but did not."
@@ -1655,10 +1655,10 @@ w/grd3-206.wav	thu-lai	Did your town use to have a cinema?	ASR thứ hai cũng k
 w/grd3-207.wav	thu-lai	Did your town use to have a cinema?	ASR thứ hai cũng không khớp: WER 0.12: "Did your town used to have a cinema?"
 w/grd4-041.wav	thu-lai	If water reaches 100°C, it boils.	ASR thứ hai cũng không khớp: WER 0.29: "If water reaches 100 degrees Celsius, it boils."
 w/grd4-042.wav	thu-lai	If water reaches 100°C, it boils.	ASR thứ hai cũng không khớp: WER 0.29: "If water reaches 100 degrees Celsius, it boils."
-w/grd4-043.wav	thu-lai	If I drink coffee after 4 p.	ASR thứ hai cũng không khớp: WER 0.14: "If I drink coffee after 4pm"
+w/grd4-043.wav	thu-lai	If I drink coffee after 4 p.	ASR thứ hai cũng không khớp: WER 0.29: "If I drink coffee after 4pm..."
 w/grd4-044.wav	thu-lai	If I drink coffee after 4 p.	ASR thứ hai cũng không khớp: WER 0.14: "If I drink coffee after 4 p.m."
 w/grd4-095.wav	thu-lai	He told me (that) he had lost his passport.	ASR thứ hai cũng không khớp: WER 0.12: "He told me that he had lost his passport."
-w/grd4-096.wav	thu-lai	He told me (that) he had lost his passport.	ASR thứ hai cũng không khớp: WER 0.12: "He told me that he had lost his passport"
+w/grd4-096.wav	thu-lai	He told me (that) he had lost his passport.	ASR thứ hai cũng không khớp: WER 0.12: "He told me that he had lost his passport."
 w/gx1-092.flac	loi	She sings in addition to dancing.	lỗi ValueError: nhiễu nền SNR 23 dB
 w/gx1-125.flac	loi	My teacher's advice was very useful.	lỗi ValueError: nhiễu nền SNR 23 dB
 w/gx1-178.flac	loi	My boss allowed me to leave early.	lỗi ValueError: nhiễu nền SNR 21 dB
@@ -1901,7 +1901,6 @@ w/ird1-019.wav	loi	think, thought, thought.	lỗi ValueError: độ to không đ
 w/ird1-029.wav	thu-lai	throw, threw, thrown.	ASR thứ hai cũng không khớp: WER 0.67: "Throw through throne."
 w/ird1-030.wav	thu-lai	throw, threw, thrown.	ASR thứ hai cũng không khớp: WER 0.33: "throw, through, thrown."
 w/ird1-043.wav	loi	undercut, undercut, undercut.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-w/ird1-053.wav	thu-lai	underlie, underlay, underlain.	ASR thứ hai cũng không khớp: WER 0.33: "Underlie, underlay, underlaying."
 w/ird1-092.wav	thu-lai	wear, wore, worn.	ASR thứ hai cũng không khớp: WER 0.67: "Wear, war, warn."
 w/ird1-138.wav	thu-lai	wring, wrung, wrung.	ASR thứ hai cũng không khớp: WER 1.00: "Ring, rung, rung"
 w/ird1-139.wav	thu-lai	wring, wrung, wrung.	ASR thứ hai cũng không khớp: WER 1.00: "ring rung rung"
@@ -1990,7 +1989,7 @@ w/lsd1-178.wav	thu-lai	Bradley, Nina, have you looked at the new Web site design
 w/lsd1-201.wav	thu-lai	If you have any questions, please call me at five five five, oh one six two. Thank you.	ASR thứ hai cũng không khớp: WER 0.17: "If you have any questions, please call me at 555-0162. Thank"
 w/lsd1-207.wav	thu-lai	All right, if everyone is ready, please follow me.	ASR thứ hai cũng không khớp: WER 0.22: "Alright, if everyone is ready, please follow me."
 w/lsd1-216.wav	thu-lai	This month, new customers get their first visit at half price. Sparkhill Home Services: we clean, you relax.	ASR thứ hai cũng không khớp: WER 0.11: "This month, new customers get their first visit at half pric"
-w/lsd1-281.wav	thu-lai	A. That's Ms. Okonjo's job.	ASR thứ hai cũng không khớp: WER 0.14: "Eh, that's Ms Oconjo's job."
+w/lsd1-281.wav	thu-lai	A. That's Ms. Okonjo's job.	ASR thứ hai cũng không khớp: WER 0.14: "A. That's Ms Oconjo's job."
 w/lsd1-295.wav	thu-lai	C. I sent them an e-mail yesterday.	ASR thứ hai cũng không khớp: WER 0.25: "C. I sent them an email yesterday."
 w/lsd2-020.wav	loi	The courier already picked up the contracts, didn't he?	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/lsd2-035.wav	loi	C. We're closed on weekends.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
@@ -1999,14 +1998,12 @@ w/lsd2-161.wav	thu-lai	All right, let's have a safe and productive week.	ASR th�
 w/lsd2-163.wav	thu-lai	I'm calling about your appointment with Dr. Lyndhurst on Thursday at two P.M. Unfortunately, Dr. Lyndhurst will be away at a training course that day, so we need to change your appointment.	ASR thứ hai cũng không khớp: WER 0.12: "I'm calling about your appointment with Dr Lindhurst on Thur"
 w/lsd2-190.wav	thu-lai	Questions 89 through 91 refer to the following announcement.	ASR thứ hai cũng không khớp: WER 0.11: "Questions 89 through 91 refer to the following announcements"
 w/lsd2-209.wav	loi	This year, our team has been invited to help at the Coral Bay Beach clean-up on Saturday the twelfth of October.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
-w/lsd2-239.wav	thu-lai	A. Yes, the desk is by the elevator.	ASR thứ hai cũng không khớp: WER 0.12: "Yes, the desk is by the elevator."
 w/lsd2-247.wav	thu-lai	A. Any branch can print one for you.	ASR thứ hai cũng không khớp: WER 0.12: "Any branch can print one for you."
 w/lsd2-260.wav	thu-lai	B. By e-mail, I think.	ASR thứ hai cũng không khớp: WER 0.33: "B. By email, I think."
-w/lsd2-263.wav	thu-lai	A. Please check the minibar.	ASR thứ hai cũng không khớp: WER 0.40: "A. Please check the mini bar."
 w/lsd3-038.wav	thu-lai	Good evening, Harborview Hotel front desk. Odile speaking.	ASR thứ hai cũng không khớp: WER 0.12: "Good evening, Harbourview Hotel front desk, Odile speaking."
 w/lsd3-040.wav	loi	I'm so sorry, Mr. Marsh. A wedding reception is taking place up there until eleven. If you'd like, I can move you to a room on the second floor, which is much quieter.	độ dài 15.04s
 w/lsd3-050.wav	loi	Hi, Rory. I'm Imani Okafor, and I run the accounts office at Brightwell Plumbing. Since yesterday's update, our invoice program freezes every time we try to print.	độ dài 15.14s
-w/lsd3-127.wav	thu-lai	It'll be deducted from next month's rent, and I'll send you an e-mail confirmation tomorrow.	ASR thứ hai cũng không khớp: WER 0.11: "It'll be deducted from next month's rent, and I'll send you "
+w/lsd3-127.wav	thu-lai	It'll be deducted from next month's rent, and I'll send you an e-mail confirmation tomorrow.	ASR thứ hai cũng không khớp: WER 0.11: "It'll be deducted from next month's rent and I'll send you a"
 w/lsd3-130.wav	loi	Drivers carrying hazardous materials must also stop at the inspection office and show their certification before unloading. Anyone arriving without the proper papers will be asked to wait in the parking area.	độ dài 15.36s
 w/lsd3-132.wav	loi	Hello, this message is for Ms. Dunmore. This is Katrin from the billing department at Ashgrove Hospital. I'm calling about the invoice for your recent visit to the emergency room.	độ dài 15.05s
 w/lsd3-169.wav	thu-lai	(C) A television is being mounted on a wall.	ASR thứ hai cũng không khớp: WER 0.12: "See, television is being mounted on a wall."
@@ -2017,9 +2014,8 @@ w/lsd3-204.wav	loi	A. The market opens at eight.	lỗi ValueError: độ to khô
 w/lsd3-230.wav	thu-lai	C. Sure, I'll e-mail it after lunch.	ASR thứ hai cũng không khớp: WER 0.22: "C. Sure, I'll email it after lunch."
 w/lsd4-002.wav	thu-lai	Skip the printing. They told us they prefer receiving files by e-mail.	ASR thứ hai cũng không khớp: WER 0.15: "Skip the printing. They told us they prefer receiving files "
 w/lsd4-024.wav	thu-lai	It's A K four seven one nine.	ASR thứ hai cũng không khớp: WER 0.40: "It's AK4719."
-w/lsd4-041.wav	thu-lai	That's all right for one order. Go ahead and place it.	ASR thứ hai cũng không khớp: WER 0.17: "That's alright for one order. Go ahead and place it."
 w/lsd4-064.wav	loi	Finally, please download the summit app, where you can view the schedule, rate each session, and message other attendees. Our first speaker, Dr. Hallett, will take the stage in ten minutes.	độ dài 15.25s
-w/lsd4-072.wav	thu-lai	Welcome to Aldermoor University's new student services building. I'm Gabriela, and I'll be your guide today.	ASR thứ hai cũng không khớp: WER 0.11: "Welcome to Aldermore University's new Student Services build"
+w/lsd4-072.wav	thu-lai	Welcome to Aldermoor University's new student services building. I'm Gabriela, and I'll be your guide today.	ASR thứ hai cũng không khớp: WER 0.11: "Welcome to Aldermore University's new Student Services Build"
 w/lsd4-078.wav	thu-lai	Customers who experience a total loss of water should call the authority's help line. It's open twenty-four hours a day. Now, over to Ben with the traffic report.	ASR thứ hai cũng không khớp: WER 0.13: "Customers who experience a total loss of water should call t"
 w/lsd4-086.wav	loi	All other trains are running on time. Please be aware that Platform two is closed for cleaning, so passengers for that platform should follow the signs to the temporary waiting area near the main entrance.	độ dài 15.31s
 w/lsd4-088.wav	loi	Hi, this is Tamara from the Lakeview Lodge, returning your call about booking the lodge for your company's training retreat in October. I'm happy to say we have availability for the weekend of the eleventh.	độ dài 15.41s
@@ -2295,6 +2291,83 @@ w/mdd1-296.wav	thu-lai	tacit	ASR thứ hai cũng không khớp: WER 1.00: "TASSE
 w/mdd1-297.wav	thu-lai	tacit	ASR thứ hai cũng không khớp: WER 1.00: "tasset"
 w/mdd1-299.wav	thu-lai	bloc	ASR thứ hai cũng không khớp: WER 1.00: "Block."
 w/mdd1-300.wav	thu-lai	bloc	ASR thứ hai cũng không khớp: WER 1.00: "Block."
+w/mdd2-004.wav	thu-lai	disburse	ASR thứ hai cũng không khớp: WER 1.00: "Disperse."
+w/mdd2-005.wav	thu-lai	disburse	ASR thứ hai cũng không khớp: WER 1.00: "Disperse."
+w/mdd2-009.wav	thu-lai	laud	ASR thứ hai cũng không khớp: WER 1.00: "Lord."
+w/mdd2-010.wav	thu-lai	laud	ASR thứ hai cũng không khớp: WER 1.00: "LOD"
+w/mdd2-011.wav	thu-lai	discreet	ASR thứ hai cũng không khớp: WER 1.00: "discrete."
+w/mdd2-012.wav	thu-lai	discreet	ASR thứ hai cũng không khớp: WER 1.00: "Discrete."
+w/mdd2-016.wav	thu-lai	eschew	ASR thứ hai cũng không khớp: WER 2.00: "S2"
+w/mdd2-017.wav	thu-lai	eschew	ASR thứ hai cũng không khớp: WER 2.00: "S2"
+w/mdd2-019.wav	thu-lai	ovule	ASR thứ hai cũng không khớp: WER 2.00: "Oh, Vuel."
+w/mdd2-024.wav	thu-lai	overhear	ASR thứ hai cũng không khớp: WER 2.00: "over here"
+w/mdd2-025.wav	thu-lai	overhear	ASR thứ hai cũng không khớp: WER 2.00: "Over here?"
+w/mdd2-026.wav	thu-lai	rein	ASR thứ hai cũng không khớp: WER 1.00: "Rain"
+w/mdd2-027.wav	thu-lai	rein	ASR thứ hai cũng không khớp: WER 1.00: "Rain."
+w/mdd2-028.wav	thu-lai	hack	ASR thứ hai cũng không khớp: WER 1.00: "FRANK!"
+w/mdd2-030.wav	thu-lai	mommy	ASR thứ hai cũng không khớp: WER 1.00: "Mummy"
+w/mdd2-035.wav	thu-lai	terse	ASR thứ hai cũng không khớp: WER 1.00: "purse"
+w/mdd2-038.wav	thu-lai	satiric	ASR thứ hai cũng không khớp: WER 1.00: "Centuric"
+w/mdd2-042.wav	thu-lai	oxidant	ASR thứ hai cũng không khớp: WER 1.00: "Occident"
+w/mdd2-043.wav	thu-lai	oxidant	ASR thứ hai cũng không khớp: WER 2.00: "oxy-dant"
+w/mdd2-045.wav	thu-lai	gateau	ASR thứ hai cũng không khớp: WER 1.00: "Gato."
+w/mdd2-046.wav	thu-lai	gateau	ASR thứ hai cũng không khớp: WER 2.00: "gah-tuhl"
+w/mdd2-047.wav	thu-lai	dovecote	ASR thứ hai cũng không khớp: WER 1.00: "Dovecoat"
+w/mdd2-048.wav	thu-lai	abrade	ASR thứ hai cũng không khớp: WER 2.00: "A braid."
+w/mdd2-049.wav	thu-lai	abrade	ASR thứ hai cũng không khớp: WER 2.00: "A braid."
+w/mdd2-055.wav	thu-lai	satirize	ASR thứ hai cũng không khớp: WER 1.00: "Saturize."
+w/mdd2-058.wav	loi	bronc	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/mdd2-064.wav	thu-lai	leek	ASR thứ hai cũng không khớp: WER 1.00: "LEAK"
+w/mdd2-065.wav	thu-lai	leek	ASR thứ hai cũng không khớp: WER 1.00: "Leak."
+w/mdd2-068.wav	thu-lai	thyme	ASR thứ hai cũng không khớp: WER 1.00: "Time."
+w/mdd2-069.wav	thu-lai	thyme	ASR thứ hai cũng không khớp: WER 1.00: "Time."
+w/mdd2-071.wav	thu-lai	emcee	ASR thứ hai cũng không khớp: WER 1.00: "MC"
+w/mdd2-072.wav	thu-lai	emcee	ASR thứ hai cũng không khớp: WER 1.00: "MC"
+w/mdd2-075.wav	thu-lai	missal	ASR thứ hai cũng không khớp: WER 1.00: "missile"
+w/mdd2-081.wav	thu-lai	verandah	ASR thứ hai cũng không khớp: WER 1.00: "Veranda"
+w/mdd2-082.wav	thu-lai	verandah	ASR thứ hai cũng không khớp: WER 1.00: "veranda"
+w/mdd2-084.wav	thu-lai	col	ASR thứ hai cũng không khớp: WER 1.00: "coal"
+w/mdd2-092.wav	thu-lai	utmost	ASR thứ hai cũng không khớp: WER 2.00: "At most."
+w/mdd2-093.wav	thu-lai	manse	ASR thứ hai cũng không khớp: WER 1.00: "Mance"
+w/mdd2-094.wav	thu-lai	manse	ASR thứ hai cũng không khớp: WER 1.00: "Mance"
+w/mdd2-098.wav	thu-lai	diatom	ASR thứ hai cũng không khớp: WER 1.00: "Diatome"
+w/mdd2-100.wav	thu-lai	wilful	ASR thứ hai cũng không khớp: WER 1.00: "Willful."
+w/mdd2-104.wav	thu-lai	anther	ASR thứ hai cũng không khớp: WER 1.00: "ANTHA"
+w/mdd2-105.wav	thu-lai	hearken	ASR thứ hai cũng không khớp: WER 1.00: "Harken!"
+w/mdd2-106.wav	thu-lai	hearken	ASR thứ hai cũng không khớp: WER 1.00: "Harken"
+w/mdd2-109.wav	thu-lai	ureter	ASR thứ hai cũng không khớp: WER 1.00: "Eureta"
+w/mdd2-110.wav	thu-lai	ureter	ASR thứ hai cũng không khớp: WER 2.00: "Your Reacher"
+w/mdd2-115.wav	thu-lai	apposite	ASR thứ hai cũng không khớp: WER 2.00: "Um... a paucet."
+w/mdd2-120.wav	thu-lai	amenorrhea	ASR thứ hai cũng không khớp: WER 2.00: "Amen areia"
+w/mdd2-122.wav	thu-lai	pleura	ASR thứ hai cũng không khớp: WER 1.00: "Plura"
+w/mdd2-128.wav	thu-lai	variate	ASR thứ hai cũng không khớp: WER 2.00: "Vary it."
+w/mdd2-130.wav	thu-lai	artilleryman	ASR thứ hai cũng không khớp: WER 1.00: "Artillerymen"
+w/mdd2-132.wav	thu-lai	clast	ASR thứ hai cũng không khớp: WER 1.00: "classed"
+w/mdd2-133.wav	thu-lai	clast	ASR thứ hai cũng không khớp: WER 1.00: "Classed."
+w/mdd2-134.wav	thu-lai	axil	ASR thứ hai cũng không khớp: WER 2.00: "Ac-cil."
+w/mdd2-135.wav	thu-lai	axil	ASR thứ hai cũng không khớp: WER 5.00: "a k s y l"
+w/mdd2-139.wav	thu-lai	borough	ASR thứ hai cũng không khớp: WER 1.00: "Burra"
+w/mdd2-140.wav	thu-lai	borough	ASR thứ hai cũng không khớp: WER 1.00: "Burrows?"
+w/mdd2-143.wav	thu-lai	bagasse	ASR thứ hai cũng không khớp: WER 1.00: "Bugas!"
+w/mdd2-161.wav	thu-lai	recruit	ASR thứ hai cũng không khớp: WER 1.00: "recruits."
+w/mdd2-166.wav	thu-lai	wake	đánh vần thay vì đọc từ
+w/mdd2-177.wav	thu-lai	housing	ASR thứ hai cũng không khớp: WER 1.00: "housings"
+w/mdd2-188.wav	thu-lai	discipline	ASR thứ hai cũng không khớp: WER 1.00: "Disciplines."
+w/mdd2-201.wav	thu-lai	colon	ASR thứ hai cũng không khớp: WER 1.00: "Colin"
+w/mdd2-217.wav	thu-lai	Future Continuous & Future Perfect	ASR thứ hai cũng không khớp: WER 0.25: "Future continuous and future perfect."
+w/mdd2-219.wav	thu-lai	be	ASR thứ hai cũng không khớp: WER 1.00: "B"
+w/mdd2-225.wav	thu-lai	wrap	ASR thứ hai cũng không khớp: WER 1.00: "RAP"
+w/mdd2-229.wav	thu-lai	automation	ASR thứ hai cũng không khớp: WER 1.00: "Automations."
+w/mdd2-252.wav	thu-lai	parity	ASR thứ hai cũng không khớp: WER 1.00: "Parody"
+w/mdd2-257.wav	thu-lai	landfill	ASR thứ hai cũng không khớp: WER 1.00: "Landfills."
+w/mdd2-273.wav	loi	incentives	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/mdd2-278.wav	loi	vaccine	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/mdd2-279.wav	thu-lai	contaminate	ASR thứ hai cũng không khớp: WER 1.00: "contaminates."
+w/mdd2-287.wav	thu-lai	meet	ASR thứ hai cũng không khớp: WER 1.00: "meat"
+w/mdd2-297.wav	thu-lai	mic	ASR thứ hai cũng không khớp: WER 1.00: "Mike"
+w/mdd2-298.wav	thu-lai	a	ASR thứ hai cũng không khớp: WER 1.00: "Ah."
+w/mdd3-011.wav	loi	privacy	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/mdd3-036.wav	loi	goods	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
 w/p001.wav	thu-lai	I start with the decision I want players to face, not with the theme. The theme may come later and can even change completely; a game about trading spices might end up being about exploring islands, provided the underlying decisions still make sense to players. I make a rough prototype from cardboard and borrowed pieces, because spending money on attractive artwork too early makes me reluctant to throw away rules that don't work. A good game, for me, gives players interesting choices without forcing them to remember endless exceptions,	ASR thứ hai cũng không khớp: WER 0.72: "I start with away rules that don't work. A good game for me "
 w/p002.wav	loi	Essential, but you have to watch rather than explain. If I sit there correcting players, I learn nothing about whether the rules are clear. I keep a notebook beside me and note where people hesitate, where they look bored, and whether one strategy always wins. Friends are encouraging, which is lovely, but strangers at conventions are far more honest, so their reactions are usually more useful. They have no reason to protect my feelings, and if the first ten minutes confuse them, they say so immediately.	độ dài 38.13s
 w/p003.wav	loi	A cooperative game about restoring a nature reserve, where players win or lose together. It's a change from my competitive games, and I'm still unsure whether the ending creates enough tension, because cooperative games can become too easy once players discover a reliable strategy that works every time. After that, I'd like to run workshops for teenagers, not necessarily to produce designers, but to show how much maths, writing and negotiation goes into something that looks like simple fun.	độ dài 38.02s
@@ -2421,6 +2494,66 @@ w/prc2-280.wav	thu-lai	hear	ASR thứ hai cũng không khớp: WER 1.00: "Here."
 w/prc2-284.wav	loi	Hold my hand and help me home.	lỗi ValueError: nhiễu nền SNR 23 dB
 w/prc2-289.wav	thu-lai	map	ASR thứ hai cũng không khớp: WER 1.00: "Maps."
 w/prc2-290.wav	loi	nap	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/prd1-001.wav	thu-lai	My mum makes more money in May.	ASR thứ hai cũng không khớp: WER 0.14: "My mom makes more money in May."
+w/prd1-005.wav	loi	night	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/prd1-051.wav	thu-lai	we	ASR thứ hai cũng không khớp: WER 1.00: "We..."
+w/prd1-081.wav	loi	oak	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/prd1-213.wav	thu-lai	preSENT (v)	ASR thứ hai cũng không khớp: WER 1.00: "pryzent"
+w/prd1-225.wav	thu-lai	conTRAST (v)	ASR thứ hai cũng không khớp: WER 1.00: "Kunthrast"
+w/prd1-253.wav	thu-lai	to	ASR thứ hai cũng không khớp: WER 1.00: "to..."
+w/prd1-254.wav	thu-lai	for	ASR thứ hai cũng không khớp: WER 1.00: "4."
+w/prd1-260.wav	thu-lai	from	ASR thứ hai cũng không khớp: WER 1.00: "From..."
+w/prd1-264.wav	thu-lai	are	ASR thứ hai cũng không khớp: WER 1.00: "R."
+w/prd1-265.wav	thu-lai	can /kən/	ASR thứ hai cũng không khớp: WER 1.00: "kun"
+w/prd1-266.wav	thu-lai	can /kən/	ASR thứ hai cũng không khớp: WER 1.00: "kun"
+w/prd1-267.wav	thu-lai	can't /kɑːnt/	ASR thứ hai cũng không khớp: WER 0.33: "can't"
+w/prd1-268.wav	thu-lai	can't /kɑːnt/	ASR thứ hai cũng không khớp: WER 0.33: "Can't."
+w/prd1-269.wav	thu-lai	for /fə/	ASR thứ hai cũng không khớp: WER 1.00: "F"
+w/prd1-270.wav	thu-lai	for /fə/	ASR thứ hai cũng không khớp: WER 1.00: "fur"
+w/prd1-271.wav	thu-lai	four /fɔː/	ASR thứ hai cũng không khớp: WER 0.50: "four"
+w/prd1-272.wav	thu-lai	four /fɔː/	ASR thứ hai cũng không khớp: WER 1.00: "For."
+w/prd1-273.wav	thu-lai	to /tə/	ASR thứ hai cũng không khớp: WER 1.00: "Tuh."
+w/prd1-274.wav	thu-lai	to /tə/	ASR thứ hai cũng không khớp: WER 1.00: "Tuh?"
+w/prd1-275.wav	thu-lai	two /tuː/	ASR thứ hai cũng không khớp: WER 0.50: "2"
+w/prd1-276.wav	thu-lai	two /tuː/	ASR thứ hai cũng không khớp: WER 0.50: "2."
+w/prd1-277.wav	thu-lai	of /əv/	ASR thứ hai cũng không khớp: WER 0.50: "of"
+w/prd1-278.wav	thu-lai	of /əv/	ASR thứ hai cũng không khớp: WER 0.50: "of"
+w/prd1-279.wav	thu-lai	off /ɒf/	ASR thứ hai cũng không khớp: WER 0.50: "Off."
+w/prd1-280.wav	thu-lai	off /ɒf/	ASR thứ hai cũng không khớp: WER 0.50: "Off."
+w/prd1-284.wav	thu-lai	Well…	ASR thứ hai cũng không khớp: WER 0.50: "Well..."
+w/prd1-285.wav	thu-lai	Well…	ASR thứ hai cũng không khớp: WER 0.50: "Well..."
+w/prd1-286.wav	thu-lai	Actually,	ASR thứ hai cũng không khớp: WER 1.00: "Actually..."
+w/prd1-287.wav	thu-lai	Actually,	ASR thứ hai cũng không khớp: WER 1.00: "Actually..."
+w/prd2-018.wav	thu-lai	nex door	ASR thứ hai cũng không khớp: WER 0.50: "next door"
+w/prd2-019.wav	thu-lai	nex door	ASR thứ hai cũng không khớp: WER 0.50: "next door."
+w/prd2-021.wav	thu-lai	tem boys	ASR thứ hai cũng không khớp: WER 0.50: "Ten boys."
+w/prd2-026.wav	thu-lai	As far as I know,	ASR thứ hai cũng không khớp: WER 0.20: "As far as I know..."
+w/prd2-029.wav	thu-lai	In my opinion,	ASR thứ hai cũng không khớp: WER 0.33: "In my opinion..."
+w/prd2-030.wav	thu-lai	On the other hand,	ASR thứ hai cũng không khớp: WER 0.25: "On the other hand..."
+w/prd2-032.wav	thu-lai	The main reason is	ASR thứ hai cũng không khớp: WER 0.25: "The main reason is..."
+w/prd2-035.wav	thu-lai	What I mean is	ASR thứ hai cũng không khớp: WER 0.25: "What I mean is..."
+w/prd2-036.wav	thu-lai	What I mean is	ASR thứ hai cũng không khớp: WER 0.25: "What I mean is..."
+w/prd2-061.wav	thu-lai	even	ASR thứ hai cũng không khớp: WER 1.00: "Even..."
+w/prd2-062.wav	thu-lai	even	ASR thứ hai cũng không khớp: WER 1.00: "Evens"
+w/prd2-078.wav	thu-lai	it was the IMPLEMENTATION.	ASR thứ hai cũng không khớp: WER 0.25: "It was the implementations."
+w/prd2-081.wav	thu-lai	however	ASR thứ hai cũng không khớp: WER 1.00: "However..."
+w/prd2-082.wav	thu-lai	however	ASR thứ hai cũng không khớp: WER 1.00: "However..."
+w/prd2-083.wav	thu-lai	therefore	ASR thứ hai cũng không khớp: WER 1.00: "Therefore..."
+w/prd2-084.wav	thu-lai	therefore	ASR thứ hai cũng không khớp: WER 1.00: "Therefore..."
+w/prd2-086.wav	thu-lai	nevertheless	ASR thứ hai cũng không khớp: WER 1.00: "Nevertheless..."
+w/prd2-088.wav	thu-lai	admittedly	ASR thứ hai cũng không khớp: WER 1.00: "Admittedly..."
+w/prd2-109.wav	thu-lai	ought to	ASR thứ hai cũng không khớp: WER 0.50: "ought to..."
+w/prd2-156.wav	thu-lai	thick	ASR thứ hai cũng không khớp: WER 1.00: "DICK!"
+w/prd2-166.wav	thu-lai	tenth	ASR thứ hai cũng không khớp: WER 1.00: "10th"
+w/prd2-169.wav	thu-lai	mat	ASR thứ hai cũng không khớp: WER 1.00: "Matt?"
+w/prd2-201.wav	thu-lai	rip	ASR thứ hai cũng không khớp: WER 1.00: "REPS"
+w/prd2-203.wav	loi	cats	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/prd2-209.wav	thu-lai	cooked	ASR thứ hai cũng không khớp: WER 1.00: "Cucked."
+w/prd2-212.wav	thu-lai	sue	ASR thứ hai cũng không khớp: WER 2.00: "So..."
+w/prd2-231.wav	thu-lai	fry	ASR thứ hai cũng không khớp: WER 1.00: "Five."
+w/prd2-245.wav	thu-lai	beg	ASR thứ hai cũng không khớp: WER 1.00: "BAG!"
+w/prd2-250.wav	thu-lai	dock	ASR thứ hai cũng không khớp: WER 1.00: "Doc."
+w/prd2-254.wav	thu-lai	berry	ASR thứ hai cũng không khớp: WER 1.00: "Barry."
 w/rd1176.wav	thu-lai	Efforts at revitalisation have produced mixed outcomes.	ASR thứ hai cũng không khớp: WER 0.14: "Efforts at revitalization have produced mixed outcomes."
 w/rd2013.wav	thu-lai	Touch screens, audio guides and smartphone apps provide extra information about each object.	ASR thứ hai cũng không khớp: WER 0.15: "Touchscreens, audio guides and smartphone apps provide extra"
 w/rd3007.wav	loi	As technology makes it easier to divide labour into small, separate tasks, societies must decide how to balance economic efficiency with security for the people who perform those tasks.	độ dài 16.29s
@@ -2554,6 +2687,140 @@ w/rdc5-233.wav	thu-lai	Next, we went to the fruit seller.	ASR thứ hai cũng kh
 w/rdc5-234.wav	thu-lai	Next, we went to the fruit seller.	ASR thứ hai cũng không khớp: WER 0.14: "Next, we went to the fruit cellar."
 w/rdc5-246.wav	loi	I had a glass of orange juice.	lỗi ValueError: nhiễu nền SNR 24 dB
 w/rdc5-292.wav	loi	and extrapolating to human health is hazardous.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/rdd1-005.wav	loi	Filters on washing machines can capture fibres from clothing, better waste management prevents litter from degrading in rivers, and redesigning products to use less plastic addresses the problem at its source.	độ dài 17.09s
+w/rdd1-006.wav	loi	Filters on washing machines can capture fibres from clothing, better waste management prevents litter from degrading in rivers, and redesigning products to use less plastic addresses the problem at its source.	độ dài 15.19s
+w/rdd1-035.wav	loi	Many councils now ask traders to sign simple agreements about closing times and cleaning up, and some markets move between neighbourhoods so that no single street has to put up with them for too long.	độ dài 16.28s
+w/rdd1-036.wav	loi	Many councils now ask traders to sign simple agreements about closing times and cleaning up, and some markets move between neighbourhoods so that no single street has to put up with them for too long.	độ dài 15.19s
+w/rdd1-114.wav	loi	look, but don't touch, and above all, keep quiet.	lỗi ValueError: độ to không đạt −16 LUFS ±1 / đỉnh ≤ −1 dBTP
+w/rdd1-117.wav	loi	Today, walk into a well-run museum and you may be invited to try on a replica helmet, record your own story for the collection, or vote on which object should be displayed next.	độ dài 15.42s
+w/rdd1-131.wav	loi	Visitors who take part in an activity tend to remember more about the objects they saw, and families with young children, who might once have avoided museums altogether, now come back more than once.	độ dài 16.95s
+w/rdd1-137.wav	loi	Some fear that in the rush to entertain, the serious work of research and care could be neglected, or that a screen may take up the space where an irreplaceable original used to stand.	độ dài 15.24s
+w/rdd1-145.wav	loi	spelt, einkorn, emmer, sorghum, millet.	tốc độ 0.8 chữ/s
+w/rdd1-153.wav	loi	Some cope better with poor soil or dry conditions, and because they were never bred to be identical, a field of them contains more genetic variety, which can slow the spread of disease.	độ dài 15.16s
+w/rdd1-181.wav	loi	But a food system with room for older varieties alongside the dominant ones is more interesting to eat from, and probably safer when weather, disease or markets turn against a single favourite.	độ dài 16.63s
+w/rdd1-219.wav	loi	The strongest results usually come from combining shade where people walk and wait, reflective materials on roofs, and buildings designed to stay cool without constant air conditioning.	độ dài 15.06s
+w/rdd2-054.wav	loi	Slower charging spread across the night is gentler on both batteries and the grid, whereas rapid charging is most valuable when time genuinely matters, such as at motorway stops during long trips.	độ dài 17.11s
+w/rdd2-055.wav	loi	Slower charging spread across the night is gentler on both batteries and the grid, whereas rapid charging is most valuable when time genuinely matters, such as at motorway stops during long trips.	độ dài 15.25s
+w/rdd2-090.wav	loi	There is also a risk that new passengers come mainly from walking and cycling rather than from cars, which would do little for congestion or air quality while making vehicles more crowded.	độ dài 15.21s
+w/rdd3-180.wav	loi	Numbers describe what happened, not always why it happened, and a player who looks average in the data may be doing vital work that is hard to count, such as dragging defenders away from teammates.	độ dài 16.29s
+w/rdd3-296.wav	loi	Please accept my sincere thanks for the support, patience and good humour with which you have put up with my questions, my enthusiasms and the odd late night when a deadline refused to move.	độ dài 16.58s
+w/rdd4-014.wav	loi	My handover notes are in the shared folder, the outstanding cases are listed with their next steps, and I have flagged the two clients who will need particular care in the coming weeks.	độ dài 15.48s
+w/rdd4-036.wav	loi	BrightTray Catering is pleased to submit this proposal to operate the school canteen from the beginning of the autumn term, providing freshly prepared lunches for pupils and staff throughout the school year.	độ dài 16.65s
+w/rdd4-037.wav	loi	BrightTray Catering is pleased to submit this proposal to operate the school canteen from the beginning of the autumn term, providing freshly prepared lunches for pupils and staff throughout the school year.	độ dài 15.26s
+w/rdd4-038.wav	loi	Our menus are designed around seasonal vegetables, whole grains and familiar dishes presented in a way that encourages children to try unfamiliar foods without feeling that lunch has become a lesson.	độ dài 16.64s
+w/rdd4-044.wav	loi	Meals will be cooked on the premises each morning by a team consisting of a head cook, two assistants and a supervisor responsible for ordering, hygiene records and liaison with school staff.	độ dài 16.79s
+w/rdd4-045.wav	loi	Meals will be cooked on the premises each morning by a team consisting of a head cook, two assistants and a supervisor responsible for ordering, hygiene records and liaison with school staff.	độ dài 15.01s
+w/rdd4-046.wav	loi	All team members will receive training in food safety and allergen awareness before the service begins, and the supervisor will meet the school's designated contact each week to review menus,	độ dài 16.12s
+w/rdd4-048.wav	thu-lai	queues and any concerns raised by parents.	ASR thứ hai cũng không khớp: WER 0.29: "Q's and any concerns raised by parents."
+w/rdd4-057.wav	loi	In preparing this proposal, we have noted the school's building programme, under which refurbishment of the kitchen and dining hall is scheduled to continue until the middle of the autumn term.	độ dài 15.00s
+w/rdd4-067.wav	loi	We also propose a short trial period during which portion sizes, queueing times and waste levels will be monitored jointly, so that adjustments can be made on evidence rather than on first impressions alone.	độ dài 17.16s
+w/rdd4-068.wav	loi	We also propose a short trial period during which portion sizes, queueing times and waste levels will be monitored jointly, so that adjustments can be made on evidence rather than on first impressions alone.	độ dài 15.32s
+w/rdd4-089.wav	loi	For a parent buying school clothes or a young worker dressing for a first job, a low price is not a frivolous preference but the difference between participating and being excluded.	độ dài 15.40s
+w/rdd4-095.wav	loi	The city official sees the end of the story, where discarded clothing arrives at recycling centres and landfill sites in quantities that local services must handle at public expense.	độ dài 15.34s
+w/rdd4-105.wav	loi	Producers who design for disposability should contribute to the cost of collection and recycling, retailers should be required to make durability visible rather than hiding it behind novelty,	độ dài 15.38s
+w/rdd4-111.wav	loi	a garment that is cheap because its costs have been pushed onto workers, taxpayers and the future is not cheap at all, merely invoiced to people who were not present at the sale.	độ dài 15.53s
+w/rdd4-115.wav	loi	The maker, the shopper and the official are describing one system from three positions within it, and a fair settlement must begin by acknowledging that the system, rather than any single participant,	độ dài 16.99s
+w/rdd4-116.wav	loi	The maker, the shopper and the official are describing one system from three positions within it, and a fair settlement must begin by acknowledging that the system, rather than any single participant,	độ dài 15.24s
+w/rdd4-121.wav	loi	Compression pushes material together, as a column is pushed by the roof it supports, whereas tension pulls material apart, as a rope is pulled by the load hanging from it.	độ dài 15.02s
+w/rdd4-125.wav	loi	stone and concrete are strong when squeezed but weak when stretched, while steel cable can be pulled with enormous force and yet would buckle uselessly if asked to stand upright and push.	độ dài 16.74s
+w/rdd4-129.wav	loi	When weight presses down in the middle of a beam, the top surface is compressed and the bottom surface is stretched, so that a single piece of material must resist both forces at once.	độ dài 15.32s
+w/rdd4-130.wav	loi	When weight presses down in the middle of a beam, the top surface is compressed and the bottom surface is stretched, so that a single piece of material must resist both forces at once.	độ dài 15.02s
+w/rdd4-131.wav	loi	As the span lengthens, the bending grows rapidly, and the beam must become deeper and heavier merely to carry itself, which is why plain beams suit short crossings and become impractical,	độ dài 15.79s
+w/rdd4-132.wav	loi	As the span lengthens, the bending grows rapidly, and the beam must become deeper and heavier merely to carry itself, which is why plain beams suit short crossings and become impractical,	độ dài 15.88s
+w/rdd4-137.wav	loi	Instead of bending across the gap, a curved arch channels the weight of the roadway outwards and downwards into its supports at either end, keeping the material of the arch mainly in compression.	độ dài 15.51s
+w/rdd4-138.wav	loi	Instead of bending across the gap, a curved arch channels the weight of the roadway outwards and downwards into its supports at either end, keeping the material of the arch mainly in compression.	độ dài 15.18s
+w/rdd4-139.wav	loi	This is why stone, which would snap if stretched across a river, can nevertheless form bridges that stand for centuries, provided the ground at each end can resist the outward thrust.	độ dài 15.42s
+w/rdd4-145.wav	loi	In a suspension bridge, the roadway hangs from vertical cables, which transfer its weight to great main cables draped over towers, and those cables are anchored firmly into the ground at either end.	độ dài 16.02s
+w/rdd4-146.wav	loi	In a suspension bridge, the roadway hangs from vertical cables, which transfer its weight to great main cables draped over towers, and those cables are anchored firmly into the ground at either end.	độ dài 15.24s
+w/rdd4-147.wav	loi	Because steel is so effective in tension, cables can cross spans that no beam or arch could manage, although the resulting structure is comparatively flexible and must be stiffened against wind,	độ dài 16.77s
+w/rdd4-148.wav	loi	Because steel is so effective in tension, cables can cross spans that no beam or arch could manage, although the resulting structure is comparatively flexible and must be stiffened against wind,	độ dài 15.55s
+w/rdd4-153.wav	loi	A bridge with redundancy contains more than one path by which loads can reach the ground, so that the damage or failure of a single member does not immediately become a collapse.	độ dài 15.03s
+w/rdd4-163.wav	loi	Flood defences, by reducing the frequency of minor events, may inadvertently encourage denser development behind them, so that the eventual failure of protection exposes a larger population to a more catastrophic loss.	độ dài 15.71s
+w/rdd4-164.wav	loi	Flood defences, by reducing the frequency of minor events, may inadvertently encourage denser development behind them, so that the eventual failure of protection exposes a larger population to a more catastrophic loss.	độ dài 17.28s
+w/rdd4-165.wav	loi	Risk, in such circumstances, is not eliminated but deferred and concentrated, while the economic advantages of flat, accessible land near rivers continue to exert their quiet pressure on planners and purchasers alike.	độ dài 16.45s
+w/rdd4-166.wav	loi	Risk, in such circumstances, is not eliminated but deferred and concentrated, while the economic advantages of flat, accessible land near rivers continue to exert their quiet pressure on planners and purchasers alike.	độ dài 15.42s
+w/rdd4-170.wav	loi	She would touch it sometimes while the kettle boiled, not dramatically, just as you might check a picture was straight, and say that the river had come in for tea and stayed for a week.	độ dài 15.23s
+w/rdd4-191.wav	loi	Unless the pencil line on the kitchen wall is translated into planning rules, honest disclosure and defences maintained long after the last disaster has left the news,	độ dài 15.15s
+w/rdd4-197.wav	loi	The pencil line fades, the embankment settles, the brochure is reprinted with a brighter photograph of the same river, and the street that was once a channel is sold again as a view.	độ dài 16.32s
+w/rdd4-203.wav	loi	Before any digging or drilling begins, choose a position for the tank that is close to a downpipe, reasonably level and accessible for cleaning, since a system that cannot be reached easily will soon be neglected.	độ dài 16.75s
+w/rdd4-204.wav	loi	Before any digging or drilling begins, choose a position for the tank that is close to a downpipe, reasonably level and accessible for cleaning, since a system that cannot be reached easily will soon be neglected.	độ dài 16.76s
+w/rdd4-205.wav	loi	The tank should stand on a firm, flat base, such as paving slabs bedded on compacted sand, because the weight of stored water will find and exaggerate any unevenness beneath it.	độ dài 16.75s
+w/rdd4-207.wav	loi	Leave enough space around the tank to remove the lid and inspect the interior, and keep it away from overhanging branches if possible, as fallen leaves will otherwise become a permanent burden on the filter.	độ dài 18.06s
+w/rdd4-208.wav	loi	Leave enough space around the tank to remove the lid and inspect the interior, and keep it away from overhanging branches if possible, as fallen leaves will otherwise become a permanent burden on the filter.	độ dài 15.11s
+w/rdd4-213.wav	loi	Between the diverter and the tank, fit a filter that can be removed without tools, so that grit, moss and fragments of roofing material are caught before they settle as sediment at the bottom.	độ dài 15.43s
+w/rdd4-220.wav	loi	Rainwater collected in this way is suitable for the garden and for washing outdoor surfaces, but it must not be treated as drinking water, however clear it may appear after settling.	độ dài 15.08s
+w/rdd4-229.wav	loi	The meeting opened with a review of the extension plans, which will add a reading room and a small events space to the rear of the community library while the existing building remains open.	độ dài 15.58s
+w/rdd4-231.wav	loi	Although the contractor had hoped to begin with the roof, it was agreed that the foundations must be completed first, since the old drainage beneath the yard has proved less reliable than the original drawings suggested.	độ dài 17.69s
+w/rdd4-232.wav	loi	Although the contractor had hoped to begin with the roof, it was agreed that the foundations must be completed first, since the old drainage beneath the yard has proved less reliable than the original drawings suggested.	độ dài 15.54s
+w/rdd4-241.wav	loi	The Saturday craft club, by contrast, will pause entirely, because its materials cannot be stored safely while the rear rooms are stripped out, and no suitable alternative venue could be found at short notice.	độ dài 17.16s
+w/rdd4-242.wav	loi	The Saturday craft club, by contrast, will pause entirely, because its materials cannot be stored safely while the rear rooms are stripped out, and no suitable alternative venue could be found at short notice.	độ dài 15.57s
+w/rdd4-255.wav	loi	The proposal for a small cafe corner in the new extension attracted support, but members could not agree on whether it should be run by volunteers or leased to a local business,	độ dài 15.25s
+w/rdd4-269.wav	loi	Members also agreed that signs at the entrance should explain the changes in plain language, since many visitors arrive without having seen earlier announcements and should not have to guess which rooms remain available.	độ dài 17.24s
+w/rdd4-270.wav	loi	Members also agreed that signs at the entrance should explain the changes in plain language, since many visitors arrive without having seen earlier announcements and should not have to guess which rooms remain available.	độ dài 15.80s
+w/rdd4-281.wav	loi	When journalists write about the seeds of change, they imply that something small and living has been planted, that growth is natural and that the future, given time, will vindicate the present.	độ dài 16.79s
+w/rdd4-283.wav	loi	To describe the same proposal as a Trojan horse, by contrast, is to warn that an apparent gift conceals an enemy, although the facts of the proposal may not have changed at all.	độ dài 15.97s
+w/rdd4-293.wav	loi	A minister who calls a defeat a learning opportunity, or a company that describes job losses as a restructuring journey, is attempting to choose the metaphor before journalists can choose a less flattering one.	độ dài 17.65s
+w/rdd4-294.wav	loi	A minister who calls a defeat a learning opportunity, or a company that describes job losses as a restructuring journey, is attempting to choose the metaphor before journalists can choose a less flattering one.	độ dài 16.49s
+w/rdd4-299.wav	loi	To say that prices rose quickly conveys less than to say that they soared, and a negotiation described as deadlocked communicates, in a single word, that movement has stopped and neither side can advance.	độ dài 18.49s
+w/rdd4-300.wav	loi	To say that prices rose quickly conveys less than to say that they soared, and a negotiation described as deadlocked communicates, in a single word, that movement has stopped and neither side can advance.	độ dài 16.60s
+w/rdd5-001.wav	loi	The danger arises when metaphor replaces evidence altogether, so that a policy is condemned as a disaster or praised as a breakthrough before the reader has been told what it actually does.	độ dài 16.37s
+w/rdd5-005.wav	loi	Behind every storm there are people with reasons, behind every seed there is a proposal whose growth is uncertain, and behind every piece of spin there is an interest hoping to be mistaken for a fact.	độ dài 16.80s
+w/rdd5-006.wav	loi	Behind every storm there are people with reasons, behind every seed there is a proposal whose growth is uncertain, and behind every piece of spin there is an interest hoping to be mistaken for a fact.	độ dài 15.78s
+w/rdd5-009.wav	loi	A reader who pauses over a headline long enough to ask who benefits from its imagery, and what a plainer wording would reveal, has already recovered a measure of independence from the framing.	độ dài 15.64s
+w/rdd5-011.wav	loi	Such scepticism need not curdle into cynicism, since language cannot report the world without selecting and shaping, but it can remind us that every vivid phrase is also a choice for which somebody,	độ dài 17.19s
+w/rdd5-012.wav	loi	Such scepticism need not curdle into cynicism, since language cannot report the world without selecting and shaping, but it can remind us that every vivid phrase is also a choice for which somebody,	độ dài 16.45s
+w/rdd5-025.wav	loi	Boredom does not manufacture creativity in the way that an oven manufactures heat, and in some cases it produces nothing more than restlessness and a powerful desire to check a telephone.	độ dài 17.12s
+w/rdd5-029.wav	loi	A mind that is constantly reacting has little opportunity to wander, connect or daydream, whereas an unoccupied mind, precisely because it is uncomfortable, starts searching its own shelves for something to do.	độ dài 15.14s
+w/rdd5-030.wav	loi	A mind that is constantly reacting has little opportunity to wander, connect or daydream, whereas an unoccupied mind, precisely because it is uncomfortable, starts searching its own shelves for something to do.	độ dài 16.46s
+w/rdd5-031.wav	thu-lai	Two counter-arguments deserve to be acknowledged rather than waved away.	ASR thứ hai cũng không khớp: WER 0.18: "Two counterarguments deserve to be acknowledged rather than "
+w/rdd5-044.wav	loi	In some cases such pauses will yield nothing at all, and that possibility should be accepted in advance, since a pause that must produce an idea has already become another form of work.	độ dài 15.54s
+w/rdd5-064.wav	loi	Under such a clause, the provider is authorised to take payment from the card supplied at sign-up, first when the trial ends and then at each renewal date, without asking for fresh consent on every occasion.	độ dài 17.35s
+w/rdd5-065.wav	loi	Under such a clause, the provider is authorised to take payment from the card supplied at sign-up, first when the trial ends and then at each renewal date, without asking for fresh consent on every occasion.	độ dài 15.71s
+w/rdd5-079.wav	loi	Unless the provider failed to disclose the renewal clearly, or took payment after a valid cancellation, the forgotten trial is generally the customer's expense, however irritating that conclusion may feel.	độ dài 16.89s
+w/rdd5-080.wav	loi	Providers, for their part, may reserve the right to raise prices, usually after giving notice, and continued use after that notice is commonly treated as acceptance of the new price.	độ dài 15.34s
+w/rdd5-096.wav	loi	The train left the city after midnight, carrying Mara through a darkness so complete that the windows returned only her own face, older than she expected and faintly accusing.	độ dài 16.25s
+w/rdd5-098.wav	loi	In her bag, folded between a paperback and a packet of mints, lay the documents that would sell her uncle's house above the harbour at Brinewick, a town she had not visited since she was seventeen.	độ dài 15.80s
+w/rdd5-099.wav	loi	In her bag, folded between a paperback and a packet of mints, lay the documents that would sell her uncle's house above the harbour at Brinewick, a town she had not visited since she was seventeen.	độ dài 15.79s
+w/rdd5-108.wav	loi	All winter the tide had worried at the garden wall, loosening one stone, then another, while gulls nested in the chimney and the post accumulated, unopened, behind the door.	độ dài 15.32s
+w/rdd5-122.wav	loi	Outside, the tide was withdrawing over the mud, leaving the boats tilted and patient, and for the first time in years Mara felt no need to hurry them, or herself, back into the water.	độ dài 17.41s
+w/rdd5-123.wav	loi	Outside, the tide was withdrawing over the mud, leaving the boats tilted and patient, and for the first time in years Mara felt no need to hurry them, or herself, back into the water.	độ dài 15.23s
+w/rdd5-134.wav	loi	Push in the opposite direction with "The new timetable will undoubtedly cut delays" and a hope has been dressed as a certainty, although nothing about the buses themselves has changed at all.	độ dài 16.14s
+w/rdd5-136.wav	loi	This adjustment of strength is known as hedging, and far from being mere timidity, it is one of the principal ways in which language signals how much confidence a claim deserves.	độ dài 15.17s
+w/rdd5-142.wav	loi	Arguably, the most honest sentence in any report is often the one that contains a cautious verb, because it refuses to borrow authority that the evidence has not yet earned.	độ dài 15.62s
+w/rdd5-159.wav	loi	In apologies and negotiations, moreover, heavy hedging can sound less like precision than like reluctance to accept responsibility, so that a sentence designed to be safe ends up sounding evasive.	độ dài 16.01s
+w/rdd5-170.wav	loi	The same discipline applies in ordinary conversation, where a friend who says that a plan will probably work is offering a different kind of promise from one who promises success without hesitation.	độ dài 15.67s
+w/rdd5-172.wav	loi	The Copper Ladle, a small restaurant on a side street that most visitors would walk past, has attracted three reviews so different that they might describe three separate establishments.	độ dài 15.55s
+w/rdd5-180.wav	loi	Dishes are described as amazing, the room as magical and the evening as perfect, yet we learn nothing about what was actually served, how long it took or what it cost in relation to similar places.	độ dài 17.11s
+w/rdd5-181.wav	loi	Dishes are described as amazing, the room as magical and the evening as perfect, yet we learn nothing about what was actually served, how long it took or what it cost in relation to similar places.	độ dài 15.88s
+w/rdd5-188.wav	loi	This writer praises the hand-cut noodles and the consistency of the broths, while admitting that the room becomes uncomfortably noisy when full and that one vegetable dish has twice arrived underseasoned.	độ dài 16.82s
+w/rdd5-189.wav	loi	This writer praises the hand-cut noodles and the consistency of the broths, while admitting that the room becomes uncomfortably noisy when full and that one vegetable dish has twice arrived underseasoned.	độ dài 16.78s
+w/rdd5-190.wav	loi	Prices are compared with neighbouring restaurants, portion sizes are described plainly, and the review distinguishes between dishes that are reliably good and those that depend on who is cooking.	độ dài 15.69s
+w/rdd5-209.wav	loi	The cathedral, the market, the sunset and the plate of food can all be captured, filed and admired later, at leisure, by people who were technically present when the shutter clicked.	độ dài 15.37s
+w/rdd5-217.wav	loi	Visitors arrive, raise their telephones in unison like a congregation that has rehearsed, record the view from the approved angle and depart, often without discovering what the place is called.	độ dài 16.00s
+w/rdd5-229.wav	loi	A single image, taken with attention, may preserve a face, a street or a quality of light long after memory has blurred, and sharing such images is one of the innocent pleasures of travel.	độ dài 16.67s
+w/rdd5-230.wav	loi	A single image, taken with attention, may preserve a face, a street or a quality of light long after memory has blurred, and sharing such images is one of the innocent pleasures of travel.	độ dài 15.76s
+w/rdd5-231.wav	loi	The difficulty begins when recording becomes a substitute for noticing, so that the traveller's first question is not what is happening but whether it will look impressive to people who are not there.	độ dài 16.20s
+w/rdd5-232.wav	loi	The difficulty begins when recording becomes a substitute for noticing, so that the traveller's first question is not what is happening but whether it will look impressive to people who are not there.	độ dài 15.11s
+w/rdd5-241.wav	loi	The camera, held at arm's length, can make such borrowing feel harmless, although the same visitors would presumably object to being photographed through their own kitchen windows by strangers collecting atmosphere.	độ dài 16.21s
+w/rdd5-247.wav	loi	It is an unfashionable suggestion, admittedly, and one that will produce a disappointingly thin album, but the memories, unlike the photographs, may not need to be checked to prove that the journey took place.	độ dài 18.36s
+w/rdd5-248.wav	loi	It is an unfashionable suggestion, admittedly, and one that will produce a disappointingly thin album, but the memories, unlike the photographs, may not need to be checked to prove that the journey took place.	độ dài 16.54s
+w/rdd5-256.wav	loi	The accumulation of mature tree canopy in some districts, and its conspicuous absence in others, reflects decades of decisions about investment, maintenance and the allocation of public space,	độ dài 15.07s
+w/rdd5-271.wav	loi	it is also a product of the built environment, whose materials, layouts and histories determine how much heat a street absorbs and how readily it releases that heat again.	độ dài 15.34s
+w/rdd5-289.wav	loi	The preservation of existing canopy, the design of streets with sufficient soil volume for roots, and the prioritisation of districts where exposure and vulnerability coincide are all components of a serious response.	độ dài 15.22s
+w/rdd5-290.wav	loi	The preservation of existing canopy, the design of streets with sufficient soil volume for roots, and the prioritisation of districts where exposure and vulnerability coincide are all components of a serious response.	độ dài 16.52s
+w/rdd5-291.wav	loi	Equally important is the recognition that shade is a shared good whose absence is also shared, falling most heavily on those with the fewest private means of escaping it.	độ dài 15.43s
+w/rdd5-299.wav	loi	The measurement of canopy cover, if it is conducted only as a citywide average, can conceal precisely the inequalities that matter most to the people living beneath, or without, that canopy.	độ dài 16.55s
+w/rdd5-300.wav	loi	The measurement of canopy cover, if it is conducted only as a citywide average, can conceal precisely the inequalities that matter most to the people living beneath, or without, that canopy.	độ dài 16.60s
+w/rdd6-001.wav	loi	Averages flatter the whole while abandoning the parts, and a city that reports rising greenery may still be leaving its hottest streets exactly as exposed as they were before the planting began.	độ dài 16.35s
+w/rdd6-002.wav	loi	Averages flatter the whole while abandoning the parts, and a city that reports rising greenery may still be leaving its hottest streets exactly as exposed as they were before the planting began.	độ dài 15.54s
+w/rdd6-013.wav	loi	Those who had reread their notes often reported feeling more confident beforehand, yet that confidence proved a poor guide to what they could actually produce under test conditions.	độ dài 15.37s
+w/rdd6-035.wav	loi	The honest conclusion is therefore modest but useful, namely that testing yourself probably helps, and that anyone claiming more than that on this evidence alone is claiming too much.	độ dài 16.31s
+w/rdd6-043.wav	loi	The words are ordinary, the grammar is clear, but something in the phrasing belongs so completely to its first language that carrying it across, item by item, produces a text that is accurate and faintly ridiculous.	độ dài 19.76s
+w/rdd6-044.wav	loi	The words are ordinary, the grammar is clear, but something in the phrasing belongs so completely to its first language that carrying it across, item by item, produces a text that is accurate and faintly ridiculous.	độ dài 17.52s
+w/rdd6-061.wav	loi	A polite formula, transferred word for word, can read as distant in a language where politeness is shown by brevity, whereas a blunt original may become offensive when its softening particles have nowhere to live.	độ dài 17.64s
+w/rdd6-062.wav	loi	A polite formula, transferred word for word, can read as distant in a language where politeness is shown by brevity, whereas a blunt original may become offensive when its softening particles have nowhere to live.	độ dài 16.83s
+w/rdd6-084.wav	loi	A footnote can explain a joke, a custom or a vanished institution, but it cannot reproduce the instant recognition that the first audience felt, and too many notes turn reading into a guided tour of obstacles.	độ dài 18.33s
+w/rdd6-085.wav	loi	A footnote can explain a joke, a custom or a vanished institution, but it cannot reproduce the instant recognition that the first audience felt, and too many notes turn reading into a guided tour of obstacles.	độ dài 16.76s
 w/seem.wav	thu-lai	seem	ASR thứ hai cũng không khớp: WER 1.00: "Seam"
 w/sew.wav	thu-lai	sew	ASR thứ hai cũng không khớp: WER 1.00: "so"
 w/shore.wav	thu-lai	shore	ASR thứ hai cũng không khớp: WER 1.00: "Sure."
@@ -2687,6 +2954,14 @@ w/spc5-260.wav	loi	you simply search for the area, tap download and wait a few m
 w/spc5-266.wav	loi	I'd like to talk about a video I came across last spring.	lỗi ValueError: nhiễu nền SNR 17 dB
 w/spc5-292.wav	thu-lai	I got goose bumps.	ASR thứ hai cũng không khớp: WER 0.50: "I got goosebumps."
 w/spc5-295.wav	loi	More importantly, it carries a positive message about perseverance and believing in yourself.	lỗi ValueError: nhiễu nền SNR 24 dB
+w/spd1-196.wav	thu-lai	Mr Hai, however, had a very different approach.	ASR thứ hai cũng không khớp: WER 0.12: "Mr. High, however, had a very different approach."
+w/spd1-277.wav	thu-lai	The place I'd like to describe is Ha Long Bay, in the north-east of Vietnam.	ASR thứ hai cũng không khớp: WER 0.12: "The place I'd like to describe is Ha Long Bay in the northea"
+w/spd2-051.wav	thu-lai	My last holiday was a four-day trip to Da Lat with a couple of university friends.	ASR thứ hai cũng không khớp: WER 0.12: "My last holiday was a four-day trip to Dalat with a couple o"
+w/spd2-063.wav	thu-lai	One day, we cycled out to An Bang beach, and another day we took a cooking class where we learnt to make spring rolls from scratch.	ASR thứ hai cũng không khớp: WER 0.12: "One day we cycled out to Inbang Beach and another day we too"
+w/spd2-167.wav	thu-lai	The city I'd love to live in one day is Melbourne, in the south-east of Australia.	ASR thứ hai cũng không khớp: WER 0.11: "The city I'd love to live in one day is Melbourne, in the so"
+w/spd3-135.wav	thu-lai	It's definitely my mum.	ASR thứ hai cũng không khớp: WER 0.20: "It's definitely my mom."
+w/spd3-145.wav	thu-lai	My mum finds that hilarious.	ASR thứ hai cũng không khớp: WER 0.20: "My mom finds that hilarious."
+w/spd3-178.wav	thu-lai	I really enjoy browsing in bookshops or second-hand clothes stores, because you never know what you'll find.	ASR thứ hai cũng không khớp: WER 0.11: "I really enjoy browsing in bookshops or secondhand clothes s"
 w/t10p1-l08.wav	thu-lai	It's 07945 318 662.	ASR thứ hai cũng không khớp: WER 0.40: "It's 07945 318662."
 w/t1p1-l14.wav	thu-lai	My home phone doesn't really get used any more, so my mobile is best.	ASR thứ hai cũng không khớp: WER 0.13: "My home phone doesn't really get used anymore so my mobile i"
 w/t1p1-l15.wav	thu-lai	It's 0, 7, 7, 3, 4 – 5, 9, 2, 6, 1, 8.	ASR thứ hai cũng không khớp: WER 0.40: "It's 07734 592618."
