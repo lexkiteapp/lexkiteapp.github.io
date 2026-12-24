@@ -5,6 +5,7 @@ import { readJSON } from './lib.mjs';
 import { ipaText } from './es-g2p.mjs';
 import { ipa as jaIpa, accentKana } from './ja-kana.mjs';
 import { ipa as koIpa } from './ko-hangul.mjs';
+import { ipa as deIpa } from './de-g2p.mjs';
 
 const GX_LANGS = ['en', 'vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
 export const PX_UI = 'ti pk ex pp dc sy qp qd qs mic hd rt sk nm tp'.split(' '), PX_TOPICS = ['vow', 'rr', 'bv', 'seseo', 'stress', 'link', 'jg', 'hq', 'dd', 'll', 'gu', 'dip'];
@@ -19,6 +20,8 @@ export const TLX = {
     ipa: src => x => { const r = src.read && src.read[x]; if (!r) throw new Error(`px ja: thiếu read cho "${x}" (content/target/ja/pron.json → read)`); return `${accentKana(r[0], r[1])} · ${jaIpa(r[0])}`; } },
   // ko (korean-course.md W3): IPA SINH từ chữ Hàn bằng ko-hangul.mjs (biến âm 표준 발음 + IPA, không gõ tay); chữ hiển thị kèm phát âm thật nếu khác chữ viết
   ko: { D: 'content/target/ko/', G: 'KOX', out: 'web/packs/tl/ko/', topics: ['batchim', 'tense', 'vowel-eo-o', 'liaison', 'nasalization', 'tensification', 'h-sound', 'palatalization-l'], ipa: () => x => koIpa(x) },
+  // de (Muse đợt 28): IPA SINH bằng luật de-g2p.mjs; từ ngoại lệ (vay mượn, dài/ngắn bất quy tắc) khai ở pron.json → ipa (ưu tiên) và CI đối chiếu espeak-ng
+  de: { D: 'content/target/de/', G: 'DEX', out: 'web/packs/tl/de/', topics: ['umlauts', 'diphthongs', 'sch-sp-st', 'ich-ach', 'vowel-length', 'final-devoicing', 'r-sounds', 'stress-compounds'], ipa: src => x => (src.ipa && src.ipa[x]) || deIpa(x) },
 };
 
 export function buildPx(tl = 'es') {
