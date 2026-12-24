@@ -52,7 +52,24 @@
     "fixed": "review",
     "spot": true
    },
-   "rank": 3513
+   "rank": 3513,
+   "exTr": {
+    "ko": "상대성 이론은 물리학에서 중요한 개념이에요.",
+    "en": "The theory of relativity is an important concept in physics.",
+    "vi": "Thuyết tương đối là một khái niệm quan trọng trong vật lý.",
+    "es": "La teoría de la relatividad es un concepto importante en física.",
+    "pt": "A teoria da relatividade é um conceito importante na física.",
+    "fr": "La théorie de la relativité est un concept important en physique.",
+    "de": "Die Relativitätstheorie ist ein wichtiges Konzept in der Physik.",
+    "id": "Teori relativitas adalah konsep penting dalam fisika.",
+    "th": "ทฤษฎีสัมพัทธภาพเป็นแนวคิดสำคัญในวิชาฟิสิกส์",
+    "zh": "相对论是物理学中的一个重要概念。",
+    "ja": "相対性理論は物理学で重要な概念です。",
+    "hi": "सापेक्षता का सिद्धांत भौतिकी में एक महत्वपूर्ण अवधारणा है।",
+    "ar": "نظرية النسبية مفهوم مهم في الفيزياء.",
+    "ru": "Теория относительности — важное понятие в физике.",
+    "tr": "Görelilik teorisi fizikte önemli bir kavramdır."
+   }
   },
   {
    "word": "사진기",
@@ -97,7 +114,24 @@
     "spot": true,
     "fixed": "review"
    },
-   "rank": 5031
+   "rank": 5031,
+   "exTr": {
+    "ko": "새 사진기를 샀어요.",
+    "en": "I bought a new camera.",
+    "vi": "Tôi đã mua một chiếc máy ảnh mới.",
+    "es": "Compré una cámara nueva.",
+    "pt": "Comprei uma câmera nova.",
+    "fr": "J'ai acheté un nouvel appareil photo.",
+    "de": "Ich habe eine neue Kamera gekauft.",
+    "id": "Saya membeli kamera baru.",
+    "th": "ฉันซื้อกล้องใหม่",
+    "zh": "我买了一台新相机。",
+    "ja": "新しいカメラを買いました。",
+    "hi": "मैंने एक नया कैमरा खरीदा।",
+    "ar": "اشتريت كاميرا جديدة.",
+    "ru": "Я купил новый фотоаппарат.",
+    "tr": "Yeni bir kamera aldım."
+   }
   },
   {
    "word": "쿠폰",
@@ -139,7 +173,24 @@
      5
     ]
    },
-   "rank": 60367
+   "rank": 60367,
+   "exTr": {
+    "ko": "쿠폰을 사용했어요.",
+    "en": "I used the coupon.",
+    "vi": "Tôi đã dùng phiếu giảm giá.",
+    "es": "Usé el cupón.",
+    "pt": "Usei o cupom.",
+    "fr": "J'ai utilisé le coupon.",
+    "de": "Ich habe den Gutschein benutzt.",
+    "id": "Saya menggunakan kupon itu.",
+    "th": "ฉันใช้คูปองแล้ว",
+    "zh": "我用了优惠券。",
+    "ja": "クーポンを使いました。",
+    "hi": "मैंने कूपन का उपयोग किया।",
+    "ar": "استخدمت القسيمة.",
+    "ru": "Я использовал купон.",
+    "tr": "Kuponu kullandım."
+   }
   }
  ]
 }

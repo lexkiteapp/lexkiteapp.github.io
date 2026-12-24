@@ -47,6 +47,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Das Essen ist gut.",
+    "en": "The food is good.",
+    "vi": "Thức ăn ngon.",
+    "es": "La comida está buena.",
+    "pt": "A comida está boa.",
+    "fr": "La nourriture est bonne.",
+    "id": "Makanannya enak.",
+    "th": "อาหารอร่อย",
+    "zh": "食物很好吃。",
+    "ja": "食べ物はおいしいです。",
+    "ko": "음식이 맛있어요.",
+    "hi": "खाना अच्छा है।",
+    "ar": "الطعام جيد.",
+    "ru": "Еда вкусная.",
+    "tr": "Yemek güzel."
    }
   },
   {
@@ -87,6 +104,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Zuerst essen wir, dann gehen wir spazieren.",
+    "en": "First we eat, then we go for a walk.",
+    "vi": "Trước tiên chúng ta ăn, rồi đi dạo.",
+    "es": "Primero comemos, luego salimos a pasear.",
+    "pt": "Primeiro comemos, depois vamos passear.",
+    "fr": "D'abord nous mangeons, puis nous allons nous promener.",
+    "id": "Pertama kita makan, lalu kita berjalan-jalan.",
+    "th": "ก่อนอื่นเรากินข้าว แล้วไปเดินเล่น",
+    "zh": "我们先吃饭，然后去散步。",
+    "ja": "まず食べて、それから散歩に行きます。",
+    "ko": "먼저 먹고 그다음 산책하러 가요.",
+    "hi": "पहले हम खाते हैं, फिर टहलने जाते हैं।",
+    "ar": "أولاً نأكل، ثم نذهب في نزهة.",
+    "ru": "Сначала мы едим, потом идём гулять.",
+    "tr": "Önce yemek yeriz, sonra yürüyüşe çıkarız."
    }
   },
   {
@@ -127,6 +161,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Möchtest du Tee oder Kaffee?",
+    "en": "Do you want tea or coffee?",
+    "vi": "Bạn muốn trà hay cà phê?",
+    "es": "¿Quieres té o café?",
+    "pt": "Você quer chá ou café?",
+    "fr": "Veux-tu du thé ou du café ?",
+    "id": "Kamu mau teh atau kopi?",
+    "th": "คุณอยากได้ชาหรือกาแฟ",
+    "zh": "你想要茶还是咖啡？",
+    "ja": "お茶とコーヒーのどちらがいいですか。",
+    "ko": "차 드실래요, 커피 드실래요?",
+    "hi": "तुम चाय चाहते हो या कॉफ़ी?",
+    "ar": "هل تريد شايًا أم قهوة؟",
+    "ru": "Ты хочешь чай или кофе?",
+    "tr": "Çay mı istersin kahve mi?"
    }
   },
   {
@@ -167,6 +218,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Ich möchte mehr Wasser.",
+    "en": "I would like more water.",
+    "vi": "Tôi muốn thêm nước.",
+    "es": "Quisiera más agua.",
+    "pt": "Quero mais água.",
+    "fr": "Je voudrais plus d'eau.",
+    "id": "Saya ingin air lagi.",
+    "th": "ฉันอยากได้น้ำเพิ่ม",
+    "zh": "我想要更多的水。",
+    "ja": "もっと水が欲しいです。",
+    "ko": "물을 더 주세요.",
+    "hi": "मुझे और पानी चाहिए।",
+    "ar": "أريد المزيد من الماء.",
+    "ru": "Я хотел бы ещё воды.",
+    "tr": "Daha fazla su istiyorum."
    }
   },
   {
@@ -207,6 +275,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Er kommt immer zu spät.",
+    "en": "He always comes late.",
+    "vi": "Anh ấy luôn đến muộn.",
+    "es": "Él siempre llega tarde.",
+    "pt": "Ele sempre chega atrasado.",
+    "fr": "Il arrive toujours en retard.",
+    "id": "Dia selalu datang terlambat.",
+    "th": "เขามาสายเสมอ",
+    "zh": "他总是迟到。",
+    "ja": "彼はいつも遅れて来ます。",
+    "ko": "그는 항상 늦게 와요.",
+    "hi": "वह हमेशा देर से आता है।",
+    "ar": "هو دائمًا يأتي متأخرًا.",
+    "ru": "Он всегда опаздывает.",
+    "tr": "O her zaman geç gelir."
    }
   },
   {
@@ -246,6 +331,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ich gehe nach Hause, denn es ist spät.",
+    "en": "I go home because it is late.",
+    "vi": "Tôi về nhà vì đã muộn.",
+    "es": "Voy a casa porque es tarde.",
+    "pt": "Vou para casa porque está tarde.",
+    "fr": "Je rentre à la maison car il est tard.",
+    "id": "Saya pulang karena sudah larut.",
+    "th": "ฉันกลับบ้านเพราะดึกแล้ว",
+    "zh": "我回家，因为已经晚了。",
+    "ja": "遅いので家に帰ります。",
+    "ko": "늦어서 집에 가요.",
+    "hi": "मैं घर जाता हूँ क्योंकि देर हो गई है।",
+    "ar": "أذهب إلى البيت لأنه تأخر الوقت.",
+    "ru": "Я иду домой, потому что уже поздно.",
+    "tr": "Eve gidiyorum çünkü geç oldu."
    }
   },
   {
@@ -285,6 +387,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Wer kommt heute?",
+    "en": "Who is coming today?",
+    "vi": "Ai đến hôm nay?",
+    "es": "¿Quién viene hoy?",
+    "pt": "Quem vem hoje?",
+    "fr": "Qui vient aujourd'hui ?",
+    "id": "Siapa yang datang hari ini?",
+    "th": "ใครจะมาวันนี้",
+    "zh": "今天谁来？",
+    "ja": "今日は誰が来ますか。",
+    "ko": "오늘 누가 와요?",
+    "hi": "आज कौन आ रहा है?",
+    "ar": "من سيأتي اليوم؟",
+    "ru": "Кто придёт сегодня?",
+    "tr": "Bugün kim geliyor?"
    }
   },
   {
@@ -324,6 +443,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Das ist okay.",
+    "en": "That is okay.",
+    "vi": "Điều đó ổn.",
+    "es": "Eso está bien.",
+    "pt": "Isso está bem.",
+    "fr": "C'est d'accord.",
+    "id": "Itu tidak apa-apa.",
+    "th": "นั่นโอเค",
+    "zh": "那没问题。",
+    "ja": "それで大丈夫です。",
+    "ko": "그건 괜찮아요.",
+    "hi": "वह ठीक है।",
+    "ar": "هذا حسنًا.",
+    "ru": "Это нормально.",
+    "tr": "Bu tamam."
    }
   },
   {
@@ -363,6 +499,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Das ist einfach zu verstehen.",
+    "en": "That is easy to understand.",
+    "vi": "Điều đó dễ hiểu.",
+    "es": "Eso es fácil de entender.",
+    "pt": "Isso é fácil de entender.",
+    "fr": "C'est facile à comprendre.",
+    "id": "Itu mudah dipahami.",
+    "th": "นั่นเข้าใจง่าย",
+    "zh": "那很容易理解。",
+    "ja": "それは理解しやすいです。",
+    "ko": "그건 이해하기 쉬워요.",
+    "hi": "वह समझना आसान है।",
+    "ar": "هذا سهل الفهم.",
+    "ru": "Это легко понять.",
+    "tr": "Bunu anlamak kolay."
    }
   },
   {
@@ -402,6 +555,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ich gehe nach Hause, weil ich müde bin.",
+    "en": "I go home because I am tired.",
+    "vi": "Tôi về nhà vì tôi mệt.",
+    "es": "Voy a casa porque estoy cansado.",
+    "pt": "Vou para casa porque estou cansado.",
+    "fr": "Je rentre à la maison parce que je suis fatigué.",
+    "id": "Saya pulang karena saya lelah.",
+    "th": "ฉันกลับบ้านเพราะเหนื่อย",
+    "zh": "我回家，因为我累了。",
+    "ja": "疲れているので家に帰ります。",
+    "ko": "피곤해서 집에 가요.",
+    "hi": "मैं घर जाता हूँ क्योंकि मैं थका हूँ।",
+    "ar": "أذهب إلى البيت لأنني متعب.",
+    "ru": "Я иду домой, потому что устал.",
+    "tr": "Eve gidiyorum çünkü yorgunum."
    }
   },
   {
@@ -443,6 +613,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "de": "Das ist ein sicherer Ort.",
+    "en": "That is a safe place.",
+    "vi": "Đó là một nơi an toàn.",
+    "es": "Es un lugar seguro.",
+    "pt": "É um lugar seguro.",
+    "fr": "C'est un endroit sûr.",
+    "id": "Itu tempat yang aman.",
+    "th": "นั่นเป็นสถานที่ที่ปลอดภัย",
+    "zh": "那是一个安全的地方。",
+    "ja": "そこは安全な場所です。",
+    "ko": "그곳은 안전한 장소예요.",
+    "hi": "वह एक सुरक्षित जगह है।",
+    "ar": "هذا مكان آمن.",
+    "ru": "Это безопасное место.",
+    "tr": "Burası güvenli bir yer."
    }
   },
   {
@@ -482,6 +669,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Wir warten bis morgen.",
+    "en": "We wait until tomorrow.",
+    "vi": "Chúng ta đợi đến ngày mai.",
+    "es": "Esperamos hasta mañana.",
+    "pt": "Esperamos até amanhã.",
+    "fr": "Nous attendons jusqu'à demain.",
+    "id": "Kita menunggu sampai besok.",
+    "th": "เรารอจนถึงพรุ่งนี้",
+    "zh": "我们等到明天。",
+    "ja": "明日まで待ちます。",
+    "ko": "내일까지 기다려요.",
+    "hi": "हम कल तक इंतज़ार करते हैं।",
+    "ar": "ننتظر حتى الغد.",
+    "ru": "Мы ждём до завтра.",
+    "tr": "Yarına kadar bekliyoruz."
    }
   },
   {
@@ -522,6 +726,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Lass mich bitte gehen.",
+    "en": "Please let me go.",
+    "vi": "Xin hãy để tôi đi.",
+    "es": "Por favor, déjame ir.",
+    "pt": "Por favor, deixe-me ir.",
+    "fr": "S'il te plaît, laisse-moi partir.",
+    "id": "Tolong biarkan saya pergi.",
+    "th": "กรุณาปล่อยฉันไป",
+    "zh": "请让我走。",
+    "ja": "どうか行かせてください。",
+    "ko": "제발 가게 해 주세요.",
+    "hi": "कृपया मुझे जाने दो।",
+    "ar": "من فضلك دعني أذهب.",
+    "ru": "Пожалуйста, отпусти меня.",
+    "tr": "Lütfen gitmeme izin ver."
    }
   },
   {
@@ -562,6 +783,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Das ist das Buch seiner Mutter.",
+    "en": "That is his mother's book.",
+    "vi": "Đó là sách của mẹ anh ấy.",
+    "es": "Es el libro de su madre.",
+    "pt": "É o livro da mãe dele.",
+    "fr": "C'est le livre de sa mère.",
+    "id": "Itu buku ibunya.",
+    "th": "นั่นคือหนังสือของแม่ของเขา",
+    "zh": "那是他妈妈的书。",
+    "ja": "それは彼の母親の本です。",
+    "ko": "그건 그의 어머니 책이에요.",
+    "hi": "वह उसकी माँ की किताब है।",
+    "ar": "هذا كتاب أمه.",
+    "ru": "Это книга его матери.",
+    "tr": "Bu onun annesinin kitabı."
    }
   },
   {
@@ -601,6 +839,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Das ist genau das, was ich wollte.",
+    "en": "That is exactly what I wanted.",
+    "vi": "Đó chính xác là điều tôi muốn.",
+    "es": "Eso es exactamente lo que quería.",
+    "pt": "Isso é exatamente o que eu queria.",
+    "fr": "C'est exactement ce que je voulais.",
+    "id": "Itu persis yang saya inginkan.",
+    "th": "นั่นคือสิ่งที่ฉันต้องการพอดี",
+    "zh": "那正是我想要的。",
+    "ja": "それはまさに私が欲しかったものです。",
+    "ko": "그건 제가 원하던 바로 그거예요.",
+    "hi": "यही तो मैं चाहता था।",
+    "ar": "هذا بالضبط ما أردته.",
+    "ru": "Это именно то, что я хотел.",
+    "tr": "Tam istediğim şey bu."
    }
   },
   {
@@ -640,6 +895,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Das Wasser ist klar.",
+    "en": "The water is clear.",
+    "vi": "Nước trong.",
+    "es": "El agua está clara.",
+    "pt": "A água está limpa.",
+    "fr": "L'eau est claire.",
+    "id": "Airnya jernih.",
+    "th": "น้ำใส",
+    "zh": "水很清澈。",
+    "ja": "水は澄んでいます。",
+    "ko": "물이 맑아요.",
+    "hi": "पानी साफ़ है।",
+    "ar": "الماء صافٍ.",
+    "ru": "Вода прозрачная.",
+    "tr": "Su berrak."
    }
   },
   {
@@ -680,6 +952,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Das ist ein schönes Haus.",
+    "en": "That is a beautiful house.",
+    "vi": "Đó là một ngôi nhà đẹp.",
+    "es": "Es una casa bonita.",
+    "pt": "É uma casa bonita.",
+    "fr": "C'est une belle maison.",
+    "id": "Itu rumah yang indah.",
+    "th": "นั่นเป็นบ้านที่สวย",
+    "zh": "那是一栋漂亮的房子。",
+    "ja": "それは美しい家です。",
+    "ko": "그건 아름다운 집이에요.",
+    "hi": "वह एक सुंदर घर है।",
+    "ar": "هذا بيت جميل.",
+    "ru": "Это красивый дом.",
+    "tr": "Bu güzel bir ev."
    }
   },
   {
@@ -721,6 +1010,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Heute ist ein schöner Tag.",
+    "en": "Today is a nice day.",
+    "vi": "Hôm nay là một ngày đẹp.",
+    "es": "Hoy es un día bonito.",
+    "pt": "Hoje é um dia bonito.",
+    "fr": "Aujourd'hui est une belle journée.",
+    "id": "Hari ini adalah hari yang indah.",
+    "th": "วันนี้เป็นวันที่ดี",
+    "zh": "今天是美好的一天。",
+    "ja": "今日はいい日です。",
+    "ko": "오늘은 좋은 날이에요.",
+    "hi": "आज अच्छा दिन है।",
+    "ar": "اليوم يوم جميل.",
+    "ru": "Сегодня хороший день.",
+    "tr": "Bugün güzel bir gün."
    }
   },
   {
@@ -762,6 +1068,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ich habe viel Liebe für meine Familie.",
+    "en": "I have a lot of love for my family.",
+    "vi": "Tôi có nhiều tình yêu dành cho gia đình.",
+    "es": "Tengo mucho amor por mi familia.",
+    "pt": "Tenho muito amor pela minha família.",
+    "fr": "J'ai beaucoup d'amour pour ma famille.",
+    "id": "Saya sangat mencintai keluarga saya.",
+    "th": "ฉันมีความรักมากมายให้ครอบครัว",
+    "zh": "我很爱我的家人。",
+    "ja": "私は家族への愛がたくさんあります。",
+    "ko": "저는 가족을 많이 사랑해요.",
+    "hi": "मुझे अपने परिवार से बहुत प्यार है।",
+    "ar": "لدي حب كبير لعائلتي.",
+    "ru": "У меня много любви к моей семье.",
+    "tr": "Ailem için çok sevgim var."
    }
   },
   {
@@ -801,6 +1124,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Jemand hat an der Tür geklopft.",
+    "en": "Someone knocked at the door.",
+    "vi": "Ai đó đã gõ cửa.",
+    "es": "Alguien tocó a la puerta.",
+    "pt": "Alguém bateu na porta.",
+    "fr": "Quelqu'un a frappé à la porte.",
+    "id": "Seseorang mengetuk pintu.",
+    "th": "มีคนเคาะประตู",
+    "zh": "有人敲门。",
+    "ja": "誰かがドアをノックしました。",
+    "ko": "누군가 문을 두드렸어요.",
+    "hi": "किसी ने दरवाज़ा खटखटाया।",
+    "ar": "طرق أحدهم الباب.",
+    "ru": "Кто-то постучал в дверь.",
+    "tr": "Biri kapıyı çaldı."
    }
   },
   {
@@ -840,6 +1180,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ich trinke Kaffee ohne Zucker.",
+    "en": "I drink coffee without sugar.",
+    "vi": "Tôi uống cà phê không đường.",
+    "es": "Bebo café sin azúcar.",
+    "pt": "Bebo café sem açúcar.",
+    "fr": "Je bois du café sans sucre.",
+    "id": "Saya minum kopi tanpa gula.",
+    "th": "ฉันดื่มกาแฟไม่ใส่น้ำตาล",
+    "zh": "我喝不加糖的咖啡。",
+    "ja": "私は砂糖なしでコーヒーを飲みます。",
+    "ko": "저는 설탕 없이 커피를 마셔요.",
+    "hi": "मैं बिना चीनी की कॉफ़ी पीता हूँ।",
+    "ar": "أشرب القهوة بدون سكر.",
+    "ru": "Я пью кофе без сахара.",
+    "tr": "Şekersiz kahve içerim."
    }
   },
   {
@@ -881,6 +1238,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "de": "Das ist meiner.",
+    "en": "That is mine.",
+    "vi": "Đó là của tôi.",
+    "es": "Eso es mío.",
+    "pt": "Isso é meu.",
+    "fr": "C'est le mien.",
+    "id": "Itu milikku.",
+    "th": "นั่นเป็นของฉัน",
+    "zh": "那是我的。",
+    "ja": "それは私のものです。",
+    "ko": "그건 제 거예요.",
+    "hi": "वह मेरा है।",
+    "ar": "هذا لي.",
+    "ru": "Это моё.",
+    "tr": "Bu benimki."
    }
   },
   {
@@ -920,6 +1294,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ich kann meine Schlüssel nicht finden.",
+    "en": "I can't find my keys.",
+    "vi": "Tôi không tìm thấy chìa khóa.",
+    "es": "No puedo encontrar mis llaves.",
+    "pt": "Não consigo encontrar minhas chaves.",
+    "fr": "Je ne trouve pas mes clés.",
+    "id": "Saya tidak bisa menemukan kunci saya.",
+    "th": "ฉันหาลูกกุญแจไม่เจอ",
+    "zh": "我找不到我的钥匙。",
+    "ja": "鍵が見つかりません。",
+    "ko": "열쇠를 찾을 수 없어요.",
+    "hi": "मुझे मेरी चाबियाँ नहीं मिल रही हैं।",
+    "ar": "لا أستطيع العثور على مفاتيحي.",
+    "ru": "Я не могу найти свои ключи.",
+    "tr": "Anahtarlarımı bulamıyorum."
    }
   },
   {
@@ -962,6 +1353,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Das Paar sitzt im Park.",
+    "en": "The couple is sitting in the park.",
+    "vi": "Cặp đôi ngồi trong công viên.",
+    "es": "La pareja está sentada en el parque.",
+    "pt": "O casal está sentado no parque.",
+    "fr": "Le couple est assis dans le parc.",
+    "id": "Pasangan itu duduk di taman.",
+    "th": "คู่รักนั่งอยู่ในสวน",
+    "zh": "那对情侣坐在公园里。",
+    "ja": "そのカップルは公園に座っています。",
+    "ko": "그 커플은 공원에 앉아 있어요.",
+    "hi": "जोड़ा पार्क में बैठा है।",
+    "ar": "الزوجان يجلسان في الحديقة.",
+    "ru": "Пара сидит в парке.",
+    "tr": "Çift parkta oturuyor."
    }
   },
   {
@@ -1001,6 +1409,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Das ist gar nicht schwer.",
+    "en": "That is not hard at all.",
+    "vi": "Điều đó không khó chút nào.",
+    "es": "Eso no es nada difícil.",
+    "pt": "Isso não é nada difícil.",
+    "fr": "Ce n'est pas difficile du tout.",
+    "id": "Itu sama sekali tidak sulit.",
+    "th": "นั่นไม่ยากเลย",
+    "zh": "那一点也不难。",
+    "ja": "それは全然難しくありません。",
+    "ko": "그건 전혀 어렵지 않아요.",
+    "hi": "वह बिल्कुल भी मुश्किल नहीं है।",
+    "ar": "هذا ليس صعبًا أبدًا.",
+    "ru": "Это совсем не трудно.",
+    "tr": "Bu hiç zor değil."
    }
   },
   {
@@ -1042,6 +1467,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Bitte halte die Ordnung ein.",
+    "en": "Please keep the order.",
+    "vi": "Xin hãy giữ trật tự.",
+    "es": "Por favor, mantén el orden.",
+    "pt": "Por favor, mantenha a ordem.",
+    "fr": "S'il te plaît, garde l'ordre.",
+    "id": "Tolong jaga ketertiban.",
+    "th": "กรุณารักษาความเป็นระเบียบ",
+    "zh": "请保持秩序。",
+    "ja": "秩序を守ってください。",
+    "ko": "질서를 지켜 주세요.",
+    "hi": "कृपया व्यवस्था बनाए रखें।",
+    "ar": "من فضلك حافظ على النظام.",
+    "ru": "Пожалуйста, соблюдай порядок.",
+    "tr": "Lütfen düzeni koru."
    }
   },
   {
@@ -1081,6 +1523,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Wegen des Regens bleiben wir zu Hause.",
+    "en": "Because of the rain we stay at home.",
+    "vi": "Vì mưa nên chúng ta ở nhà.",
+    "es": "Por la lluvia nos quedamos en casa.",
+    "pt": "Por causa da chuva, ficamos em casa.",
+    "fr": "À cause de la pluie, nous restons à la maison.",
+    "id": "Karena hujan, kita tinggal di rumah.",
+    "th": "เพราะฝนตก เราจึงอยู่บ้าน",
+    "zh": "因为下雨，我们待在家里。",
+    "ja": "雨のため、家にいます。",
+    "ko": "비 때문에 집에 있어요.",
+    "hi": "बारिश के कारण हम घर पर रहते हैं।",
+    "ar": "بسبب المطر نبقى في البيت.",
+    "ru": "Из-за дождя мы остаёмся дома.",
+    "tr": "Yağmur yüzünden evde kalıyoruz."
    }
   },
   {
@@ -1121,6 +1580,23 @@
      5
     ],
     "wikt": "từ loại adj ↔ pron/det/adv"
+   },
+   "exTr": {
+    "de": "Ich habe viel Geld.",
+    "en": "I have a lot of money.",
+    "vi": "Tôi có nhiều tiền.",
+    "es": "Tengo mucho dinero.",
+    "pt": "Tenho muito dinheiro.",
+    "fr": "J'ai beaucoup d'argent.",
+    "id": "Saya punya banyak uang.",
+    "th": "ฉันมีเงินเยอะ",
+    "zh": "我有很多钱。",
+    "ja": "私はお金をたくさん持っています。",
+    "ko": "저는 돈이 많아요.",
+    "hi": "मेरे पास बहुत पैसे हैं।",
+    "ar": "لدي مال كثير.",
+    "ru": "У меня много денег.",
+    "tr": "Çok param var."
    }
   },
   {
@@ -1160,6 +1636,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Unser Haus ist groß.",
+    "en": "Our house is big.",
+    "vi": "Nhà của chúng ta lớn.",
+    "es": "Nuestra casa es grande.",
+    "pt": "Nossa casa é grande.",
+    "fr": "Notre maison est grande.",
+    "id": "Rumah kami besar.",
+    "th": "บ้านของเราใหญ่",
+    "zh": "我们的房子很大。",
+    "ja": "私たちの家は大きいです。",
+    "ko": "우리 집은 커요.",
+    "hi": "हमारा घर बड़ा है।",
+    "ar": "بيتنا كبير.",
+    "ru": "Наш дом большой.",
+    "tr": "Evimiz büyük."
    }
   }
  ]

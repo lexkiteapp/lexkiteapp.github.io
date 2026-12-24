@@ -49,7 +49,24 @@
      5
     ]
    },
-   "rank": 34230
+   "rank": 34230,
+   "exTr": {
+    "ko": "그녀는 하이힐을 신었어요.",
+    "en": "She wore high heels.",
+    "vi": "Cô ấy đi giày cao gót.",
+    "es": "Ella llevaba tacones altos.",
+    "pt": "Ela usou salto alto.",
+    "fr": "Elle portait des talons hauts.",
+    "de": "Sie trug hohe Absätze.",
+    "id": "Dia memakai sepatu hak tinggi.",
+    "th": "เธอใส่รองเท้าส้นสูง",
+    "zh": "她穿了高跟鞋。",
+    "ja": "彼女はハイヒールを履いていました。",
+    "hi": "उसने ऊँची एड़ी के जूते पहने थे।",
+    "ar": "ارتدت حذاءً بكعب عالٍ.",
+    "ru": "Она надела туфли на высоком каблуке.",
+    "tr": "Yüksek topuklu ayakkabı giydi."
+   }
   },
   {
    "word": "끼다",
@@ -93,7 +110,24 @@
      5
     ]
    },
-   "rank": 35053
+   "rank": 35053,
+   "exTr": {
+    "ko": "손가락에 반지를 꼈어요.",
+    "en": "I put a ring on my finger.",
+    "vi": "Tôi đeo nhẫn vào ngón tay.",
+    "es": "Me puse un anillo en el dedo.",
+    "pt": "Coloquei um anel no dedo.",
+    "fr": "J'ai mis une bague à mon doigt.",
+    "de": "Ich steckte mir einen Ring an den Finger.",
+    "id": "Saya memakai cincin di jari.",
+    "th": "ฉันสวมแหวนที่นิ้ว",
+    "zh": "我把戒指戴在手指上。",
+    "ja": "指に指輪をはめました。",
+    "hi": "मैंने उंगली में अंगूठी पहनी।",
+    "ar": "وضعت خاتمًا في إصبعي.",
+    "ru": "Я надел кольцо на палец.",
+    "tr": "Parmağıma yüzük taktım."
+   }
   },
   {
    "word": "힘",
@@ -136,6 +170,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "힘이 필요해요.",
+    "en": "I need strength.",
+    "vi": "Tôi cần sức mạnh.",
+    "es": "Necesito fuerza.",
+    "pt": "Preciso de força.",
+    "fr": "J'ai besoin de force.",
+    "de": "Ich brauche Kraft.",
+    "id": "Saya butuh kekuatan.",
+    "th": "ฉันต้องการกำลัง",
+    "zh": "我需要力量。",
+    "ja": "力が必要です。",
+    "hi": "मुझे ताकत चाहिए।",
+    "ar": "أحتاج إلى القوة.",
+    "ru": "Мне нужна сила.",
+    "tr": "Güce ihtiyacım var."
    }
   },
   {
@@ -180,7 +231,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 42648
+   "rank": 42648,
+   "exTr": {
+    "ko": "위생에 신경을 써요.",
+    "en": "I pay attention to hygiene.",
+    "vi": "Tôi chú ý đến vệ sinh.",
+    "es": "Presto atención a la higiene.",
+    "pt": "Presto atenção à higiene.",
+    "fr": "Je fais attention à l'hygiène.",
+    "de": "Ich achte auf Hygiene.",
+    "id": "Saya memperhatikan kebersihan.",
+    "th": "ฉันใส่ใจเรื่องสุขอนามัย",
+    "zh": "我注意卫生。",
+    "ja": "衛生に気をつけています。",
+    "hi": "मैं स्वच्छता पर ध्यान देता हूँ।",
+    "ar": "أهتم بالنظافة.",
+    "ru": "Я слежу за гигиеной.",
+    "tr": "Hijyene dikkat ederim."
+   }
   },
   {
    "word": "증명서",
@@ -224,6 +292,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "ko": "증명서가 필요해요.",
+    "en": "I need a certificate.",
+    "vi": "Tôi cần giấy chứng nhận.",
+    "es": "Necesito un certificado.",
+    "pt": "Preciso de um certificado.",
+    "fr": "J'ai besoin d'un certificat.",
+    "de": "Ich brauche eine Bescheinigung.",
+    "id": "Saya butuh sertifikat.",
+    "th": "ฉันต้องการใบรับรอง",
+    "zh": "我需要一份证明书。",
+    "ja": "証明書が必要です。",
+    "hi": "मुझे प्रमाणपत्र चाहिए।",
+    "ar": "أحتاج إلى شهادة.",
+    "ru": "Мне нужен сертификат.",
+    "tr": "Bir sertifikaya ihtiyacım var."
    }
   },
   {
@@ -269,7 +354,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 48354
+   "rank": 48354,
+   "exTr": {
+    "ko": "상황이 이래요.",
+    "en": "This is how the situation is.",
+    "vi": "Tình hình là như vậy.",
+    "es": "Así está la situación.",
+    "pt": "A situação é assim.",
+    "fr": "La situation est ainsi.",
+    "de": "So ist die Situation.",
+    "id": "Situasinya seperti ini.",
+    "th": "สถานการณ์เป็นแบบนี้",
+    "zh": "情况就是这样。",
+    "ja": "状況はこのようなものです。",
+    "hi": "स्थिति ऐसी है।",
+    "ar": "هكذا هو الوضع.",
+    "ru": "Ситуация такова.",
+    "tr": "Durum böyle."
+   }
   },
   {
    "word": "포화도",
@@ -312,7 +414,24 @@
      5
     ]
    },
-   "rank": 50072
+   "rank": 50072,
+   "exTr": {
+    "ko": "혈액의 산소 포화도를 재요.",
+    "en": "They measure blood oxygen saturation.",
+    "vi": "Họ đo độ bão hòa oxy trong máu.",
+    "es": "Miden la saturación de oxígeno en la sangre.",
+    "pt": "Medem a saturação de oxigênio no sangue.",
+    "fr": "On mesure la saturation en oxygène du sang.",
+    "de": "Man misst die Sauerstoffsättigung des Blutes.",
+    "id": "Mereka mengukur saturasi oksigen darah.",
+    "th": "พวกเขาวัดค่าความอิ่มตัวของออกซิเจนในเลือด",
+    "zh": "他们测量血液的氧饱和度。",
+    "ja": "血液の酸素飽和度を測ります。",
+    "hi": "वे रक्त में ऑक्सीजन संतृप्ति मापते हैं।",
+    "ar": "يقيسون تشبع الأكسجين في الدم.",
+    "ru": "Измеряют насыщение крови кислородом.",
+    "tr": "Kandaki oksijen doygunluğunu ölçerler."
+   }
   },
   {
    "word": "야전",
@@ -355,7 +474,24 @@
      5
     ]
    },
-   "rank": 52045
+   "rank": 52045,
+   "exTr": {
+    "ko": "군인들이 야전 훈련을 해요.",
+    "en": "The soldiers are doing field training.",
+    "vi": "Các binh sĩ đang huấn luyện dã chiến.",
+    "es": "Los soldados hacen entrenamiento de campo.",
+    "pt": "Os soldados fazem treinamento de campo.",
+    "fr": "Les soldats font un entraînement sur le terrain.",
+    "de": "Die Soldaten machen eine Feldübung.",
+    "id": "Para tentara melakukan latihan lapangan.",
+    "th": "ทหารกำลังฝึกภาคสนาม",
+    "zh": "士兵们在进行野外训练。",
+    "ja": "兵士たちが野外訓練をしています。",
+    "hi": "सैनिक मैदानी प्रशिक्षण कर रहे हैं।",
+    "ar": "يقوم الجنود بتدريب ميداني.",
+    "ru": "Солдаты проводят полевые учения.",
+    "tr": "Askerler saha eğitimi yapıyor."
+   }
   },
   {
    "word": "클라우드",
@@ -397,7 +533,24 @@
      5
     ]
    },
-   "rank": 53420
+   "rank": 53420,
+   "exTr": {
+    "ko": "클라우드 서비스를 이용해요.",
+    "en": "I use cloud services.",
+    "vi": "Tôi sử dụng dịch vụ đám mây.",
+    "es": "Uso servicios en la nube.",
+    "pt": "Uso serviços em nuvem.",
+    "fr": "J'utilise des services cloud.",
+    "de": "Ich nutze Cloud-Dienste.",
+    "id": "Saya menggunakan layanan komputasi awan.",
+    "th": "ฉันใช้บริการคลาวด์",
+    "zh": "我使用云服务。",
+    "ja": "クラウドサービスを利用しています。",
+    "hi": "मैं क्लाउड सेवाओं का उपयोग करता हूँ।",
+    "ar": "أستخدم خدمات سحابية.",
+    "ru": "Я пользуюсь облачными сервисами.",
+    "tr": "Bulut hizmetleri kullanıyorum."
+   }
   },
   {
    "word": "혼전",
@@ -440,7 +593,24 @@
      5
     ]
    },
-   "rank": 53518
+   "rank": 53518,
+   "exTr": {
+    "ko": "그들은 혼전 계약을 맺었어요.",
+    "en": "They signed a prenuptial agreement.",
+    "vi": "Họ đã ký hợp đồng tiền hôn nhân.",
+    "es": "Firmaron un acuerdo prenupcial.",
+    "pt": "Eles assinaram um acordo pré-nupcial.",
+    "fr": "Ils ont signé un contrat prénuptial.",
+    "de": "Sie haben einen Ehevertrag unterschrieben.",
+    "id": "Mereka menandatangani perjanjian pranikah.",
+    "th": "พวกเขาเซ็นสัญญาก่อนแต่งงาน",
+    "zh": "他们签订了婚前协议。",
+    "ja": "彼らは婚前契約を結びました。",
+    "hi": "उन्होंने विवाह-पूर्व समझौता किया।",
+    "ar": "وقعوا اتفاقية ما قبل الزواج.",
+    "ru": "Они заключили брачный договор.",
+    "tr": "Evlilik öncesi sözleşme imzaladılar."
+   }
   },
   {
    "word": "내키다",
@@ -484,7 +654,24 @@
      5
     ]
    },
-   "rank": 54894
+   "rank": 54894,
+   "exTr": {
+    "ko": "그 일은 내키지 않아요.",
+    "en": "I don't feel like doing that work.",
+    "vi": "Tôi không muốn làm việc đó.",
+    "es": "No me apetece hacer ese trabajo.",
+    "pt": "Não estou com vontade de fazer esse trabalho.",
+    "fr": "Je n'ai pas envie de faire ce travail.",
+    "de": "Ich habe keine Lust, diese Arbeit zu machen.",
+    "id": "Saya tidak ingin mengerjakan pekerjaan itu.",
+    "th": "ฉันไม่อยากทำงานนั้น",
+    "zh": "我不想做那项工作。",
+    "ja": "その仕事はやりたくありません。",
+    "hi": "मेरा वह काम करने का मन नहीं है।",
+    "ar": "لا أرغب في القيام بذلك العمل.",
+    "ru": "Мне не хочется делать эту работу.",
+    "tr": "O işi yapmak istemiyorum."
+   }
   },
   {
    "word": "레시피",
@@ -527,7 +714,24 @@
      5
     ]
    },
-   "rank": 55429
+   "rank": 55429,
+   "exTr": {
+    "ko": "레시피를 따라 요리를 만들었어요.",
+    "en": "I made the dish following the recipe.",
+    "vi": "Tôi đã nấu món ăn theo công thức.",
+    "es": "Preparé el plato siguiendo la receta.",
+    "pt": "Preparei o prato seguindo a receita.",
+    "fr": "J'ai préparé le plat en suivant la recette.",
+    "de": "Ich habe das Gericht nach dem Rezept gekocht.",
+    "id": "Saya memasak hidangan itu mengikuti resepnya.",
+    "th": "ฉันทำอาหารตามสูตร",
+    "zh": "我按照食谱做了这道菜。",
+    "ja": "レシピに沿って料理を作りました。",
+    "hi": "मैंने रेसिपी के अनुसार खाना बनाया।",
+    "ar": "طبخت الطبق باتباع الوصفة.",
+    "ru": "Я приготовил блюдо по рецепту.",
+    "tr": "Yemeği tarife göre yaptım."
+   }
   },
   {
    "word": "재미없다",
@@ -571,7 +775,24 @@
      5
     ]
    },
-   "rank": 55516
+   "rank": 55516,
+   "exTr": {
+    "ko": "그 영화는 재미없지 않아요?",
+    "en": "Isn't that movie boring?",
+    "vi": "Bộ phim đó chẳng chán sao?",
+    "es": "¿Esa película no es aburrida?",
+    "pt": "Esse filme não é chato?",
+    "fr": "Ce film n'est-il pas ennuyeux ?",
+    "de": "Ist dieser Film nicht langweilig?",
+    "id": "Bukankah film itu membosankan?",
+    "th": "หนังเรื่องนั้นไม่น่าเบื่อเหรอ?",
+    "zh": "那部电影不是很无聊吗？",
+    "ja": "あの映画はつまらなくないですか。",
+    "hi": "क्या वह फिल्म बोरिंग नहीं है।",
+    "ar": "أليس ذلك الفيلم مملاً؟",
+    "ru": "Разве этот фильм не скучный?",
+    "tr": "O film sıkıcı değil mi?"
+   }
   },
   {
    "word": "아깝다",
@@ -615,7 +836,24 @@
      5
     ]
    },
-   "rank": 55528
+   "rank": 55528,
+   "exTr": {
+    "ko": "시간이 아까워요.",
+    "en": "It is a pity to waste the time.",
+    "vi": "Thật tiếc thời gian.",
+    "es": "Es una pena desperdiciar el tiempo.",
+    "pt": "É uma pena desperdiçar o tempo.",
+    "fr": "C'est dommage de perdre du temps.",
+    "de": "Es ist schade um die Zeit.",
+    "id": "Sayang sekali membuang waktu.",
+    "th": "น่าเสียดายเวลา",
+    "zh": "浪费时间太可惜了。",
+    "ja": "時間がもったいないです。",
+    "hi": "समय बर्बाद करना अफ़सोस की बात है।",
+    "ar": "من المؤسف إضاعة الوقت.",
+    "ru": "Жаль тратить время.",
+    "tr": "Zamana yazık."
+   }
   },
   {
    "word": "버전",
@@ -657,7 +895,24 @@
      5
     ]
    },
-   "rank": 55789
+   "rank": 55789,
+   "exTr": {
+    "ko": "새 버전이 나왔어요.",
+    "en": "A new version has come out.",
+    "vi": "Phiên bản mới đã ra mắt.",
+    "es": "Ha salido una nueva versión.",
+    "pt": "Uma nova versão foi lançada.",
+    "fr": "Une nouvelle version est sortie.",
+    "de": "Eine neue Version ist erschienen.",
+    "id": "Versi baru telah dirilis.",
+    "th": "เวอร์ชันใหม่ออกมาแล้ว",
+    "zh": "新版本已经发布了。",
+    "ja": "新しいバージョンが出ました。",
+    "hi": "नया संस्करण आ गया है।",
+    "ar": "صدر إصدار جديد.",
+    "ru": "Вышла новая версия.",
+    "tr": "Yeni bir sürüm çıktı."
+   }
   },
   {
    "word": "부탁하다",
@@ -702,7 +957,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 56381
+   "rank": 56381,
+   "exTr": {
+    "ko": "도와달라고 부탁했어요.",
+    "en": "I asked for help.",
+    "vi": "Tôi đã nhờ giúp đỡ.",
+    "es": "Pedí ayuda.",
+    "pt": "Pedi ajuda.",
+    "fr": "J'ai demandé de l'aide.",
+    "de": "Ich habe um Hilfe gebeten.",
+    "id": "Saya meminta bantuan.",
+    "th": "ฉันขอความช่วยเหลือ",
+    "zh": "我请求了帮助。",
+    "ja": "助けをお願いしました。",
+    "hi": "मैंने मदद मांगी।",
+    "ar": "طلبت المساعدة.",
+    "ru": "Я попросил о помощи.",
+    "tr": "Yardım istedim."
+   }
   }
  ]
 }

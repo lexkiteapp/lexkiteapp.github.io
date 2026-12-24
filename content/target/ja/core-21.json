@@ -53,6 +53,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "みんなは平等です。",
+    "en": "Everyone is equal.",
+    "vi": "Mọi người đều bình đẳng.",
+    "es": "Todos son iguales.",
+    "pt": "Todos são iguais.",
+    "fr": "Tout le monde est égal.",
+    "de": "Alle sind gleich.",
+    "id": "Semua orang setara.",
+    "th": "ทุกคนเท่าเทียมกัน",
+    "zh": "人人平等。",
+    "ko": "모두 평등해요.",
+    "hi": "सभी बराबर हैं।",
+    "ar": "الجميع متساوون.",
+    "ru": "Все равны.",
+    "tr": "Herkes eşittir."
    }
   },
   {
@@ -99,6 +116,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "先行研究を読みました。",
+    "en": "I read prior research.",
+    "vi": "Tôi đã đọc nghiên cứu trước đây.",
+    "es": "Leí investigaciones previas.",
+    "pt": "Li pesquisas anteriores.",
+    "fr": "J'ai lu des recherches antérieures.",
+    "de": "Ich habe frühere Forschung gelesen.",
+    "id": "Saya membaca penelitian terdahulu.",
+    "th": "ฉันอ่านงานวิจัยก่อนหน้าแล้ว",
+    "zh": "我读了先行研究。",
+    "ko": "선행 연구를 읽었어요.",
+    "hi": "मैंने पूर्व शोध पढ़ा।",
+    "ar": "قرأت الأبحاث السابقة.",
+    "ru": "Я прочитал предыдущие исследования.",
+    "tr": "Önceki araştırmaları okudum."
    }
   },
   {
@@ -143,6 +177,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この問題を分解します。",
+    "en": "I will break down this problem.",
+    "vi": "Tôi sẽ phân tích vấn đề này.",
+    "es": "Desglosaré este problema.",
+    "pt": "Vou decompor este problema.",
+    "fr": "Je vais décomposer ce problème.",
+    "de": "Ich werde dieses Problem zerlegen.",
+    "id": "Saya akan menguraikan masalah ini.",
+    "th": "ฉันจะแยกปัญหานี้ออกเป็นส่วน ๆ",
+    "zh": "我来分解这个问题。",
+    "ko": "이 문제를 분해하겠어요.",
+    "hi": "मैं इस समस्या को तोड़कर समझूँगा।",
+    "ar": "سأفكك هذه المشكلة.",
+    "ru": "Я разберу эту проблему по частям.",
+    "tr": "Bu sorunu parçalara ayıracağım."
    }
   },
   {
@@ -190,6 +241,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "庭を掘ります。",
+    "en": "I dig the garden.",
+    "vi": "Tôi đào vườn.",
+    "es": "Cavo el jardín.",
+    "pt": "Cavo o jardim.",
+    "fr": "Je creuse le jardin.",
+    "de": "Ich grabe im Garten.",
+    "id": "Saya menggali kebun.",
+    "th": "ฉันขุดสวน",
+    "zh": "我挖花园。",
+    "ko": "정원을 파요.",
+    "hi": "मैं बगीचा खोदता हूँ।",
+    "ar": "أحفر الحديقة.",
+    "ru": "Я копаю сад.",
+    "tr": "Bahçeyi kazıyorum."
    }
   },
   {
@@ -237,6 +305,23 @@
     "pitchAi": 0,
     "pitchSrc": "ojt",
     "wikt": "cách đọc めした ↔ もっか"
+   },
+   "exTr": {
+    "ja": "目下、忙しいです。",
+    "en": "I am busy at present.",
+    "vi": "Hiện tại tôi đang bận.",
+    "es": "Estoy ocupado en este momento.",
+    "pt": "Estou ocupado no momento.",
+    "fr": "Je suis occupé en ce moment.",
+    "de": "Ich bin zurzeit beschäftigt.",
+    "id": "Saat ini saya sibuk.",
+    "th": "ตอนนี้ฉันยุ่งอยู่",
+    "zh": "目前我很忙。",
+    "ko": "현재 바빠요.",
+    "hi": "मैं इस समय व्यस्त हूँ।",
+    "ar": "أنا مشغول في الوقت الحالي.",
+    "ru": "Сейчас я занят.",
+    "tr": "Şu anda meşgulüm."
    }
   },
   {
@@ -281,6 +366,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この原典を読んでいます。",
+    "en": "I am reading this original source.",
+    "vi": "Tôi đang đọc nguyên tác này.",
+    "es": "Estoy leyendo esta fuente original.",
+    "pt": "Estou lendo esta fonte original.",
+    "fr": "Je lis cette source originale.",
+    "de": "Ich lese diese Originalquelle.",
+    "id": "Saya membaca sumber asli ini.",
+    "th": "ฉันกำลังอ่านต้นฉบับนี้",
+    "zh": "我正在读这部原典。",
+    "ko": "이 원전을 읽고 있어요.",
+    "hi": "मैं यह मूल स्रोत पढ़ रहा हूँ।",
+    "ar": "أقرأ هذا المصدر الأصلي.",
+    "ru": "Я читаю этот первоисточник.",
+    "tr": "Bu özgün kaynağı okuyorum."
    }
   },
   {
@@ -325,6 +427,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "後退しないでください。",
+    "en": "Please do not retreat.",
+    "vi": "Xin đừng rút lui.",
+    "es": "Por favor, no se retire.",
+    "pt": "Por favor, não recue.",
+    "fr": "Veuillez ne pas reculer.",
+    "de": "Bitte ziehen Sie sich nicht zurück.",
+    "id": "Tolong jangan mundur.",
+    "th": "กรุณาอย่าถอย",
+    "zh": "请不要后退。",
+    "ko": "후퇴하지 마세요.",
+    "hi": "कृपया पीछे न हटें।",
+    "ar": "لا تتراجع من فضلك.",
+    "ru": "Пожалуйста, не отступайте.",
+    "tr": "Lütfen geri çekilmeyin."
    }
   },
   {
@@ -372,6 +491,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "新しい家が建ちました。",
+    "en": "A new house was built.",
+    "vi": "Một ngôi nhà mới đã được xây.",
+    "es": "Se construyó una casa nueva.",
+    "pt": "Uma casa nova foi construída.",
+    "fr": "Une nouvelle maison a été construite.",
+    "de": "Ein neues Haus wurde gebaut.",
+    "id": "Rumah baru telah dibangun.",
+    "th": "บ้านหลังใหม่สร้างเสร็จแล้ว",
+    "zh": "新房子建好了。",
+    "ko": "새 집이 지어졌어요.",
+    "hi": "नया घर बन गया है।",
+    "ar": "بُني منزل جديد.",
+    "ru": "Построен новый дом.",
+    "tr": "Yeni bir ev inşa edildi."
    }
   },
   {
@@ -418,6 +554,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼に添いました。",
+    "en": "I accompanied him.",
+    "vi": "Tôi đã đi cùng anh ấy.",
+    "es": "Lo acompañé.",
+    "pt": "Acompanhei-o.",
+    "fr": "Je l'ai accompagné.",
+    "de": "Ich begleitete ihn.",
+    "id": "Saya menemaninya.",
+    "th": "ฉันไปกับเขา",
+    "zh": "我陪伴了他。",
+    "ko": "그와 함께했어요.",
+    "hi": "मैं उसके साथ गया।",
+    "ar": "رافقته.",
+    "ru": "Я сопровождал его.",
+    "tr": "Ona eşlik ettim."
    }
   },
   {
@@ -462,6 +615,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "手を消毒してください。",
+    "en": "Please disinfect your hands.",
+    "vi": "Xin hãy khử trùng tay.",
+    "es": "Por favor, desinféctese las manos.",
+    "pt": "Por favor, desinfete as mãos.",
+    "fr": "Veuillez vous désinfecter les mains.",
+    "de": "Bitte desinfizieren Sie Ihre Hände.",
+    "id": "Tolong disinfeksi tangan Anda.",
+    "th": "กรุณาฆ่าเชื้อที่มือ",
+    "zh": "请给手消毒。",
+    "ko": "손을 소독해 주세요.",
+    "hi": "कृपया अपने हाथों को कीटाणुरहित कीजिए।",
+    "ar": "طهّر يديك من فضلك.",
+    "ru": "Пожалуйста, продезинфицируйте руки.",
+    "tr": "Lütfen ellerinizi dezenfekte edin."
    }
   },
   {
@@ -506,6 +676,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "遠方から来ました。",
+    "en": "I came from a distant place.",
+    "vi": "Tôi đến từ một nơi xa.",
+    "es": "Vine de un lugar lejano.",
+    "pt": "Vim de um lugar distante.",
+    "fr": "Je viens d'un endroit lointain.",
+    "de": "Ich kam von einem fernen Ort.",
+    "id": "Saya datang dari tempat yang jauh.",
+    "th": "ฉันมาจากที่ไกล",
+    "zh": "我从远方来。",
+    "ko": "먼 곳에서 왔어요.",
+    "hi": "मैं दूर स्थान से आया हूँ।",
+    "ar": "جئت من مكان بعيد.",
+    "ru": "Я приехал издалека.",
+    "tr": "Uzak bir yerden geldim."
    }
   },
   {
@@ -554,6 +741,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この場所で喫煙を禁じます。",
+    "en": "We prohibit smoking in this area.",
+    "vi": "Chúng tôi cấm hút thuốc ở khu vực này.",
+    "es": "Prohibimos fumar en esta zona.",
+    "pt": "Proibimos fumar nesta área.",
+    "fr": "Nous interdisons de fumer dans cette zone.",
+    "de": "Wir verbieten das Rauchen in diesem Bereich.",
+    "id": "Kami melarang merokok di area ini.",
+    "th": "เราห้ามสูบบุหรี่ในบริเวณนี้",
+    "zh": "我们禁止在此处吸烟。",
+    "ko": "이 장소에서 흡연을 금지해요.",
+    "hi": "हम इस क्षेत्र में धूम्रपान मना करते हैं।",
+    "ar": "نحظر التدخين في هذه المنطقة.",
+    "ru": "Мы запрещаем курение в этом месте.",
+    "tr": "Bu alanda sigara içmeyi yasaklıyoruz."
    }
   },
   {
@@ -600,6 +804,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼はいつも愚痴を言います。",
+    "en": "He always complains.",
+    "vi": "Anh ấy luôn than phiền.",
+    "es": "Él siempre se queja.",
+    "pt": "Ele sempre reclama.",
+    "fr": "Il se plaint toujours.",
+    "de": "Er beschwert sich immer.",
+    "id": "Dia selalu mengeluh.",
+    "th": "เขาบ่นเสมอ",
+    "zh": "他总是抱怨。",
+    "ko": "그는 항상 불평해요.",
+    "hi": "वह हमेशा शिकायत करता है।",
+    "ar": "إنه يشتكي دائمًا.",
+    "ru": "Он всегда жалуется.",
+    "tr": "O her zaman şikâyet eder."
    }
   },
   {
@@ -645,6 +866,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "日本の君主は天皇です。",
+    "en": "The monarch of Japan is the Emperor.",
+    "vi": "Quân chủ của Nhật Bản là Thiên hoàng.",
+    "es": "El monarca de Japón es el Emperador.",
+    "pt": "O monarca do Japão é o Imperador.",
+    "fr": "Le monarque du Japon est l'Empereur.",
+    "de": "Der Monarch Japans ist der Kaiser.",
+    "id": "Penguasa Jepang adalah Kaisar.",
+    "th": "กษัตริย์ของญี่ปุ่นคือจักรพรรดิ",
+    "zh": "日本的君主是天皇。",
+    "ko": "일본의 군주는 천황이에요.",
+    "hi": "जापान का राजा सम्राट है।",
+    "ar": "حاكم اليابان هو الإمبراطور.",
+    "ru": "Монарх Японии — император.",
+    "tr": "Japonya'nın hükümdarı İmparator'dur."
    }
   },
   {
@@ -691,6 +929,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は来月転任します。",
+    "en": "He will be transferred next month.",
+    "vi": "Anh ấy sẽ chuyển công tác vào tháng tới.",
+    "es": "Él será trasladado el próximo mes.",
+    "pt": "Ele será transferido no próximo mês.",
+    "fr": "Il sera muté le mois prochain.",
+    "de": "Er wird nächsten Monat versetzt.",
+    "id": "Dia akan dipindahkan bulan depan.",
+    "th": "เขาจะย้ายงานเดือนหน้า",
+    "zh": "他下个月调任。",
+    "ko": "그는 다음 달에 전근해요.",
+    "hi": "अगले महीने उसका तबादला होगा।",
+    "ar": "سيتم نقله الشهر المقبل.",
+    "ru": "В следующем месяце его переведут.",
+    "tr": "Gelecek ay tayini çıkacak."
    }
   },
   {
@@ -737,6 +992,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "株式市場の動向が気になります。",
+    "en": "I am concerned about the trends in the stock market.",
+    "vi": "Tôi quan tâm đến xu hướng thị trường chứng khoán.",
+    "es": "Me preocupan las tendencias del mercado de valores.",
+    "pt": "Preocupo-me com as tendências do mercado de ações.",
+    "fr": "Je m'inquiète des tendances du marché boursier.",
+    "de": "Ich mache mir Gedanken über die Trends am Aktienmarkt.",
+    "id": "Saya khawatir tentang tren pasar saham.",
+    "th": "ฉันกังวลเกี่ยวกับแนวโน้มตลาดหุ้น",
+    "zh": "我关心股市的动向。",
+    "ko": "주식 시장의 동향이 궁금해요.",
+    "hi": "मुझे शेयर बाज़ार के रुझानों की चिंता है।",
+    "ar": "أقلق بشأن اتجاهات سوق الأسهم.",
+    "ru": "Меня беспокоят тенденции на фондовом рынке.",
+    "tr": "Borsa eğilimleri beni düşündürüyor."
    }
   },
   {
@@ -783,6 +1055,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は研究志向が強いです。",
+    "en": "He has a strong research orientation.",
+    "vi": "Anh ấy có định hướng nghiên cứu mạnh.",
+    "es": "Él tiene una fuerte orientación investigadora.",
+    "pt": "Ele tem uma forte orientação para a pesquisa.",
+    "fr": "Il a une forte orientation vers la recherche.",
+    "de": "Er hat eine starke Forschungsorientierung.",
+    "id": "Dia memiliki orientasi penelitian yang kuat.",
+    "th": "เขามีแนวโน้มด้านการวิจัยอย่างแรงกล้า",
+    "zh": "他有很强的研究志向。",
+    "ko": "그는 연구 지향이 강해요.",
+    "hi": "उसकी शोध अभिरुचि प्रबल है।",
+    "ar": "لديه توجه بحثي قوي.",
+    "ru": "У него сильная исследовательская направленность.",
+    "tr": "Araştırma yönelimi güçlüdür."
    }
   },
   {
@@ -828,6 +1117,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この施設は新しく建てられました。",
+    "en": "This facility was newly built.",
+    "vi": "Cơ sở này mới được xây dựng.",
+    "es": "Esta instalación fue construida recientemente.",
+    "pt": "Esta instalação foi construída recentemente.",
+    "fr": "Cette installation a été nouvellement construite.",
+    "de": "Diese Einrichtung wurde neu gebaut.",
+    "id": "Fasilitas ini baru dibangun.",
+    "th": "สถานที่นี้สร้างขึ้นใหม่",
+    "zh": "这个设施是新建的。",
+    "ko": "이 시설은 새로 지어졌어요.",
+    "hi": "यह सुविधा नई बनाई गई है।",
+    "ar": "بُنيت هذه المنشأة حديثًا.",
+    "ru": "Это учреждение было недавно построено.",
+    "tr": "Bu tesis yeni inşa edildi."
    }
   },
   {
@@ -875,6 +1181,23 @@
     "spot": true,
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "今日の売上の上がりは良いです。",
+    "en": "Today's sales increase is good.",
+    "vi": "Doanh số hôm nay tăng tốt.",
+    "es": "El aumento de ventas de hoy es bueno.",
+    "pt": "O aumento das vendas de hoje é bom.",
+    "fr": "La hausse des ventes d'aujourd'hui est bonne.",
+    "de": "Der heutige Umsatzanstieg ist gut.",
+    "id": "Kenaikan penjualan hari ini bagus.",
+    "th": "ยอดขายวันนี้เพิ่มขึ้นดี",
+    "zh": "今天销售额增长很好。",
+    "ko": "오늘 매출 상승이 좋아요.",
+    "hi": "आज की बिक्री में वृद्धि अच्छी है।",
+    "ar": "زيادة مبيعات اليوم جيدة.",
+    "ru": "Сегодняшний рост продаж хороший.",
+    "tr": "Bugünkü satış artışı iyi."
    }
   },
   {
@@ -921,6 +1244,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この商品の扱いは注意が必要です。",
+    "en": "Handling this product requires caution.",
+    "vi": "Xử lý sản phẩm này cần thận trọng.",
+    "es": "Manipular este producto requiere precaución.",
+    "pt": "Manusear este produto requer cuidado.",
+    "fr": "La manipulation de ce produit exige de la prudence.",
+    "de": "Der Umgang mit diesem Produkt erfordert Vorsicht.",
+    "id": "Penanganan produk ini memerlukan kehati-hatian.",
+    "th": "การจัดการสินค้านี้ต้องระมัดระวัง",
+    "zh": "处理这个产品需要小心。",
+    "ko": "이 상품을 취급할 때는 주의가 필요해요.",
+    "hi": "इस उत्पाद को संभालने में सावधानी चाहिए।",
+    "ar": "يتطلب التعامل مع هذا المنتج الحذر.",
+    "ru": "Обращение с этим товаром требует осторожности.",
+    "tr": "Bu ürünün kullanımı dikkat gerektirir."
    }
   },
   {
@@ -965,6 +1305,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "計画は台無しになりました。",
+    "en": "The plan was ruined.",
+    "vi": "Kế hoạch đã hỏng bét.",
+    "es": "El plan se arruinó.",
+    "pt": "O plano foi arruinado.",
+    "fr": "Le plan a été ruiné.",
+    "de": "Der Plan war ruiniert.",
+    "id": "Rencananya berantakan.",
+    "th": "แผนพังหมดแล้ว",
+    "zh": "计划泡汤了。",
+    "ko": "계획은 엉망이 됐어요.",
+    "hi": "योजना बर्बाद हो गई।",
+    "ar": "فسدت الخطة.",
+    "ru": "План был испорчен.",
+    "tr": "Plan mahvoldu."
    }
   },
   {
@@ -1009,6 +1366,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この道具はペンの代用です。",
+    "en": "This tool is a substitute for a pen.",
+    "vi": "Dụng cụ này là vật thay thế cho bút.",
+    "es": "Esta herramienta es un sustituto de un bolígrafo.",
+    "pt": "Esta ferramenta é um substituto para uma caneta.",
+    "fr": "Cet outil est un substitut de stylo.",
+    "de": "Dieses Werkzeug ist ein Ersatz für einen Stift.",
+    "id": "Alat ini pengganti pena.",
+    "th": "เครื่องมือนี้ใช้แทนปากกา",
+    "zh": "这个工具是笔的替代品。",
+    "ko": "이 도구는 펜의 대용품이에요.",
+    "hi": "यह उपकरण कलम का विकल्प है।",
+    "ar": "هذه الأداة بديل عن القلم.",
+    "ru": "Этот инструмент — замена ручке.",
+    "tr": "Bu alet kalemin yerine geçer."
    }
   },
   {
@@ -1054,6 +1428,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "足し算は簡単です。",
+    "en": "Addition is easy.",
+    "vi": "Phép cộng rất dễ.",
+    "es": "La suma es fácil.",
+    "pt": "A adição é fácil.",
+    "fr": "L'addition est facile.",
+    "de": "Addition ist einfach.",
+    "id": "Penjumlahan itu mudah.",
+    "th": "การบวกง่าย",
+    "zh": "加法很简单。",
+    "ko": "덧셈은 쉬워요.",
+    "hi": "जोड़ आसान है।",
+    "ar": "الجمع سهل.",
+    "ru": "Сложение — это легко.",
+    "tr": "Toplama kolaydır."
    }
   },
   {
@@ -1100,6 +1491,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "今日は体がだるいです。",
+    "en": "I feel sluggish today.",
+    "vi": "Hôm nay tôi cảm thấy uể oải.",
+    "es": "Hoy me siento cansado.",
+    "pt": "Hoje me sinto mole.",
+    "fr": "Aujourd'hui, je me sens las.",
+    "de": "Heute fühle ich mich schlapp.",
+    "id": "Hari ini badan saya lemas.",
+    "th": "วันนี้ฉันรู้สึกอ่อนเพลีย",
+    "zh": "今天我身体乏力。",
+    "ko": "오늘 몸이 나른해요.",
+    "hi": "आज मुझे थकान महसूस हो रही है।",
+    "ar": "أشعر بالخمول اليوم.",
+    "ru": "Сегодня я чувствую вялость.",
+    "tr": "Bugün kendimi halsiz hissediyorum."
    }
   },
   {
@@ -1144,6 +1552,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は短大に通っています。",
+    "en": "He attends a junior college.",
+    "vi": "Anh ấy học ở trường cao đẳng ngắn hạn.",
+    "es": "Él asiste a una universidad de ciclo corto.",
+    "pt": "Ele frequenta uma faculdade de curta duração.",
+    "fr": "Il fréquente un collège universitaire de cycle court.",
+    "de": "Er besucht eine Kurzzeit-Hochschule.",
+    "id": "Dia kuliah di akademi dua tahun.",
+    "th": "เขาเรียนที่วิทยาลัยระยะสั้น",
+    "zh": "他就读于短期大学。",
+    "ko": "그는 단기 대학에 다녀요.",
+    "hi": "वह जूनियर कॉलेज में पढ़ता है।",
+    "ar": "يدرس في كلية قصيرة المدة.",
+    "ru": "Он учится в младшем колледже.",
+    "tr": "O bir ön lisans okuluna gidiyor."
    }
   },
   {
@@ -1189,6 +1614,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "知性は学習に必要です。",
+    "en": "Intelligence is necessary for learning.",
+    "vi": "Trí tuệ cần thiết cho việc học.",
+    "es": "La inteligencia es necesaria para aprender.",
+    "pt": "A inteligência é necessária para aprender.",
+    "fr": "L'intelligence est nécessaire à l'apprentissage.",
+    "de": "Intelligenz ist zum Lernen nötig.",
+    "id": "Kecerdasan diperlukan untuk belajar.",
+    "th": "สติปัญญาจำเป็นต่อการเรียนรู้",
+    "zh": "智力对学习是必要的。",
+    "ko": "지성은 학습에 필요해요.",
+    "hi": "बुद्धि सीखने के लिए आवश्यक है।",
+    "ar": "الذكاء ضروري للتعلم.",
+    "ru": "Интеллект необходим для обучения.",
+    "tr": "Zekâ öğrenme için gereklidir."
    }
   },
   {
@@ -1234,6 +1676,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "聴覚は音を聞く感覚です。",
+    "en": "Hearing is the sense of hearing.",
+    "vi": "Thính giác là giác quan nghe âm thanh.",
+    "es": "La audición es el sentido de oír.",
+    "pt": "A audição é o sentido de ouvir.",
+    "fr": "L'ouïe est le sens de l'audition.",
+    "de": "Das Gehör ist der Sinn des Hörens.",
+    "id": "Pendengaran adalah indra untuk mendengar.",
+    "th": "การได้ยินคือประสาทสัมผัสในการฟังเสียง",
+    "zh": "听觉是听声音的感觉。",
+    "ko": "청각은 소리를 듣는 감각이에요.",
+    "hi": "श्रवण सुनने की इंद्रिय है।",
+    "ar": "السمع هو حاسة سماع الصوت.",
+    "ru": "Слух — это чувство восприятия звука.",
+    "tr": "İşitme, sesi duyma duyusudur."
    }
   },
   {
@@ -1280,6 +1739,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "退化は自然界でも起こります。",
+    "en": "Degeneration also occurs in nature.",
+    "vi": "Sự thoái hóa cũng xảy ra trong tự nhiên.",
+    "es": "La degeneración también ocurre en la naturaleza.",
+    "pt": "A degeneração também ocorre na natureza.",
+    "fr": "La dégénérescence se produit aussi dans la nature.",
+    "de": "Degeneration kommt auch in der Natur vor.",
+    "id": "Degenerasi juga terjadi di alam.",
+    "th": "การเสื่อมสภาพเกิดขึ้นในธรรมชาติเช่นกัน",
+    "zh": "退化在自然界也会发生。",
+    "ko": "퇴화는 자연에서도 일어나요.",
+    "hi": "पतन प्रकृति में भी होता है।",
+    "ar": "يحدث التدهور في الطبيعة أيضًا.",
+    "ru": "Дегенерация происходит и в природе.",
+    "tr": "Yozlaşma doğada da olur."
    }
   },
   {
@@ -1324,6 +1800,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "実践は大切です。",
+    "en": "Practice is important.",
+    "vi": "Thực hành rất quan trọng.",
+    "es": "La práctica es importante.",
+    "pt": "A prática é importante.",
+    "fr": "La pratique est importante.",
+    "de": "Praxis ist wichtig.",
+    "id": "Praktik itu penting.",
+    "th": "การปฏิบัติสำคัญ",
+    "zh": "实践很重要。",
+    "ko": "실천은 중요해요.",
+    "hi": "अभ्यास महत्वपूर्ण है।",
+    "ar": "الممارسة مهمة.",
+    "ru": "Практика важна.",
+    "tr": "Uygulama önemlidir."
    }
   },
   {
@@ -1368,6 +1861,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "覆面をつけてください。",
+    "en": "Please wear a mask.",
+    "vi": "Xin hãy đeo mặt nạ.",
+    "es": "Por favor, póngase una máscara.",
+    "pt": "Por favor, use uma máscara.",
+    "fr": "Veuillez porter un masque.",
+    "de": "Bitte tragen Sie eine Maske.",
+    "id": "Tolong pakai topeng.",
+    "th": "กรุณาสวมหน้ากาก",
+    "zh": "请戴上面具。",
+    "ko": "복면을 써 주세요.",
+    "hi": "कृपया मुखौटा पहनिए।",
+    "ar": "ارتدِ قناعًا من فضلك.",
+    "ru": "Пожалуйста, наденьте маску.",
+    "tr": "Lütfen maske takın."
    }
   },
   {
@@ -1413,6 +1923,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "このポンプはとても便利です。",
+    "en": "This pump is very convenient.",
+    "vi": "Máy bơm này rất tiện lợi.",
+    "es": "Esta bomba es muy práctica.",
+    "pt": "Esta bomba é muito prática.",
+    "fr": "Cette pompe est très pratique.",
+    "de": "Diese Pumpe ist sehr praktisch.",
+    "id": "Pompa ini sangat praktis.",
+    "th": "ปั๊มนี้สะดวกมาก",
+    "zh": "这个泵很方便。",
+    "ko": "이 펌프는 아주 편리해요.",
+    "hi": "यह पंप बहुत सुविधाजनक है।",
+    "ar": "هذه المضخة عملية جدًا.",
+    "ru": "Этот насос очень удобный.",
+    "tr": "Bu pompa çok kullanışlı."
    }
   },
   {
@@ -1457,6 +1984,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "丸々と食べました。",
+    "en": "I ate it completely.",
+    "vi": "Tôi đã ăn hết sạch.",
+    "es": "Lo comí todo por completo.",
+    "pt": "Comi tudo por completo.",
+    "fr": "Je l'ai mangé entièrement.",
+    "de": "Ich habe es vollständig gegessen.",
+    "id": "Saya memakannya sampai habis.",
+    "th": "ฉันกินหมดเกลี้ยง",
+    "zh": "我全吃完了。",
+    "ko": "전부 먹었어요.",
+    "hi": "मैंने इसे पूरी तरह खा लिया।",
+    "ar": "أكلته بالكامل.",
+    "ru": "Я съел всё целиком.",
+    "tr": "Tamamını yedim."
    }
   },
   {
@@ -1501,6 +2045,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は未婚です。",
+    "en": "He is unmarried.",
+    "vi": "Anh ấy chưa kết hôn.",
+    "es": "Él es soltero.",
+    "pt": "Ele é solteiro.",
+    "fr": "Il est célibataire.",
+    "de": "Er ist unverheiratet.",
+    "id": "Dia belum menikah.",
+    "th": "เขายังไม่แต่งงาน",
+    "zh": "他未婚。",
+    "ko": "그는 미혼이에요.",
+    "hi": "वह अविवाहित है।",
+    "ar": "إنه غير متزوج.",
+    "ru": "Он не женат.",
+    "tr": "O bekâr."
    }
   },
   {
@@ -1546,6 +2107,23 @@
     ],
     "pitchSrc": "ojt",
     "wikt": "từ loại n ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "身の回りの荷物を整理しました。",
+    "en": "I organized my personal belongings.",
+    "vi": "Tôi đã sắp xếp đồ dùng cá nhân.",
+    "es": "Organicé mis pertenencias personales.",
+    "pt": "Organizei meus pertences pessoais.",
+    "fr": "J'ai rangé mes affaires personnelles.",
+    "de": "Ich habe meine persönlichen Sachen geordnet.",
+    "id": "Saya merapikan barang-barang pribadi saya.",
+    "th": "ฉันจัดของใช้ส่วนตัวให้เรียบร้อย",
+    "zh": "我整理了随身物品。",
+    "ko": "개인 소지품을 정리했어요.",
+    "hi": "मैंने अपना निजी सामान व्यवस्थित किया।",
+    "ar": "رتبت أغراضي الشخصية.",
+    "ru": "Я привёл в порядок личные вещи.",
+    "tr": "Kişisel eşyalarımı düzenledim."
    }
   },
   {
@@ -1592,6 +2170,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "空しい気持ちです。",
+    "en": "I feel empty.",
+    "vi": "Tôi cảm thấy trống rỗng.",
+    "es": "Me siento vacío.",
+    "pt": "Sinto-me vazio.",
+    "fr": "Je me sens vide.",
+    "de": "Ich fühle mich leer.",
+    "id": "Saya merasa hampa.",
+    "th": "ฉันรู้สึกว่างเปล่า",
+    "zh": "我感到空虚。",
+    "ko": "공허한 기분이에요.",
+    "hi": "मुझे खालीपन महसूस होता है।",
+    "ar": "أشعر بالفراغ.",
+    "ru": "Я чувствую пустоту.",
+    "tr": "Boşluk hissediyorum."
    }
   },
   {
@@ -1638,6 +2233,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "パイロットは飛行機を操縦します。",
+    "en": "The pilot operates the airplane.",
+    "vi": "Phi công điều khiển máy bay.",
+    "es": "El piloto pilota el avión.",
+    "pt": "O piloto pilota o avião.",
+    "fr": "Le pilote pilote l'avion.",
+    "de": "Der Pilot steuert das Flugzeug.",
+    "id": "Pilot mengemudikan pesawat.",
+    "th": "นักบินขับเครื่องบิน",
+    "zh": "飞行员驾驶飞机。",
+    "ko": "조종사는 비행기를 조종해요.",
+    "hi": "पायलट विमान चलाता है।",
+    "ar": "يقود الطيار الطائرة.",
+    "ru": "Пилот управляет самолётом.",
+    "tr": "Pilot uçağı kullanıyor."
    }
   },
   {
@@ -1686,6 +2298,23 @@
     "spot": true,
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は部下を罵ります。",
+    "en": "He scolds his subordinates.",
+    "vi": "Anh ấy mắng cấp dưới.",
+    "es": "Él regaña a sus subordinados.",
+    "pt": "Ele repreende os subordinados.",
+    "fr": "Il réprimande ses subordonnés.",
+    "de": "Er schimpft seine Untergebenen aus.",
+    "id": "Dia memarahi bawahannya.",
+    "th": "เขาด่าลูกน้อง",
+    "zh": "他斥骂下属。",
+    "ko": "그는 부하를 꾸짖어요.",
+    "hi": "वह अपने अधीनस्थों को डाँटता है।",
+    "ar": "إنه يوبخ مرؤوسيه.",
+    "ru": "Он ругает подчинённых.",
+    "tr": "Astlarını azarlıyor."
    }
   },
   {
@@ -1731,6 +2360,23 @@
     ],
     "spot": true,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "一概に言えません。",
+    "en": "It cannot be said unconditionally.",
+    "vi": "Không thể nói một cách tuyệt đối.",
+    "es": "No se puede decir de forma absoluta.",
+    "pt": "Não dá para dizer de forma absoluta.",
+    "fr": "On ne peut pas le dire de façon absolue.",
+    "de": "Man kann es nicht pauschal sagen.",
+    "id": "Tidak bisa dikatakan secara mutlak.",
+    "th": "พูดแบบเหมารวมไม่ได้",
+    "zh": "不能一概而论。",
+    "ko": "일률적으로 말할 수 없어요.",
+    "hi": "एकदम से नहीं कहा जा सकता।",
+    "ar": "لا يمكن القول بشكل مطلق.",
+    "ru": "Нельзя сказать однозначно.",
+    "tr": "Kesin olarak söylenemez."
    }
   },
   {
@@ -1777,6 +2423,23 @@
     "pitchAi": 0,
     "pitchSrc": "ojt",
     "wikt": "từ loại adv ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "嫌々ながら宿題をしました。",
+    "en": "I did my homework reluctantly.",
+    "vi": "Tôi làm bài tập về nhà một cách miễn cưỡng.",
+    "es": "Hice la tarea de mala gana.",
+    "pt": "Fiz a lição de casa a contragosto.",
+    "fr": "J'ai fait mes devoirs à contrecœur.",
+    "de": "Ich machte die Hausaufgaben widerwillig.",
+    "id": "Saya mengerjakan PR dengan enggan.",
+    "th": "ฉันทำการบ้านอย่างไม่เต็มใจ",
+    "zh": "我不情愿地做了作业。",
+    "ko": "마지못해 숙제를 했어요.",
+    "hi": "मैंने अनिच्छा से गृहकार्य किया।",
+    "ar": "قمت بالواجب على مضض.",
+    "ru": "Я неохотно сделал домашнее задание.",
+    "tr": "Ödevi isteksizce yaptım."
    }
   },
   {
@@ -1822,6 +2485,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "夏に団扇を使います。",
+    "en": "I use a fan in summer.",
+    "vi": "Tôi dùng quạt giấy vào mùa hè.",
+    "es": "Uso un abanico en verano.",
+    "pt": "Uso um leque no verão.",
+    "fr": "J'utilise un éventail en été.",
+    "de": "Ich benutze im Sommer einen Fächer.",
+    "id": "Saya memakai kipas di musim panas.",
+    "th": "ฉันใช้พัดในฤดูร้อน",
+    "zh": "夏天我用团扇。",
+    "ko": "여름에 부채를 사용해요.",
+    "hi": "मैं गर्मी में पंखा इस्तेमाल करता हूँ।",
+    "ar": "أستخدم مروحة يدوية في الصيف.",
+    "ru": "Летом я пользуюсь веером.",
+    "tr": "Yazın yelpaze kullanıyorum."
    }
   },
   {
@@ -1866,6 +2546,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "新商品が売り出し中です。",
+    "en": "The new product is on sale.",
+    "vi": "Sản phẩm mới đang được bán.",
+    "es": "El nuevo producto está a la venta.",
+    "pt": "O novo produto está à venda.",
+    "fr": "Le nouveau produit est en vente.",
+    "de": "Das neue Produkt ist im Verkauf.",
+    "id": "Produk baru sedang dijual.",
+    "th": "สินค้าใหม่กำลังวางขาย",
+    "zh": "新产品正在销售中。",
+    "ko": "신제품이 판매 중이에요.",
+    "hi": "नया उत्पाद बिक्री पर है।",
+    "ar": "المنتج الجديد معروض للبيع.",
+    "ru": "Новый продукт поступил в продажу.",
+    "tr": "Yeni ürün satışta."
    }
   },
   {
@@ -1911,6 +2608,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この液は透明です。",
+    "en": "This liquid is clear.",
+    "vi": "Chất lỏng này trong suốt.",
+    "es": "Este líquido es transparente.",
+    "pt": "Este líquido é transparente.",
+    "fr": "Ce liquide est transparent.",
+    "de": "Diese Flüssigkeit ist klar.",
+    "id": "Cairan ini bening.",
+    "th": "ของเหลวนี้ใส",
+    "zh": "这种液体是透明的。",
+    "ko": "이 액체는 투명해요.",
+    "hi": "यह तरल पारदर्शी है।",
+    "ar": "هذا السائل شفاف.",
+    "ru": "Эта жидкость прозрачная.",
+    "tr": "Bu sıvı şeffaftır."
    }
   },
   {
@@ -1957,6 +2671,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "何より、健康が大事です。",
+    "en": "Above all, health is important.",
+    "vi": "Trên hết, sức khỏe là quan trọng.",
+    "es": "Sobre todo, la salud es importante.",
+    "pt": "Acima de tudo, a saúde é importante.",
+    "fr": "Avant tout, la santé est importante.",
+    "de": "Vor allem ist die Gesundheit wichtig.",
+    "id": "Di atas segalanya, kesehatan itu penting.",
+    "th": "เหนือสิ่งอื่นใด สุขภาพสำคัญที่สุด",
+    "zh": "最重要的是健康。",
+    "ko": "무엇보다 건강이 중요해요.",
+    "hi": "सबसे बढ़कर, स्वास्थ्य महत्वपूर्ण है।",
+    "ar": "قبل كل شيء، الصحة مهمة.",
+    "ru": "Прежде всего важно здоровье.",
+    "tr": "Her şeyden önce sağlık önemlidir."
    }
   },
   {
@@ -2003,6 +2734,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は熱意を持って仕事に取り組んでいます。",
+    "en": "He works with zeal.",
+    "vi": "Anh ấy làm việc với nhiệt huyết.",
+    "es": "Él trabaja con entusiasmo.",
+    "pt": "Ele trabalha com entusiasmo.",
+    "fr": "Il travaille avec ardeur.",
+    "de": "Er arbeitet mit Begeisterung.",
+    "id": "Dia bekerja dengan penuh semangat.",
+    "th": "เขาทำงานด้วยความกระตือรือร้น",
+    "zh": "他满怀热情地工作。",
+    "ko": "그는 열의를 갖고 일해요.",
+    "hi": "वह उत्साह से काम करता है।",
+    "ar": "يعمل بحماس.",
+    "ru": "Он работает с энтузиазмом.",
+    "tr": "Hevesle çalışıyor."
    }
   },
   {
@@ -2048,6 +2796,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "別の観点から考えてみましょう。",
+    "en": "Let's consider it from another point of view.",
+    "vi": "Hãy xem xét từ một quan điểm khác.",
+    "es": "Considerémoslo desde otro punto de vista.",
+    "pt": "Vamos considerar de outro ponto de vista.",
+    "fr": "Considérons cela d'un autre point de vue.",
+    "de": "Betrachten wir es aus einem anderen Blickwinkel.",
+    "id": "Mari pertimbangkan dari sudut pandang lain.",
+    "th": "ลองพิจารณาจากมุมมองอื่นกัน",
+    "zh": "让我们从另一个角度考虑。",
+    "ko": "다른 관점에서 생각해 봐요.",
+    "hi": "आइए इसे दूसरे दृष्टिकोण से देखें।",
+    "ar": "لنفكر في الأمر من منظور آخر.",
+    "ru": "Давайте рассмотрим это с другой точки зрения.",
+    "tr": "Başka bir açıdan düşünelim."
    }
   },
   {
@@ -2092,6 +2857,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "利用規約を読んでください。",
+    "en": "Please read the terms of use.",
+    "vi": "Xin hãy đọc điều khoản sử dụng.",
+    "es": "Por favor, lea los términos de uso.",
+    "pt": "Por favor, leia os termos de uso.",
+    "fr": "Veuillez lire les conditions d'utilisation.",
+    "de": "Bitte lesen Sie die Nutzungsbedingungen.",
+    "id": "Tolong baca ketentuan penggunaan.",
+    "th": "กรุณาอ่านเงื่อนไขการใช้งาน",
+    "zh": "请阅读使用条款。",
+    "ko": "이용 약관을 읽어 주세요.",
+    "hi": "कृपया उपयोग की शर्तें पढ़िए।",
+    "ar": "اقرأ شروط الاستخدام من فضلك.",
+    "ru": "Пожалуйста, прочитайте условия использования.",
+    "tr": "Lütfen kullanım koşullarını okuyun."
    }
   },
   {
@@ -2136,6 +2918,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は教職に就いています。",
+    "en": "He works in the teaching profession.",
+    "vi": "Anh ấy làm nghề giáo.",
+    "es": "Él trabaja en la enseñanza.",
+    "pt": "Ele trabalha no magistério.",
+    "fr": "Il travaille dans l'enseignement.",
+    "de": "Er arbeitet im Lehrberuf.",
+    "id": "Dia bekerja sebagai guru.",
+    "th": "เขาทำงานเป็นครู",
+    "zh": "他从事教育工作。",
+    "ko": "그는 교직에 종사하고 있어요.",
+    "hi": "वह अध्यापन के पेशे में है।",
+    "ar": "يعمل في مهنة التعليم.",
+    "ru": "Он работает учителем.",
+    "tr": "Öğretmenlik mesleğinde çalışıyor."
    }
   },
   {
@@ -2180,6 +2979,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "東京に居住しています。",
+    "en": "I reside in Tokyo.",
+    "vi": "Tôi cư trú ở Tokyo.",
+    "es": "Resido en Tokio.",
+    "pt": "Moro em Tóquio.",
+    "fr": "Je réside à Tokyo.",
+    "de": "Ich wohne in Tokio.",
+    "id": "Saya tinggal di Tokyo.",
+    "th": "ฉันอาศัยอยู่ในโตเกียว",
+    "zh": "我居住在东京。",
+    "ko": "도쿄에 거주하고 있어요.",
+    "hi": "मैं टोक्यो में रहता हूँ।",
+    "ar": "أقيم في طوكيو.",
+    "ru": "Я проживаю в Токио.",
+    "tr": "Tokyo'da oturuyorum."
    }
   },
   {
@@ -2224,6 +3040,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "夜空の星座を見て、名前を覚えました。",
+    "en": "I looked at the constellations in the night sky and memorized their names.",
+    "vi": "Tôi ngắm các chòm sao trên bầu trời đêm và nhớ tên chúng.",
+    "es": "Miré las constelaciones en el cielo nocturno y memoricé sus nombres.",
+    "pt": "Olhei as constelações no céu noturno e memorizei os nomes.",
+    "fr": "J'ai regardé les constellations dans le ciel nocturne et mémorisé leurs noms.",
+    "de": "Ich betrachtete die Sternbilder am Nachthimmel und merkte mir ihre Namen.",
+    "id": "Saya melihat rasi bintang di langit malam dan menghafal namanya.",
+    "th": "ฉันดูกลุ่มดาวบนท้องฟ้ายามค่ำคืนและจำชื่อของพวกมัน",
+    "zh": "我看着夜空中的星座，记住了它们的名字。",
+    "ko": "밤하늘의 별자리를 보고 이름을 외웠어요.",
+    "hi": "मैंने रात के आकाश में तारामंडल देखे और उनके नाम याद किए।",
+    "ar": "نظرت إلى الكوكبات في سماء الليل وحفظت أسماءها.",
+    "ru": "Я смотрел на созвездия в ночном небе и запомнил их названия.",
+    "tr": "Gece gökyüzündeki takımyıldızlara bakıp adlarını ezberledim."
    }
   },
   {
@@ -2268,6 +3101,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "今日は晴天なので、ピクニックに行きます。",
+    "en": "Since it's fine weather today, I'm going on a picnic.",
+    "vi": "Hôm nay trời đẹp nên tôi đi dã ngoại.",
+    "es": "Como hoy hace buen tiempo, voy de picnic.",
+    "pt": "Como hoje está ensolarado, vou fazer um piquenique.",
+    "fr": "Comme il fait beau aujourd'hui, je vais en pique-nique.",
+    "de": "Da heute schönes Wetter ist, gehe ich picknicken.",
+    "id": "Karena hari ini cerah, saya pergi piknik.",
+    "th": "วันนี้อากาศดี ฉันจึงไปปิกนิก",
+    "zh": "今天天气晴朗，我去野餐。",
+    "ko": "오늘은 맑아서 소풍을 가요.",
+    "hi": "आज मौसम अच्छा है, इसलिए मैं पिकनिक पर जा रहा हूँ।",
+    "ar": "بما أن الطقس جميل اليوم، سأذهب في نزهة.",
+    "ru": "Поскольку сегодня ясная погода, я иду на пикник.",
+    "tr": "Bugün hava güzel olduğu için pikniğe gidiyorum."
    }
   },
   {
@@ -2313,6 +3163,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "問題を見つけたら、すぐに是正します。",
+    "en": "When I find a problem, I correct it immediately.",
+    "vi": "Khi phát hiện vấn đề, tôi sửa ngay.",
+    "es": "Cuando encuentro un problema, lo corrijo de inmediato.",
+    "pt": "Quando encontro um problema, corrijo-o imediatamente.",
+    "fr": "Quand je trouve un problème, je le corrige immédiatement.",
+    "de": "Wenn ich ein Problem finde, korrigiere ich es sofort.",
+    "id": "Saat menemukan masalah, saya segera memperbaikinya.",
+    "th": "เมื่อพบปัญหา ฉันจะแก้ไขทันที",
+    "zh": "发现问题时，我会立即纠正。",
+    "ko": "문제를 발견하면 바로 시정해요.",
+    "hi": "समस्या मिलने पर मैं तुरंत सुधार करता हूँ।",
+    "ar": "عندما أجد مشكلة أصلحها فورًا.",
+    "ru": "Когда я нахожу проблему, я сразу её исправляю.",
+    "tr": "Bir sorun bulduğumda hemen düzeltirim."
    }
   },
   {
@@ -2358,6 +3225,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "手術の後、全快しました。",
+    "en": "After the surgery, I made a complete recovery.",
+    "vi": "Sau phẫu thuật, tôi đã hồi phục hoàn toàn.",
+    "es": "Después de la cirugía, me recuperé por completo.",
+    "pt": "Após a cirurgia, recuperei-me completamente.",
+    "fr": "Après l'opération, je me suis complètement rétabli.",
+    "de": "Nach der Operation bin ich vollständig genesen.",
+    "id": "Setelah operasi, saya sembuh total.",
+    "th": "หลังการผ่าตัด ฉันหายดีสนิท",
+    "zh": "手术后我完全康复了。",
+    "ko": "수술 후 완전히 회복했어요.",
+    "hi": "सर्जरी के बाद मैं पूरी तरह ठीक हो गया।",
+    "ar": "بعد الجراحة تعافيت تمامًا.",
+    "ru": "После операции я полностью выздоровел.",
+    "tr": "Ameliyattan sonra tamamen iyileştim."
    }
   },
   {
@@ -2406,6 +3290,23 @@
     "pitchAi": 0,
     "pitchSrc": "ojt",
     "wikt": "từ loại v ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "山が聳えています。",
+    "en": "The mountain is towering.",
+    "vi": "Ngọn núi sừng sững.",
+    "es": "La montaña se alza imponente.",
+    "pt": "A montanha se ergue imponente.",
+    "fr": "La montagne se dresse majestueusement.",
+    "de": "Der Berg ragt empor.",
+    "id": "Gunung itu menjulang tinggi.",
+    "th": "ภูเขาตั้งตระหง่าน",
+    "zh": "山高高耸立。",
+    "ko": "산이 우뚝 솟아 있어요.",
+    "hi": "पहाड़ ऊँचा उठा है।",
+    "ar": "يرتفع الجبل شامخًا.",
+    "ru": "Гора возвышается.",
+    "tr": "Dağ yükseliyor."
    }
   },
   {
@@ -2451,6 +3352,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "津波が島を襲いました。",
+    "en": "A tsunami hit the island.",
+    "vi": "Sóng thần đã tấn công hòn đảo.",
+    "es": "Un tsunami golpeó la isla.",
+    "pt": "Um tsunami atingiu a ilha.",
+    "fr": "Un tsunami a frappé l'île.",
+    "de": "Ein Tsunami traf die Insel.",
+    "id": "Tsunami menghantam pulau itu.",
+    "th": "สึนามิถล่มเกาะ",
+    "zh": "海啸袭击了岛屿。",
+    "ko": "쓰나미가 섬을 덮쳤어요.",
+    "hi": "सुनामी ने द्वीप पर हमला किया।",
+    "ar": "ضرب تسونامي الجزيرة.",
+    "ru": "Цунами обрушилось на остров.",
+    "tr": "Tsunami adayı vurdu."
    }
   },
   {
@@ -2499,6 +3417,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼の努力を認めます。",
+    "en": "I recognize his effort.",
+    "vi": "Tôi ghi nhận nỗ lực của anh ấy.",
+    "es": "Reconozco su esfuerzo.",
+    "pt": "Reconheço o esforço dele.",
+    "fr": "Je reconnais son effort.",
+    "de": "Ich erkenne seine Anstrengung an.",
+    "id": "Saya mengakui usahanya.",
+    "th": "ฉันยอมรับความพยายามของเขา",
+    "zh": "我认可他的努力。",
+    "ko": "그의 노력을 인정해요.",
+    "hi": "मैं उसके प्रयास को मानता हूँ।",
+    "ar": "أعترف بجهده.",
+    "ru": "Я признаю его усилия.",
+    "tr": "Onun çabasını takdir ediyorum."
    }
   },
   {
@@ -2547,6 +3482,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "友情が深まります。",
+    "en": "Friendship deepens.",
+    "vi": "Tình bạn ngày càng sâu sắc.",
+    "es": "La amistad se profundiza.",
+    "pt": "A amizade se aprofunda.",
+    "fr": "L'amitié s'approfondit.",
+    "de": "Die Freundschaft vertieft sich.",
+    "id": "Persahabatan semakin dalam.",
+    "th": "มิตรภาพลึกซึ้งขึ้น",
+    "zh": "友谊加深了。",
+    "ko": "우정이 깊어져요.",
+    "hi": "दोस्ती गहरी होती है।",
+    "ar": "تتعمق الصداقة.",
+    "ru": "Дружба крепнет.",
+    "tr": "Dostluk derinleşiyor."
    }
   },
   {
@@ -2593,6 +3545,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "新しい視点が必要です。",
+    "en": "A new point of view is needed.",
+    "vi": "Cần một góc nhìn mới.",
+    "es": "Se necesita un nuevo punto de vista.",
+    "pt": "É necessário um novo ponto de vista.",
+    "fr": "Un nouveau point de vue est nécessaire.",
+    "de": "Eine neue Sichtweise ist nötig.",
+    "id": "Diperlukan sudut pandang baru.",
+    "th": "จำเป็นต้องมีมุมมองใหม่",
+    "zh": "需要新的视角。",
+    "ko": "새로운 관점이 필요해요.",
+    "hi": "नया दृष्टिकोण आवश्यक है।",
+    "ar": "يلزم منظور جديد.",
+    "ru": "Нужна новая точка зрения.",
+    "tr": "Yeni bir bakış açısı gerekli."
    }
   },
   {
@@ -2639,6 +3608,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "友達と酒場へ行きました。",
+    "en": "I went to a bar with friends.",
+    "vi": "Tôi đã đi quán bar với bạn bè.",
+    "es": "Fui a un bar con amigos.",
+    "pt": "Fui a um bar com amigos.",
+    "fr": "Je suis allé dans un bar avec des amis.",
+    "de": "Ich ging mit Freunden in eine Bar.",
+    "id": "Saya pergi ke bar bersama teman.",
+    "th": "ฉันไปบาร์กับเพื่อน",
+    "zh": "我和朋友去了酒吧。",
+    "ko": "친구들과 술집에 갔어요.",
+    "hi": "मैं दोस्तों के साथ शराबखाने गया।",
+    "ar": "ذهبت إلى حانة مع الأصدقاء.",
+    "ru": "Я пошёл в бар с друзьями.",
+    "tr": "Arkadaşlarla bara gittim."
    }
   },
   {
@@ -2685,6 +3671,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "料理に食塩を少し入れます。",
+    "en": "I add a little table salt to the dish.",
+    "vi": "Tôi cho một ít muối ăn vào món ăn.",
+    "es": "Añado un poco de sal de mesa al plato.",
+    "pt": "Adiciono um pouco de sal de cozinha ao prato.",
+    "fr": "J'ajoute un peu de sel de table au plat.",
+    "de": "Ich gebe etwas Speisesalz ins Gericht.",
+    "id": "Saya menambahkan sedikit garam dapur ke masakan.",
+    "th": "ฉันใส่เกลือป่นเล็กน้อยลงในอาหาร",
+    "zh": "我往菜里放一点食盐。",
+    "ko": "요리에 식염을 조금 넣어요.",
+    "hi": "मैं व्यंजन में थोड़ा नमक डालता हूँ।",
+    "ar": "أضيف قليلًا من ملح الطعام إلى الطبق.",
+    "ru": "Я добавляю немного поваренной соли в блюдо.",
+    "tr": "Yemeğe biraz sofra tuzu ekliyorum."
    }
   },
   {
@@ -2732,6 +3735,23 @@
     "pitchAi": 1,
     "pitchSrc": "ojt",
     "wikt": "từ loại n ↔ name"
+   },
+   "exTr": {
+    "ja": "南米は熱帯気候が多いです。",
+    "en": "South America has many tropical climates.",
+    "vi": "Nam Mỹ có nhiều khí hậu nhiệt đới.",
+    "es": "Sudamérica tiene muchos climas tropicales.",
+    "pt": "A América do Sul tem muitos climas tropicais.",
+    "fr": "L'Amérique du Sud a beaucoup de climats tropicaux.",
+    "de": "Südamerika hat viele tropische Klimazonen.",
+    "id": "Amerika Selatan memiliki banyak iklim tropis.",
+    "th": "อเมริกาใต้มีภูมิอากาศเขตร้อนมาก",
+    "zh": "南美洲有很多热带气候。",
+    "ko": "남미는 열대 기후가 많아요.",
+    "hi": "दक्षिण अमेरिका में कई उष्णकटिबंधीय जलवायु हैं।",
+    "ar": "في أمريكا الجنوبية مناخات استوائية كثيرة.",
+    "ru": "В Южной Америке много тропических климатов.",
+    "tr": "Güney Amerika'da birçok tropikal iklim var."
    }
   },
   {
@@ -2780,6 +3800,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "指がドアに挟まります。",
+    "en": "My finger gets caught in the door.",
+    "vi": "Ngón tay tôi bị kẹt vào cửa.",
+    "es": "Mi dedo se atasca en la puerta.",
+    "pt": "Meu dedo fica preso na porta.",
+    "fr": "Mon doigt se coince dans la porte.",
+    "de": "Mein Finger klemmt in der Tür.",
+    "id": "Jari saya terjepit pintu.",
+    "th": "นิ้วของฉันติดประตู",
+    "zh": "我的手指被门夹住了。",
+    "ko": "손가락이 문에 끼어요.",
+    "hi": "मेरी उंगली दरवाज़े में फँस जाती है।",
+    "ar": "يعلق إصبعي في الباب.",
+    "ru": "Мой палец застревает в двери.",
+    "tr": "Parmağım kapıya sıkışıyor."
    }
   },
   {
@@ -2827,6 +3864,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "頭が冴えています。",
+    "en": "My mind is clear.",
+    "vi": "Đầu óc tôi tỉnh táo.",
+    "es": "Mi mente está despejada.",
+    "pt": "Minha mente está clara.",
+    "fr": "Mon esprit est clair.",
+    "de": "Mein Kopf ist klar.",
+    "id": "Pikiran saya jernih.",
+    "th": "สมองของฉันปลอดโปร่ง",
+    "zh": "我头脑清醒。",
+    "ko": "머리가 맑아요.",
+    "hi": "मेरा दिमाग़ साफ़ है।",
+    "ar": "ذهني صافٍ.",
+    "ru": "Мой ум ясен.",
+    "tr": "Zihnim berrak."
    }
   },
   {
@@ -2873,6 +3927,23 @@
     "spot": true,
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "検事は裁判所で証言しました。",
+    "en": "The public prosecutor testified in court.",
+    "vi": "Công tố viên đã làm chứng tại tòa.",
+    "es": "El fiscal testificó en el tribunal.",
+    "pt": "O promotor testemunhou no tribunal.",
+    "fr": "Le procureur a témoigné au tribunal.",
+    "de": "Der Staatsanwalt sagte vor Gericht aus.",
+    "id": "Jaksa memberikan kesaksian di pengadilan.",
+    "th": "อัยการให้การในศาล",
+    "zh": "检察官在法庭上作证。",
+    "ko": "검사는 법정에서 증언했어요.",
+    "hi": "अभियोजक ने अदालत में गवाही दी।",
+    "ar": "شهد المدعي العام في المحكمة.",
+    "ru": "Прокурор дал показания в суде.",
+    "tr": "Savcı mahkemede tanıklık etti."
    }
   },
   {
@@ -2920,6 +3991,23 @@
     "pitchAi": 0,
     "pitchSrc": "ojt",
     "wikt": "từ loại v ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "彼は遠ざかる音を聞きました。",
+    "en": "He heard a sound receding.",
+    "vi": "Anh ấy nghe thấy âm thanh xa dần.",
+    "es": "Él oyó un sonido que se alejaba.",
+    "pt": "Ele ouviu um som se afastando.",
+    "fr": "Il a entendu un son qui s'éloignait.",
+    "de": "Er hörte ein sich entfernendes Geräusch.",
+    "id": "Dia mendengar suara yang menjauh.",
+    "th": "เขาได้ยินเสียงที่ห่างออกไป",
+    "zh": "他听到了远去的声音。",
+    "ko": "그는 멀어지는 소리를 들었어요.",
+    "hi": "उसने दूर होती आवाज़ सुनी।",
+    "ar": "سمع صوتًا يبتعد.",
+    "ru": "Он услышал удаляющийся звук.",
+    "tr": "Uzaklaşan bir ses duydu."
    }
   },
   {
@@ -2964,6 +4052,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "電池の取り替えをお願いします。",
+    "en": "Please replace the battery.",
+    "vi": "Xin hãy thay pin.",
+    "es": "Por favor, reemplace la batería.",
+    "pt": "Por favor, troque a bateria.",
+    "fr": "Veuillez remplacer la batterie.",
+    "de": "Bitte tauschen Sie die Batterie aus.",
+    "id": "Tolong ganti baterainya.",
+    "th": "กรุณาเปลี่ยนแบตเตอรี่",
+    "zh": "请更换电池。",
+    "ko": "배터리를 교체해 주세요.",
+    "hi": "कृपया बैटरी बदल दीजिए।",
+    "ar": "استبدل البطارية من فضلك.",
+    "ru": "Пожалуйста, замените батарею.",
+    "tr": "Lütfen pili değiştirin."
    }
   },
   {
@@ -3009,6 +4114,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "内部の温度を測定します。",
+    "en": "We will measure the interior temperature.",
+    "vi": "Chúng tôi sẽ đo nhiệt độ bên trong.",
+    "es": "Mediremos la temperatura interior.",
+    "pt": "Mediremos a temperatura interna.",
+    "fr": "Nous mesurerons la température intérieure.",
+    "de": "Wir messen die Innentemperatur.",
+    "id": "Kami akan mengukur suhu bagian dalam.",
+    "th": "เราจะวัดอุณหภูมิภายใน",
+    "zh": "我们来测量内部温度。",
+    "ko": "내부 온도를 측정하겠어요.",
+    "hi": "हम आंतरिक तापमान मापेंगे।",
+    "ar": "سنقيس درجة الحرارة الداخلية.",
+    "ru": "Мы измерим внутреннюю температуру.",
+    "tr": "İç sıcaklığı ölçeceğiz."
    }
   },
   {
@@ -3055,6 +4177,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この漁村は海に近いです。",
+    "en": "The fishing village is close to the sea.",
+    "vi": "Ngôi làng chài này gần biển.",
+    "es": "Este pueblo pesquero está cerca del mar.",
+    "pt": "Esta vila de pescadores fica perto do mar.",
+    "fr": "Ce village de pêcheurs est près de la mer.",
+    "de": "Dieses Fischerdorf ist nah am Meer.",
+    "id": "Desa nelayan ini dekat laut.",
+    "th": "หมู่บ้านชาวประมงนี้อยู่ใกล้ทะเล",
+    "zh": "这个渔村离海很近。",
+    "ko": "이 어촌은 바다와 가까워요.",
+    "hi": "यह मछुआरा गाँव समुद्र के पास है।",
+    "ar": "هذه القرية الصيادية قريبة من البحر.",
+    "ru": "Эта рыбацкая деревня близко к морю.",
+    "tr": "Bu balıkçı köyü denize yakın."
    }
   },
   {
@@ -3102,6 +4241,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は家族のために全力を尽くします。",
+    "en": "He does his utmost for his family.",
+    "vi": "Anh ấy hết lòng vì gia đình.",
+    "es": "Él hace todo lo posible por su familia.",
+    "pt": "Ele faz o máximo pela família.",
+    "fr": "Il fait de son mieux pour sa famille.",
+    "de": "Er gibt sein Bestes für seine Familie.",
+    "id": "Dia berusaha sekuat tenaga demi keluarga.",
+    "th": "เขาทุ่มเทเต็มที่เพื่อครอบครัว",
+    "zh": "他为家人竭尽全力。",
+    "ko": "그는 가족을 위해 최선을 다해요.",
+    "hi": "वह परिवार के लिए पूरा प्रयास करता है।",
+    "ar": "يبذل قصارى جهده من أجل عائلته.",
+    "ru": "Он делает всё возможное для семьи.",
+    "tr": "Ailesi için elinden geleni yapıyor."
    }
   },
   {
@@ -3148,6 +4304,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この匂いが肌に染みます。",
+    "en": "This scent seeps into the skin.",
+    "vi": "Mùi hương này thấm vào da.",
+    "es": "Este aroma penetra en la piel.",
+    "pt": "Este aroma penetra na pele.",
+    "fr": "Ce parfum pénètre dans la peau.",
+    "de": "Dieser Duft dringt in die Haut ein.",
+    "id": "Aroma ini meresap ke kulit.",
+    "th": "กลิ่นนี้ซึมเข้าสู่ผิว",
+    "zh": "这股香味渗入皮肤。",
+    "ko": "이 향이 피부에 스며들어요.",
+    "hi": "यह सुगंध त्वचा में समा जाती है।",
+    "ar": "تتغلغل هذه الرائحة في الجلد.",
+    "ru": "Этот аромат впитывается в кожу.",
+    "tr": "Bu koku cilde işliyor."
    }
   },
   {
@@ -3193,6 +4366,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "柔軟です。",
+    "en": "It is flexible.",
+    "vi": "Nó rất linh hoạt.",
+    "es": "Es flexible.",
+    "pt": "É flexível.",
+    "fr": "C'est flexible.",
+    "de": "Es ist flexibel.",
+    "id": "Itu fleksibel.",
+    "th": "มันยืดหยุ่น",
+    "zh": "它很灵活。",
+    "ko": "유연해요.",
+    "hi": "यह लचीला है।",
+    "ar": "إنه مرن.",
+    "ru": "Это гибко.",
+    "tr": "Esnektir."
    }
   },
   {
@@ -3238,6 +4428,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "敏感です。",
+    "en": "It is sensitive.",
+    "vi": "Nó rất nhạy cảm.",
+    "es": "Es sensible.",
+    "pt": "É sensível.",
+    "fr": "C'est sensible.",
+    "de": "Es ist empfindlich.",
+    "id": "Itu sensitif.",
+    "th": "มันไวต่อความรู้สึก",
+    "zh": "它很敏感。",
+    "ko": "민감해요.",
+    "hi": "यह संवेदनशील है।",
+    "ar": "إنه حساس.",
+    "ru": "Это чувствительно.",
+    "tr": "Hassastır."
    }
   },
   {
@@ -3286,6 +4493,23 @@
     "pitchAi": 0,
     "pitchSrc": "ojt",
     "wikt": "từ loại v ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "趣味に耽ります。",
+    "en": "I indulge in a hobby.",
+    "vi": "Tôi say mê sở thích.",
+    "es": "Me entrego a un pasatiempo.",
+    "pt": "Entrego-me a um hobby.",
+    "fr": "Je m'adonne à un passe-temps.",
+    "de": "Ich gebe mich einem Hobby hin.",
+    "id": "Saya tenggelam dalam hobi.",
+    "th": "ฉันหมกมุ่นกับงานอดิเรก",
+    "zh": "我沉迷于爱好。",
+    "ko": "취미에 빠져요.",
+    "hi": "मैं शौक में डूब जाता हूँ।",
+    "ar": "أنغمس في هواية.",
+    "ru": "Я увлекаюсь хобби.",
+    "tr": "Bir hobiye kendimi kaptırıyorum."
    }
   },
   {
@@ -3330,6 +4554,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "体調が不調です。",
+    "en": "My condition is poor.",
+    "vi": "Tình trạng sức khỏe của tôi không tốt.",
+    "es": "Mi estado de salud es malo.",
+    "pt": "Meu estado de saúde está ruim.",
+    "fr": "Mon état de santé est mauvais.",
+    "de": "Mir geht es gesundheitlich nicht gut.",
+    "id": "Kondisi saya sedang buruk.",
+    "th": "สภาพร่างกายของฉันไม่ดี",
+    "zh": "我身体状况不好。",
+    "ko": "몸 상태가 좋지 않아요.",
+    "hi": "मेरी तबीयत ठीक नहीं है।",
+    "ar": "حالتي الصحية سيئة.",
+    "ru": "Моё самочувствие плохое.",
+    "tr": "Durumum iyi değil."
    }
   },
   {
@@ -3377,6 +4618,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "相手の領域に踏み込みます。",
+    "en": "I step into the opponent's territory.",
+    "vi": "Tôi bước vào lãnh thổ của đối thủ.",
+    "es": "Entro en el territorio del oponente.",
+    "pt": "Entro no território do oponente.",
+    "fr": "Je pénètre sur le territoire de l'adversaire.",
+    "de": "Ich dringe in das Gebiet des Gegners ein.",
+    "id": "Saya masuk ke wilayah lawan.",
+    "th": "ฉันก้าวเข้าไปในอาณาเขตของคู่ต่อสู้",
+    "zh": "我踏入对手的领域。",
+    "ko": "상대의 영역에 발을 들여요.",
+    "hi": "मैं प्रतिद्वंद्वी के क्षेत्र में कदम रखता हूँ।",
+    "ar": "أدخل منطقة الخصم.",
+    "ru": "Я вторгаюсь на территорию соперника.",
+    "tr": "Rakibin alanına giriyorum."
    }
   },
   {
@@ -3422,6 +4680,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "このマークは何ですか。",
+    "en": "What is this mark?",
+    "vi": "Dấu này là gì?",
+    "es": "¿Qué es esta marca?",
+    "pt": "O que é esta marca?",
+    "fr": "Qu'est-ce que cette marque ?",
+    "de": "Was ist diese Markierung?",
+    "id": "Apa tanda ini?",
+    "th": "เครื่องหมายนี้คืออะไร",
+    "zh": "这个标记是什么？",
+    "ko": "이 표시는 뭐예요?",
+    "hi": "यह निशान क्या है?",
+    "ar": "ما هذه العلامة؟",
+    "ru": "Что это за знак?",
+    "tr": "Bu işaret nedir?"
    }
   },
   {
@@ -3467,6 +4742,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "駅の真ん前にあります。",
+    "en": "It is right in front of the station.",
+    "vi": "Nó ở ngay trước nhà ga.",
+    "es": "Está justo enfrente de la estación.",
+    "pt": "Fica bem em frente à estação.",
+    "fr": "C'est juste devant la gare.",
+    "de": "Es ist direkt vor dem Bahnhof.",
+    "id": "Letaknya tepat di depan stasiun.",
+    "th": "มันอยู่ตรงหน้าสถานีพอดี",
+    "zh": "它就在车站正前方。",
+    "ko": "역 바로 앞에 있어요.",
+    "hi": "यह स्टेशन के ठीक सामने है।",
+    "ar": "إنه أمام المحطة مباشرة.",
+    "ru": "Это прямо перед станцией.",
+    "tr": "İstasyonun tam önünde."
    }
   },
   {
@@ -3511,6 +4803,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "野菜の水気を取ってください。",
+    "en": "Please remove the moisture from the vegetables.",
+    "vi": "Xin hãy loại bỏ nước khỏi rau.",
+    "es": "Por favor, quite la humedad de las verduras.",
+    "pt": "Por favor, retire a umidade dos legumes.",
+    "fr": "Veuillez retirer l'eau des légumes.",
+    "de": "Bitte entfernen Sie die Feuchtigkeit aus dem Gemüse.",
+    "id": "Tolong hilangkan air dari sayuran.",
+    "th": "กรุณาเอาน้ำออกจากผัก",
+    "zh": "请去掉蔬菜的水分。",
+    "ko": "채소의 물기를 제거해 주세요.",
+    "hi": "कृपया सब्ज़ियों का पानी निकाल दीजिए।",
+    "ar": "أزل الماء من الخضار من فضلك.",
+    "ru": "Пожалуйста, уберите влагу с овощей.",
+    "tr": "Lütfen sebzelerin suyunu alın."
    }
   },
   {
@@ -3556,6 +4865,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この金属は密度が高いです。",
+    "en": "This metal has a high density.",
+    "vi": "Kim loại này có mật độ cao.",
+    "es": "Este metal tiene alta densidad.",
+    "pt": "Este metal tem alta densidade.",
+    "fr": "Ce métal a une densité élevée.",
+    "de": "Dieses Metall hat eine hohe Dichte.",
+    "id": "Logam ini berdensitas tinggi.",
+    "th": "โลหะนี้มีความหนาแน่นสูง",
+    "zh": "这种金属密度很高。",
+    "ko": "이 금속은 밀도가 높아요.",
+    "hi": "इस धातु का घनत्व अधिक है।",
+    "ar": "هذا المعدن كثافته عالية.",
+    "ru": "У этого металла высокая плотность.",
+    "tr": "Bu metalin yoğunluğu yüksektir."
    }
   },
   {
@@ -3601,6 +4927,23 @@
     ],
     "spot": true,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "結びをしっかりしてください。",
+    "en": "Please tie it firmly.",
+    "vi": "Xin hãy buộc chặt.",
+    "es": "Por favor, átalo firmemente.",
+    "pt": "Por favor, amarre bem firme.",
+    "fr": "Veuillez le nouer fermement.",
+    "de": "Bitte binden Sie es fest zu.",
+    "id": "Tolong ikat dengan kencang.",
+    "th": "กรุณาผูกให้แน่น",
+    "zh": "请系牢。",
+    "ko": "매듭을 단단히 해 주세요.",
+    "hi": "कृपया इसे कसकर बाँधिए।",
+    "ar": "اربطه بإحكام من فضلك.",
+    "ru": "Пожалуйста, завяжите крепко.",
+    "tr": "Lütfen sıkıca bağlayın."
    }
   },
   {
@@ -3645,6 +4988,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "無用な心配はやめましょう。",
+    "en": "Let's stop unnecessary worries.",
+    "vi": "Hãy ngừng lo lắng không cần thiết.",
+    "es": "Dejemos de preocuparnos innecesariamente.",
+    "pt": "Vamos parar com preocupações desnecessárias.",
+    "fr": "Arrêtons les soucis inutiles.",
+    "de": "Hören wir mit unnötigen Sorgen auf.",
+    "id": "Mari berhenti khawatir yang tidak perlu.",
+    "th": "เลิกกังวลโดยไม่จำเป็นกันเถอะ",
+    "zh": "别再做无谓的担心了。",
+    "ko": "쓸데없는 걱정은 그만해요.",
+    "hi": "अनावश्यक चिंता छोड़ दें।",
+    "ar": "لنتوقف عن القلق غير الضروري.",
+    "ru": "Давайте прекратим ненужные тревоги.",
+    "tr": "Gereksiz endişeleri bırakalım."
    }
   },
   {
@@ -3689,6 +5049,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "神の恵みを感謝します。",
+    "en": "I thank for God's blessing.",
+    "vi": "Tôi cảm tạ ơn phước của Chúa.",
+    "es": "Doy gracias por la bendición de Dios.",
+    "pt": "Agradeço pela bênção de Deus.",
+    "fr": "Je remercie pour la bénédiction de Dieu.",
+    "de": "Ich danke für Gottes Segen.",
+    "id": "Saya bersyukur atas berkat Tuhan.",
+    "th": "ฉันขอบคุณพระพรของพระเจ้า",
+    "zh": "我感谢上帝的恩惠。",
+    "ko": "신의 은혜에 감사해요.",
+    "hi": "मैं ईश्वर के आशीर्वाद के लिए धन्यवाद देता हूँ।",
+    "ar": "أشكر على نعمة الله.",
+    "ru": "Я благодарю за Божье благословение.",
+    "tr": "Tanrı'nın lütfu için şükrediyorum."
    }
   },
   {
@@ -3733,6 +5110,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "フライパンで卵を焼きます。",
+    "en": "I fry eggs in a frying pan.",
+    "vi": "Tôi chiên trứng bằng chảo.",
+    "es": "Frío huevos en una sartén.",
+    "pt": "Frito ovos em uma frigideira.",
+    "fr": "Je fais frire des œufs dans une poêle.",
+    "de": "Ich brate Eier in einer Pfanne.",
+    "id": "Saya menggoreng telur di wajan.",
+    "th": "ฉันทอดไข่ในกระทะ",
+    "zh": "我用平底锅煎鸡蛋。",
+    "ko": "프라이팬에 계란을 구워요.",
+    "hi": "मैं कड़ाही में अंडे तलता हूँ।",
+    "ar": "أقلي البيض في مقلاة.",
+    "ru": "Я жарю яйца на сковороде.",
+    "tr": "Tavada yumurta kızartıyorum."
    }
   },
   {
@@ -3778,6 +5172,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "物差しで長さを測ります。",
+    "en": "I measure the length with a ruler.",
+    "vi": "Tôi đo chiều dài bằng thước.",
+    "es": "Mido la longitud con una regla.",
+    "pt": "Meço o comprimento com uma régua.",
+    "fr": "Je mesure la longueur avec une règle.",
+    "de": "Ich messe die Länge mit einem Lineal.",
+    "id": "Saya mengukur panjang dengan penggaris.",
+    "th": "ฉันวัดความยาวด้วยไม้บรรทัด",
+    "zh": "我用尺子量长度。",
+    "ko": "자로 길이를 재요.",
+    "hi": "मैं पैमाने से लंबाई नापता हूँ।",
+    "ar": "أقيس الطول بالمسطرة.",
+    "ru": "Я измеряю длину линейкой.",
+    "tr": "Cetvelle uzunluğu ölçüyorum."
    }
   },
   {
@@ -3826,6 +5237,23 @@
     "pitchAi": 0,
     "pitchSrc": "ojt",
     "wikt": "từ loại v ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "サラダをまぜると美味しいです。",
+    "en": "If you mix the salad, it becomes tasty.",
+    "vi": "Nếu trộn salad thì sẽ ngon.",
+    "es": "Si mezclas la ensalada, queda rica.",
+    "pt": "Se você misturar a salada, fica gostosa.",
+    "fr": "Si vous mélangez la salade, elle sera délicieuse.",
+    "de": "Wenn Sie den Salat mischen, wird er lecker.",
+    "id": "Jika salad dicampur, rasanya enak.",
+    "th": "ถ้าคลุกสลัดจะอร่อย",
+    "zh": "把沙拉拌一拌就好吃了。",
+    "ko": "샐러드를 섞으면 맛있어요.",
+    "hi": "सलाद मिलाने से वह स्वादिष्ट हो जाता है।",
+    "ar": "إذا خلطت السلطة تصبح لذيذة.",
+    "ru": "Если перемешать салат, будет вкусно.",
+    "tr": "Salatayı karıştırırsanız lezzetli olur."
    }
   },
   {
@@ -3872,6 +5300,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "合議で決めます。",
+    "en": "We decide by consultation.",
+    "vi": "Chúng tôi quyết định bằng cách thảo luận.",
+    "es": "Decidimos mediante consulta.",
+    "pt": "Decidimos por consulta.",
+    "fr": "Nous décidons par concertation.",
+    "de": "Wir entscheiden in gemeinsamer Beratung.",
+    "id": "Kami memutuskan melalui musyawarah.",
+    "th": "เราตัดสินใจโดยการปรึกษาหารือ",
+    "zh": "我们通过协商决定。",
+    "ko": "합의로 결정해요.",
+    "hi": "हम परामर्श से निर्णय लेते हैं।",
+    "ar": "نقرر بالتشاور.",
+    "ru": "Мы решаем путём обсуждения.",
+    "tr": "Danışarak karar veriyoruz."
    }
   },
   {
@@ -3917,6 +5362,23 @@
     ],
     "spot": true,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "このプロジェクトの要求があります。",
+    "en": "There is a request for this project.",
+    "vi": "Có yêu cầu cho dự án này.",
+    "es": "Hay una solicitud para este proyecto.",
+    "pt": "Há uma solicitação para este projeto.",
+    "fr": "Il y a une demande pour ce projet.",
+    "de": "Es gibt eine Anforderung für dieses Projekt.",
+    "id": "Ada permintaan untuk proyek ini.",
+    "th": "มีคำขอสำหรับโครงการนี้",
+    "zh": "这个项目有要求。",
+    "ko": "이 프로젝트에 대한 요구가 있어요.",
+    "hi": "इस परियोजना के लिए अनुरोध है।",
+    "ar": "هناك طلب لهذا المشروع.",
+    "ru": "Есть запрос по этому проекту.",
+    "tr": "Bu proje için bir talep var."
    }
   },
   {
@@ -3962,6 +5424,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この仕事は手間がかかります。",
+    "en": "This work takes time.",
+    "vi": "Công việc này tốn nhiều công sức.",
+    "es": "Este trabajo lleva tiempo.",
+    "pt": "Este trabalho dá trabalho.",
+    "fr": "Ce travail prend du temps.",
+    "de": "Diese Arbeit ist aufwendig.",
+    "id": "Pekerjaan ini memakan waktu.",
+    "th": "งานนี้ใช้เวลาและความพยายาม",
+    "zh": "这项工作很费事。",
+    "ko": "이 일은 손이 많이 가요.",
+    "hi": "इस काम में समय लगता है।",
+    "ar": "هذا العمل يستغرق جهدًا.",
+    "ru": "Эта работа требует времени.",
+    "tr": "Bu iş zahmetlidir."
    }
   },
   {
@@ -4007,6 +5486,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この曲の節が好きです。",
+    "en": "I like the tune of this song.",
+    "vi": "Tôi thích giai điệu của bài hát này.",
+    "es": "Me gusta la melodía de esta canción.",
+    "pt": "Gosto da melodia desta música.",
+    "fr": "J'aime la mélodie de cette chanson.",
+    "de": "Ich mag die Melodie dieses Liedes.",
+    "id": "Saya suka melodi lagu ini.",
+    "th": "ฉันชอบทำนองของเพลงนี้",
+    "zh": "我喜欢这首歌的曲调。",
+    "ko": "이 곡의 가락을 좋아해요.",
+    "hi": "मुझे इस गीत की धुन पसंद है।",
+    "ar": "تعجبني لحن هذه الأغنية.",
+    "ru": "Мне нравится мелодия этой песни.",
+    "tr": "Bu şarkının ezgisini seviyorum."
    }
   },
   {
@@ -4051,6 +5547,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼の情は深いです。",
+    "en": "His feelings are deep.",
+    "vi": "Tình cảm của anh ấy rất sâu sắc.",
+    "es": "Sus sentimientos son profundos.",
+    "pt": "Os sentimentos dele são profundos.",
+    "fr": "Ses sentiments sont profonds.",
+    "de": "Seine Gefühle sind tief.",
+    "id": "Perasaannya dalam.",
+    "th": "ความรู้สึกของเขาลึกซึ้ง",
+    "zh": "他的感情很深。",
+    "ko": "그의 정은 깊어요.",
+    "hi": "उसकी भावनाएँ गहरी हैं।",
+    "ar": "مشاعره عميقة.",
+    "ru": "Его чувства глубоки.",
+    "tr": "Onun duyguları derindir."
    }
   },
   {
@@ -4097,6 +5610,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "情報を探ります。",
+    "en": "I will search for information.",
+    "vi": "Tôi sẽ tìm kiếm thông tin.",
+    "es": "Buscaré información.",
+    "pt": "Vou procurar informações.",
+    "fr": "Je vais chercher des informations.",
+    "de": "Ich werde nach Informationen suchen.",
+    "id": "Saya akan mencari informasi.",
+    "th": "ฉันจะค้นหาข้อมูล",
+    "zh": "我来探寻信息。",
+    "ko": "정보를 찾아보겠어요.",
+    "hi": "मैं जानकारी खोजूँगा।",
+    "ar": "سأبحث عن المعلومات.",
+    "ru": "Я поищу информацию.",
+    "tr": "Bilgi arayacağım."
    }
   },
   {
@@ -4143,6 +5673,23 @@
     "fixed": "@cf/openai/gpt-oss-120b",
     "spot": true,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この見本を見てください。",
+    "en": "Please look at this sample.",
+    "vi": "Xin hãy xem mẫu này.",
+    "es": "Por favor, mire esta muestra.",
+    "pt": "Por favor, veja esta amostra.",
+    "fr": "Veuillez regarder cet échantillon.",
+    "de": "Bitte sehen Sie sich dieses Muster an.",
+    "id": "Tolong lihat contoh ini.",
+    "th": "กรุณาดูตัวอย่างนี้",
+    "zh": "请看这个样品。",
+    "ko": "이 견본을 봐 주세요.",
+    "hi": "कृपया यह नमूना देखिए।",
+    "ar": "انظر إلى هذه العينة من فضلك.",
+    "ru": "Пожалуйста, посмотрите этот образец.",
+    "tr": "Lütfen bu örneğe bakın."
    }
   },
   {
@@ -4191,6 +5738,23 @@
     "pitchAi": 0,
     "pitchSrc": "ojt",
     "wikt": "từ loại adj ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "彼は悠々と歩きます。",
+    "en": "He walks leisurely.",
+    "vi": "Anh ấy đi bộ thong thả.",
+    "es": "Él camina tranquilamente.",
+    "pt": "Ele caminha tranquilamente.",
+    "fr": "Il marche tranquillement.",
+    "de": "Er geht gemächlich.",
+    "id": "Dia berjalan santai.",
+    "th": "เขาเดินอย่างสบาย ๆ",
+    "zh": "他悠闲地走着。",
+    "ko": "그는 여유롭게 걸어요.",
+    "hi": "वह आराम से चलता है।",
+    "ar": "إنه يمشي على مهل.",
+    "ru": "Он идёт не спеша.",
+    "tr": "O sakince yürüyor."
    }
   },
   {
@@ -4236,6 +5800,23 @@
     ],
     "fixed": "@cf/openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "今は好況です。",
+    "en": "It is a prosperous period now.",
+    "vi": "Bây giờ đang thời kỳ thịnh vượng.",
+    "es": "Ahora es un período próspero.",
+    "pt": "Agora é um período próspero.",
+    "fr": "C'est une période prospère en ce moment.",
+    "de": "Jetzt herrscht Hochkonjunktur.",
+    "id": "Sekarang masa makmur.",
+    "th": "ตอนนี้เป็นช่วงรุ่งเรือง",
+    "zh": "现在是景气时期。",
+    "ko": "지금은 호황이에요.",
+    "hi": "अभी समृद्धि का समय है।",
+    "ar": "الآن فترة ازدهار.",
+    "ru": "Сейчас период процветания.",
+    "tr": "Şimdi refah dönemi."
    }
   },
   {
@@ -4282,6 +5863,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "最近、仕事の悩みがあります。",
+    "en": "I have worries about work recently.",
+    "vi": "Gần đây tôi có lo lắng về công việc.",
+    "es": "Últimamente tengo preocupaciones por el trabajo.",
+    "pt": "Ultimamente tenho preocupações com o trabalho.",
+    "fr": "J'ai des soucis au travail ces derniers temps.",
+    "de": "Ich habe in letzter Zeit Sorgen wegen der Arbeit.",
+    "id": "Belakangan ini saya khawatir soal pekerjaan.",
+    "th": "ช่วงนี้ฉันมีความกังวลเรื่องงาน",
+    "zh": "最近我为工作烦恼。",
+    "ko": "최근 일에 대한 고민이 있어요.",
+    "hi": "हाल ही में मुझे काम की चिंता है।",
+    "ar": "لدي هموم بشأن العمل مؤخرًا.",
+    "ru": "В последнее время у меня тревоги по поводу работы.",
+    "tr": "Son zamanlarda işle ilgili kaygılarım var."
    }
   },
   {
@@ -4328,6 +5926,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "その本は図書館で入手できます。",
+    "en": "You can obtain that book at the library.",
+    "vi": "Bạn có thể lấy cuốn sách đó ở thư viện.",
+    "es": "Puedes conseguir ese libro en la biblioteca.",
+    "pt": "Você pode obter esse livro na biblioteca.",
+    "fr": "Vous pouvez obtenir ce livre à la bibliothèque.",
+    "de": "Sie können dieses Buch in der Bibliothek erhalten.",
+    "id": "Anda bisa mendapatkan buku itu di perpustakaan.",
+    "th": "คุณสามารถหาหนังสือเล่มนั้นได้ที่ห้องสมุด",
+    "zh": "你可以在图书馆拿到那本书。",
+    "ko": "그 책은 도서관에서 구할 수 있어요.",
+    "hi": "आप वह किताब पुस्तकालय से प्राप्त कर सकते हैं।",
+    "ar": "يمكنك الحصول على ذلك الكتاب في المكتبة.",
+    "ru": "Эту книгу можно получить в библиотеке.",
+    "tr": "O kitabı kütüphaneden edinebilirsiniz."
    }
   },
   {
@@ -4374,6 +5989,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "食料の配給は毎月行われます。",
+    "en": "Food distribution is carried out every month.",
+    "vi": "Phân phát lương thực được thực hiện mỗi tháng.",
+    "es": "La distribución de alimentos se realiza cada mes.",
+    "pt": "A distribuição de alimentos é feita todo mês.",
+    "fr": "La distribution de nourriture a lieu chaque mois.",
+    "de": "Die Lebensmittelverteilung erfolgt jeden Monat.",
+    "id": "Distribusi makanan dilakukan setiap bulan.",
+    "th": "การแจกจ่ายอาหารทำทุกเดือน",
+    "zh": "每月进行粮食配给。",
+    "ko": "식량 배급은 매달 이뤄져요.",
+    "hi": "खाद्य वितरण हर महीने होता है।",
+    "ar": "يتم توزيع الطعام كل شهر.",
+    "ru": "Распределение продовольствия проводится каждый месяц.",
+    "tr": "Gıda dağıtımı her ay yapılır."
    }
   },
   {
@@ -4419,6 +6051,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "コーヒーを一気に飲みました。",
+    "en": "I drank the coffee in one gulp.",
+    "vi": "Tôi uống cà phê một hơi.",
+    "es": "Bebí el café de un trago.",
+    "pt": "Bebi o café de uma vez.",
+    "fr": "J'ai bu le café d'un trait.",
+    "de": "Ich trank den Kaffee in einem Zug.",
+    "id": "Saya minum kopi sekali teguk.",
+    "th": "ฉันดื่มกาแฟรวดเดียว",
+    "zh": "我一口气喝完了咖啡。",
+    "ko": "커피를 한 번에 마셨어요.",
+    "hi": "मैंने कॉफ़ी एक घूँट में पी ली।",
+    "ar": "شربت القهوة دفعة واحدة.",
+    "ru": "Я выпил кофе залпом.",
+    "tr": "Kahveyi bir yudumda içtim."
    }
   },
   {
@@ -4465,6 +6114,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "高速道路のインターチェンジで降りました。",
+    "en": "I got off at the highway interchange.",
+    "vi": "Tôi xuống ở nút giao cao tốc.",
+    "es": "Me bajé en el enlace de la autopista.",
+    "pt": "Desci no entroncamento da rodovia.",
+    "fr": "Je suis descendu à l'échangeur de l'autoroute.",
+    "de": "Ich bin an der Autobahnabfahrt ausgestiegen.",
+    "id": "Saya turun di simpang susun jalan tol.",
+    "th": "ฉันลงที่ทางแยกต่างระดับของทางด่วน",
+    "zh": "我在高速公路立交桥处下车。",
+    "ko": "고속도로 인터체인지에서 내렸어요.",
+    "hi": "मैं राजमार्ग के इंटरचेंज पर उतरा।",
+    "ar": "نزلت عند تقاطع الطريق السريع.",
+    "ru": "Я вышел на развязке автомагистрали.",
+    "tr": "Otoyol kavşağında indim."
    }
   },
   {
@@ -4511,6 +6177,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "荷物は明日運送されます。",
+    "en": "The package will be shipped tomorrow.",
+    "vi": "Kiện hàng sẽ được vận chuyển ngày mai.",
+    "es": "El paquete se enviará mañana.",
+    "pt": "O pacote será enviado amanhã.",
+    "fr": "Le colis sera expédié demain.",
+    "de": "Das Paket wird morgen versandt.",
+    "id": "Paket akan dikirim besok.",
+    "th": "พัสดุจะถูกจัดส่งพรุ่งนี้",
+    "zh": "包裹明天寄出。",
+    "ko": "짐은 내일 운송돼요.",
+    "hi": "पैकेज कल भेजा जाएगा।",
+    "ar": "سيتم شحن الطرد غدًا.",
+    "ru": "Посылка будет отправлена завтра.",
+    "tr": "Paket yarın gönderilecek."
    }
   },
   {
@@ -4558,6 +6241,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼女はエレガントなドレスを着ています。",
+    "en": "She is wearing an elegant dress.",
+    "vi": "Cô ấy mặc chiếc váy thanh lịch.",
+    "es": "Ella lleva un vestido elegante.",
+    "pt": "Ela está usando um vestido elegante.",
+    "fr": "Elle porte une robe élégante.",
+    "de": "Sie trägt ein elegantes Kleid.",
+    "id": "Dia mengenakan gaun yang elegan.",
+    "th": "เธอสวมชุดที่สง่างาม",
+    "zh": "她穿着优雅的裙子。",
+    "ko": "그녀는 우아한 드레스를 입고 있어요.",
+    "hi": "वह शानदार पोशाक पहने है।",
+    "ar": "إنها ترتدي فستانًا أنيقًا.",
+    "ru": "На ней элегантное платье.",
+    "tr": "Zarif bir elbise giyiyor."
    }
   },
   {
@@ -4605,6 +6305,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "アルバイトに応募しました。",
+    "en": "I applied for a part-time job.",
+    "vi": "Tôi đã ứng tuyển việc làm bán thời gian.",
+    "es": "Solicité un trabajo a tiempo parcial.",
+    "pt": "Candidatei-me a um emprego de meio período.",
+    "fr": "J'ai postulé à un emploi à temps partiel.",
+    "de": "Ich habe mich für einen Teilzeitjob beworben.",
+    "id": "Saya melamar pekerjaan paruh waktu.",
+    "th": "ฉันสมัครงานพาร์ตไทม์",
+    "zh": "我申请了兼职工作。",
+    "ko": "아르바이트에 지원했어요.",
+    "hi": "मैंने अंशकालिक नौकरी के लिए आवेदन किया।",
+    "ar": "تقدمت لوظيفة بدوام جزئي.",
+    "ru": "Я подал заявку на работу на неполный день.",
+    "tr": "Yarı zamanlı bir işe başvurdum."
    }
   },
   {
@@ -4652,6 +6369,23 @@
     "pitchAi": 0,
     "pitchSrc": "ojt",
     "wikt": "từ loại adj ↔ noun"
+   },
+   "exTr": {
+    "ja": "相互の理解が必要です。",
+    "en": "Mutual understanding is necessary.",
+    "vi": "Cần có sự hiểu biết lẫn nhau.",
+    "es": "Es necesaria la comprensión mutua.",
+    "pt": "É necessária a compreensão mútua.",
+    "fr": "La compréhension mutuelle est nécessaire.",
+    "de": "Gegenseitiges Verständnis ist notwendig.",
+    "id": "Pemahaman bersama diperlukan.",
+    "th": "จำเป็นต้องมีความเข้าใจซึ่งกันและกัน",
+    "zh": "需要相互理解。",
+    "ko": "상호 이해가 필요해요.",
+    "hi": "आपसी समझ आवश्यक है।",
+    "ar": "التفاهم المتبادل ضروري.",
+    "ru": "Необходимо взаимопонимание.",
+    "tr": "Karşılıklı anlayış gerekli."
    }
   },
   {
@@ -4696,6 +6430,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "毎朝のジョギングは私の日課です。",
+    "en": "Morning jogging is my daily routine.",
+    "vi": "Chạy bộ buổi sáng là thói quen hằng ngày của tôi.",
+    "es": "Correr por la mañana es mi rutina diaria.",
+    "pt": "Correr de manhã é minha rotina diária.",
+    "fr": "Le jogging matinal est ma routine quotidienne.",
+    "de": "Morgendliches Joggen ist meine tägliche Routine.",
+    "id": "Joging pagi adalah rutinitas harian saya.",
+    "th": "การวิ่งตอนเช้าเป็นกิจวัตรประจำวันของฉัน",
+    "zh": "晨跑是我的日常习惯。",
+    "ko": "아침 조깅은 제 일과예요.",
+    "hi": "सुबह की दौड़ मेरी दैनिक दिनचर्या है।",
+    "ar": "الجري الصباحي هو روتيني اليومي.",
+    "ru": "Утренняя пробежка — моя ежедневная привычка.",
+    "tr": "Sabah koşusu günlük rutinimdir."
    }
   },
   {
@@ -4740,6 +6491,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "美容に気を使っています。",
+    "en": "I take care of my beauty.",
+    "vi": "Tôi chăm chút cho vẻ đẹp của mình.",
+    "es": "Cuido mi belleza.",
+    "pt": "Cuido da minha beleza.",
+    "fr": "Je prends soin de ma beauté.",
+    "de": "Ich achte auf mein Aussehen.",
+    "id": "Saya merawat kecantikan saya.",
+    "th": "ฉันดูแลความงามของตัวเอง",
+    "zh": "我很注重美容。",
+    "ko": "미용에 신경 쓰고 있어요.",
+    "hi": "मैं अपनी सुंदरता का ध्यान रखती हूँ।",
+    "ar": "أعتني بجمالي.",
+    "ru": "Я забочусь о своей внешности.",
+    "tr": "Güzelliğime özen gösteriyorum."
    }
   },
   {
@@ -4784,6 +6552,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "最近、過労で体調が悪くなりました。",
+    "en": "Recently, I have become ill due to overwork.",
+    "vi": "Gần đây tôi bị ốm do làm việc quá sức.",
+    "es": "Últimamente me he enfermado por exceso de trabajo.",
+    "pt": "Recentemente, fiquei doente por excesso de trabalho.",
+    "fr": "Récemment, je suis tombé malade à cause du surmenage.",
+    "de": "In letzter Zeit bin ich durch Überarbeitung krank geworden.",
+    "id": "Belakangan ini saya sakit karena bekerja berlebihan.",
+    "th": "ช่วงนี้ฉันป่วยเพราะทำงานหนักเกินไป",
+    "zh": "最近我因过劳身体变差了。",
+    "ko": "최근 과로로 몸이 안 좋아졌어요.",
+    "hi": "हाल ही में अधिक काम से मेरी तबीयत बिगड़ गई है।",
+    "ar": "مؤخرًا مرضت بسبب الإفراط في العمل.",
+    "ru": "В последнее время я заболел из-за переутомления.",
+    "tr": "Son zamanlarda aşırı çalışmaktan hastalandım."
    }
   },
   {
@@ -4829,6 +6614,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "大学の願書を提出しました。",
+    "en": "I submitted the university application form.",
+    "vi": "Tôi đã nộp đơn đăng ký đại học.",
+    "es": "Presenté la solicitud de ingreso a la universidad.",
+    "pt": "Enviei o formulário de inscrição da universidade.",
+    "fr": "J'ai soumis le dossier d'inscription à l'université.",
+    "de": "Ich habe die Bewerbung für die Universität eingereicht.",
+    "id": "Saya mengajukan formulir pendaftaran universitas.",
+    "th": "ฉันยื่นใบสมัครมหาวิทยาลัยแล้ว",
+    "zh": "我提交了大学申请表。",
+    "ko": "대학 원서를 제출했어요.",
+    "hi": "मैंने विश्वविद्यालय का आवेदन पत्र जमा किया।",
+    "ar": "قدمت استمارة الالتحاق بالجامعة.",
+    "ru": "Я подал заявление в университет.",
+    "tr": "Üniversite başvuru formunu teslim ettim."
    }
   },
   {
@@ -4874,6 +6676,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "今は忙しいので、勘弁してください。",
+    "en": "I'm busy now, so please forgive me.",
+    "vi": "Bây giờ tôi bận, xin hãy thông cảm.",
+    "es": "Estoy ocupado ahora, perdóneme por favor.",
+    "pt": "Estou ocupado agora, então me perdoe, por favor.",
+    "fr": "Je suis occupé maintenant, veuillez m'excuser.",
+    "de": "Ich bin jetzt beschäftigt, bitte entschuldigen Sie mich.",
+    "id": "Saya sedang sibuk, tolong maklumi.",
+    "th": "ตอนนี้ฉันยุ่ง กรุณายกโทษให้ด้วย",
+    "zh": "我现在很忙，请见谅。",
+    "ko": "지금 바쁘니 양해해 주세요.",
+    "hi": "मैं अभी व्यस्त हूँ, कृपया क्षमा कीजिए।",
+    "ar": "أنا مشغول الآن، فاعذرني من فضلك.",
+    "ru": "Я сейчас занят, извините, пожалуйста.",
+    "tr": "Şu an meşgulüm, lütfen kusura bakmayın."
    }
   },
   {
@@ -4918,6 +6737,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "日本語の聞き取りテストが難しかったです。",
+    "en": "The Japanese listening comprehension test was difficult.",
+    "vi": "Bài kiểm tra nghe tiếng Nhật rất khó.",
+    "es": "La prueba de comprensión auditiva de japonés fue difícil.",
+    "pt": "A prova de compreensão auditiva de japonês foi difícil.",
+    "fr": "Le test de compréhension orale de japonais était difficile.",
+    "de": "Der japanische Hörverstehenstest war schwierig.",
+    "id": "Tes menyimak bahasa Jepang itu sulit.",
+    "th": "ข้อสอบฟังภาษาญี่ปุ่นยาก",
+    "zh": "日语听力测试很难。",
+    "ko": "일본어 듣기 시험이 어려웠어요.",
+    "hi": "जापानी श्रवण परीक्षा कठिन थी।",
+    "ar": "كان اختبار الاستماع الياباني صعبًا.",
+    "ru": "Тест на аудирование по японскому был трудным.",
+    "tr": "Japonca dinleme sınavı zordu."
    }
   },
   {
@@ -4963,6 +6799,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼はボールを上手にキャッチしました。",
+    "en": "He caught the ball skillfully.",
+    "vi": "Anh ấy bắt bóng rất khéo.",
+    "es": "Él atrapó la pelota con destreza.",
+    "pt": "Ele pegou a bola com habilidade.",
+    "fr": "Il a attrapé le ballon habilement.",
+    "de": "Er fing den Ball geschickt.",
+    "id": "Dia menangkap bola dengan terampil.",
+    "th": "เขารับลูกบอลได้อย่างชำนาญ",
+    "zh": "他熟练地接住了球。",
+    "ko": "그는 공을 능숙하게 잡았어요.",
+    "hi": "उसने गेंद कुशलता से पकड़ी।",
+    "ar": "التقط الكرة بمهارة.",
+    "ru": "Он ловко поймал мяч.",
+    "tr": "Topu ustaca yakaladı."
    }
   },
   {
@@ -5007,6 +6860,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "日本と韓国は新しい協定を結びました。",
+    "en": "Japan and South Korea concluded a new agreement.",
+    "vi": "Nhật Bản và Hàn Quốc đã ký thỏa thuận mới.",
+    "es": "Japón y Corea del Sur concluyeron un nuevo acuerdo.",
+    "pt": "O Japão e a Coreia do Sul fecharam um novo acordo.",
+    "fr": "Le Japon et la Corée du Sud ont conclu un nouvel accord.",
+    "de": "Japan und Südkorea haben ein neues Abkommen geschlossen.",
+    "id": "Jepang dan Korea Selatan menyepakati perjanjian baru.",
+    "th": "ญี่ปุ่นและเกาหลีใต้ทำข้อตกลงใหม่",
+    "zh": "日本和韩国缔结了新协定。",
+    "ko": "일본과 한국은 새로운 협정을 맺었어요.",
+    "hi": "जापान और दक्षिण कोरिया ने नया समझौता किया।",
+    "ar": "عقدت اليابان وكوريا الجنوبية اتفاقًا جديدًا.",
+    "ru": "Япония и Южная Корея заключили новое соглашение.",
+    "tr": "Japonya ve Güney Kore yeni bir anlaşma yaptı."
    }
   },
   {
@@ -5052,6 +6922,23 @@
     ],
     "pitchSrc": "ojt",
     "wikt": "từ loại n ↔ soft-redirect"
+   },
+   "exTr": {
+    "ja": "モードの切替は簡単です。",
+    "en": "Switching modes is easy.",
+    "vi": "Chuyển chế độ rất dễ dàng.",
+    "es": "Cambiar de modo es fácil.",
+    "pt": "Alternar o modo é fácil.",
+    "fr": "Changer de mode est facile.",
+    "de": "Das Umschalten des Modus ist einfach.",
+    "id": "Beralih mode itu mudah.",
+    "th": "การสลับโหมดทำได้ง่าย",
+    "zh": "切换模式很容易。",
+    "ko": "모드 전환은 간단해요.",
+    "hi": "मोड बदलना आसान है।",
+    "ar": "التبديل بين الأوضاع سهل.",
+    "ru": "Переключение режимов простое.",
+    "tr": "Mod değiştirmek kolay."
    }
   },
   {
@@ -5097,6 +6984,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この学校は男女共学です。",
+    "en": "This school is coeducational.",
+    "vi": "Trường này là trường nam nữ học chung.",
+    "es": "Esta escuela es mixta.",
+    "pt": "Esta escola é mista.",
+    "fr": "Cette école est mixte.",
+    "de": "Diese Schule ist koedukativ.",
+    "id": "Sekolah ini campuran laki-laki dan perempuan.",
+    "th": "โรงเรียนนี้เป็นโรงเรียนสหศึกษา",
+    "zh": "这所学校是男女同校。",
+    "ko": "이 학교는 남녀공학이에요.",
+    "hi": "यह विद्यालय सहशिक्षा वाला है।",
+    "ar": "هذه المدرسة مختلطة.",
+    "ru": "Эта школа совместного обучения.",
+    "tr": "Bu okul karma eğitim veriyor."
    }
   },
   {
@@ -5143,6 +7047,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は方言で話します。",
+    "en": "He speaks in dialect.",
+    "vi": "Anh ấy nói bằng phương ngữ.",
+    "es": "Él habla en dialecto.",
+    "pt": "Ele fala em dialeto.",
+    "fr": "Il parle en dialecte.",
+    "de": "Er spricht Dialekt.",
+    "id": "Dia berbicara dalam dialek.",
+    "th": "เขาพูดภาษาถิ่น",
+    "zh": "他说方言。",
+    "ko": "그는 방언으로 말해요.",
+    "hi": "वह बोली में बात करता है।",
+    "ar": "يتحدث باللهجة.",
+    "ru": "Он говорит на диалекте.",
+    "tr": "Lehçeyle konuşuyor."
    }
   },
   {
@@ -5190,6 +7111,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "その話は矛盾しています。",
+    "en": "That story is contradictory.",
+    "vi": "Câu chuyện đó mâu thuẫn.",
+    "es": "Esa historia es contradictoria.",
+    "pt": "Essa história é contraditória.",
+    "fr": "Cette histoire est contradictoire.",
+    "de": "Diese Geschichte ist widersprüchlich.",
+    "id": "Cerita itu bertentangan.",
+    "th": "เรื่องนั้นขัดแย้งกัน",
+    "zh": "那个故事自相矛盾。",
+    "ko": "그 이야기는 모순돼요.",
+    "hi": "वह कहानी विरोधाभासी है।",
+    "ar": "تلك القصة متناقضة.",
+    "ru": "Эта история противоречива.",
+    "tr": "O hikâye çelişkili."
    }
   },
   {
@@ -5236,6 +7174,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼女はワンピースを着ています。",
+    "en": "She is wearing a one-piece dress.",
+    "vi": "Cô ấy mặc váy liền thân.",
+    "es": "Ella lleva un vestido de una pieza.",
+    "pt": "Ela está usando um vestido de uma peça.",
+    "fr": "Elle porte une robe une pièce.",
+    "de": "Sie trägt ein einteiliges Kleid.",
+    "id": "Dia mengenakan gaun terusan.",
+    "th": "เธอสวมชุดเดรสชิ้นเดียว",
+    "zh": "她穿着连衣裙。",
+    "ko": "그녀는 원피스를 입고 있어요.",
+    "hi": "वह एक ही टुकड़े की पोशाक पहने है।",
+    "ar": "إنها ترتدي فستانًا من قطعة واحدة.",
+    "ru": "На ней цельное платье.",
+    "tr": "Tek parça elbise giyiyor."
    }
   },
   {
@@ -5282,6 +7237,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "新入社員は講習を受けます。",
+    "en": "New employees take a training.",
+    "vi": "Nhân viên mới tham gia khóa đào tạo.",
+    "es": "Los empleados nuevos reciben capacitación.",
+    "pt": "Os novos funcionários fazem treinamento.",
+    "fr": "Les nouveaux employés suivent une formation.",
+    "de": "Neue Mitarbeiter nehmen an einer Schulung teil.",
+    "id": "Karyawan baru mengikuti pelatihan.",
+    "th": "พนักงานใหม่เข้ารับการอบรม",
+    "zh": "新员工参加培训。",
+    "ko": "신입 사원은 강습을 받아요.",
+    "hi": "नए कर्मचारी प्रशिक्षण लेते हैं।",
+    "ar": "يتلقى الموظفون الجدد تدريبًا.",
+    "ru": "Новые сотрудники проходят обучение.",
+    "tr": "Yeni çalışanlar eğitim alıyor."
    }
   },
   {
@@ -5327,6 +7299,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この概念の理解は重要です。",
+    "en": "Understanding of this concept is important.",
+    "vi": "Hiểu khái niệm này rất quan trọng.",
+    "es": "Comprender este concepto es importante.",
+    "pt": "Compreender este conceito é importante.",
+    "fr": "Comprendre ce concept est important.",
+    "de": "Das Verständnis dieses Konzepts ist wichtig.",
+    "id": "Memahami konsep ini penting.",
+    "th": "การเข้าใจแนวคิดนี้สำคัญ",
+    "zh": "理解这个概念很重要。",
+    "ko": "이 개념의 이해는 중요해요.",
+    "hi": "इस अवधारणा को समझना महत्वपूर्ण है।",
+    "ar": "فهم هذا المفهوم مهم.",
+    "ru": "Понимание этой концепции важно.",
+    "tr": "Bu kavramı anlamak önemli."
    }
   },
   {
@@ -5372,6 +7361,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この味は微妙です。",
+    "en": "The taste is subtle.",
+    "vi": "Hương vị này rất tinh tế.",
+    "es": "Este sabor es sutil.",
+    "pt": "Este sabor é sutil.",
+    "fr": "Ce goût est subtil.",
+    "de": "Dieser Geschmack ist fein.",
+    "id": "Rasa ini halus.",
+    "th": "รสชาตินี้ละเอียดอ่อน",
+    "zh": "这个味道很微妙。",
+    "ko": "이 맛은 미묘해요.",
+    "hi": "यह स्वाद सूक्ष्म है।",
+    "ar": "هذا الطعم دقيق.",
+    "ru": "Вкус тонкий.",
+    "tr": "Bu tat ince."
    }
   },
   {
@@ -5417,6 +7423,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "不運が続いています。",
+    "en": "Misfortune continues.",
+    "vi": "Vận rủi vẫn tiếp diễn.",
+    "es": "La mala suerte continúa.",
+    "pt": "O azar continua.",
+    "fr": "La malchance continue.",
+    "de": "Das Unglück geht weiter.",
+    "id": "Kesialan terus berlanjut.",
+    "th": "โชคร้ายยังคงต่อเนื่อง",
+    "zh": "不幸还在继续。",
+    "ko": "불운이 계속되고 있어요.",
+    "hi": "दुर्भाग्य जारी है।",
+    "ar": "يستمر سوء الحظ.",
+    "ru": "Неудачи продолжаются.",
+    "tr": "Talihsizlik devam ediyor."
    }
   },
   {
@@ -5462,6 +7485,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "回り道をしました。",
+    "en": "I took a detour.",
+    "vi": "Tôi đã đi đường vòng.",
+    "es": "Di un rodeo.",
+    "pt": "Fiz um desvio.",
+    "fr": "J'ai fait un détour.",
+    "de": "Ich habe einen Umweg gemacht.",
+    "id": "Saya mengambil jalan memutar.",
+    "th": "ฉันอ้อมทางไป",
+    "zh": "我绕了远路。",
+    "ko": "돌아가는 길을 갔어요.",
+    "hi": "मैंने चक्करदार रास्ता लिया।",
+    "ar": "سلكت طريقًا ملتويًا.",
+    "ru": "Я пошёл в обход.",
+    "tr": "Dolambaçlı yoldan gittim."
    }
   },
   {
@@ -5506,6 +7546,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "姪は大学生です。",
+    "en": "My niece is a university student.",
+    "vi": "Cháu gái tôi là sinh viên đại học.",
+    "es": "Mi sobrina es estudiante universitaria.",
+    "pt": "Minha sobrinha é estudante universitária.",
+    "fr": "Ma nièce est étudiante à l'université.",
+    "de": "Meine Nichte ist Studentin.",
+    "id": "Keponakan perempuan saya mahasiswa.",
+    "th": "หลานสาวของฉันเป็นนักศึกษามหาวิทยาลัย",
+    "zh": "我侄女是大学生。",
+    "ko": "조카는 대학생이에요.",
+    "hi": "मेरी भतीजी विश्वविद्यालय की छात्रा है।",
+    "ar": "ابنة أخي طالبة جامعية.",
+    "ru": "Моя племянница — студентка университета.",
+    "tr": "Yeğenim üniversite öğrencisi."
    }
   },
   {
@@ -5552,6 +7609,23 @@
     "spot": true,
     "readOjt": "カショー",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "熱いお湯で火傷しました。",
+    "en": "I got burned by hot water.",
+    "vi": "Tôi bị bỏng do nước nóng.",
+    "es": "Me quemé con agua caliente.",
+    "pt": "Queimei-me com água quente.",
+    "fr": "Je me suis brûlé avec de l'eau chaude.",
+    "de": "Ich habe mich mit heißem Wasser verbrüht.",
+    "id": "Saya terbakar air panas.",
+    "th": "ฉันโดนน้ำร้อนลวก",
+    "zh": "我被热水烫伤了。",
+    "ko": "뜨거운 물에 화상을 입었어요.",
+    "hi": "मैं गर्म पानी से जल गया।",
+    "ar": "أصبت بحرق من الماء الساخن.",
+    "ru": "Я обжёгся горячей водой.",
+    "tr": "Sıcak suyla yandım."
    }
   },
   {
@@ -5596,6 +7670,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "新しい方法の試みです。",
+    "en": "It is an attempt at a new method.",
+    "vi": "Đây là thử nghiệm một phương pháp mới.",
+    "es": "Es un intento de un método nuevo.",
+    "pt": "É uma tentativa de um novo método.",
+    "fr": "C'est une tentative de nouvelle méthode.",
+    "de": "Das ist ein Versuch mit einer neuen Methode.",
+    "id": "Ini upaya metode baru.",
+    "th": "นี่คือความพยายามใช้วิธีใหม่",
+    "zh": "这是对新方法的尝试。",
+    "ko": "새로운 방법의 시도예요.",
+    "hi": "यह नई विधि का प्रयास है।",
+    "ar": "هذه محاولة لطريقة جديدة.",
+    "ru": "Это попытка применить новый метод.",
+    "tr": "Bu yeni bir yöntem denemesidir."
    }
   },
   {
@@ -5642,6 +7733,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は敗戦の経験があります。",
+    "en": "He has experience of defeat in war.",
+    "vi": "Anh ấy có kinh nghiệm thua trận.",
+    "es": "Él tiene experiencia de derrota en la guerra.",
+    "pt": "Ele tem experiência de derrota na guerra.",
+    "fr": "Il a l'expérience d'une défaite à la guerre.",
+    "de": "Er hat Erfahrung mit einer Kriegsniederlage.",
+    "id": "Dia berpengalaman mengalami kekalahan perang.",
+    "th": "เขามีประสบการณ์แพ้สงคราม",
+    "zh": "他有战败的经历。",
+    "ko": "그는 패전 경험이 있어요.",
+    "hi": "उसे युद्ध में हार का अनुभव है।",
+    "ar": "لديه تجربة هزيمة في الحرب.",
+    "ru": "У него есть опыт поражения в войне.",
+    "tr": "Savaşta yenilgi deneyimi var."
    }
   },
   {
@@ -5687,6 +7795,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "それは私の意図です。",
+    "en": "That is my intention.",
+    "vi": "Đó là ý định của tôi.",
+    "es": "Esa es mi intención.",
+    "pt": "Essa é a minha intenção.",
+    "fr": "C'est mon intention.",
+    "de": "Das ist meine Absicht.",
+    "id": "Itu maksud saya.",
+    "th": "นั่นคือความตั้งใจของฉัน",
+    "zh": "那是我的意图。",
+    "ko": "그것이 제 의도예요.",
+    "hi": "यह मेरा इरादा है।",
+    "ar": "هذه نيتي.",
+    "ru": "Таково моё намерение.",
+    "tr": "Bu benim niyetim."
    }
   },
   {
@@ -5734,6 +7859,23 @@
     "pitchAi": 1,
     "pitchSrc": "ojt",
     "wikt": "từ loại adv ↔ noun"
+   },
+   "exTr": {
+    "ja": "彼は生まれつき優しいです。",
+    "en": "He is kind by nature.",
+    "vi": "Anh ấy hiền lành từ bản chất.",
+    "es": "Él es amable por naturaleza.",
+    "pt": "Ele é gentil por natureza.",
+    "fr": "Il est gentil de nature.",
+    "de": "Er ist von Natur aus freundlich.",
+    "id": "Dia baik hati sejak lahir.",
+    "th": "เขาใจดีโดยธรรมชาติ",
+    "zh": "他天生善良。",
+    "ko": "그는 타고나길 친절해요.",
+    "hi": "वह स्वभाव से दयालु है।",
+    "ar": "إنه لطيف بطبيعته.",
+    "ru": "Он добр от природы.",
+    "tr": "O doğuştan naziktir."
    }
   },
   {
@@ -5779,6 +7921,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "運命は変えられません。",
+    "en": "Fate cannot be changed.",
+    "vi": "Số phận không thể thay đổi.",
+    "es": "El destino no se puede cambiar.",
+    "pt": "O destino não pode ser mudado.",
+    "fr": "Le destin ne peut pas être changé.",
+    "de": "Das Schicksal lässt sich nicht ändern.",
+    "id": "Takdir tidak bisa diubah.",
+    "th": "โชคชะตาเปลี่ยนแปลงไม่ได้",
+    "zh": "命运无法改变。",
+    "ko": "운명은 바꿀 수 없어요.",
+    "hi": "भाग्य नहीं बदला जा सकता।",
+    "ar": "لا يمكن تغيير القدر.",
+    "ru": "Судьбу нельзя изменить.",
+    "tr": "Kader değiştirilemez."
    }
   },
   {
@@ -5825,6 +7984,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "大筋は理解しました。",
+    "en": "I understood the outline.",
+    "vi": "Tôi đã hiểu ý chính.",
+    "es": "Entendí las líneas generales.",
+    "pt": "Entendi as linhas gerais.",
+    "fr": "J'ai compris les grandes lignes.",
+    "de": "Ich habe die Grundzüge verstanden.",
+    "id": "Saya memahami garis besarnya.",
+    "th": "ฉันเข้าใจภาพรวมแล้ว",
+    "zh": "我理解了大意。",
+    "ko": "대강의 내용을 이해했어요.",
+    "hi": "मैंने रूपरेखा समझ ली।",
+    "ar": "فهمت الخطوط العامة.",
+    "ru": "Я понял суть в общих чертах.",
+    "tr": "Ana hatları anladım."
    }
   },
   {
@@ -5870,6 +8046,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "このシャツはグレーです。",
+    "en": "This shirt is gray.",
+    "vi": "Chiếc áo này màu xám.",
+    "es": "Esta camisa es gris.",
+    "pt": "Esta camisa é cinza.",
+    "fr": "Cette chemise est grise.",
+    "de": "Dieses Hemd ist grau.",
+    "id": "Kemeja ini abu-abu.",
+    "th": "เสื้อตัวนี้สีเทา",
+    "zh": "这件衬衫是灰色的。",
+    "ko": "이 셔츠는 회색이에요.",
+    "hi": "यह कमीज़ धूसर है।",
+    "ar": "هذا القميص رمادي.",
+    "ru": "Эта рубашка серая.",
+    "tr": "Bu gömlek gri."
    }
   },
   {
@@ -5915,6 +8108,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "試合の形勢は不利です。",
+    "en": "The match situation is unfavorable.",
+    "vi": "Tình thế trận đấu bất lợi.",
+    "es": "La situación del partido es desfavorable.",
+    "pt": "A situação da partida é desfavorável.",
+    "fr": "La situation du match est défavorable.",
+    "de": "Die Lage im Spiel ist ungünstig.",
+    "id": "Situasi pertandingan tidak menguntungkan.",
+    "th": "สถานการณ์การแข่งขันไม่เป็นใจ",
+    "zh": "比赛形势不利。",
+    "ko": "경기 형세는 불리해요.",
+    "hi": "मैच की स्थिति प्रतिकूल है।",
+    "ar": "وضع المباراة غير مواتٍ.",
+    "ru": "Ситуация в матче неблагоприятная.",
+    "tr": "Maçın durumu olumsuz."
    }
   },
   {
@@ -5962,6 +8172,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "議論が転じます。",
+    "en": "The discussion turns.",
+    "vi": "Cuộc thảo luận chuyển hướng.",
+    "es": "La discusión cambia de rumbo.",
+    "pt": "A discussão muda de rumo.",
+    "fr": "La discussion prend un autre tour.",
+    "de": "Die Diskussion nimmt eine Wendung.",
+    "id": "Diskusinya beralih arah.",
+    "th": "การอภิปรายเปลี่ยนทิศทาง",
+    "zh": "讨论转向了。",
+    "ko": "논의가 전환돼요.",
+    "hi": "चर्चा मोड़ लेती है।",
+    "ar": "تتحول المناقشة.",
+    "ru": "Обсуждение принимает другой оборот.",
+    "tr": "Tartışma yön değiştiriyor."
    }
   },
   {
@@ -6008,6 +8235,23 @@
     "fixed": "openai/gpt-oss-120b",
     "spot": true,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "兄と同居しています。",
+    "en": "I live together with my older brother.",
+    "vi": "Tôi sống cùng anh trai.",
+    "es": "Vivo con mi hermano mayor.",
+    "pt": "Moro com meu irmão mais velho.",
+    "fr": "Je vis avec mon frère aîné.",
+    "de": "Ich wohne mit meinem älteren Bruder zusammen.",
+    "id": "Saya tinggal bersama kakak laki-laki saya.",
+    "th": "ฉันอาศัยอยู่กับพี่ชาย",
+    "zh": "我和哥哥住在一起。",
+    "ko": "형과 함께 살고 있어요.",
+    "hi": "मैं अपने बड़े भाई के साथ रहता हूँ।",
+    "ar": "أعيش مع أخي الأكبر.",
+    "ru": "Я живу со старшим братом.",
+    "tr": "Ağabeyimle birlikte yaşıyorum."
    }
   },
   {
@@ -6056,6 +8300,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "試験でしくじります。",
+    "en": "I will fail the exam.",
+    "vi": "Tôi sẽ trượt kỳ thi.",
+    "es": "Suspenderé el examen.",
+    "pt": "Vou reprovar no exame.",
+    "fr": "Je vais échouer à l'examen.",
+    "de": "Ich werde die Prüfung nicht bestehen.",
+    "id": "Saya akan gagal dalam ujian.",
+    "th": "ฉันจะสอบตก",
+    "zh": "我考试会不及格。",
+    "ko": "시험에서 실패할 거예요.",
+    "hi": "मैं परीक्षा में असफल हो जाऊँगा।",
+    "ar": "سأرسب في الامتحان.",
+    "ru": "Я провалю экзамен.",
+    "tr": "Sınavda başarısız olacağım."
    }
   },
   {
@@ -6102,6 +8363,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "葉に雫が落ちます。",
+    "en": "A drop falls on the leaf.",
+    "vi": "Một giọt nước rơi trên lá.",
+    "es": "Una gota cae sobre la hoja.",
+    "pt": "Uma gota cai na folha.",
+    "fr": "Une goutte tombe sur la feuille.",
+    "de": "Ein Tropfen fällt auf das Blatt.",
+    "id": "Setetes air jatuh di daun.",
+    "th": "หยดน้ำตกลงบนใบไม้",
+    "zh": "一滴水落在叶子上。",
+    "ko": "잎에 물방울이 떨어져요.",
+    "hi": "पत्ते पर एक बूँद गिरती है।",
+    "ar": "تسقط قطرة على الورقة.",
+    "ru": "Капля падает на лист.",
+    "tr": "Yaprağa bir damla düşüyor."
    }
   },
   {
@@ -6148,6 +8426,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "敢えて言います。",
+    "en": "I will say it frankly.",
+    "vi": "Tôi sẽ nói thẳng.",
+    "es": "Lo diré francamente.",
+    "pt": "Vou falar francamente.",
+    "fr": "Je vais le dire franchement.",
+    "de": "Ich sage es ganz offen.",
+    "id": "Saya akan mengatakannya terus terang.",
+    "th": "ฉันจะพูดตรง ๆ",
+    "zh": "我直说吧。",
+    "ko": "솔직히 말하겠어요.",
+    "hi": "मैं साफ़ कहूँगा।",
+    "ar": "سأقولها بصراحة.",
+    "ru": "Скажу прямо.",
+    "tr": "Açıkça söyleyeceğim."
    }
   },
   {
@@ -6196,6 +8491,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "試合が近くなると焦ります。",
+    "en": "I get impatient as the match approaches.",
+    "vi": "Khi trận đấu đến gần, tôi cảm thấy sốt ruột.",
+    "es": "Me impaciento cuando se acerca el partido.",
+    "pt": "Fico impaciente quando a partida se aproxima.",
+    "fr": "Je deviens impatient à l'approche du match.",
+    "de": "Ich werde ungeduldig, wenn das Spiel näher rückt.",
+    "id": "Saya gelisah saat pertandingan mendekat.",
+    "th": "เมื่อการแข่งขันใกล้เข้ามา ฉันจะร้อนใจ",
+    "zh": "比赛临近时我会焦急。",
+    "ko": "경기가 가까워지면 조급해져요.",
+    "hi": "मैच पास आने पर मैं बेचैन हो जाता हूँ।",
+    "ar": "أشعر بنفاد الصبر مع اقتراب المباراة.",
+    "ru": "Я начинаю нервничать, когда приближается матч.",
+    "tr": "Maç yaklaştıkça sabırsızlanıyorum."
    }
   },
   {
@@ -6242,6 +8554,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "新しいアプローチです。",
+    "en": "It is a new approach.",
+    "vi": "Đây là một cách tiếp cận mới.",
+    "es": "Es un enfoque nuevo.",
+    "pt": "É uma nova abordagem.",
+    "fr": "C'est une nouvelle approche.",
+    "de": "Das ist ein neuer Ansatz.",
+    "id": "Ini pendekatan baru.",
+    "th": "นี่คือแนวทางใหม่",
+    "zh": "这是一种新方法。",
+    "ko": "새로운 접근법이에요.",
+    "hi": "यह एक नया दृष्टिकोण है।",
+    "ar": "هذا نهج جديد.",
+    "ru": "Это новый подход.",
+    "tr": "Bu yeni bir yaklaşım."
    }
   },
   {
@@ -6288,6 +8617,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は守備が上手です。",
+    "en": "He is good at defense.",
+    "vi": "Anh ấy giỏi phòng thủ.",
+    "es": "Él es bueno en defensa.",
+    "pt": "Ele é bom na defesa.",
+    "fr": "Il est bon en défense.",
+    "de": "Er ist gut in der Verteidigung.",
+    "id": "Dia pandai bertahan.",
+    "th": "เขาเก่งเรื่องการป้องกัน",
+    "zh": "他防守很好。",
+    "ko": "그는 수비를 잘해요.",
+    "hi": "वह रक्षा में अच्छा है।",
+    "ar": "إنه جيد في الدفاع.",
+    "ru": "Он хорош в защите.",
+    "tr": "Savunmada iyidir."
    }
   },
   {
@@ -6333,6 +8679,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "詳細をご説明します。",
+    "en": "I will explain the details.",
+    "vi": "Tôi sẽ giải thích chi tiết.",
+    "es": "Explicaré los detalles.",
+    "pt": "Vou explicar os detalhes.",
+    "fr": "Je vais expliquer les détails.",
+    "de": "Ich werde die Einzelheiten erklären.",
+    "id": "Saya akan menjelaskan rinciannya.",
+    "th": "ฉันจะอธิบายรายละเอียด",
+    "zh": "我来说明详情。",
+    "ko": "자세한 내용을 설명하겠어요.",
+    "hi": "मैं विवरण समझाऊँगा।",
+    "ar": "سأشرح التفاصيل.",
+    "ru": "Я объясню подробности.",
+    "tr": "Ayrıntıları açıklayacağım."
    }
   },
   {
@@ -6379,6 +8742,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は処罰を受けました。",
+    "en": "He received punishment.",
+    "vi": "Anh ấy đã nhận hình phạt.",
+    "es": "Él recibió un castigo.",
+    "pt": "Ele recebeu uma punição.",
+    "fr": "Il a reçu une punition.",
+    "de": "Er erhielt eine Strafe.",
+    "id": "Dia menerima hukuman.",
+    "th": "เขาได้รับโทษ",
+    "zh": "他受到了处罚。",
+    "ko": "그는 처벌을 받았어요.",
+    "hi": "उसे सज़ा मिली।",
+    "ar": "تلقى عقابًا.",
+    "ru": "Он понёс наказание.",
+    "tr": "Ceza aldı."
    }
   },
   {
@@ -6424,6 +8804,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は私の提案を謝絶しました。",
+    "en": "He refused my proposal.",
+    "vi": "Anh ấy đã từ chối đề xuất của tôi.",
+    "es": "Él rechazó mi propuesta.",
+    "pt": "Ele recusou minha proposta.",
+    "fr": "Il a refusé ma proposition.",
+    "de": "Er lehnte meinen Vorschlag ab.",
+    "id": "Dia menolak usulan saya.",
+    "th": "เขาปฏิเสธข้อเสนอของฉัน",
+    "zh": "他拒绝了我的提议。",
+    "ko": "그는 제 제안을 거절했어요.",
+    "hi": "उसने मेरा प्रस्ताव ठुकरा दिया।",
+    "ar": "رفض اقتراحي.",
+    "ru": "Он отклонил моё предложение.",
+    "tr": "Önerimi reddetti."
    }
   },
   {
@@ -6468,6 +8865,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "警察は襲撃を防ぎました。",
+    "en": "The police prevented the raid.",
+    "vi": "Cảnh sát đã ngăn chặn cuộc tấn công.",
+    "es": "La policía evitó la redada.",
+    "pt": "A polícia impediu o ataque.",
+    "fr": "La police a empêché l'attaque.",
+    "de": "Die Polizei verhinderte den Überfall.",
+    "id": "Polisi mencegah penyerangan itu.",
+    "th": "ตำรวจป้องกันการโจมตีไว้ได้",
+    "zh": "警察阻止了袭击。",
+    "ko": "경찰은 습격을 막았어요.",
+    "hi": "पुलिस ने हमला रोक दिया।",
+    "ar": "منعت الشرطة الهجوم.",
+    "ru": "Полиция предотвратила нападение.",
+    "tr": "Polis baskını önledi."
    }
   },
   {
@@ -6513,6 +8927,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は山で修行しています。",
+    "en": "He is training in the mountains.",
+    "vi": "Anh ấy đang tu luyện trên núi.",
+    "es": "Él está entrenando en las montañas.",
+    "pt": "Ele está treinando nas montanhas.",
+    "fr": "Il s'entraîne dans les montagnes.",
+    "de": "Er trainiert in den Bergen.",
+    "id": "Dia berlatih di pegunungan.",
+    "th": "เขากำลังฝึกตนบนภูเขา",
+    "zh": "他正在山里修行。",
+    "ko": "그는 산에서 수련하고 있어요.",
+    "hi": "वह पहाड़ों में साधना कर रहा है।",
+    "ar": "إنه يتدرب في الجبال.",
+    "ru": "Он тренируется в горах.",
+    "tr": "O dağlarda eğitim yapıyor."
    }
   },
   {
@@ -6558,6 +8989,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "毎朝八時に出社します。",
+    "en": "I go to work at eight every morning.",
+    "vi": "Tôi đi làm lúc tám giờ mỗi sáng.",
+    "es": "Voy al trabajo a las ocho cada mañana.",
+    "pt": "Vou ao trabalho às oito todas as manhãs.",
+    "fr": "Je vais au travail à huit heures chaque matin.",
+    "de": "Ich gehe jeden Morgen um acht zur Arbeit.",
+    "id": "Saya berangkat kerja pukul delapan setiap pagi.",
+    "th": "ฉันไปทำงานตอนแปดโมงทุกเช้า",
+    "zh": "我每天早上八点去上班。",
+    "ko": "매일 아침 여덟 시에 출근해요.",
+    "hi": "मैं हर सुबह आठ बजे काम पर जाता हूँ।",
+    "ar": "أذهب إلى العمل في الثامنة كل صباح.",
+    "ru": "Я хожу на работу в восемь каждое утро.",
+    "tr": "Her sabah saat sekizde işe gidiyorum."
    }
   },
   {
@@ -6603,6 +9051,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "新しいファイルを作成しました。",
+    "en": "I created a new file.",
+    "vi": "Tôi đã tạo một tệp mới.",
+    "es": "Creé un archivo nuevo.",
+    "pt": "Criei um arquivo novo.",
+    "fr": "J'ai créé un nouveau fichier.",
+    "de": "Ich habe eine neue Datei erstellt.",
+    "id": "Saya membuat berkas baru.",
+    "th": "ฉันสร้างไฟล์ใหม่",
+    "zh": "我创建了一个新文件。",
+    "ko": "새 파일을 만들었어요.",
+    "hi": "मैंने एक नई फ़ाइल बनाई।",
+    "ar": "أنشأت ملفًا جديدًا.",
+    "ru": "Я создал новый файл.",
+    "tr": "Yeni bir dosya oluşturdum."
    }
   },
   {
@@ -6648,6 +9113,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "このシャツはぶかぶかです。",
+    "en": "This shirt is baggy.",
+    "vi": "Chiếc áo này rộng thùng thình.",
+    "es": "Esta camisa es holgada.",
+    "pt": "Esta camisa é folgada.",
+    "fr": "Cette chemise est ample.",
+    "de": "Dieses Hemd ist weit.",
+    "id": "Kemeja ini longgar.",
+    "th": "เสื้อตัวนี้หลวมโคร่ง",
+    "zh": "这件衬衫很宽松。",
+    "ko": "이 셔츠는 헐렁해요.",
+    "hi": "यह कमीज़ ढीली है।",
+    "ar": "هذا القميص واسع.",
+    "ru": "Эта рубашка мешковатая.",
+    "tr": "Bu gömlek bol."
    }
   },
   {
@@ -6693,6 +9175,23 @@
     ],
     "spot": true,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は負傷しました。",
+    "en": "He was injured.",
+    "vi": "Anh ấy đã bị thương.",
+    "es": "Él resultó herido.",
+    "pt": "Ele se feriu.",
+    "fr": "Il a été blessé.",
+    "de": "Er wurde verletzt.",
+    "id": "Dia terluka.",
+    "th": "เขาได้รับบาดเจ็บ",
+    "zh": "他受伤了。",
+    "ko": "그는 부상을 입었어요.",
+    "hi": "वह घायल हो गया।",
+    "ar": "لقد أصيب.",
+    "ru": "Он получил травму.",
+    "tr": "O yaralandı."
    }
   },
   {
@@ -6738,6 +9237,23 @@
      5
     ],
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "それは不当な扱いです。",
+    "en": "That is unfair treatment.",
+    "vi": "Đó là cách đối xử bất công.",
+    "es": "Ese es un trato injusto.",
+    "pt": "Isso é um tratamento injusto.",
+    "fr": "C'est un traitement injuste.",
+    "de": "Das ist eine ungerechte Behandlung.",
+    "id": "Itu perlakuan yang tidak adil.",
+    "th": "นั่นคือการปฏิบัติที่ไม่เป็นธรรม",
+    "zh": "那是不公平的对待。",
+    "ko": "그것은 부당한 대우예요.",
+    "hi": "यह अनुचित व्यवहार है।",
+    "ar": "هذه معاملة غير عادلة.",
+    "ru": "Это несправедливое обращение.",
+    "tr": "Bu haksız bir muamele."
    }
   },
   {
@@ -6786,6 +9302,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "彼は振り返って笑いました。",
+    "en": "He turned around and laughed.",
+    "vi": "Anh ấy quay lại và cười.",
+    "es": "Se dio la vuelta y se rió.",
+    "pt": "Ele se virou e riu.",
+    "fr": "Il s'est retourné et a ri.",
+    "de": "Er drehte sich um und lachte.",
+    "id": "Dia berbalik dan tertawa.",
+    "th": "เขาหันกลับมาและหัวเราะ",
+    "zh": "他转过身来笑了。",
+    "ko": "그는 뒤돌아보며 웃었어요.",
+    "hi": "वह मुड़ा और हँस पड़ा।",
+    "ar": "استدار وضحك.",
+    "ru": "Он обернулся и засмеялся.",
+    "tr": "Arkasını döndü ve güldü."
    }
   },
   {
@@ -6832,6 +9365,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この文書は重要です。",
+    "en": "This document is important.",
+    "vi": "Tài liệu này rất quan trọng.",
+    "es": "Este documento es importante.",
+    "pt": "Este documento é importante.",
+    "fr": "Ce document est important.",
+    "de": "Dieses Dokument ist wichtig.",
+    "id": "Dokumen ini penting.",
+    "th": "เอกสารนี้สำคัญ",
+    "zh": "这份文件很重要。",
+    "ko": "이 문서는 중요해요.",
+    "hi": "यह दस्तावेज़ महत्वपूर्ण है।",
+    "ar": "هذه الوثيقة مهمة.",
+    "ru": "Этот документ важен.",
+    "tr": "Bu belge önemli."
    }
   }
  ],

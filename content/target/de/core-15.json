@@ -48,6 +48,23 @@
     ],
     "fixed": "@cf/openai/gpt-oss-120b",
     "spot": true
+   },
+   "exTr": {
+    "de": "Das ist gefährlich.",
+    "en": "That is dangerous.",
+    "vi": "Điều đó nguy hiểm.",
+    "es": "Eso es peligroso.",
+    "pt": "Isso é perigoso.",
+    "fr": "C'est dangereux.",
+    "id": "Itu berbahaya.",
+    "th": "นั่นอันตราย",
+    "zh": "那很危险。",
+    "ja": "それは危険です。",
+    "ko": "그건 위험해요.",
+    "hi": "वह खतरनाक है।",
+    "ar": "هذا خطير.",
+    "ru": "Это опасно.",
+    "tr": "Bu tehlikeli."
    }
   },
   {
@@ -90,6 +107,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Er ist ein Meister im Schach.",
+    "en": "He is a master at chess.",
+    "vi": "Anh ấy là bậc thầy cờ vua.",
+    "es": "Él es un maestro del ajedrez.",
+    "pt": "Ele é um mestre no xadrez.",
+    "fr": "Il est un maître aux échecs.",
+    "id": "Dia ahli catur.",
+    "th": "เขาเป็นปรมาจารย์หมากรุก",
+    "zh": "他是国际象棋大师。",
+    "ja": "彼はチェスの達人です。",
+    "ko": "그는 체스의 달인이에요.",
+    "hi": "वह शतरंज का माहिर है।",
+    "ar": "هو أستاذ في الشطرنج.",
+    "ru": "Он мастер шахмат.",
+    "tr": "O satrançta ustadır."
    }
   },
   {
@@ -132,6 +166,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Ich habe keine Antwort.",
+    "en": "I have no answer.",
+    "vi": "Tôi không có câu trả lời.",
+    "es": "No tengo respuesta.",
+    "pt": "Não tenho resposta.",
+    "fr": "Je n'ai pas de réponse.",
+    "id": "Saya tidak punya jawaban.",
+    "th": "ฉันไม่มีคำตอบ",
+    "zh": "我没有答案。",
+    "ja": "私は答えがありません。",
+    "ko": "저는 답이 없어요.",
+    "hi": "मेरे पास कोई जवाब नहीं है।",
+    "ar": "ليست لدي إجابة.",
+    "ru": "У меня нет ответа.",
+    "tr": "Cevabım yok."
    }
   },
   {
@@ -172,6 +223,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Sie ist sehr geschickt im Umgang mit Computern.",
+    "en": "She is very skillful with computers.",
+    "vi": "Cô ấy rất khéo léo với máy tính.",
+    "es": "Ella es muy hábil con las computadoras.",
+    "pt": "Ela é muito habilidosa com computadores.",
+    "fr": "Elle est très douée avec les ordinateurs.",
+    "id": "Dia sangat terampil dengan komputer.",
+    "th": "เธอเก่งเรื่องคอมพิวเตอร์มาก",
+    "zh": "她使用电脑非常熟练。",
+    "ja": "彼女はコンピューターがとても得意です。",
+    "ko": "그녀는 컴퓨터를 매우 잘 다뤄요.",
+    "hi": "वह कंप्यूटर में बहुत माहिर है।",
+    "ar": "هي ماهرة جدًا في الحاسوب.",
+    "ru": "Она очень умело обращается с компьютерами.",
+    "tr": "Bilgisayarlarda çok becerikli."
    }
   },
   {
@@ -212,6 +280,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Wir wollen das Spiel gewinnen.",
+    "en": "We want to win the game.",
+    "vi": "Chúng ta muốn thắng trò chơi.",
+    "es": "Queremos ganar el juego.",
+    "pt": "Queremos ganhar o jogo.",
+    "fr": "Nous voulons gagner le jeu.",
+    "id": "Kita ingin memenangkan permainan.",
+    "th": "เราอยากชนะเกม",
+    "zh": "我们想赢得比赛。",
+    "ja": "私たちはゲームに勝ちたいです。",
+    "ko": "우리는 게임에서 이기고 싶어요.",
+    "hi": "हम खेल जीतना चाहते हैं।",
+    "ar": "نريد الفوز في اللعبة.",
+    "ru": "Мы хотим выиграть игру.",
+    "tr": "Oyunu kazanmak istiyoruz."
    }
   },
   {
@@ -252,6 +337,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Der Becher ist voller Wasser.",
+    "en": "The cup is full of water.",
+    "vi": "Cốc đầy nước.",
+    "es": "El vaso está lleno de agua.",
+    "pt": "O copo está cheio de água.",
+    "fr": "Le verre est plein d'eau.",
+    "id": "Gelas itu penuh air.",
+    "th": "แก้วเต็มไปด้วยน้ำ",
+    "zh": "杯子里装满了水。",
+    "ja": "コップは水でいっぱいです。",
+    "ko": "컵은 물로 가득해요.",
+    "hi": "गिलास पानी से भरा है।",
+    "ar": "الكوب مليء بالماء.",
+    "ru": "Стакан полон воды.",
+    "tr": "Bardak suyla dolu."
    }
   },
   {
@@ -291,6 +393,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Er ist sehr dumm.",
+    "en": "He is very stupid.",
+    "vi": "Anh ấy rất là ngu ngốc.",
+    "es": "Él es muy tonto.",
+    "pt": "Ele é muito bobo.",
+    "fr": "Il est très stupide.",
+    "id": "Dia sangat bodoh.",
+    "th": "เขาโง่มาก",
+    "zh": "他很笨。",
+    "ja": "彼はとても愚かです。",
+    "ko": "그는 매우 어리석어요.",
+    "hi": "वह बहुत मूर्ख है।",
+    "ar": "هو غبي جدًا.",
+    "ru": "Он очень глупый.",
+    "tr": "O çok aptal."
    }
   },
   {
@@ -332,6 +451,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Warte einen Augenblick.",
+    "en": "Wait a moment.",
+    "vi": "Đợi một lát.",
+    "es": "Espera un momento.",
+    "pt": "Espere um momento.",
+    "fr": "Attends un moment.",
+    "id": "Tunggu sebentar.",
+    "th": "รอสักครู่",
+    "zh": "等一下。",
+    "ja": "少し待ってください。",
+    "ko": "잠시만 기다려 주세요.",
+    "hi": "एक पल रुको।",
+    "ar": "انتظر لحظة.",
+    "ru": "Подожди минутку.",
+    "tr": "Bir dakika bekle."
    }
   },
   {
@@ -371,6 +507,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Welcher Zug kommt zuerst?",
+    "en": "Which train arrives first?",
+    "vi": "Tàu nào đến trước?",
+    "es": "¿Qué tren llega primero?",
+    "pt": "Qual trem chega primeiro?",
+    "fr": "Quel train arrive en premier ?",
+    "id": "Kereta mana yang datang lebih dulu?",
+    "th": "รถไฟขบวนไหนมาก่อน",
+    "zh": "哪列火车先到？",
+    "ja": "どの電車が最初に着きますか。",
+    "ko": "어떤 기차가 먼저 도착해요?",
+    "hi": "कौन सी ट्रेन पहले आती है?",
+    "ar": "أي قطار يصل أولًا؟",
+    "ru": "Какой поезд приходит первым?",
+    "tr": "Hangi tren önce gelir?"
    }
   },
   {
@@ -410,6 +563,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Er ist arm.",
+    "en": "He is poor.",
+    "vi": "Anh ấy nghèo.",
+    "es": "Él es pobre.",
+    "pt": "Ele é pobre.",
+    "fr": "Il est pauvre.",
+    "id": "Dia miskin.",
+    "th": "เขายากจน",
+    "zh": "他很穷。",
+    "ja": "彼は貧しいです。",
+    "ko": "그는 가난해요.",
+    "hi": "वह गरीब है।",
+    "ar": "هو فقير.",
+    "ru": "Он бедный.",
+    "tr": "O fakirdir."
    }
   },
   {
@@ -450,6 +620,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Ich möchte den Computer benutzen.",
+    "en": "I want to use the computer.",
+    "vi": "Tôi muốn sử dụng máy tính.",
+    "es": "Quiero usar la computadora.",
+    "pt": "Quero usar o computador.",
+    "fr": "Je veux utiliser l'ordinateur.",
+    "id": "Saya ingin menggunakan komputer.",
+    "th": "ฉันอยากใช้คอมพิวเตอร์",
+    "zh": "我想用电脑。",
+    "ja": "私はコンピューターを使いたいです。",
+    "ko": "저는 컴퓨터를 사용하고 싶어요.",
+    "hi": "मैं कंप्यूटर इस्तेमाल करना चाहता हूँ।",
+    "ar": "أريد استخدام الحاسوب.",
+    "ru": "Я хочу пользоваться компьютером.",
+    "tr": "Bilgisayarı kullanmak istiyorum."
    }
   },
   {
@@ -492,6 +679,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Am Anfang war es schwer.",
+    "en": "In the beginning it was difficult.",
+    "vi": "Lúc đầu thật khó khăn.",
+    "es": "Al principio fue difícil.",
+    "pt": "No começo foi difícil.",
+    "fr": "Au début, c'était difficile.",
+    "id": "Pada awalnya itu sulit.",
+    "th": "ตอนแรกมันยาก",
+    "zh": "一开始很难。",
+    "ja": "最初は難しかったです。",
+    "ko": "처음에는 어려웠어요.",
+    "hi": "शुरुआत में मुश्किल था।",
+    "ar": "في البداية كان الأمر صعبًا.",
+    "ru": "В начале было трудно.",
+    "tr": "Başlangıçta zordu."
    }
   },
   {
@@ -533,6 +737,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ich trinke ein kaltes Bier.",
+    "en": "I am drinking a cold beer.",
+    "vi": "Tôi uống một ly bia lạnh.",
+    "es": "Bebo una cerveza fría.",
+    "pt": "Bebo uma cerveja gelada.",
+    "fr": "Je bois une bière froide.",
+    "id": "Saya minum bir dingin.",
+    "th": "ฉันดื่มเบียร์เย็น",
+    "zh": "我喝一杯冰啤酒。",
+    "ja": "私は冷たいビールを飲みます。",
+    "ko": "저는 차가운 맥주를 마셔요.",
+    "hi": "मैं ठंडी बीयर पी रहा हूँ।",
+    "ar": "أشرب بيرة باردة.",
+    "ru": "Я пью холодное пиво.",
+    "tr": "Soğuk bir bira içiyorum."
    }
   },
   {
@@ -574,6 +795,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Mein Partner kommt aus Berlin.",
+    "en": "My partner comes from Berlin.",
+    "vi": "Bạn đời của tôi đến từ Berlin.",
+    "es": "Mi pareja viene de Berlín.",
+    "pt": "Meu parceiro vem de Berlim.",
+    "fr": "Mon partenaire vient de Berlin.",
+    "id": "Pasangan saya berasal dari Berlin.",
+    "th": "คู่ของฉันมาจากเบอร์ลิน",
+    "zh": "我的伴侣来自柏林。",
+    "ja": "私のパートナーはベルリンから来ました。",
+    "ko": "제 파트너는 베를린에서 왔어요.",
+    "hi": "मेरा साथी बर्लिन से आता है।",
+    "ar": "شريكي من برلين.",
+    "ru": "Мой партнёр из Берлина.",
+    "tr": "Partnerim Berlin'den geliyor."
    }
   },
   {
@@ -613,6 +851,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Der Kuchen ist sehr süß.",
+    "en": "The cake is very sweet.",
+    "vi": "Chiếc bánh rất ngọt.",
+    "es": "El pastel es muy dulce.",
+    "pt": "O bolo é muito doce.",
+    "fr": "Le gâteau est très sucré.",
+    "id": "Kue itu sangat manis.",
+    "th": "เค้กหวานมาก",
+    "zh": "蛋糕很甜。",
+    "ja": "ケーキはとても甘いです。",
+    "ko": "케이크는 매우 달아요.",
+    "hi": "केक बहुत मीठा है।",
+    "ar": "الكعكة حلوة جدًا.",
+    "ru": "Торт очень сладкий.",
+    "tr": "Pasta çok tatlı."
    }
   },
   {
@@ -654,6 +909,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Er hat sich den Finger geschnitten.",
+    "en": "He cut his finger.",
+    "vi": "Anh ấy cắt ngón tay.",
+    "es": "Él se cortó el dedo.",
+    "pt": "Ele cortou o dedo.",
+    "fr": "Il s'est coupé le doigt.",
+    "id": "Dia memotong jarinya.",
+    "th": "เขาทำนิ้วบาด",
+    "zh": "他割伤了手指。",
+    "ja": "彼は指を切りました。",
+    "ko": "그는 손가락을 베었어요.",
+    "hi": "उसने अपनी उंगली काट ली।",
+    "ar": "جرح إصبعه.",
+    "ru": "Он порезал палец.",
+    "tr": "Parmağını kesti."
    }
   },
   {
@@ -694,6 +966,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Er läuft den ganzen Tag herum.",
+    "en": "He walks around all day.",
+    "vi": "Anh ấy đi quanh cả ngày.",
+    "es": "Él camina todo el día.",
+    "pt": "Ele anda o dia todo.",
+    "fr": "Il se promène toute la journée.",
+    "id": "Dia berjalan berkeliling sepanjang hari.",
+    "th": "เขาเดินไปมาทั้งวัน",
+    "zh": "他整天走来走去。",
+    "ja": "彼は一日中歩き回ります。",
+    "ko": "그는 하루 종일 돌아다녀요.",
+    "hi": "वह सारा दिन घूमता रहता है।",
+    "ar": "هو يمشي طوال اليوم.",
+    "ru": "Он ходит целый день.",
+    "tr": "Bütün gün dolaşıyor."
    }
   },
   {
@@ -736,6 +1025,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "de": "Sie haben eine glückliche Ehe.",
+    "en": "They have a happy marriage.",
+    "vi": "Họ có một cuộc hôn nhân hạnh phúc.",
+    "es": "Tienen un matrimonio feliz.",
+    "pt": "Eles têm um casamento feliz.",
+    "fr": "Ils ont un mariage heureux.",
+    "id": "Mereka punya pernikahan yang bahagia.",
+    "th": "พวกเขามีชีวิตแต่งงานที่มีความสุข",
+    "zh": "他们婚姻幸福。",
+    "ja": "彼らは幸せな結婚生活を送っています。",
+    "ko": "그들은 행복한 결혼 생활을 하고 있어요.",
+    "hi": "उनका विवाह सुखी है।",
+    "ar": "لديهم زواج سعيد.",
+    "ru": "У них счастливый брак.",
+    "tr": "Mutlu bir evlilikleri var."
    }
   },
   {
@@ -775,6 +1081,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Ich bin noch wach.",
+    "en": "I am still awake.",
+    "vi": "Tôi vẫn thức.",
+    "es": "Todavía estoy despierto.",
+    "pt": "Ainda estou acordado.",
+    "fr": "Je suis encore éveillé.",
+    "id": "Saya masih terjaga.",
+    "th": "ฉันยังตื่นอยู่",
+    "zh": "我还醒着。",
+    "ja": "私はまだ起きています。",
+    "ko": "저는 아직 깨어 있어요.",
+    "hi": "मैं अभी भी जागा हूँ।",
+    "ar": "ما زلت مستيقظًا.",
+    "ru": "Я всё ещё не сплю.",
+    "tr": "Hâlâ uyanığım."
    }
   },
   {
@@ -814,6 +1137,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Wozu brauchst du das?",
+    "en": "What do you need that for?",
+    "vi": "Bạn cần cái đó để làm gì?",
+    "es": "¿Para qué necesitas eso?",
+    "pt": "Para que você precisa disso?",
+    "fr": "Pourquoi as-tu besoin de ça ?",
+    "id": "Untuk apa kamu membutuhkan itu?",
+    "th": "คุณต้องการสิ่งนั้นไปทำไม",
+    "zh": "你需要那个做什么？",
+    "ja": "それは何のために必要ですか。",
+    "ko": "그건 왜 필요해요?",
+    "hi": "तुम्हें वह किस लिए चाहिए?",
+    "ar": "لماذا تحتاج إلى ذلك؟",
+    "ru": "Зачем тебе это нужно?",
+    "tr": "Buna neden ihtiyacın var?"
    }
   },
   {
@@ -855,6 +1195,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Mein Chef kommt heute später.",
+    "en": "My boss is coming later today.",
+    "vi": "Sếp của tôi hôm nay đến muộn hơn.",
+    "es": "Mi jefe llega más tarde hoy.",
+    "pt": "Meu chefe chega mais tarde hoje.",
+    "fr": "Mon patron arrive plus tard aujourd'hui.",
+    "id": "Bos saya datang lebih lambat hari ini.",
+    "th": "วันนี้เจ้านายของฉันจะมาสายกว่าเดิม",
+    "zh": "我的老板今天晚点来。",
+    "ja": "私の上司は今日遅く来ます。",
+    "ko": "제 상사는 오늘 늦게 와요.",
+    "hi": "मेरे बॉस आज देर से आएँगे।",
+    "ar": "مديري سيأتي متأخرًا اليوم.",
+    "ru": "Мой начальник сегодня придёт позже.",
+    "tr": "Patronum bugün daha geç gelecek."
    }
   },
   {
@@ -894,6 +1251,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Hoffentlich kommt er bald.",
+    "en": "Hopefully he will come soon.",
+    "vi": "Hy vọng anh ấy sẽ đến sớm.",
+    "es": "Ojalá él venga pronto.",
+    "pt": "Tomara que ele venha logo.",
+    "fr": "J'espère qu'il viendra bientôt.",
+    "id": "Semoga dia segera datang.",
+    "th": "หวังว่าเขาจะมาเร็ว ๆ นี้",
+    "zh": "希望他很快就来。",
+    "ja": "彼がすぐ来るといいです。",
+    "ko": "그가 곧 오기를 바라요.",
+    "hi": "उम्मीद है वह जल्द आएगा।",
+    "ar": "آمل أن يأتي قريبًا.",
+    "ru": "Надеюсь, он скоро придёт.",
+    "tr": "Umarım yakında gelir."
    }
   },
   {
@@ -934,6 +1308,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "de": "Wir tanzen gern.",
+    "en": "We like to dance.",
+    "vi": "Chúng ta thích khiêu vũ.",
+    "es": "Nos gusta bailar.",
+    "pt": "Gostamos de dançar.",
+    "fr": "Nous aimons danser.",
+    "id": "Kita suka menari.",
+    "th": "เราชอบเต้น",
+    "zh": "我们喜欢跳舞。",
+    "ja": "私たちは踊るのが好きです。",
+    "ko": "우리는 춤추는 것을 좋아해요.",
+    "hi": "हमें नाचना पसंद है।",
+    "ar": "نحب الرقص.",
+    "ru": "Мы любим танцевать.",
+    "tr": "Dans etmeyi severiz."
    }
   },
   {
@@ -973,6 +1364,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "de": "Wir wollen den Film ansehen.",
+    "en": "We want to watch the film.",
+    "vi": "Chúng ta muốn xem bộ phim.",
+    "es": "Queremos ver la película.",
+    "pt": "Queremos assistir ao filme.",
+    "fr": "Nous voulons regarder le film.",
+    "id": "Kita ingin menonton film itu.",
+    "th": "เราอยากดูหนังเรื่องนั้น",
+    "zh": "我们想看那部电影。",
+    "ja": "私たちはその映画を見たいです。",
+    "ko": "우리는 그 영화를 보고 싶어요.",
+    "hi": "हम फ़िल्म देखना चाहते हैं।",
+    "ar": "نريد مشاهدة الفيلم.",
+    "ru": "Мы хотим посмотреть фильм.",
+    "tr": "Filmi izlemek istiyoruz."
    }
   }
  ]

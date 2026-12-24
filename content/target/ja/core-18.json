@@ -939,6 +939,23 @@
     ],
     "pitchAi": 0,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "工場はオートメーション化しています。",
+    "en": "The factory is automated.",
+    "vi": "Nhà máy đã tự động hóa.",
+    "es": "La fábrica está automatizada.",
+    "pt": "A fábrica está automatizada.",
+    "fr": "L'usine est automatisée.",
+    "de": "Die Fabrik ist automatisiert.",
+    "id": "Pabrik telah terotomatisasi.",
+    "th": "โรงงานเป็นระบบอัตโนมัติแล้ว",
+    "zh": "工厂已经自动化了。",
+    "ko": "공장은 자동화돼 있어요.",
+    "hi": "कारख़ाना स्वचालित हो गया है।",
+    "ar": "المصنع مؤتمت.",
+    "ru": "Завод автоматизирован.",
+    "tr": "Fabrika otomatikleştirilmiştir."
    }
   },
   {
@@ -987,6 +1004,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "この料理は格別です。",
+    "en": "This dish is exceptional.",
+    "vi": "Món ăn này thật đặc biệt.",
+    "es": "Este plato es excepcional.",
+    "pt": "Este prato é excepcional.",
+    "fr": "Ce plat est exceptionnel.",
+    "de": "Dieses Gericht ist außergewöhnlich.",
+    "id": "Masakan ini istimewa.",
+    "th": "อาหารจานนี้พิเศษสุด",
+    "zh": "这道菜格外美味。",
+    "ko": "이 요리는 각별해요.",
+    "hi": "यह व्यंजन असाधारण है।",
+    "ar": "هذا الطبق استثنائي.",
+    "ru": "Это блюдо исключительное.",
+    "tr": "Bu yemek olağanüstüdür."
    }
   },
   {
@@ -1035,6 +1069,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "朝はすぐに着替えます。",
+    "en": "I change clothes quickly in the morning.",
+    "vi": "Buổi sáng tôi thay quần áo nhanh chóng.",
+    "es": "Por la mañana me cambio de ropa rápidamente.",
+    "pt": "De manhã, troco de roupa rapidamente.",
+    "fr": "Le matin, je me change rapidement.",
+    "de": "Morgens ziehe ich mich schnell um.",
+    "id": "Pagi hari saya cepat berganti pakaian.",
+    "th": "ตอนเช้าฉันเปลี่ยนเสื้อผ้าอย่างรวดเร็ว",
+    "zh": "早上我很快换衣服。",
+    "ko": "아침에는 빨리 갈아입어요.",
+    "hi": "सुबह मैं जल्दी कपड़े बदलता हूँ।",
+    "ar": "في الصباح أبدل ملابسي بسرعة.",
+    "ru": "Утром я быстро переодеваюсь.",
+    "tr": "Sabah çabucak üstümü değiştiririm."
    }
   },
   {
@@ -1083,6 +1134,23 @@
     "fixed": "openai/gpt-oss-120b",
     "pitchAi": 1,
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "紙を壁にくっ付けます。",
+    "en": "I attach the paper to the wall.",
+    "vi": "Tôi dán giấy lên tường.",
+    "es": "Pego el papel en la pared.",
+    "pt": "Colo o papel na parede.",
+    "fr": "Je colle le papier au mur.",
+    "de": "Ich klebe das Papier an die Wand.",
+    "id": "Saya menempelkan kertas ke dinding.",
+    "th": "ฉันติดกระดาษบนผนัง",
+    "zh": "我把纸贴在墙上。",
+    "ko": "종이를 벽에 붙여요.",
+    "hi": "मैं कागज़ दीवार पर चिपकाता हूँ।",
+    "ar": "ألصق الورقة على الجدار.",
+    "ru": "Я приклеиваю бумагу к стене.",
+    "tr": "Kâğıdı duvara yapıştırıyorum."
    }
   },
   {
@@ -1128,6 +1196,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "医者が診断しました。",
+    "en": "The doctor made a diagnosis.",
+    "vi": "Bác sĩ đã chẩn đoán.",
+    "es": "El médico hizo un diagnóstico.",
+    "pt": "O médico fez um diagnóstico.",
+    "fr": "Le médecin a posé un diagnostic.",
+    "de": "Der Arzt stellte eine Diagnose.",
+    "id": "Dokter membuat diagnosis.",
+    "th": "หมอวินิจฉัยแล้ว",
+    "zh": "医生做出了诊断。",
+    "ko": "의사가 진단했어요.",
+    "hi": "चिकित्सक ने निदान किया।",
+    "ar": "شخّص الطبيب الحالة.",
+    "ru": "Врач поставил диагноз.",
+    "tr": "Doktor teşhis koydu."
    }
   },
   {
@@ -1173,6 +1258,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "pitchSrc": "ojt"
+   },
+   "exTr": {
+    "ja": "映画の製作は来年です。",
+    "en": "The film's production is next year.",
+    "vi": "Việc sản xuất phim là vào năm tới.",
+    "es": "La producción de la película es el próximo año.",
+    "pt": "A produção do filme é no próximo ano.",
+    "fr": "La production du film est l'année prochaine.",
+    "de": "Die Filmproduktion ist nächstes Jahr.",
+    "id": "Produksi film tahun depan.",
+    "th": "การผลิตภาพยนตร์คือปีหน้า",
+    "zh": "电影制作在明年。",
+    "ko": "영화 제작은 내년이에요.",
+    "hi": "फ़िल्म का निर्माण अगले साल है।",
+    "ar": "إنتاج الفيلم في العام المقبل.",
+    "ru": "Производство фильма — в следующем году.",
+    "tr": "Filmin yapımı gelecek yıl."
    }
   }
  ],

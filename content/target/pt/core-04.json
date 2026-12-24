@@ -1656,6 +1656,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "É possível.",
+    "en": "It is possible.",
+    "vi": "Điều đó có thể.",
+    "es": "Es posible.",
+    "fr": "C'est possible.",
+    "de": "Es ist möglich.",
+    "id": "Itu mungkin.",
+    "th": "มันเป็นไปได้",
+    "zh": "这是可能的。",
+    "ja": "可能です。",
+    "ko": "가능해요.",
+    "hi": "यह संभव है।",
+    "ar": "هذا ممكن.",
+    "ru": "Это возможно.",
+    "tr": "Bu mümkün."
    }
   },
   {
@@ -1696,6 +1713,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Este é o capítulo final do livro.",
+    "en": "This is the final chapter of the book.",
+    "vi": "Đây là chương cuối của cuốn sách.",
+    "es": "Este es el capítulo final del libro.",
+    "fr": "C'est le chapitre final du livre.",
+    "de": "Dies ist das letzte Kapitel des Buches.",
+    "id": "Ini bab terakhir buku itu.",
+    "th": "นี่คือบทสุดท้ายของหนังสือ",
+    "zh": "这是这本书的最后一章。",
+    "ja": "これは本の最終章です。",
+    "ko": "이것은 책의 마지막 장이에요.",
+    "hi": "यह किताब का अंतिम अध्याय है।",
+    "ar": "هذا هو الفصل الأخير من الكتاب.",
+    "ru": "Это последняя глава книги.",
+    "tr": "Bu, kitabın son bölümü."
    }
   },
   {
@@ -1737,6 +1771,23 @@
      5
     ],
     "wikt": "từ loại pron ↔ contraction"
+   },
+   "exTr": {
+    "pt": "Ele mora nessa rua.",
+    "en": "He lives on this street.",
+    "vi": "Anh ấy sống trên con phố này.",
+    "es": "Él vive en esta calle.",
+    "fr": "Il habite dans cette rue.",
+    "de": "Er wohnt in dieser Straße.",
+    "id": "Dia tinggal di jalan ini.",
+    "th": "เขาอาศัยอยู่บนถนนสายนี้",
+    "zh": "他住在这条街上。",
+    "ja": "彼はこの通りに住んでいます。",
+    "ko": "그는 이 거리에 살아요.",
+    "hi": "वह इस गली में रहता है।",
+    "ar": "هو يعيش في هذا الشارع.",
+    "ru": "Он живёт на этой улице.",
+    "tr": "Bu sokakta yaşıyor."
    }
   },
   {
@@ -1778,6 +1829,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Olhe aquilo na parede.",
+    "en": "Look at that on the wall.",
+    "vi": "Hãy nhìn cái kia trên tường.",
+    "es": "Mira aquello en la pared.",
+    "fr": "Regarde cela sur le mur.",
+    "de": "Schau dir das an der Wand an.",
+    "id": "Lihat itu di dinding.",
+    "th": "มองสิ่งนั้นบนผนังสิ",
+    "zh": "看墙上的那个东西。",
+    "ja": "壁にあるあれを見てください。",
+    "ko": "벽에 있는 저것을 보세요.",
+    "hi": "दीवार पर वह देखो।",
+    "ar": "انظر إلى ذلك على الحائط.",
+    "ru": "Посмотри на то на стене.",
+    "tr": "Duvardaki şuna bak."
    }
   },
   {
@@ -1820,6 +1888,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "wikt": "từ loại pron ↔ contraction"
+   },
+   "exTr": {
+    "pt": "Ele mora nesse bairro.",
+    "en": "He lives in this neighborhood.",
+    "vi": "Anh ấy sống trong khu phố này.",
+    "es": "Él vive en este barrio.",
+    "fr": "Il habite dans ce quartier.",
+    "de": "Er wohnt in diesem Viertel.",
+    "id": "Dia tinggal di lingkungan ini.",
+    "th": "เขาอาศัยอยู่ในย่านนี้",
+    "zh": "他住在这个社区。",
+    "ja": "彼はこの地区に住んでいます。",
+    "ko": "그는 이 동네에 살아요.",
+    "hi": "वह इस मोहल्ले में रहता है।",
+    "ar": "هو يعيش في هذا الحي.",
+    "ru": "Он живёт в этом районе.",
+    "tr": "Bu mahallede yaşıyor."
    }
   },
   {
@@ -1860,6 +1945,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "A paisagem é linda.",
+    "en": "The landscape is beautiful.",
+    "vi": "Phong cảnh thật đẹp.",
+    "es": "El paisaje es hermoso.",
+    "fr": "Le paysage est magnifique.",
+    "de": "Die Landschaft ist wunderschön.",
+    "id": "Pemandangannya indah.",
+    "th": "ทิวทัศน์สวยงาม",
+    "zh": "风景很美。",
+    "ja": "景色は美しいです。",
+    "ko": "풍경이 아름다워요.",
+    "hi": "दृश्य सुंदर है।",
+    "ar": "المنظر جميل.",
+    "ru": "Пейзаж красивый.",
+    "tr": "Manzara güzel."
    }
   },
   {
@@ -1900,6 +2002,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Alô? Quem fala?",
+    "en": "Hello? Who's speaking?",
+    "vi": "A lô? Ai đang nói đấy?",
+    "es": "¿Hola? ¿Quién habla?",
+    "fr": "Allô ? Qui est à l'appareil ?",
+    "de": "Hallo? Wer spricht da?",
+    "id": "Halo? Siapa yang berbicara?",
+    "th": "ฮัลโหล ใครกำลังพูดอยู่?",
+    "zh": "喂？请问是哪位？",
+    "ja": "もしもし？どなたですか？",
+    "ko": "여보세요? 누구세요?",
+    "hi": "हैलो? कौन बोल रहा है?",
+    "ar": "مرحبًا؟ من المتحدث؟",
+    "ru": "Алло? Кто говорит?",
+    "tr": "Alo? Kim konuşuyor?"
    }
   },
   {
@@ -1941,6 +2060,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Um livro está na mesa.",
+    "en": "A book is on the table.",
+    "vi": "Một cuốn sách đang ở trên bàn.",
+    "es": "Un libro está sobre la mesa.",
+    "fr": "Un livre est sur la table.",
+    "de": "Ein Buch liegt auf dem Tisch.",
+    "id": "Sebuah buku ada di atas meja.",
+    "th": "หนังสือเล่มหนึ่งอยู่บนโต๊ะ",
+    "zh": "一本书在桌子上。",
+    "ja": "本が机の上にあります。",
+    "ko": "책 한 권이 탁자 위에 있다.",
+    "hi": "एक किताब मेज़ पर है।",
+    "ar": "يوجد كتاب على الطاولة.",
+    "ru": "Одна книга лежит на столе.",
+    "tr": "Masada bir kitap var."
    }
   },
   {
@@ -1981,6 +2117,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Nós vamos partir amanhã.",
+    "en": "We will leave tomorrow.",
+    "vi": "Chúng ta sẽ rời đi vào ngày mai.",
+    "es": "Nos iremos mañana.",
+    "fr": "Nous partirons demain.",
+    "de": "Wir werden morgen abreisen.",
+    "id": "Kami akan berangkat besok.",
+    "th": "เราจะออกเดินทางพรุ่งนี้",
+    "zh": "我们明天出发。",
+    "ja": "私たちは明日出発します。",
+    "ko": "우리는 내일 떠날 것이다.",
+    "hi": "हम कल रवाना होंगे।",
+    "ar": "سنغادر غدًا.",
+    "ru": "Мы уедем завтра.",
+    "tr": "Yarın ayrılacağız."
    }
   },
   {
@@ -2022,6 +2175,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "O parque é lindo.",
+    "en": "The park is beautiful.",
+    "vi": "Công viên rất đẹp.",
+    "es": "El parque es hermoso.",
+    "fr": "Le parc est magnifique.",
+    "de": "Der Park ist wunderschön.",
+    "id": "Taman itu indah.",
+    "th": "สวนสาธารณะสวยงาม",
+    "zh": "公园很美丽。",
+    "ja": "公園は美しいです。",
+    "ko": "공원은 아름답다.",
+    "hi": "पार्क सुंदर है।",
+    "ar": "الحديقة جميلة.",
+    "ru": "Парк красивый.",
+    "tr": "Park çok güzel."
    }
   },
   {
@@ -2063,6 +2233,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele está doente hoje.",
+    "en": "He is sick today.",
+    "vi": "Hôm nay anh ấy bị ốm.",
+    "es": "Él está enfermo hoy.",
+    "fr": "Il est malade aujourd'hui.",
+    "de": "Er ist heute krank.",
+    "id": "Dia sakit hari ini.",
+    "th": "วันนี้เขาป่วย",
+    "zh": "他今天生病了。",
+    "ja": "彼は今日病気です。",
+    "ko": "그는 오늘 아프다.",
+    "hi": "वह आज बीमार है।",
+    "ar": "هو مريض اليوم.",
+    "ru": "Он сегодня болеет.",
+    "tr": "O bugün hasta."
    }
   },
   {
@@ -2103,6 +2290,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "É normal sentir frio no inverno.",
+    "en": "It is normal to feel cold in winter.",
+    "vi": "Cảm thấy lạnh vào mùa đông là chuyện bình thường.",
+    "es": "Es normal sentir frío en invierno.",
+    "fr": "Il est normal d'avoir froid en hiver.",
+    "de": "Es ist normal, im Winter zu frieren.",
+    "id": "Merasa kedinginan di musim dingin adalah hal yang normal.",
+    "th": "การรู้สึกหนาวในฤดูหนาวเป็นเรื่องปกติ",
+    "zh": "冬天觉得冷很正常。",
+    "ja": "冬に寒く感じるのは普通です。",
+    "ko": "겨울에 추위를 느끼는 것은 정상이다.",
+    "hi": "सर्दियों में ठंड महसूस करना सामान्य है।",
+    "ar": "من الطبيعي الشعور بالبرد في الشتاء.",
+    "ru": "Чувствовать холод зимой — это нормально.",
+    "tr": "Kışın üşümek normaldir."
    }
   },
   {
@@ -2144,6 +2348,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "pt": "Estou totalmente cansado.",
+    "en": "I am completely tired.",
+    "vi": "Tôi mệt rã rời.",
+    "es": "Estoy totalmente cansado.",
+    "fr": "Je suis complètement fatigué.",
+    "de": "Ich bin völlig müde.",
+    "id": "Saya benar-benar lelah.",
+    "th": "ฉันเหนื่อยมากจนหมดแรง",
+    "zh": "我累坏了。",
+    "ja": "私はすっかり疲れています。",
+    "ko": "나는 완전히 지쳤다.",
+    "hi": "मैं पूरी तरह थक गया हूँ।",
+    "ar": "أنا متعب تمامًا.",
+    "ru": "Я совершенно устал.",
+    "tr": "Tamamen yorgunum."
    }
   },
   {
@@ -2184,6 +2405,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele ficou completamente feliz.",
+    "en": "He became completely happy.",
+    "vi": "Anh ấy trở nên hoàn toàn hạnh phúc.",
+    "es": "Él se volvió completamente feliz.",
+    "fr": "Il est devenu complètement heureux.",
+    "de": "Er wurde völlig glücklich.",
+    "id": "Dia menjadi benar-benar bahagia.",
+    "th": "เขากลายเป็นคนที่มีความสุขอย่างเต็มที่",
+    "zh": "他变得非常幸福。",
+    "ja": "彼はすっかり幸せになりました。",
+    "ko": "그는 완전히 행복해졌다.",
+    "hi": "वह पूरी तरह खुश हो गया।",
+    "ar": "أصبح سعيدًا تمامًا.",
+    "ru": "Он стал совершенно счастливым.",
+    "tr": "Tamamen mutlu oldu."
    }
   },
   {
@@ -2224,6 +2462,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele vai prometer ajuda.",
+    "en": "He will promise help.",
+    "vi": "Anh ấy sẽ hứa giúp đỡ.",
+    "es": "Él prometerá ayuda.",
+    "fr": "Il promettra de l'aide.",
+    "de": "Er wird Hilfe versprechen.",
+    "id": "Dia akan berjanji untuk membantu.",
+    "th": "เขาจะสัญญาว่าจะช่วยเหลือ",
+    "zh": "他会承诺提供帮助。",
+    "ja": "彼は助けを約束するでしょう。",
+    "ko": "그는 도움을 약속할 것이다.",
+    "hi": "वह मदद का वादा करेगा।",
+    "ar": "سيعد بتقديم المساعدة.",
+    "ru": "Он пообещает помощь.",
+    "tr": "Yardım sözü verecek."
    }
   },
   {
@@ -2264,6 +2519,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele é pobre, mas feliz.",
+    "en": "He is poor but happy.",
+    "vi": "Anh ấy nghèo nhưng hạnh phúc.",
+    "es": "Él es pobre, pero feliz.",
+    "fr": "Il est pauvre, mais heureux.",
+    "de": "Er ist arm, aber glücklich.",
+    "id": "Dia miskin, tetapi bahagia.",
+    "th": "เขาเป็นคนจนแต่มีความสุข",
+    "zh": "他很穷，但很快乐。",
+    "ja": "彼は貧しいですが、幸せです。",
+    "ko": "그는 가난하지만 행복하다.",
+    "hi": "वह गरीब है, लेकिन खुश है।",
+    "ar": "هو فقير، لكنه سعيد.",
+    "ru": "Он беден, но счастлив.",
+    "tr": "O fakir ama mutlu."
    }
   },
   {
@@ -2304,6 +2576,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "O copo está cheio.",
+    "en": "The glass is full.",
+    "vi": "Chiếc cốc đã đầy.",
+    "es": "El vaso está lleno.",
+    "fr": "Le verre est plein.",
+    "de": "Das Glas ist voll.",
+    "id": "Gelas itu penuh.",
+    "th": "แก้วเต็มแล้ว",
+    "zh": "杯子满了。",
+    "ja": "コップは満杯です。",
+    "ko": "잔이 가득 차 있다.",
+    "hi": "गिलास भरा हुआ है।",
+    "ar": "الكوب ممتلئ.",
+    "ru": "Стакан полон.",
+    "tr": "Bardak dolu."
    }
   },
   {
@@ -2344,6 +2633,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "O pão está duro.",
+    "en": "The bread is hard.",
+    "vi": "Bánh mì đã cứng.",
+    "es": "El pan está duro.",
+    "fr": "Le pain est dur.",
+    "de": "Das Brot ist hart.",
+    "id": "Roti itu keras.",
+    "th": "ขนมปังแข็งแล้ว",
+    "zh": "面包很硬。",
+    "ja": "パンは硬いです。",
+    "ko": "빵이 딱딱하다.",
+    "hi": "ब्रेड सख्त है।",
+    "ar": "الخبز قاسٍ.",
+    "ru": "Хлеб твёрдый.",
+    "tr": "Ekmek sert."
    }
   },
   {
@@ -2385,6 +2691,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "pt": "Ele machucou as costas.",
+    "en": "He hurt his back.",
+    "vi": "Anh ấy đã làm tổn thương lưng của mình.",
+    "es": "Él se lastimó la espalda.",
+    "fr": "Il s'est fait mal au dos.",
+    "de": "Er hat sich den Rücken verletzt.",
+    "id": "Dia melukai punggungnya.",
+    "th": "เขาทำหลังของตัวเองบาดเจ็บ",
+    "zh": "他伤了背。",
+    "ja": "彼は背中を痛めました。",
+    "ko": "그는 등을 다쳤다.",
+    "hi": "उसने अपनी पीठ में चोट लगा ली।",
+    "ar": "لقد أصاب ظهره.",
+    "ru": "Он повредил спину.",
+    "tr": "Sırtını incitti."
    }
   },
   {
@@ -2426,6 +2749,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele vai proteger a família.",
+    "en": "He will protect the family.",
+    "vi": "Anh ấy sẽ bảo vệ gia đình.",
+    "es": "Él protegerá a la familia.",
+    "fr": "Il protégera la famille.",
+    "de": "Er wird die Familie beschützen.",
+    "id": "Dia akan melindungi keluarga.",
+    "th": "เขาจะปกป้องครอบครัว",
+    "zh": "他会保护家人。",
+    "ja": "彼は家族を守るでしょう。",
+    "ko": "그는 가족을 보호할 것이다.",
+    "hi": "वह परिवार की रक्षा करेगा।",
+    "ar": "سيحمي العائلة.",
+    "ru": "Он будет защищать семью.",
+    "tr": "Aileyi koruyacak."
    }
   },
   {
@@ -2467,6 +2807,23 @@
      5
     ],
     "fixed": "@cf/openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "pt": "Ele usa um casaco branco.",
+    "en": "He wears a white coat.",
+    "vi": "Anh ấy mặc một chiếc áo khoác trắng.",
+    "es": "Él usa un abrigo blanco.",
+    "fr": "Il porte un manteau blanc.",
+    "de": "Er trägt einen weißen Mantel.",
+    "id": "Dia memakai mantel putih.",
+    "th": "เขาใส่เสื้อโค้ทสีขาว",
+    "zh": "他穿着一件白色外套。",
+    "ja": "彼は白いコートを着ています。",
+    "ko": "그는 흰색 코트를 입고 있다.",
+    "hi": "वह सफ़ेद कोट पहनता है।",
+    "ar": "يرتدي معطفًا أبيض.",
+    "ru": "Он носит белое пальто.",
+    "tr": "Beyaz bir palto giyiyor."
    }
   }
  ]

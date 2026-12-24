@@ -50,7 +50,24 @@
     ],
     "fixed": "openai/gpt-oss-120b"
    },
-   "rank": 14855
+   "rank": 14855,
+   "exTr": {
+    "ko": "그는 점프를 했어요.",
+    "en": "He jumped.",
+    "vi": "Anh ấy đã nhảy.",
+    "es": "Él saltó.",
+    "pt": "Ele pulou.",
+    "fr": "Il a sauté.",
+    "de": "Er ist gesprungen.",
+    "id": "Dia melompat.",
+    "th": "เขากระโดด",
+    "zh": "他跳了。",
+    "ja": "彼はジャンプしました。",
+    "hi": "वह कूदा।",
+    "ar": "لقد قفز.",
+    "ru": "Он прыгнул.",
+    "tr": "Zıpladı."
+   }
   },
   {
    "word": "때마침",
@@ -93,7 +110,24 @@
     ],
     "spot": true
    },
-   "rank": 33484
+   "rank": 33484,
+   "exTr": {
+    "ko": "때마침 비가 그쳤어요.",
+    "en": "The rain stopped just in time.",
+    "vi": "Mưa tạnh đúng lúc.",
+    "es": "La lluvia paró justo a tiempo.",
+    "pt": "A chuva parou bem na hora.",
+    "fr": "La pluie s'est arrêtée juste à temps.",
+    "de": "Der Regen hörte gerade rechtzeitig auf.",
+    "id": "Hujan berhenti tepat pada waktunya.",
+    "th": "ฝนหยุดพอดีเวลา",
+    "zh": "雨恰好停了。",
+    "ja": "ちょうどそのとき雨がやみました。",
+    "hi": "बारिश ठीक समय पर रुक गई।",
+    "ar": "توقف المطر في الوقت المناسب تمامًا.",
+    "ru": "Дождь прекратился как раз вовремя.",
+    "tr": "Yağmur tam zamanında durdu."
+   }
   },
   {
    "word": "주식회사",
@@ -136,7 +170,24 @@
      5
     ]
    },
-   "rank": 34017
+   "rank": 34017,
+   "exTr": {
+    "ko": "우리 회사는 주식회사예요.",
+    "en": "Our company is a stock company.",
+    "vi": "Công ty của chúng tôi là công ty cổ phần.",
+    "es": "Nuestra empresa es una sociedad anónima.",
+    "pt": "Nossa empresa é uma sociedade anônima.",
+    "fr": "Notre entreprise est une société par actions.",
+    "de": "Unser Unternehmen ist eine Aktiengesellschaft.",
+    "id": "Perusahaan kami adalah perusahaan saham.",
+    "th": "บริษัทของเราเป็นบริษัทมหาชน",
+    "zh": "我们公司是股份公司。",
+    "ja": "私たちの会社は株式会社です。",
+    "hi": "हमारी कंपनी एक शेयर कंपनी है।",
+    "ar": "شركتنا هي شركة مساهمة.",
+    "ru": "Наша компания — акционерное общество.",
+    "tr": "Şirketimiz bir anonim şirkettir."
+   }
   },
   {
    "word": "미라",
@@ -178,7 +229,24 @@
      5
     ]
    },
-   "rank": 35324
+   "rank": 35324,
+   "exTr": {
+    "ko": "박물관에 미라가 있어요.",
+    "en": "There is a mummy in the museum.",
+    "vi": "Trong bảo tàng có một xác ướp.",
+    "es": "Hay una momia en el museo.",
+    "pt": "Há uma múmia no museu.",
+    "fr": "Il y a une momie dans le musée.",
+    "de": "Im Museum gibt es eine Mumie.",
+    "id": "Ada mumi di museum.",
+    "th": "มีมัมมี่อยู่ในพิพิธภัณฑ์",
+    "zh": "博物馆里有一具木乃伊。",
+    "ja": "博物館にミイラがあります。",
+    "hi": "संग्रहालय में एक ममी है।",
+    "ar": "توجد مومياء في المتحف.",
+    "ru": "В музее есть мумия.",
+    "tr": "Müzede bir mumya var."
+   }
   },
   {
    "word": "집사람",
@@ -220,7 +288,24 @@
      5
     ]
    },
-   "rank": 36388
+   "rank": 36388,
+   "exTr": {
+    "ko": "우리 집사람은 요리를 잘해요.",
+    "en": "My wife cooks well.",
+    "vi": "Vợ tôi nấu ăn rất ngon.",
+    "es": "Mi esposa cocina bien.",
+    "pt": "Minha esposa cozinha bem.",
+    "fr": "Ma femme cuisine bien.",
+    "de": "Meine Frau kocht gut.",
+    "id": "Istri saya pandai memasak.",
+    "th": "ภรรยาของฉันทำอาหารเก่ง",
+    "zh": "我妻子做饭很好吃。",
+    "ja": "私の妻は料理が上手です。",
+    "hi": "मेरी पत्नी अच्छा खाना बनाती है।",
+    "ar": "زوجتي تطبخ جيدًا.",
+    "ru": "Моя жена хорошо готовит.",
+    "tr": "Karım iyi yemek yapar."
+   }
   },
   {
    "word": "동료",
@@ -264,7 +349,24 @@
      5
     ]
    },
-   "rank": 40246
+   "rank": 40246,
+   "exTr": {
+    "ko": "그는 내 동료인 김 선생님이에요.",
+    "en": "He is my colleague, Mr. Kim.",
+    "vi": "Anh ấy là đồng nghiệp của tôi, thầy Kim.",
+    "es": "Él es mi colega, el señor Kim.",
+    "pt": "Ele é meu colega, o senhor Kim.",
+    "fr": "C'est mon collègue, M. Kim.",
+    "de": "Er ist mein Kollege, Herr Kim.",
+    "id": "Dia adalah rekan saya, Bapak Kim.",
+    "th": "เขาเป็นเพื่อนร่วมงานของฉัน คุณคิม",
+    "zh": "他是我的同事金老师。",
+    "ja": "彼は私の同僚のキム先生です。",
+    "hi": "वह मेरा सहकर्मी, श्री किम है।",
+    "ar": "إنه زميلي، السيد كيم.",
+    "ru": "Он мой коллега, господин Ким.",
+    "tr": "O, meslektaşım Bay Kim."
+   }
   },
   {
    "word": "자두",
@@ -306,7 +408,24 @@
      5
     ]
    },
-   "rank": 43786
+   "rank": 43786,
+   "exTr": {
+    "ko": "이 자두는 아주 달아요.",
+    "en": "This plum is very sweet.",
+    "vi": "Quả mận này rất ngọt.",
+    "es": "Esta ciruela es muy dulce.",
+    "pt": "Esta ameixa é muito doce.",
+    "fr": "Cette prune est très sucrée.",
+    "de": "Diese Pflaume ist sehr süß.",
+    "id": "Buah plum ini sangat manis.",
+    "th": "ลูกพลัมนี้หวานมาก",
+    "zh": "这个李子很甜。",
+    "ja": "このプラムはとても甘いです。",
+    "hi": "यह आलूबुखारा बहुत मीठा है।",
+    "ar": "هذا البرقوق حلو جدًا.",
+    "ru": "Эта слива очень сладкая.",
+    "tr": "Bu erik çok tatlı."
+   }
   },
   {
    "word": "발랄하다",
@@ -350,7 +469,24 @@
      5
     ]
    },
-   "rank": 43794
+   "rank": 43794,
+   "exTr": {
+    "ko": "그녀는 발랄한 성격이에요.",
+    "en": "She has a lively personality.",
+    "vi": "Cô ấy có tính cách sôi nổi.",
+    "es": "Ella tiene una personalidad vivaz.",
+    "pt": "Ela tem uma personalidade animada.",
+    "fr": "Elle a une personnalité pétillante.",
+    "de": "Sie hat eine lebhafte Persönlichkeit.",
+    "id": "Dia memiliki kepribadian yang ceria.",
+    "th": "เธอมีบุคลิกที่ร่าเริง",
+    "zh": "她性格活泼。",
+    "ja": "彼女は活発な性格です。",
+    "hi": "उसका व्यक्तित्व जीवंत है।",
+    "ar": "لديها شخصية حيوية.",
+    "ru": "У неё живой характер.",
+    "tr": "Canlı bir kişiliği var."
+   }
   },
   {
    "word": "채권",
@@ -398,6 +534,23 @@
     "tense": [
      1
     ]
+   },
+   "exTr": {
+    "ko": "그 회사는 새로운 채권을 발행했어요.",
+    "en": "The company issued new bonds.",
+    "vi": "Công ty đã phát hành trái phiếu mới.",
+    "es": "La empresa emitió nuevos bonos.",
+    "pt": "A empresa emitiu novos títulos.",
+    "fr": "L'entreprise a émis de nouvelles obligations.",
+    "de": "Das Unternehmen hat neue Anleihen ausgegeben.",
+    "id": "Perusahaan itu menerbitkan obligasi baru.",
+    "th": "บริษัทออกพันธบัตรใหม่",
+    "zh": "该公司发行了新债券。",
+    "ja": "その会社は新しい債券を発行しました。",
+    "hi": "कंपनी ने नए बॉन्ड जारी किए।",
+    "ar": "أصدرت الشركة سندات جديدة.",
+    "ru": "Компания выпустила новые облигации.",
+    "tr": "Şirket yeni tahviller çıkardı."
    }
   },
   {
@@ -442,6 +595,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "임산부는 조심히 걸어야 해요.",
+    "en": "Pregnant women should walk carefully.",
+    "vi": "Phụ nữ mang thai nên đi lại cẩn thận.",
+    "es": "Las mujeres embarazadas deben caminar con cuidado.",
+    "pt": "As mulheres grávidas devem andar com cuidado.",
+    "fr": "Les femmes enceintes doivent marcher prudemment.",
+    "de": "Schwangere Frauen sollten vorsichtig gehen.",
+    "id": "Wanita hamil harus berjalan dengan hati-hati.",
+    "th": "หญิงตั้งครรภ์ควรเดินอย่างระมัดระวัง",
+    "zh": "孕妇应该小心走路。",
+    "ja": "妊婦は注意して歩くべきです。",
+    "hi": "गर्भवती महिलाओं को सावधानी से चलना चाहिए।",
+    "ar": "يجب على النساء الحوامل المشي بحذر.",
+    "ru": "Беременным женщинам следует ходить осторожно.",
+    "tr": "Hamile kadınlar dikkatli yürümelidir."
    }
   },
   {
@@ -485,7 +655,24 @@
      5
     ]
    },
-   "rank": 45235
+   "rank": 45235,
+   "exTr": {
+    "ko": "친환경 제품을 사용해요.",
+    "en": "I use eco-friendly products.",
+    "vi": "Tôi sử dụng các sản phẩm thân thiện với môi trường.",
+    "es": "Uso productos ecológicos.",
+    "pt": "Uso produtos ecológicos.",
+    "fr": "J'utilise des produits écologiques.",
+    "de": "Ich verwende umweltfreundliche Produkte.",
+    "id": "Saya menggunakan produk ramah lingkungan.",
+    "th": "ฉันใช้ผลิตภัณฑ์ที่เป็นมิตรต่อสิ่งแวดล้อม",
+    "zh": "我使用环保产品。",
+    "ja": "私は環境にやさしい製品を使っています。",
+    "hi": "मैं पर्यावरण के अनुकूल उत्पादों का उपयोग करता हूँ।",
+    "ar": "أستخدم منتجات صديقة للبيئة.",
+    "ru": "Я использую экологичные продукты.",
+    "tr": "Çevre dostu ürünler kullanıyorum."
+   }
   },
   {
    "word": "마술사",
@@ -528,7 +715,24 @@
      5
     ]
    },
-   "rank": 45842
+   "rank": 45842,
+   "exTr": {
+    "ko": "그는 유명한 마술사예요.",
+    "en": "He is a famous magician.",
+    "vi": "Anh ấy là một ảo thuật gia nổi tiếng.",
+    "es": "Es un mago famoso.",
+    "pt": "Ele é um mágico famoso.",
+    "fr": "C'est un magicien célèbre.",
+    "de": "Er ist ein berühmter Zauberer.",
+    "id": "Dia adalah pesulap terkenal.",
+    "th": "เขาเป็นนักมายากลที่มีชื่อเสียง",
+    "zh": "他是一位著名的魔术师。",
+    "ja": "彼は有名なマジシャンです。",
+    "hi": "वह एक प्रसिद्ध जादूगर है।",
+    "ar": "إنه ساحر مشهور.",
+    "ru": "Он известный фокусник.",
+    "tr": "O ünlü bir sihirbaz."
+   }
   },
   {
    "word": "징역",
@@ -572,6 +776,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "ko": "그는 징역을 살고 있어요.",
+    "en": "He is serving a prison sentence.",
+    "vi": "Anh ấy đang thụ án tù.",
+    "es": "Está cumpliendo una condena en prisión.",
+    "pt": "Ele está cumprindo pena de prisão.",
+    "fr": "Il purge une peine de prison.",
+    "de": "Er sitzt eine Gefängnisstrafe ab.",
+    "id": "Dia sedang menjalani hukuman penjara.",
+    "th": "เขากำลังรับโทษจำคุก",
+    "zh": "他正在服刑。",
+    "ja": "彼は刑務所で服役しています。",
+    "hi": "वह जेल की सज़ा काट रहा है।",
+    "ar": "إنه يقضي عقوبة السجن.",
+    "ru": "Он отбывает тюремное наказание.",
+    "tr": "Hapis cezasını çekiyor."
    }
   }
  ]
