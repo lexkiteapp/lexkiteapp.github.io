@@ -21,6 +21,32 @@ eq(clipVerdict({ ...ok, silences: [{ start: 0, end: 0.9 }, { start: 3.0, end: 4 
 eq(clipVerdict({ dur: 0, silences: [] }), 'rỗng/quá ngắn');
 eq(clipVerdict({ ...ok, tail: null }), 'không đo được mép đầu/đuôi', 'không có số đo = trượt (fail-closed)'); eq(clipVerdict({ ...ok, head: null }) !== '', true);
 eq(held([{ key: 'a' }, { key: 'b' }, { key: 'c' }, { key: 'd' }], { a: 'ok', b: 's2', c: 'pending: x' }), ['c', 'd'], 'chỉ ok/s2 được xuất bản; pending và chưa nghe (hết giờ) bị giữ');
+eq(clipVerdict({ ...ok, dur: 0.04 }), 'rỗng/quá ngắn', 'clip 40 ms (≤ 50 ms) = rỗng dù mép đo được'); eq(clipVerdict({ ...ok, dur: 0.06, silences: [] }), '', '60 ms đo được thì không bị coi là rỗng');
+eq(clipVerdict({ ...ok, silences: [{ start: 1, end: 1.1 }, { start: 2, end: 2.5 }] }).startsWith('im lặng 500 ms'), true, 'nhiều quãng lặng: lấy quãng DÀI NHẤT (không phải ngắn nhất)');
+// main() không cần ffmpeg: PATH rỗng → inspect đo ra dur 0 → mọi clip "rỗng/quá ngắn" (trượt) – kiểm scan/check/prune trên tệp giả
+{
+  const { spawnSync: sp } = await import('node:child_process'), os2 = await import('node:os'), pa = await import('node:path'), G = pa.join(process.cwd(), 'scripts/audio/clip-gate.mjs');
+  const T = fs.mkdtempSync(pa.join(os2.tmpdir(), 'cgm-')), env = { ...process.env, CI: '1', PATH: '/nonexistent', GITHUB_STEP_SUMMARY: '' }, w = (f, c = 'x') => fs.writeFileSync(pa.join(T, f), c), has = f => fs.existsSync(pa.join(T, f));
+  const run = (...a) => sp(process.execPath, [G, ...a], { env, encoding: 'utf8', timeout: 20000 });
+  try {
+    for (const f of ['k9x2qz.mp3', 'A1.mp3', 'ab.txt', 'ab-s2.mp3']) w(f);
+    let r = run('scan', T);
+    eq([r.status, r.stdout.includes('0/1 đạt · 1 bị giữ lại'), has('k9x2qz.mp3'), has('A1.mp3'), has('ab.txt'), has('ab-s2.mp3')], [0, true, false, true, true, true], 'scan: chỉ <khóa a-z0-9>.mp3 được quét (6 ký tự, không hoa, không -s2); clip trượt bị XOÁ');
+    // check: không hậu tố → ghi res "pending" + fail.json, KHÔNG xoá; có hậu tố -s2 → xoá bản hỏng
+    w('todo.json', JSON.stringify([{ key: 'c1' }, { key: 'c2' }])); w('c1.mp3'); w('c1-s2.mp3'); fs.writeFileSync(pa.join(T, 'res.json'), '{}');
+    const R = pa.join(T, 'res.json'), F = pa.join(T, 'fail.json'), todo = pa.join(T, 'todo.json');
+    r = run('check', todo, T, '--res', R, '--fail', F);
+    eq([r.status, JSON.parse(fs.readFileSync(R, 'utf8')), JSON.parse(fs.readFileSync(F, 'utf8')), has('c1.mp3')], [0, { c1: 'pending: cấu trúc – rỗng/quá ngắn' }, [{ key: 'c1' }], true], 'check: câu trượt → res pending (không còn "ok") + vào fail.json, tệp gốc giữ');
+    r = run('check', todo, T, '--res', R, '--fail', F, '--suffix', '-s2');
+    eq([r.status, JSON.parse(fs.readFileSync(R, 'utf8')).c1, has('c1-s2.mp3')], [0, 'pending: cấu trúc-s2 – rỗng/quá ngắn', false], 'check --suffix -s2: bản -s2 hỏng cấu trúc bị xoá, res ghi hậu tố');
+    // prune: câu chưa ok/s2 → xoá cả mp3 gốc lẫn -s2 mồ côi; câu ok giữ
+    for (const f of ['p1.mp3', 'p1-s2.mp3', 'p2.mp3', 'p2-s2.mp3']) w(f);
+    w('todo2.json', JSON.stringify([{ key: 'p1' }, { key: 'p2' }])); fs.writeFileSync(R, JSON.stringify({ p2: 'ok' }));
+    r = run('prune', pa.join(T, 'todo2.json'), T, '--res', R);
+    eq([r.status, has('p1.mp3'), has('p1-s2.mp3'), has('p2.mp3'), has('p2-s2.mp3'), r.stdout.includes('xoá 2 tệp')], [0, false, false, true, true, true], 'prune: câu giữ lại mất cả bản gốc và -s2; câu ok nguyên vẹn');
+    eq(run('scan', T).status, 0); eq(spawnSync(process.execPath, [G, 'scan', T], { env: { ...env, CI: '' }, encoding: 'utf8' }).status, 2, 'ngoài CI: từ chối chạy (thoát 2)');
+  } finally { fs.rmSync(T, { recursive: true, force: true }); }
+}
 // Đường ống: thứ tự bước trong audio.yml
 const wf = fs.readFileSync('.github/workflows/audio.yml', 'utf8'), at = s => { const i = wf.indexOf(s); assert.ok(i > 0, 'audio.yml thiếu: ' + s); return i; };
 const seq = ['Tạo âm thanh', 'scripts/sentence-audio/todo.mjs --fresh', 'sentence-asr.py --todo .sa/todo.json --local', 'clip-gate.mjs check .sa/todo.json .media-out/audio/l --res $R --fail .sa/fail.json\n', 'sentence-audio/render.mjs .sa/fail.json', 'sentence-asr.py --cands', '--suffix -s2', 'clip-gate.mjs prune', 'clip-gate.mjs scan .media-out/audio/l', 'touch .media-out/.sa/gate-ok', "[ -f .media-out/.sa/gate-ok ] || rm -rf .media-out/audio/l", 'actions/upload-artifact@v4', 'Đẩy mp3 lên kho media', 'sentence-audio/merge.mjs .media-out/.sa/res-*.json'];

@@ -4,6 +4,7 @@ const bad = [], ok = (c, m) => { if (!c) bad.push(m); };
 ok(drillNote({ t: 'fill', q: 'x' }, 'cut down on = giảm bớt, cụm ba thành phần.'), 'lời giải tiếng Việt của drill phải bị loại');
 ok(!drillNote({ t: 'fill', q: 'x' }, 'Use "does" with a singular subject.'), 'ex tiếng Anh của drill phải giữ');
 ok(drillNote({ t: 'combine', q: 'x' }, 'Sau want to dùng be able to, không dùng can.'), 'lời giải chỉ có dấu huyền/mũ cũng phải bị loại');
+ok(drillNote({ t: 'fill', parts: ['a', 'b'] }, 'Sau want to dùng be able to.') && drillNote({ t: 'fill', start: 'x' }, 'Sau want to dùng be able to.'), 'bài có parts/start (không có q) cũng là drill: lời giải tiếng Việt bị loại');
 ok(!drillNote({ t: 'fill', q: 'x' }, 'Use "a" before café.'), 'é trong tiếng Anh không tính là tiếng Việt');
 ok(!drillNote({ title: 'x' }, 'Câu ví dụ có dấu'), 'ex không thuộc drill không bị loại');
 const n = collect().jobs.size;

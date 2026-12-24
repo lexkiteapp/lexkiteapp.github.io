@@ -29,6 +29,13 @@ assert.equal(shardCount({ left: 500, busy: TOTAL, per: 200, min: 4 }), 3, 'khôn
 assert.equal(shardCount({ left: 99999, busy: 0, per: 200, min: 4, cap: 24 }), Math.min(24, TOTAL - RESERVE), 'CI rảnh: dùng hết, chừa reserve');
 assert.equal(shardCount({ left: 99999, busy: 30, per: 200, min: 4 }), Math.max(4, TOTAL - 30 - RESERVE));
 
+assert.equal(shardCount({ left: 0, busy: 0, per: 500 }), 1, 'hết việc vẫn ≥ 1 shard (mảng [0] cho matrix, không rỗng)'); assert.equal(shardCount({ left: 0, busy: TOTAL, per: 500, min: 4 }), 1);
+// CLI: API lỗi (fetch ném) → coi như CI bận hết (TOTAL job) → 1 shard dù còn rất nhiều việc; fetch giả để chạy offline
+{
+  const { spawnSync } = await import('node:child_process'), r = spawnSync(process.execPath, ['--import', 'data:text/javascript,globalThis.fetch=async()=>{throw new Error("offline")}', 'scripts/ci/shards.mjs', '--left', '100000', '--per', '500'], { encoding: 'utf8', timeout: 20000, env: { ...process.env, GITHUB_TOKEN: '' } });
+  assert.deepEqual([r.status, r.stdout.trim()], [0, '[0]'], 'API lỗi → 1 shard'); assert.match(r.stderr, /40 job đang chạy/);
+}
+
 // workflow: concurrency theo nhánh, không hủy lượt đang render; sàn shard + 200 câu/shard
 const wf = fs.readFileSync('.github/workflows/audio.yml', 'utf8');
 assert.match(wf, /concurrency:\n\s+group: audio-\$\{\{ github\.ref \}\}/, 'concurrency theo ref');
