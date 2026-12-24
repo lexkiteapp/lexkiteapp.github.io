@@ -13,7 +13,7 @@
 "Sau {m} là động từ nguyên mẫu, không có “to”: {m} + {v}.":"{m} の後ろは “to” なしの動詞の原形：{m} + {v}。",
 "Thành ngữ":"慣用句",
 "Thử nói":"言ってみる",
-"Thử đổi từ":"言い換える",
+"Thử đổi từ":"単語を入れ替える",
 "Trạng từ tần suất {adv} đứng sau chủ ngữ, trước động từ chính {v}: S + {adv} + V.":"頻度副詞 {adv} は、主語の後、動詞 {v} の前に置きます：S + {adv} + V。",
 "Trạng từ tần suất {adv} đứng sau {be}.":"頻度副詞 {adv} は {be} の後ろに置きます。",
 "Trật tự từ trong câu":"この文の語順",

@@ -90,7 +90,7 @@
 "“Agree / disagree” là ĐỘNG TỪ, không dùng với am/is/are: I agree (không phải I am agree).":"\"Agree / disagree\" เป็นคำกริยา ดังนั้นอย่าใช้กับ am/is/are: I agree (ไม่ใช่ I am agree)",
 "“agree” là động từ":"\"agree\" เป็นคำกริยา",
 "“could of” → “could have”":"\"could of” → \"could have”",
-"“could’ve / should’ve” nghe giống “of” nhưng phải viết là HAVE: could have + V3 (could have done).":"\"could’ve / should’ve\" ฟังดูเหมือน \"of\" แต่เขียนว่า HAVE: could have + กริยาที่ผ่านมา (could have done)",
+"“could’ve / should’ve” nghe giống “of” nhưng phải viết là HAVE: could have + V3 (could have done).":"\"could’ve / should’ve\" ฟังดูเหมือน \"of\" แต่เขียนว่า HAVE: could have + กริยาช่อง 3 (could have done)",
 "“than” trong so sánh":"“than” ในการเปรียบเทียบ",
 "✍️ Soát lỗi viết":"✍️ ตรวจงานเขียน",
 });

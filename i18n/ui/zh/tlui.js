@@ -17,7 +17,7 @@
 "Tiếng Nhật · JLPT N5–N1":"日语 · JLPT N5–N1",
 "Tiếng Pháp chuẩn · A1–C2":"标准法语 · A1–C2",
 "Tiếng TBN Mỹ Latinh · DELE/SIELE A1–C2":"拉丁美洲西班牙语 · DELE/SIELE A1–C2",
-"{n} từ đã học":"{n} 学到的单词",
+"{n} từ đã học":"已学 {n} 个单词",
 "Đổi ngôn ngữ học":"切换学习语言",
 });
 })(typeof self !== 'undefined' ? self : this);

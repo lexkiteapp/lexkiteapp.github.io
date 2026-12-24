@@ -288,7 +288,7 @@
 "Người lớn \"hang out\"; \"play\" dùng cho trẻ em hoặc trò chơi.":"어른은 \"hang out\"이라고 해요. \"play\"는 아이나 게임에 써요.",
 "Người ta nói \"leave a message\" cho ai đó.":"누군가에게 \"leave a message\"라고 해요.",
 "Nhấn mạnh ý chính":"핵심 내용 강조하기",
-"Nhận lời mời làm việc một cách vui vẻ":"합격 제안을 기쁘게 수락하기",
+"Nhận lời mời làm việc một cách vui vẻ":"입사 제안을 기쁘게 수락하기",
 "Nhận phòng, hỏi thông tin và nhờ giúp đỡ khi đi du lịch.":"체크인하고, 정보를 묻고, 여행 중 도움을 요청해요.",
 "Nhắc lại chi tiết quan trọng để chắc chắn":"핵심 내용을 반복해 확인하기",
 "Nhắc lại các bước để kiểm tra mình hiểu đúng":"이해했는지 확인하려고 안내를 다시 말하기",

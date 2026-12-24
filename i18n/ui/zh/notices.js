@@ -9,7 +9,7 @@
 "Thông báo quan trọng":"重要通知",
 "Vừa xong":"刚刚",
 "Xem báo lỗi":"查看反馈",
-"{n} chưa đọc":"{n} 未读",
+"{n} chưa đọc":"{n} 条未读",
 "Đã nhận báo lỗi {id}":"已收到反馈 {id}",
 "Đã sửa xong báo lỗi {id}":"反馈 {id} 已修复",
 "Đã đọc tất cả":"全部标为已读",

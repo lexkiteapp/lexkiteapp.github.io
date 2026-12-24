@@ -71,7 +71,7 @@
 "Nửa chặng rồi!":"Halfway there!",
 "Quay về trang chủ":"ホームに戻る",
 "Quiz nhanh":"クイックテスト",
-"Quá đỉnh!":"On fire!",
+"Quá đỉnh!":"絶好調！",
 "Thiết bị này chưa nhận được giọng nói.":"この端末はまだ音声を認識できません。",
 "Tiến độ bài học":"レッスンの進み具合",
 "Truyện":"ストーリー",

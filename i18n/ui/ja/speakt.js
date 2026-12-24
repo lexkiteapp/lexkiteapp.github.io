@@ -51,7 +51,7 @@
 "Tiếng ồn":"騒音",
 "Tiền bạc & Tiết kiệm":"お金と貯金",
 "Trang web & Ứng dụng":"ウェブサイトとアプリ",
-"Tranh ảnh & Nhiếp ảnh":"写真と写真",
+"Tranh ảnh & Nhiếp ảnh":"絵画と写真",
 "Trò chơi điện tử":"ビデオゲーム",
 "Trường học thời nhỏ":"学校生活",
 "Tuổi thơ":"子どもの頃",

@@ -11,7 +11,7 @@
 "Làm bài kiểm tra trình độ":"Ikuti tes level",
 "Làm một bài thi thử để Lexkite ước tính điểm hiện tại, mức sẵn sàng và kỹ năng cần luyện.":"Kerjakan tes latihan agar Lexkite bisa memperkirakan skormu saat ini, kesiapanmu, dan keterampilan yang perlu dilatih.",
 "Phần 3–4: bám ý người nói":"Bagian 3–4: ikuti pembicara",
-"Task 2: liên kết ý":"Task 2: kohesi",
+"Task 2: liên kết ý":"Tugas 2: kohesi",
 "Thi thử ngay":"Tes latihan sekarang",
 "Thi thử ngay tuần này để đo điểm":"Kerjakan tes latihan minggu ini untuk mengukur skormu",
 "Thi thử tiếp theo: {date}":"Tes latihan berikutnya: {date}",

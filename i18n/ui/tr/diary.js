@@ -1,6 +1,6 @@
 /* UI tr – diary (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["tr"] = Object.assign(D["tr"] || {}, {
-"Bạn của bạn đạt {s}/100 với câu này. Thử nhé!":"Arkadaşın bu cümlede {s}/100 aldı. Sıra sende!",
+"Bạn của bạn đạt {s}/100 với câu này. Thử nhé!":"Arkadaşınız bu cümlede {s}/100 aldı. Sıra sizde!",
 "Bạn thử câu này được không?":"Bu cümleyi söyleyebilir misin?",
 "Bản ghi chỉ nằm trên máy này – không gửi lên máy chủ. Xóa dữ liệu trình duyệt sẽ mất nhật ký.":"Kayıtlar bu cihazda kalır – hiçbir şey yüklenmez. Tarayıcı verilerini silersen günlük de silinir.",
 "Bắt đầu ngày 1":"1. günü başlat",

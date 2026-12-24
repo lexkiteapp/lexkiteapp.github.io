@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ar"] = Object.assign(D["ar"] || {}, {
 "(tự đánh giá)":"(تقييم ذاتي)",
 "4 phần · {n} dạng bài · khoảng 90 phút":"4 أقسام · {n} أنواع مهام · نحو 90 دقيقة",
-"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>الممر الأكاديمي:</b> الأسئلة تتبع ترتيب الفقرات؛ بالنسبة للأسئلة NOT/EXCEPT، قم بإزالة الخيارات المذكورة.",
+"<b>Academic Passage:</b> câu hỏi đi theo thứ tự đoạn văn; với câu NOT/EXCEPT, loại dần các ý có trong bài.":"<b>النص الأكاديمي:</b> تتبع الأسئلة ترتيب الفقرات؛ في أسئلة NOT/EXCEPT استبعد الخيارات المذكورة في النص.",
 "<b>Complete the Words:</b> đọc cả câu trước khi điền – loại từ, thì và số ít/số nhiều thường quyết định đáp án.":"<b>أكمل الكلمات:</b> اقرأ الجملة بأكملها أولاً - عادةً ما تحدد فئة الكلمات وصيغتها والمفرد/الجمع الإجابة.",
 "<b>Listening:</b> ghi chú từ khóa, chú ý từ nối (however, so, actually) – đáp án thường nằm ngay sau chúng.":"<b>الاستماع:</b> لاحظ الكلمات الرئيسية وانتبه للكلمات الإشارة (however, so, actually) - غالبًا ما تأتي الإجابات بعدها مباشرةً.",
 "<b>Speaking:</b> Listen and Repeat chấm độ chính xác; Interview cần trả lời trực tiếp, có lý do và ví dụ.":"<b>التحدث:</b> Listen and Repeat يكافئ الدقة؛ في المقابلة، أجب مباشرة مع الأسباب والأمثلة.",
@@ -74,7 +74,7 @@
 "Viết email theo tình huống, đủ các ý đề yêu cầu (khoảng 7 phút).":"قم بكتابة بريد إلكتروني لموقف معين، يغطي كل نقطة مطلوبة (حوالي 7 دقائق).",
 "Vì sao kém hơn bài mẫu":"لماذا تحصل على درجة أقل من النموذج",
 "Về TOEFL iBT":"العودة إلى TOEFL iBT",
-"Về điểm số trong ứng dụng":"حول العشرات في هذا التطبيق",
+"Về điểm số trong ứng dụng":"حول الدرجات في هذا التطبيق",
 "Writing và Speaking: tự đối chiếu với bài mẫu và checklist; có thể nhờ AI nhận xét bài viết (tùy chọn).":"الكتابة والتحدث: قارن عملك بالإجابات النموذجية وقوائم المراجعة؛ يمكنك اختياريًا أن تطلب من الذكاء الاصطناعي تقديم تعليقات على كتابتك.",
 "Xem bài mẫu & checklist":"الإجابة النموذجية وقائمة المراجعة",
 "band ước tính ≈ {b}":"النطاق المقدر ≈ {b}",
@@ -93,13 +93,13 @@
 "Đã ghi âm – nghe lại và so với câu trả lời mẫu.":"مسجلة - قم بتشغيلها ومقارنتها بالإجابة النموذجية.",
 "Đạt {a}/{b} tiêu chí":"{a}/{b} تم استيفاء المعايير",
 "Đề":"الاختبار",
-"Đề {n}":"موجه {n}",
+"Đề {n}":"موضوع الكتابة {n}",
 "Định dạng mới từ 21/01/2026":"شكل جديد اعتبارًا من 21 يناير 2026",
 "Đọc bài học thuật; câu hỏi chi tiết, phủ định, suy luận, từ vựng trong ngữ cảnh và mục đích tu từ.":"قراءة مقطع الأكاديمي. الأسئلة الواقعية، والواقعية السلبية، والاستدلال، والمفردات في السياق، والأسئلة ذات الأغراض البلاغية.",
 "Đọc thông báo, email, tờ rơi, tin nhắn đời thường và trả lời câu hỏi trắc nghiệm.":"اقرأ الإشعارات اليومية ورسائل البريد الإلكتروني والنشرات الإعلانية والرسائل النصية، ثم أجب عن أسئلة الاختيار من متعدد.",
 "Đồng hồ ({m} phút) chạy khi bạn bắt đầu gõ. Bài nháp được lưu trên trình duyệt này.":"يبدأ المؤقت ({m} دقيقة) عندما تبدأ في الكتابة. يتم حفظ مسودتك في هذا المتصفح.",
 "Độ giống do máy nhận dạng giọng nói ước tính – chỉ để tham khảo.":"يتم تقدير نتائج المطابقة من خلال التعرف على الكلام – كمرجع فقط.",
-"Ước tính tham khảo trên đề tự biên soạn, không phải điểm chính thức của ETS.":"تقدير تقريبي يعتمد على محتوى التدريب الخاص بنا - وليس نتيجة رسمية لخدمات الاختبارات التربوية.",
+"Ước tính tham khảo trên đề tự biên soạn, không phải điểm chính thức của ETS.":"تقدير تقريبي يعتمد على محتوى التدريب الخاص بنا – وليس درجة رسمية من ETS.",
 "≈ {s}/120 (thang cũ, ước tính)":"≈ {s}/120 (المقياس القديم، تقدير)",
 });
 })(typeof self !== 'undefined' ? self : this);

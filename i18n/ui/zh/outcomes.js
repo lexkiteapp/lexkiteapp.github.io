@@ -3,7 +3,7 @@
 "Bài viết dưới {m} từ – chưa chấm phần viết.":"你的作文不足 {m} 个单词——写作部分未评分。",
 "Bài viết mới có {n} từ. Nộp luôn chứ? Phần viết cần ít nhất {m} từ để được chấm.":"你的文章只有 {n} 个单词。仍要提交吗?写作至少需要 {m} 个单词才能评分。",
 "Bài đo đầu vào: nói + viết":"入门测评:speaking + writing",
-"Bài đo: nói + viết (~12 phút)":"进度测评:speaking + writing(约 12 分钟)",
+"Bài đo: nói + viết (~12 phút)":"进度测评：口语 + 写作（约 12 分钟）",
 "Bạn mới nói {s} giây. Dừng thật chứ? Nói lâu hơn giúp đo chính xác hơn.":"你只说了 {s} 秒。现在停止吗?说得越久,结果越准确。",
 "Bấm Bắt đầu rồi nói to, rõ ràng. Bấm lần nữa khi xong.":"点击“开始”,然后大声、清晰地说。说完后再点一次。",
 "Bắt đầu bài đo":"开始测评",

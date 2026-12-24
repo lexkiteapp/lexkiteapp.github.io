@@ -71,7 +71,7 @@
 "Nửa chặng rồi!":"Halfway there!",
 "Quay về trang chủ":"返回首页",
 "Quiz nhanh":"快速测验",
-"Quá đỉnh!":"On fire!",
+"Quá đỉnh!":"火力全开！",
 "Thiết bị này chưa nhận được giọng nói.":"此设备暂时无法识别语音。",
 "Tiến độ bài học":"课程进度",
 "Truyện":"故事",

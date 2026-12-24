@@ -5,7 +5,7 @@
 "Chấm điểm band":"Band puanlama",
 "Chế độ luyện":"Pratik modları",
 "Chọn tất cả":"Tümünü seç",
-"Câu trả lời của bạn:":"Senin cevabın:",
+"Câu trả lời của bạn:":"Cevabınız:",
 "Cụm từ đi kèm:":"Eşdizimler:",
 "Danh sách từ":"Kelime listesi",
 "Flashcard":"Bilgi kartı",

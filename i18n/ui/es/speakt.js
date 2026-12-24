@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["es"] = Object.assign(D["es"] || {}, {
 "Bạn bè & Các mối quan hệ":"Amigos y relaciones",
 "Bảo tàng":"Museos",
-"Công trình lịch sử":"Edificios historicos",
+"Công trình lịch sử":"Edificios históricos",
 "Công viên & Thiên nhiên":"Parques y naturaleza",
 "Công viên & không gian xanh":"Parques y espacios verdes",
 "Căng thẳng & Thư giãn":"Estrés y relajación",

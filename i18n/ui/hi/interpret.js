@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["hi"] = Object.assign(D["hi"] || {}, {
 "Bản dịch sẽ hiện ở đây":"अनुवाद यहां दिखाई देगा",
 "Chào hỏi":"नमस्कार",
-"Chưa có cuộc hội thoại nào. Bắt đầu một phiên dịch đối mặt nhé!":"अभी तक कोई बातचीत नहीं. आमने-सामने व्याख्या सत्र शुरू करें!",
+"Chưa có cuộc hội thoại nào. Bắt đầu một phiên dịch đối mặt nhé!":"अभी तक कोई बातचीत नहीं। आमने-सामने दुभाषिया सत्र शुरू करें!",
 "Chưa dịch được – kiểm tra mạng hoặc tải gói ngôn ngữ":"अनुवाद नहीं किया जा सका - अपना कनेक्शन जांचें या भाषा पैक डाउनलोड करें",
 "Chưa nghe thấy gì – thử lại gần micro hơn":"कुछ भी नहीं सुना - माइक के पास पुनः प्रयास करें",
 "Chạm để bắt đầu nói":"बोलने के लिए टैप करें",
