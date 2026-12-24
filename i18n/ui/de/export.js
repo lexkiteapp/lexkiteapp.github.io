@@ -9,7 +9,7 @@
 "In / Lưu PDF":"Drucken / Als PDF speichern",
 "Lần ôn tới":"Nächste Wiederholung",
 "Mọi thẻ, tiến độ FSRS, chuỗi ngày và XP – nhập lại được ở Cài đặt":"Alle Karten, FSRS-Fortschritt, Serie und XP – in den Einstellungen wieder importierbar",
-"Mức độ nhớ":"Merkstufe",
+"Mức độ nhớ":"Gedächtnisstufe",
 "Nghĩa của từ":"Bedeutung",
 "Ngữ cảnh đã lưu":"Gespeicherter Kontext",
 "Sao lưu đầy đủ (.json)":"Vollständige Sicherung (.json)",

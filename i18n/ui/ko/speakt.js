@@ -51,7 +51,7 @@
 "Tiếng ồn":"소음",
 "Tiền bạc & Tiết kiệm":"돈과 저축",
 "Trang web & Ứng dụng":"웹사이트 및 앱",
-"Tranh ảnh & Nhiếp ảnh":"사진 및 사진",
+"Tranh ảnh & Nhiếp ảnh":"그림과 사진",
 "Trò chơi điện tử":"비디오 게임",
 "Trường học thời nhỏ":"학창 시절",
 "Tuổi thơ":"어린 시절",

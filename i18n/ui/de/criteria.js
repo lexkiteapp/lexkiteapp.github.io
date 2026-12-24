@@ -36,7 +36,7 @@
 "Có thể nói chậm, lặp từ và tự sửa thường xuyên; nối được câu đơn nhưng lặp từ nối, đôi chỗ đứt mạch.":"Das Sprechen kann langsam sein, mit häufigen Wiederholungen und Selbstkorrekturen; einfache Sätze werden verbunden, jedoch mit wiederkehrenden Konnektoren und gelegentlichen Brüchen in der Kohärenz.",
 "Có thử câu phức nhưng ít dạng, gần như luôn có lỗi và có thể phải nói lại.":"Es werden komplexe Strukturen versucht, doch die Bandbreite ist begrenzt, fast immer treten Fehler auf und Umformulierungen können nötig sein.",
 "Có thử diễn đạt lại nhưng không phải lúc nào cũng thành công.":"Versucht zu paraphrasieren, aber nicht immer erfolgreich.",
-"Có thử từ ít thông dụng nhưng đôi khi chưa chính xác; có lỗi chính tả/cấu tạo từ nhưng không cản trở việc truyền đạt.":"Versucht weniger gebräuchliche Wörter, manchmal ungenau; Es gibt einige Rechtschreib- oder Wortbildungsfehler, die jedoch die Kommunikation nicht behindern.",
+"Có thử từ ít thông dụng nhưng đôi khi chưa chính xác; có lỗi chính tả/cấu tạo từ nhưng không cản trở việc truyền đạt.":"Versucht weniger gebräuchliche Wörter, manchmal ungenau; es gibt einige Rechtschreib- oder Wortbildungsfehler, die jedoch die Kommunikation nicht behindern.",
 "Có tổ chức nhưng tiến trình tổng thể chưa rõ.":"Eine gewisse Gliederung ist vorhanden, aber der gedankliche Aufbau insgesamt ist nicht klar.",
 "Có ý nhưng sắp xếp thiếu mạch lạc, không rõ tiến trình.":"Ideen sind vorhanden, aber nicht kohärent angeordnet, ohne klare Abfolge.",
 "Cấu trúc chính xác và phù hợp mọi lúc.":"Die Strukturen werden jederzeit präzise und korrekt verwendet.",

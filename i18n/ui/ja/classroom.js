@@ -1,6 +1,6 @@
 /* UI ja – classroom (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ja"] = Object.assign(D["ja"] || {}, {
-"3 bài đọc · 60 phút":"3通路・60分",
+"3 bài đọc · 60 phút":"3パッセージ・60分",
 "4 phần · 40 câu":"4パート・40問",
 "Bài này đã được giao cho lớp.":"これはすでにクラスに割り当てられています。",
 "Bài đã giao":"出した課題",
@@ -10,7 +10,7 @@
 "Bạn đã tạo tối đa 30 lớp.":"最大 30 個のクラスが作成されました。",
 "Bạn được mời vào lớp {code}.":"あなたはクラス {code} に招待されました。",
 "Bộ từ vựng":"単語リスト",
-"Bộ từ: học rồi làm bài Kiểm tra hoặc Ghép thẻ. Đề thi: làm và nộp bài. Kết quả tự gửi cho giáo viên khi bạn đăng nhập.":"単語リスト: 単語を学習してから、テストまたは一致アクティビティを実行します。模擬テスト: 完了して提出します。サインインしている間、結果は自動的に教師に送信されます。",
+"Bộ từ: học rồi làm bài Kiểm tra hoặc Ghép thẻ. Đề thi: làm và nộp bài. Kết quả tự gửi cho giáo viên khi bạn đăng nhập.":"単語リスト：単語を学習してから、テストまたはマッチのアクティビティを行います。模擬テスト：最後まで解いて提出します。サインインしている間、結果は自動的に先生に送信されます。",
 "Cao nhất {b}% · lần gần nhất {l}% · {n} lượt":"最良の {b}% · 最新の {l}% · {n} の試行",
 "Chia sẻ lên Google Classroom":"Google Classroom で共有",
 "Chưa có bài nào. Bấm “Giao bài” để chọn bộ từ hoặc đề luyện có sẵn.":"まだ割り当てはありません。 「割り当てる」をタップして、単語リストまたは練習テストを選択します。",

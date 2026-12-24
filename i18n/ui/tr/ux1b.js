@@ -34,6 +34,6 @@
 "{n} từ đã lưu":"{n} kayıtlı kelime",
 "{n} đã thuộc":"{n} öğrenildi",
 "Đã mở {a}/{b} huy hiệu":"{a} / {b} rozet açıldı",
-"Đến hạn":"Vadesi gelen",
+"Đến hạn":"Tekrar zamanı gelen",
 });
 })(typeof self !== 'undefined' ? self : this);

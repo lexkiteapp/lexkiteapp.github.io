@@ -1,7 +1,7 @@
 /* UI th – skills (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["th"] = Object.assign(D["th"] || {}, {
 "1 phút chuẩn bị, nói 1–2 phút theo thẻ đề":"เตรียมตัว 1 นาที จากนั้นพูดบนคิวการ์ด 1-2 นาที",
-"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"สระ 12 ตัว – เสียงยาวเทียบกับเสียงสั้น (เรือ – แกะ)",
+"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"สระ 12 ตัว – เสียงยาวเทียบกับเสียงสั้น (ship – sheep)",
 "12 thì từ cơ bản đến nâng cao và cách diễn đạt tương lai":"กาลทั้ง 12 กาล ตั้งแต่ขั้นพื้นฐานไปจนถึงขั้นสูง พร้อมวิธีพูดคุยเกี่ยวกับอนาคต",
 "24 phụ âm – vô thanh/hữu thanh, vị trí cấu âm":"พยัญชนะ 24 ตัว – เปล่งเสียงกับไม่มีเสียง, จุดประกบ",
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"สระควบกล้ำ 8 ตัว - เลื่อนจากสระหนึ่งไปอีกสระหนึ่ง",
@@ -11,7 +11,7 @@
 "Bấm các mảnh theo đúng thứ tự để tạo công thức “{label}”":"แตะชิ้นส่วนตามลำดับที่ถูกต้องเพื่อสร้างสูตร \"{label}\"",
 "Bấm micro để trả lời":"แตะไมโครโฟนเพื่อรับสาย",
 "Bấm micro để trả lời (sẽ có 1 phút chuẩn bị)":"แตะไมโครโฟนเพื่อรับสาย (คุณมีเวลาเตรียมตัว 1 นาที)",
-"Bấm micro để trả lời lại":"แตะไมโครโฟนเพื่อรับสายอีกครั้ง",
+"Bấm micro để trả lời lại":"แตะไมโครโฟนเพื่อตอบอีกครั้ง",
 "Bấm vào phần sai.":"แตะส่วนที่ไม่ถูกต้อง",
 "Bấm vào từng thẻ để xem ví dụ":"แตะการ์ดแต่ละใบเพื่อดูตัวอย่าง",
 "Bấm 🔊 nghe mẫu → 🎙️ nói → xem điểm":"แตะ 🔊 เพื่อฟัง → 🎙️ เพื่อพูด → ดูคะแนนของคุณ",
@@ -95,7 +95,7 @@
 "Phân loại câu, câu hỏi, câu hỏi đuôi, câu mệnh lệnh, câu phức band 7+":"ประเภทประโยค คำถาม แท็กคำถาม ความจำเป็น และประโยคที่ซับซ้อน 7+ กลุ่ม",
 "Phân tích tự động để luyện tập, không thay thế giám khảo.":"การวิเคราะห์อัตโนมัติสำหรับการปฏิบัติเท่านั้น – ไม่สามารถทดแทนผู้ตรวจสอบจริงได้",
 "Phòng luyện Speaking":"ห้องฝึก Speaking",
-"Phối hợp thì trong câu phức, mệnh đề thời gian, chọn thì cho IELTS":"ข้อตกลงตึงเครียดในประโยคที่ซับซ้อน ประโยคเวลา และการเลือกกาลในการสอบ IELTS",
+"Phối hợp thì trong câu phức, mệnh đề thời gian, chọn thì cho IELTS":"ความสอดคล้องของกาลในประโยคซับซ้อน อนุประโยคบอกเวลา และการเลือกกาลสำหรับ IELTS",
 "Phụ âm":"พยัญชนะ",
 "Rất tốt! Độ dài, tốc độ và từ vựng đều ổn – hãy thử câu khác hoặc chủ đề khác.":"เยี่ยมมาก! ความยาว ความเร็ว และคำศัพท์ล้วนดูดี ลองคำถามหรือหัวข้ออื่น",
 "Speaking mẫu":"ตัวอย่างการพูด",

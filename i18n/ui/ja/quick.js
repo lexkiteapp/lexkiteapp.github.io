@@ -34,7 +34,7 @@
 "Hệ Tự Nhiên & Phản Xạ":"ナチュラル・インプロバイザー",
 "Hỏi thẳng: \"How do you say... in English?\" 🙋":"ストレートに聞く：\"How do you say... in English?\" 🙋",
 "Khi học từ mới, điều gì giúp bạn nhớ lâu nhất:":"新しい単語を覚えるとき、一番記憶に残る方法は？",
-"Khi nhận một email tiếng Anh dài từ đối tác, phản xạ đầu tiên của bạn là:":"取引先から英語の長いメールが届きました。まず何をする？",
+"Khi nhận một email tiếng Anh dài từ đối tác, phản xạ đầu tiên của bạn là:":"取引先から英語の長いメールが届きました。まず何をしますか？",
 "Khám phá thế giới, đọc hiểu tài liệu quốc tế và yêu thích việc học mỗi ngày 🌍":"世界を知り、海外のコンテンツを読み、毎日の学びを楽しむ 🌍",
 "Khởi động tuyệt vời! Mỗi lần luyện là một lần nhớ sâu hơn 🌱":"いいウォームアップ！回数を重ねるほど単語が定着します 🌱",
 "Kiểm tra trình độ chi tiết (20 câu)":"詳しいレベルテスト（20問）",

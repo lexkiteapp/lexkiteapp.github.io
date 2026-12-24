@@ -14,7 +14,7 @@
 "Bấm micro để trả lời lại":"Tippen Sie auf das Mikrofon, um erneut zu antworten",
 "Bấm vào phần sai.":"Tippen Sie auf den fehlerhaften Teil.",
 "Bấm vào từng thẻ để xem ví dụ":"Tippen Sie auf jede Karte, um ein Beispiel zu sehen",
-"Bấm 🔊 nghe mẫu → 🎙️ nói → xem điểm":"Tippen Sie auf 🔊, um zuzuhören → 🎙️, um zu sprechen → Ihre Punktzahl anzuzeigen",
+"Bấm 🔊 nghe mẫu → 🎙️ nói → xem điểm":"Tippen Sie auf 🔊 zum Zuhören → 🎙️ zum Sprechen → Ihre Punktzahl ansehen",
 "Bắt lỗi":"Fehler erkennen",
 "Bắt đầu ({n} lượt)":"Start ({n} Runden)",
 "Bắt đầu / dừng ghi âm":"Aufnahme starten/stoppen",

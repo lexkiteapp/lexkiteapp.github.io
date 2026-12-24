@@ -1,7 +1,7 @@
 /* UI th – league (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["th"] = Object.assign(D["th"] || {}, {
 "2–20 ký tự":"2–20 ตัวอักษร",
-"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"ผู้เรียน 5 อันดับแรกจะเลื่อนลงมาหนึ่งระดับ (ใช้ตั้งแต่ Silver League และขึ้นไปเมื่อกลุ่มมีขนาดใหญ่พอ)",
+"5 người cuối bảng sẽ xuống bậc trước (áp dụng từ Hạng Bạc trở lên khi nhóm đủ người).":"ผู้เรียน 5 อันดับท้ายสุดจะตกลงมาหนึ่งระดับ (ใช้ตั้งแต่ Silver League ขึ้นไป เมื่อกลุ่มมีขนาดใหญ่พอ)",
 "An toàn":"ปลอดภัย",
 "Biệt danh hiển thị trên bảng 30 người tuần này (2–20 ký tự).":"ชื่อเล่นที่แสดงบนกระดาน 30 คนของสัปดาห์นี้ (2–20 อักขระ)",
 "Biệt danh phải từ 2–20 ký tự, không chứa ký tự lạ hoặc liên kết web.":"ชื่อเล่นต้องมีความยาว 2-20 อักขระ โดยไม่มีสัญลักษณ์หรือลิงก์เว็บแปลกๆ",
@@ -37,7 +37,7 @@
 "Học từ mới, ôn thẻ, đọc bài và luyện thi đều cộng XP":"การเรียนรู้คำศัพท์ใหม่ การทบทวนการ์ด การอ่าน และการทดสอบจำลอง ล้วนได้รับ XP",
 "Không lưu được biệt danh: {msg}":"ไม่สามารถบันทึกชื่อเล่น: {msg}",
 "Không tham gia được: {msg}":"ไม่สามารถเข้าร่วม: {msg}",
-"Không thể rời bảng xếp hạng: {msg}":"ไม่สามารถออกจากกระดานผู้นำ: {msg}",
+"Không thể rời bảng xếp hạng: {msg}":"ไม่สามารถออกจากลีดเดอร์บอร์ด: {msg}",
 "Không tải được giải đấu":"ไม่สามารถโหลดลีกได้",
 "Kiếm +{n} XP để leo hạng":"รับ +{n} XP เพื่อไต่อันดับ",
 "Kết quả tuần trước":"ผลการแข่งขันของสัปดาห์ที่แล้ว",
@@ -52,7 +52,7 @@
 "Rời bảng xếp hạng tuần này? Điểm XP tuần này sẽ bị xóa khỏi giải đấu.":"ออกจากลีดเดอร์บอร์ดประจำสัปดาห์นี้ใช่ไหม XP ของคุณในสัปดาห์นี้จะถูกลบออกจากลีก",
 "Tham gia giải đấu tuần":"เข้าร่วมลีกรายสัปดาห์",
 "Thi đua XP cùng 30 người học, thăng hạng mỗi tuần":"แข่งขันเพื่อชิง XP กับผู้เรียน 30 คน เลื่อนตำแหน่งทุกสัปดาห์",
-"Thăng hạng":"โปรโมชั่น",
+"Thăng hạng":"เลื่อนขั้น",
 "Thăng hạng:":"โปรโมชั่น:",
 "Thời gian còn lại":"เวลาที่เหลืออยู่",
 "Top 7":"อันดับ 7",

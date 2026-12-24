@@ -9,7 +9,7 @@
 "Chuyển lời nhắn":"Nachricht weitergeben",
 "Còn thiếu:":"Fehlt:",
 "Có thể bỏ":"Kann weg",
-"Có thể bỏ:":"Kann weg:",
+"Có thể bỏ:":"Sie könnten weglassen:",
 "Cụm từ hữu ích":"Nützliche Wendungen",
 "Danh sách bài":"Alle Aufgaben",
 "Dài hơn {n} từ – thử bỏ bớt ý không cần":"Mehr als {n} Wörter – versuchen Sie, Unnötiges wegzulassen",

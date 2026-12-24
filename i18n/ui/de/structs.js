@@ -1,6 +1,6 @@
 /* UI de – structs (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["de"] = Object.assign(D["de"] || {}, {
-"Bị động tường thuật":"Passiv melden",
+"Bị động tường thuật":"Passiv mit Berichtsverben",
 "Bổ nghĩa cho danh từ đứng trước. Có dấu phẩy = mệnh đề không xác định (không dùng “that”).":"Beschreibt das vorangehende Substantiv. Mit Kommas = nicht restriktiver Relativsatz (verwenden Sie nicht „that“).",
 "Chỉ mục đích":"Zweck",
 "Chủ ngữ giả “it” thay cho cụm to-V dài phía sau: “It is essential for governments to invest…”.":"Das formale Subjekt „it“ steht für eine längere, nachfolgende Infinitivgruppe mit to: „It is essential for governments to invest…“.",
@@ -63,7 +63,7 @@
 "Xác định loại 1/2/3 theo thì: hiện tại → will; quá khứ → would; had V3 → would have V3.":"Erkennen Sie Typ 1/2/3 anhand der Zeitform: present → will; past → would; had + past participle → would have + past participle.",
 "a growing/large number of + N số nhiều":"a growing/large number of + Nomen im Plural",
 "account for + %":"account for + %",
-"although/even though + mệnh đề (nhượng bộ); whereas/while (đối lập 2 vế). Khác “despite + N/V-ing”.":"although/even though + Klausel (Zugeständnis); whereas/while (zwei kontrastierende Hälften). Vergleiche „despite + Substantiv/-ing“.",
+"although/even though + mệnh đề (nhượng bộ); whereas/while (đối lập 2 vế). Khác “despite + N/V-ing”.":"although/even though + Nebensatz (Zugeständnis); whereas/while (zwei kontrastierende Hälften). Vergleichen Sie „despite + Substantiv/-ing“.",
 "because of/due to + cụm danh từ; “because + mệnh đề”.":"because of/due to + Nominalphrase; „because + Klausel“.",
 "followed by / preceded by":"followed by / preceded by",
 "in order to/so as to + V nguyên mẫu; so that + mệnh đề (thường có can/could/will).":"in order to/so as to + Grundform des Verbs; so that + Teilsatz (oft mit can/could/will).",
@@ -75,7 +75,7 @@
 "the amount of + N không đếm được":"the amount of + unzählbares Substantiv",
 "the number of + N số nhiều (+ V số ít)":"the number of + Substantiv im Plural (+ Verb im Singular)",
 "the proportion/percentage of":"the proportion/percentage of",
-"too + adj + to V (quá… không thể); adj + enough + to V (đủ… để).":"too + adj + to V (auch… um es zu können); adj + enough + to V (… genug um).",
+"too + adj + to V (quá… không thể); adj + enough + to V (đủ… để).":"too + adj + to V (zu … um zu können); adj + enough + to V (… genug, um zu …).",
 "used to + V = từng (thói quen quá khứ); be/get used to + V-ing = quen với.":"used to + V = Gewohnheit in der Vergangenheit; be/get used to + -ing = daran gewöhnt sein.",
 "Đạt đỉnh / chạm đáy":"Höchststand/Tiefststand erreichen",
 "Động từ + V-ing":"Verb + -ing",
@@ -87,7 +87,7 @@
 "“It is believed that…” – khách quan, trang trọng; rất hợp Writing Task 2.":"„It is believed that…“ – objektiv und formell; ideal für Writing Task 2.",
 "“The number of students IS rising” – chủ ngữ là “the number” nên động từ chia số ít. Khác “a number of + N = nhiều…” đi với động từ số nhiều.":"„The number of students IS rising“ – das Subjekt ist „the number“, daher ist das Verb im Singular. Vergleichen Sie „a number of + noun = many…“, das ein Pluralverb annimmt.",
 "“There was a dramatic increase in…” – cách diễn đạt danh từ hóa, học thuật hơn động từ.":"„There was a dramatic increase in…“ – eine nominalisierte, akademischere Alternative zu Verben.",
-"“chiếm (tỉ lệ)” trong Task 1: “Gas accounted for 62% of…”.":"„einen Anteil ausmachen“ in Task 1: „Gas accounted for 62% of…“.",
+"“chiếm (tỉ lệ)” trong Task 1: “Gas accounted for 62% of…”.":"„make up (a share)“ in Task 1: „Gas accounted for 62% of…“.",
 "“people living in cities” = “people WHO live in cities”: V-ing mang nghĩa chủ động.":"„people living in cities“ = „people WHO live in cities“: Die -ing-Form hat eine aktive Bedeutung.",
 "“twice as high as” = cao gấp đôi; cấu trúc rất giá trị cho Task 1.":"„twice as high as“ = doppelt so hoch wie; eine sehr nützliche Struktur für Task 1.",
 });

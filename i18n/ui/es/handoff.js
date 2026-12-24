@@ -7,7 +7,7 @@
 "Mã dùng 1 lần, hết hạn sau":"Código de un solo uso, caduca en",
 "Mã đã hết hạn hoặc đã được dùng – tạo mã mới trên máy gửi.":"El código ha caducado o ya se ha utilizado: cree uno nuevo en el dispositivo emisor.",
 "Nhận dữ liệu":"Recibir datos",
-"Quét mã bằng camera điện thoại (hoặc mở link trên máy kia) để nạp {n} thẻ – không cần đăng nhập.":"Escanea el código con la cámara de tu teléfono (o abre el enlace en el otro dispositivo) para cargar tarjetas {n}; no es necesario iniciar sesión.",
+"Quét mã bằng camera điện thoại (hoặc mở link trên máy kia) để nạp {n} thẻ – không cần đăng nhập.":"Escanea el código con la cámara de tu teléfono (o abre el enlace en el otro dispositivo) para cargar {n} tarjetas; no es necesario iniciar sesión.",
 "Thử lại":"Reintentar",
 "Tạo mã gửi từ máy này":"Crear un código en este dispositivo",
 "dữ liệu được mã hóa – máy chủ không đọc được.":"Tus datos están encriptados: nuestro servidor no puede leerlos.",

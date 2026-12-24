@@ -24,6 +24,6 @@
 "Xong mục tiêu hôm nay!":"今日目标已完成！",
 "Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé":"图片已保存 – 链接已复制，发布时粘贴即可",
 "🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 好友邀请了你！获得 +{xp} XP 和 1 次连续学习保护",
-"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 你邀请的 {n} 位好友完成了第一节课——你获得 +{xp} XP 和 1 次连续学习保护",
+"🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 你邀请的 {n} 位好友完成了第一节课——你获得 +{xp} XP 和 1 次连胜保护",
 });
 })(typeof self !== 'undefined' ? self : this);

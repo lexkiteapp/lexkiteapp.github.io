@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["id"] = Object.assign(D["id"] || {}, {
 "Báo lỗi thẻ này":"Laporkan kartu ini",
 "Chia sẻ thẻ":"Bagikan kartu",
-"Chuẩn như người bản xứ! {p}%":"Sama seperti penduduk asli! {p}%",
+"Chuẩn như người bản xứ! {p}%":"Seperti penutur asli! {p}%",
 "Chép link":"Salin tautan",
 "Chưa giống lắm ({p}%). Nghe từ tốn rồi nói lại nhé.":"Belum sepenuhnya ({p}%). Dengarkan perlahan, lalu ucapkan lagi.",
 "Câu người bản xứ hay nói, kèm tình huống dùng và câu nên tránh. Chạm thẻ để lật.":"Frasa yang benar-benar digunakan oleh penduduk asli, kapan menggunakannya dan apa yang harus dihindari. Ketuk kartu untuk membaliknya.",
@@ -14,7 +14,7 @@
 "Gần đúng rồi – {p}%. Nghe lại và thử lần nữa nhé.":"Hampir – {p}%. Dengarkan lagi dan coba sekali lagi.",
 "Hãy cho phép dùng micro để luyện nói":"Biarkan mikrofon berlatih berbicara",
 "Khéo lắm! Không ai phật lòng.":"Bagus! Tidak ada yang tersinggung.",
-"Không nghe rõ – thử lại nhé":"Tidak mengerti – coba lagi",
+"Không nghe rõ – thử lại nhé":"Tidak terdengar jelas – coba lagi",
 "Luyện nói câu này cùng {name}":"Latih frasa ini dengan {name}",
 "Lật thẻ – xem nghĩa và cách dùng":"Balik kartu – lihat arti dan cara pakai",
 "Lịch sự":"Sopan",

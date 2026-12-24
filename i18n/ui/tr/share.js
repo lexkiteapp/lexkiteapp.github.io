@@ -1,7 +1,7 @@
 /* UI tr – share (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["tr"] = Object.assign(D["tr"] || {}, {
 "Bài đăng 1:1":"Gönderi 1:1",
-"Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Arkadaşın ilk dersini bitirince ikiniz de +{xp} XP ve 1 seri dondurma kazanırsınız",
+"Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Arkadaşınız ilk dersini bitirince ikiniz de +{xp} XP ve 1 seri dondurma kazanırsınız",
 "Can-do đạt":"Başarılan Can-do",
 "Chia sẻ":"Paylaş",
 "Chia sẻ chứng nhận Can-do":"Can-do sertifikasını paylaş",
@@ -23,7 +23,7 @@
 "Từng bước nhỏ mỗi ngày, tiến bộ lớn mỗi tháng.":"Her gün küçük adımlar, her ay büyük ilerleme.",
 "Xong mục tiêu hôm nay!":"Bugünün hedefi tamam!",
 "Đã tải ảnh – link đã được chép, dán kèm khi đăng nhé":"Resim kaydedildi – bağlantı kopyalandı, gönderine yapıştır",
-"🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 Bir arkadaşın seni davet etti! +{xp} XP ve 1 seri dondurma kazan",
+"🎁 Bạn được bạn bè mời! Nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎁 Bir arkadaşınız sizi davet etti! +{xp} XP ve 1 seri dondurma kazanın",
 "🎉 {n} bạn bè bạn mời đã học xong bài đầu – bạn nhận +{xp} XP và 1 lượt đóng băng chuỗi":"🎉 Davet ettiğin {n} arkadaşın ilk dersini bitirdi – +{xp} XP ve 1 seri dondurma kazandın",
 });
 })(typeof self !== 'undefined' ? self : this);

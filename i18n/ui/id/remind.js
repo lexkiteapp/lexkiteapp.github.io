@@ -35,7 +35,7 @@
 "Muốn được nhắc học nhẹ nhàng không?":"Mau pengingat belajar yang lembut?",
 "Mốc ngày {m} của nhật ký giọng nói 🎙️":"Hari {m} buku harian suaramu 🎙️",
 "Một bài ngắn hôm nay – bạn làm được!":"Satu pelajaran singkat hari ini – kamu pasti bisa!",
-"Một phút ôn là giữ được rồi.":"Satu menit ulasan sudah menjaganya.",
+"Một phút ôn là giữ được rồi.":"Satu menit tinjauan sudah menjaganya.",
 "Một phút ôn là đủ cho hôm nay.":"Satu menit mengulang sudah cukup untuk hari ini.",
 "Một vòng ôn nhanh nhé?":"Ulang cepat sebentar, yuk?",
 "Mở Lexkite để ôn vài từ nhé.":"Buka Lexkite dan ulang beberapa kata.",

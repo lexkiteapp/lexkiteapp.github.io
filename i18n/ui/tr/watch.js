@@ -26,7 +26,7 @@
 "Giọng Anh-Mỹ":"Amerikan aksanı",
 "Giọng Anh-Úc":"Avustralya aksanı",
 "Gõ từ vừa nghe…":"Az önce duyduğun kelimeyi yaz…",
-"Gợi ý cho bạn":"Sana öneriler",
+"Gợi ý cho bạn":"Size öneriler",
 "Học thuật":"Akademik",
 "Học tiếng Anh qua cảnh phim, idiom đời thường":"Film sahneleri ve günlük deyimlerle İngilizce öğren",
 "Họp, email, phỏng vấn, thuyết trình":"Toplantılar, e-postalar, mülakatlar, sunumlar",

@@ -1,7 +1,7 @@
 /* UI ja – interpret (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ja"] = Object.assign(D["ja"] || {}, {
 "Bản dịch sẽ hiện ở đây":"翻訳はここに表示されます",
-"Chào hỏi":"ご挨拶",
+"Chào hỏi":"あいさつ",
 "Chưa có cuộc hội thoại nào. Bắt đầu một phiên dịch đối mặt nhé!":"まだ会話はありません。対面通訳セッションを始めましょう！",
 "Chưa dịch được – kiểm tra mạng hoặc tải gói ngôn ngữ":"翻訳できませんでした – 接続を確認するか、言語パックをダウンロードしてください",
 "Chưa nghe thấy gì – thử lại gần micro hơn":"何も聞こえません – マイクに近づいてもう一度試してください",
@@ -24,7 +24,7 @@
 "Lưu vào Sổ từ":"単語リストに保存",
 "Lưu {n} câu vào Sổ từ":"{n} 個のフレーズを単語リストに保存します",
 "Lịch sử":"歴史",
-"Lịch sử phiên dịch":"通訳歴",
+"Lịch sử phiên dịch":"通訳の履歴",
 "Nói lại để chấm phát âm":"言い返して発音を採点してください",
 "Thiết bị này chưa hỗ trợ dịch trên máy":"このデバイスはまだオンデバイス翻訳をサポートしていません",
 "Trực tuyến":"オンライン",
@@ -40,6 +40,6 @@
 "Đã lưu vào Sổ từ":"単語リストに保存されました",
 "Đã sẵn sàng dùng offline":"オフラインでも使用可能",
 "Đối mặt":"対面",
-"Đổi hai ngôn ngữ":"2 つの言語を交換する",
+"Đổi hai ngôn ngữ":"2 つの言語を入れ替える",
 });
 })(typeof self !== 'undefined' ? self : this);

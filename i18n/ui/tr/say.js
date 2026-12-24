@@ -2,7 +2,7 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["tr"] = Object.assign(D["tr"] || {}, {
 "Báo lỗi thẻ này":"Bu kartı bildir",
 "Chia sẻ thẻ":"Kartı paylaş",
-"Chuẩn như người bản xứ! {p}%":"Tıpkı bir yerli gibi! %{p}",
+"Chuẩn như người bản xứ! {p}%":"Tıpkı ana dili İngilizce olan biri gibi! %{p}",
 "Chép link":"Bağlantıyı kopyala",
 "Chưa giống lắm ({p}%). Nghe từ tốn rồi nói lại nhé.":"Henüz tam olarak değil (%{p}). Yavaşça dinleyin ve tekrar söyleyin.",
 "Câu người bản xứ hay nói, kèm tình huống dùng và câu nên tránh. Chạm thẻ để lật.":"Yerlilerin gerçekten kullandığı ifadeler, bunları ne zaman kullanmaları ve nelerden kaçınmaları gerektiği. Çevirmek için bir karta dokunun.",
@@ -15,7 +15,7 @@
 "Hãy cho phép dùng micro để luyện nói":"Mikrofonun konuşma pratiği yapmasına izin verin",
 "Khéo lắm! Không ai phật lòng.":"Çok ustaca! Kimse alınmaz.",
 "Không nghe rõ – thử lại nhé":"Anlayamadım; tekrar deneyin",
-"Luyện nói câu này cùng {name}":"Bu ifadeyi {name} ile uygulayın",
+"Luyện nói câu này cùng {name}":"Bu ifadeyi {name} ile pratik edin",
 "Lật thẻ – xem nghĩa và cách dùng":"Kartı çevir – anlamı ve kullanımı gör",
 "Lịch sự":"Kibar",
 "Nghe gay gắt":"Sert duyulur",

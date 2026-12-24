@@ -9,6 +9,6 @@
 "Nhân đôi XP":"Çift XP",
 "Nhận x2 XP":"2× XP al",
 "Xem 1 video ngắn để nhận thêm +{xp} XP.":"+{xp} bonus XP kazanmak için kısa bir video izleyin.",
-"Xem video để làm lại":"Video izle, tekrar dene",
+"Xem video để làm lại":"Video izleyin, tekrar deneyin",
 });
 })(typeof self !== 'undefined' ? self : this);

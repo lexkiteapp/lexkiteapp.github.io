@@ -24,7 +24,7 @@
 "Lưu vào Sổ từ":"Guardar en lista de palabras",
 "Lưu {n} câu vào Sổ từ":"Guarde {n} frases en su lista de palabras",
 "Lịch sử":"Historia",
-"Lịch sử phiên dịch":"Historia del intérprete",
+"Lịch sử phiên dịch":"Historial del intérprete",
 "Nói lại để chấm phát âm":"Repítelo para puntuar tu pronunciación.",
 "Thiết bị này chưa hỗ trợ dịch trên máy":"Este dispositivo aún no admite la traducción en el dispositivo",
 "Trực tuyến":"En línea",

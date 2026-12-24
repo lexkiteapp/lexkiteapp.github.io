@@ -20,7 +20,7 @@
 "Chạm 3 lần!":"¡Toca 3 veces!",
 "Chạm để mở":"Toca para abrir",
 "Còn {n} ngày":"Faltan {n} días",
-"Còn {n} {u} hôm nay":"{n} {u} se fue hoy",
+"Còn {n} {u} hôm nay":"Quedan {n} {u} hoy",
 "Có XP hoặc ôn thẻ trong ngày là giữ được chuỗi.":"Gana XP o repasa tarjetas cada día para mantener tu racha.",
 "Cầu vồng":"Arcoíris",
 "Giữ chuỗi hôm nay nhé!":"¡Mantén tu racha hoy!",

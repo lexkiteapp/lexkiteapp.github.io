@@ -9,7 +9,7 @@
 "Cohesive devices cho Writing Task 2: bổ sung, đối lập, nguyên nhân – kết quả, ví dụ, kết luận":"أدوات متماسكة لمهمة الكتابة 2: الجمع والتباين والسبب والنتيجة والأمثلة والاستنتاج",
 "Collocation band 7+":"متلازمات لفظية band 7+",
 "Culture & Arts – bảo tàng, nghệ thuật, truyền thống":"المتاحف والفنون والتقاليد",
-"Cách nêu ý kiến, rào đón (hedging) và phản biện trong Writing Task 2 & Speaking Part 3":"إبداء الآراء والتحوط والمجادلة المضادة في مهمة الكتابة 2 والجزء التحدث 3",
+"Cách nêu ý kiến, rào đón (hedging) và phản biện trong Writing Task 2 & Speaking Part 3":"إبداء الآراء، والتحفّظ، والرد على الرأي المخالف في مهمة الكتابة 2 والجزء 3 من التحدث",
 "Công nghệ thông tin":"تقنية المعلومات",
 "Cơ khí, điện, xây dựng, vật liệu, dây chuyền sản xuất, chất lượng…":"ميكانيكا، كهرباء، إنشاءات، مواد، خطوط إنتاج، جودة...",
 "Cụm giới từ, tính từ + giới từ, collocation công sở, cụm cố định trong email – thông báo – hợp đồng":"عبارات حروف الجر والصفة + حرف الجر ومصاحبات الأعمال والعبارات الثابتة في رسائل البريد الإلكتروني والإشعارات والعقود",

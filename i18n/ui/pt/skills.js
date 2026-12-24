@@ -1,7 +1,7 @@
 /* UI pt – skills (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["pt"] = Object.assign(D["pt"] || {}, {
-"1 phút chuẩn bị, nói 1–2 phút theo thẻ đề":"1 minuto para se preparar e depois fale por 1–2 minutos no cartão de dicas",
-"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"12 vogais – sons longos versus sons curtos (navio – ovelha)",
+"1 phút chuẩn bị, nói 1–2 phút theo thẻ đề":"1 minuto para se preparar e depois fale por 1–2 minutos no cartão de tópico",
+"12 nguyên âm – phân biệt âm dài/ngắn (ship – sheep)":"12 vogais – sons longos versus sons curtos (ship – sheep)",
 "12 thì từ cơ bản đến nâng cao và cách diễn đạt tương lai":"Todos os 12 tempos verbais, do básico ao avançado, além de formas de falar sobre o futuro",
 "24 phụ âm – vô thanh/hữu thanh, vị trí cấu âm":"24 consoantes – sonoras vs. surdas, local de articulação",
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"8 ditongos – deslizando de uma vogal para outra",
@@ -95,7 +95,7 @@
 "Phân loại câu, câu hỏi, câu hỏi đuôi, câu mệnh lệnh, câu phức band 7+":"Tipos de frases, perguntas, tags de perguntas, imperativos e frases complexas de banda 7+",
 "Phân tích tự động để luyện tập, không thay thế giám khảo.":"Análise automática apenas para prática – não substitui um examinador real.",
 "Phòng luyện Speaking":"Estúdio de Speaking",
-"Phối hợp thì trong câu phức, mệnh đề thời gian, chọn thì cho IELTS":"Concordância tensa em sentenças complexas, cláusulas temporais e escolha de tempos verbais para o IELTS",
+"Phối hợp thì trong câu phức, mệnh đề thời gian, chọn thì cho IELTS":"Concordância de tempos verbais em frases complexas, orações temporais e escolha de tempos verbais para o IELTS",
 "Phụ âm":"Consoantes",
 "Rất tốt! Độ dài, tốc độ và từ vựng đều ổn – hãy thử câu khác hoặc chủ đề khác.":"Ótimo trabalho! Comprimento, ritmo e vocabulário parecem bons – tente outra pergunta ou tópico.",
 "Speaking mẫu":"Resposta modelo",
@@ -180,8 +180,8 @@
 "Đang nghe…":"Ouvindo…",
 "Đi lần lượt theo các gợi ý trên thẻ đề, ý cuối (“explain…”) là phần quan trọng nhất.":"Siga as instruções do cartão de dicas em ordem – o último (“explain…”) é o mais importante.",
 "Đáp án: <i>{a}</i>":"Resposta: <i>{a}</i>",
-"Đảo ngữ, câu chẻ, nhấn mạnh với do/does/did (nhấn mạnh khi nói: xem Thư viện phát âm)":"Inversão, frases divididas e enfático do/does/did (para ênfase falada, consulte a biblioteca de pronúncia)",
-"Đề tổng hợp {n} câu":"{n}-pergunta teste misto",
+"Đảo ngữ, câu chẻ, nhấn mạnh với do/does/did (nhấn mạnh khi nói: xem Thư viện phát âm)":"Inversão, frases clivadas e enfático do/does/did (para ênfase falada, consulte a biblioteca de pronúncia)",
+"Đề tổng hợp {n} câu":"Teste misto de {n} perguntas",
 "Đọc câu sai, tự tìm lỗi trong đầu rồi bấm để kiểm tra – cách nhớ lâu nhất là tự phát hiện.":"Leia a frase incorreta, encontre o erro você mesmo e toque para verificar – identificá-lo é a melhor maneira de lembrar.",
 });
 })(typeof self !== 'undefined' ? self : this);

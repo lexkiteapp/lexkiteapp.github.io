@@ -37,7 +37,7 @@
 "Dùng khi":"适用场景",
 "Dễ trước, khó sau:":"先易后难：",
 "Giải thích chuỗi ngày":"连胜信息和帮助",
-"Giữ chuỗi khi bạn lỡ một ngày. Cứ 7 ngày học được tặng 1 lượt miễn phí.":"如果您缺席一天，可以保护您的连续记录。每 7 天免费获得一份。",
+"Giữ chuỗi khi bạn lỡ một ngày. Cứ 7 ngày học được tặng 1 lượt miễn phí.":"如果你缺席一天，可以保护你的连续记录。每 7 天免费获得一份。",
 "Gọi cho giáo viên":"呼叫老师",
 "Gợi ý 1 chữ":"提示一个字母",
 "Hôm nay hãy nói các từ này trong một câu":"今天，把这些词放进一个句子里说出来",
