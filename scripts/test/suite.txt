@@ -488,6 +488,7 @@ node scripts/test/legal-i18n.mjs
 node scripts/test/android-ime.mjs
 node scripts/test/store-reviews.mjs
 node scripts/test/cpack.mjs
+node scripts/test/t2-bands.mjs
 node scripts/test/scan-roots.mjs
 node scripts/test/token-drift.mjs --self
 node scripts/test/token-drift.mjs
