@@ -62,7 +62,7 @@
        "why": "Kiểm tra lại sự sẵn lòng, thể hiện sự quan tâm đồng nghiệp."
       },
       {
-       "text": "Great. Sunday is yours now, no problem.",
+       "text": "Great. Sunday is yours now, so no problem for me.",
        "why": "Quyết định thay đồng nghiệp nghe hơi ích kỷ."
       }
      ],
@@ -146,7 +146,7 @@
        "why": "Thể hiện hứng thú và hỏi giờ bắt đầu cụ thể."
       },
       {
-       "text": "Yes. Beaches are dirty. People are terrible.",
+       "text": "Yes. Beaches are dirty. People are terrible these days.",
        "why": "Chỉ than phiền về rác, chưa hỏi thông tin tham gia."
       }
      ],
@@ -328,7 +328,7 @@
        "why": "Đề nghị buổi tối phù hợp thói quen thật của bạn."
       },
       {
-       "text": "Monday morning is fine. I love waking up early.",
+       "text": "Monday morning is fine. I really love waking up early.",
        "why": "Nói thích dậy sớm mâu thuẫn với khó khăn buổi sáng."
       }
      ],
@@ -338,7 +338,7 @@
      "ai": "Evenings work well too. How is your sleep at the moment?",
      "options": [
       {
-       "text": "Sleep is fine. Phones never affect my sleep.",
+       "text": "Sleep is fine. Phones never affect my sleep at all.",
        "why": "Phủ nhận ảnh hưởng điện thoại nghe thiếu trung thực."
       },
       {
@@ -398,7 +398,7 @@
        "why": "Nêu mục đích nhận lương rõ ràng và lịch sự."
       },
       {
-       "text": "Hello. I need account. Give me the best one.",
+       "text": "Hello. I need account. Give me the best one you have.",
        "why": "Thiếu mạo từ và giọng ra lệnh nghe cộc với nhân viên."
       }
      ],
@@ -412,7 +412,7 @@
        "why": "Giải thích vừa có việc mới, lý do mở tài khoản."
       },
       {
-       "text": "Yes. New job, new bank, everything is new.",
+       "text": "Yes. New job, new bank, everything is new for me.",
        "why": "Lặp lại mọi thứ mới nghe hơi trẻ con, thiếu thông tin."
       }
      ],
@@ -464,7 +464,7 @@
      "ai": "The first three withdrawals each month are free of charge.",
      "options": [
       {
-       "text": "Three free is okay. Banks always charge something.",
+       "text": "Three free is okay. Banks always charge something anyway.",
        "why": "Than phiền ngân hàng thu phí nghe tiêu cực không cần thiết."
       },
       {
@@ -520,7 +520,7 @@
      "ai": "So, have you thought about Linh's birthday next month at all?",
      "options": [
       {
-       "text": "Birthday again? Parties are expensive and tiring.",
+       "text": "Birthday again? Parties are always expensive and tiring.",
        "why": "Than tiệc tốn kém nghe thiếu nhiệt tình với bạn bè."
       },
       {
@@ -618,7 +618,7 @@
      "ai": "Brilliant plan. I will message the guests tonight, very secretly.",
      "options": [
       {
-       "text": "Okay, message them. I hope nobody tells her.",
+       "text": "Okay, message them. I just hope nobody tells her.",
        "why": "Chỉ lo lộ bí mật, thiếu lời cảm ơn bạn đồng tổ chức."
       },
       {
@@ -688,7 +688,7 @@
      "ai": "Can you describe the bicycle for our report, please?",
      "options": [
       {
-       "text": "Blue bike, normal seat. Nothing special about it.",
+       "text": "Blue bike, normal seat. Nothing special about it at all.",
        "why": "Mô tả quá chung chung, khó phân biệt với xe khác."
       },
       {
@@ -730,7 +730,7 @@
      "ai": "Understood. We will check the library cameras this afternoon.",
      "options": [
       {
-       "text": "Cameras, good. Call me every hour with news.",
+       "text": "Cameras, good. Call me every single hour with news.",
        "why": "Đòi gọi mỗi giờ là yêu cầu quá mức với cảnh sát."
       },
       {
@@ -748,7 +748,7 @@
        "why": "Cảm ơn cảnh sát và ghi nhận số báo cáo quan trọng."
       },
       {
-       "text": "Thanks. Insurance companies are slow, I know that.",
+       "text": "Thanks. Insurance companies are always slow, I know that.",
        "why": "Than bảo hiểm chậm không liên quan tới lời cảm ơn."
       }
      ],
@@ -772,7 +772,7 @@
      "ai": "Hello, come in. What would you like to talk about today?",
      "options": [
       {
-       "text": "Hello. My grade is unfair. I want a higher one.",
+       "text": "Hello. My grade is unfair. I want a higher one right now.",
        "why": "Đòi điểm cao ngay nghe thiếu tôn trọng giáo viên."
       },
       {
@@ -818,7 +818,7 @@
        "why": "Xin ví dụ cụ thể giúp hiểu cách viết luận đề."
       },
       {
-       "text": "Thesis statement is difficult. I never understand it.",
+       "text": "Thesis statement is difficult. I never understand it at all.",
        "why": "Than khó mà không xin hướng dẫn cụ thể."
       }
      ],
@@ -832,7 +832,7 @@
        "why": "Nhận ra luận đề rõ giúp định hướng người đọc."
       },
       {
-       "text": "That student writes better than me, obviously.",
+       "text": "That student writes much better than me, obviously.",
        "why": "So sánh tự ti không giúp rút kinh nghiệm viết."
       }
      ],
@@ -860,7 +860,7 @@
        "why": "Thừa nhận lỗi thêm ý mới ở kết luận rất trung thực."
       },
       {
-       "text": "New ideas at the end are interesting though.",
+       "text": "New ideas at the end are interesting though, I think.",
        "why": "Bênh ý mới ở cuối đi ngược lời khuyên của giáo viên."
       }
      ],
@@ -916,7 +916,7 @@
        "why": "Thông cảm nhưng nêu mức tăng cụ thể gây khó khăn."
       },
       {
-       "text": "Costs rise for everyone. Landlords are always greedy.",
+       "text": "Costs rise for everyone. Landlords are always greedy anyway.",
        "why": "Gọi chủ nhà tham lam nghe thiếu tôn trọng, gây đối đầu."
       }
      ],
@@ -958,7 +958,7 @@
        "why": "Hỏi lịch thợ sửa ống nước để chốt thời gian cụ thể."
       },
       {
-       "text": "Finally. You should fix things without me asking.",
+       "text": "Finally. You should fix things without me asking every time.",
        "why": "Trách chủ nhà như vậy nghe thiếu thiện chí hợp tác."
       }
      ],
@@ -1024,7 +1024,7 @@
      "ai": "Welcome! Which subjects are you considering for university next year?",
      "options": [
       {
-       "text": "Business or psychology. I cannot decide anything myself.",
+       "text": "Business or psychology. I cannot decide anything by myself, ever.",
        "why": "Nói không tự quyết được nghe thiếu tự tin quá mức."
       },
       {
@@ -1038,7 +1038,7 @@
      "ai": "Both are popular. What attracts you to psychology most?",
      "options": [
       {
-       "text": "People are interesting. Psychology sounds easy, I think.",
+       "text": "People are interesting. Psychology sounds quite easy, I think.",
        "why": "Cho rằng tâm lý học dễ là hiểu lầm về ngành học."
       },
       {
@@ -1164,7 +1164,7 @@
      "ai": "I am very sorry about that. Shall I heat it up for you?",
      "options": [
       {
-       "text": "Heat it, replace it, whatever. Just hurry up.",
+       "text": "Heat it, replace it, whatever. Just hurry up, please.",
        "why": "Nói sao cũng được nghe cộc và thiếu kiên nhẫn."
       },
       {
@@ -1192,7 +1192,7 @@
      "ai": "It is busy, but your soup will only take five minutes.",
      "options": [
       {
-       "text": "Five minutes? I am hungry now, not later.",
+       "text": "Five minutes? I am hungry right now, not later.",
        "why": "Giục giã vì đói nghe thiếu kiên nhẫn với nhân viên."
       },
       {
@@ -1234,7 +1234,7 @@
      "ai": "Please enjoy it. Is there anything else you need today?",
      "options": [
       {
-       "text": "Water. And do not make me wait again.",
+       "text": "Water. And do not make me wait again, okay?",
        "why": "Cảnh cáo đừng để chờ nghe khá gay gắt."
       },
       {
