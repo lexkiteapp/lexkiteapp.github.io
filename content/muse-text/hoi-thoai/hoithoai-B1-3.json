@@ -16,7 +16,7 @@
      "ai": "Hey! Are you excited about your hiking trip this weekend?",
      "options": [
       {
-       "text": "Yes. Give me your camera for the weekend, please.",
+       "text": "Yes. Give me your camera for the whole weekend, please.",
        "why": "Đòi máy ảnh thẳng thừng nghe thiếu lịch sự với bạn."
       },
       {
@@ -86,7 +86,7 @@
      "ai": "Good thinking. What mountains are you planning to climb this time?",
      "options": [
       {
-       "text": "Northern mountains. Sunrise is early and cold, sadly.",
+       "text": "Northern mountains. Sunrise is always so early and cold, sadly.",
        "why": "Than bình minh sớm và lạnh nghe thiếu hứng thú chuyến đi."
       },
       {
@@ -104,7 +104,7 @@
        "why": "Hứa bồi thường nếu hỏng thể hiện trách nhiệm cao khi mượn đồ."
       },
       {
-       "text": "Strap, yes. Nothing ever happens to cameras anyway.",
+       "text": "Strap, yes. Nothing ever happens to cameras anyway, right?",
        "why": "Cho rằng không bao giờ hỏng nghe thiếu cẩn thận."
       }
      ],
@@ -226,7 +226,7 @@
      "ai": "Perfect backup plan. Shall I book the guesthouses tonight?",
      "options": [
       {
-       "text": "Book later. Guesthouses never fill up, surely.",
+       "text": "Book later. Guesthouses never fill up there, surely.",
        "why": "Chủ quan không đặt trước dễ mất chỗ ở đẹp."
       },
       {
@@ -244,7 +244,7 @@
        "why": "Cảm ơn bạn cùng lên kế hoạch, kết thúc hào hứng."
       },
       {
-       "text": "Best trip, maybe. If nobody argues about music.",
+       "text": "Best trip, maybe. If nobody argues about the music.",
        "why": "Lo cãi nhau về nhạc làm giảm không khí vui vẻ."
       }
      ],
@@ -268,7 +268,7 @@
      "ai": "Hello! Is this your first visit to our photography club?",
      "options": [
       {
-       "text": "Yes. I take photos. This club looks okay.",
+       "text": "Yes. I take photos. This club looks okay to me.",
        "why": "Nhận xét hờ hững, chưa thể hiện mong muốn học hỏi."
       },
       {
@@ -314,7 +314,7 @@
        "why": "Hỏi nội dung buổi họp điển hình giúp hình dung hoạt động."
       },
       {
-       "text": "Thursday is fine. Meetings are usually boring though.",
+       "text": "Thursday is fine. Meetings are usually really boring though.",
        "why": "Cho rằng họp nhàm chán trước khi trải nghiệm là tiêu cực."
       }
      ],
@@ -366,7 +366,7 @@
      "ai": "They are, I promise. Bring three favourite photos on Thursday!",
      "options": [
       {
-       "text": "Three photos, okay. Choosing is hard work though.",
+       "text": "Three photos, okay. Choosing is such hard work though.",
        "why": "Than chọn ảnh vất vả làm giảm nhiệt tình tham gia."
       },
       {
@@ -398,7 +398,7 @@
        "why": "Mô tả chậm và treo chương trình rõ ràng, bình tĩnh."
       },
       {
-       "text": "Hi. My laptop is terrible. Fix it immediately please.",
+       "text": "Hi. My laptop is terrible. Fix it immediately today, please.",
        "why": "Ra lệnh sửa ngay nghe thiếu lịch sự với nhân viên hỗ trợ."
       }
      ],
@@ -450,7 +450,7 @@
      "ai": "Of course. Click the folder icon, then choose properties from the menu.",
      "options": [
       {
-       "text": "Two gigabytes. That sounds like plenty to me.",
+       "text": "Two gigabytes. That sounds like plenty of space to me.",
        "why": "Cho rằng hai gigabyte là nhiều là hiểu lầm kỹ thuật."
       },
       {
@@ -580,7 +580,7 @@
        "why": "Mời gia đình có trẻ em giúp lan tỏa ý thức môi trường."
       },
       {
-       "text": "Clean-up morning sounds like hard work for volunteers.",
+       "text": "Clean-up morning sounds like very hard work for volunteers.",
        "why": "Than việc nặng nghe thiếu tinh thần vì cộng đồng."
       }
      ],
@@ -828,7 +828,7 @@
      "ai": "Perfect. Is there anything else I should check in the flat?",
      "options": [
       {
-       "text": "Check everything. Flats need checking, obviously.",
+       "text": "Check everything. Flats always need checking, obviously.",
        "why": "Yêu cầu kiểm tra mọi thứ mơ hồ, gây áp lực hàng xóm."
       },
       {
@@ -902,7 +902,7 @@
        "why": "Đề xuất quà hữu ích cho nhà mới, kèm giới hạn ngân sách."
       },
       {
-       "text": "Anything. Wedding gifts are all the same, really.",
+       "text": "Anything. Wedding gifts are all the same anyway, really.",
        "why": "Cho rằng quà cưới nào cũng như nhau nghe hời hợt."
       }
      ],
@@ -1000,7 +1000,7 @@
        "why": "Cảm ơn bạn cùng mua quà, kết thúc ấm áp, vui vẻ."
       },
       {
-       "text": "Hope so. Shopping together was faster, anyway.",
+       "text": "Hope so. Shopping together was just faster, anyway.",
        "why": "Chỉ nói mua nhanh hơn nghe thiếu cảm xúc bạn bè."
       }
      ],
@@ -1122,7 +1122,7 @@
      "ai": "Wonderful. Bring your questions, and we will make music together!",
      "options": [
       {
-       "text": "Thanks. Excited and nervous, mostly nervous, honestly.",
+       "text": "Thanks. Excited and nervous, but mostly nervous, honestly.",
        "why": "Chỉ nhấn mạnh lo lắng làm giảm không khí tích cực."
       },
       {
@@ -1192,7 +1192,7 @@
      "ai": "They symbolise rain and good harvests for the village.",
      "options": [
       {
-       "text": "Rain and harvests, okay. Farming was important, obviously.",
+       "text": "Rain and harvests, okay. Farming was important then, obviously.",
        "why": "Nhận xét hiển nhiên về nông nghiệp không đào sâu kiến thức."
       },
       {
@@ -1220,7 +1220,7 @@
      "ai": "Mostly farming, though some were ceremonial objects for festivals.",
      "options": [
       {
-       "text": "Farming tools, fine. Festivals are fun, I suppose.",
+       "text": "Farming tools, fine. Festivals are fun for some, I suppose.",
        "why": "Nhận xét lễ hội vui nghe hờ hợng, thiếu quan tâm hiện vật."
       },
       {
@@ -1234,7 +1234,7 @@
      "ai": "Yes, without flash. The final room has a famous gold mask.",
      "options": [
       {
-       "text": "Gold mask, expensive. Museums love gold, right?",
+       "text": "Gold mask, very expensive. Museums love gold, right?",
        "why": "Chỉ nhắc giá trị vàng bỏ qua ý nghĩa lịch sử hiện vật."
       },
       {
