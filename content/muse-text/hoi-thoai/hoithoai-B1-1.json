@@ -34,7 +34,7 @@
        "why": "Nêu thời gian cụ thể và ảnh hưởng tới giấc ngủ."
       },
       {
-       "text": "Yes. You must stop music forever in this building.",
+       "text": "Yes. You must stop playing music forever in this building.",
        "why": "Yêu cầu tuyệt đối, thiếu lịch sự và không thực tế."
       }
      ],
@@ -86,7 +86,7 @@
      "ai": "No problem at all. Do you have to get up early for work?",
      "options": [
       {
-       "text": "Yes. My job is important, yours is not.",
+       "text": "Yes. My job is important, and yours is not.",
        "why": "So sánh công việc khiến câu nói nghe coi thường người khác."
       },
       {
@@ -170,7 +170,7 @@
      "ai": "Thank you. I can see your flight leaves this Friday morning.",
      "options": [
       {
-       "text": "Yes, Friday is bad. Monday is more better for me.",
+       "text": "Yes, Friday is bad. Monday is more better for me, okay.",
        "why": "More better sai ngữ pháp, nên dùng better hoặc instead."
       },
       {
@@ -184,7 +184,7 @@
      "ai": "There is a seat on the Monday morning flight at nine thirty.",
      "options": [
       {
-       "text": "Nine thirty is okay. Give me that seat quickly.",
+       "text": "Nine thirty is okay. Give me that seat quickly, I am busy.",
        "why": "Giục giã nhân viên nghe thiếu kiên nhẫn và cộc."
       },
       {
@@ -212,7 +212,7 @@
      "ai": "It is twenty dollars. Shall I go ahead and change it?",
      "options": [
       {
-       "text": "Yes, do it. Money is not my problem.",
+       "text": "Yes, just do it. Money is not my problem.",
        "why": "Câu nói nghe khoe khoang, không phù hợp ngữ cảnh."
       },
       {
@@ -342,7 +342,7 @@
        "why": "Cảm ơn sự hỗ trợ, giữ không khí hợp tác trong nhóm."
       },
       {
-       "text": "Finally. You should have done that last week.",
+       "text": "Finally. You should have done that last week, not now.",
        "why": "Trách trưởng nhóm như vậy nghe thiếu tôn trọng cấp trên."
       }
      ],
@@ -356,7 +356,7 @@
        "why": "Cam kết mang bản nháp mới, thể hiện sự chuẩn bị chu đáo."
       },
       {
-       "text": "Tomorrow again? Meetings are always a waste of time.",
+       "text": "Tomorrow again? Meetings are always a waste of time for us.",
        "why": "Chê cuộc họp thẳng thừng dễ gây ấn tượng xấu."
       }
      ],
@@ -366,7 +366,7 @@
      "ai": "Perfect. Is there anything else worrying you about this project?",
      "options": [
       {
-       "text": "Everything worries me. This project is a disaster.",
+       "text": "Everything worries me. This project is a complete disaster.",
        "why": "Phóng đại vấn đề khiến bạn trông thiếu tự tin."
       },
       {
@@ -520,7 +520,7 @@
      "ai": "Hello, thank you for contacting us. How can I help you?",
      "options": [
       {
-       "text": "Hi. Your lamp is broken. I want money back now.",
+       "text": "Hi. Your lamp is broken. I want all my money back right now.",
        "why": "Đòi tiền ngay, chưa giải thích rõ vấn đề gặp phải."
       },
       {
@@ -548,7 +548,7 @@
      "ai": "Thank you. Did the box look damaged when it arrived?",
      "options": [
       {
-       "text": "The box was ugly. Delivery people are always careless.",
+       "text": "The box was ugly. Delivery people are always careless, you know.",
        "why": "Nhận xét chung chung, đổ lỗi mà không có bằng chứng."
       },
       {
@@ -608,7 +608,7 @@
        "why": "Cảm ơn cách xử lý nhanh, kết thúc tích cực."
       },
       {
-       "text": "Fine. I hope the next lamp is not broken too.",
+       "text": "Fine. I just hope the next lamp is not broken too.",
        "why": "Câu nói vẫn còn giọng nghi ngờ, thiếu thiện cảm."
       }
      ],
@@ -664,7 +664,7 @@
        "why": "Chọn bạn có thế mạnh khác nhau giúp nhóm bổ trợ tốt."
       },
       {
-       "text": "Everyone. The whole class can come to my house.",
+       "text": "Everyone. The whole class can come to my house together.",
        "why": "Mời cả lớp khiến nhóm quá đông, khó tập trung."
       }
      ],
@@ -688,7 +688,7 @@
      "ai": "That works for me. Where should we study, the library?",
      "options": [
       {
-       "text": "Library is boring. Let us study in a noisy cafe.",
+       "text": "Library is boring. Let us study in a noisy cafe instead.",
        "why": "Quán ồn ào không thích hợp cho việc tập trung học."
       },
       {
@@ -706,7 +706,7 @@
        "why": "Ưu tiên môn thi trước và khó nhất là hợp lý."
       },
       {
-       "text": "Biology is hard. I hate it more than everything.",
+       "text": "Biology is hard. I hate it more than everything in school.",
        "why": "Chỉ nói ghét môn học, không giúp lập kế hoạch."
       }
      ],
@@ -716,7 +716,7 @@
      "ai": "Same here. Shall we each prepare questions for the others?",
      "options": [
       {
-       "text": "No, questions are extra work. Just read the book.",
+       "text": "No, questions are extra work. Everyone can just read the book.",
        "why": "Chỉ đọc sách thụ động kém hiệu quả khi ôn thi."
       },
       {
@@ -818,7 +818,7 @@
        "why": "Thừa nhận lo lắng thật, mở đường cho lời khuyên phù hợp."
       },
       {
-       "text": "No. My manager never helps me with anything.",
+       "text": "No. My manager never helps me with anything at work.",
        "why": "Đổ lỗi cho quản lý nghe tiêu cực, thiếu bằng chứng."
       }
      ],
@@ -828,7 +828,7 @@
      "ai": "Most managers like ambition. Could you volunteer for the next campaign?",
      "options": [
       {
-       "text": "Maybe. Campaigns are a lot of work though.",
+       "text": "Maybe. Campaigns are a lot of extra work though.",
        "why": "Ngại việc như vậy mâu thuẫn với mục tiêu thăng tiến."
       },
       {
@@ -912,7 +912,7 @@
      "ai": "We have a history tour at ten and a food tour at two.",
      "options": [
       {
-       "text": "History is boring. Food is always better, right?",
+       "text": "History is boring. Food is always better than that, right?",
        "why": "Chê lịch sử chán trong khi bạn muốn tìm hiểu thành phố."
       },
       {
@@ -940,7 +940,7 @@
      "ai": "Twenty dollars each, and children under twelve go free.",
      "options": [
       {
-       "text": "Twenty is a lot. Can we pay ten instead?",
+       "text": "Twenty is a lot. Can we just pay ten dollars instead?",
        "why": "Mặc cả nửa giá nghe không phù hợp với tour cố định."
       },
       {
@@ -972,7 +972,7 @@
        "why": "Thanh toán trước giữ chỗ, tránh hết vé vào cuối tuần."
       },
       {
-       "text": "Shoes and water, okay. I wear sandals usually.",
+       "text": "Shoes and water, okay. I usually wear sandals in summer.",
        "why": "Nói về dép không liên quan, bỏ qua việc đặt chỗ."
       }
      ],
@@ -982,7 +982,7 @@
      "ai": "Certainly. You are booked for tomorrow at ten in the morning.",
      "options": [
       {
-       "text": "Good. See you tomorrow, do not be late.",
+       "text": "Good. See you tomorrow, and do not be late.",
        "why": "Nhắc hướng dẫn viên đừng muộn nghe hơi thiếu lịch sự."
       },
       {
@@ -1024,7 +1024,7 @@
      "ai": "So, what did you think of the ending of the novel?",
      "options": [
       {
-       "text": "Ending was okay. Books are usually boring for me.",
+       "text": "Ending was okay. Books are usually boring for me, sorry.",
        "why": "Nhận xét chung chung, không đóng góp cho buổi thảo luận."
       },
       {
@@ -1042,7 +1042,7 @@
        "why": "Nêu nhân vật yêu thích kèm lý do rõ ràng."
       },
       {
-       "text": "All characters were fine. I forget their names.",
+       "text": "All characters were fine. I forget their names already.",
        "why": "Quên tên nhân vật cho thấy bạn chưa đọc kỹ."
       }
      ],
@@ -1094,7 +1094,7 @@
      "ai": "Fair enough. What did you think of the village setting itself?",
      "options": [
       {
-       "text": "Villages are small and quiet. Nothing special there.",
+       "text": "Villages are small and quiet. There is nothing special there.",
        "why": "Nhận xét hời hợt, bỏ qua điểm hay của tiểu thuyết."
       },
       {
@@ -1112,7 +1112,7 @@
        "why": "Kết nối thông tin tác giả với chi tiết trong truyện."
       },
       {
-       "text": "Writers always write about their own life, obviously.",
+       "text": "Writers always write about their own life, obviously. So what?",
        "why": "Khẳng định hiển nhiên nghe hơi coi thường người nói."
       }
      ],
@@ -1178,7 +1178,7 @@
      "ai": "Does the car shake as well, or is it only the noise?",
      "options": [
       {
-       "text": "Car shakes, noise, everything is wrong with it.",
+       "text": "Car shakes, noise, everything is wrong with it, I think.",
        "why": "Phóng đại mọi thứ hỏng làm thợ khó xác định lỗi."
       },
       {
