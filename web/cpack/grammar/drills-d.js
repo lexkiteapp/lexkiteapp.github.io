@@ -6,10 +6,10 @@
   const RW = {
     'present-perfect': [
       { t: 'rewrite', q: 'I last visited my grandparents in June.', hint: K('SINCE'), a: ["I haven't visited my grandparents since June.", 'I have not visited my grandparents since June.'], ex: 'last + quá khứ đơn → hiện tại hoàn thành phủ định + since + mốc thời gian.' },
-      { t: 'rewrite', q: 'It is ten years since they moved to Canada.', hint: K('LIVED'), a: ['They have lived in Canada for ten years.', "They've lived in Canada for ten years.", 'They have been living in Canada for ten years.'], ex: 'It is + khoảng thời gian + since + QKĐ ≈ hiện tại hoàn thành + for + khoảng thời gian.' },
+      { t: 'rewrite', q: 'It is ten years since they moved to Canada.', hint: K('LIVED'), a: ['They have lived in Canada for ten years.', "They've lived in Canada for ten years."], ex: 'It is + khoảng thời gian + since + QKĐ ≈ hiện tại hoàn thành + for + khoảng thời gian.' },
     ],
     'past-perfect': [
-      { t: 'rewrite', q: 'When we reached the station, the train was no longer there.', hint: K('LEFT'), a: ['When we reached the station, the train had left.', 'When we reached the station, the train had already left.'], ex: 'Hành động tàu đi xảy ra trước lúc đến ga → quá khứ hoàn thành (had left).' },
+      { t: 'rewrite', q: 'When we reached the station, the train was no longer there.', hint: K('LEFT'), a: ['When we reached the station, the train had left.', 'When we reached the station, the train had already left.', 'The train had left when we reached the station.', 'The train had already left when we reached the station.'], ex: 'Hành động tàu đi xảy ra trước lúc đến ga → quá khứ hoàn thành (had left).' },
     ],
     'passive-voice': [
       { t: 'rewrite', q: 'Someone has stolen my bicycle.', hint: K('BEEN'), a: ['My bicycle has been stolen.'], ex: 'Bị động hiện tại hoàn thành: has/have + been + V3. Tân ngữ my bicycle lên làm chủ ngữ.' },
@@ -20,15 +20,15 @@
       { t: 'rewrite', q: "I'm going to ask a mechanic to service my car.", hint: K('HAVE'), a: ["I'm going to have my car serviced.", 'I am going to have my car serviced.'], ex: 'Thể sai bảo: have + vật + V3 (nhờ người khác làm).' },
     ],
     'conditionals-2-3': [
-      { t: 'rewrite', q: "I don't have enough money, so I can't buy the laptop.", hint: K('IF'), a: ['If I had enough money, I could buy the laptop.', 'If I had enough money, I would buy the laptop.'], ex: 'Tình huống không có thật ở hiện tại → câu điều kiện loại 2 (if + QKĐ, would/could + V).' },
-      { t: 'rewrite', q: "She didn't apply because she didn't know about the vacancy.", hint: K('HAD'), a: ['If she had known about the vacancy, she would have applied.', 'Had she known about the vacancy, she would have applied.'], ex: 'Điều không xảy ra trong quá khứ → loại 3 (if + had V3, would have V3); có thể đảo Had she known.' },
+      { t: 'rewrite', q: "I don't have enough money, so I can't buy the laptop.", hint: K('IF'), a: ['If I had enough money, I could buy the laptop.', 'If I had enough money, I would buy the laptop.', 'I could buy the laptop if I had enough money.'], ex: 'Tình huống không có thật ở hiện tại → câu điều kiện loại 2 (if + QKĐ, would/could + V).' },
+      { t: 'rewrite', q: "She didn't apply because she didn't know about the vacancy.", hint: K('HAD'), a: ['If she had known about the vacancy, she would have applied.', 'Had she known about the vacancy, she would have applied.', 'She would have applied if she had known about the vacancy.'], ex: 'Điều không xảy ra trong quá khứ → loại 3 (if + had V3, would have V3); có thể đảo Had she known.' },
     ],
     'mixed-conditionals-wish': [
       { t: 'rewrite', q: 'I regret not studying harder at school.', hint: K('WISH'), a: ['I wish I had studied harder at school.'], ex: 'Tiếc nuối về quá khứ → wish + quá khứ hoàn thành.' },
       { t: 'rewrite', q: "It's a pity you can't come to the party.", hint: K('COULD'), a: ['I wish you could come to the party.'], ex: 'Tiếc về hiện tại → wish + quá khứ đơn/could.' },
     ],
     'reported-speech': [
-      { t: 'rewrite', q: "'I'll phone you tomorrow,' Tom said to Anna.", hint: K('PROMISED'), a: ['Tom promised to phone Anna the next day.', 'Tom promised to phone Anna the following day.', 'Tom promised Anna that he would phone her the next day.', 'Tom promised Anna he would phone her the next day.'], ex: 'promise + to-V hoặc promise + that + would; tomorrow → the next/following day.' },
+      { t: 'rewrite', q: "'I'll phone you tomorrow,' Tom said to Anna.", hint: K('PROMISED'), a: ['Tom promised to phone Anna the next day.', 'Tom promised to phone Anna the following day.', 'Tom promised Anna that he would phone her the next day.', 'Tom promised Anna he would phone her the next day.', 'Tom promised that he would phone Anna the next day.'], ex: 'promise + to-V hoặc promise + that + would; tomorrow → the next/following day.' },
       { t: 'rewrite', q: "'Don't touch the wires,' the electrician told us.", hint: K('NOT'), a: ['The electrician told us not to touch the wires.'], ex: 'Câu mệnh lệnh phủ định tường thuật: told + O + not + to-V.' },
     ],
     'gerund-infinitive': [
@@ -37,14 +37,14 @@
     ],
     'modals-deduction': [
       { t: 'rewrite', q: "I'm sure that she left her phone at the office.", hint: K('MUST'), a: ['She must have left her phone at the office.'], ex: 'Suy đoán chắc chắn về quá khứ: must have + V3.' },
-      { t: 'rewrite', q: "It's possible that they missed the bus.", hint: K('MIGHT'), a: ['They might have missed the bus.', 'They may have missed the bus.', 'They could have missed the bus.'], ex: 'Khả năng có thể về quá khứ: might/may/could have + V3.' },
+      { t: 'rewrite', q: "It's possible that they missed the bus.", hint: K('MIGHT'), a: ['They might have missed the bus.'], ex: 'Khả năng có thể về quá khứ: might/may/could have + V3.' },
     ],
     'modals-obligation-advice': [
       { t: 'rewrite', q: "It's not necessary for you to bring your own lunch.", hint: K('NEED'), a: ["You don't need to bring your own lunch.", 'You do not need to bring your own lunch.', "You needn't bring your own lunch.", 'You need not bring your own lunch.'], ex: "Không cần thiết → don't need to / needn't + V nguyên mẫu." },
     ],
     'comparatives-superlatives': [
       { t: 'rewrite', q: 'I have never read a more boring book than this one.', hint: K('MOST'), a: ['This is the most boring book I have ever read.', "This is the most boring book I've ever read."], ex: 'Never + so sánh hơn → so sánh nhất + ever + hiện tại hoàn thành.' },
-      { t: 'rewrite', q: "Tom isn't as tall as his brother.", hint: K('THAN'), a: ["Tom's brother is taller than Tom.", "Tom's brother is taller than he is.", 'His brother is taller than Tom.'], ex: 'not as … as ↔ so sánh hơn: B is taller than A.' },
+      { t: 'rewrite', q: "Tom isn't as tall as his brother.", hint: K('THAN'), a: ["Tom's brother is taller than Tom.", "Tom's brother is taller than he is.", 'His brother is taller than Tom.', 'Tom is shorter than his brother.'], ex: 'not as … as ↔ so sánh hơn: B is taller than A.' },
     ],
     'so-such-too-enough': [
       { t: 'rewrite', q: "The suitcase was so heavy that I couldn't lift it.", hint: K('TOO'), a: ['The suitcase was too heavy for me to lift.', 'The suitcase was too heavy to lift.'], ex: 'so … that + không thể ↔ too + adj + (for sb) + to-V. Không lặp lại it.' },
@@ -88,14 +88,14 @@
     ],
     'passive-voice': [
       { t: 'fill', q: 'The new stadium is expected to ___ opened by the mayor next spring.', a: ['be'], ex: 'to be + V3: bị động nguyên mẫu.' },
-      { t: 'fill', q: 'The report ___ been completed yet, so please wait.', a: ['has', "hasn't"], ex: 'Chưa hoàn thành (yet) → hiện tại hoàn thành bị động: has (not) been completed.' },
+      { t: 'fill', q: 'The report ___ not been completed yet, so please wait.', a: ['has'], ex: 'Chưa hoàn thành (yet) → hiện tại hoàn thành bị động: has (not) been completed.' },
     ],
     'reported-speech': [
       { t: 'fill', q: 'She asked me ___ I had finished the report.', a: ['if', 'whether'], ex: 'Câu hỏi Yes/No tường thuật: asked + if/whether + S + V.' },
     ],
     'adverbial-clauses': [
       { t: 'fill', q: '___ the heavy rain, the match went ahead as planned.', a: ['Despite', 'In spite of'], ex: 'Despite + cụm danh từ (không có mệnh đề). Nếu có mệnh đề dùng although.' },
-      { t: 'fill', q: "I'll lend you my notes ___ you promise to return them tomorrow.", a: ['provided', 'as long as', 'so long as', 'providing'], ex: 'provided (that)/as long as = với điều kiện.' },
+      { t: 'fill', q: "I'll lend you my notes ___ you promise to return them tomorrow.", a: ['provided', 'as long as', 'so long as', 'providing', 'if'], ex: 'provided (that)/as long as = với điều kiện.' },
     ],
     'quantity-advanced': [
       { t: 'fill', q: 'Very ___ people turned up at the lecture, so it was cancelled.', a: ['few'], ex: 'few + danh từ đếm được số nhiều (rất ít, nghĩa tiêu cực).' },
@@ -183,7 +183,7 @@
     ],
     'idioms-style': [
       { q: 'I was so nervous that I had butterflies in my ___.', options: ['stomach', 'head', 'hands', 'throat'], answer: 0, explain: 'have butterflies in your stomach = bồn chồn lo lắng; các bộ phận khác không tạo thành thành ngữ này.' },
-      { q: "It's ___ to say that the festival was a great success.", options: ['fair', 'big', 'wide', 'true'], answer: 0, explain: "it's fair to say = nói cho công bằng thì…; big, wide không tạo cụm này; true không đi với to say theo cụm cố định này." },
+      { q: "It's ___ to say that the festival was a great success.", options: ['fair', 'big', 'wide', 'full'], answer: 0, explain: "it's fair to say = nói cho công bằng thì…; big, wide, full không tạo cụm này." },
     ],
     'adjectives-special': [
       { q: 'We had a ___ discussion about the budget, but nobody lost their temper.', options: ['heated', 'heating', 'hot', 'burnt'], answer: 0, explain: 'a heated discussion = cuộc thảo luận căng thẳng (collocation). heating là danh từ; hot/burnt không dùng cho discussion.' },

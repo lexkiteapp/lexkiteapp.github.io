@@ -69,7 +69,7 @@ const D = {
 { t: 'rewrite', q: "All the students need a sense of purpose.", start: "Every student", a: ["Every student needs a sense of purpose."], ex: "Every + N số ít đi với động từ số ít." },
 { t: 'rewrite', q: "The manager wasn't informed, and the staff weren't informed either.", start: "Neither the manager nor", a: ["Neither the manager nor the staff were informed.", "Neither the manager nor the staff was informed."], ex: "Neither A nor B: động từ chia theo B." },
 { t: 'rewrite', q: "All the students have laptops.", start: "Each", a: ["Each student has a laptop.", "Each of the students has a laptop."], ex: "Each (of) đi với động từ số ít." },
-{ t: 'rewrite', q: "There has been a rise in the number of cars.", start: "The number of cars", a: ["The number of cars has risen.", "The number of cars has increased.", "The number of cars has gone up."], ex: "The number of + N số nhiều đi với động từ số ít." },
+{ t: 'rewrite', q: "There has been a rise in the number of cars.", start: "The number of cars", a: ["The number of cars has risen.", "The number of cars has increased.", "The number of cars has gone up.", "The number of cars has grown."], ex: "The number of + N số nhiều đi với động từ số ít." },
 { t: 'error', parts: ["The information", "on the website", "are", "outdated."], w: 2, fix: "is", ex: "Danh từ không đếm được đi với động từ số ít." },
 { t: 'error', parts: ["Ten years", "are", "a long time", "to wait for a house."], w: 1, fix: "is", ex: "Khoảng thời gian, tiền, khoảng cách coi là số ít." }
 ],
