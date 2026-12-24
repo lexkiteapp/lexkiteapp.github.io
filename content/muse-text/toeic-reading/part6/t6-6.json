@@ -1,0 +1,449 @@
+{
+ "texts": [
+  {
+   "id": "T6-046",
+   "kind": "email",
+   "level": "B1",
+   "questions": [
+    {
+     "answer": 0,
+     "blank": 1,
+     "cue": "will arrive at your store",
+     "explain": {
+      "correct": "“between 7:00 and 9:00” chỉ khoảng thời gian giữa hai mốc giờ.",
+      "distractors": [
+       "“among” dùng cho nhóm từ ba đối tượng trở lên, không hợp với hai mốc giờ.",
+       "“during” cần một khoảng hoặc sự kiện, không đi với “7:00 and 9:00”.",
+       "“within” cần một khoảng thời hạn, không hợp cấu trúc hai mốc giờ này."
+      ]
+     },
+     "options": [
+      "between",
+      "among",
+      "during",
+      "within"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 2,
+     "cue": "If nobody is there",
+     "explain": {
+      "correct": "Câu sau nói nếu không có ai ở đó tài xế phải quay lại, nên câu đúng giải thích lý do cần người nhận hàng.",
+      "distractors": [
+       "Danh mục sản phẩm mới không liên quan tới việc nhận hàng buổi sáng.",
+       "Doanh số sổ tay năm ngoái không nối được với câu về tài xế quay lại.",
+       "Bản hợp đồng năm ngoái không giải thích vì sao cần người kiểm tra hàng."
+      ]
+     },
+     "options": [
+      "Our new catalogue will be ready next month.",
+      "The driver cannot leave boxes outside a locked door.",
+      "Your store sold more notebooks last winter.",
+      "Please send us a copy of last year's contract."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 2,
+     "blank": 3,
+     "cue": "please contact me",
+     "explain": {
+      "correct": "“by Friday” nghĩa là chậm nhất vào thứ Sáu, hợp với hạn liên hệ.",
+      "distractors": [
+       "“until Friday” chỉ sự kéo dài tới thứ Sáu, không hợp việc liên hệ một lần.",
+       "“since Friday” cần mốc bắt đầu trong quá khứ, trái với hạn sắp tới.",
+       "“during Friday” sai cách dùng, during cần một khoảng thời gian hoặc sự kiện."
+      ]
+     },
+     "options": [
+      "until",
+      "since",
+      "by",
+      "during"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 4,
+     "cue": "we look forward to",
+     "explain": {
+      "correct": "Sau “look forward to” phải dùng động từ dạng V-ing: “working”.",
+      "distractors": [
+       "“work” là động từ nguyên thể, không đứng sau “look forward to”.",
+       "“works” là động từ chia ngôi thứ ba, không hợp cấu trúc này.",
+       "“worked” là dạng quá khứ, không đứng sau “look forward to”."
+      ]
+     },
+     "options": [
+      "work",
+      "works",
+      "worked",
+      "working"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Dear Ms. Lee,\n\nI am writing to let you know about a change to our delivery times. From next Monday, our trucks will arrive at your store -----(1)----- 7:00 and 9:00 in the morning, instead of after 10:00. This earlier schedule will help us avoid heavy traffic on the main road.\n\nPlease make sure that one member of your team is available to check the boxes when the driver arrives. -----(2)-----. If nobody is there, the driver may have to return later in the day, which could delay your order.\n\nWe are sorry for any trouble this change may cause. If the new time does not work for your store, please contact me -----(3)----- Friday so that we can find another arrangement. Thank you for your understanding, and we look forward to -----(4)----- with you for many years.",
+   "title": "Earlier Deliveries From Our Supplier"
+  },
+  {
+   "id": "T6-047",
+   "kind": "letter",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 1,
+     "blank": 1,
+     "cue": "Managers will review each request",
+     "explain": {
+      "correct": "Câu sau nói quản lý sẽ xét từng yêu cầu, nên câu đúng phải là cách nộp đơn xin làm việc từ xa.",
+      "distractors": [
+       "Thực đơn nhà ăn không liên quan tới chính sách làm việc từ xa.",
+       "Việc sửa bãi đỗ xe không nối được với câu xét yêu cầu của quản lý.",
+       "Tiệc năm ngoái không giải thích quy trình xin làm việc từ xa."
+      ]
+     },
+     "options": [
+      "The cafeteria will offer a wider choice of salads.",
+      "To apply, please complete the short form on the staff website.",
+      "Our office car park will be resurfaced in April.",
+      "Last year's holiday party was held at a nearby hotel."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 2,
+     "blank": 2,
+     "cue": "completed six months",
+     "explain": {
+      "correct": "Cụm cố định “six months of service” nghĩa là sáu tháng làm việc tại công ty.",
+      "distractors": [
+       "“for service” không tạo thành cụm chỉ thời gian công tác ở đây.",
+       "“with service” sai giới từ trong cụm “months of service”.",
+       "“from service” chỉ nguồn gốc, không diễn tả thời gian đã làm việc."
+      ]
+     },
+     "options": [
+      "for",
+      "with",
+      "of",
+      "from"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 3,
+     "cue": "remain reachable during core hours",
+     "explain": {
+      "correct": "“between 10 a.m. and 3 p.m.” chỉ khoảng giữa hai mốc giờ cố định.",
+      "distractors": [
+       "“during” cần một khoảng hoặc sự kiện, không đi với hai mốc giờ này.",
+       "“within” cần một khoảng thời hạn, không hợp cấu trúc “10 a.m. and 3 p.m.”.",
+       "“among” dùng cho nhóm từ ba đối tượng trở lên, không hợp hai mốc giờ."
+      ]
+     },
+     "options": [
+      "during",
+      "within",
+      "among",
+      "between"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 4,
+     "cue": "contact Human Resources",
+     "explain": {
+      "correct": "“contact Human Resources for guidance” nghĩa là liên hệ phòng nhân sự để được hướng dẫn.",
+      "distractors": [
+       "“at guidance” sai giới từ, không diễn tả mục đích liên hệ.",
+       "“by guidance” chỉ cách thức, không hợp với việc xin hướng dẫn.",
+       "“under guidance” nghĩa là dưới sự hướng dẫn, không hợp ngữ cảnh này."
+      ]
+     },
+     "options": [
+      "for",
+      "at",
+      "by",
+      "under"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Dear colleagues,\n\nFrom 1 March, eligible employees may work from home up to two days a week under our revised remote work policy. -----(1)-----. Managers will review each request within five working days and confirm the agreed days in writing.\n\nTo be considered, staff must have completed six months -----(2)----- service and have a suitable workspace at home. Team meetings will continue to be held online, so remote workers should check the shared calendar each morning. Everyone is also expected to remain reachable during core hours, -----(3)----- 10 a.m. and 3 p.m.\n\nWe will review the policy after six months to see whether it is working well. If you have questions about eligibility, please speak to your manager or contact Human Resources -----(4)----- guidance. We hope this change will give you greater flexibility while keeping our teams closely connected.",
+   "title": "New Remote Work Policy Announced"
+  },
+  {
+   "id": "T6-048",
+   "kind": "article",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 2,
+     "blank": 1,
+     "cue": "how to use extinguishers",
+     "explain": {
+      "correct": "Cần trạng từ “safely” để bổ nghĩa cho động từ “use” trong câu.",
+      "distractors": [
+       "“safe” là tính từ, không bổ nghĩa trực tiếp cho động từ “use”.",
+       "“safety” là danh từ, không đứng ở vị trí trạng từ này.",
+       "“safer” là tính từ so sánh hơn, không hợp cấu trúc câu."
+      ]
+     },
+     "options": [
+      "safe",
+      "safety",
+      "safely",
+      "safer"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 2,
+     "cue": "During the practical part",
+     "explain": {
+      "correct": "Câu sau nhắc phần thực hành, nên câu đúng giới thiệu khoá học gồm lý thuyết và thực hành.",
+      "distractors": [
+       "Món chay ở quán cà phê không liên quan tới khoá an toàn cháy nổ.",
+       "Phí đỗ xe tăng không nối được với phần thực hành của khoá học.",
+       "Phòng tập mới không giải thích nội dung phần thực hành phía sau."
+      ]
+     },
+     "options": [
+      "The centre's cafe has added several vegetarian dishes.",
+      "Parking fees at the centre will rise slightly in July.",
+      "A new gym will open on the ground floor next month.",
+      "The course combines short talks with hands-on practice."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 0,
+     "blank": 3,
+     "cue": "has not completed the course",
+     "explain": {
+      "correct": "“by the end of June” nghĩa là chậm nhất vào cuối tháng Sáu, hợp với hạn hoàn thành.",
+      "distractors": [
+       "“since the end of June” cần mốc bắt đầu trong quá khứ, trái với hạn sắp tới.",
+       "“during the end of June” sai cách dùng, during cần một khoảng thời gian.",
+       "“among” dùng cho nhóm đối tượng, không đi với mốc thời gian này."
+      ]
+     },
+     "options": [
+      "by",
+      "since",
+      "during",
+      "among"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 4,
+     "cue": "of the risks around them",
+     "explain": {
+      "correct": "Cụm “aware of the risks” nghĩa là nhận thức được các rủi ro xung quanh.",
+      "distractors": [
+       "“proud of” nghĩa là tự hào về, không hợp với việc nhận thức rủi ro.",
+       "“interested of” sai giới từ, interested phải đi với “in”.",
+       "“ready of” sai giới từ, ready thường đi với “for” hoặc “to”."
+      ]
+     },
+     "options": [
+      "proud",
+      "aware",
+      "interested",
+      "ready"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Workers at a large business centre will soon be required to complete a fire safety course before they can renew their building passes. The two-hour session explains how fires start and shows staff how to use extinguishers -----(1)-----. Managers say the training is especially important because many new tenants have joined the centre this year.\n\n-----(2)-----. During the practical part, participants practise leaving the building through the nearest safe exit and gathering at the meeting point outside. They also learn why lifts must never be used when the alarm is sounding.\n\nThe course will be offered every Tuesday and Thursday, and places can be booked through the centre's website. Anyone who has not completed the course -----(3)----- the end of June will not be allowed to enter the upper floors. Organisers hope the programme will make everyone more -----(4)----- of the risks around them.",
+   "title": "Fire Safety Course Now Mandatory"
+  },
+  {
+   "id": "T6-049",
+   "kind": "memo",
+   "level": "C1",
+   "questions": [
+    {
+     "answer": 3,
+     "blank": 1,
+     "cue": "took longer than",
+     "explain": {
+      "correct": "Cụm “longer than expected” nghĩa là lâu hơn dự kiến, hợp với lời phàn nàn về thời gian phản hồi.",
+      "distractors": [
+       "“than expect” sai dạng động từ trong cụm so sánh này.",
+       "“than expects” là động từ chia ngôi thứ ba, không hợp cấu trúc.",
+       "“than expecting” thiếu chủ ngữ và sai dạng trong cụm “longer than expected”."
+      ]
+     },
+     "options": [
+      "expect",
+      "expects",
+      "expecting",
+      "expected"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 2,
+     "cue": "who will be responsible",
+     "explain": {
+      "correct": "Cụm cố định “responsible for following up” nghĩa là chịu trách nhiệm theo dõi tiếp.",
+      "distractors": [
+       "“responsible of” sai giới từ, responsible phải đi với “for”.",
+       "“responsible with” không diễn tả trách nhiệm phụ trách một việc.",
+       "“responsible about” sai giới từ trong cấu trúc này."
+      ]
+     },
+     "options": [
+      "for",
+      "of",
+      "with",
+      "about"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 3,
+     "cue": "spot delays early",
+     "explain": {
+      "correct": "Câu sau nói phát hiện chậm trễ sớm, nên câu đúng về việc tự động nâng cấp hồ sơ quá 48 giờ là mạch hợp lý.",
+      "distractors": [
+       "Tiệc nhân viên không liên quan tới việc xử lý hồ sơ khách hàng.",
+       "Logo mới không nối được với câu phát hiện chậm trễ phía sau.",
+       "Giấy phép đỗ xe không giải thích cách can thiệp sớm vào hồ sơ chậm."
+      ]
+     },
+     "options": [
+      "The annual staff party will be held in December.",
+      "Any case that remains unresolved after 48 hours will be escalated automatically.",
+      "A new company logo will be unveiled next quarter.",
+      "Parking permits must be renewed before the end of the month."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 2,
+     "blank": 4,
+     "cue": "whether these changes are having",
+     "explain": {
+      "correct": "Cụm “the intended effect” nghĩa là hiệu quả mong muốn, hợp với việc đánh giá thay đổi.",
+      "distractors": [
+       "“intend” là động từ nguyên thể, không đứng trước danh từ “effect”.",
+       "“intending effect” sai dạng, không tạo cụm danh từ đúng ở đây.",
+       "“intention” là danh từ, không bổ nghĩa cho “effect” trong cụm này."
+      ]
+     },
+     "options": [
+      "intend",
+      "intending",
+      "intended",
+      "intention"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "To: Department Heads\nFrom: Customer Experience Team\n\nFollowing last month's customer satisfaction survey, we have identified three areas requiring immediate attention. Although overall satisfaction rose slightly, respondents remained critical of response times, particularly when enquiries took longer than -----(1)----- to resolve. Several clients also commented that updates were inconsistent, with some receiving detailed explanations while others heard nothing for days.\n\nTo address these concerns, each department will nominate a named contact who will be responsible -----(2)----- following up every open case. Weekly progress reports will be circulated to senior managers. -----(3)-----. This should allow us to spot delays early and intervene before clients need to chase us.\n\nThe next survey will take place in September. In the meantime, please ensure that your teams record every complaint accurately, however minor it may seem. Only by building a complete picture can we judge whether these changes are having the -----(4)----- effect.",
+   "title": "Acting on Customer Survey Findings"
+  },
+  {
+   "id": "T6-050",
+   "kind": "advertisement",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 0,
+     "blank": 1,
+     "cue": "everything your team needs",
+     "explain": {
+      "correct": "“by the next working day” nghĩa là chậm nhất vào ngày làm việc tiếp theo.",
+      "distractors": [
+       "“until the next working day” chỉ sự kéo dài, không hợp cam kết giao hàng.",
+       "“since” cần mốc bắt đầu trong quá khứ, trái với thời gian giao sắp tới.",
+       "“among” dùng cho nhóm đối tượng, không đi với mốc thời gian giao hàng."
+      ]
+     },
+     "options": [
+      "by",
+      "until",
+      "since",
+      "among"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 2,
+     "cue": "with no minimum order",
+     "explain": {
+      "correct": "Cụm “no minimum order required” nghĩa là không yêu cầu đơn hàng tối thiểu.",
+      "distractors": [
+       "“require” là động từ nguyên thể, không đứng sau cụm danh từ này.",
+       "“requiring” sai dạng trong cụm “no minimum order required”.",
+       "“requirement” là danh từ, không hợp cấu trúc câu ở đây."
+      ]
+     },
+     "options": [
+      "require",
+      "required",
+      "requiring",
+      "requirement"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 3,
+     "cue": "transfer your regular order list",
+     "explain": {
+      "correct": "Câu sau nói đội ngũ sẽ chuyển danh sách đặt hàng, nên câu đúng khẳng định việc đổi nhà cung cấp được lo trọn gói.",
+      "distractors": [
+       "Kỳ nghỉ của nhân viên không liên quan tới việc đổi nhà cung cấp.",
+       "Phòng tập gần kho không nối được với việc chuyển danh sách đặt hàng.",
+       "Dự báo thời tiết không giải thích vì sao việc chuyển đổi dễ dàng."
+      ]
+     },
+     "options": [
+      "Our staff enjoy a long holiday every summer.",
+      "A new gym has opened near our warehouse.",
+      "We handle the whole changeover for you from start to finish.",
+      "The weather is expected to improve this weekend."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 3,
+     "blank": 4,
+     "cue": "receive 15 percent",
+     "explain": {
+      "correct": "Cụm “15 percent off” nghĩa là giảm 15 phần trăm trên hoá đơn.",
+      "distractors": [
+       "“15 percent from” không diễn tả mức giảm giá trên hoá đơn.",
+       "“15 percent with” sai giới từ trong cụm giảm giá này.",
+       "“15 percent over” nghĩa là hơn 15 phần trăm, trái với ưu đãi giảm giá."
+      ]
+     },
+     "options": [
+      "from",
+      "with",
+      "over",
+      "off"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Is your office still paying too much for paper, ink and everyday stationery? BrightDesk Supplies can deliver everything your team needs -----(1)----- the next working day, with no minimum order -----(2)-----. Our online catalogue lists clear prices, so there are no surprises when you pay.\n\nSwitching is easier than you think. -----(3)-----. Our team will transfer your regular order list and set up your account within one hour, so there is no interruption to your daily work.\n\nPlace your first order before 30 June and receive 15 percent -----(4)----- your first three invoices. Join hundreds of local businesses that have already made the switch, and start saving from your very first order. Call us today for a free quotation with no obligation.",
+   "title": "Switch Suppliers, Save Every Week"
+  }
+ ]
+}

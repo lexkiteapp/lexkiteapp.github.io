@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "answer": 0,
+   "cue": "two hours ago",
+   "explain": {
+    "correct": "“two hours ago” chỉ quá khứ nên dùng “delivered”, dạng quá khứ của “deliver”.",
+    "distractors": [
+     "“delivers” là hiện tại đơn, mâu thuẫn với “two hours ago”.",
+     "“deliver” là dạng nguyên mẫu, không hợp với mốc quá khứ này.",
+     "“delivering” là dạng V-ing, không tự làm động từ chính ở đây."
+    ]
+   },
+   "id": "T5-331",
+   "level": "B1",
+   "options": [
+    "delivered",
+    "delivers",
+    "deliver",
+    "delivering"
+   ],
+   "q": "The courier ------- the parcel to the branch office two hours ago.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 1,
+   "cue": "every Monday morning",
+   "explain": {
+    "correct": "Chủ ngữ số nhiều “technicians” và thói quen hằng tuần nên dùng “inspect”.",
+    "distractors": [
+     "“inspects” dành cho chủ ngữ số ít, không hợp với “technicians”.",
+     "“inspecting” là dạng V-ing, thiếu trợ động từ để làm vị ngữ.",
+     "“inspected” là quá khứ, không hợp với thói quen “every Monday”."
+    ]
+   },
+   "id": "T5-332",
+   "level": "B1",
+   "options": [
+    "inspects",
+    "inspect",
+    "inspecting",
+    "inspected"
+   ],
+   "q": "Our technicians ------- the machines every Monday morning before production starts.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 2,
+   "cue": "tomorrow afternoon at three",
+   "explain": {
+    "correct": "“tomorrow afternoon” chỉ tương lai nên dùng “will meet”.",
+    "distractors": [
+     "“meet” là hiện tại đơn dạng nguyên mẫu, không hợp chủ ngữ số ít.",
+     "“meets” là hiện tại đơn, mâu thuẫn với mốc “tomorrow”.",
+     "“meeting” là dạng V-ing, không tự làm động từ chính ở đây."
+    ]
+   },
+   "id": "T5-333",
+   "level": "B1",
+   "options": [
+    "meet",
+    "meets",
+    "will meet",
+    "meeting"
+   ],
+   "q": "The sales team ------- a new client tomorrow afternoon at three.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 3,
+   "cue": "the truck right now",
+   "explain": {
+    "correct": "“right now” chỉ hành động đang diễn ra nên dùng “are loading”.",
+    "distractors": [
+     "“load” là hiện tại đơn, không diễn tả hành động đang xảy ra.",
+     "“loads” là hiện tại đơn ngôi thứ ba, cũng không hợp “right now”.",
+     "“loaded” là quá khứ, mâu thuẫn với “right now”."
+    ]
+   },
+   "id": "T5-334",
+   "level": "B1",
+   "options": [
+    "load",
+    "loads",
+    "loaded",
+    "are loading"
+   ],
+   "q": "Please wait; the warehouse staff ------- the truck right now.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 0,
+   "cue": "the safety course before Friday",
+   "explain": {
+    "correct": "Sau “need” khi chủ ngữ là người, dùng “to” cộng động từ nguyên mẫu: “to complete”.",
+    "distractors": [
+     "“complete” thiếu “to” sau “need” trong cấu trúc này.",
+     "“completing” là dạng V-ing, không đi sau “need” ở nghĩa này.",
+     "“completed” là dạng quá khứ, không hợp cấu trúc “need” ở đây."
+    ]
+   },
+   "id": "T5-335",
+   "level": "B1",
+   "options": [
+    "to complete",
+    "complete",
+    "completing",
+    "completed"
+   ],
+   "q": "New employees need ------- the safety course before Friday.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 1,
+   "cue": "unknown attachments in work e-mails",
+   "explain": {
+    "correct": "Sau “avoid” dùng dạng V-ing nên đáp án là “opening”.",
+    "distractors": [
+     "“open” là nguyên mẫu, không đi trực tiếp sau “avoid”.",
+     "“to open” là dạng to V, không đúng sau “avoid”.",
+     "“opened” là dạng quá khứ, không hợp cấu trúc này."
+    ]
+   },
+   "id": "T5-336",
+   "level": "B1",
+   "options": [
+    "open",
+    "opening",
+    "to open",
+    "opened"
+   ],
+   "q": "Avoid ------- unknown attachments in work e-mails.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 2,
+   "cue": "at the front desk",
+   "explain": {
+    "correct": "Chìa khóa được giữ ở quầy nên dùng bị động hiện tại “are kept”.",
+    "distractors": [
+     "“keep” là chủ động, không hợp vì chìa khóa không tự giữ.",
+     "“keeps” cũng là chủ động và sai hoà hợp với “keys”.",
+     "“keeping” là dạng V-ing, thiếu trợ động từ làm vị ngữ."
+    ]
+   },
+   "id": "T5-337",
+   "level": "B1",
+   "options": [
+    "keep",
+    "keeps",
+    "are kept",
+    "keeping"
+   ],
+   "q": "The office keys ------- at the front desk every evening.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 3,
+   "cue": "from the supplier since Monday",
+   "explain": {
+    "correct": "“since Monday” đi với hiện tại hoàn thành nên dùng “have received”.",
+    "distractors": [
+     "“receive” là hiện tại đơn, không hợp với “since Monday”.",
+     "“receives” là hiện tại đơn ngôi thứ ba, sai chủ ngữ “we”.",
+     "“receiving” là dạng V-ing, không tự làm động từ chính ở đây."
+    ]
+   },
+   "id": "T5-338",
+   "level": "B1",
+   "options": [
+    "receive",
+    "receives",
+    "receiving",
+    "have received"
+   ],
+   "q": "We ------- three deliveries from the supplier since Monday.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 0,
+   "cue": "near the cutting machine",
+   "explain": {
+    "correct": "Sau động từ khuyết thiếu “must” dùng nguyên mẫu không “to”: “wear”.",
+    "distractors": [
+     "“wears” chia ngôi thứ ba, không đứng sau “must”.",
+     "“wearing” là dạng V-ing, không đúng sau “must”.",
+     "“wore” là quá khứ, không đứng sau “must”."
+    ]
+   },
+   "id": "T5-339",
+   "level": "B1",
+   "options": [
+    "wear",
+    "wears",
+    "wearing",
+    "wore"
+   ],
+   "q": "Workers must ------- protective gloves near the cutting machine.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 1,
+   "cue": "the delivery driver arrived",
+   "explain": {
+    "correct": "Hành động đang diễn ra trong quá khứ bị cắt ngang nên dùng “was reviewing”.",
+    "distractors": [
+     "“reviews” là hiện tại đơn, không hợp với “arrived” ở quá khứ.",
+     "“review” là nguyên mẫu, không hợp chủ ngữ và thời gian quá khứ.",
+     "“reviewing” thiếu trợ động từ “was” để tạo quá khứ tiếp diễn."
+    ]
+   },
+   "id": "T5-340",
+   "level": "B2",
+   "options": [
+    "reviews",
+    "was reviewing",
+    "review",
+    "reviewing"
+   ],
+   "q": "While the manager ------- the report, the delivery driver arrived.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 2,
+   "cue": "available for the inspection",
+   "explain": {
+    "correct": "Với “neither…nor”, động từ theo chủ ngữ gần nhất “technicians” nên dùng “are”.",
+    "distractors": [
+     "“is” là số ít, không hợp với “technicians” đứng gần nhất.",
+     "“was” là quá khứ số ít, mâu thuẫn với “right now”.",
+     "“be” là nguyên mẫu, không làm vị ngữ trong câu này."
+    ]
+   },
+   "id": "T5-341",
+   "level": "B2",
+   "options": [
+    "is",
+    "was",
+    "are",
+    "be"
+   ],
+   "q": "Neither the supervisor nor the technicians ------- available for the inspection right now.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 3,
+   "cue": "By the end of this quarter",
+   "explain": {
+    "correct": "“By the end of this quarter” chỉ hạn tương lai nên dùng “will have reached”.",
+    "distractors": [
+     "“reaches” là hiện tại đơn, không diễn tả việc hoàn thành trước hạn.",
+     "“reached” là quá khứ, mâu thuẫn với hạn ở tương lai.",
+     "“reaching” là dạng V-ing, không tự làm động từ chính ở đây."
+    ]
+   },
+   "id": "T5-342",
+   "level": "B2",
+   "options": [
+    "reaches",
+    "reached",
+    "reaching",
+    "will have reached"
+   ],
+   "q": "By the end of this quarter, the sales team ------- its target.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 0,
+   "cue": "to the larger room",
+   "explain": {
+    "correct": "Sau “suggest” khi đề xuất một việc, dùng dạng V-ing: “moving”.",
+    "distractors": [
+     "“to move” không đúng cấu trúc sau “suggested” ở nghĩa đề xuất.",
+     "“move” là nguyên mẫu, không đi trực tiếp sau “suggested”.",
+     "“moved” là quá khứ, không hợp cấu trúc đề xuất này."
+    ]
+   },
+   "id": "T5-343",
+   "level": "B2",
+   "options": [
+    "moving",
+    "to move",
+    "move",
+    "moved"
+   ],
+   "q": "The trainer suggested ------- the workshop to the larger room.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 1,
+   "cue": "the server after lunch",
+   "explain": {
+    "correct": "Cấu trúc “ask somebody to do something” nên dùng “to restart”.",
+    "distractors": [
+     "“restart” thiếu “to” trong cấu trúc “asked the technician…”.",
+     "“restarting” là dạng V-ing, không đúng sau tân ngữ của “asked”.",
+     "“restarted” là quá khứ, không hợp cấu trúc yêu cầu này."
+    ]
+   },
+   "id": "T5-344",
+   "level": "B2",
+   "options": [
+    "restart",
+    "to restart",
+    "restarting",
+    "restarted"
+   ],
+   "q": "The manager asked the technician ------- the server after lunch.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 2,
+   "cue": "since January and is still",
+   "explain": {
+    "correct": "“since January” và việc vẫn tiếp diễn nên dùng “has been marketing”.",
+    "distractors": [
+     "“markets” là hiện tại đơn, không hợp với “since January”.",
+     "“marketed” là quá khứ đơn, không nối tới hiện tại như “still” gợi ý.",
+     "“market” là nguyên mẫu, không hợp chủ ngữ số ít “agency”."
+    ]
+   },
+   "id": "T5-345",
+   "level": "B2",
+   "options": [
+    "markets",
+    "marketed",
+    "has been marketing",
+    "market"
+   ],
+   "q": "The agency ------- the vacant office since January and is still looking for a tenant.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 3,
+   "cue": "during yesterday's audit",
+   "explain": {
+    "correct": "Linh kiện được phát hiện hôm qua nên dùng bị động quá khứ “were discovered”.",
+    "distractors": [
+     "“discover” là chủ động hiện tại, không hợp với “by inspectors”.",
+     "“discovers” cũng chủ động và sai hoà hợp với “parts”.",
+     "“discovering” là dạng V-ing, thiếu trợ động từ làm vị ngữ."
+    ]
+   },
+   "id": "T5-346",
+   "level": "B2",
+   "options": [
+    "discover",
+    "discovers",
+    "discovering",
+    "were discovered"
+   ],
+   "q": "The faulty parts ------- by quality inspectors during yesterday's audit.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 0,
+   "cue": "we will notify the customer",
+   "explain": {
+    "correct": "Câu điều kiện loại một dùng hiện tại đơn sau “if”: “arrives”.",
+    "distractors": [
+     "“will arrive” không dùng trong mệnh đề “if” của điều kiện loại một.",
+     "“arrived” là quá khứ, không hợp với “will notify” ở mệnh đề chính.",
+     "“arriving” là dạng V-ing, không làm động từ chính sau “if”."
+    ]
+   },
+   "id": "T5-347",
+   "level": "B2",
+   "options": [
+    "arrives",
+    "will arrive",
+    "arrived",
+    "arriving"
+   ],
+   "q": "If the shipment ------- late, we will notify the customer immediately.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 1,
+   "cue": "the new price list",
+   "explain": {
+    "correct": "Dạng “to explain” chỉ mục đích của cuộc gọi nên là đáp án đúng.",
+    "distractors": [
+     "“explain” thiếu “to” để chỉ mục đích trong câu này.",
+     "“explains” là hiện tại đơn, không diễn tả mục đích của cuộc gọi.",
+     "“explained” là quá khứ, không hợp cấu trúc chỉ mục đích."
+    ]
+   },
+   "id": "T5-348",
+   "level": "B2",
+   "options": [
+    "explain",
+    "to explain",
+    "explains",
+    "explained"
+   ],
+   "q": "She called the client ------- the new price list.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 2,
+   "cue": "regular backups protects company data",
+   "explain": {
+    "correct": "Dạng V-ing “Making” làm chủ ngữ của câu, đi với “protects”.",
+    "distractors": [
+     "“Make” là nguyên mẫu, không làm chủ ngữ theo cách này.",
+     "“Makes” là động từ chia ngôi thứ ba, câu sẽ có hai động từ chính.",
+     "“Made” là quá khứ, không làm chủ ngữ V-ing ở đây."
+    ]
+   },
+   "id": "T5-349",
+   "level": "B2",
+   "options": [
+    "Make",
+    "Makes",
+    "Making",
+    "Made"
+   ],
+   "q": "------- regular backups protects company data from sudden system failures.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 3,
+   "cue": "By the time the seminar started",
+   "explain": {
+    "correct": "Việc đăng ký xong trước khi hội thảo bắt đầu nên dùng “had registered”.",
+    "distractors": [
+     "“register” là hiện tại đơn, không hợp trình tự quá khứ này.",
+     "“registers” cũng là hiện tại đơn và sai với “participants”.",
+     "“registering” là dạng V-ing, không tự làm động từ chính ở đây."
+    ]
+   },
+   "id": "T5-350",
+   "level": "B2",
+   "options": [
+    "register",
+    "registers",
+    "registering",
+    "had registered"
+   ],
+   "q": "By the time the seminar started, most participants ------- already.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 0,
+   "cue": "by the following week",
+   "explain": {
+    "correct": "Lời gián tiếp ở quá khứ dùng “would be” cho việc dự kiến sau đó.",
+    "distractors": [
+     "“will be” không lùi thì sau “said” trong lời gián tiếp này.",
+     "“are” là hiện tại, không hợp với “said” và “following week”.",
+     "“be” là nguyên mẫu, không làm vị ngữ trong mệnh đề này."
+    ]
+   },
+   "id": "T5-351",
+   "level": "B2",
+   "options": [
+    "would be",
+    "will be",
+    "are",
+    "be"
+   ],
+   "q": "The landlord said that the repairs ------- finished by the following week.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 1,
+   "cue": "in one day these days",
+   "explain": {
+    "correct": "“Rarely” đầu câu gây đảo ngữ; chủ ngữ số ít “warehouse” nên dùng “does”.",
+    "distractors": [
+     "“do” dành cho chủ ngữ số nhiều, không hợp với “warehouse”.",
+     "“is” không đi với động từ nguyên mẫu “receive” theo cách này.",
+     "“has” cần phân từ quá khứ, không đi với “receive” nguyên mẫu."
+    ]
+   },
+   "id": "T5-352",
+   "level": "C1",
+   "options": [
+    "do",
+    "does",
+    "is",
+    "has"
+   ],
+   "q": "Rarely ------- the warehouse receive such a large order in one day these days.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 2,
+   "cue": "would have avoided the shutdown",
+   "explain": {
+    "correct": "Điều kiện loại ba dùng quá khứ hoàn thành sau “if”: “had noticed”.",
+    "distractors": [
+     "“notice” là hiện tại, không hợp với “would have avoided”.",
+     "“will notice” là tương lai, sai cấu trúc điều kiện loại ba.",
+     "“noticing” là dạng V-ing, không làm động từ chính sau “if”."
+    ]
+   },
+   "id": "T5-353",
+   "level": "C1",
+   "options": [
+    "notice",
+    "will notice",
+    "had noticed",
+    "noticing"
+   ],
+   "q": "If the factory ------- the warning earlier, it would have avoided the shutdown.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 3,
+   "cue": "At this time tomorrow",
+   "explain": {
+    "correct": "“At this time tomorrow” chỉ hành động đang diễn ra lúc đó nên dùng “will be negotiating”.",
+    "distractors": [
+     "“negotiates” là hiện tại đơn, không hợp mốc giờ cụ thể ngày mai.",
+     "“negotiated” là quá khứ, mâu thuẫn với “tomorrow”.",
+     "“negotiate” là nguyên mẫu, không hợp chủ ngữ và mốc tương lai."
+    ]
+   },
+   "id": "T5-354",
+   "level": "C1",
+   "options": [
+    "negotiates",
+    "negotiated",
+    "negotiate",
+    "will be negotiating"
+   ],
+   "q": "At this time tomorrow, the director ------- the contract with overseas buyers.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 0,
+   "cue": "By next Monday",
+   "explain": {
+    "correct": "Việc hoàn thành trước hạn “by next Monday” dùng “will have completed”.",
+    "distractors": [
+     "“completes” là hiện tại đơn số ít, không hợp với “all staff”.",
+     "“completing” là dạng V-ing, không tự làm động từ chính ở đây.",
+     "“completed” là quá khứ, mâu thuẫn với hạn ở tương lai."
+    ]
+   },
+   "id": "T5-355",
+   "level": "C1",
+   "options": [
+    "will have completed",
+    "completes",
+    "completing",
+    "completed"
+   ],
+   "q": "By next Monday, all staff ------- the new software training.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 1,
+   "cue": "still waiting at the dock",
+   "explain": {
+    "correct": "Chủ ngữ số nhiều “containers” và “yet” nên dùng “have not been cleared”.",
+    "distractors": [
+     "“has not been cleared” dành cho chủ ngữ số ít, sai với “containers”.",
+     "“not cleared” thiếu trợ động từ để tạo vị ngữ hoàn chỉnh.",
+     "“clearing” là dạng V-ing, không hợp nghĩa bị động và “yet”."
+    ]
+   },
+   "id": "T5-356",
+   "level": "C1",
+   "options": [
+    "has not been cleared",
+    "have not been cleared",
+    "not cleared",
+    "clearing"
+   ],
+   "q": "The containers ------- yet, so the loading crew is still waiting at the dock.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 2,
+   "cue": "who pays for repairs",
+   "explain": {
+    "correct": "Sau giới từ “before” trong cấu trúc này dùng V-ing: “signing”.",
+    "distractors": [
+     "“sign” là nguyên mẫu, không đứng sau “before” theo cách này.",
+     "“to sign” là dạng to V, không đúng sau giới từ “before”.",
+     "“signed” là quá khứ, không hợp cấu trúc rút gọn này."
+    ]
+   },
+   "id": "T5-357",
+   "level": "C1",
+   "options": [
+    "sign",
+    "to sign",
+    "signing",
+    "signed"
+   ],
+   "q": "Before ------- the lease, tenants should verify who pays for repairs.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 3,
+   "cue": "since January will receive",
+   "explain": {
+    "correct": "“since January” đi với hiện tại hoàn thành nên dùng “have taken”.",
+    "distractors": [
+     "“take” là hiện tại đơn, không hợp với “since January”.",
+     "“takes” là hiện tại đơn số ít, sai với “Employees”.",
+     "“taking” là dạng V-ing, không tự làm động từ chính trong mệnh đề."
+    ]
+   },
+   "id": "T5-358",
+   "level": "C1",
+   "options": [
+    "take",
+    "takes",
+    "taking",
+    "have taken"
+   ],
+   "q": "Employees who ------- the course since January will receive certificates next week.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 0,
+   "cue": "sharply last week after",
+   "explain": {
+    "correct": "Chủ ngữ “The number” là số ít và “last week” là quá khứ nên dùng “fell”.",
+    "distractors": [
+     "“fall” là nguyên mẫu số nhiều, không hợp chủ ngữ và quá khứ.",
+     "“falling” là dạng V-ing, thiếu trợ động từ làm vị ngữ.",
+     "“falls” là hiện tại đơn, mâu thuẫn với “last week”."
+    ]
+   },
+   "id": "T5-359",
+   "level": "C1",
+   "options": [
+    "fell",
+    "fall",
+    "falling",
+    "falls"
+   ],
+   "q": "The number of defective units ------- sharply last week after the line was recalibrated.",
+   "skill": "verb-form"
+  },
+  {
+   "answer": 1,
+   "cue": "by the finance director",
+   "explain": {
+    "correct": "Sau “is expected” dùng “to be approved” vì đề xuất được phê duyệt.",
+    "distractors": [
+     "“approve” là chủ động nguyên mẫu, không hợp với “by the director”.",
+     "“approving” là dạng V-ing chủ động, sai cấu trúc và nghĩa bị động.",
+     "“approved” thiếu “to be” sau “is expected” trong câu này."
+    ]
+   },
+   "id": "T5-360",
+   "level": "C1",
+   "options": [
+    "approve",
+    "to be approved",
+    "approving",
+    "approved"
+   ],
+   "q": "The proposal is expected ------- by the finance director before Friday.",
+   "skill": "verb-form"
+  }
+ ]
+}

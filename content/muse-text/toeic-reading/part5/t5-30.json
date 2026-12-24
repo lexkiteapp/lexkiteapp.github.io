@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-871",
+   "level": "B1",
+   "skill": "linking-adverb",
+   "q": "The queue for deposits stretched to the door; -------, the branch manager opened an extra counter.",
+   "options": [
+    "therefore",
+    "however",
+    "otherwise",
+    "instead"
+   ],
+   "answer": 0,
+   "cue": "queue for deposits stretched to the door",
+   "explain": {
+    "correct": "Hàng dài là nguyên nhân khiến quản lý mở thêm quầy, nên “therefore” (vì vậy) đúng.",
+    "distractors": [
+     "“however” chỉ sự tương phản, không hợp quan hệ nguyên nhân – kết quả ở đây.",
+     "“otherwise” nghĩa là nếu không thì, không nối được hai vế này.",
+     "“instead” nghĩa là thay vào đó, không diễn tả kết quả của hàng dài."
+    ]
+   }
+  },
+  {
+   "id": "T5-872",
+   "level": "B1",
+   "skill": "linking-adverb",
+   "q": "This policy does not cover flood damage; -------, homeowners in low-lying areas should consider separate protection.",
+   "options": [
+    "nevertheless",
+    "therefore",
+    "in contrast",
+    "on the contrary"
+   ],
+   "answer": 1,
+   "cue": "does not cover flood damage",
+   "explain": {
+    "correct": "Vì bảo hiểm không bao gồm lũ lụt nên cần mua thêm, “therefore” (vì vậy) đúng.",
+    "distractors": [
+     "“nevertheless” chỉ nhượng bộ, trái với quan hệ suy luận ở đây.",
+     "“in contrast” dùng để đối chiếu hai điều khác nhau, không hợp ở đây.",
+     "“on the contrary” dùng để phủ định điều vừa nói, sai nghĩa trong câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-873",
+   "level": "B1",
+   "skill": "linking-adverb",
+   "q": "The printer is out of stock at this store; -------, our downtown branch still has several units available.",
+   "options": [
+    "therefore",
+    "however",
+    "consequently",
+    "as a result"
+   ],
+   "answer": 1,
+   "cue": "out of stock at this store",
+   "explain": {
+    "correct": "Hết hàng ở cửa hàng này nhưng chi nhánh khác còn, nên “however” (tuy nhiên) đúng.",
+    "distractors": [
+     "“therefore” chỉ kết quả, không hợp với thông tin đối lập phía sau.",
+     "“consequently” chỉ hệ quả, trong khi vế sau không phải hệ quả của việc hết hàng.",
+     "“as a result” cũng chỉ kết quả, sai quan hệ logic của câu."
+    ]
+   }
+  },
+  {
+   "id": "T5-874",
+   "level": "B1",
+   "skill": "linking-adverb",
+   "q": "The delivery truck left the warehouse an hour late; -------, it still reached the customer before noon.",
+   "options": [
+    "therefore",
+    "as a result",
+    "nevertheless",
+    "in addition"
+   ],
+   "answer": 2,
+   "cue": "left the warehouse an hour late",
+   "explain": {
+    "correct": "Xe rời kho muộn mà vẫn đến kịp, nên “nevertheless” (tuy vậy) đúng.",
+    "distractors": [
+     "“therefore” chỉ kết quả thuận logic, trái với ý bất ngờ “still” ở vế sau.",
+     "“as a result” chỉ hệ quả, không hợp vì đến kịp không phải hệ quả của việc muộn.",
+     "“in addition” chỉ bổ sung thông tin, không diễn tả sự nhượng bộ ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-875",
+   "level": "B1",
+   "skill": "linking-adverb",
+   "q": "Workers must wear gloves on the production line; -------, they must tie back long hair before starting their shift.",
+   "options": [
+    "however",
+    "otherwise",
+    "in contrast",
+    "in addition"
+   ],
+   "answer": 3,
+   "cue": "must wear gloves on the production line",
+   "explain": {
+    "correct": "Vế sau bổ sung thêm một quy định an toàn, nên “in addition” (ngoài ra) đúng.",
+    "distractors": [
+     "“however” chỉ tương phản, trong khi hai quy định cùng chiều bổ sung nhau.",
+     "“otherwise” nghĩa là nếu không thì, không nối hai quy định song song này.",
+     "“in contrast” dùng để đối chiếu khác biệt, không hợp ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-876",
+   "level": "B1",
+   "skill": "linking-adverb",
+   "q": "The workshop begins with a short introduction; -------, participants will practise the techniques in small groups.",
+   "options": [
+    "afterwards",
+    "however",
+    "otherwise",
+    "nevertheless"
+   ],
+   "answer": 0,
+   "cue": "begins with a short introduction",
+   "explain": {
+    "correct": "Thực hành diễn ra sau phần giới thiệu, nên “afterwards” (sau đó) đúng.",
+    "distractors": [
+     "“however” chỉ tương phản, không diễn tả thứ tự thời gian của buổi học.",
+     "“otherwise” nghĩa là nếu không thì, sai quan hệ trình tự ở đây.",
+     "“nevertheless” chỉ nhượng bộ, không hợp với trình tự giới thiệu rồi thực hành."
+    ]
+   }
+  },
+  {
+   "id": "T5-877",
+   "level": "B1",
+   "skill": "linking-adverb",
+   "q": "The new model is lighter than the previous one; -------, it costs less to maintain each year.",
+   "options": [
+    "however",
+    "moreover",
+    "otherwise",
+    "instead"
+   ],
+   "answer": 1,
+   "cue": "lighter than the previous one",
+   "explain": {
+    "correct": "Vế sau thêm một ưu điểm nữa của mẫu mới, nên “moreover” (hơn nữa) đúng.",
+    "distractors": [
+     "“however” chỉ tương phản, trong khi cả hai vế đều nêu ưu điểm.",
+     "“otherwise” nghĩa là nếu không thì, không nối hai ưu điểm này.",
+     "“instead” nghĩa là thay vào đó, sai vì chi phí thấp là điểm cộng thêm."
+    ]
+   }
+  },
+  {
+   "id": "T5-878",
+   "level": "B1",
+   "skill": "linking-adverb",
+   "q": "Please bring photo identification to the appointment; -------, we will be unable to open the account for you.",
+   "options": [
+    "therefore",
+    "in addition",
+    "otherwise",
+    "meanwhile"
+   ],
+   "answer": 2,
+   "cue": "bring photo identification to the appointment",
+   "explain": {
+    "correct": "Không mang giấy tờ thì không mở được tài khoản, nên “otherwise” (nếu không) đúng.",
+    "distractors": [
+     "“therefore” chỉ kết quả trực tiếp, không diễn tả điều kiện ngược ở vế sau.",
+     "“in addition” chỉ bổ sung, không hợp với hậu quả khi thiếu giấy tờ.",
+     "“meanwhile” chỉ thời gian đồng thời, sai quan hệ điều kiện của câu."
+    ]
+   }
+  },
+  {
+   "id": "T5-879",
+   "level": "B1",
+   "skill": "linking-adverb",
+   "q": "You can submit the claim form online; -------, you may mail the signed documents to our office.",
+   "options": [
+    "consequently",
+    "nevertheless",
+    "in contrast",
+    "alternatively"
+   ],
+   "answer": 3,
+   "cue": "submit the claim form online",
+   "explain": {
+    "correct": "Gửi qua thư là một lựa chọn khác, nên “alternatively” (hoặc là) đúng.",
+    "distractors": [
+     "“consequently” chỉ hệ quả, trong khi gửi thư không phải hệ quả của nộp trực tuyến.",
+     "“nevertheless” chỉ nhượng bộ, không diễn tả lựa chọn thay thế.",
+     "“in contrast” đối chiếu khác biệt, không hợp với hai cách nộp tương đương."
+    ]
+   }
+  },
+  {
+   "id": "T5-880",
+   "level": "B2",
+   "skill": "linking-adverb",
+   "q": "The shipment was held at customs for two days; -------, deliveries to retailers were postponed until Friday.",
+   "options": [
+    "as a result",
+    "however",
+    "instead",
+    "on the contrary"
+   ],
+   "answer": 0,
+   "cue": "held at customs for two days",
+   "explain": {
+    "correct": "Bị giữ ở hải quan khiến giao hàng bị hoãn, nên “as a result” (kết quả là) đúng.",
+    "distractors": [
+     "“however” chỉ tương phản, trái với quan hệ nguyên nhân – kết quả ở đây.",
+     "“instead” nghĩa là thay vào đó, không diễn tả hệ quả của việc bị giữ hàng.",
+     "“on the contrary” phủ định điều vừa nói, sai nghĩa trong câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-881",
+   "level": "B2",
+   "skill": "linking-adverb",
+   "q": "The factory upgraded its inspection equipment last year; -------, the number of defective parts has fallen sharply.",
+   "options": [
+    "in contrast",
+    "since then",
+    "otherwise",
+    "nevertheless"
+   ],
+   "answer": 1,
+   "cue": "upgraded its inspection equipment last year",
+   "explain": {
+    "correct": "Từ khi nâng cấp thiết bị, lỗi giảm mạnh, nên “since then” (kể từ đó) đúng.",
+    "distractors": [
+     "“in contrast” đối chiếu khác biệt, không diễn tả mốc thời gian sau nâng cấp.",
+     "“otherwise” nghĩa là nếu không thì, không hợp với kết quả đã xảy ra.",
+     "“nevertheless” chỉ nhượng bộ, trái với xu hướng cải thiện ở vế sau."
+    ]
+   }
+  },
+  {
+   "id": "T5-882",
+   "level": "B2",
+   "skill": "linking-adverb",
+   "q": "The customer had already paid the invoice in full; -------, the system sent her a second bill by mistake.",
+   "options": [
+    "therefore",
+    "in addition",
+    "nevertheless",
+    "as a result"
+   ],
+   "answer": 2,
+   "cue": "already paid the invoice in full",
+   "explain": {
+    "correct": "Đã trả đủ mà vẫn bị gửi hóa đơn nữa, nên “nevertheless” (tuy vậy) đúng.",
+    "distractors": [
+     "“therefore” chỉ kết quả logic, trái với lỗi hệ thống bất ngờ ở vế sau.",
+     "“in addition” chỉ bổ sung thông tin, không nêu sự trái ngược ở đây.",
+     "“as a result” chỉ hệ quả, trong khi hóa đơn thứ hai không phải hệ quả của việc trả tiền."
+    ]
+   }
+  },
+  {
+   "id": "T5-883",
+   "level": "B2",
+   "skill": "linking-adverb",
+   "q": "Online orders rose sharply during the promotion; -------, sales at physical stores remained almost unchanged.",
+   "options": [
+    "therefore",
+    "moreover",
+    "as a result",
+    "by contrast"
+   ],
+   "answer": 3,
+   "cue": "Online orders rose sharply during the promotion",
+   "explain": {
+    "correct": "Doanh số trực tuyến tăng còn cửa hàng đứng yên, nên “by contrast” (trái lại) đúng.",
+    "distractors": [
+     "“therefore” chỉ kết quả, không hợp với hai xu hướng đối lập nhau.",
+     "“moreover” bổ sung cùng chiều, trái với sự đứng yên ở vế sau.",
+     "“as a result” chỉ hệ quả, trong khi doanh số cửa hàng không phải hệ quả của đơn trực tuyến."
+    ]
+   }
+  },
+  {
+   "id": "T5-884",
+   "level": "B2",
+   "skill": "linking-adverb",
+   "q": "New employees first shadow an experienced colleague for a week; -------, they handle calls on their own under supervision.",
+   "options": [
+    "subsequently",
+    "however",
+    "otherwise",
+    "in contrast"
+   ],
+   "answer": 0,
+   "cue": "first shadow an experienced colleague",
+   "explain": {
+    "correct": "Sau tuần quan sát mới tự nghe máy, nên “subsequently” (sau đó) đúng.",
+    "distractors": [
+     "“however” chỉ tương phản, không diễn tả trình tự đào tạo hai bước.",
+     "“otherwise” nghĩa là nếu không thì, sai quan hệ trình tự ở đây.",
+     "“in contrast” đối chiếu khác biệt, không hợp với các bước nối tiếp nhau."
+    ]
+   }
+  },
+  {
+   "id": "T5-885",
+   "level": "B2",
+   "skill": "linking-adverb",
+   "q": "Interest rates have risen this quarter; -------, many savers are moving money into fixed-term deposits.",
+   "options": [
+    "nevertheless",
+    "consequently",
+    "instead",
+    "in contrast"
+   ],
+   "answer": 1,
+   "cue": "Interest rates have risen this quarter",
+   "explain": {
+    "correct": "Lãi suất tăng khiến người gửi chuyển sang kỳ hạn cố định, “consequently” đúng.",
+    "distractors": [
+     "“nevertheless” chỉ nhượng bộ, trái với phản ứng hợp logic ở vế sau.",
+     "“instead” nghĩa là thay vào đó, không diễn tả hệ quả của lãi suất tăng.",
+     "“in contrast” đối chiếu khác biệt, không hợp quan hệ nguyên nhân – kết quả."
+    ]
+   }
+  },
+  {
+   "id": "T5-886",
+   "level": "B2",
+   "skill": "linking-adverb",
+   "q": "The accident was minor and no one was injured; -------, both drivers exchanged details and notified their insurers.",
+   "options": [
+    "in addition",
+    "as a result",
+    "nevertheless",
+    "on the contrary"
+   ],
+   "answer": 2,
+   "cue": "no one was injured",
+   "explain": {
+    "correct": "Dù tai nạn nhẹ, hai tài xế vẫn trao đổi thông tin, nên “nevertheless” đúng.",
+    "distractors": [
+     "“in addition” chỉ bổ sung, không nêu ý nhượng bộ “dù nhẹ vẫn làm”.",
+     "“as a result” chỉ hệ quả, trong khi việc thông báo bảo hiểm không phải hệ quả của mức độ nhẹ.",
+     "“on the contrary” phủ định điều vừa nói, sai nghĩa trong câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-887",
+   "level": "B2",
+   "skill": "linking-adverb",
+   "q": "The courier attempted delivery twice without success; -------, the parcel was returned to the local depot.",
+   "options": [
+    "however",
+    "in contrast",
+    "moreover",
+    "therefore"
+   ],
+   "answer": 3,
+   "cue": "attempted delivery twice without success",
+   "explain": {
+    "correct": "Giao hai lần không thành nên bưu kiện bị trả về kho, “therefore” (vì vậy) đúng.",
+    "distractors": [
+     "“however” chỉ tương phản, trái với quan hệ nguyên nhân – kết quả ở đây.",
+     "“in contrast” đối chiếu khác biệt, không hợp với hệ quả giao hàng thất bại.",
+     "“moreover” bổ sung cùng chiều, không diễn tả kết quả trả hàng về kho."
+    ]
+   }
+  },
+  {
+   "id": "T5-888",
+   "level": "B2",
+   "skill": "linking-adverb",
+   "q": "The machine must be switched off before cleaning; -------, the safety guard should be removed only by a trained technician.",
+   "options": [
+    "furthermore",
+    "however",
+    "otherwise",
+    "instead"
+   ],
+   "answer": 0,
+   "cue": "must be switched off before cleaning",
+   "explain": {
+    "correct": "Vế sau bổ sung thêm một yêu cầu an toàn, nên “furthermore” (hơn nữa) đúng.",
+    "distractors": [
+     "“however” chỉ tương phản, trong khi hai yêu cầu cùng bổ sung cho nhau.",
+     "“otherwise” nghĩa là nếu không thì, không nối hai quy định song song này.",
+     "“instead” nghĩa là thay vào đó, sai vì đây là yêu cầu thêm chứ không thay thế."
+    ]
+   }
+  },
+  {
+   "id": "T5-889",
+   "level": "B2",
+   "skill": "linking-adverb",
+   "q": "We cannot offer a full refund after thirty days; -------, we can provide store credit for the unused item.",
+   "options": [
+    "therefore",
+    "however",
+    "consequently",
+    "as a result"
+   ],
+   "answer": 1,
+   "cue": "cannot offer a full refund",
+   "explain": {
+    "correct": "Không hoàn tiền mặt nhưng có thể cấp tín dụng cửa hàng, “however” đúng.",
+    "distractors": [
+     "“therefore” chỉ kết quả, không hợp với giải pháp trái chiều ở vế sau.",
+     "“consequently” chỉ hệ quả, trong khi tín dụng không phải hệ quả của việc từ chối hoàn tiền.",
+     "“as a result” cũng chỉ kết quả, sai quan hệ tương phản của câu."
+    ]
+   }
+  },
+  {
+   "id": "T5-890",
+   "level": "B2",
+   "skill": "linking-adverb",
+   "q": "The advertisement attracted hundreds of inquiries; -------, very few of those inquiries turned into actual orders.",
+   "options": [
+    "therefore",
+    "moreover",
+    "however",
+    "as a result"
+   ],
+   "answer": 2,
+   "cue": "attracted hundreds of inquiries",
+   "explain": {
+    "correct": "Nhiều người hỏi nhưng ít đơn hàng là tương phản, nên “however” đúng.",
+    "distractors": [
+     "“therefore” chỉ kết quả thuận logic, trái với kết quả đáng thất vọng ở vế sau.",
+     "“moreover” bổ sung cùng chiều, không hợp với sự sụt giảm ở vế sau.",
+     "“as a result” chỉ hệ quả, trong khi ít đơn không phải hệ quả của nhiều lượt hỏi."
+    ]
+   }
+  },
+  {
+   "id": "T5-891",
+   "level": "B2",
+   "skill": "linking-adverb",
+   "q": "Registration opens at eight o'clock in the main hall; -------, coffee and name badges will be available in the lobby.",
+   "options": [
+    "therefore",
+    "otherwise",
+    "in contrast",
+    "meanwhile"
+   ],
+   "answer": 3,
+   "cue": "Registration opens at eight o'clock",
+   "explain": {
+    "correct": "Cùng lúc đăng ký, cà phê và thẻ tên sẵn ở sảnh, nên “meanwhile” đúng.",
+    "distractors": [
+     "“therefore” chỉ kết quả, trong khi cà phê không phải hệ quả của việc đăng ký.",
+     "“otherwise” nghĩa là nếu không thì, sai quan hệ thời gian đồng thời.",
+     "“in contrast” đối chiếu khác biệt, không hợp hai việc diễn ra cùng lúc."
+    ]
+   }
+  },
+  {
+   "id": "T5-892",
+   "level": "C1",
+   "skill": "linking-adverb",
+   "q": "Although the bank reported higher profits, its lending to small businesses contracted; -------, regulators asked for a detailed explanation of the shift.",
+   "options": [
+    "consequently",
+    "nevertheless",
+    "in contrast",
+    "alternatively"
+   ],
+   "answer": 0,
+   "cue": "lending to small businesses contracted",
+   "explain": {
+    "correct": "Cho vay giảm khiến cơ quan quản lý yêu cầu giải trình, “consequently” đúng.",
+    "distractors": [
+     "“nevertheless” chỉ nhượng bộ, trái với phản ứng hợp logic của cơ quan quản lý.",
+     "“in contrast” đối chiếu khác biệt, không diễn tả hệ quả ở vế sau.",
+     "“alternatively” nêu lựa chọn khác, sai vì đây là hành động hệ quả."
+    ]
+   }
+  },
+  {
+   "id": "T5-893",
+   "level": "C1",
+   "skill": "linking-adverb",
+   "q": "The insurer initially questioned whether the warehouse fire had been accidental; -------, after reviewing the investigator's report, it approved the claim in full.",
+   "options": [
+    "therefore",
+    "ultimately",
+    "otherwise",
+    "in addition"
+   ],
+   "answer": 1,
+   "cue": "initially questioned whether the warehouse fire",
+   "explain": {
+    "correct": "Sau quá trình xem xét, bảo hiểm cuối cùng phê duyệt, nên “ultimately” đúng.",
+    "distractors": [
+     "“therefore” chỉ kết quả trực tiếp, không nêu điểm kết thúc của quá trình.",
+     "“otherwise” nghĩa là nếu không thì, sai trình tự diễn biến ở đây.",
+     "“in addition” chỉ bổ sung, không diễn tả kết cục sau khi điều tra."
+    ]
+   }
+  },
+  {
+   "id": "T5-894",
+   "level": "C1",
+   "skill": "linking-adverb",
+   "q": "Because the port's cranes were undergoing maintenance, several vessels were diverted to a neighbouring harbour; -------, importers faced longer inland journeys and higher transport costs.",
+   "options": [
+    "nevertheless",
+    "in contrast",
+    "as a result",
+    "instead"
+   ],
+   "answer": 2,
+   "cue": "several vessels were diverted",
+   "explain": {
+    "correct": "Tàu bị chuyển cảng khiến chi phí vận chuyển tăng, nên “as a result” đúng.",
+    "distractors": [
+     "“nevertheless” chỉ nhượng bộ, trái với hệ quả bất lợi hợp logic ở vế sau.",
+     "“in contrast” đối chiếu khác biệt, không hợp quan hệ nguyên nhân – kết quả.",
+     "“instead” nghĩa là thay vào đó, không diễn tả hệ quả đối với nhà nhập khẩu."
+    ]
+   }
+  },
+  {
+   "id": "T5-895",
+   "level": "C1",
+   "skill": "linking-adverb",
+   "q": "The plant reduced energy use by redesigning its cooling system; -------, it negotiated lower rates with its electricity supplier, cutting overhead further.",
+   "options": [
+    "however",
+    "otherwise",
+    "on the contrary",
+    "furthermore"
+   ],
+   "answer": 3,
+   "cue": "reduced energy use by redesigning its cooling system",
+   "explain": {
+    "correct": "Vế sau thêm một biện pháp tiết kiệm nữa, nên “furthermore” (hơn nữa) đúng.",
+    "distractors": [
+     "“however” chỉ tương phản, trong khi hai biện pháp cùng hướng tiết kiệm.",
+     "“otherwise” nghĩa là nếu không thì, không nối hai biện pháp bổ sung này.",
+     "“on the contrary” phủ định điều vừa nói, sai nghĩa trong câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-896",
+   "level": "C1",
+   "skill": "linking-adverb",
+   "q": "Although the outage affected only one district, the company issued credits to all subscribers in the city; -------, it avoided a wave of complaints from customers who had not actually lost service.",
+   "options": [
+    "thereby",
+    "nevertheless",
+    "in contrast",
+    "meanwhile"
+   ],
+   "answer": 0,
+   "cue": "issued credits to all subscribers",
+   "explain": {
+    "correct": "Nhờ cấp tín dụng rộng rãi, công ty tránh được khiếu nại, “thereby” đúng.",
+    "distractors": [
+     "“nevertheless” chỉ nhượng bộ, không diễn tả phương tiện đạt kết quả ở vế sau.",
+     "“in contrast” đối chiếu khác biệt, sai quan hệ cách thức – kết quả.",
+     "“meanwhile” chỉ thời gian đồng thời, không hợp với hệ quả tránh khiếu nại."
+    ]
+   }
+  },
+  {
+   "id": "T5-897",
+   "level": "C1",
+   "skill": "linking-adverb",
+   "q": "Demand for the premium line remained strong despite the price increase; -------, the budget range, whose price had not changed, saw its sales decline.",
+   "options": [
+    "therefore",
+    "by contrast",
+    "as a result",
+    "in addition"
+   ],
+   "answer": 1,
+   "cue": "remained strong despite the price increase",
+   "explain": {
+    "correct": "Dòng cao cấp bán tốt còn dòng giá rẻ giảm là đối lập, “by contrast” đúng.",
+    "distractors": [
+     "“therefore” chỉ kết quả, không hợp hai xu hướng trái ngược nhau.",
+     "“as a result” chỉ hệ quả, trong khi doanh số dòng giá rẻ không phải hệ quả của dòng cao cấp.",
+     "“in addition” bổ sung cùng chiều, trái với sự sụt giảm ở vế sau."
+    ]
+   }
+  },
+  {
+   "id": "T5-898",
+   "level": "C1",
+   "skill": "linking-adverb",
+   "q": "Participants were asked to complete the skills assessment before the workshop; -------, the facilitator could tailor the exercises to the gaps identified.",
+   "options": [
+    "however",
+    "otherwise",
+    "in this way",
+    "nevertheless"
+   ],
+   "answer": 2,
+   "cue": "complete the skills assessment before the workshop",
+   "explain": {
+    "correct": "Nhờ đánh giá trước, giảng viên thiết kế bài tập phù hợp, “in this way” đúng.",
+    "distractors": [
+     "“however” chỉ tương phản, trái với mục đích hỗ trợ ở vế sau.",
+     "“otherwise” nghĩa là nếu không thì, sai vì vế sau là lợi ích đạt được.",
+     "“nevertheless” chỉ nhượng bộ, không diễn tả cách thức đạt kết quả."
+    ]
+   }
+  },
+  {
+   "id": "T5-899",
+   "level": "C1",
+   "skill": "linking-adverb",
+   "q": "The fund's returns were modest last year; -------, they exceeded those of most comparable funds during a difficult market.",
+   "options": [
+    "consequently",
+    "in addition",
+    "as a result",
+    "nevertheless"
+   ],
+   "answer": 3,
+   "cue": "returns were modest last year",
+   "explain": {
+    "correct": "Lợi nhuận khiêm tốn nhưng vẫn hơn các quỹ tương đương, “nevertheless” đúng.",
+    "distractors": [
+     "“consequently” chỉ hệ quả, trong khi vượt trội không phải hệ quả của mức khiêm tốn.",
+     "“in addition” chỉ bổ sung, không nêu sự tương phản với kỳ vọng thấp.",
+     "“as a result” cũng chỉ kết quả, sai quan hệ nhượng bộ của câu."
+    ]
+   }
+  },
+  {
+   "id": "T5-900",
+   "level": "C1",
+   "skill": "linking-adverb",
+   "q": "Suppliers must confirm orders within twenty-four hours; -------, the purchasing team will source the components from an approved alternative vendor.",
+   "options": [
+    "failing that",
+    "moreover",
+    "in contrast",
+    "meanwhile"
+   ],
+   "answer": 0,
+   "cue": "confirm orders within twenty-four hours",
+   "explain": {
+    "correct": "Không xác nhận đúng hạn thì chuyển nhà cung cấp khác, “failing that” đúng.",
+    "distractors": [
+     "“moreover” bổ sung cùng chiều, không diễn tả điều kiện không đáp ứng.",
+     "“in contrast” đối chiếu khác biệt, sai quan hệ điều kiện – hậu quả.",
+     "“meanwhile” chỉ thời gian đồng thời, không hợp với phương án dự phòng."
+    ]
+   }
+  }
+ ]
+}

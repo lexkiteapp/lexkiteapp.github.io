@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-481",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "Please ------- attention to the safety instructions before using the new machine.",
+   "options": [
+    "pay",
+    "do",
+    "make",
+    "take"
+   ],
+   "answer": 0,
+   "cue": "attention to the safety instructions",
+   "explain": {
+    "correct": "Cụm cố định là “pay attention to” (chú ý tới), nên “pay” là đáp án đúng.",
+    "distractors": [
+     "“do attention” không phải cụm cố định trong tiếng Anh.",
+     "“make attention” sai kết hợp từ; phải dùng “pay attention”.",
+     "“take attention” không dùng với nghĩa chú ý trong câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-482",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "The design team worked late all week to ------- the deadline for the client proposal.",
+   "options": [
+    "do",
+    "make",
+    "meet",
+    "take"
+   ],
+   "answer": 2,
+   "cue": "the deadline for the client proposal",
+   "explain": {
+    "correct": "Cụm cố định là “meet a deadline” (kịp hạn chót), nên “meet” đúng.",
+    "distractors": [
+     "“do a deadline” không phải kết hợp từ đúng.",
+     "“make a deadline” không diễn đạt nghĩa kịp hạn chót.",
+     "“take a deadline” sai cụm; phải dùng “meet the deadline”."
+    ]
+   }
+  },
+  {
+   "id": "T5-483",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "We will ------- a meeting with the sales staff at two o'clock this afternoon.",
+   "options": [
+    "make",
+    "hold",
+    "do",
+    "say"
+   ],
+   "answer": 1,
+   "cue": "a meeting with the sales staff",
+   "explain": {
+    "correct": "Cụm cố định là “hold a meeting” (tổ chức cuộc họp), nên “hold” đúng.",
+    "distractors": [
+     "“make a meeting” không phải cụm chuẩn cho việc tổ chức họp.",
+     "“do a meeting” sai kết hợp từ trong ngữ cảnh này.",
+     "“say a meeting” hoàn toàn sai cụm cố định."
+    ]
+   }
+  },
+  {
+   "id": "T5-484",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "Please ------- an appointment with the clinic before Friday if you need a checkup.",
+   "options": [
+    "do",
+    "take",
+    "give",
+    "make"
+   ],
+   "answer": 3,
+   "cue": "an appointment with the clinic",
+   "explain": {
+    "correct": "Cụm cố định là “make an appointment” (đặt lịch hẹn), nên “make” đúng.",
+    "distractors": [
+     "“do an appointment” không phải cụm cố định.",
+     "“take an appointment” không dùng với nghĩa đặt lịch hẹn.",
+     "“give an appointment” sai kết hợp từ ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-485",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "Our company plans to ------- business with several suppliers in Southeast Asia.",
+   "options": [
+    "make",
+    "take",
+    "do",
+    "give"
+   ],
+   "answer": 2,
+   "cue": "business with several suppliers",
+   "explain": {
+    "correct": "Cụm cố định là “do business with” (làm ăn với), nên “do” là đáp án đúng.",
+    "distractors": [
+     "“make business” không phải cụm chuẩn với nghĩa kinh doanh.",
+     "“take business with” sai kết hợp từ trong câu này.",
+     "“give business with” không diễn đạt việc hợp tác kinh doanh."
+    ]
+   }
+  },
+  {
+   "id": "T5-486",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "She ------- a mistake in the invoice and corrected it before sending it to the client.",
+   "options": [
+    "did",
+    "made",
+    "took",
+    "gave"
+   ],
+   "answer": 1,
+   "cue": "a mistake in the invoice",
+   "explain": {
+    "correct": "Cụm cố định là “make a mistake” (mắc lỗi), quá khứ là “made”.",
+    "distractors": [
+     "“do a mistake” là lỗi kết hợp từ thường gặp, không đúng.",
+     "“take a mistake” không phải cụm cố định.",
+     "“give a mistake” sai hoàn toàn về kết hợp từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-487",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "Employees should ------- a break after every two hours of screen work.",
+   "options": [
+    "make",
+    "do",
+    "take",
+    "give"
+   ],
+   "answer": 2,
+   "cue": "a break after every two hours",
+   "explain": {
+    "correct": "Cụm cố định là “take a break” (nghỉ giải lao), nên “take” đúng.",
+    "distractors": [
+     "“make a break” không dùng với nghĩa nghỉ giải lao ở đây.",
+     "“do a break” không phải cụm cố định.",
+     "“give a break” nghĩa là cho ai nghỉ, không hợp chủ ngữ này."
+    ]
+   }
+  },
+  {
+   "id": "T5-488",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "The trainer asked everyone to ------- notes during the software training session.",
+   "options": [
+    "do",
+    "take",
+    "give",
+    "put"
+   ],
+   "answer": 1,
+   "cue": "notes during the software training",
+   "explain": {
+    "correct": "Cụm cố định là “take notes” (ghi chép), nên “take” là đáp án đúng.",
+    "distractors": [
+     "“do notes” không phải kết hợp từ đúng.",
+     "“give notes” không diễn đạt việc ghi chép trong buổi học.",
+     "“put notes” sai cụm; phải dùng “take notes”."
+    ]
+   }
+  },
+  {
+   "id": "T5-489",
+   "level": "B1",
+   "skill": "collocation",
+   "q": "Please ------- in mind that the office will close early on Friday afternoon.",
+   "options": [
+    "hold",
+    "take",
+    "put",
+    "keep"
+   ],
+   "answer": 3,
+   "cue": "in mind that the office",
+   "explain": {
+    "correct": "Cụm cố định là “keep in mind” (ghi nhớ), nên “keep” đúng.",
+    "distractors": [
+     "“hold in mind” không phải cụm cố định chuẩn.",
+     "“take in mind” sai kết hợp từ trong câu này.",
+     "“put in mind” không dùng với nghĩa ghi nhớ ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-490",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "The new inventory software will ------- a real difference to how quickly we process orders.",
+   "options": [
+    "make",
+    "do",
+    "give",
+    "take"
+   ],
+   "answer": 0,
+   "cue": "a real difference to how quickly",
+   "explain": {
+    "correct": "Cụm cố định là “make a difference” (tạo khác biệt), nên “make” đúng.",
+    "distractors": [
+     "“do a difference” không phải cụm cố định.",
+     "“give a difference” sai kết hợp từ trong câu này.",
+     "“take a difference” không diễn đạt nghĩa tạo khác biệt."
+    ]
+   }
+  },
+  {
+   "id": "T5-491",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "After hours of discussion, the landlord and the tenant finally ------- to an agreement on the lease.",
+   "options": [
+    "made",
+    "went",
+    "came",
+    "got"
+   ],
+   "answer": 2,
+   "cue": "to an agreement on the lease",
+   "explain": {
+    "correct": "Cụm cố định là “come to an agreement” (đạt thỏa thuận), quá khứ “came”.",
+    "distractors": [
+     "“make to an agreement” sai cấu trúc cụm cố định.",
+     "“go to an agreement” không phải cụm chuẩn.",
+     "“get to an agreement” không dùng với nghĩa đạt thỏa thuận."
+    ]
+   }
+  },
+  {
+   "id": "T5-492",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "The hotel ------- a discount to guests who book their rooms at least two weeks in advance.",
+   "options": [
+    "makes",
+    "offers",
+    "does",
+    "puts"
+   ],
+   "answer": 1,
+   "cue": "a discount to guests who book",
+   "explain": {
+    "correct": "Cụm cố định là “offer a discount” (giảm giá cho khách), nên “offers” đúng.",
+    "distractors": [
+     "“make a discount” không phải cụm chuẩn trong kinh doanh.",
+     "“do a discount” sai kết hợp từ trong câu này.",
+     "“put a discount to guests” không đúng cụm cố định."
+    ]
+   }
+  },
+  {
+   "id": "T5-493",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "All applicants must ------- the requirements listed in the job advertisement to be considered.",
+   "options": [
+    "make",
+    "do",
+    "reach",
+    "meet"
+   ],
+   "answer": 3,
+   "cue": "the requirements listed in the job",
+   "explain": {
+    "correct": "Cụm cố định là “meet the requirements” (đáp ứng yêu cầu), nên “meet” đúng.",
+    "distractors": [
+     "“make the requirements” không diễn đạt nghĩa đáp ứng yêu cầu.",
+     "“do the requirements” sai kết hợp từ trong câu này.",
+     "“reach the requirements” không phải cụm chuẩn ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-494",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "The marketing team ------- research on customer preferences before launching the campaign.",
+   "options": [
+    "conducted",
+    "made",
+    "took",
+    "gave"
+   ],
+   "answer": 0,
+   "cue": "research on customer preferences before",
+   "explain": {
+    "correct": "Cụm cố định là “conduct research” (tiến hành nghiên cứu), nên “conducted” đúng.",
+    "distractors": [
+     "“make research” là lỗi kết hợp từ thường gặp.",
+     "“take research” không dùng với nghĩa tiến hành nghiên cứu.",
+     "“give research” sai cụm trong ngữ cảnh này."
+    ]
+   }
+  },
+  {
+   "id": "T5-495",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "Over twenty years, the firm has ------- a reputation for reliable after-sales service.",
+   "options": [
+    "established",
+    "made",
+    "done",
+    "taken"
+   ],
+   "answer": 0,
+   "cue": "a reputation for reliable after-sales",
+   "explain": {
+    "correct": "Cụm cố định là “establish a reputation” (xây dựng danh tiếng), nên đáp án này đúng.",
+    "distractors": [
+     "“make a reputation for” không phải cụm chuẩn trong câu này.",
+     "“do a reputation” hoàn toàn sai kết hợp từ trong câu này.",
+     "“take a reputation” không diễn đạt việc xây dựng danh tiếng."
+    ]
+   }
+  },
+  {
+   "id": "T5-496",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "The landlord promised not to ------- the rent for tenants who sign a two-year lease.",
+   "options": [
+    "lift",
+    "raise",
+    "higher",
+    "grow"
+   ],
+   "answer": 1,
+   "cue": "the rent for tenants who sign",
+   "explain": {
+    "correct": "Cụm cố định là “raise the rent” (tăng tiền thuê), nên “raise” đúng.",
+    "distractors": [
+     "“lift the rent” không phải cụm chuẩn với nghĩa tăng giá thuê.",
+     "“higher” là tính từ, không làm động từ trong câu này.",
+     "“grow the rent” sai kết hợp từ; “grow” không dùng như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-497",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "Please ------- responsibility for updating the client database at the end of each week.",
+   "options": [
+    "make",
+    "do",
+    "put",
+    "take"
+   ],
+   "answer": 3,
+   "cue": "responsibility for updating the client",
+   "explain": {
+    "correct": "Cụm cố định là “take responsibility for” (chịu trách nhiệm), nên “take” đúng.",
+    "distractors": [
+     "“make responsibility” không phải cụm cố định.",
+     "“do responsibility” sai kết hợp từ trong câu này.",
+     "“put responsibility for” thiếu tân ngữ chỉ người, không hợp câu."
+    ]
+   }
+  },
+  {
+   "id": "T5-498",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "The clinic encourages office staff to ------- a healthy diet and walk during lunch breaks.",
+   "options": [
+    "make",
+    "maintain",
+    "do",
+    "take"
+   ],
+   "answer": 1,
+   "cue": "a healthy diet and walk",
+   "explain": {
+    "correct": "Cụm cố định là “maintain a healthy diet” (duy trì chế độ ăn lành mạnh).",
+    "distractors": [
+     "“make a healthy diet” không diễn đạt việc duy trì thói quen ăn uống.",
+     "“do a diet” không phải cụm chuẩn trong câu này.",
+     "“take a healthy diet” sai kết hợp từ trong câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-499",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "Sales ------- sharply in the month after the new advertising campaign was launched.",
+   "options": [
+    "raised",
+    "lifted",
+    "rose",
+    "higher"
+   ],
+   "answer": 2,
+   "cue": "sharply in the month after",
+   "explain": {
+    "correct": "Doanh số tự tăng nên dùng “rose sharply” (tăng mạnh), dạng quá khứ của “rise”.",
+    "distractors": [
+     "“raise” cần tân ngữ; doanh số không tự “raised” như vậy.",
+     "“lift” cũng cần tân ngữ và không hợp với “sales” ở đây.",
+     "“higher” là tính từ, không đứng làm động từ chính được."
+    ]
+   }
+  },
+  {
+   "id": "T5-500",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "The technician will ------- the equipment in the conference room before the product demonstration.",
+   "options": [
+    "make up",
+    "do up",
+    "put up",
+    "set up"
+   ],
+   "answer": 3,
+   "cue": "the equipment in the conference room",
+   "explain": {
+    "correct": "Cụm cố định là “set up the equipment” (lắp đặt thiết bị), nên “set up” đúng.",
+    "distractors": [
+     "“make up” nghĩa là bịa ra hoặc trang điểm, không hợp ngữ cảnh.",
+     "“do up” nghĩa là sửa sang, không dùng cho lắp thiết bị trình chiếu.",
+     "“put up” nghĩa là dựng lên hoặc treo lên, không đúng ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-501",
+   "level": "B2",
+   "skill": "collocation",
+   "q": "We need to ------- a solution to the delivery delays before the holiday shopping season begins.",
+   "options": [
+    "find",
+    "make",
+    "do",
+    "take"
+   ],
+   "answer": 0,
+   "cue": "a solution to the delivery delays",
+   "explain": {
+    "correct": "Cụm cố định là “find a solution to” (tìm giải pháp cho), nên “find” đúng.",
+    "distractors": [
+     "“make a solution” không phải cụm chuẩn.",
+     "“do a solution” sai kết hợp từ trong câu này.",
+     "“take a solution” không diễn đạt việc tìm giải pháp."
+    ]
+   }
+  },
+  {
+   "id": "T5-502",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "Despite rising material costs, the board ------- a decision to expand into overseas markets next year.",
+   "options": [
+    "did",
+    "gave",
+    "made",
+    "put"
+   ],
+   "answer": 2,
+   "cue": "a decision to expand into overseas",
+   "explain": {
+    "correct": "Cụm cố định là “make a decision” (ra quyết định), quá khứ là “made”.",
+    "distractors": [
+     "“do a decision” là lỗi kết hợp từ, không đúng.",
+     "“give a decision” không dùng cho việc ban giám đốc ra quyết định.",
+     "“put a decision” sai cụm cố định trong câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-503",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "The independent audit ------- doubt on whether the new booking system will actually reduce costs.",
+   "options": [
+    "makes",
+    "casts",
+    "does",
+    "puts"
+   ],
+   "answer": 1,
+   "cue": "doubt on whether the new booking",
+   "explain": {
+    "correct": "Cụm cố định là “cast doubt on” (làm dấy lên nghi ngờ), nên “casts” đúng.",
+    "distractors": [
+     "“make doubt on” không phải cụm cố định chuẩn.",
+     "“do doubt” hoàn toàn sai kết hợp từ trong câu này.",
+     "“put doubt on” không phải cụm chuẩn; phải dùng “cast doubt on”."
+    ]
+   }
+  },
+  {
+   "id": "T5-504",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "During the merger talks, the director ------- particular emphasis on clear communication with all staff.",
+   "options": [
+    "made",
+    "did",
+    "took",
+    "placed"
+   ],
+   "answer": 3,
+   "cue": "particular emphasis on clear communication",
+   "explain": {
+    "correct": "Cụm cố định là “place emphasis on” (nhấn mạnh), nên “placed” là đáp án đúng.",
+    "distractors": [
+     "“make emphasis on” không phải cụm cố định.",
+     "“do emphasis” sai kết hợp từ trong câu này.",
+     "“take emphasis on” không diễn đạt nghĩa nhấn mạnh."
+    ]
+   }
+  },
+  {
+   "id": "T5-505",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "Smaller retailers are struggling to ------- pace with rapid changes in online shopping habits.",
+   "options": [
+    "make",
+    "keep",
+    "do",
+    "take"
+   ],
+   "answer": 1,
+   "cue": "pace with rapid changes in online",
+   "explain": {
+    "correct": "Cụm cố định là “keep pace with” (theo kịp), nên “keep” là đáp án đúng.",
+    "distractors": [
+     "“make pace with” không phải cụm cố định.",
+     "“do pace” hoàn toàn sai kết hợp từ trong câu này.",
+     "“take pace with” không dùng với nghĩa theo kịp."
+    ]
+   }
+  },
+  {
+   "id": "T5-506",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "The charity ------- funds through an annual dinner attended by local business owners and sponsors.",
+   "options": [
+    "makes",
+    "does",
+    "raises",
+    "earns up"
+   ],
+   "answer": 2,
+   "cue": "funds through an annual dinner",
+   "explain": {
+    "correct": "Cụm cố định là “raise funds” (gây quỹ), nên “raises” là đáp án đúng.",
+    "distractors": [
+     "“make funds” không diễn đạt việc gây quỹ từ thiện.",
+     "“do funds” sai kết hợp từ trong câu này.",
+     "“earn up funds” không phải cụm cố định trong tiếng Anh."
+    ]
+   }
+  },
+  {
+   "id": "T5-507",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "Negotiators ------- considerable progress toward a new contract late on Thursday evening.",
+   "options": [
+    "did",
+    "took",
+    "gave",
+    "made"
+   ],
+   "answer": 3,
+   "cue": "considerable progress toward a new contract",
+   "explain": {
+    "correct": "Cụm cố định là “make progress” (đạt tiến triển), quá khứ là “made”.",
+    "distractors": [
+     "“do progress” là lỗi kết hợp từ thường gặp.",
+     "“take progress” không phải cụm chuẩn.",
+     "“give progress” sai hoàn toàn về kết hợp từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-508",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "The revised remote-work policy will ------- effect at the beginning of the next financial year.",
+   "options": [
+    "take",
+    "make",
+    "do",
+    "put"
+   ],
+   "answer": 0,
+   "cue": "effect at the beginning of the",
+   "explain": {
+    "correct": "Cụm cố định là “take effect” (có hiệu lực), nên sau “will” dùng “take”.",
+    "distractors": [
+     "“make effect” không phải cụm cố định.",
+     "“do effect” hoàn toàn sai kết hợp từ trong câu này.",
+     "“put effect” thiếu giới từ và không phải cụm chuẩn."
+    ]
+   }
+  },
+  {
+   "id": "T5-509",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "Customer complaints have ------- record levels since the service center moved to a smaller building.",
+   "options": [
+    "made",
+    "done",
+    "reached",
+    "taken"
+   ],
+   "answer": 2,
+   "cue": "record levels since the service center",
+   "explain": {
+    "correct": "Cụm cố định là “reach record levels” (chạm mức kỷ lục), nên “reached” đúng.",
+    "distractors": [
+     "“make record levels” không diễn đạt việc chạm mức kỷ lục.",
+     "“do record levels” sai kết hợp từ trong câu này.",
+     "“take record levels” không phải cụm chuẩn ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-510",
+   "level": "C1",
+   "skill": "collocation",
+   "q": "Throughout the safety test, the engineer ------- a close eye on the pressure gauge and temperature readings.",
+   "options": [
+    "held",
+    "took",
+    "put",
+    "kept"
+   ],
+   "answer": 3,
+   "cue": "a close eye on the pressure gauge",
+   "explain": {
+    "correct": "Cụm cố định là “keep a close eye on” (theo dõi sát), quá khứ là “kept”.",
+    "distractors": [
+     "“hold a close eye on” không phải cụm cố định chuẩn.",
+     "“take a close eye on” sai kết hợp từ trong câu này.",
+     "“put a close eye on” không dùng với nghĩa theo dõi sát."
+    ]
+   }
+  }
+ ]
+}

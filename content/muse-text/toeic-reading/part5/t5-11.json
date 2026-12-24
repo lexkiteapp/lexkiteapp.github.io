@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-301",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "Please attach a ------- copy of the invoice to your expense report.",
+   "options": [
+    "detailed",
+    "detail",
+    "details",
+    "detailing"
+   ],
+   "answer": 0,
+   "cue": "copy of the invoice",
+   "explain": {
+    "correct": "Trước danh từ “copy” cần tính từ, nên “detailed” (chi tiết) là đáp án đúng.",
+    "distractors": [
+     "“detail” là danh từ, không bổ nghĩa cho “copy” trong cấu trúc này.",
+     "“details” là danh từ số nhiều, sai vị trí trước “copy”.",
+     "“detailing” là dạng V-ing, không hợp làm tính từ ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-302",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "Our flight arrived ------- despite the heavy rain at the destination airport.",
+   "options": [
+    "safe",
+    "safely",
+    "safety",
+    "save"
+   ],
+   "answer": 1,
+   "cue": "despite the heavy rain",
+   "explain": {
+    "correct": "Sau động từ “arrived” cần trạng từ “safely” để chỉ cách thức đến nơi.",
+    "distractors": [
+     "“safe” là tính từ, không bổ nghĩa trực tiếp cho động từ “arrived”.",
+     "“safety” là danh từ, sai loại từ sau động từ trong câu này.",
+     "“save” là động từ, không thể đứng ở vị trí trạng từ này."
+    ]
+   }
+  },
+  {
+   "id": "T5-303",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "Guests praised the ------- of the front desk staff during their stay.",
+   "options": [
+    "polite",
+    "politely",
+    "politeness",
+    "political"
+   ],
+   "answer": 2,
+   "cue": "of the front desk staff",
+   "explain": {
+    "correct": "Sau mạo từ “the” và trước “of” cần danh từ “politeness” (sự lịch sự).",
+    "distractors": [
+     "“polite” là tính từ, không làm danh từ chính sau “the”.",
+     "“politely” là trạng từ, sai vị trí danh từ trong câu.",
+     "“political” là tính từ, không thể đứng trước “of” như danh từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-304",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "The chef prepares each dish ------- to order for our guests.",
+   "options": [
+    "fresh",
+    "freshness",
+    "freshen",
+    "freshly"
+   ],
+   "answer": 3,
+   "cue": "prepares each dish",
+   "explain": {
+    "correct": "Động từ “prepares” cần trạng từ “freshly” bổ nghĩa cho cách chế biến.",
+    "distractors": [
+     "“fresh” là tính từ, không bổ nghĩa cho động từ “prepares”.",
+     "“freshness” là danh từ, sai vị trí sau tân ngữ “each dish”.",
+     "“freshen” là động từ, không hợp cấu trúc của câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-305",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "Workers must wear ------- gloves when handling sharp materials.",
+   "options": [
+    "protective",
+    "protect",
+    "protection",
+    "protectively"
+   ],
+   "answer": 0,
+   "cue": "gloves when handling sharp materials",
+   "explain": {
+    "correct": "Trước danh từ “gloves” cần tính từ “protective” (bảo hộ).",
+    "distractors": [
+     "“protect” là động từ, không bổ nghĩa cho danh từ “gloves”.",
+     "“protection” là danh từ, không đứng trước “gloves” theo cách này.",
+     "“protectively” là trạng từ, sai vị trí trước danh từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-306",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "The committee reached a ------- after two hours of discussion.",
+   "options": [
+    "decide",
+    "decision",
+    "decisive",
+    "decidedly"
+   ],
+   "answer": 1,
+   "cue": "after two hours of discussion",
+   "explain": {
+    "correct": "Sau mạo từ “a” cần danh từ “decision” (quyết định).",
+    "distractors": [
+     "“decide” là động từ, không đứng sau “a” làm tân ngữ.",
+     "“decisive” là tính từ, thiếu danh từ chính sau “a”.",
+     "“decidedly” là trạng từ, sai loại từ trong vị trí này."
+    ]
+   }
+  },
+  {
+   "id": "T5-307",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "Customers can ------- money from this machine at any time.",
+   "options": [
+    "withdrawal",
+    "withdrawn",
+    "withdraw",
+    "withdraws"
+   ],
+   "answer": 2,
+   "cue": "money from this machine",
+   "explain": {
+    "correct": "Sau động từ khuyết thiếu “can” cần động từ nguyên mẫu “withdraw”.",
+    "distractors": [
+     "“withdrawal” là danh từ, không theo sau “can” được.",
+     "“withdrawn” là phân từ, không hợp sau “can” trong câu này.",
+     "“withdraws” chia ngôi thứ ba, sai dạng sau “can”."
+    ]
+   }
+  },
+  {
+   "id": "T5-308",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "This insurance policy provides ------- coverage for business travel.",
+   "options": [
+    "comprehend",
+    "comprehension",
+    "comprehensively",
+    "comprehensive"
+   ],
+   "answer": 3,
+   "cue": "coverage for business travel",
+   "explain": {
+    "correct": "Trước danh từ “coverage” cần tính từ “comprehensive” (toàn diện).",
+    "distractors": [
+     "“comprehend” là động từ, không bổ nghĩa cho “coverage”.",
+     "“comprehension” là danh từ, sai vị trí trước danh từ chính.",
+     "“comprehensively” là trạng từ, không đứng trước danh từ như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-309",
+   "level": "B1",
+   "skill": "part-of-speech",
+   "q": "Please pay the ------- amount shown at the bottom of the bill.",
+   "options": [
+    "total",
+    "totally",
+    "totality",
+    "totals"
+   ],
+   "answer": 0,
+   "cue": "amount shown at the bottom",
+   "explain": {
+    "correct": "Trước danh từ “amount” cần tính từ “total” (tổng cộng).",
+    "distractors": [
+     "“totally” là trạng từ, không bổ nghĩa trực tiếp cho “amount”.",
+     "“totality” là danh từ, sai vị trí trước “amount”.",
+     "“totals” là động từ hoặc danh từ số nhiều, không hợp ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-310",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The itinerary was revised ------- to include a visit to the new factory.",
+   "options": [
+    "specific",
+    "specifically",
+    "specification",
+    "specify"
+   ],
+   "answer": 1,
+   "cue": "to include a visit",
+   "explain": {
+    "correct": "Động từ “revised” cần trạng từ “specifically” bổ nghĩa cho việc sửa lịch trình.",
+    "distractors": [
+     "“specific” là tính từ, không bổ nghĩa cho động từ “revised”.",
+     "“specification” là danh từ, sai vị trí sau động từ bị động.",
+     "“specify” là động từ nguyên mẫu, không hợp cấu trúc này."
+    ]
+   }
+  },
+  {
+   "id": "T5-311",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "Room rates at the hotel vary ------- depending on the season.",
+   "options": [
+    "considerable",
+    "consider",
+    "considerably",
+    "consideration"
+   ],
+   "answer": 2,
+   "cue": "depending on the season",
+   "explain": {
+    "correct": "Động từ “vary” cần trạng từ “considerably” để chỉ mức độ thay đổi.",
+    "distractors": [
+     "“considerable” là tính từ, không bổ nghĩa cho “vary”.",
+     "“consider” là động từ, không đứng ở vị trí trạng từ này.",
+     "“consideration” là danh từ, sai loại từ sau động từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-312",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "All emergency exits must remain ------- at all times for safety reasons.",
+   "options": [
+    "clearly",
+    "clarity",
+    "clears",
+    "clear"
+   ],
+   "answer": 3,
+   "cue": "at all times for safety",
+   "explain": {
+    "correct": "Sau động từ nối “remain” cần tính từ “clear” làm bổ ngữ cho chủ ngữ.",
+    "distractors": [
+     "“clearly” là trạng từ, không làm bổ ngữ tính từ sau “remain”.",
+     "“clarity” là danh từ, sai cấu trúc “remain” cộng tính từ.",
+     "“clears” là động từ chia ngôi thứ ba, không hợp vị trí này."
+    ]
+   }
+  },
+  {
+   "id": "T5-313",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The director gave a ------- summary of the quarterly sales figures.",
+   "options": [
+    "brief",
+    "briefly",
+    "brevity",
+    "briefs"
+   ],
+   "answer": 0,
+   "cue": "summary of the quarterly sales",
+   "explain": {
+    "correct": "Trước danh từ “summary” cần tính từ “brief” (ngắn gọn).",
+    "distractors": [
+     "“briefly” là trạng từ, không bổ nghĩa cho danh từ “summary”.",
+     "“brevity” là danh từ, sai vị trí trước danh từ chính.",
+     "“briefs” là danh từ số nhiều, không hợp làm tính từ ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-314",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "Interest on the savings account is calculated ------- by the bank.",
+   "options": [
+    "day",
+    "daily",
+    "days",
+    "daytime"
+   ],
+   "answer": 1,
+   "cue": "by the bank",
+   "explain": {
+    "correct": "Động từ “calculated” cần trạng từ “daily” (hằng ngày) bổ nghĩa.",
+    "distractors": [
+     "“day” là danh từ, không bổ nghĩa cho động từ “calculated”.",
+     "“days” là danh từ số nhiều, sai vị trí trạng từ trong câu.",
+     "“daytime” là danh từ, không hợp sau động từ bị động này."
+    ]
+   }
+  },
+  {
+   "id": "T5-315",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "Please submit ------- proof of the damage with your insurance claim.",
+   "options": [
+    "photograph",
+    "photographs",
+    "photographic",
+    "photographically"
+   ],
+   "answer": 2,
+   "cue": "proof of the damage",
+   "explain": {
+    "correct": "Trước danh từ “proof” cần tính từ “photographic” (bằng hình ảnh).",
+    "distractors": [
+     "“photograph” là danh từ, không bổ nghĩa cho “proof” ở đây.",
+     "“photographs” là danh từ số nhiều, sai vị trí trước “proof”.",
+     "“photographically” là trạng từ, không đứng trước danh từ như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-316",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "Operating expenses rose ------- during the second quarter of the year.",
+   "options": [
+    "sharp",
+    "sharpness",
+    "sharpen",
+    "sharply"
+   ],
+   "answer": 3,
+   "cue": "during the second quarter",
+   "explain": {
+    "correct": "Động từ “rose” cần trạng từ “sharply” để chỉ mức tăng mạnh.",
+    "distractors": [
+     "“sharp” là tính từ, không bổ nghĩa cho động từ “rose”.",
+     "“sharpness” là danh từ, sai vị trí sau động từ.",
+     "“sharpen” là động từ, không hợp cấu trúc câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-317",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "A ------- passport is required for all international business trips.",
+   "options": [
+    "valid",
+    "validity",
+    "validly",
+    "validate"
+   ],
+   "answer": 0,
+   "cue": "passport is required",
+   "explain": {
+    "correct": "Trước danh từ “passport” cần tính từ “valid” (còn hiệu lực).",
+    "distractors": [
+     "“validity” là danh từ, không bổ nghĩa cho “passport”.",
+     "“validly” là trạng từ, sai vị trí trước danh từ.",
+     "“validate” là động từ, không thể đứng trước “passport” như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-318",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The restaurant menu offers a ------- selection of vegetarian dishes.",
+   "options": [
+    "vary",
+    "varied",
+    "variously",
+    "variety"
+   ],
+   "answer": 1,
+   "cue": "selection of vegetarian dishes",
+   "explain": {
+    "correct": "Trước danh từ “selection” cần tính từ “varied” (đa dạng).",
+    "distractors": [
+     "“vary” là động từ, không bổ nghĩa cho danh từ “selection”.",
+     "“variously” là trạng từ, sai vị trí trước danh từ.",
+     "“variety” là danh từ, không hợp làm tính từ trong cấu trúc này."
+    ]
+   }
+  },
+  {
+   "id": "T5-319",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "Employees receive regular ------- in emergency evacuation procedures.",
+   "options": [
+    "train",
+    "trained",
+    "training",
+    "trainer"
+   ],
+   "answer": 2,
+   "cue": "in emergency evacuation procedures",
+   "explain": {
+    "correct": "Sau tính từ “regular” cần danh từ “training” (đào tạo).",
+    "distractors": [
+     "“train” là động từ, không làm tân ngữ sau “regular” ở đây.",
+     "“trained” là tính từ, thiếu danh từ chính trong cụm này.",
+     "“trainer” chỉ người huấn luyện, không hợp nghĩa đào tạo cần thiết."
+    ]
+   }
+  },
+  {
+   "id": "T5-320",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The safety workshop is ------- for Thursday morning in Room 204.",
+   "options": [
+    "schedule",
+    "scheduling",
+    "schedules",
+    "scheduled"
+   ],
+   "answer": 3,
+   "cue": "for Thursday morning",
+   "explain": {
+    "correct": "Sau “is” cần phân từ “scheduled” trong cấu trúc bị động chỉ lịch đã xếp.",
+    "distractors": [
+     "“schedule” là danh từ hoặc động từ nguyên mẫu, sai sau “is”.",
+     "“scheduling” là dạng V-ing, không hợp nghĩa lịch đã được xếp.",
+     "“schedules” chia ngôi thứ ba, không đứng sau “is” được."
+    ]
+   }
+  },
+  {
+   "id": "T5-321",
+   "level": "B2",
+   "skill": "part-of-speech",
+   "q": "The bank offers ------- advice to owners of small local businesses.",
+   "options": [
+    "professional",
+    "profession",
+    "professionally",
+    "professionals"
+   ],
+   "answer": 0,
+   "cue": "advice to owners",
+   "explain": {
+    "correct": "Trước danh từ “advice” cần tính từ “professional” (chuyên nghiệp).",
+    "distractors": [
+     "“profession” là danh từ, không bổ nghĩa cho “advice” ở đây.",
+     "“professionally” là trạng từ, sai vị trí trước danh từ.",
+     "“professionals” là danh từ số nhiều, không hợp làm tính từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-322",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "Although most claims are processed promptly, complex cases require ------- investigation before payment is approved.",
+   "options": [
+    "additionally",
+    "additional",
+    "addition",
+    "additions"
+   ],
+   "answer": 1,
+   "cue": "investigation before payment is approved",
+   "explain": {
+    "correct": "Trước danh từ “investigation” cần tính từ “additional” (bổ sung).",
+    "distractors": [
+     "“additionally” là trạng từ, không bổ nghĩa cho “investigation”.",
+     "“addition” là danh từ, sai vị trí trước danh từ chính.",
+     "“additions” là danh từ số nhiều, không hợp làm tính từ ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-323",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "Despite fluctuations in raw material prices, the company maintained ------- profitability throughout the fiscal year.",
+   "options": [
+    "steadily",
+    "steadiness",
+    "steady",
+    "steadies"
+   ],
+   "answer": 2,
+   "cue": "profitability throughout the fiscal year",
+   "explain": {
+    "correct": "Trước danh từ “profitability” cần tính từ “steady” (ổn định).",
+    "distractors": [
+     "“steadily” là trạng từ, không bổ nghĩa cho “profitability”.",
+     "“steadiness” là danh từ, sai vị trí trước danh từ chính.",
+     "“steadies” là động từ chia ngôi thứ ba, không hợp ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-324",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "Delegates traveling from overseas were advised to arrive ------- early to allow time for registration.",
+   "options": [
+    "sufficient",
+    "sufficiency",
+    "suffice",
+    "sufficiently"
+   ],
+   "answer": 3,
+   "cue": "early to allow time",
+   "explain": {
+    "correct": "Trạng từ “sufficiently” bổ nghĩa cho “early” để chỉ mức độ đủ sớm.",
+    "distractors": [
+     "“sufficient” là tính từ, không bổ nghĩa cho trạng từ “early”.",
+     "“sufficiency” là danh từ, sai loại từ trong vị trí này.",
+     "“suffice” là động từ, không hợp cấu trúc “arrive … early”."
+    ]
+   }
+  },
+  {
+   "id": "T5-325",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "The renovations, which were completed ahead of schedule, have ------- improved guest satisfaction at the hotel.",
+   "options": [
+    "significantly",
+    "significant",
+    "significance",
+    "signify"
+   ],
+   "answer": 0,
+   "cue": "improved guest satisfaction",
+   "explain": {
+    "correct": "Giữa “have” và phân từ “improved” cần trạng từ “significantly”.",
+    "distractors": [
+     "“significant” là tính từ, không bổ nghĩa cho động từ “improved”.",
+     "“significance” là danh từ, sai vị trí trong cụm động từ.",
+     "“signify” là động từ nguyên mẫu, không hợp sau “have”."
+    ]
+   }
+  },
+  {
+   "id": "T5-326",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "Safety equipment must be inspected -------, particularly after it has been used in an emergency.",
+   "options": [
+    "regular",
+    "regularly",
+    "regularity",
+    "regulate"
+   ],
+   "answer": 1,
+   "cue": "particularly after it has been used",
+   "explain": {
+    "correct": "Động từ bị động “inspected” cần trạng từ “regularly” (thường xuyên).",
+    "distractors": [
+     "“regular” là tính từ, không bổ nghĩa cho “inspected”.",
+     "“regularity” là danh từ, sai vị trí sau động từ bị động.",
+     "“regulate” là động từ, không hợp cấu trúc câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-327",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "The proposal was ------- controversial when first presented, but was eventually approved by a narrow majority of committee members.",
+   "options": [
+    "initial",
+    "initialization",
+    "initially",
+    "initiate"
+   ],
+   "answer": 2,
+   "cue": "controversial when first presented",
+   "explain": {
+    "correct": "Trước tính từ “controversial” cần trạng từ “initially” (ban đầu).",
+    "distractors": [
+     "“initial” là tính từ, không bổ nghĩa cho tính từ “controversial”.",
+     "“initialization” là danh từ, sai loại từ trong cụm này.",
+     "“initiate” là động từ, không đứng trước tính từ như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-328",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "Borrowers who repay their loans ahead of schedule may incur a ------- fee under the terms of the agreement.",
+   "options": [
+    "administrate",
+    "administration",
+    "administratively",
+    "administrative"
+   ],
+   "answer": 3,
+   "cue": "fee under the terms",
+   "explain": {
+    "correct": "Trước danh từ “fee” cần tính từ “administrative” (hành chính).",
+    "distractors": [
+     "“administrate” là động từ, không bổ nghĩa cho “fee”.",
+     "“administration” là danh từ, sai vị trí trước danh từ chính.",
+     "“administratively” là trạng từ, không đứng trước danh từ như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-329",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "Auditors reviewing the annual accounts found no ------- discrepancies that would affect the reported profit.",
+   "options": [
+    "material",
+    "materially",
+    "materiality",
+    "materials"
+   ],
+   "answer": 0,
+   "cue": "discrepancies that would affect",
+   "explain": {
+    "correct": "Trước danh từ “discrepancies” cần tính từ “material” (đáng kể).",
+    "distractors": [
+     "“materially” là trạng từ, không bổ nghĩa cho “discrepancies”.",
+     "“materiality” là danh từ, sai vị trí trước danh từ chính.",
+     "“materials” là danh từ số nhiều, không hợp làm tính từ ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-330",
+   "level": "C1",
+   "skill": "part-of-speech",
+   "q": "Guests whose reservations were confirmed ------- will receive priority when rooms are assigned on arrival.",
+   "options": [
+    "electronic",
+    "electronically",
+    "electronics",
+    "electrify"
+   ],
+   "answer": 1,
+   "cue": "will receive priority",
+   "explain": {
+    "correct": "Động từ bị động “confirmed” cần trạng từ “electronically” (bằng điện tử).",
+    "distractors": [
+     "“electronic” là tính từ, không bổ nghĩa cho “confirmed”.",
+     "“electronics” là danh từ, sai vị trí sau động từ bị động.",
+     "“electrify” là động từ, không hợp cấu trúc câu này."
+    ]
+   }
+  }
+ ]
+}

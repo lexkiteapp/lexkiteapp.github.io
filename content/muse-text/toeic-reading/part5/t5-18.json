@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "answer": 0,
+   "cue": "than the evening flight",
+   "explain": {
+    "correct": "Có “than” so sánh hai chuyến bay nên dùng dạng so sánh hơn “cheaper”.",
+    "distractors": [
+     "“cheapest” là so sánh nhất, không đi với “than” khi so hai chuyến bay.",
+     "Tính từ ngắn “cheap” thêm “-er”, không dùng “more cheap”.",
+     "“most cheap” vừa sai dạng vừa là so sánh nhất, không hợp với “than”."
+    ]
+   },
+   "id": "T5-511",
+   "level": "B1",
+   "options": [
+    "cheaper",
+    "cheapest",
+    "more cheap",
+    "most cheap"
+   ],
+   "q": "The morning flight to Chicago is ------- than the evening flight, so we will arrive before lunch.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 1,
+   "cue": "Of all the hotels near",
+   "explain": {
+    "correct": "“Of all the hotels” chỉ toàn bộ nhóm nên dùng so sánh nhất “largest” sau “the”.",
+    "distractors": [
+     "“larger” là so sánh hơn, cần đối tượng so sánh với “than”.",
+     "Tính từ ngắn “large” không tạo so sánh hơn bằng “more large”.",
+     "“most large” sai dạng so sánh nhất của tính từ ngắn “large”."
+    ]
+   },
+   "id": "T5-512",
+   "level": "B1",
+   "options": [
+    "larger",
+    "largest",
+    "more large",
+    "most large"
+   ],
+   "q": "Of all the hotels near the airport, this one has the ------- rooms.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 3,
+   "cue": "than the old one",
+   "explain": {
+    "correct": "Có “than” so sánh hai loại dung dịch nên dùng “stronger”, so sánh hơn của “strong”.",
+    "distractors": [
+     "Tính từ ngắn “strong” thêm “-er”, không dùng “more strong”.",
+     "“strongest” là so sánh nhất, không đi với “than” trong câu này.",
+     "“most strong” sai dạng và không hợp cấu trúc so sánh hơn với “than”."
+    ]
+   },
+   "id": "T5-513",
+   "level": "B1",
+   "options": [
+    "more strong",
+    "strongest",
+    "most strong",
+    "stronger"
+   ],
+   "q": "Please wear gloves because the new cleaning liquid is ------- than the old one.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 0,
+   "cue": "was not as",
+   "explain": {
+    "correct": "Cấu trúc “not as … as” dùng tính từ nguyên dạng “long” ở giữa.",
+    "distractors": [
+     "“longer” là so sánh hơn, không đứng giữa “as … as”.",
+     "“longest” là so sánh nhất, không hợp cấu trúc “not as … as”.",
+     "“more long” sai dạng và không dùng trong “as … as”."
+    ]
+   },
+   "id": "T5-514",
+   "level": "B1",
+   "options": [
+    "long",
+    "longer",
+    "longest",
+    "more long"
+   ],
+   "q": "Today's meeting was not as ------- as yesterday's, so we finished early.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 2,
+   "cue": "than the basic account",
+   "explain": {
+    "correct": "Có “than” so sánh hai tài khoản nên dùng so sánh hơn “higher”.",
+    "distractors": [
+     "“highest” là so sánh nhất, không đi với “than” ở đây.",
+     "Tính từ ngắn “high” thêm “-er”, không dùng “more high”.",
+     "“most high” sai dạng so sánh nhất và không hợp với “than”."
+    ]
+   },
+   "id": "T5-515",
+   "level": "B1",
+   "options": [
+    "highest",
+    "more high",
+    "higher",
+    "most high"
+   ],
+   "q": "This savings account offers a ------- interest rate than the basic account.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 1,
+   "cue": "than we expected",
+   "explain": {
+    "correct": "Trạng từ “quickly” tạo so sánh hơn bằng “more quickly” trước “than”.",
+    "distractors": [
+     "“quickly” là dạng gốc, không đủ để so sánh với “than”.",
+     "“most quickly” là so sánh nhất, không đi với “than” trong câu này.",
+     "“quickest” là so sánh nhất, không đi với “than” trong câu này."
+    ]
+   },
+   "id": "T5-516",
+   "level": "B1",
+   "options": [
+    "quickly",
+    "more quickly",
+    "most quickly",
+    "quickest"
+   ],
+   "q": "Our support team answered the complaint ------- than we expected.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 3,
+   "cue": "than the bus stop",
+   "explain": {
+    "correct": "Có “than” so sánh hai địa điểm nên dùng “closer”, so sánh hơn của “close”.",
+    "distractors": [
+     "“close” là dạng gốc, không dùng để so sánh với “than”.",
+     "“closest” là so sánh nhất, không hợp khi chỉ so hai địa điểm.",
+     "Tính từ ngắn “close” thêm “-er”, không dùng “more close”."
+    ]
+   },
+   "id": "T5-517",
+   "level": "B1",
+   "options": [
+    "close",
+    "closest",
+    "more close",
+    "closer"
+   ],
+   "q": "The train station is ------- to our office than the bus stop is.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 2,
+   "cue": "than the salad",
+   "explain": {
+    "correct": "Có “than” so sánh hai món nên dùng “tastier”, đổi “y” thành “i” rồi thêm “-er”.",
+    "distractors": [
+     "“tasty” là dạng gốc, không dùng trong so sánh với “than”.",
+     "“tastiest” là so sánh nhất, không đi với “than” khi so hai món.",
+     "“most tasty” là dạng so sánh nhất, không hợp cấu trúc câu."
+    ]
+   },
+   "id": "T5-518",
+   "level": "B1",
+   "options": [
+    "tasty",
+    "tastiest",
+    "tastier",
+    "most tasty"
+   ],
+   "q": "The soup at this restaurant is ------- than the salad.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 0,
+   "cue": "Of the three ladders",
+   "explain": {
+    "correct": "So sánh trong nhóm ba chiếc thang nên dùng so sánh nhất “safest” sau “the”.",
+    "distractors": [
+     "“safer” là so sánh hơn của hai vật, không hợp nhóm ba chiếc thang.",
+     "“safely” là trạng từ, không đứng trước danh từ “one” như tính từ.",
+     "“safe” là dạng gốc, không diễn tả mức cao nhất trong nhóm ba."
+    ]
+   },
+   "id": "T5-519",
+   "level": "B1",
+   "options": [
+    "safest",
+    "safer",
+    "safely",
+    "safe"
+   ],
+   "q": "Of the three ladders in the storage room, this is the ------- one, so use it for the high shelf.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 1,
+   "cue": "The more carefully we plan",
+   "explain": {
+    "correct": "Cấu trúc “the more …, the …” cần so sánh hơn “more smoothly” cho động từ “run”.",
+    "distractors": [
+     "“smooth” là tính từ, không bổ nghĩa cho động từ “run”.",
+     "“most smoothly” là so sánh nhất, không dùng trong “the more …, the …”.",
+     "“smoothly” là dạng gốc, thiếu dạng so sánh hơn mà cấu trúc đòi hỏi."
+    ]
+   },
+   "id": "T5-520",
+   "level": "B2",
+   "options": [
+    "smooth",
+    "more smoothly",
+    "most smoothly",
+    "smoothly"
+   ],
+   "q": "The more carefully we plan the agenda, the ------- the meeting will run.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 3,
+   "cue": "than the cheaper plan",
+   "explain": {
+    "correct": "Trước danh từ không đếm được “damage” và có “than” nên dùng “more”.",
+    "distractors": [
+     "“many” dùng cho danh từ đếm được số nhiều, không đi với “damage”.",
+     "“most” là mức cao nhất, không đi với “than” trong câu này.",
+     "“much” là dạng gốc, không tạo được so sánh với “than”."
+    ]
+   },
+   "id": "T5-521",
+   "level": "B2",
+   "options": [
+    "many",
+    "most",
+    "much",
+    "more"
+   ],
+   "q": "This insurance plan covers ------- damage than the cheaper plan, including water leaks.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 2,
+   "cue": "than last month",
+   "explain": {
+    "correct": "Có “than last month” so sánh hai thời điểm nên dùng so sánh hơn “faster”.",
+    "distractors": [
+     "“fast” là dạng gốc, không dùng để so sánh với “than”.",
+     "“fastest” là so sánh nhất, không hợp khi so hai tháng.",
+     "Tính từ ngắn “fast” thêm “-er”, không dùng “more fast”."
+    ]
+   },
+   "id": "T5-522",
+   "level": "B2",
+   "options": [
+    "fast",
+    "fastest",
+    "faster",
+    "more fast"
+   ],
+   "q": "Because replies were ------- this month than last month, fewer customers complained.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 0,
+   "cue": "crowded than the later one",
+   "explain": {
+    "correct": "Trước tính từ “crowded” và có “than” nên dùng “less crowded” để chỉ ít đông hơn.",
+    "distractors": [
+     "“least” là mức thấp nhất, không đi với “than” trong câu này.",
+     "“fewer” dùng cho danh từ đếm được, không đứng trước tính từ “crowded”.",
+     "“fewest” dùng cho số lượng đếm được ở mức thấp nhất, không hợp ở đây."
+    ]
+   },
+   "id": "T5-523",
+   "level": "B2",
+   "options": [
+    "less",
+    "least",
+    "fewer",
+    "fewest"
+   ],
+   "q": "Business travelers usually prefer the earlier flight because it is ------- crowded than the later one.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 1,
+   "cue": "is twice as",
+   "explain": {
+    "correct": "Cấu trúc “twice as … as” dùng tính từ nguyên dạng “large” ở giữa.",
+    "distractors": [
+     "“larger” là so sánh hơn, không đứng giữa “as … as”.",
+     "“largest” là so sánh nhất, không hợp cấu trúc “twice as … as”.",
+     "“more large” sai dạng và không dùng trong “as … as”."
+    ]
+   },
+   "id": "T5-524",
+   "level": "B2",
+   "options": [
+    "larger",
+    "large",
+    "largest",
+    "more large"
+   ],
+   "q": "The new hotel is twice as ------- as the old one, with room for two hundred guests.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 3,
+   "cue": "than they did",
+   "explain": {
+    "correct": "Có “than” so sánh với quy định cũ nên dùng “sooner”, so sánh hơn của “soon”.",
+    "distractors": [
+     "“soon” là dạng gốc, không dùng để so sánh với “than”.",
+     "“soonest” là so sánh nhất, không hợp khi so hai cách làm.",
+     "“most soon” sai dạng và là so sánh nhất, không đi với “than”."
+    ]
+   },
+   "id": "T5-525",
+   "level": "B2",
+   "options": [
+    "soon",
+    "soonest",
+    "most soon",
+    "sooner"
+   ],
+   "q": "Workers must report injuries ------- than they did under the old rules, ideally within one hour.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 2,
+   "cue": "Of the four proposals",
+   "explain": {
+    "correct": "So sánh trong nhóm bốn đề xuất nên dùng “least expensive” để chỉ ít tốn kém nhất.",
+    "distractors": [
+     "“less” dùng khi so hai đối tượng, không hợp nhóm bốn đề xuất.",
+     "“fewer” dùng cho danh từ đếm được, không đứng trước tính từ “expensive”.",
+     "“fewest” chỉ số lượng đếm được ít nhất, không bổ nghĩa cho “expensive”."
+    ]
+   },
+   "id": "T5-526",
+   "level": "B2",
+   "options": [
+    "less",
+    "fewer",
+    "least",
+    "fewest"
+   ],
+   "q": "Of the four proposals discussed on Tuesday, the second one was the ------- expensive to implement.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 0,
+   "cue": "than the previous version",
+   "explain": {
+    "correct": "Có “than” so sánh hai phiên bản nên dùng “easier”, đổi “y” thành “i” rồi thêm “-er”.",
+    "distractors": [
+     "“easiest” là so sánh nhất, không đi với “than” khi so hai phiên bản.",
+     "“easy” là dạng gốc, không dùng trong so sánh với “than”.",
+     "“easy” tạo so sánh hơn bằng “easier”, không dùng “more easy”."
+    ]
+   },
+   "id": "T5-527",
+   "level": "B2",
+   "options": [
+    "easier",
+    "easiest",
+    "easy",
+    "more easy"
+   ],
+   "q": "The new banking app is ------- to use than the previous version, especially for transfers.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 3,
+   "cue": "The longer customers wait",
+   "explain": {
+    "correct": "Cấu trúc “the longer …, the …” cần so sánh hơn “more frustrated”.",
+    "distractors": [
+     "“frustrated” là dạng gốc, thiếu dạng so sánh hơn mà cấu trúc đòi hỏi.",
+     "“most frustrated” là so sánh nhất, không dùng trong “the …, the …”.",
+     "“more frustrate” dùng động từ nguyên mẫu, không phải tính từ sau “become”."
+    ]
+   },
+   "id": "T5-528",
+   "level": "B2",
+   "options": [
+    "frustrated",
+    "most frustrated",
+    "more frustrate",
+    "more frustrated"
+   ],
+   "q": "The longer customers wait on hold, the ------- they become with our service.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 1,
+   "cue": "than the room we had",
+   "explain": {
+    "correct": "Có “than” so sánh hai phòng nên dùng so sánh hơn “quieter”.",
+    "distractors": [
+     "“quiet” là dạng gốc, không dùng để so sánh với “than”.",
+     "“quietest” là so sánh nhất, không hợp khi chỉ so hai phòng.",
+     "“quietly” là trạng từ, không làm bổ ngữ tính từ sau “was”."
+    ]
+   },
+   "id": "T5-529",
+   "level": "B2",
+   "options": [
+    "quiet",
+    "quieter",
+    "quietest",
+    "quietly"
+   ],
+   "q": "Our room on the tenth floor was ------- than the room we had last year.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 2,
+   "cue": "than the standard policy",
+   "explain": {
+    "correct": "Có “than” so sánh hai chính sách nên dùng “better”, dạng so sánh hơn bất quy tắc của “good”.",
+    "distractors": [
+     "“good” là dạng gốc, không dùng trong so sánh với “than”.",
+     "“best” là so sánh nhất, không đi với “than” khi so hai chính sách.",
+     "“good” không tạo so sánh hơn bằng “more good” mà dùng “better”."
+    ]
+   },
+   "id": "T5-530",
+   "level": "B2",
+   "options": [
+    "good",
+    "best",
+    "better",
+    "more good"
+   ],
+   "q": "This policy is ------- for small businesses than the standard policy because it includes legal support.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 0,
+   "cue": "Safety training is becoming",
+   "explain": {
+    "correct": "Cấu trúc “more and more” diễn tả mức độ quan trọng tăng dần theo thời gian.",
+    "distractors": [
+     "“most and most” không phải cấu trúc chỉ sự tăng dần trong tiếng Anh.",
+     "“more and most” trộn hai dạng so sánh nên không đúng cấu trúc.",
+     "“much and much” không dùng để chỉ mức độ tăng dần trước tính từ."
+    ]
+   },
+   "id": "T5-531",
+   "level": "B2",
+   "options": [
+    "more and more",
+    "most and most",
+    "more and most",
+    "much and much"
+   ],
+   "q": "Safety training is becoming ------- important as new machines are introduced.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 3,
+   "cue": "than the connecting flight",
+   "explain": {
+    "correct": "Sau “costs considerably” và trước “than” cần “more” để chỉ chi phí cao hơn.",
+    "distractors": [
+     "“many” dùng cho danh từ đếm được, không đứng sau “costs” theo cách này.",
+     "“most” là mức cao nhất, không đi với “than” trong câu này.",
+     "“much” là dạng gốc, không tạo được so sánh với “than”."
+    ]
+   },
+   "id": "T5-532",
+   "level": "C1",
+   "options": [
+    "many",
+    "most",
+    "much",
+    "more"
+   ],
+   "q": "Although the direct flight costs considerably ------- than the connecting flight, it saves the sales team nearly three hours.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 1,
+   "cue": "than the one shown",
+   "explain": {
+    "correct": "Có “than” so sánh phòng thật với phòng trong ảnh nên dùng so sánh hơn “smaller”.",
+    "distractors": [
+     "“small” là dạng gốc, không dùng để so sánh với “than”.",
+     "“smallest” là so sánh nhất, không hợp khi so hai phòng.",
+     "Tính từ ngắn “small” thêm “-er”, không dùng “more small”."
+    ]
+   },
+   "id": "T5-533",
+   "level": "C1",
+   "options": [
+    "small",
+    "smaller",
+    "smallest",
+    "more small"
+   ],
+   "q": "The manager apologized because the banquet room was ------- than the one shown in the photos, leaving little space for the stage.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 2,
+   "cue": "fees than those who",
+   "explain": {
+    "correct": "Có “than” so sánh hai nhóm khách hàng nên dùng so sánh hơn “lower” trước “fees”.",
+    "distractors": [
+     "“low” là dạng gốc, không dùng trong so sánh với “than”.",
+     "“lowest” là so sánh nhất, không hợp khi so hai nhóm khách hàng.",
+     "Tính từ ngắn “low” thêm “-er”, không dùng “more low”."
+    ]
+   },
+   "id": "T5-534",
+   "level": "C1",
+   "options": [
+    "low",
+    "lowest",
+    "lower",
+    "more low"
+   ],
+   "q": "Customers who keep a higher balance pay ------- fees than those who use only basic services.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 0,
+   "cue": "than the downtown office",
+   "explain": {
+    "correct": "Trạng từ “efficiently” tạo so sánh hơn bằng “more efficiently” trước “than”.",
+    "distractors": [
+     "“most efficiently” là so sánh nhất, không đi với “than” trong câu này.",
+     "“efficient” là tính từ, không bổ nghĩa cho động từ “resolved”.",
+     "“more efficient” là tính từ so sánh hơn, không bổ nghĩa cho “resolved”."
+    ]
+   },
+   "id": "T5-535",
+   "level": "C1",
+   "options": [
+    "more efficiently",
+    "most efficiently",
+    "efficient",
+    "more efficient"
+   ],
+   "q": "No other branch resolved complaints ------- than the downtown office did during the holiday season.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 3,
+   "cue": "than the system it replaced",
+   "explain": {
+    "correct": "Trước tính từ dài “effective” và có “than” nên dùng “more effective”.",
+    "distractors": [
+     "“most” tạo so sánh nhất, không đi với “than” khi so hai hệ thống.",
+     "“much” không đứng trước “effective” để tạo so sánh hơn trong câu này.",
+     "“many” dùng cho danh từ đếm được, không bổ nghĩa cho tính từ “effective”."
+    ]
+   },
+   "id": "T5-536",
+   "level": "C1",
+   "options": [
+    "most",
+    "much",
+    "many",
+    "more"
+   ],
+   "q": "The new ventilation system is ------- effective at removing dust than the system it replaced, according to last month's inspection.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 1,
+   "cue": "number of departments than",
+   "explain": {
+    "correct": "Có “than” so sánh hai kỳ rà soát nên dùng so sánh hơn “greater” trước “number”.",
+    "distractors": [
+     "“great” là dạng gốc, không dùng trong so sánh với “than”.",
+     "“greatest” là so sánh nhất, không hợp khi so hai kỳ rà soát.",
+     "Tính từ ngắn “great” thêm “-er”, không dùng “more great”."
+    ]
+   },
+   "id": "T5-537",
+   "level": "C1",
+   "options": [
+    "great",
+    "greater",
+    "greatest",
+    "more great"
+   ],
+   "q": "Because the quarterly review includes a ------- number of departments than last year's review, it will need a larger room.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 2,
+   "cue": "Of all the plans",
+   "explain": {
+    "correct": "“Of all the plans” chỉ toàn bộ nhóm nên dùng so sánh nhất “highest” sau “the”.",
+    "distractors": [
+     "“high” là dạng gốc, không diễn tả mức cao nhất trong cả nhóm.",
+     "“higher” là so sánh hơn của hai đối tượng, không hợp “of all”.",
+     "“more high” sai dạng và không phải so sánh nhất của “high”."
+    ]
+   },
+   "id": "T5-538",
+   "level": "C1",
+   "options": [
+    "high",
+    "higher",
+    "highest",
+    "more high"
+   ],
+   "q": "Of all the plans the consultant compared, the one with the ------- deductible also had the lowest monthly premium.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 0,
+   "cue": "The earlier we book",
+   "explain": {
+    "correct": "Cấu trúc “the earlier …, the …” cần so sánh hơn “wider” trước “choice”.",
+    "distractors": [
+     "“widest” là so sánh nhất, không dùng trong “the …, the …”.",
+     "“wide” là dạng gốc, thiếu dạng so sánh hơn mà cấu trúc đòi hỏi.",
+     "Tính từ ngắn “wide” thêm “-er”, không dùng “more wide”."
+    ]
+   },
+   "id": "T5-539",
+   "level": "C1",
+   "options": [
+    "wider",
+    "widest",
+    "wide",
+    "more wide"
+   ],
+   "q": "The earlier we book the conference venue, the ------- choice of rooms we will have.",
+   "skill": "comparison"
+  },
+  {
+   "answer": 3,
+   "cue": "since the factory opened",
+   "explain": {
+    "correct": "So sánh với mọi sự cố từ khi nhà máy mở nên dùng “worst”, so sánh nhất bất quy tắc của “bad”.",
+    "distractors": [
+     "“bad” là dạng gốc, không diễn tả mức tệ nhất trong cả giai đoạn.",
+     "“worse” là so sánh hơn của hai đối tượng, không hợp với “the … since”.",
+     "“bad” không tạo so sánh bằng “more bad” mà dùng “worse” và “worst”."
+    ]
+   },
+   "id": "T5-540",
+   "level": "C1",
+   "options": [
+    "bad",
+    "worse",
+    "more bad",
+    "worst"
+   ],
+   "q": "That was the ------- safety incident the company had experienced since the factory opened.",
+   "skill": "comparison"
+  }
+ ]
+}

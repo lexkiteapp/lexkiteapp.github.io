@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-751",
+   "level": "B1",
+   "skill": "determiner-article",
+   "q": "It was such ------- useful workshop that several managers asked for a second session.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "these"
+   ],
+   "answer": 0,
+   "cue": "useful workshop that several managers",
+   "explain": {
+    "correct": "Sau “such” dùng “a” trước “useful” vì từ này bắt đầu bằng âm /j/.",
+    "distractors": [
+     "“an” chỉ dùng trước âm nguyên âm, còn “useful” bắt đầu bằng âm /j/.",
+     "“the” không đi trong cấu trúc “such a + danh từ” ở câu này.",
+     "“these” đi với danh từ số nhiều, không hợp “workshop” số ít."
+    ]
+   }
+  },
+  {
+   "id": "T5-752",
+   "level": "B1",
+   "skill": "determiner-article",
+   "q": "Ms. Lee was hired as ------- accountant for the finance team last month.",
+   "options": [
+    "a",
+    "an",
+    "these",
+    "other"
+   ],
+   "answer": 1,
+   "cue": "accountant for the finance team",
+   "explain": {
+    "correct": "Nghề nghiệp số ít “accountant” bắt đầu bằng nguyên âm nên dùng “an”.",
+    "distractors": [
+     "“a” không đứng trước âm nguyên âm đầu của “accountant”.",
+     "“these” đi với danh từ số nhiều, không hợp “accountant” số ít.",
+     "“other accountant” thiếu từ hạn định phía trước nên sai."
+    ]
+   }
+  },
+  {
+   "id": "T5-753",
+   "level": "B2",
+   "skill": "determiner-article",
+   "q": "Of all the applicants interviewed this week, Mr. Park is ------- most experienced candidate for the sales role.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "these"
+   ],
+   "answer": 2,
+   "cue": "most experienced candidate for",
+   "explain": {
+    "correct": "Trước so sánh nhất “most experienced” phải dùng mạo từ “the”.",
+    "distractors": [
+     "“a” không dùng trước dạng so sánh nhất “most experienced”.",
+     "“an” không dùng trước dạng so sánh nhất “most experienced”.",
+     "“these” đi với danh từ số nhiều, không hợp “candidate” số ít."
+    ]
+   }
+  },
+  {
+   "id": "T5-754",
+   "level": "B1",
+   "skill": "determiner-article",
+   "q": "Please sign ------- reports on my desk before the clients arrive this afternoon.",
+   "options": [
+    "this",
+    "another",
+    "an",
+    "these"
+   ],
+   "answer": 3,
+   "cue": "reports on my desk",
+   "explain": {
+    "correct": "“reports” số nhiều ở gần người nói nên dùng “these”.",
+    "distractors": [
+     "“this” đi với danh từ số ít, không hợp “reports” số nhiều.",
+     "“another” đi với danh từ số ít, không hợp “reports” số nhiều.",
+     "“an” đi với danh từ số ít bắt đầu bằng nguyên âm, sai ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-755",
+   "level": "B2",
+   "skill": "determiner-article",
+   "q": "Some invoices have been approved, but ------- invoices still need a manager's signature.",
+   "options": [
+    "other",
+    "another",
+    "this",
+    "an"
+   ],
+   "answer": 0,
+   "cue": "Some invoices have been approved",
+   "explain": {
+    "correct": "“other” + danh từ số nhiều chỉ những hóa đơn còn lại chưa duyệt.",
+    "distractors": [
+     "“another” đi với danh từ số ít, không hợp “invoices” số nhiều.",
+     "“this” đi với danh từ số ít, không hợp “invoices” số nhiều.",
+     "“an” đi với danh từ số ít, không hợp “invoices” số nhiều."
+    ]
+   }
+  },
+  {
+   "id": "T5-756",
+   "level": "B1",
+   "skill": "determiner-article",
+   "q": "The company does not have ------- vacancies in the marketing department at present.",
+   "options": [
+    "some",
+    "any",
+    "another",
+    "this"
+   ],
+   "answer": 1,
+   "cue": "does not have ------- vacancies",
+   "explain": {
+    "correct": "Trong câu phủ định “does not have”, dùng “any” trước danh từ số nhiều.",
+    "distractors": [
+     "“some” thường dùng trong câu khẳng định, không hợp phủ định này.",
+     "“another” đi với danh từ số ít, không hợp “vacancies” số nhiều.",
+     "“this” đi với danh từ số ít, không hợp “vacancies” số nhiều."
+    ]
+   }
+  },
+  {
+   "id": "T5-757",
+   "level": "B2",
+   "skill": "determiner-article",
+   "q": "One more guest has just arrived, so please bring ------- chair into the meeting room.",
+   "options": [
+    "other",
+    "these",
+    "another",
+    "those"
+   ],
+   "answer": 2,
+   "cue": "One more guest has just arrived",
+   "explain": {
+    "correct": "Thêm một khách nên cần “another chair”, tức một ghế nữa.",
+    "distractors": [
+     "“other chair” thiếu “the” phía trước nên không đứng được ở đây.",
+     "“these” đi với danh từ số nhiều, không hợp “chair” số ít.",
+     "“those” đi với danh từ số nhiều, không hợp “chair” số ít."
+    ]
+   }
+  },
+  {
+   "id": "T5-758",
+   "level": "C1",
+   "skill": "determiner-article",
+   "q": "Because the main hall is being renovated, ------- only room large enough for the conference is on the third floor.",
+   "options": [
+    "a",
+    "an",
+    "these",
+    "the"
+   ],
+   "answer": 3,
+   "cue": "only room large enough",
+   "explain": {
+    "correct": "Cụm “the only” chỉ phòng duy nhất đủ lớn cho hội nghị.",
+    "distractors": [
+     "“a only room” sai vì “only” chỉ sự duy nhất cần “the”.",
+     "“an only room” sai vì “only” chỉ sự duy nhất cần “the”.",
+     "“these” đi với danh từ số nhiều, không hợp “room” số ít."
+    ]
+   }
+  },
+  {
+   "id": "T5-759",
+   "level": "B1",
+   "skill": "determiner-article",
+   "q": "Applicants for the position should have ------- university degree in business or a related field.",
+   "options": [
+    "a",
+    "an",
+    "these",
+    "other"
+   ],
+   "answer": 0,
+   "cue": "university degree in business",
+   "explain": {
+    "correct": "“university” bắt đầu bằng âm /j/ nên dùng “a”, không dùng “an”.",
+    "distractors": [
+     "“university” bắt đầu bằng âm /j/ nên không dùng “an”.",
+     "“these” đi với danh từ số nhiều, không hợp “degree” số ít.",
+     "“other university degree” thiếu từ hạn định phía trước nên sai."
+    ]
+   }
+  },
+  {
+   "id": "T5-760",
+   "level": "B2",
+   "skill": "determiner-article",
+   "q": "------- morning's training session will focus on handling difficult customer calls.",
+   "options": [
+    "These",
+    "This",
+    "Another",
+    "An"
+   ],
+   "answer": 1,
+   "cue": "training session will focus on",
+   "explain": {
+    "correct": "“This morning's” chỉ buổi đào tạo của sáng nay, danh từ số ít.",
+    "distractors": [
+     "“These morning's” sai vì “morning” ở đây là số ít.",
+     "“Another morning's” không chỉ đúng buổi sáng cụ thể hôm nay.",
+     "“An morning's” sai cả âm đầu lẫn cách dùng sở hữu."
+    ]
+   }
+  },
+  {
+   "id": "T5-761",
+   "level": "B2",
+   "skill": "determiner-article",
+   "q": "We leased an office near the station in May, and ------- office will open to clients next week.",
+   "options": [
+    "A",
+    "An",
+    "The",
+    "These"
+   ],
+   "answer": 2,
+   "cue": "leased an office near the station",
+   "explain": {
+    "correct": "Văn phòng đã nhắc ở vế trước nên lần nhắc lại dùng “The”.",
+    "distractors": [
+     "“A office” sai vì “office” bắt đầu bằng âm nguyên âm.",
+     "“An office” sẽ giới thiệu văn phòng mới, không phải văn phòng đã nhắc.",
+     "“These” đi với danh từ số nhiều, không hợp “office” số ít."
+    ]
+   }
+  },
+  {
+   "id": "T5-762",
+   "level": "C1",
+   "skill": "determiner-article",
+   "q": "The seminar was such ------- informative event that attendees requested the slides immediately afterward.",
+   "options": [
+    "a",
+    "the",
+    "these",
+    "an"
+   ],
+   "answer": 3,
+   "cue": "informative event that attendees requested",
+   "explain": {
+    "correct": "Sau “such” dùng “an” trước “informative” bắt đầu bằng nguyên âm.",
+    "distractors": [
+     "“a” không đứng trước âm nguyên âm đầu của “informative”.",
+     "“the” không đi trong cấu trúc “such an + danh từ” ở câu này.",
+     "“these” đi với danh từ số nhiều, không hợp “event” số ít."
+    ]
+   }
+  },
+  {
+   "id": "T5-763",
+   "level": "B1",
+   "skill": "determiner-article",
+   "q": "The firm is offering ------- one-day course on workplace safety next Friday.",
+   "options": [
+    "a",
+    "an",
+    "these",
+    "other"
+   ],
+   "answer": 0,
+   "cue": "one-day course on workplace safety",
+   "explain": {
+    "correct": "“one-day” bắt đầu bằng âm /w/ nên dùng “a”, không dùng “an”.",
+    "distractors": [
+     "“one” bắt đầu bằng âm /w/ nên không dùng “an”.",
+     "“these” đi với danh từ số nhiều, không hợp “course” số ít.",
+     "“other one-day course” thiếu từ hạn định phía trước nên sai."
+    ]
+   }
+  },
+  {
+   "id": "T5-764",
+   "level": "B2",
+   "skill": "determiner-article",
+   "q": "If you notice ------- problem with the office printer, please contact the support team right away.",
+   "options": [
+    "other",
+    "any",
+    "these",
+    "an"
+   ],
+   "answer": 1,
+   "cue": "problem with the office printer",
+   "explain": {
+    "correct": "Trong câu điều kiện, “any problem” nghĩa là bất kỳ sự cố nào.",
+    "distractors": [
+     "“other problem” thiếu “the” phía trước nên không đứng được ở đây.",
+     "“these” đi với danh từ số nhiều, không hợp “problem” số ít.",
+     "“an problem” sai vì “problem” bắt đầu bằng phụ âm."
+    ]
+   }
+  },
+  {
+   "id": "T5-765",
+   "level": "C1",
+   "skill": "determiner-article",
+   "q": "Both branches charge ------- same fee for express delivery, regardless of the order size.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "these"
+   ],
+   "answer": 2,
+   "cue": "same fee for express delivery",
+   "explain": {
+    "correct": "Cụm cố định “the same” chỉ mức phí giống nhau ở hai chi nhánh.",
+    "distractors": [
+     "“a same fee” sai vì “same” luôn đi với “the”.",
+     "“an same fee” sai vì “same” luôn đi với “the”.",
+     "“these” đi với danh từ số nhiều, không hợp “fee” số ít."
+    ]
+   }
+  },
+  {
+   "id": "T5-766",
+   "level": "B1",
+   "skill": "determiner-article",
+   "q": "New employees must attend ------- hour-long orientation before they receive their login details.",
+   "options": [
+    "a",
+    "these",
+    "other",
+    "an"
+   ],
+   "answer": 3,
+   "cue": "hour-long orientation before they receive",
+   "explain": {
+    "correct": "“hour-long” bắt đầu bằng âm nguyên âm nên dùng “an”.",
+    "distractors": [
+     "“hour” có âm h câm, bắt đầu bằng nguyên âm nên không dùng “a”.",
+     "“these” đi với danh từ số nhiều, không hợp “orientation” số ít.",
+     "“other hour-long orientation” thiếu từ hạn định phía trước."
+    ]
+   }
+  },
+  {
+   "id": "T5-767",
+   "level": "B2",
+   "skill": "determiner-article",
+   "q": "------- days, many customers compare prices online before visiting a store in person.",
+   "options": [
+    "These",
+    "This",
+    "Another",
+    "An"
+   ],
+   "answer": 0,
+   "cue": "many customers compare prices online",
+   "explain": {
+    "correct": "Cụm “These days” nghĩa là dạo này, ngày nay.",
+    "distractors": [
+     "“This days” sai vì “days” là danh từ số nhiều.",
+     "“Another days” sai vì “another” đi với danh từ số ít.",
+     "“An days” sai vì “days” là danh từ số nhiều."
+    ]
+   }
+  },
+  {
+   "id": "T5-768",
+   "level": "C1",
+   "skill": "determiner-article",
+   "q": "Because the elevator parts arrived late, the office renovation will need ------- two weeks to finish.",
+   "options": [
+    "other",
+    "another",
+    "a",
+    "an"
+   ],
+   "answer": 1,
+   "cue": "two weeks to finish",
+   "explain": {
+    "correct": "“another two weeks” nghĩa là thêm hai tuần nữa để hoàn thành.",
+    "distractors": [
+     "“other two weeks” không diễn đạt nghĩa thêm hai tuần nữa.",
+     "“a two weeks” sai vì “two weeks” là số nhiều.",
+     "“an two weeks” sai vì “two weeks” là số nhiều."
+    ]
+   }
+  },
+  {
+   "id": "T5-769",
+   "level": "B1",
+   "skill": "determiner-article",
+   "q": "Please read ------- first page of the contract carefully before you sign it.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "these"
+   ],
+   "answer": 2,
+   "cue": "first page of the contract",
+   "explain": {
+    "correct": "Trước số thứ tự “first” chỉ trang xác định, dùng “the”.",
+    "distractors": [
+     "Trang đầu tiên xác định của hợp đồng cần “the”, không dùng “a”.",
+     "“an first page” sai âm đầu và sai cách dùng với số thứ tự.",
+     "“these” đi với danh từ số nhiều, không hợp “page” số ít."
+    ]
+   }
+  },
+  {
+   "id": "T5-770",
+   "level": "B2",
+   "skill": "determiner-article",
+   "q": "Before we close the meeting, does anyone have ------- other questions about the new schedule?",
+   "options": [
+    "an",
+    "this",
+    "another",
+    "any"
+   ],
+   "answer": 3,
+   "cue": "other questions about the new schedule",
+   "explain": {
+    "correct": "Trong câu hỏi, “any other questions” hỏi còn câu hỏi nào khác không.",
+    "distractors": [
+     "“an” đi với danh từ số ít, không hợp “questions” số nhiều.",
+     "“this” đi với danh từ số ít, không hợp “questions” số nhiều.",
+     "“another” đi với danh từ số ít, không hợp “questions” số nhiều."
+    ]
+   }
+  },
+  {
+   "id": "T5-771",
+   "level": "C1",
+   "skill": "determiner-article",
+   "q": "Of the two interview rooms, one is reserved for the morning, and ------- is available after lunch.",
+   "options": [
+    "the other",
+    "other",
+    "these",
+    "an"
+   ],
+   "answer": 0,
+   "cue": "Of the two interview rooms",
+   "explain": {
+    "correct": "Trong hai phòng, phòng còn lại được gọi là “the other”.",
+    "distractors": [
+     "“other” đứng một mình thiếu “the” để chỉ phòng còn lại.",
+     "“these is” sai hòa hợp vì “these” là số nhiều.",
+     "“an” không đứng một mình làm chủ ngữ trong câu này."
+    ]
+   }
+  },
+  {
+   "id": "T5-772",
+   "level": "B2",
+   "skill": "determiner-article",
+   "q": "After retiring, Mr. Gomez began working as ------- consultant for several small retailers.",
+   "options": [
+    "an",
+    "a",
+    "these",
+    "other"
+   ],
+   "answer": 1,
+   "cue": "working as ------- consultant",
+   "explain": {
+    "correct": "Nghề nghiệp số ít “consultant” bắt đầu bằng phụ âm nên dùng “a”.",
+    "distractors": [
+     "“consultant” bắt đầu bằng phụ âm nên không dùng “an”.",
+     "“these” đi với danh từ số nhiều, không hợp “consultant” số ít.",
+     "“other consultant” thiếu từ hạn định phía trước nên sai."
+    ]
+   }
+  },
+  {
+   "id": "T5-773",
+   "level": "C1",
+   "skill": "determiner-article",
+   "q": "What ------- excellent opportunity this internship is for recent graduates!",
+   "options": [
+    "a",
+    "the",
+    "an",
+    "these"
+   ],
+   "answer": 2,
+   "cue": "excellent opportunity this internship",
+   "explain": {
+    "correct": "Cấu trúc cảm thán “What an” đi trước danh từ số ít bắt đầu bằng nguyên âm.",
+    "distractors": [
+     "“a” không đứng trước âm nguyên âm đầu của “excellent”.",
+     "“the” không đi trong cấu trúc cảm thán “What an + danh từ”.",
+     "“these” đi với danh từ số nhiều, không hợp “opportunity” số ít."
+    ]
+   }
+  },
+  {
+   "id": "T5-774",
+   "level": "B1",
+   "skill": "determiner-article",
+   "q": "------- laptop on the counter is the model included in this week's promotion.",
+   "options": [
+    "These",
+    "Those",
+    "An",
+    "This"
+   ],
+   "answer": 3,
+   "cue": "laptop on the counter",
+   "explain": {
+    "correct": "Chiếc laptop số ít ở gần, trên quầy, nên dùng “This”.",
+    "distractors": [
+     "“These” đi với danh từ số nhiều, không hợp “laptop” số ít.",
+     "“Those” đi với danh từ số nhiều, không hợp “laptop” số ít.",
+     "“An laptop” sai vì “laptop” bắt đầu bằng phụ âm."
+    ]
+   }
+  },
+  {
+   "id": "T5-775",
+   "level": "B2",
+   "skill": "determiner-article",
+   "q": "The sales team has finished its report, but ------- departments have not submitted theirs yet.",
+   "options": [
+    "other",
+    "another",
+    "this",
+    "an"
+   ],
+   "answer": 0,
+   "cue": "have not submitted theirs yet",
+   "explain": {
+    "correct": "“other departments” chỉ các phòng ban còn lại chưa nộp báo cáo.",
+    "distractors": [
+     "“another” đi với danh từ số ít, không hợp “departments” số nhiều.",
+     "“this” đi với danh từ số ít, không hợp “departments” số nhiều.",
+     "“an” đi với danh từ số ít, không hợp “departments” số nhiều."
+    ]
+   }
+  },
+  {
+   "id": "T5-776",
+   "level": "C1",
+   "skill": "determiner-article",
+   "q": "The new software is not ------- more expensive than the previous version, despite its extra features.",
+   "options": [
+    "some",
+    "any",
+    "another",
+    "this"
+   ],
+   "answer": 1,
+   "cue": "more expensive than the previous version",
+   "explain": {
+    "correct": "Cấu trúc “not any more expensive” nghĩa là không đắt hơn chút nào.",
+    "distractors": [
+     "“not some more expensive” không đúng cấu trúc so sánh phủ định.",
+     "“another more expensive” không đúng cấu trúc so sánh.",
+     "“this more expensive” không đúng cấu trúc so sánh ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-777",
+   "level": "B2",
+   "skill": "determiner-article",
+   "q": "Among the three advertising designs, the second one received ------- highest rating from customers.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "these"
+   ],
+   "answer": 2,
+   "cue": "highest rating from customers",
+   "explain": {
+    "correct": "Trước so sánh nhất “highest” phải dùng mạo từ “the”.",
+    "distractors": [
+     "“a” không dùng trước dạng so sánh nhất “highest”.",
+     "“an” không dùng trước dạng so sánh nhất “highest”.",
+     "“these” đi với danh từ số nhiều, không hợp “rating” số ít."
+    ]
+   }
+  },
+  {
+   "id": "T5-778",
+   "level": "B2",
+   "skill": "determiner-article",
+   "q": "Customers can track their orders at ------- time through the mobile app, day or night.",
+   "options": [
+    "some",
+    "another",
+    "this",
+    "any"
+   ],
+   "answer": 3,
+   "cue": "track their orders at",
+   "explain": {
+    "correct": "Cụm “at any time” nghĩa là bất cứ lúc nào, cả ngày lẫn đêm.",
+    "distractors": [
+     "“at some time” chỉ một lúc nào đó, không phải bất cứ lúc nào.",
+     "“at another time” nghĩa là vào dịp khác, sai ý câu này.",
+     "“at this time” chỉ thời điểm này, không phải bất cứ lúc nào."
+    ]
+   }
+  },
+  {
+   "id": "T5-779",
+   "level": "C1",
+   "skill": "determiner-article",
+   "q": "Because the front desk handles confidential documents, we are looking for ------- honest and hardworking assistant who can start immediately.",
+   "options": [
+    "an",
+    "a",
+    "these",
+    "other"
+   ],
+   "answer": 0,
+   "cue": "honest and hardworking assistant",
+   "explain": {
+    "correct": "“honest” bắt đầu bằng âm nguyên âm nên dùng “an”.",
+    "distractors": [
+     "“honest” có âm h câm, bắt đầu bằng nguyên âm nên không dùng “a”.",
+     "“these” đi với danh từ số nhiều, không hợp “assistant” số ít.",
+     "“other honest assistant” thiếu từ hạn định phía trước nên sai."
+    ]
+   }
+  },
+  {
+   "id": "T5-780",
+   "level": "C1",
+   "skill": "determiner-article",
+   "q": "------- employees who completed the advanced course will receive certificates at Friday's ceremony.",
+   "options": [
+    "This",
+    "These",
+    "Another",
+    "An"
+   ],
+   "answer": 1,
+   "cue": "employees who completed the advanced course",
+   "explain": {
+    "correct": "“These employees” chỉ nhóm nhân viên số nhiều đã hoàn thành khóa học.",
+    "distractors": [
+     "“This” đi với danh từ số ít, không hợp “employees” số nhiều.",
+     "“Another” đi với danh từ số ít, không hợp “employees” số nhiều.",
+     "“An” đi với danh từ số ít, không hợp “employees” số nhiều."
+    ]
+   }
+  }
+ ]
+}

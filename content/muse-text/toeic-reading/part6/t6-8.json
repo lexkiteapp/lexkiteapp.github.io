@@ -1,0 +1,449 @@
+{
+ "texts": [
+  {
+   "id": "T6-056",
+   "kind": "article",
+   "level": "B1",
+   "questions": [
+    {
+     "answer": 0,
+     "blank": 1,
+     "cue": "Classes scheduled for Saturday",
+     "explain": {
+      "correct": "\"Classes\" là danh từ số nhiều và việc chuyển đã được sắp xếp, nên dùng \"have been moved\".",
+      "distractors": [
+       "\"has been moved\" dùng cho chủ ngữ số ít, không hợp với \"Classes\".",
+       "\"moving\" đứng một mình không tạo thành động từ hoàn chỉnh ở đây.",
+       "\"move\" ở hiện tại đơn không diễn tả việc lớp đã được chuyển đi."
+      ]
+     },
+     "options": [
+      "have been moved",
+      "has been moved",
+      "moving",
+      "move"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 2,
+     "cue": "visitors are asked not to enter",
+     "explain": {
+      "correct": "Thiết bị nặng quanh lối vào giải thích vì sao khách được yêu cầu tránh khu vực đỗ xe.",
+      "distractors": [
+       "Lớp nấu ăn mới không liên quan tới yêu cầu tránh khu vực đỗ xe.",
+       "Thanh toán qua ứng dụng không giải thích được câu tiếp theo.",
+       "Phòng thay đồ được sơn lại không nối mạch với việc sửa chữa."
+      ]
+     },
+     "options": [
+      "The center will offer a new cooking class next month.",
+      "Heavy equipment will be used around the building entrance.",
+      "Members can now pay their fees through a mobile app.",
+      "The school gym has recently painted its changing rooms."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 2,
+     "blank": 3,
+     "cue": "repairs take longer",
+     "explain": {
+      "correct": "Sau tính từ so sánh \"longer\" phải dùng \"than\" để so với kế hoạch.",
+      "distractors": [
+       "\"then\" chỉ thời gian tiếp theo, không dùng trong so sánh hơn.",
+       "\"that\" không đứng sau \"longer\" trong cấu trúc so sánh này.",
+       "\"as\" dùng trong so sánh bằng, không hợp với \"longer\"."
+      ]
+     },
+     "options": [
+      "then",
+      "that",
+      "than",
+      "as"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 4,
+     "cue": "for their patience",
+     "explain": {
+      "correct": "\"during\" đi với danh từ \"the short closure\" để chỉ trong thời gian đóng cửa.",
+      "distractors": [
+       "\"while\" cần một mệnh đề có động từ, không đi thẳng với danh từ.",
+       "\"since\" chỉ mốc bắt đầu, không diễn tả suốt thời gian đóng cửa.",
+       "\"between\" cần hai mốc hoặc hai vật, không hợp ở đây."
+      ]
+     },
+     "options": [
+      "while",
+      "since",
+      "between",
+      "during"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "The community center on Maple Street will close this weekend while workers repair the roof above the main hall. Classes scheduled for Saturday and Sunday -----(1)----- to the school gym across the road. Members who booked a room will receive a new time by email before Friday evening.\n\n-----(2)-----. For this reason, visitors are asked not to enter the parking area while the work is under way. The children's reading room will also remain closed until the ceiling has been checked.\n\nThe center expects to reopen on Monday morning. Staff will post an update on the notice board if the repairs take longer -----(3)----- planned. Anyone with questions can call the front desk during normal hours. We thank local residents for their patience -----(4)----- the short closure.",
+   "title": "Community Center Closed for Repairs"
+  },
+  {
+   "id": "T6-057",
+   "kind": "memo",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 1,
+     "blank": 1,
+     "cue": "reserved a corner booth",
+     "explain": {
+      "correct": "\"near the main entrance\" nghĩa là gần lối vào chính, giúp khách dễ tìm gian hàng.",
+      "distractors": [
+       "\"between\" cần hai vật ở hai phía, câu chỉ nhắc một lối vào.",
+       "\"among\" dùng khi ở giữa nhiều vật, không hợp với một lối vào.",
+       "\"through\" nghĩa là xuyên qua, không chỉ vị trí gần lối vào."
+      ]
+     },
+     "options": [
+      "between",
+      "near",
+      "among",
+      "through"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 2,
+     "cue": "Please send your preferred dates",
+     "explain": {
+      "correct": "Việc mỗi phòng cử hai nhân viên trực gian hàng nối đúng với yêu cầu gửi ngày mong muốn.",
+      "distractors": [
+       "Sảnh được sơn lại không liên quan tới lịch trực gian hàng.",
+       "Phí đỗ xe của khách không giải thích việc gửi ngày trực.",
+       "Màu ghế mới không nối mạch với việc sắp xếp nhân viên."
+      ]
+     },
+     "options": [
+      "The exhibition hall has recently repainted its main lobby.",
+      "Visitors will be charged a small fee for parking.",
+      "Each department is asked to provide two employees for booth duty.",
+      "Our new office chairs are available in four colours."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 3,
+     "blank": 3,
+     "cue": "must arrive at the hall",
+     "explain": {
+      "correct": "Mẫu hàng phải tới trước ngày hội chợ mở cửa, nên dùng \"before\".",
+      "distractors": [
+       "\"since\" chỉ từ một mốc quá khứ, không hợp yêu cầu chuẩn bị này.",
+       "\"until\" không đi với \"one day\" theo nghĩa trước một ngày.",
+       "\"during\" cần danh từ chỉ sự kiện, không đi với mệnh đề \"the fair opens\"."
+      ]
+     },
+     "options": [
+      "since",
+      "until",
+      "during",
+      "before"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 4,
+     "cue": "conversations will lead",
+     "explain": {
+      "correct": "Cụm cố định \"lead to\" nghĩa là dẫn tới kết quả là các đơn hàng mới.",
+      "distractors": [
+       "\"lead for\" không phải cụm đúng để chỉ kết quả đạt được.",
+       "\"lead at\" không diễn tả việc dẫn tới đơn hàng mới.",
+       "\"lead with\" nghĩa là mở đầu bằng điều gì, không hợp ở đây."
+      ]
+     },
+     "options": [
+      "to",
+      "for",
+      "at",
+      "with"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Our company will take part in the regional trade fair at the Northgate Exhibition Hall next month. The marketing team has reserved a corner booth -----(1)----- the main entrance so that visitors can find us easily. Three product lines will be displayed, including the new range of office chairs.\n\n-----(2)-----. Please send your preferred dates to the team leader by Thursday so that the schedule can be completed before the end of the week. Staff on duty will receive a short briefing on the products and prices.\n\nSamples and printed catalogues must arrive at the hall one day -----(3)----- the fair opens. Anyone who needs transport for equipment should book a van through the office manager. We expect the event to attract buyers from across the region and hope that the conversations will lead -----(4)----- new orders in the following months.",
+   "title": "Regional Trade Fair Booth Planning"
+  },
+  {
+   "id": "T6-058",
+   "kind": "advertisement",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 2,
+     "blank": 1,
+     "cue": "complete the short online form",
+     "explain": {
+      "correct": "Câu nói tham gia rất dễ nối đúng với hướng dẫn điền biểu mẫu trực tuyến ngắn.",
+      "distractors": [
+       "Giờ mở cửa thứ Bảy không liên quan tới cách giới thiệu ứng viên.",
+       "Cuộc họp an toàn không giải thích bước điền biểu mẫu tiếp theo.",
+       "Buổi dã ngoại của công ty không nối mạch với chương trình giới thiệu."
+      ]
+     },
+     "options": [
+      "The customer service office is open on Saturday mornings.",
+      "All employees must attend a safety meeting on Friday.",
+      "Taking part is easy and takes only a few minutes.",
+      "Our company picnic will be held in the park this year."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 3,
+     "blank": 2,
+     "cue": "and be comfortable",
+     "explain": {
+      "correct": "Sau \"comfortable\" dùng dạng \"using\" để nói thoải mái khi sử dụng hệ thống máy tính.",
+      "distractors": [
+       "\"use\" là động từ nguyên thể, không đứng sau \"comfortable\" ở đây.",
+       "\"used\" là quá khứ hoặc phân từ, không hợp cấu trúc này.",
+       "\"uses\" là động từ chia cho chủ ngữ số ít, sai cấu trúc câu."
+      ]
+     },
+     "options": [
+      "use",
+      "used",
+      "uses",
+      "using"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 3,
+     "cue": "full training will be provided",
+     "explain": {
+      "correct": "\"during the first two weeks\" chỉ khoảng thời gian đào tạo trong hai tuần đầu.",
+      "distractors": [
+       "\"while\" cần một mệnh đề, không đi thẳng với cụm danh từ này.",
+       "\"since\" cần mốc bắt đầu, không diễn tả suốt hai tuần đầu.",
+       "\"between\" cần hai mốc thời gian, câu chỉ có một khoảng."
+      ]
+     },
+     "options": [
+      "during",
+      "while",
+      "since",
+      "between"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 1,
+     "blank": 4,
+     "cue": "welcoming new colleagues",
+     "explain": {
+      "correct": "\"colleagues recommended by\" là rút gọn bị động, nghĩa là đồng nghiệp được giới thiệu bởi nhân viên.",
+      "distractors": [
+       "\"recommending\" mang nghĩa chủ động, trái với \"by the people\" phía sau.",
+       "\"recommend\" là động từ nguyên thể, không bổ nghĩa cho \"colleagues\" ở đây.",
+       "\"recommends\" là động từ chia ngôi thứ ba, sai cấu trúc rút gọn."
+      ]
+     },
+     "options": [
+      "recommending",
+      "recommended",
+      "recommend",
+      "recommends"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "Do you know someone who would be a great addition to our customer service team? Through our employee referral program, current staff can recommend qualified friends for open positions. If your candidate is hired and completes three months of work, you will receive a bonus of two hundred dollars.\n\n-----(1)-----. Simply complete the short online form and attach the candidate's resume before the closing date. Our hiring team will review every recommendation and contact suitable applicants directly.\n\nSuccessful candidates should have strong communication skills and be comfortable -----(2)----- computer systems. Experience in retail or hospitality is helpful but not essential, because full training will be provided -----(3)----- the first two weeks. We look forward to welcoming new colleagues -----(4)----- by the people who know our workplace best.",
+   "title": "Recommend a Friend, Earn a Bonus"
+  },
+  {
+   "id": "T6-059",
+   "kind": "notice",
+   "level": "C1",
+   "questions": [
+    {
+     "answer": 3,
+     "blank": 1,
+     "cue": "the receipt is attached",
+     "explain": {
+      "correct": "Cụm \"attached to\" nghĩa là đính kèm vào bản kê chi phí, đúng yêu cầu hoàn tiền.",
+      "distractors": [
+       "\"attached between\" cần hai vật ở hai phía, không hợp ở đây.",
+       "\"attached among\" không diễn tả việc đính kèm vào một tài liệu.",
+       "\"attached since\" chỉ thời gian, không chỉ quan hệ đính kèm."
+      ]
+     },
+     "options": [
+      "between",
+      "among",
+      "since",
+      "to"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 0,
+     "blank": 2,
+     "cue": "Managers approving travel are therefore",
+     "explain": {
+      "correct": "Túi phụ phải gắn với nhiệm vụ cụ thể nên quản lý mới cần xác nhận mục đích công tác.",
+      "distractors": [
+       "Giờ ăn sáng ở khách sạn không liên quan tới hành lý phụ.",
+       "Cách mua vé tàu không giải thích việc xác nhận mục đích túi phụ.",
+       "Việc sửa bãi đỗ xe không nối mạch với quy định hành lý."
+      ]
+     },
+     "options": [
+      "For this reason, any extra bag must be clearly linked to a specific work task.",
+      "Hotel breakfasts are usually served from six o'clock in the morning.",
+      "Train tickets for regional journeys can be bought at the station.",
+      "The office car park will be resurfaced during the summer break."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 1,
+     "blank": 3,
+     "cue": "receipts must be retained",
+     "explain": {
+      "correct": "\"retained for all expenditure\" nghĩa là giữ hóa đơn cho mọi khoản chi trong hạn mức.",
+      "distractors": [
+       "\"retained at\" chỉ địa điểm hoặc mức, không hợp với khoản chi ở đây.",
+       "\"retained between\" cần hai đối tượng ở hai phía, câu không có.",
+       "\"retained among\" không diễn tả mục đích giữ hóa đơn cho chi tiêu."
+      ]
+     },
+     "options": [
+      "at",
+      "for",
+      "between",
+      "among"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 4,
+     "cue": "Questions about these arrangements",
+     "explain": {
+      "correct": "\"sent to the finance department\" nghĩa là gửi câu hỏi tới phòng tài chính.",
+      "distractors": [
+       "\"sent between\" cần hai nơi nhận, câu chỉ nhắc một phòng ban.",
+       "\"sent among\" không chỉ đúng nơi nhận là phòng tài chính.",
+       "\"sent since\" chỉ thời gian, không chỉ hướng gửi câu hỏi."
+      ]
+     },
+     "options": [
+      "between",
+      "among",
+      "to",
+      "since"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "From next month, employees travelling on company business will follow revised baggage arrangements. The company will reimburse the cost of one checked bag of up to twenty-three kilograms, provided that the receipt is attached -----(1)----- the expense claim. Additional bags are covered only for equipment required for the assignment.\n\nTravellers are reminded that personal items should not be packed in cases containing company equipment, as insurance cover may otherwise be invalidated. -----(2)-----. Managers approving travel are therefore asked to confirm the business purpose of each additional bag in advance.\n\nFor overnight journeys, staff may claim a reasonable meal allowance, but receipts must be retained -----(3)----- all expenditure up to the approved daily limit. Claims submitted over thirty days after travel will not normally be accepted without exceptional circumstances. Questions about these arrangements should be sent -----(4)----- the finance department before travel is booked.",
+   "title": "Updated Rules for Business Travel"
+  },
+  {
+   "id": "T6-060",
+   "kind": "announcement",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 1,
+     "blank": 1,
+     "cue": "closed to customers",
+     "explain": {
+      "correct": "\"until the count is complete\" nghĩa là đóng cửa cho tới khi kiểm kê xong.",
+      "distractors": [
+       "\"since\" chỉ từ một mốc đã qua, trái với việc chờ kiểm kê xong.",
+       "\"during\" cần danh từ, không đi với mệnh đề \"the count is complete\".",
+       "\"between\" cần hai mốc thời gian, không hợp cấu trúc này."
+      ]
+     },
+     "options": [
+      "since",
+      "until",
+      "during",
+      "between"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 3,
+     "blank": 2,
+     "cue": "have been recorded in the system",
+     "explain": {
+      "correct": "Ghi nhận hàng giao trước giúp tránh đếm trùng hoặc bỏ sót khi kiểm kê.",
+      "distractors": [
+       "Đồng phục mới không liên quan tới việc ghi nhận hàng giao.",
+       "Việc sửa bãi đỗ xe không giải thích yêu cầu nhập hệ thống.",
+       "Giờ đóng cửa căng tin không nối mạch với công tác kiểm kê."
+      ]
+     },
+     "options": [
+      "New uniforms will be issued to warehouse staff in January.",
+      "The car park will be resurfaced early next spring.",
+      "The cafeteria will close earlier than usual on Friday.",
+      "This will prevent goods from being counted twice or missed altogether."
+     ],
+     "type": "sentence"
+    },
+    {
+     "answer": 0,
+     "blank": 3,
+     "cue": "results will be checked",
+     "explain": {
+      "correct": "Trong câu bị động, \"by the finance team\" chỉ tác nhân kiểm tra kết quả.",
+      "distractors": [
+       "\"between\" cần hai phía, không chỉ tác nhân kiểm tra ở đây.",
+       "\"among\" nghĩa là ở giữa nhiều người, không hợp câu bị động này.",
+       "\"since\" chỉ thời gian hoặc lý do, không chỉ người kiểm tra."
+      ]
+     },
+     "options": [
+      "by",
+      "between",
+      "among",
+      "since"
+     ],
+     "type": "word"
+    },
+    {
+     "answer": 2,
+     "blank": 4,
+     "cue": "start the new year",
+     "explain": {
+      "correct": "\"with accurate records\" nghĩa là bắt đầu năm mới với hồ sơ chính xác.",
+      "distractors": [
+       "\"between\" cần hai vật hoặc hai mốc, không hợp với hồ sơ ở đây.",
+       "\"among\" nghĩa là ở giữa nhiều vật, không diễn tả việc sở hữu hồ sơ.",
+       "\"since\" chỉ mốc thời gian, không nối được với \"accurate records\"."
+      ]
+     },
+     "options": [
+      "between",
+      "among",
+      "with",
+      "since"
+     ],
+     "type": "word"
+    }
+   ],
+   "text": "The annual stock count will take place during the last weekend of December. All warehouse staff are required to attend on Saturday, and the building will be closed to customers -----(1)----- the count is complete. Team leaders will assign each group to a specific aisle at the start of the day.\n\nPlease make sure that all deliveries received before the weekend have been recorded in the system. -----(2)-----. Any item that cannot be identified should be set aside and reported to a supervisor rather than guessed.\n\nLunch will be provided, and staff who work the full weekend will receive an additional day of leave. The results will be checked -----(3)----- the finance team before the final figures are published in January. Thank you for helping us start the new year -----(4)----- accurate records.",
+   "title": "Year-End Stock Count This December"
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "texts": [
+  {
+   "id": "T7-046",
+   "kind": "article",
+   "level": "B1",
+   "questions": [
+    {
+     "answer": 1,
+     "cue": "careful preparation can make the day much easier",
+     "explain": {
+      "correct": "Bài viết hướng dẫn cách chuẩn bị để ngày phỏng vấn trở nên dễ dàng hơn.",
+      "distractors": [
+       "Bài viết không quảng cáo việc làm của công ty nào cả.",
+       "Tòa nhà văn phòng mới không được mô tả trong bài viết.",
+       "Người đọc không được mời tham dự khóa đào tạo nào."
+      ]
+     },
+     "options": [
+      "To advertise jobs at a large company",
+      "To explain how to prepare for an interview",
+      "To describe a new office building",
+      "To invite readers to a training course"
+     ],
+     "q": "What is the main purpose of the article?",
+     "type": "purpose"
+    },
+    {
+     "answer": 2,
+     "cue": "Put these papers in a folder",
+     "explain": {
+      "correct": "Ứng viên nên để giấy tờ tùy thân, chứng chỉ và hồ sơ vào bìa đựng tài liệu.",
+      "distractors": [
+       "Vé đi lại và bản đồ thành phố không được nhắc tới trong bài.",
+       "Tin nhắn cảm ơn chỉ nên gửi sau buổi phỏng vấn, không để trong bìa.",
+       "Câu hỏi về lương và ngày nghỉ không nằm trong danh sách giấy tờ."
+      ]
+     },
+     "options": [
+      "Travel tickets and city maps",
+      "Thank-you messages for the interviewers",
+      "Identification, certificates, and a resume",
+      "Questions about salary and holidays"
+     ],
+     "q": "What should candidates put in a folder?",
+     "type": "detail"
+    },
+    {
+     "answer": 0,
+     "cue": "contact the company as soon as possible",
+     "explain": {
+      "correct": "Bài khuyên liên hệ công ty càng sớm càng tốt nếu cần đổi lịch hẹn.",
+      "distractors": [
+       "Bài khuyên đến sớm mười lăm phút, không phải đến muộn.",
+       "Bài không nói công ty không bao giờ cho phép đổi lịch hẹn.",
+       "Gửi hồ sơ mới không thay thế được việc báo đổi lịch hẹn."
+      ]
+     },
+     "options": [
+      "Candidates should inform the company promptly",
+      "Candidates should arrive fifteen minutes late",
+      "Companies never allow appointments to change",
+      "Candidates should send a new resume instead"
+     ],
+     "q": "What can be inferred about changing an interview appointment?",
+     "type": "inference"
+    }
+   ],
+   "text": "Many job seekers feel nervous when an interview invitation arrives, but careful preparation can make the day much easier. First, read the invitation slowly and note the date, time, and building entrance. The letter may also list documents to bring, such as a photo identification card, copies of certificates, and a printed resume. Put these papers in a folder the night before so nothing is forgotten in the morning.\n\nIt is also wise to plan your journey and arrive fifteen minutes early. If you need to change the appointment, contact the company as soon as possible instead of simply not appearing. During the interview, listen carefully, answer clearly, and ask about the next steps before you leave. A short thank-you message afterwards shows good manners and genuine interest in the position.",
+   "title": "Getting Ready for an Interview"
+  },
+  {
+   "id": "T7-047",
+   "kind": "letter",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 3,
+     "cue": "will operate under revised arrangements",
+     "explain": {
+      "correct": "Thư giải thích quy định gửi xe mới áp dụng cho người thuê nhà.",
+      "distractors": [
+       "Thư không bán chỗ đỗ xe cho người đi làm ở phố lân cận.",
+       "Khu vực gửi xe vẫn hoạt động, không bị đóng cửa.",
+       "Người thuê không được mời dự cuộc họp quản lý nào."
+      ]
+     },
+     "options": [
+      "To sell parking spaces to nearby commuters",
+      "To announce the closure of the parking area",
+      "To invite tenants to a management meeting",
+      "To explain new parking arrangements for tenants"
+     ],
+     "q": "Why was the letter written?",
+     "type": "purpose"
+    },
+    {
+     "answer": 1,
+     "cue": "drivers must sign in at reception",
+     "explain": {
+      "correct": "Khách đến thăm phải đăng ký tại quầy lễ tân khi đỗ xe.",
+      "distractors": [
+       "Đăng ký xe tại văn phòng quản lý là việc của người thuê.",
+       "Phí hàng tháng chỉ liên quan tới giấy phép bổ sung.",
+       "Giá có mái che dành cho xe máy, không dành cho khách đi ô tô."
+      ]
+     },
+     "options": [
+      "Register a vehicle at the management office",
+      "Sign in at the reception desk",
+      "Pay a monthly parking fee",
+      "Use the covered motorcycle rack"
+     ],
+     "q": "What must visitors do when they park?",
+     "type": "detail"
+    },
+    {
+     "answer": 2,
+     "cue": "Motorcycles should use the covered rack",
+     "explain": {
+      "correct": "Xe máy phải dùng giá có mái che, không được đỗ vào chỗ ô tô.",
+      "distractors": [
+       "Mỗi người thuê được đăng ký một xe miễn phí, đúng như thư nêu.",
+       "Khách chỉ được đỗ tối đa hai giờ, đúng như thư nêu.",
+       "Giấy phép bổ sung có thể kèm phí hàng tháng, đúng như thư nêu."
+      ]
+     },
+     "options": [
+      "Each tenant can register one vehicle free of charge",
+      "Visitor stays are limited to two hours",
+      "Motorcycles may use any marked car space",
+      "An extra permit may involve a monthly fee"
+     ],
+     "q": "Which of the following is NOT true?",
+     "type": "not-true"
+    }
+   ],
+   "text": "Dear Tenants,\n\nFrom Monday, 6 January, the parking area behind Hartley House will operate under revised arrangements. Each tenant may register one vehicle free of charge at the management office, where a numbered permit will be issued. Vehicles without a valid permit may no longer use the marked tenant spaces between 7 a.m. and 7 p.m. on weekdays.\n\nVisitor bays near the main entrance will remain available for stays of up to two hours, but drivers must sign in at reception. Motorcycles should use the covered rack beside the bicycle shelter rather than the car spaces. We are introducing these changes because commuters from nearby streets have increasingly occupied spaces intended for tenants.\n\nPlease register your vehicle by Friday, 20 December. If you need an additional permit, contact the office to discuss availability and the monthly fee.\n\nYours sincerely,\nBuilding Management",
+   "title": "Revised Parking Arrangements for Tenants"
+  },
+  {
+   "id": "T7-048",
+   "kind": "announcement",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 0,
+     "cue": "asking everyone who bought this model to stop using it",
+     "explain": {
+      "correct": "Thông báo yêu cầu khách ngừng dùng và trả lại ấm điện bị lỗi.",
+      "distractors": [
+       "Dòng sản phẩm bếp mới không phải nội dung chính của thông báo.",
+       "Giờ mở cửa dài hơn không được công bố trong thông báo này.",
+       "Khách hàng không được mời xem trình diễn nấu ăn nào."
+      ]
+     },
+     "options": [
+      "Asking customers to return a faulty kettle",
+      "Introducing a new range of kitchen products",
+      "Announcing longer opening hours for a store",
+      "Inviting customers to a cooking demonstration"
+     ],
+     "q": "What is the announcement mainly about?",
+     "type": "main-idea"
+    },
+    {
+     "answer": 3,
+     "cue": "staff can check your payment card record",
+     "explain": {
+      "correct": "Khách không còn hóa đơn có thể nhờ nhân viên kiểm tra lịch sử thẻ thanh toán.",
+      "distractors": [
+       "Khách được yêu cầu ngừng dùng ấm ngay, không dùng tiếp tới tháng Mười một.",
+       "Hoàn tiền gắn với việc trả lại ấm, không phải giữ ấm mà vẫn nhận tiền.",
+       "Thông báo không dặn khách gọi trực tiếp cho nhà sản xuất."
+      ]
+     },
+     "options": [
+      "Keep using the kettle until November",
+      "Choose a refund without returning the kettle",
+      "Call the manufacturer for a replacement",
+      "Ask staff to check their payment card record"
+     ],
+     "q": "What can customers without a receipt do?",
+     "type": "detail"
+    },
+    {
+     "answer": 2,
+     "cue": "working with the manufacturer to investigate the fault",
+     "explain": {
+      "correct": "Cửa hàng xin lỗi, thu hồi sản phẩm và phối hợp điều tra lỗi nên đang xử lý nghiêm túc.",
+      "distractors": [
+       "Cửa hàng phản hồi khiếu nại bằng thông báo thu hồi, không hề phớt lờ.",
+       "Không có thông tin cửa hàng sẽ ngừng bán đồ bếp.",
+       "Nguyên nhân lỗi vẫn đang điều tra, chưa được tìm ra."
+      ]
+     },
+     "options": [
+      "It has ignored complaints from customers",
+      "It plans to stop selling kitchen products",
+      "It is treating the complaints seriously",
+      "It has already found the cause of the fault"
+     ],
+     "q": "What can be inferred about the store?",
+     "type": "inference"
+    }
+   ],
+   "text": "ANNOUNCEMENT\n\nNorthgate Home Store has received several complaints about the Silverline electric kettle sold between September and November. Some customers reported that the lid opened while water was boiling, creating a risk of burns. Although no injuries have been reported, we are asking everyone who bought this model to stop using it immediately.\n\nPlease return the kettle, together with your receipt if you still have it, to the customer service desk on the ground floor. You may choose a full refund or a replacement model from another range. If you no longer have the receipt, staff can check your payment card record.\n\nWe sincerely apologize for the inconvenience and are working with the manufacturer to investigate the fault. For further information, call our helpline between 9 a.m. and 6 p.m., Monday to Saturday.",
+   "title": "Return of Faulty Electric Kettles"
+  },
+  {
+   "id": "T7-049",
+   "kind": "email",
+   "level": "C1",
+   "questions": [
+    {
+     "answer": 1,
+     "cue": "has received this quarter's Staff Excellence Award",
+     "explain": {
+      "correct": "Email công bố người đoạt giải thưởng nhân viên xuất sắc của quý.",
+      "distractors": [
+       "Email không yêu cầu đề cử quản lý mới nào cả.",
+       "Quy trình chi phí chỉ được nhắc như thành tích của Aisha Bello.",
+       "Nhân viên không được mời ứng tuyển vị trí mới trong email."
+      ]
+     },
+     "options": [
+      "To request nominations for a new manager",
+      "To announce the quarterly staff award winners",
+      "To explain a new expenses process",
+      "To invite staff to apply for new roles"
+     ],
+     "q": "What is the main purpose of the email?",
+     "type": "purpose"
+    },
+    {
+     "answer": 0,
+     "cue": "reduced average response times by nearly a third",
+     "explain": {
+      "correct": "Priya thiết kế lại hướng dẫn xử lý khiếu nại, giúp giảm gần một phần ba thời gian phản hồi.",
+      "distractors": [
+       "Điều phối giao hàng khẩn cấp là thành tích của Tomas Reed.",
+       "Đơn giản hóa quy trình chi phí là thành tích của Aisha Bello.",
+       "Email không nói Priya tổ chức đồ ăn nhẹ cho buổi lễ."
+      ]
+     },
+     "options": [
+      "She redesigned a guide that cut response times",
+      "She coordinated deliveries during autumn storms",
+      "She simplified the company expenses process",
+      "She organized refreshments for the ceremony"
+     ],
+     "q": "Why did Priya Nair receive the award?",
+     "type": "detail"
+    },
+    {
+     "answer": 3,
+     "cue": "The judging panel additionally commended Tomas Reed",
+     "explain": {
+      "correct": "“Commended” nghĩa là được ban giám khảo khen ngợi, gần nghĩa với “praised”.",
+      "distractors": [
+       "“Criticized” nghĩa là bị chỉ trích, trái với ngữ cảnh khen thưởng.",
+       "“Promoted” nghĩa là được thăng chức, email không nhắc việc này.",
+       "“Transferred” nghĩa là bị điều chuyển, không phù hợp ngữ cảnh."
+      ]
+     },
+     "options": [
+      "criticized",
+      "promoted",
+      "transferred",
+      "praised"
+     ],
+     "q": "The word \"commended\" in the email is closest in meaning to",
+     "type": "vocab"
+    }
+   ],
+   "text": "From: Internal Communications\nTo: All Staff\nSubject: Quarterly Staff Award Winners\n\nDear colleagues,\n\nWe are delighted to announce that Priya Nair from Customer Support has received this quarter's Staff Excellence Award. Nominated by three separate teams, Priya redesigned the complaint-handling guide that has reduced average response times by nearly a third since August. Her calm coaching also helped new recruits settle into demanding roles.\n\nThe judging panel additionally commended Tomas Reed in Logistics for coordinating emergency deliveries during the autumn storms, and Aisha Bello in Finance for simplifying the expenses process. All three colleagues will be recognized at a short ceremony in the main hall next Thursday at 4 p.m., followed by refreshments.\n\nThank you to everyone who submitted nominations. Entries for the next quarter open on 1 February, and we particularly welcome examples of collaboration across departments.\n\nWarm regards,\nInternal Communications",
+   "title": "Celebrating This Quarter's Staff Award"
+  },
+  {
+   "id": "T7-050",
+   "kind": "advertisement",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 2,
+     "cue": "you can switch to a larger room",
+     "explain": {
+      "correct": "Quảng cáo giới thiệu phòng họp linh hoạt, đổi phòng lớn hơn vào phút chót được.",
+      "distractors": [
+       "Trà và cà phê chỉ là tiện ích kèm theo, không phải sản phẩm chính.",
+       "Đây là phòng họp cho thuê, không phải phòng khách sạn.",
+       "Thiết bị trình chiếu chỉ là một tiện ích trong phòng họp."
+      ]
+     },
+     "options": [
+      "Coffee and tea for office workers",
+      "Hotel rooms near Central Station",
+      "Flexible meeting rooms that can be changed",
+      "Presentation equipment for large conferences"
+     ],
+     "q": "What is the advertisement mainly promoting?",
+     "type": "purpose"
+    },
+    {
+     "answer": 0,
+     "cue": "include fast Wi-Fi, a presentation screen",
+     "explain": {
+      "correct": "Phòng họp kèm Wi-Fi nhanh, màn hình trình chiếu và trà cà phê không giới hạn.",
+      "distractors": [
+       "Bữa trưa miễn phí cho ba mươi người không được nhắc tới.",
+       "Quảng cáo không cung cấp phương tiện đưa đón từ ga trung tâm.",
+       "Nhân viên lễ tân không trình bày bài thuyết trình nào."
+      ]
+     },
+     "options": [
+      "Wi-Fi, a screen, and hot drinks",
+      "A free lunch for thirty people",
+      "Transport from Central Station",
+      "A presentation by front desk staff"
+     ],
+     "q": "What is included with the meeting rooms?",
+     "type": "detail"
+    },
+    {
+     "answer": 1,
+     "cue": "we will move your reservation",
+     "explain": {
+      "correct": "Nhân viên sẽ chuyển đặt phòng, đồ uống và thiết bị sang phòng mới.",
+      "distractors": [
+       "Đặt phòng được giữ nguyên khi đổi phòng, không bị hủy tự động.",
+       "Khách không phải tự chuyển thiết bị sang phòng mới.",
+       "Quảng cáo không nói giá tăng gấp đôi khi đặt trong ngày."
+      ]
+     },
+     "options": [
+      "The booking will be cancelled automatically",
+      "Staff will transfer the booking to another room",
+      "Guests must move the equipment themselves",
+      "The price will double for the same day"
+     ],
+     "q": "What will happen if a group's plans change?",
+     "type": "inference"
+    }
+   ],
+   "text": "Has your meeting suddenly outgrown its room? At CityNest Workspaces, you can switch to a larger room at the last minute without losing your booking. Our bright meeting rooms near Central Station seat between four and thirty people and include fast Wi-Fi, a presentation screen, and unlimited tea and coffee.\n\nRooms are available from 7 a.m. to 10 p.m. every day, with prices starting at $18 per hour. If your plans change, simply message our front desk and we will move your reservation, refreshments, and equipment to the new room before your guests arrive. Same-day bookings are welcome, subject to availability.\n\nBook by phone or through our website today and receive a free extra half hour on your first weekday reservation.",
+   "title": "Meeting Rooms Without the Panic"
+  }
+ ]
+}

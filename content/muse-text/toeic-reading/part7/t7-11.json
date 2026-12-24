@@ -1,0 +1,349 @@
+{
+ "texts": [
+  {
+   "id": "T7-071",
+   "level": "B1",
+   "kind": "letter",
+   "title": "Stock Running Low at Store",
+   "text": "Dear Mr. Patel,\n\nI am writing about the stock at our stationery store. Several popular items are running low, and we may not have enough for our customers next month. We have only eighteen packs of blue notebooks left, and our printer paper will probably last for just two more weeks. Black pens and folders are also selling faster than usual because nearby schools have started a new term.\n\nCould you please send us another delivery as soon as possible? We need sixty packs of blue notebooks, forty boxes of printer paper, and thirty boxes of black pens. If possible, we would like the goods to arrive by Friday morning so that we can put them on the shelves before the weekend.\n\nThank you for your help.\n\nYours sincerely,\nMarta Gomez\nStore Manager",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the letter?",
+     "options": [
+      "To warn that some stock is running low",
+      "To cancel a recent supply order",
+      "To introduce a new store manager",
+      "To request a refund for damaged goods"
+     ],
+     "answer": 0,
+     "cue": "Several popular items are running low",
+     "explain": {
+      "correct": "Thư chủ yếu báo rằng một số mặt hàng tồn kho đang sắp hết.",
+      "distractors": [
+       "Thư không hủy đơn hàng nào mà còn đề nghị giao thêm hàng.",
+       "Marta chỉ ký tên với chức danh quản lý, không giới thiệu người mới.",
+       "Thư không nhắc tới hàng hư hỏng hay yêu cầu hoàn tiền."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "Which item has only eighteen packs left?",
+     "options": [
+      "Black pens",
+      "Blue notebooks",
+      "Printer paper",
+      "Folders"
+     ],
+     "answer": 1,
+     "cue": "only eighteen packs of blue notebooks left",
+     "explain": {
+      "correct": "Bài nói chỉ còn mười tám gói vở màu xanh dương.",
+      "distractors": [
+       "Bút đen bán nhanh nhưng bài không cho số lượng còn lại là mười tám.",
+       "Giấy in được nói là đủ dùng khoảng hai tuần nữa.",
+       "Bìa hồ sơ chỉ được nhắc là đang bán nhanh hơn thường lệ."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred from the letter?",
+     "options": [
+      "The store will close during the weekend.",
+      "The supplier has raised its prices recently.",
+      "The writer wants a delivery before supplies run out.",
+      "Customers have stopped buying stationery at the store."
+     ],
+     "answer": 2,
+     "cue": "send us another delivery as soon as possible",
+     "explain": {
+      "correct": "Người viết muốn hàng được giao sớm để kịp bổ sung trước khi hết.",
+      "distractors": [
+       "Cửa hàng muốn xếp hàng lên kệ trước cuối tuần, không nói sẽ đóng cửa.",
+       "Thư hoàn toàn không nhắc tới việc nhà cung cấp tăng giá.",
+       "Hàng bán nhanh hơn thường lệ nên khách vẫn đang mua văn phòng phẩm."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-072",
+   "level": "B2",
+   "kind": "announcement",
+   "title": "Cafeteria Hours Change Next Month",
+   "text": "ANNOUNCEMENT: New Cafeteria Hours\n\nFrom the first Monday of next month, the staff cafeteria will follow new opening hours. On weekdays, it will open at 7:30 a.m. and close at 3:30 p.m. Hot lunches will be served between 11:00 a.m. and 2:00 p.m., while sandwiches, salads, and drinks will remain available until closing time.\n\nThe change responds to requests from employees who arrive early and would like breakfast before their first meetings. To keep the service running smoothly, the cafeteria will be closed on Saturdays for cleaning and equipment checks. Staff who work on Saturdays can use the vending machines near the main entrance.\n\nThank you for your understanding. Please contact the facilities office if you have any questions about the new schedule.",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the announcement?",
+     "options": [
+      "To hire additional cooks for the cafeteria",
+      "To announce higher prices for hot lunches",
+      "To invite employees to a cooking class",
+      "To inform staff about new cafeteria hours"
+     ],
+     "answer": 3,
+     "cue": "the staff cafeteria will follow new opening hours",
+     "explain": {
+      "correct": "Thông báo chủ yếu cho nhân viên biết giờ phục vụ mới của nhà ăn.",
+      "distractors": [
+       "Thông báo không đề cập việc tuyển thêm đầu bếp cho nhà ăn.",
+       "Giá bữa trưa nóng không được nhắc tới trong thông báo.",
+       "Nhân viên không được mời tham dự lớp nấu ăn nào cả."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What time will the cafeteria close on weekdays?",
+     "options": [
+      "At 3:30 p.m.",
+      "At 2:00 p.m.",
+      "At 5:00 p.m.",
+      "At 7:30 a.m."
+     ],
+     "answer": 0,
+     "cue": "open at 7:30 a.m. and close at 3:30 p.m.",
+     "explain": {
+      "correct": "Vào ngày thường, nhà ăn đóng cửa lúc ba giờ ba mươi chiều.",
+      "distractors": [
+       "Hai giờ chiều là lúc ngừng phục vụ bữa trưa nóng, không phải giờ đóng cửa.",
+       "Năm giờ chiều không xuất hiện trong lịch giờ mới của nhà ăn.",
+       "Bảy giờ ba mươi sáng là giờ mở cửa vào ngày thường."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which of the following is NOT true about the cafeteria?",
+     "options": [
+      "Hot lunches are served from 11:00 a.m. to 2:00 p.m.",
+      "It will be open on Saturday mornings.",
+      "Breakfast will be available from 7:30 a.m. on weekdays.",
+      "The new schedule begins next month."
+     ],
+     "answer": 1,
+     "cue": "closed on Saturdays for cleaning",
+     "explain": {
+      "correct": "Nhà ăn đóng cửa thứ Bảy để vệ sinh nên không mở sáng thứ Bảy.",
+      "distractors": [
+       "Bài nói rõ bữa trưa nóng phục vụ từ mười một giờ tới hai giờ.",
+       "Nhà ăn mở bảy giờ ba mươi sáng ngày thường nên có bữa sáng từ giờ đó.",
+       "Lịch mới bắt đầu từ thứ Hai đầu tiên của tháng tới."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-073",
+   "level": "B2",
+   "kind": "email",
+   "title": "Proposal for Joint Marketing Campaign",
+   "text": "From: Lena Ortiz\nTo: David Kim\nSubject: Proposal for a Joint Marketing Campaign\n\nDear David,\n\nI would like to suggest that our two companies work together on a marketing campaign this autumn. Your online store reaches many young families, while our travel accessories are popular with parents who often take short trips. By combining our strengths, we could attract customers that neither company reaches on its own.\n\nWe propose offering a fifteen percent discount to customers who buy from both websites during October. Our design team can prepare the banners and short videos, and we would share the advertising costs equally. In return, we ask that the campaign be featured on your homepage for the first two weeks.\n\nWould you be available for a meeting next Tuesday to discuss the details? I can send a draft plan before then.\n\nBest regards,\nLena",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the email?",
+     "options": [
+      "To complain about a delayed delivery",
+      "To apply for a job at an online store",
+      "To propose working together on a marketing campaign",
+      "To cancel an advertising contract"
+     ],
+     "answer": 2,
+     "cue": "work together on a marketing campaign",
+     "explain": {
+      "correct": "Email đề nghị hai công ty hợp tác trong một chiến dịch tiếp thị.",
+      "distractors": [
+       "Email không phàn nàn về bất kỳ chuyến giao hàng chậm nào.",
+       "Lena không xin việc mà đang đề xuất hợp tác giữa hai công ty.",
+       "Không có hợp đồng quảng cáo nào bị hủy trong email này."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What does Lena's company offer to provide?",
+     "options": [
+      "Free travel accessories for all customers",
+      "A new homepage for David's store",
+      "Staff to work in David's warehouse",
+      "Banners and short videos for the campaign"
+     ],
+     "answer": 3,
+     "cue": "Our design team can prepare the banners",
+     "explain": {
+      "correct": "Đội thiết kế của Lena sẽ chuẩn bị biểu ngữ và video ngắn.",
+      "distractors": [
+       "Khách chỉ được giảm mười lăm phần trăm, không được tặng phụ kiện.",
+       "Lena chỉ xin đặt chiến dịch trên trang chủ sẵn có của David.",
+       "Email không nhắc việc cử nhân viên tới kho của David."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What will Lena probably do before the meeting?",
+     "options": [
+      "Send David a draft plan",
+      "Launch the campaign in October",
+      "Hire a new design team",
+      "Close her company's website"
+     ],
+     "answer": 0,
+     "cue": "I can send a draft plan before then",
+     "explain": {
+      "correct": "Lena nói có thể gửi bản kế hoạch dự thảo trước buổi họp.",
+      "distractors": [
+       "Chiến dịch dự kiến diễn ra tháng Mười, sau khi hai bên thỏa thuận.",
+       "Đội thiết kế đã có sẵn nên không cần tuyển đội mới.",
+       "Email không hề nhắc việc đóng trang web của công ty Lena."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-074",
+   "level": "C1",
+   "kind": "advertisement",
+   "title": "Fast Courier Service Across the Country",
+   "text": "SwiftRoute Express — Delivered When It Matters\n\nWhen a contract, sample, or spare part simply cannot wait, SwiftRoute Express gets it there fast. Our same-day city service costs just $12 for parcels up to five kilograms, while overnight delivery anywhere in the country is available for $24. Book online before noon and a courier will collect your parcel within forty-five minutes.\n\nEvery shipment includes live tracking, careful handling for fragile items, and insurance of up to $500 at no extra charge. Our customer team is available from 6:00 a.m. to 10:00 p.m. every day, including weekends, and business accounts receive a ten percent discount on monthly invoices.\n\nVisit our website or call today to arrange your first collection. SwiftRoute Express: speed you can plan around.",
+   "questions": [
+    {
+     "type": "main-idea",
+     "q": "What is the advertisement mainly about?",
+     "options": [
+      "A discount on business travel tickets",
+      "A fast courier service for urgent parcels",
+      "A new insurance policy for small companies",
+      "A training course for delivery drivers"
+     ],
+     "answer": 1,
+     "cue": "SwiftRoute Express gets it there fast",
+     "explain": {
+      "correct": "Quảng cáo giới thiệu dịch vụ chuyển phát nhanh cho kiện hàng gấp.",
+      "distractors": [
+       "Quảng cáo không bán vé du lịch công tác giảm giá nào cả.",
+       "Bảo hiểm chỉ là quyền lợi kèm theo, không phải sản phẩm chính.",
+       "Bài không nhắc tới khóa đào tạo dành cho tài xế giao hàng."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "How much does overnight delivery anywhere in the country cost?",
+     "options": [
+      "$12",
+      "$500",
+      "$24",
+      "$45"
+     ],
+     "answer": 2,
+     "cue": "overnight delivery anywhere in the country is available for $24",
+     "explain": {
+      "correct": "Giao qua đêm tới bất cứ đâu trong nước có giá hai mươi bốn đô la.",
+      "distractors": [
+       "Mười hai đô la là giá giao trong ngày trong cùng thành phố.",
+       "Năm trăm đô la là mức bảo hiểm tối đa kèm theo mỗi kiện hàng.",
+       "Bốn mươi lăm là số phút chờ lấy hàng, không phải mức giá."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "A manager must send documents to another city by tomorrow morning. Which service should she choose?",
+     "options": [
+      "The same-day city service",
+      "The business account discount",
+      "The fragile-item handling service",
+      "The overnight delivery service"
+     ],
+     "answer": 3,
+     "cue": "overnight delivery anywhere in the country",
+     "explain": {
+      "correct": "Tài liệu gửi sang thành phố khác vào sáng mai cần dịch vụ giao qua đêm.",
+      "distractors": [
+       "Dịch vụ giao trong ngày chỉ áp dụng trong cùng thành phố.",
+       "Giảm giá tài khoản doanh nghiệp không phải một dịch vụ giao hàng.",
+       "Xử lý hàng dễ vỡ không đảm bảo tài liệu tới nơi sáng mai."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-075",
+   "level": "B2",
+   "kind": "notice",
+   "title": "Weekend Farmers Market Opens Saturday",
+   "text": "NOTICE: Riverside Weekend Farmers Market\n\nResidents are invited to the opening of the Riverside Weekend Farmers Market this Saturday. The market will be held every Saturday from 8:00 a.m. to 1:00 p.m. in the square beside the river, with more than forty stalls selling fresh vegetables, homemade bread, flowers, and local honey.\n\nAt 10:00 a.m., a local chef will give a free cooking demonstration using seasonal ingredients from the market. Entry is free, and visitors can park at the community center car park, a five-minute walk from the square. Please bring your own bags to help reduce plastic waste.\n\nFarmers and bakers who would like a stall in future weeks should contact the market office by Wednesday.",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the notice?",
+     "options": [
+      "To inform residents about a weekend farmers market",
+      "To advertise jobs at a community center",
+      "To announce the closing of a riverside square",
+      "To invite chefs to open a restaurant"
+     ],
+     "answer": 0,
+     "cue": "invited to the opening of the Riverside Weekend Farmers Market",
+     "explain": {
+      "correct": "Thông báo mời cư dân tới chợ nông sản cuối tuần mới mở.",
+      "distractors": [
+       "Thông báo không quảng cáo việc làm tại trung tâm cộng đồng.",
+       "Quảng trường bên sông là nơi tổ chức chợ, không bị đóng cửa.",
+       "Đầu bếp chỉ trình diễn nấu ăn, không được mời mở nhà hàng."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What time will the cooking demonstration begin?",
+     "options": [
+      "At 8:00 a.m.",
+      "At 1:00 p.m.",
+      "At 10:00 a.m.",
+      "At 5:00 p.m."
+     ],
+     "answer": 2,
+     "cue": "a local chef will give a free cooking demonstration",
+     "explain": {
+      "correct": "Bài nói buổi trình diễn nấu ăn bắt đầu lúc mười giờ sáng.",
+      "distractors": [
+       "Tám giờ sáng là giờ chợ mở cửa vào mỗi thứ Bảy.",
+       "Một giờ chiều là giờ chợ kết thúc, không phải giờ trình diễn.",
+       "Năm giờ chiều không xuất hiện trong thông báo về khu chợ."
+      ]
+     }
+    },
+    {
+     "type": "vocab",
+     "q": "In the notice, the word \"stalls\" is closest in meaning to",
+     "options": [
+      "large warehouses",
+      "small open-front stands",
+      "parking spaces",
+      "delivery trucks"
+     ],
+     "answer": 1,
+     "cue": "more than forty stalls selling fresh vegetables",
+     "explain": {
+      "correct": "“Stalls” ở đây là các quầy nhỏ bán hàng tại khu chợ.",
+      "distractors": [
+       "Quầy chợ nhỏ không phải nhà kho lớn để chứa hàng hóa.",
+       "Chỗ đậu xe được nhắc riêng ở bãi xe trung tâm cộng đồng.",
+       "Xe tải giao hàng không được nhắc tới trong thông báo."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

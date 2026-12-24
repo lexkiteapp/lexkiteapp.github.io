@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "answer": 0,
+   "cue": "refund request yesterday afternoon",
+   "explain": {
+    "correct": "“yesterday afternoon” là mốc quá khứ xác định, nên dùng quá khứ đơn “processed”.",
+    "distractors": [
+     "Hiện tại hoàn thành “has processed” không đi với mốc quá khứ “yesterday afternoon”.",
+     "“will process” chỉ tương lai, mâu thuẫn với “yesterday afternoon”.",
+     "“processes” là hiện tại đơn, không hợp với thời gian hôm qua."
+    ]
+   },
+   "id": "T5-601",
+   "level": "B1",
+   "options": [
+    "processed",
+    "has processed",
+    "will process",
+    "processes"
+   ],
+   "q": "The support team ------- the customer's refund request yesterday afternoon.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 1,
+   "cue": "at six this morning and left",
+   "explain": {
+    "correct": "Việc đến xảy ra trước hành động “left” trong quá khứ, nên dùng “arrived”.",
+    "distractors": [
+     "“arrive” là dạng nguyên mẫu, không hợp với chủ ngữ số ít và mạch quá khứ.",
+     "“will arrives” sai cấu trúc tương lai và mâu thuẫn với “left”.",
+     "“has arrive” sai dạng phân từ; phải là “has arrived” nếu dùng hoàn thành."
+    ]
+   },
+   "id": "T5-602",
+   "level": "B1",
+   "options": [
+    "arrive",
+    "arrived",
+    "will arrives",
+    "has arrive"
+   ],
+   "q": "The delivery driver ------- at the warehouse at six this morning and left ten minutes later.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 2,
+   "cue": "steel brackets since 2018",
+   "explain": {
+    "correct": "“since 2018” chỉ việc bắt đầu trong quá khứ và còn tiếp tục, nên dùng “has produced”.",
+    "distractors": [
+     "Quá khứ đơn “produced” không đi với “since 2018” khi việc còn tiếp tục.",
+     "“will produce” chỉ tương lai, không diễn tả khoảng thời gian từ 2018 đến nay.",
+     "“is produce” sai cấu trúc; dạng tiếp diễn phải là “is producing”."
+    ]
+   },
+   "id": "T5-603",
+   "level": "B1",
+   "options": [
+    "produced",
+    "will produce",
+    "has produced",
+    "is produce"
+   ],
+   "q": "Our factory ------- steel brackets since 2018.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 3,
+   "cue": "By this time next Friday",
+   "explain": {
+    "correct": "“By this time next Friday” là hạn tương lai, nên dùng tương lai hoàn thành “will have completed”.",
+    "distractors": [
+     "“completed” là quá khứ đơn, không hợp với hạn “next Friday”.",
+     "“have completed” là hiện tại hoàn thành, không chỉ việc hoàn tất trước hạn tương lai.",
+     "“are completing” chỉ việc đang diễn ra và không hợp chủ ngữ số ít “every employee”."
+    ]
+   },
+   "id": "T5-604",
+   "level": "B1",
+   "options": [
+    "completed",
+    "have completed",
+    "are completing",
+    "will have completed"
+   ],
+   "q": "By this time next Friday, every new employee ------- the safety course.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 0,
+   "cue": "since she joined the sales team",
+   "explain": {
+    "correct": "“since she joined” mở khoảng thời gian đến hiện tại, nên dùng “has visited”.",
+    "distractors": [
+     "Quá khứ đơn “visited” không hợp với cấu trúc “since” kéo dài đến nay.",
+     "“will visit” chỉ tương lai, không diễn tả việc đã xảy ra từ tháng Ba đến nay.",
+     "“visiting” là dạng V-ing, không tự làm động từ chính của câu."
+    ]
+   },
+   "id": "T5-605",
+   "level": "B1",
+   "options": [
+    "has visited",
+    "visited",
+    "will visit",
+    "visiting"
+   ],
+   "q": "Ms. Lee ------- three major clients since she joined the sales team in March.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 1,
+   "cue": "last night after everyone",
+   "explain": {
+    "correct": "“last night” là mốc quá khứ xác định, nên dùng quá khứ đơn “updated”.",
+    "distractors": [
+     "“updates” là hiện tại đơn, mâu thuẫn với “last night”.",
+     "Hiện tại hoàn thành “has updated” không đi với mốc quá khứ “last night”.",
+     "“will update” chỉ tương lai, trái với thời gian tối qua."
+    ]
+   },
+   "id": "T5-606",
+   "level": "B1",
+   "options": [
+    "updates",
+    "updated",
+    "has updated",
+    "will update"
+   ],
+   "q": "The technician ------- the office software last night after everyone had gone home.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 2,
+   "cue": "for the past two years",
+   "explain": {
+    "correct": "“for the past two years” chỉ khoảng thời gian đến hiện tại, nên dùng “has worked”.",
+    "distractors": [
+     "“worked yesterday” chỉ một ngày hôm qua, không hợp với khoảng hai năm qua.",
+     "“will worked” sai cấu trúc tương lai và không diễn tả thời gian đã qua.",
+     "“is work” sai cấu trúc; dạng tiếp diễn phải là “is working”."
+    ]
+   },
+   "id": "T5-607",
+   "level": "B1",
+   "options": [
+    "worked yesterday",
+    "will worked",
+    "has worked",
+    "is work"
+   ],
+   "q": "Mr. Ortiz ------- as a customer service representative for the past two years.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 3,
+   "cue": "tomorrow morning if the weather",
+   "explain": {
+    "correct": "“tomorrow morning” chỉ tương lai, nên dùng “will arrive”.",
+    "distractors": [
+     "“arrived” là quá khứ đơn, mâu thuẫn với “tomorrow morning”.",
+     "“has arrived” chỉ việc đã hoàn thành, không hợp với sáng mai.",
+     "“arrives yesterday” vừa sai mốc thời gian vừa mâu thuẫn với “tomorrow”."
+    ]
+   },
+   "id": "T5-608",
+   "level": "B1",
+   "options": [
+    "arrived",
+    "has arrived",
+    "arrives yesterday",
+    "will arrive"
+   ],
+   "q": "The shipment ------- at the port tomorrow morning if the weather remains clear.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 0,
+   "cue": "Before the machines started",
+   "explain": {
+    "correct": "Việc kiểm tra xong trước khi máy khởi động trong quá khứ, nên dùng “had completed”.",
+    "distractors": [
+     "“completes” là hiện tại đơn, không hợp với mốc quá khứ “started”.",
+     "“will complete” chỉ tương lai, trái với trình tự việc đã xảy ra.",
+     "“has completes” sai dạng phân từ của hiện tại hoàn thành."
+    ]
+   },
+   "id": "T5-609",
+   "level": "B1",
+   "options": [
+    "had completed",
+    "completes",
+    "will complete",
+    "has completes"
+   ],
+   "q": "Before the machines started, the supervisor ------- all the safety checks.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 1,
+   "cue": "for three weeks, and classes",
+   "explain": {
+    "correct": "Việc dạy kéo dài ba tuần đến hiện tại, nên dùng hiện tại hoàn thành tiếp diễn “have been teaching”.",
+    "distractors": [
+     "“taught yesterday” chỉ một buổi hôm qua, không diễn tả ba tuần liên tục.",
+     "“will teaches” sai cấu trúc tương lai và không chỉ khoảng thời gian đã qua.",
+     "“teach last week” mâu thuẫn về thì và không hợp với “for three weeks”."
+    ]
+   },
+   "id": "T5-610",
+   "level": "B2",
+   "options": [
+    "taught yesterday",
+    "have been teaching",
+    "will teaches",
+    "teach last week"
+   ],
+   "q": "The instructors ------- the new software course for three weeks, and classes end on Friday.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 1,
+   "cue": "By the time the trade fair opens",
+   "explain": {
+    "correct": "Việc gửi mẫu hoàn tất trước hội chợ tháng tới, nên dùng “will have sent”.",
+    "distractors": [
+     "“sent” là quá khứ đơn, không hợp với hạn tương lai “next month”.",
+     "“have sent yesterday” sai vì hiện tại hoàn thành không đi với “yesterday”.",
+     "“sends” là hiện tại đơn và không hợp chủ ngữ “we”."
+    ]
+   },
+   "id": "T5-611",
+   "level": "B2",
+   "options": [
+    "sent",
+    "will have sent",
+    "have sent yesterday",
+    "sends"
+   ],
+   "q": "By the time the trade fair opens next month, we ------- samples to fifty potential buyers.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 2,
+   "cue": "Since the system was upgraded",
+   "explain": {
+    "correct": "“Since” mở khoảng thời gian từ tháng Một đến nay, nên dùng “have reported”.",
+    "distractors": [
+     "“reported yesterday” chỉ hôm qua, không bao quát từ tháng Một đến nay.",
+     "“will report” chỉ tương lai, không diễn tả kết quả từ khi nâng cấp đến nay.",
+     "“reports” là hiện tại đơn và không hợp chủ ngữ số nhiều “employees”."
+    ]
+   },
+   "id": "T5-612",
+   "level": "B2",
+   "options": [
+    "reported yesterday",
+    "will report",
+    "have reported",
+    "reports"
+   ],
+   "q": "Since the system was upgraded in January, employees ------- far fewer login problems.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 3,
+   "cue": "By the time the manager returned",
+   "explain": {
+    "correct": "Khoản hoàn tiền xong trước cuộc gọi lại trong quá khứ, nên dùng “had processed”.",
+    "distractors": [
+     "“processes” là hiện tại đơn, không hợp với trình tự quá khứ.",
+     "“will process” chỉ tương lai, trái với mốc “returned”.",
+     "“has process” sai dạng phân từ; hiện tại hoàn thành phải là “has processed”."
+    ]
+   },
+   "id": "T5-613",
+   "level": "B2",
+   "options": [
+    "processes",
+    "will process",
+    "has process",
+    "had processed"
+   ],
+   "q": "By the time the manager returned the customer's call, the refund team ------- the payment.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 0,
+   "cue": "as soon as your package",
+   "explain": {
+    "correct": "Sau “as soon as” chỉ tương lai dùng hiện tại đơn “leaves”, mệnh đề chính đã có “will notify”.",
+    "distractors": [
+     "Không dùng “will leave” trong mệnh đề thời gian sau “as soon as”.",
+     "“left yesterday” chỉ quá khứ, mâu thuẫn với thông báo trong tương lai.",
+     "“has leave” sai dạng phân từ của hiện tại hoàn thành."
+    ]
+   },
+   "id": "T5-614",
+   "level": "B2",
+   "options": [
+    "leaves",
+    "will leave",
+    "left yesterday",
+    "has leave"
+   ],
+   "q": "We will notify you as soon as your package ------- the distribution center.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 1,
+   "cue": "recycled materials in its packaging since",
+   "explain": {
+    "correct": "“since 2020” chỉ việc kéo dài đến hiện tại, nên dùng “has used”.",
+    "distractors": [
+     "Quá khứ đơn “used” không đi với “since 2020” khi việc còn tiếp tục.",
+     "“will uses” sai cấu trúc tương lai và không diễn tả từ 2020 đến nay.",
+     "“uses yesterday” mâu thuẫn giữa hiện tại đơn và mốc hôm qua."
+    ]
+   },
+   "id": "T5-615",
+   "level": "B2",
+   "options": [
+    "used",
+    "has used",
+    "will uses",
+    "uses yesterday"
+   ],
+   "q": "The plant ------- recycled materials in its packaging since 2020.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 2,
+   "cue": "in Chicago last spring",
+   "explain": {
+    "correct": "“last spring” là mốc quá khứ xác định, nên dùng quá khứ đơn “held”.",
+    "distractors": [
+     "Hiện tại hoàn thành “has held” không đi với “last spring”.",
+     "“will hold” chỉ tương lai, mâu thuẫn với mùa xuân năm ngoái.",
+     "“holds tomorrow” sai cấu trúc và trái với mốc “last spring”."
+    ]
+   },
+   "id": "T5-616",
+   "level": "B2",
+   "options": [
+    "has held",
+    "will hold",
+    "held",
+    "holds tomorrow"
+   ],
+   "q": "The company ------- its leadership workshop in Chicago last spring.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 3,
+   "cue": "before noon tomorrow",
+   "explain": {
+    "correct": "Đơn hàng sẽ được gửi xong trước cuối ngày mai, nên dùng “will have been shipped”.",
+    "distractors": [
+     "“shipped” thiếu trợ động từ để làm động từ chính bị động trong câu.",
+     "“has shipped” chỉ việc đã xong và không hợp chủ ngữ số nhiều “orders”.",
+     "“ship yesterday” mâu thuẫn với hạn “before noon tomorrow”."
+    ]
+   },
+   "id": "T5-617",
+   "level": "B2",
+   "options": [
+    "shipped",
+    "has shipped",
+    "ship yesterday",
+    "will have been shipped"
+   ],
+   "q": "All orders placed before noon tomorrow ------- by the end of the day.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 0,
+   "cue": "during the night, so she",
+   "explain": {
+    "correct": "Máy chủ gặp sự cố trước lời nói và việc khởi động lại, nên dùng “had crashed”.",
+    "distractors": [
+     "“crashes tomorrow” chỉ ngày mai, trái với việc đã khởi động lại sáng nay.",
+     "“will crash yesterday” mâu thuẫn giữa tương lai và mốc hôm qua.",
+     "“crash” là dạng nguyên mẫu, không hợp chủ ngữ số ít và trình tự quá khứ."
+    ]
+   },
+   "id": "T5-618",
+   "level": "B2",
+   "options": [
+    "had crashed",
+    "crashes tomorrow",
+    "will crash yesterday",
+    "crash"
+   ],
+   "q": "The technician said that the server ------- during the night, so she restarted it this morning.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 1,
+   "cue": "since last October",
+   "explain": {
+    "correct": "“since last October” chỉ dịch vụ kéo dài đến hiện tại, nên dùng “has offered”.",
+    "distractors": [
+     "Quá khứ đơn “offered” không đi với “since last October” khi dịch vụ còn tiếp tục.",
+     "“will offers” sai cấu trúc tương lai và không diễn tả từ tháng Mười đến nay.",
+     "“offer yesterday” mâu thuẫn về thì và không hợp với “since”."
+    ]
+   },
+   "id": "T5-619",
+   "level": "B2",
+   "options": [
+    "offered",
+    "has offered",
+    "will offers",
+    "offer yesterday"
+   ],
+   "q": "Our help desk ------- online chat support since last October.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 2,
+   "cue": "By the time the trucks arrived",
+   "explain": {
+    "correct": "Việc đóng gói xong trước khi xe tải đến, nên dùng quá khứ hoàn thành “had packed”.",
+    "distractors": [
+     "“will pack” chỉ tương lai, trái với mốc quá khứ “arrived”.",
+     "“packs” là hiện tại đơn, không diễn tả việc xong trước một mốc quá khứ.",
+     "“has pack” sai dạng phân từ của hiện tại hoàn thành."
+    ]
+   },
+   "id": "T5-620",
+   "level": "B2",
+   "options": [
+    "will pack",
+    "packs",
+    "had packed",
+    "has pack"
+   ],
+   "q": "By the time the trucks arrived on Friday, the warehouse team ------- every box for the weekend deliveries.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 3,
+   "cue": "This time tomorrow",
+   "explain": {
+    "correct": "“This time tomorrow” chỉ việc đang diễn ra tại một thời điểm tương lai, nên dùng “will be testing”.",
+    "distractors": [
+     "“tested” là quá khứ đơn, mâu thuẫn với “tomorrow”.",
+     "“have tested” chỉ việc đã hoàn thành, không hợp thời điểm ngày mai.",
+     "“test yesterday” mâu thuẫn giữa dạng động từ và mốc hôm qua."
+    ]
+   },
+   "id": "T5-621",
+   "level": "B2",
+   "options": [
+    "tested",
+    "have tested",
+    "test yesterday",
+    "will be testing"
+   ],
+   "q": "This time tomorrow, engineers ------- the new assembly line in the main hall.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 0,
+   "cue": "only six months ago",
+   "explain": {
+    "correct": "“six months ago” là mốc quá khứ xác định, nên dùng quá khứ đơn “joined”.",
+    "distractors": [
+     "Hiện tại hoàn thành “has joined” không đi với “ago”.",
+     "“will join” chỉ tương lai, mâu thuẫn với “six months ago”.",
+     "“joins tomorrow” trái với mốc sáu tháng trước trong câu."
+    ]
+   },
+   "id": "T5-622",
+   "level": "C1",
+   "options": [
+    "joined",
+    "has joined",
+    "will join",
+    "joins tomorrow"
+   ],
+   "q": "Although the regional manager ------- the territory only six months ago, she has already exceeded her annual target.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 1,
+   "cue": "before the policy changed last year",
+   "explain": {
+    "correct": "Việc gửi khiếu nại xảy ra trước thay đổi chính sách năm ngoái, nên dùng “submitted”.",
+    "distractors": [
+     "“submit tomorrow” chỉ tương lai, trái với mốc “last year”.",
+     "“will submit” chỉ tương lai, không hợp với trình tự quá khứ của câu.",
+     "“has submitted” không hợp chủ ngữ số nhiều và mốc quá khứ xác định."
+    ]
+   },
+   "id": "T5-623",
+   "level": "C1",
+   "options": [
+    "submit tomorrow",
+    "submitted",
+    "will submit",
+    "has submitted"
+   ],
+   "q": "Customers who ------- complaints before the policy changed last year received a written response within two days.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 2,
+   "cue": "by tomorrow night",
+   "explain": {
+    "correct": "“by tomorrow night” là hạn tương lai, nên dùng tương lai hoàn thành “will have crossed”.",
+    "distractors": [
+     "“crossed” là quá khứ đơn, không hợp với hạn tối mai.",
+     "“cross yesterday” mâu thuẫn với điều kiện phê duyệt hôm nay và hạn tối mai.",
+     "“has crossed” chỉ việc đã xong, trái với điều kiện chưa chắc xảy ra hôm nay."
+    ]
+   },
+   "id": "T5-624",
+   "level": "C1",
+   "options": [
+    "crossed",
+    "cross yesterday",
+    "will have crossed",
+    "has crossed"
+   ],
+   "q": "If the customs documents are approved today, the containers ------- the border by tomorrow night.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 3,
+   "cue": "Before she was promoted in June",
+   "explain": {
+    "correct": "Việc đào tạo kéo dài gần mười năm trước mốc thăng chức, nên dùng “had been training”.",
+    "distractors": [
+     "“has trained” kéo dài đến hiện tại, không dừng trước mốc thăng chức trong quá khứ.",
+     "“trains tomorrow” chỉ tương lai, trái với “before she was promoted”.",
+     "“will train” chỉ tương lai, không diễn tả gần mười năm trước tháng Sáu."
+    ]
+   },
+   "id": "T5-625",
+   "level": "C1",
+   "options": [
+    "has trained",
+    "trains tomorrow",
+    "will train",
+    "had been training"
+   ],
+   "q": "Before she was promoted in June, Ms. Park ------- new employees for nearly a decade.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 0,
+   "cue": "Since the company adopted cloud storage",
+   "explain": {
+    "correct": "“Since” mở khoảng thời gian đến hiện tại, nên dùng hiện tại hoàn thành “has lost”.",
+    "distractors": [
+     "“loses yesterday” mâu thuẫn giữa hiện tại đơn và mốc hôm qua.",
+     "“will lost” sai cấu trúc tương lai và không diễn tả khoảng thời gian đã qua.",
+     "“losing” là dạng V-ing, không tự làm động từ chính của câu."
+    ]
+   },
+   "id": "T5-626",
+   "level": "C1",
+   "options": [
+    "has lost",
+    "loses yesterday",
+    "will lost",
+    "losing"
+   ],
+   "q": "Since the company adopted cloud storage, no department ------- a major file because of a local computer failure.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 1,
+   "cue": "as soon as the replacement part",
+   "explain": {
+    "correct": "Sau “as soon as” chỉ tương lai dùng hiện tại đơn “arrives”, song song với “finish”.",
+    "distractors": [
+     "Không dùng “will arrive” trong mệnh đề thời gian sau “as soon as”.",
+     "“arrived yesterday” chỉ quá khứ, trái với việc sản xuất sẽ nối lại.",
+     "“has arrive” sai dạng phân từ của hiện tại hoàn thành."
+    ]
+   },
+   "id": "T5-627",
+   "level": "C1",
+   "options": [
+    "will arrive",
+    "arrives",
+    "arrived yesterday",
+    "has arrive"
+   ],
+   "q": "Production will resume as soon as the replacement part ------- and the engineers finish their inspection.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 2,
+   "cue": "By the end of the previous quarter",
+   "explain": {
+    "correct": "Việc ký hợp đồng hoàn tất trước cuối quý trước, nên dùng “had signed”.",
+    "distractors": [
+     "“will sign” chỉ tương lai, mâu thuẫn với “previous quarter”.",
+     "“signs tomorrow” trái với mốc cuối quý trước.",
+     "“has sign” sai dạng phân từ của hiện tại hoàn thành."
+    ]
+   },
+   "id": "T5-628",
+   "level": "C1",
+   "options": [
+    "will sign",
+    "signs tomorrow",
+    "had signed",
+    "has sign"
+   ],
+   "q": "By the end of the previous quarter, the sales team ------- contracts with twelve new distributors, exceeding its original goal.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 3,
+   "cue": "for the past three months",
+   "explain": {
+    "correct": "Giờ hỗ trợ cuối tuần kéo dài ba tháng đến hiện tại, nên dùng “has been offering”.",
+    "distractors": [
+     "“offered yesterday” chỉ hôm qua, không bao quát ba tháng qua.",
+     "“will offers” sai cấu trúc tương lai và không diễn tả thời gian đã qua.",
+     "“offer last month” mâu thuẫn về thì và không hợp khoảng ba tháng."
+    ]
+   },
+   "id": "T5-629",
+   "level": "C1",
+   "options": [
+    "offered yesterday",
+    "will offers",
+    "offer last month",
+    "has been offering"
+   ],
+   "q": "The support center ------- extended weekend hours for the past three months to handle the increase in inquiries.",
+   "skill": "tense-sequence"
+  },
+  {
+   "answer": 0,
+   "cue": "confirmed yesterday that the delayed shipment",
+   "explain": {
+    "correct": "Lời xác nhận ở quá khứ nói về sáng hôm sau, nên dùng tương lai trong quá khứ “would arrive”.",
+    "distractors": [
+     "“will arrives” sai cấu trúc và không lùi thì sau “confirmed yesterday”.",
+     "“arrives yesterday” mâu thuẫn với “the following morning”.",
+     "“has arrive” sai dạng phân từ của hiện tại hoàn thành."
+    ]
+   },
+   "id": "T5-630",
+   "level": "C1",
+   "options": [
+    "would arrive",
+    "will arrives",
+    "arrives yesterday",
+    "has arrive"
+   ],
+   "q": "The carrier confirmed yesterday that the delayed shipment ------- at the depot the following morning.",
+   "skill": "tense-sequence"
+  }
+ ]
+}

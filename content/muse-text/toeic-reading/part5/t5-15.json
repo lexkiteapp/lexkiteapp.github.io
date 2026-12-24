@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-421",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "The leasing agent told ------- that the office would be available in June.",
+   "options": [
+    "us",
+    "we",
+    "our",
+    "ourselves"
+   ],
+   "answer": 0,
+   "cue": "that the office would be available",
+   "explain": {
+    "correct": "Sau động từ “told” cần tân ngữ, nên dùng “us” (chúng tôi).",
+    "distractors": [
+     "“we” là đại từ chủ ngữ, không đứng sau “told” làm tân ngữ.",
+     "“our” là tính từ sở hữu, cần danh từ theo sau nên không hợp ở đây.",
+     "“ourselves” là đại từ phản thân, nhưng người nhận khác chủ ngữ “agent”."
+    ]
+   }
+  },
+  {
+   "id": "T5-422",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "Mr. Reed reviewed the figures and then signed ------- name at the bottom.",
+   "options": [
+    "he",
+    "his",
+    "him",
+    "himself"
+   ],
+   "answer": 1,
+   "cue": "name at the bottom",
+   "explain": {
+    "correct": "Trước danh từ “name” cần tính từ sở hữu “his” (của ông ấy).",
+    "distractors": [
+     "“he” là đại từ chủ ngữ, không bổ nghĩa cho danh từ “name”.",
+     "“him” là đại từ tân ngữ, không đứng trước danh từ sở hữu.",
+     "“himself” là đại từ phản thân, không dùng như tính từ sở hữu."
+    ]
+   }
+  },
+  {
+   "id": "T5-423",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "The new office chairs arrived yesterday, but ------- color does not match the desks.",
+   "options": [
+    "they",
+    "them",
+    "their",
+    "theirs"
+   ],
+   "answer": 2,
+   "cue": "color does not match the desks",
+   "explain": {
+    "correct": "Trước danh từ “color” cần tính từ sở hữu “their” chỉ màu của những chiếc ghế.",
+    "distractors": [
+     "“they” là đại từ chủ ngữ, không bổ nghĩa cho “color”.",
+     "“them” là đại từ tân ngữ, không đứng trước danh từ như vậy.",
+     "“theirs” đứng độc lập, không có danh từ theo sau nên sai ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-424",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "Ms. Park looked at ------- in the mirror before the interview.",
+   "options": [
+    "she",
+    "her",
+    "hers",
+    "herself"
+   ],
+   "answer": 3,
+   "cue": "in the mirror before the interview",
+   "explain": {
+    "correct": "Nhìn vào gương là nhìn chính mình, nên dùng đại từ phản thân “herself”.",
+    "distractors": [
+     "“she” là đại từ chủ ngữ, không làm tân ngữ sau “at”.",
+     "“her” chỉ một người phụ nữ khác, không phải hình phản chiếu của cô Park.",
+     "“hers” là đại từ sở hữu độc lập, không chỉ người được nhìn."
+    ]
+   }
+  },
+  {
+   "id": "T5-425",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "The clients who visited the property said ------- wanted a larger meeting room.",
+   "options": [
+    "them",
+    "they",
+    "their",
+    "theirs"
+   ],
+   "answer": 1,
+   "cue": "wanted a larger meeting room",
+   "explain": {
+    "correct": "Chỗ trống làm chủ ngữ của “wanted”, nên dùng “they” chỉ các khách hàng.",
+    "distractors": [
+     "“them” là đại từ tân ngữ, không làm chủ ngữ của động từ “wanted”.",
+     "“their” là tính từ sở hữu, cần danh từ theo sau.",
+     "“theirs” là đại từ sở hữu độc lập, không làm chủ ngữ chỉ người ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-426",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "Please give ------- a copy of the signed lease.",
+   "options": [
+    "me",
+    "I",
+    "my",
+    "mine"
+   ],
+   "answer": 0,
+   "cue": "a copy of the signed lease",
+   "explain": {
+    "correct": "Sau động từ “give” cần tân ngữ chỉ người nhận, nên dùng “me”.",
+    "distractors": [
+     "“I” là đại từ chủ ngữ, không đứng sau “give” làm tân ngữ.",
+     "“my” là tính từ sở hữu, cần danh từ theo sau ngay sau nó.",
+     "“mine” chỉ vật thuộc về tôi, không chỉ người nhận bản sao."
+    ]
+   }
+  },
+  {
+   "id": "T5-427",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "This parking space is reserved for the director, so it is -------.",
+   "options": [
+    "she",
+    "her",
+    "herself",
+    "hers"
+   ],
+   "answer": 3,
+   "cue": "reserved for the director",
+   "explain": {
+    "correct": "Chỗ đậu xe thuộc về giám đốc nên dùng đại từ sở hữu độc lập “hers”.",
+    "distractors": [
+     "“she” là đại từ chủ ngữ chỉ người, không chỉ quyền sở hữu.",
+     "“her” cần danh từ theo sau nếu là sở hữu, ở đây không có danh từ.",
+     "“herself” là đại từ phản thân, không diễn tả quyền sở hữu chỗ đậu xe."
+    ]
+   }
+  },
+  {
+   "id": "T5-428",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "The nurse reminded employees to wash ------- hands before lunch.",
+   "options": [
+    "they",
+    "them",
+    "their",
+    "theirs"
+   ],
+   "answer": 2,
+   "cue": "reminded employees to wash",
+   "explain": {
+    "correct": "Trước danh từ “hands” cần tính từ sở hữu “their” chỉ tay của nhân viên.",
+    "distractors": [
+     "“they” là đại từ chủ ngữ, không bổ nghĩa cho “hands”.",
+     "“them” là đại từ tân ngữ, không đứng trước danh từ sở hữu.",
+     "“theirs” đứng độc lập và không đi kèm danh từ “hands”."
+    ]
+   }
+  },
+  {
+   "id": "T5-429",
+   "level": "B1",
+   "skill": "pronoun",
+   "q": "Mr. Chen and ------- will attend the trade fair next week.",
+   "options": [
+    "I",
+    "me",
+    "my",
+    "myself"
+   ],
+   "answer": 0,
+   "cue": "will attend the trade fair",
+   "explain": {
+    "correct": "Chỗ trống cùng ông Chen làm chủ ngữ của “will attend”, nên dùng “I”.",
+    "distractors": [
+     "“me” là đại từ tân ngữ, không làm chủ ngữ của câu.",
+     "“my” là tính từ sở hữu, cần danh từ theo sau.",
+     "“myself” là đại từ phản thân, không làm chủ ngữ ghép ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-430",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The candidate ------- application impressed the panel will start on Monday.",
+   "options": [
+    "whom",
+    "which",
+    "whose",
+    "who"
+   ],
+   "answer": 2,
+   "cue": "application impressed the panel",
+   "explain": {
+    "correct": "“whose” chỉ sở hữu: hồ sơ của ứng viên gây ấn tượng với hội đồng.",
+    "distractors": [
+     "“whom” làm tân ngữ chỉ người, không thể hiện quan hệ sở hữu với “application”.",
+     "“which” chỉ vật, trong khi tiền ngữ là “candidate” chỉ người.",
+     "“who” làm chủ ngữ, nhưng ở đây cần từ sở hữu trước “application”."
+    ]
+   }
+  },
+  {
+   "id": "T5-431",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The office ------- we rented last year has excellent public transport links.",
+   "options": [
+    "who",
+    "that",
+    "whom",
+    "whose"
+   ],
+   "answer": 1,
+   "cue": "we rented last year",
+   "explain": {
+    "correct": "Tiền ngữ “office” là vật và chỗ trống làm tân ngữ của “rented”, nên dùng “that”.",
+    "distractors": [
+     "“who” dùng cho người, không dùng cho văn phòng.",
+     "“whom” là tân ngữ chỉ người, không hợp với “office”.",
+     "“whose” chỉ sở hữu, nhưng câu không nói văn phòng sở hữu thứ gì."
+    ]
+   }
+  },
+  {
+   "id": "T5-432",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "Employees should submit expense claims -------, rather than asking a colleague to do it.",
+   "options": [
+    "they",
+    "them",
+    "their",
+    "themselves"
+   ],
+   "answer": 3,
+   "cue": "rather than asking a colleague",
+   "explain": {
+    "correct": "Nhân viên tự nộp thay vì nhờ đồng nghiệp, nên dùng “themselves” để nhấn mạnh.",
+    "distractors": [
+     "“they” là chủ ngữ, câu đã có chủ ngữ “Employees” nên thừa.",
+     "“them” là tân ngữ, nhưng “submit” đã có tân ngữ “expense claims”.",
+     "“their” là tính từ sở hữu, cần danh từ theo sau."
+    ]
+   }
+  },
+  {
+   "id": "T5-433",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The marketing team presented ------- proposal to the board this morning.",
+   "options": [
+    "its",
+    "it",
+    "itself",
+    "it's"
+   ],
+   "answer": 0,
+   "cue": "proposal to the board",
+   "explain": {
+    "correct": "Trước danh từ “proposal” cần tính từ sở hữu “its” chỉ của đội marketing.",
+    "distractors": [
+     "“it” là đại từ chủ ngữ hoặc tân ngữ, không bổ nghĩa cho “proposal”.",
+     "“itself” là đại từ phản thân, không dùng như tính từ sở hữu.",
+     "“it's” nghĩa là “it is”, không thể đứng trước danh từ sở hữu."
+    ]
+   }
+  },
+  {
+   "id": "T5-434",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "Neither the manager nor the assistants remembered ------- passwords after the system update.",
+   "options": [
+    "his",
+    "her",
+    "its",
+    "their"
+   ],
+   "answer": 3,
+   "cue": "passwords after the system update",
+   "explain": {
+    "correct": "Chủ ngữ gần nhất “assistants” là số nhiều, nên dùng “their” trước “passwords”.",
+    "distractors": [
+     "“his” chỉ một người nam số ít, không hợp với “assistants” số nhiều.",
+     "“her” chỉ một người nữ số ít, không hợp với chủ ngữ gần nhất số nhiều.",
+     "“its” dùng cho vật hoặc tổ chức, không dùng cho các trợ lý."
+    ]
+   }
+  },
+  {
+   "id": "T5-435",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The consultant to ------- the report was sent replied within an hour.",
+   "options": [
+    "who",
+    "whose",
+    "whom",
+    "which"
+   ],
+   "answer": 2,
+   "cue": "the report was sent",
+   "explain": {
+    "correct": "Sau giới từ “to” trong mệnh đề quan hệ trang trọng dùng “whom” chỉ người.",
+    "distractors": [
+     "“who” là dạng chủ ngữ, không đứng sau giới từ “to” ở văn phong này.",
+     "“whose” chỉ sở hữu, nhưng câu không nói vật thuộc về chuyên gia.",
+     "“which” chỉ vật, trong khi tiền ngữ “consultant” là người."
+    ]
+   }
+  },
+  {
+   "id": "T5-436",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "All visitors must sign in at reception and wear ------- badges at all times.",
+   "options": [
+    "they",
+    "their",
+    "them",
+    "theirs"
+   ],
+   "answer": 1,
+   "cue": "badges at all times",
+   "explain": {
+    "correct": "Trước danh từ “badges” cần tính từ sở hữu “their” chỉ thẻ của khách.",
+    "distractors": [
+     "“they” là đại từ chủ ngữ, không bổ nghĩa cho “badges”.",
+     "“them” là đại từ tân ngữ, không đứng trước danh từ sở hữu.",
+     "“theirs” đứng độc lập, không đi kèm danh từ “badges”."
+    ]
+   }
+  },
+  {
+   "id": "T5-437",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The company rewarded the sales representatives who had exceeded ------- targets.",
+   "options": [
+    "they",
+    "them",
+    "their",
+    "theirs"
+   ],
+   "answer": 2,
+   "cue": "who had exceeded",
+   "explain": {
+    "correct": "Trước danh từ “targets” cần “their” chỉ chỉ tiêu của các nhân viên kinh doanh.",
+    "distractors": [
+     "“they” là chủ ngữ, mệnh đề đã có chủ ngữ “who” nên không hợp.",
+     "“them” là tân ngữ, không bổ nghĩa cho danh từ “targets”.",
+     "“theirs” đứng độc lập, không có danh từ theo sau trong cách dùng này."
+    ]
+   }
+  },
+  {
+   "id": "T5-438",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "Between you and -------, the new advertising budget seems too small.",
+   "options": [
+    "me",
+    "I",
+    "my",
+    "myself"
+   ],
+   "answer": 0,
+   "cue": "the new advertising budget",
+   "explain": {
+    "correct": "Sau giới từ “between” cần dạng tân ngữ, nên cụm đúng là “between you and me”.",
+    "distractors": [
+     "“I” là dạng chủ ngữ, không đứng sau giới từ “between”.",
+     "“my” là tính từ sở hữu, cần danh từ theo sau.",
+     "“myself” là phản thân, chỉ dùng khi chủ ngữ là “I” trong cùng mệnh đề."
+    ]
+   }
+  },
+  {
+   "id": "T5-439",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The hotel room was comfortable, but ------- air conditioning was rather noisy.",
+   "options": [
+    "it",
+    "its",
+    "itself",
+    "it's"
+   ],
+   "answer": 1,
+   "cue": "air conditioning was rather noisy",
+   "explain": {
+    "correct": "Trước cụm danh từ “air conditioning” cần tính từ sở hữu “its” của căn phòng.",
+    "distractors": [
+     "“it” không bổ nghĩa cho danh từ “air conditioning”.",
+     "“itself” là đại từ phản thân, không dùng như tính từ sở hữu.",
+     "“it's” nghĩa là “it is”, không thể đứng trước danh từ."
+    ]
+   }
+  },
+  {
+   "id": "T5-440",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "Anyone who wishes to join the wellness program should register ------- name with Human Resources.",
+   "options": [
+    "they",
+    "them",
+    "theirs",
+    "their"
+   ],
+   "answer": 3,
+   "cue": "name with Human Resources",
+   "explain": {
+    "correct": "Trước danh từ “name” cần tính từ sở hữu “their” cho người đăng ký.",
+    "distractors": [
+     "“they” là chủ ngữ, không bổ nghĩa cho “name”.",
+     "“them” là tân ngữ, không đứng trước danh từ sở hữu.",
+     "“theirs” đứng độc lập, không đi kèm danh từ “name”."
+    ]
+   }
+  },
+  {
+   "id": "T5-441",
+   "level": "B2",
+   "skill": "pronoun",
+   "q": "The two departments will share the training room, and each will keep ------- own equipment there.",
+   "options": [
+    "they",
+    "them",
+    "theirs",
+    "its"
+   ],
+   "answer": 3,
+   "cue": "own equipment there",
+   "explain": {
+    "correct": "“each” là số ít và cần tính từ sở hữu “its” trước “own equipment”.",
+    "distractors": [
+     "“they” là chủ ngữ số nhiều, không hợp với “each” và vị trí trước “own”.",
+     "“them” là tân ngữ, không bổ nghĩa cho “equipment”.",
+     "“theirs” đứng độc lập, không đi trước “own equipment” như vậy."
+    ]
+   }
+  },
+  {
+   "id": "T5-442",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "The merger, ------- was announced in March, is expected to create several new positions.",
+   "options": [
+    "who",
+    "which",
+    "whom",
+    "whose"
+   ],
+   "answer": 1,
+   "cue": "was announced in March",
+   "explain": {
+    "correct": "Mệnh đề quan hệ không xác định chỉ vật “merger” và làm chủ ngữ nên dùng “which”.",
+    "distractors": [
+     "“who” dùng cho người, không dùng cho thương vụ sáp nhập.",
+     "“whom” là tân ngữ chỉ người, không làm chủ ngữ của “was announced”.",
+     "“whose” chỉ sở hữu, nhưng câu không nói thương vụ sở hữu thứ gì."
+    ]
+   }
+  },
+  {
+   "id": "T5-443",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "Ms. Alvarez asked that the report be sent directly to ------- assistant before it is circulated.",
+   "options": [
+    "her",
+    "she",
+    "hers",
+    "herself"
+   ],
+   "answer": 0,
+   "cue": "assistant before it is circulated",
+   "explain": {
+    "correct": "Trước danh từ “assistant” cần tính từ sở hữu “her” chỉ trợ lý của cô Alvarez.",
+    "distractors": [
+     "“she” là đại từ chủ ngữ, không bổ nghĩa cho “assistant”.",
+     "“hers” đứng độc lập, không đi kèm danh từ “assistant”.",
+     "“herself” là đại từ phản thân, không dùng như tính từ sở hữu."
+    ]
+   }
+  },
+  {
+   "id": "T5-444",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "Investors were impressed by the start-up, ------- founder had previously built two successful companies.",
+   "options": [
+    "who",
+    "whom",
+    "whose",
+    "which"
+   ],
+   "answer": 2,
+   "cue": "founder had previously built",
+   "explain": {
+    "correct": "“whose” thể hiện quan hệ sở hữu giữa công ty khởi nghiệp và nhà sáng lập.",
+    "distractors": [
+     "“who” làm chủ ngữ chỉ người, không thể hiện sở hữu trước “founder”.",
+     "“whom” là tân ngữ chỉ người, không đứng trước danh từ sở hữu.",
+     "“which” chỉ vật và không thể hiện quan hệ sở hữu ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-445",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "Had the tenants read the contract carefully, ------- would have noticed the clause about early termination.",
+   "options": [
+    "them",
+    "they",
+    "their",
+    "themselves"
+   ],
+   "answer": 1,
+   "cue": "would have noticed the clause",
+   "explain": {
+    "correct": "Chỗ trống làm chủ ngữ của “would have noticed”, nên dùng “they” chỉ người thuê.",
+    "distractors": [
+     "“them” là tân ngữ, không làm chủ ngữ của mệnh đề chính.",
+     "“their” là tính từ sở hữu, cần danh từ theo sau.",
+     "“themselves” là phản thân, không làm chủ ngữ độc lập ở đây."
+    ]
+   }
+  },
+  {
+   "id": "T5-446",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "The committee members disagreed among ------- about how the marketing budget should be allocated.",
+   "options": [
+    "they",
+    "them",
+    "themselves",
+    "their"
+   ],
+   "answer": 2,
+   "cue": "about how the marketing budget",
+   "explain": {
+    "correct": "Cụm “among themselves” nghĩa là giữa các thành viên với nhau, nên dùng phản thân.",
+    "distractors": [
+     "“they” là dạng chủ ngữ, không đứng sau giới từ “among”.",
+     "“them” chỉ một nhóm khác, không diễn tả bất đồng nội bộ của ủy ban.",
+     "“their” là tính từ sở hữu, cần danh từ theo sau."
+    ]
+   }
+  },
+  {
+   "id": "T5-447",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "It was the finance manager ------- first identified the error in the quarterly invoice.",
+   "options": [
+    "whom",
+    "whose",
+    "which",
+    "who"
+   ],
+   "answer": 3,
+   "cue": "first identified the error",
+   "explain": {
+    "correct": "Cấu trúc nhấn mạnh cần “who” làm chủ ngữ của “identified” và chỉ người quản lý.",
+    "distractors": [
+     "“whom” là dạng tân ngữ, không làm chủ ngữ của “identified”.",
+     "“whose” chỉ sở hữu, nhưng câu không nói vật thuộc về người quản lý.",
+     "“which” chỉ vật, trong khi tiền ngữ là người quản lý tài chính."
+    ]
+   }
+  },
+  {
+   "id": "T5-448",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "Every branch office must submit ------- monthly sales figures by the fifth working day.",
+   "options": [
+    "its",
+    "their",
+    "it",
+    "they"
+   ],
+   "answer": 0,
+   "cue": "monthly sales figures",
+   "explain": {
+    "correct": "“Every branch office” là số ít, nên dùng tính từ sở hữu “its” trước “figures”.",
+    "distractors": [
+     "“their” là sở hữu số nhiều, không hợp với “every branch office” số ít.",
+     "“it” không bổ nghĩa cho cụm danh từ “monthly sales figures”.",
+     "“they” là chủ ngữ số nhiều, không đứng trước danh từ sở hữu."
+    ]
+   }
+  },
+  {
+   "id": "T5-449",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "The new policy applies to all staff, most of ------- will receive training during the first week.",
+   "options": [
+    "who",
+    "which",
+    "whom",
+    "whose"
+   ],
+   "answer": 2,
+   "cue": "will receive training during",
+   "explain": {
+    "correct": "Sau cụm “most of” trong mệnh đề quan hệ chỉ người dùng “whom”.",
+    "distractors": [
+     "“who” là dạng chủ ngữ, không đứng sau “most of” trong cấu trúc này.",
+     "“which” chỉ vật, trong khi tiền ngữ “staff” chỉ người.",
+     "“whose” chỉ sở hữu, nhưng câu không nói nhân viên sở hữu thứ gì."
+    ]
+   }
+  },
+  {
+   "id": "T5-450",
+   "level": "C1",
+   "skill": "pronoun",
+   "q": "The property developer, ------- reputation for completing projects on schedule is well known, won the contract.",
+   "options": [
+    "who",
+    "whose",
+    "whom",
+    "which"
+   ],
+   "answer": 1,
+   "cue": "reputation for completing projects",
+   "explain": {
+    "correct": "“whose” chỉ sở hữu: uy tín của nhà phát triển bất động sản rất nổi tiếng.",
+    "distractors": [
+     "“who” làm chủ ngữ, không thể hiện sở hữu trước “reputation”.",
+     "“whom” là tân ngữ chỉ người, không đứng trước danh từ sở hữu.",
+     "“which” chỉ vật, trong khi tiền ngữ là nhà phát triển chỉ người."
+    ]
+   }
+  }
+ ]
+}

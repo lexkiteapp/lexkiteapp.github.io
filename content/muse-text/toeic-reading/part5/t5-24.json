@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "answer": 0,
+   "cue": "will work tomorrow morning",
+   "explain": {
+    "correct": "Điều kiện loại 1 với “will work” cần hiện tại đơn “install” ở mệnh đề If.",
+    "distractors": [
+     "“installed” là quá khứ, không hợp điều kiện loại 1 này.",
+     "“would install” không dùng trong mệnh đề If loại 1.",
+     "“had installed” là quá khứ hoàn thành, sai loại điều kiện."
+    ]
+   },
+   "id": "T5-691",
+   "level": "B1",
+   "options": [
+    "install",
+    "installed",
+    "would install",
+    "had installed"
+   ],
+   "q": "If you ------- the printer driver tonight, the new printer will work tomorrow morning.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 2,
+   "cue": "please call the leasing office",
+   "explain": {
+    "correct": "Đảo ngữ “Should you…” cần động từ nguyên mẫu “have”.",
+    "distractors": [
+     "“has” chia ngôi thứ ba, sau “should” phải dùng nguyên mẫu.",
+     "“having” là dạng V-ing, không đứng sau “should you”.",
+     "“would have” thừa trợ động từ trong cấu trúc đảo ngữ này."
+    ]
+   },
+   "id": "T5-692",
+   "level": "B1",
+   "options": [
+    "has",
+    "having",
+    "have",
+    "would have"
+   ],
+   "q": "Should you ------- any questions about the lease, please call the leasing office during business hours.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 1,
+   "cue": "would walk to work",
+   "explain": {
+    "correct": "Điều kiện loại 2 với “would walk” cần “were” cho tình huống không thật.",
+    "distractors": [
+     "“is” diễn tả hiện tại thật, không hợp với “would walk”.",
+     "“will be” là tương lai, sai cấu trúc loại 2.",
+     "“has been” là hiện tại hoàn thành, không hợp mệnh đề này."
+    ]
+   },
+   "id": "T5-693",
+   "level": "B1",
+   "options": [
+    "is",
+    "were",
+    "will be",
+    "has been"
+   ],
+   "q": "If the office ------- closer to the station, more staff would walk to work.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 3,
+   "cue": "will pause deliveries next week",
+   "explain": {
+    "correct": "“Unless” loại 1 đi với hiện tại đơn, nên chọn “is paid” vì mệnh đề chính có “will pause”.",
+    "distractors": [
+     "“was paid” là quá khứ, không hợp điều kiện loại 1.",
+     "“would be paid” không dùng sau “unless” trong loại 1.",
+     "“had paid” sai thể và sai nghĩa bị động cần thiết."
+    ]
+   },
+   "id": "T5-694",
+   "level": "B1",
+   "options": [
+    "was paid",
+    "would be paid",
+    "had paid",
+    "is paid"
+   ],
+   "q": "Unless the invoice ------- by Friday, the supplier will pause deliveries next week.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 3,
+   "cue": "would have reached more customers",
+   "explain": {
+    "correct": "Điều kiện loại 3 với “would have reached” cần quá khứ hoàn thành “had launched”.",
+    "distractors": [
+     "“launch” là hiện tại đơn, không nói việc đã qua.",
+     "“will launch” là tương lai, trái với “earlier”.",
+     "“would launch” không đứng trong mệnh đề If loại 3."
+    ]
+   },
+   "id": "T5-695",
+   "level": "B2",
+   "options": [
+    "launch",
+    "will launch",
+    "would launch",
+    "had launched"
+   ],
+   "q": "If we ------- the campaign earlier, we would have reached more customers.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 1,
+   "cue": "they would feel less tired",
+   "explain": {
+    "correct": "Điều kiện loại 2 với “would feel” cần quá khứ đơn “took”.",
+    "distractors": [
+     "“take” là hiện tại thật, không hợp với “would feel”.",
+     "“will take” là tương lai, sai cấu trúc loại 2.",
+     "“have taken” là hiện tại hoàn thành, không hợp giả định này."
+    ]
+   },
+   "id": "T5-696",
+   "level": "B2",
+   "options": [
+    "take",
+    "took",
+    "will take",
+    "have taken"
+   ],
+   "q": "If employees ------- regular breaks during the day, they would feel less tired.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 0,
+   "cue": "Had we backed up the files",
+   "explain": {
+    "correct": "Đảo ngữ loại 3 “Had we…” cần mệnh đề chính “would not have lost”.",
+    "distractors": [
+     "“will not lose” là tương lai, không hợp việc hôm qua.",
+     "“do not lose” là hiện tại đơn, sai loại điều kiện.",
+     "“had not lost” thuộc mệnh đề điều kiện, không phải mệnh đề chính."
+    ]
+   },
+   "id": "T5-697",
+   "level": "B2",
+   "options": [
+    "would not have lost",
+    "will not lose",
+    "do not lose",
+    "had not lost"
+   ],
+   "q": "Had we backed up the files yesterday, we ------- important data.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 2,
+   "cue": "landlord will offer a discount",
+   "explain": {
+    "correct": "“Provided that” loại 1 cần hiện tại đơn “pays” vì chủ ngữ số ít và mệnh đề chính có “will offer”.",
+    "distractors": [
+     "“paid” là quá khứ, không hợp điều kiện loại 1.",
+     "“would pay” không dùng trong mệnh đề điều kiện loại 1.",
+     "“had paid” là quá khứ hoàn thành, sai thời của giả định."
+    ]
+   },
+   "id": "T5-698",
+   "level": "B2",
+   "options": [
+    "paid",
+    "would pay",
+    "pays",
+    "had paid"
+   ],
+   "q": "Provided that the tenant ------- the rent on time for six months, the landlord will offer a discount.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 1,
+   "cue": "the recruiter will review it",
+   "explain": {
+    "correct": "Điều kiện loại 1 với “will review” cần hiện tại đơn “submit”.",
+    "distractors": [
+     "“submitted” là quá khứ, không hợp điều kiện loại 1.",
+     "“would submit” không đứng trong mệnh đề If loại 1.",
+     "“had submitted” là quá khứ hoàn thành, sai loại điều kiện."
+    ]
+   },
+   "id": "T5-699",
+   "level": "B1",
+   "options": [
+    "submitted",
+    "submit",
+    "would submit",
+    "had submitted"
+   ],
+   "q": "If you ------- your resume before noon, the recruiter will review it today.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 3,
+   "cue": "If our budget were larger",
+   "explain": {
+    "correct": "Điều kiện loại 2 với “were larger” cần mệnh đề chính “would run”.",
+    "distractors": [
+     "“run” là hiện tại đơn, không diễn tả giả định loại 2.",
+     "“will run” là tương lai thật, không hợp với “were”.",
+     "“had run” là quá khứ hoàn thành, sai cấu trúc mệnh đề chính."
+    ]
+   },
+   "id": "T5-700",
+   "level": "B1",
+   "options": [
+    "run",
+    "will run",
+    "had run",
+    "would run"
+   ],
+   "q": "If our budget were larger, we ------- advertisements on local radio.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 2,
+   "cue": "Should you feel dizzy",
+   "explain": {
+    "correct": "Sau “please” trong câu mệnh lệnh cần động từ nguyên mẫu “notify”.",
+    "distractors": [
+     "“notified” là quá khứ, không dùng sau “please”.",
+     "“notifying” là dạng V-ing, sai cấu trúc mệnh lệnh.",
+     "“would notify” thừa trợ động từ sau “please”."
+    ]
+   },
+   "id": "T5-701",
+   "level": "B1",
+   "options": [
+    "notified",
+    "notifying",
+    "notify",
+    "would notify"
+   ],
+   "q": "Should you feel dizzy during your shift, please ------- your supervisor immediately.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 0,
+   "cue": "will issue a corrected invoice",
+   "explain": {
+    "correct": "Điều kiện loại 1 cần hiện tại đơn “finds” vì mệnh đề chính có “will issue”.",
+    "distractors": [
+     "“would find” không dùng trong mệnh đề If loại 1.",
+     "“had found” là quá khứ hoàn thành, sai loại điều kiện.",
+     "“finding” là dạng V-ing, thiếu động từ chính cho mệnh đề."
+    ]
+   },
+   "id": "T5-702",
+   "level": "B1",
+   "options": [
+    "finds",
+    "would find",
+    "had found",
+    "finding"
+   ],
+   "q": "If the accounting team ------- an error, they will issue a corrected invoice.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 2,
+   "cue": "system will lock the accounts",
+   "explain": {
+    "correct": "“Unless” loại 1 cần hiện tại đơn bị động “are changed” cho chủ ngữ số nhiều.",
+    "distractors": [
+     "“had changed” là quá khứ hoàn thành chủ động, sai cấu trúc.",
+     "“would be changed” không dùng sau “unless” loại 1.",
+     "“changing” là dạng V-ing, không làm động từ chính được."
+    ]
+   },
+   "id": "T5-703",
+   "level": "B2",
+   "options": [
+    "had changed",
+    "would be changed",
+    "are changed",
+    "changing"
+   ],
+   "q": "Unless passwords ------- every ninety days, the system will lock the accounts.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 0,
+   "cue": "would lease a larger floor",
+   "explain": {
+    "correct": "Điều kiện loại 2 với “would lease” cần “were” cho giả định không thật.",
+    "distractors": [
+     "“is” diễn tả hiện tại thật, không hợp với “would lease”.",
+     "“will be” là tương lai, sai cấu trúc loại 2.",
+     "“has been” là hiện tại hoàn thành, không hợp giả định này."
+    ]
+   },
+   "id": "T5-704",
+   "level": "B2",
+   "options": [
+    "were",
+    "is",
+    "will be",
+    "has been"
+   ],
+   "q": "If the rent ------- lower, the company would lease a larger floor.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 3,
+   "cue": "would have scheduled an interview",
+   "explain": {
+    "correct": "Đảo ngữ loại 3 “Had the candidate…” cần quá khứ phân từ “submitted”.",
+    "distractors": [
+     "“submit” là nguyên mẫu, không đứng sau “had” ở đây.",
+     "“submits” chia hiện tại, sai cấu trúc quá khứ hoàn thành.",
+     "“submitting” là dạng V-ing, không hợp sau “had”."
+    ]
+   },
+   "id": "T5-705",
+   "level": "B2",
+   "options": [
+    "submit",
+    "submits",
+    "submitting",
+    "submitted"
+   ],
+   "q": "Had the candidate ------- the application before the deadline, we would have scheduled an interview.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 1,
+   "cue": "sales would likely rise",
+   "explain": {
+    "correct": "Cấu trúc “Were we to…” cần động từ nguyên mẫu “offer”.",
+    "distractors": [
+     "“offered” là quá khứ phân từ, không đứng sau “to”.",
+     "“offers” chia ngôi thứ ba, sai sau “were we to”.",
+     "“offering” là dạng V-ing, không hợp cấu trúc này."
+    ]
+   },
+   "id": "T5-706",
+   "level": "B2",
+   "options": [
+    "offered",
+    "offer",
+    "offers",
+    "offering"
+   ],
+   "q": "Were we to ------- a discount, sales would likely rise.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 3,
+   "cue": "will reduce the spread",
+   "explain": {
+    "correct": "“As long as” loại 1 cần hiện tại đơn “use” vì mệnh đề chính có “will reduce”.",
+    "distractors": [
+     "“used” là quá khứ, không hợp điều kiện loại 1.",
+     "“would use” không dùng trong mệnh đề điều kiện loại 1.",
+     "“had used” là quá khứ hoàn thành, sai thời của giả định."
+    ]
+   },
+   "id": "T5-707",
+   "level": "B2",
+   "options": [
+    "used",
+    "would use",
+    "had used",
+    "use"
+   ],
+   "q": "As long as you ------- hand sanitizer regularly, you will reduce the spread of germs.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 2,
+   "cue": "would spend less time",
+   "explain": {
+    "correct": "Điều kiện loại 2 bị động với “would spend” cần “were processed”.",
+    "distractors": [
+     "“are processed” là hiện tại thật, không hợp giả định loại 2.",
+     "“will be processed” là tương lai, sai cấu trúc với “would”.",
+     "“have processed” chủ động và sai thể, hóa đơn không tự xử lý."
+    ]
+   },
+   "id": "T5-708",
+   "level": "B2",
+   "options": [
+    "are processed",
+    "will be processed",
+    "were processed",
+    "have processed"
+   ],
+   "q": "If invoices ------- automatically, staff would spend less time on paperwork.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 0,
+   "cue": "had tested the update thoroughly",
+   "explain": {
+    "correct": "Điều kiện hỗn hợp: việc quá khứ “had tested” gây kết quả hiện tại “now” nên dùng “would not be”.",
+    "distractors": [
+     "“will not have been” là tương lai hoàn thành, không hợp “now”.",
+     "“had not been” thuộc mệnh đề điều kiện, không phải kết quả hiện tại.",
+     "“not be” thiếu trợ động từ “would” cho giả định này."
+    ]
+   },
+   "id": "T5-709",
+   "level": "C1",
+   "options": [
+    "would not be",
+    "will not have been",
+    "had not been",
+    "not be"
+   ],
+   "q": "If the IT team had tested the update thoroughly last night, the system ------- offline now.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 1,
+   "cue": "wish to renew the lease",
+   "explain": {
+    "correct": "Sau động từ khuyết thiếu “must” cần nguyên mẫu “notify” trong điều kiện đảo ngữ “Should…”.",
+    "distractors": [
+     "“must notified” sai vì sau “must” phải là nguyên mẫu.",
+     "“must notifying” dùng V-ing, không hợp sau “must”.",
+     "“must notifies” chia ngôi thứ ba, sai sau động từ khuyết thiếu."
+    ]
+   },
+   "id": "T5-710",
+   "level": "C1",
+   "options": [
+    "must notified",
+    "must notify",
+    "must notifying",
+    "must notifies"
+   ],
+   "q": "Should the tenant wish to renew the lease, they ------- the landlord in writing sixty days before expiry.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 1,
+   "cue": "new hires would not have made",
+   "explain": {
+    "correct": "Đảo ngữ loại 3 bị động “Had…been…” cần quá khứ phân từ “designed”.",
+    "distractors": [
+     "“design” là nguyên mẫu, không đứng sau “been” ở thể bị động.",
+     "“designing” là dạng V-ing, sai cấu trúc bị động hoàn thành.",
+     "“designs” chia hiện tại, không hợp sau “had been”."
+    ]
+   },
+   "id": "T5-711",
+   "level": "C1",
+   "options": [
+    "design",
+    "designed",
+    "designing",
+    "designs"
+   ],
+   "q": "Had the training program been ------- more carefully, new hires would not have made so many errors.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 0,
+   "cue": "had known the audience preferred",
+   "explain": {
+    "correct": "Điều kiện loại 3 với “had known” cần mệnh đề chính “would not have produced”.",
+    "distractors": [
+     "“will not produce” là tương lai, không hợp giả định quá khứ.",
+     "“do not produce” là hiện tại đơn, sai loại điều kiện.",
+     "“had not produced” thuộc mệnh đề điều kiện, không phải mệnh đề chính."
+    ]
+   },
+   "id": "T5-712",
+   "level": "C1",
+   "options": [
+    "would not have produced",
+    "will not produce",
+    "do not produce",
+    "had not produced"
+   ],
+   "q": "If we had known the audience preferred short videos, we ------- such a long advertisement.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 2,
+   "cue": "Were it not for",
+   "explain": {
+    "correct": "“Were it not for…” là giả định loại 2 nên mệnh đề chính dùng “would be”.",
+    "distractors": [
+     "“will be” là tương lai thật, không hợp giả định “were”.",
+     "“had been” là quá khứ hoàn thành, sai cấu trúc kết quả.",
+     "“is” diễn tả hiện tại thật, trái với giả định không thật."
+    ]
+   },
+   "id": "T5-713",
+   "level": "C1",
+   "options": [
+    "will be",
+    "had been",
+    "would be",
+    "is"
+   ],
+   "q": "Were it not for the ventilation system, air quality in the clinic ------- much worse.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 3,
+   "cue": "Supposing the client had paid",
+   "explain": {
+    "correct": "“Supposing…had paid” là điều kiện loại 3 nên kết quả là “would not have borrowed”.",
+    "distractors": [
+     "“will not borrow” là tương lai, không hợp giả định quá khứ.",
+     "“does not borrow” là hiện tại đơn, sai loại điều kiện.",
+     "“had not borrowed” thuộc mệnh đề điều kiện, không phải kết quả."
+    ]
+   },
+   "id": "T5-714",
+   "level": "C1",
+   "options": [
+    "will not borrow",
+    "does not borrow",
+    "had not borrowed",
+    "would not have borrowed"
+   ],
+   "q": "Supposing the client had paid on time, the company ------- money from the bank.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 0,
+   "cue": "will shut down automatically",
+   "explain": {
+    "correct": "Điều kiện loại 1 cần hiện tại đơn “runs” vì mệnh đề chính có “will shut down”.",
+    "distractors": [
+     "“would run” không dùng trong mệnh đề If loại 1.",
+     "“had run” là quá khứ hoàn thành, sai loại điều kiện.",
+     "“running” là dạng V-ing, thiếu động từ chính cho mệnh đề."
+    ]
+   },
+   "id": "T5-715",
+   "level": "B1",
+   "options": [
+    "runs",
+    "would run",
+    "had run",
+    "running"
+   ],
+   "q": "If the laptop battery ------- below ten percent, the computer will shut down automatically.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 3,
+   "cue": "will not renew the lease",
+   "explain": {
+    "correct": "“Unless” loại 1 cần hiện tại đơn “completes” vì mệnh đề chính có “will not renew”.",
+    "distractors": [
+     "“completed” là quá khứ, không hợp điều kiện loại 1.",
+     "“would complete” không dùng sau “unless” trong loại 1.",
+     "“had completed” là quá khứ hoàn thành, sai thời của giả định."
+    ]
+   },
+   "id": "T5-716",
+   "level": "B2",
+   "options": [
+    "completed",
+    "would complete",
+    "had completed",
+    "completes"
+   ],
+   "q": "Unless the landlord ------- the repairs this month, the tenant will not renew the lease.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 1,
+   "cue": "Had the manager known",
+   "explain": {
+    "correct": "Đảo ngữ loại 3 “Had…known” cần mệnh đề chính “would have postponed”.",
+    "distractors": [
+     "“will postpone” là tương lai, không hợp giả định quá khứ.",
+     "“postpones” là hiện tại đơn, sai loại điều kiện.",
+     "“had postponed” thuộc mệnh đề điều kiện, không phải kết quả."
+    ]
+   },
+   "id": "T5-717",
+   "level": "C1",
+   "options": [
+    "will postpone",
+    "would have postponed",
+    "postpones",
+    "had postponed"
+   ],
+   "q": "Had the manager known about the delay, she ------- the meeting with investors.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 2,
+   "cue": "Were the advertising campaign to fail",
+   "explain": {
+    "correct": "Cấu trúc “Were…to fail” là giả định loại 2 nên kết quả dùng “would reconsider”.",
+    "distractors": [
+     "“will reconsider” là tương lai thật, không hợp giả định “were”.",
+     "“had reconsidered” là quá khứ hoàn thành, sai cấu trúc kết quả.",
+     "“reconsiders” là hiện tại đơn, không diễn tả giả định này."
+    ]
+   },
+   "id": "T5-718",
+   "level": "C1",
+   "options": [
+    "will reconsider",
+    "had reconsidered",
+    "would reconsider",
+    "reconsiders"
+   ],
+   "q": "Were the advertising campaign to fail, the company ------- its marketing strategy.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 2,
+   "cue": "would have ordered additional tests",
+   "explain": {
+    "correct": "Đảo ngữ loại 3 “Had the nurse…” cần quá khứ phân từ “noticed”.",
+    "distractors": [
+     "“notice” là nguyên mẫu, không đứng sau “had” ở đây.",
+     "“notices” chia hiện tại, sai cấu trúc quá khứ hoàn thành.",
+     "“noticing” là dạng V-ing, không hợp sau “had”."
+    ]
+   },
+   "id": "T5-719",
+   "level": "B2",
+   "options": [
+    "notice",
+    "notices",
+    "noticed",
+    "noticing"
+   ],
+   "q": "Had the nurse ------- the symptoms earlier, the doctor would have ordered additional tests.",
+   "skill": "conditional"
+  },
+  {
+   "answer": 1,
+   "cue": "were more cautious",
+   "explain": {
+    "correct": "Điều kiện hỗn hợp: tính cách hiện tại “were” với việc “last year” cần “would not have approved”.",
+    "distractors": [
+     "“will not approve” là tương lai, trái với “last year”.",
+     "“does not approve” là hiện tại đơn, không hợp giả định này.",
+     "“had not approved” thuộc mệnh đề điều kiện, không phải kết quả."
+    ]
+   },
+   "id": "T5-720",
+   "level": "C1",
+   "options": [
+    "will not approve",
+    "would not have approved",
+    "does not approve",
+    "had not approved"
+   ],
+   "q": "If the finance director were more cautious, she ------- the risky loan last year.",
+   "skill": "conditional"
+  }
+ ]
+}

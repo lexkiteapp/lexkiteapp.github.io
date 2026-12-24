@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "id": "T5-451",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "Please ------- the safety instructions carefully before using the machine.",
+   "options": [
+    "read",
+    "watch",
+    "listen",
+    "look"
+   ],
+   "answer": 0,
+   "cue": "safety instructions carefully before using",
+   "explain": {
+    "correct": "Trước “safety instructions” cần động từ đọc văn bản, nên “read” là đúng.",
+    "distractors": [
+     "“watch” dùng cho việc xem hình ảnh chuyển động, không hợp với đọc hướng dẫn.",
+     "“listen” cần giới từ “to” và dùng cho âm thanh, không phải văn bản.",
+     "“look” cần “at” phía sau, không đứng trực tiếp trước tân ngữ này."
+    ]
+   }
+  },
+  {
+   "id": "T5-452",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "The ------- for tomorrow's meeting includes the budget and hiring plans.",
+   "options": [
+    "minutes",
+    "agenda",
+    "attendance",
+    "deadline"
+   ],
+   "answer": 1,
+   "cue": "includes the budget and hiring plans",
+   "explain": {
+    "correct": "Danh sách nội dung sẽ bàn trong họp là “agenda” (chương trình họp).",
+    "distractors": [
+     "“minutes” là biên bản ghi lại sau cuộc họp, không phải danh sách sắp bàn.",
+     "“attendance” là sự có mặt hoặc điểm danh, không chứa nội dung họp.",
+     "“deadline” là hạn chót, không phải danh sách các mục sẽ thảo luận."
+    ]
+   }
+  },
+  {
+   "id": "T5-453",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "You can ------- money from this machine with your bank card.",
+   "options": [
+    "borrow",
+    "lend",
+    "withdraw",
+    "pay"
+   ],
+   "answer": 2,
+   "cue": "money from this machine",
+   "explain": {
+    "correct": "Rút tiền từ máy bằng thẻ là “withdraw money”.",
+    "distractors": [
+     "“borrow” là vay mượn từ người hoặc tổ chức, không dùng với máy rút tiền.",
+     "“lend” là cho vay, ngược nghĩa với việc lấy tiền ra.",
+     "“pay money from this machine” không diễn đạt việc rút tiền mặt."
+    ]
+   }
+  },
+  {
+   "id": "T5-454",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "We apologize for the delay and will ------- your money within five days.",
+   "options": [
+    "charge",
+    "spend",
+    "owe",
+    "refund"
+   ],
+   "answer": 3,
+   "cue": "your money within five days",
+   "explain": {
+    "correct": "Hoàn lại tiền cho khách là “refund your money”.",
+    "distractors": [
+     "“charge” là thu tiền, ngược với việc trả lại tiền cho khách.",
+     "“spend your money” là tiêu tiền của khách, sai nghĩa xin lỗi hoàn tiền.",
+     "“owe” là còn nợ, không đi với mốc hoàn tiền trong năm ngày."
+    ]
+   }
+  },
+  {
+   "id": "T5-455",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "The ------- contains forty boxes of office chairs for the new branch.",
+   "options": [
+    "shipment",
+    "delivery",
+    "parcel",
+    "invoice"
+   ],
+   "answer": 0,
+   "cue": "forty boxes of office chairs",
+   "explain": {
+    "correct": "Lô hàng gồm nhiều thùng gửi đi là “shipment”.",
+    "distractors": [
+     "“delivery” là việc giao hàng, không phải lô hàng chứa bốn mươi thùng.",
+     "“parcel” là một gói nhỏ, không chứa nổi bốn mươi thùng ghế.",
+     "“invoice” là hóa đơn, không chứa hàng hóa bên trong."
+    ]
+   }
+  },
+  {
+   "id": "T5-456",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "Workers ------- cars on this production line every day.",
+   "options": [
+    "collect",
+    "assemble",
+    "deliver",
+    "repair"
+   ],
+   "answer": 1,
+   "cue": "cars on this production line",
+   "explain": {
+    "correct": "Lắp ráp xe trên dây chuyền sản xuất là “assemble cars”.",
+    "distractors": [
+     "“collect” là thu thập, không mô tả việc lắp ráp trên dây chuyền.",
+     "“deliver” là giao hàng đi, không phải công việc trên dây chuyền.",
+     "“repair” là sửa chữa, không phải sản xuất xe mới trên dây chuyền."
+    ]
+   }
+  },
+  {
+   "id": "T5-457",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "In an emergency, use the nearest ------- to leave the building quickly.",
+   "options": [
+    "entrance",
+    "window",
+    "exit",
+    "roof"
+   ],
+   "answer": 2,
+   "cue": "to leave the building quickly",
+   "explain": {
+    "correct": "Lối ra để rời tòa nhà khi khẩn cấp là “exit”.",
+    "distractors": [
+     "“entrance” là lối vào, ngược với hướng rời khỏi tòa nhà.",
+     "Cửa sổ không phải lối thoát được chỉ định khi khẩn cấp.",
+     "“roof” là mái nhà, không dùng để rời tòa nhà nhanh chóng."
+    ]
+   }
+  },
+  {
+   "id": "T5-458",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "The workshop was ------- until next week because the speaker was ill.",
+   "options": [
+    "cancelled",
+    "finished",
+    "started",
+    "postponed"
+   ],
+   "answer": 3,
+   "cue": "until next week because",
+   "explain": {
+    "correct": "Hoãn sự kiện sang tuần sau là “postponed until next week”.",
+    "distractors": [
+     "“cancelled” là hủy hẳn, không đi với “until next week”.",
+     "“finished until next week” không hợp nghĩa hoãn lịch.",
+     "“started” là đã bắt đầu, trái với lý do diễn giả bị ốm."
+    ]
+   }
+  },
+  {
+   "id": "T5-459",
+   "level": "B1",
+   "skill": "vocabulary",
+   "q": "Our health ------- pays part of the cost when we visit a doctor.",
+   "options": [
+    "insurance",
+    "salary",
+    "bonus",
+    "tax"
+   ],
+   "answer": 0,
+   "cue": "pays part of the cost",
+   "explain": {
+    "correct": "Bảo hiểm y tế chi trả một phần chi phí khám bệnh: “health insurance”.",
+    "distractors": [
+     "“salary” là lương, không chi trả chi phí khám bệnh theo hợp đồng.",
+     "“bonus” là tiền thưởng, không phải khoản bảo hiểm y tế.",
+     "“tax” là thuế phải nộp, không chi trả tiền khám cho người lao động."
+    ]
+   }
+  },
+  {
+   "id": "T5-460",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "The customer ------- about the rude service at the front desk.",
+   "options": [
+    "explained",
+    "complained",
+    "suggested",
+    "announced"
+   ],
+   "answer": 1,
+   "cue": "about the rude service",
+   "explain": {
+    "correct": "Phàn nàn về dịch vụ kém là “complained about”.",
+    "distractors": [
+     "“explained about” không đúng cấu trúc và nghĩa phàn nàn.",
+     "“suggested about” sai cấu trúc, “suggest” không đi với “about” như vậy.",
+     "“announced about” sai cấu trúc và không mang nghĩa khiếu nại."
+    ]
+   }
+  },
+  {
+   "id": "T5-461",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "The bank will ------- a small fee for every international transfer.",
+   "options": [
+    "cost",
+    "price",
+    "charge",
+    "pay"
+   ],
+   "answer": 2,
+   "cue": "a small fee for every",
+   "explain": {
+    "correct": "Thu một khoản phí là “charge a fee”.",
+    "distractors": [
+     "“cost” dùng với chủ ngữ là vật việc, ngân hàng không “cost a fee”.",
+     "“price” là định giá sản phẩm, không đi với “a fee” theo nghĩa thu phí.",
+     "“pay a fee” là nộp phí, ngược vai ngân hàng thu phí."
+    ]
+   }
+  },
+  {
+   "id": "T5-462",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "Please ------- the fragile items in bubble wrap before packing them.",
+   "options": [
+    "tie",
+    "seal",
+    "label",
+    "wrap"
+   ],
+   "answer": 3,
+   "cue": "fragile items in bubble wrap",
+   "explain": {
+    "correct": "Bọc đồ dễ vỡ trong màng xốp là “wrap ... in bubble wrap”.",
+    "distractors": [
+     "“tie” là buộc dây, không đi với “in bubble wrap”.",
+     "“seal” là niêm phong, không mô tả bọc từng món đồ dễ vỡ.",
+     "“label” là dán nhãn, không phải bọc đồ bằng màng xốp."
+    ]
+   }
+  },
+  {
+   "id": "T5-463",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "The factory had to ------- production when a key machine broke down.",
+   "options": [
+    "halt",
+    "increase",
+    "continue",
+    "expand"
+   ],
+   "answer": 0,
+   "cue": "production when a key machine",
+   "explain": {
+    "correct": "Dừng sản xuất khi máy hỏng là “halt production”.",
+    "distractors": [
+     "Tăng sản xuất trái ngược với việc máy chính bị hỏng.",
+     "Tiếp tục sản xuất không hợp khi máy chính đã hỏng.",
+     "Mở rộng sản xuất không phải phản ứng khi máy hỏng."
+    ]
+   }
+  },
+  {
+   "id": "T5-464",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "Workers on the construction site must wear ------- helmets at all times.",
+   "options": [
+    "careful",
+    "protective",
+    "secure",
+    "guarded"
+   ],
+   "answer": 1,
+   "cue": "helmets at all times",
+   "explain": {
+    "correct": "Mũ bảo hộ lao động là “protective helmets”.",
+    "distractors": [
+     "“careful” mô tả người cẩn thận, không bổ nghĩa cho mũ bảo hộ.",
+     "“secure helmets” không phải cụm chỉ mũ bảo hộ lao động.",
+     "“guarded” là được canh giữ, không dùng cho mũ bảo hộ."
+    ]
+   }
+  },
+  {
+   "id": "T5-465",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "We reached a ------- after discussing the budget for two hours.",
+   "options": [
+    "deadline",
+    "schedule",
+    "decision",
+    "proposal"
+   ],
+   "answer": 2,
+   "cue": "after discussing the budget",
+   "explain": {
+    "correct": "Đi đến quyết định sau thảo luận là “reach a decision”.",
+    "distractors": [
+     "“reach a deadline” không diễn đạt kết quả thảo luận ngân sách.",
+     "“reach a schedule” không phải cụm cố định chỉ quyết định.",
+     "“reach a proposal” không đúng; đề xuất được đưa ra chứ không đạt tới."
+    ]
+   }
+  },
+  {
+   "id": "T5-466",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "The policy does not ------- damage caused by floods or earthquakes.",
+   "options": [
+    "repair",
+    "prevent",
+    "insure",
+    "cover"
+   ],
+   "answer": 3,
+   "cue": "damage caused by floods",
+   "explain": {
+    "correct": "Hợp đồng bảo hiểm chi trả thiệt hại là “cover damage”.",
+    "distractors": [
+     "Hợp đồng không tự sửa chữa thiệt hại do lũ gây ra.",
+     "Hợp đồng không ngăn chặn được lũ hay động đất.",
+     "“insure damage” sai tân ngữ; người ta bảo hiểm tài sản, không bảo hiểm thiệt hại."
+    ]
+   }
+  },
+  {
+   "id": "T5-467",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "Our support team aims to ------- every complaint within twenty-four hours.",
+   "options": [
+    "resolve",
+    "receive",
+    "record",
+    "repeat"
+   ],
+   "answer": 0,
+   "cue": "every complaint within twenty-four hours",
+   "explain": {
+    "correct": "Giải quyết dứt điểm khiếu nại là “resolve a complaint”.",
+    "distractors": [
+     "Chỉ tiếp nhận khiếu nại chưa đạt mục tiêu xử lý trong 24 giờ.",
+     "Ghi lại khiếu nại không đồng nghĩa giải quyết xong khiếu nại.",
+     "Lặp lại khiếu nại hoàn toàn sai nghĩa chăm sóc khách hàng."
+    ]
+   }
+  },
+  {
+   "id": "T5-468",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "The company took out a ------- to buy new equipment for the factory.",
+   "options": [
+    "salary",
+    "loan",
+    "profit",
+    "budget"
+   ],
+   "answer": 1,
+   "cue": "to buy new equipment",
+   "explain": {
+    "correct": "Vay tiền ngân hàng để mua thiết bị là “take out a loan”.",
+    "distractors": [
+     "“take out a salary” không phải cụm chỉ vay vốn.",
+     "“take out a profit” không diễn đạt việc vay tiền mua thiết bị.",
+     "“take out a budget” sai cụm; ngân sách không phải khoản vay."
+    ]
+   }
+  },
+  {
+   "id": "T5-469",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "You can ------- your parcel online using the number on the receipt.",
+   "options": [
+    "deliver",
+    "receive",
+    "track",
+    "return"
+   ],
+   "answer": 2,
+   "cue": "your parcel online using",
+   "explain": {
+    "correct": "Theo dõi hành trình gói hàng trực tuyến là “track your parcel”.",
+    "distractors": [
+     "Khách hàng không tự giao gói hàng của mình qua mạng.",
+     "Nhận hàng trực tuyến bằng mã số không đúng nghĩa tra cứu.",
+     "Trả hàng không thực hiện bằng mã trên biên nhận theo cách này."
+    ]
+   }
+  },
+  {
+   "id": "T5-470",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "Every product is ------- for defects before it leaves the factory.",
+   "options": [
+    "packed",
+    "shipped",
+    "stored",
+    "inspected"
+   ],
+   "answer": 3,
+   "cue": "for defects before it leaves",
+   "explain": {
+    "correct": "Kiểm tra sản phẩm để tìm lỗi là “inspected for defects”.",
+    "distractors": [
+     "Đóng gói không đi với “for defects” để tìm lỗi sản phẩm.",
+     "Gửi hàng đi không phải bước kiểm tra lỗi trước khi xuất xưởng.",
+     "Lưu kho không nhằm phát hiện lỗi của sản phẩm."
+    ]
+   }
+  },
+  {
+   "id": "T5-471",
+   "level": "B2",
+   "skill": "vocabulary",
+   "q": "Please ------- me if the meeting time changes.",
+   "options": [
+    "notify",
+    "invite",
+    "attend",
+    "cancel"
+   ],
+   "answer": 0,
+   "cue": "if the meeting time changes",
+   "explain": {
+    "correct": "Thông báo cho ai khi lịch thay đổi là “notify me”.",
+    "distractors": [
+     "Mời họp không hợp với điều kiện thời gian họp thay đổi.",
+     "“attend me” sai tân ngữ; tham dự dùng với cuộc họp.",
+     "Hủy tôi là vô nghĩa trong ngữ cảnh đổi giờ họp."
+    ]
+   }
+  },
+  {
+   "id": "T5-472",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "The investigation found that inadequate ------- of new staff had contributed to the accident on the loading dock.",
+   "options": [
+    "teaching",
+    "training",
+    "practice",
+    "lesson"
+   ],
+   "answer": 1,
+   "cue": "of new staff had contributed",
+   "explain": {
+    "correct": "Đào tạo nhân viên mới chưa đầy đủ là “inadequate training of new staff”.",
+    "distractors": [
+     "“teaching of new staff” không phải cụm chuẩn chỉ đào tạo nhân viên.",
+     "“practice of new staff” không diễn đạt chương trình đào tạo.",
+     "“lesson of new staff” sai nghĩa; bài học không thuộc về nhân viên mới."
+    ]
+   }
+  },
+  {
+   "id": "T5-473",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "Policyholders must ------- the insurer immediately if any details on the application form prove to be inaccurate.",
+   "options": [
+    "claim",
+    "apply",
+    "notify",
+    "renew"
+   ],
+   "answer": 2,
+   "cue": "the insurer immediately if",
+   "explain": {
+    "correct": "Thông báo ngay cho công ty bảo hiểm là “notify the insurer”.",
+    "distractors": [
+     "“claim the insurer” sai tân ngữ; yêu cầu bồi thường không dùng như vậy.",
+     "“apply the insurer” thiếu giới từ và sai nghĩa thông báo.",
+     "Gia hạn công ty bảo hiểm là vô nghĩa; gia hạn áp dụng cho hợp đồng."
+    ]
+   }
+  },
+  {
+   "id": "T5-474",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "Because the port was congested, the carrier ------- several shipments to a smaller terminal further down the coast.",
+   "options": [
+    "loaded",
+    "delayed",
+    "cancelled",
+    "diverted"
+   ],
+   "answer": 3,
+   "cue": "several shipments to a smaller terminal",
+   "explain": {
+    "correct": "Chuyển hướng lô hàng sang cảng khác là “diverted shipments to”.",
+    "distractors": [
+     "“loaded shipments to a terminal” sai cấu trúc; chất hàng không đi với “to” như vậy.",
+     "“delayed shipments to a terminal” sai cấu trúc với giới từ “to”.",
+     "Hủy lô hàng không đi với điểm đến là bến cảng khác."
+    ]
+   }
+  },
+  {
+   "id": "T5-475",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "In response to repeated complaints, the airline ------- its policy on refunds for cancelled flights.",
+   "options": [
+    "revised",
+    "repeated",
+    "refused",
+    "returned"
+   ],
+   "answer": 0,
+   "cue": "its policy on refunds",
+   "explain": {
+    "correct": "Sửa đổi chính sách hoàn tiền là “revised its policy”.",
+    "distractors": [
+     "Lặp lại chính sách không phải phản ứng trước khiếu nại lặp đi lặp lại.",
+     "Từ chối chính sách của chính mình là vô nghĩa.",
+     "Trả lại chính sách không hợp ngữ cảnh thay đổi quy định hoàn tiền."
+    ]
+   }
+  },
+  {
+   "id": "T5-476",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "The new assembly process has ------- the time needed to build each unit from six hours to four.",
+   "options": [
+    "raised",
+    "reduced",
+    "extended",
+    "doubled"
+   ],
+   "answer": 1,
+   "cue": "the time needed to build",
+   "explain": {
+    "correct": "Giảm thời gian từ sáu xuống bốn giờ là “reduced the time”.",
+    "distractors": [
+     "Tăng thời gian trái ngược với số liệu giảm xuống bốn giờ.",
+     "Kéo dài thời gian mâu thuẫn với mức bốn giờ thấp hơn.",
+     "Gấp đôi thời gian không khớp với thay đổi từ sáu xuống bốn."
+    ]
+   }
+  },
+  {
+   "id": "T5-477",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "Investors were ------- by the bank's unexpected announcement that profits had fallen sharply.",
+   "options": [
+    "pleased",
+    "satisfied",
+    "alarmed",
+    "impressed"
+   ],
+   "answer": 2,
+   "cue": "profits had fallen sharply",
+   "explain": {
+    "correct": "Nhà đầu tư lo ngại trước tin lợi nhuận giảm mạnh là “alarmed”.",
+    "distractors": [
+     "Hài lòng trái ngược với tin lợi nhuận giảm mạnh bất ngờ.",
+     "Thỏa mãn không hợp với thông báo lợi nhuận sụt giảm.",
+     "Ấn tượng tích cực không hợp ngữ cảnh lợi nhuận giảm mạnh."
+    ]
+   }
+  },
+  {
+   "id": "T5-478",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "The committee ------- the proposal until members had reviewed the full financial report.",
+   "options": [
+    "approved",
+    "rejected",
+    "presented",
+    "deferred"
+   ],
+   "answer": 3,
+   "cue": "until members had reviewed",
+   "explain": {
+    "correct": "Hoãn xem xét đề xuất tới khi đọc xong báo cáo là “deferred”.",
+    "distractors": [
+     "Phê duyệt trước khi xem báo cáo trái với “until ... reviewed”.",
+     "Bác bỏ rồi chờ xem báo cáo là mâu thuẫn trình tự.",
+     "Trình bày đề xuất không đi với việc chờ xem báo cáo tài chính."
+    ]
+   }
+  },
+  {
+   "id": "T5-479",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "Factories that fail to ------- with safety regulations may face heavy fines.",
+   "options": [
+    "comply",
+    "cooperate",
+    "compete",
+    "complain"
+   ],
+   "answer": 0,
+   "cue": "with safety regulations may",
+   "explain": {
+    "correct": "Tuân thủ quy định an toàn là “comply with regulations”.",
+    "distractors": [
+     "“cooperate with regulations” sai; hợp tác dùng với người hoặc tổ chức.",
+     "Cạnh tranh với quy định là vô nghĩa và không dẫn tới bị phạt.",
+     "Phàn nàn về quy định không phải lý do bị phạt nặng."
+    ]
+   }
+  },
+  {
+   "id": "T5-480",
+   "level": "C1",
+   "skill": "vocabulary",
+   "q": "The retailer offers free ------- for orders placed before noon, with parcels arriving the same evening.",
+   "options": [
+    "discount",
+    "delivery",
+    "warranty",
+    "membership"
+   ],
+   "answer": 1,
+   "cue": "for orders placed before noon",
+   "explain": {
+    "correct": "Giao hàng miễn phí trong ngày là “free delivery”.",
+    "distractors": [
+     "“free discount” không phải cụm chuẩn chỉ giao hàng miễn phí.",
+     "Bảo hành miễn phí không giải thích gói hàng đến ngay buổi tối.",
+     "Tư cách thành viên miễn phí không liên quan giờ đặt hàng và giao hàng."
+    ]
+   }
+  }
+ ]
+}

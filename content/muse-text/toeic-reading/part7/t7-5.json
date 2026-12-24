@@ -1,0 +1,349 @@
+{
+ "texts": [
+  {
+   "id": "T7-041",
+   "kind": "email",
+   "level": "B1",
+   "questions": [
+    {
+     "answer": 0,
+     "cue": "Your train ticket for Friday's business trip is confirmed",
+     "explain": {
+      "correct": "Email chủ yếu xác nhận vé tàu cho chuyến công tác ngày thứ Sáu.",
+      "distractors": [
+       "Giờ họp với khách hàng không bị thay đổi trong email này.",
+       "Biên lai quán cà phê chỉ là chi tiết phụ ở cuối email.",
+       "Đây là chuyến công tác đã đặt, không phải lời mời đi thăm thành phố."
+      ]
+     },
+     "options": [
+      "To confirm a train ticket for a business trip",
+      "To change the time of a client meeting",
+      "To ask for a receipt from a station cafe",
+      "To invite Daniel to visit Harbor City"
+     ],
+     "q": "What is the main purpose of the email?",
+     "type": "purpose"
+    },
+    {
+     "answer": 1,
+     "cue": "Your seat is 14A in carriage 6",
+     "explain": {
+      "correct": "Bài ghi rõ ghế của Daniel là 14A ở toa số 6.",
+      "distractors": [
+       "Phương án này đảo ngược số ghế và số toa trong bài.",
+       "Ghế đúng là 14A, không phải ghế 14B như phương án này.",
+       "Cả số ghế lẫn số toa đều không khớp thông tin trong bài."
+      ]
+     },
+     "options": [
+      "In seat 6A in carriage 14",
+      "In seat 14A in carriage 6",
+      "In seat 14B in carriage 6",
+      "In seat 6B in carriage 14"
+     ],
+     "q": "Where will Daniel sit on the train to Harbor City?",
+     "type": "detail"
+    },
+    {
+     "answer": 2,
+     "cue": "at least thirty minutes before departure",
+     "explain": {
+      "correct": "Tàu chạy 7:40 và phải đến trước ít nhất 30 phút nên hạn là 7:10.",
+      "distractors": [
+       "7:40 là giờ tàu khởi hành, không phải giờ nên có mặt.",
+       "11:05 là giờ tàu đến Harbor City vào buổi sáng hôm đó.",
+       "5:20 chiều là giờ tàu về từ Harbor City sau cuộc họp."
+      ]
+     },
+     "options": [
+      "By 7:40 a.m.",
+      "By 11:05 a.m.",
+      "By 7:10 a.m.",
+      "By 5:20 p.m."
+     ],
+     "q": "By what time should Daniel arrive at Central Station?",
+     "type": "inference"
+    }
+   ],
+   "text": "From: Travel Desk\nTo: Daniel Reed\nSubject: Your Train Ticket for Friday\n\nDear Daniel,\n\nYour train ticket for Friday's business trip is confirmed. The train leaves Central Station at 7:40 a.m. and arrives in Harbor City at 11:05 a.m. Your seat is 14A in carriage 6, and your booking reference is TR4821. A window seat was reserved as you requested.\n\nPlease arrive at the station at least thirty minutes before departure and bring a photo ID. The ticket is on your phone, so you do not need to print it. After the client meeting, your return train leaves Harbor City at 5:20 p.m. Keep the receipt from the station cafe if you buy breakfast, and send it to Finance next week.\n\nSafe travels,\nTravel Desk",
+   "title": "Train Ticket Confirmation for Friday"
+  },
+  {
+   "id": "T7-042",
+   "kind": "advertisement",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 3,
+     "cue": "BrightLedger Billing Checks finds these mistakes for you",
+     "explain": {
+      "correct": "Quảng cáo giới thiệu dịch vụ kiểm tra sai sót trên hoá đơn tiền điện.",
+      "distractors": [
+       "Quảng cáo không bán đồng hồ điện mới cho các văn phòng.",
+       "Bài không hướng dẫn cách tự đọc đồng hồ điện tại văn phòng.",
+       "Bài không thông báo việc tăng giá điện trong thời gian tới."
+      ]
+     },
+     "options": [
+      "Sell new electricity meters to offices",
+      "Explain how to read an office meter",
+      "Announce higher electricity prices",
+      "Offer a service that checks electricity bills"
+     ],
+     "q": "What is the advertisement mainly trying to do?",
+     "type": "purpose"
+    },
+    {
+     "answer": 0,
+     "cue": "Send us your last three electricity bills",
+     "explain": {
+      "correct": "Khách hàng cần gửi ba hoá đơn tiền điện gần nhất để kiểm tra.",
+      "distractors": [
+       "Hợp đồng thuê văn phòng không được yêu cầu trong quảng cáo.",
+       "Ảnh đồng hồ điện không phải thứ khách hàng phải gửi đi.",
+       "Danh sách thiết bị văn phòng không được nhắc tới trong bài."
+      ]
+     },
+     "options": [
+      "Their last three electricity bills",
+      "Their office rental agreement",
+      "A photo of their electricity meter",
+      "A list of their office equipment"
+     ],
+     "q": "What should customers send for a review?",
+     "type": "detail"
+    },
+    {
+     "answer": 1,
+     "cue": "estimated usage may be far higher",
+     "explain": {
+      "correct": "“Estimated” nghĩa là ước tính, không phải số đo chính xác thực tế.",
+      "distractors": [
+       "Số ước tính không phải số được máy đo một cách chính xác.",
+       "Từ này không nói gì về việc khách hàng trả tiền trước.",
+       "Từ này không liên quan tới khoản giảm giá đặc biệt nào."
+      ]
+     },
+     "options": [
+      "Measured exactly by a machine",
+      "Guessed rather than measured exactly",
+      "Paid in advance by the customer",
+      "Reduced by a special discount"
+     ],
+     "q": "In the advertisement, what does \"estimated\" mean?",
+     "type": "vocab"
+    }
+   ],
+   "text": "IS YOUR OFFICE ELECTRICITY BILL WRONG?\n\nMany offices pay too much because of simple billing errors. A meter may be read twice, the wrong tariff may be applied, or estimated usage may be far higher than the electricity your team actually used. BrightLedger Billing Checks finds these mistakes for you.\n\nSend us your last three electricity bills and we will review them within five working days. The first review is free. If we find an error, we prepare the evidence and contact the supplier for a corrected bill. Our full service starts at $49 per office, with no extra charge if no error is found.\n\nCall us Monday to Friday, 8 a.m. to 6 p.m., or book a review online today. Stop paying for electricity you never used!",
+   "title": "Is Your Electricity Bill Wrong?"
+  },
+  {
+   "id": "T7-043",
+   "kind": "notice",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 2,
+     "cue": "please note the final plan below",
+     "explain": {
+      "correct": "Thông báo trình bày kế hoạch giao hàng cuối cùng cho ngày mai.",
+      "distractors": [
+       "Thông báo không hướng dẫn sửa xe tại nhà kho của công ty.",
+       "Công trình đường gần cầu chỉ là lý do đổi giờ xuất phát.",
+       "Nhãn in cho tuyến phía nam chỉ là một chi tiết nhỏ."
+      ]
+     },
+     "options": [
+      "How to repair vans at the warehouse",
+      "A new bridge being built near the river",
+      "The final delivery plan for tomorrow",
+      "How to print labels for the south route"
+     ],
+     "q": "What is the notice mainly about?",
+     "type": "main-idea"
+    },
+    {
+     "answer": 3,
+     "cue": "confirm in the group chat by 5 p.m.",
+     "explain": {
+      "correct": "Tài xế phải xác nhận trong nhóm chat trước 5 giờ chiều nay.",
+      "distractors": [
+       "Hộp dễ vỡ được xếp lên xe vào sáng mai, không phải hôm nay.",
+       "Nhãn in được lấy trước giờ xuất phát vào sáng ngày mai.",
+       "Đổ xăng được dặn làm tối nay, không gắn hạn 5 giờ chiều."
+      ]
+     },
+     "options": [
+      "Load the fragile boxes",
+      "Collect labels from the office",
+      "Fill their vans with fuel",
+      "Confirm they have read the notice"
+     ],
+     "q": "What must drivers do by 5 p.m. today?",
+     "type": "detail"
+    },
+    {
+     "answer": 0,
+     "cue": "leave the warehouse at 6:30 a.m. instead of 7:00",
+     "explain": {
+      "correct": "Xe rời kho lúc 6:30 thay vì 7:00 nên sớm hơn, không muộn hơn.",
+      "distractors": [
+       "Bài nói rõ việc xếp hàng diễn ra tại Dock B vào sáng mai.",
+       "Hộp dễ vỡ đúng là thuộc tuyến giao hàng phía bắc trong bài.",
+       "Bài nói dự kiến có công trình đường gần cầu qua sông."
+      ]
+     },
+     "options": [
+      "Vans will leave later than usual",
+      "Loading will take place at Dock B",
+      "Fragile boxes go on the north route",
+      "Roadworks are expected near the bridge"
+     ],
+     "q": "Which of the following is NOT true about tomorrow's deliveries?",
+     "type": "not-true"
+    }
+   ],
+   "text": "NOTICE TO ALL DELIVERY DRIVERS\n\nFollowing this morning's group messages about tomorrow's delivery schedule, please note the final plan below. All vans will leave the warehouse at 6:30 a.m. instead of 7:00 a.m. because roadworks are expected near the river bridge. Loading will take place at Dock B, and fragile boxes for the north route must be loaded last so they can be unloaded first.\n\nDrivers on the south route will collect printed labels from the office before departure. Everyone must confirm in the group chat by 5 p.m. today that they have read this notice. If your van needs fuel, fill it this evening rather than tomorrow morning.\n\nThank you for checking the messages carefully.\nOperations Team",
+   "title": "Delivery Schedule Update for Drivers"
+  },
+  {
+   "id": "T7-044",
+   "kind": "memo",
+   "level": "C1",
+   "questions": [
+    {
+     "answer": 1,
+     "cue": "We recommend appointing PureNest Cleaning for a three-month trial",
+     "explain": {
+      "correct": "Memo đề xuất dùng thử dịch vụ dọn dẹp mới trong ba tháng.",
+      "distractors": [
+       "Memo không báo cáo hư hỏng nào trong khu vực nhà vệ sinh.",
+       "Quản lý không bị yêu cầu tự dọn bàn làm việc của mình.",
+       "Memo không công bố quy định mới cho các phòng họp."
+      ]
+     },
+     "options": [
+      "To report damage found in the washrooms",
+      "To propose trying a new cleaning service",
+      "To ask managers to clean their own desks",
+      "To announce new meeting room rules"
+     ],
+     "q": "What is the main purpose of the memo?",
+     "type": "purpose"
+    },
+    {
+     "answer": 2,
+     "cue": "the charge is $180 per week",
+     "explain": {
+      "correct": "Chi phí dọn dẹp được báo là 180 đô la cho mỗi tuần.",
+      "distractors": [
+       "Con số 130 không xuất hiện trong phần báo giá của memo.",
+       "300 là diện tích văn phòng tối đa, không phải mức giá tuần.",
+       "Con số 700 không phải chi phí dọn dẹp hằng tuần trong bài."
+      ]
+     },
+     "options": [
+      "$130 per week",
+      "$300 per week",
+      "$180 per week",
+      "$700 per week"
+     ],
+     "q": "How much will the weekly cleaning cost?",
+     "type": "detail"
+    },
+    {
+     "answer": 3,
+     "cue": "staff will no longer be interrupted during meetings",
+     "explain": {
+      "correct": "Dọn sau 7 giờ tối giúp nhân viên không bị gián đoạn khi làm việc.",
+      "distractors": [
+       "Bài không nói sản phẩm dọn dẹp hiệu quả hơn vào ban đêm.",
+       "Giám sát viên kiểm tra vào thứ Sáu, không phải lý do chọn giờ tối.",
+       "Bài không nói hợp đồng hiện tại kết thúc vào tháng Bảy."
+      ]
+     },
+     "options": [
+      "Cleaning products work better at night",
+      "Supervisors only work on Fridays",
+      "The current contract ends in July",
+      "It will not disturb staff while they work"
+     ],
+     "q": "Why does the Facilities Office prefer cleaning after 7 p.m.?",
+     "type": "inference"
+    }
+   ],
+   "text": "MEMORANDUM\nTo: Department Managers\nFrom: Facilities Office\nDate: 3 June\nSubject: Proposal for Evening Office Cleaning\n\nWe recommend appointing PureNest Cleaning for a three-month trial beginning in July. Unlike our current provider, PureNest cleans after 7 p.m., so staff will no longer be interrupted during meetings or phone calls. The service covers desks, meeting rooms, kitchens, and washrooms, and all cleaning products are included in the quoted price.\n\nFor offices of up to 300 square metres, the charge is $180 per week, which is slightly below our present contract. A supervisor inspects each floor every Friday and sends a short report to Facilities. If the trial is successful, we will consider a one-year agreement in October. Please send any objections to Facilities by 10 June.",
+   "title": "Proposal for Evening Office Cleaning"
+  },
+  {
+   "id": "T7-045",
+   "kind": "text-chain",
+   "level": "B2",
+   "questions": [
+    {
+     "answer": 0,
+     "cue": "pay for themselves in six years",
+     "explain": {
+      "correct": "Ben ngạc nhiên vì tấm pin hoàn vốn chỉ trong sáu năm.",
+      "distractors": [
+       "Ben không nhận xét về tốc độ xây mái của tiệm bánh.",
+       "Ben không thúc cả nhóm phải quyết định nhanh hơn lúc này.",
+       "Ben không dự đoán giá điện sẽ tăng nhanh trong tương lai."
+      ]
+     },
+     "options": [
+      "He is surprised the panels repay their cost so quickly",
+      "He thinks the bakery roof was built too quickly",
+      "He wants the group to decide more quickly",
+      "He believes electricity prices will rise quickly"
+     ],
+     "q": "At 9:05, what does Ben mean when he writes, \"That is faster than I expected\"?",
+     "type": "chat-intent"
+    },
+    {
+     "answer": 1,
+     "cue": "cut its electricity bills by 32 percent",
+     "explain": {
+      "correct": "Tiệm bánh trong bài báo giảm hoá đơn điện được 32 phần trăm.",
+      "distractors": [
+       "Sáu là số năm hoàn vốn, không phải mức giảm hoá đơn điện.",
+       "Mức 15 phần trăm không được nhắc tới trong đoạn chat này.",
+       "Mức 50 phần trăm không phải con số bài báo đưa ra."
+      ]
+     },
+     "options": [
+      "By 6 percent",
+      "By 32 percent",
+      "By 15 percent",
+      "By 50 percent"
+     ],
+     "q": "By how much did the bakery cut its electricity bills?",
+     "type": "detail"
+    },
+    {
+     "answer": 2,
+     "cue": "Let us get a quote first",
+     "explain": {
+      "correct": "Nhóm dự định xin báo giá và tìm hiểu khoản vay trước khi quyết định.",
+      "distractors": [
+       "Nhóm chưa quyết định lắp pin ngay mà mới tính tìm hiểu thêm.",
+       "Không ai đề xuất ngừng trả hoá đơn điện của cửa hàng cả.",
+       "Việc bán cửa hàng cho chủ tiệm bánh không được nhắc tới."
+      ]
+     },
+     "options": [
+      "Install panels on the roof immediately",
+      "Stop paying their electricity bills",
+      "Ask about a quote and possible loans",
+      "Sell their shop to the bakery owner"
+     ],
+     "q": "What will the group probably do next?",
+     "type": "inference"
+    }
+   ],
+   "text": "Rosa (9:02): Did you read the article about small businesses using solar power? A bakery in the story cut its electricity bills by 32 percent after putting panels on its roof.\nBen (9:05): I saw it. The owner said the panels would pay for themselves in six years. That is faster than I expected.\nPriya (9:09): Our shop roof faces south and gets sun all day, so we might get similar results. But the first cost is still high.\nTom (9:12): The article mentioned low-interest loans for small firms. We could ask our bank what is available before deciding.\nRosa (9:15): Good idea. Let us get a quote first, then compare it with what we pay for electricity now.",
+   "title": "Group Chat About Solar Panels"
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "texts": [
+  {
+   "id": "T7-076",
+   "level": "B1",
+   "kind": "memo",
+   "title": "Saving Paper in the Office",
+   "text": "MEMORANDUM\nTo: All Office Staff\nFrom: Facilities Team\nDate: March 3\nSubject: Using Less Printing Paper\n\nLast month, our office used forty boxes of printing paper. This is much more than we used last year, so we would like everyone to help us save paper.\n\nPlease print on both sides of each sheet whenever possible. Before printing a long document, check it carefully on your screen and print only the pages you really need. Draft copies can be printed on paper that has already been used on one side.\n\nThe printers on the second floor now use double-sided printing as the normal setting. If you need single-sided copies for a client, you can change the setting for that job only.\n\nThank you for helping us reduce waste and costs.",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the memo?",
+     "options": [
+      "To ask staff to use less printing paper",
+      "To announce new printers on the second floor",
+      "To order forty boxes of paper for the office",
+      "To invite clients to visit the office"
+     ],
+     "answer": 0,
+     "cue": "we would like everyone to help us save paper",
+     "explain": {
+      "correct": "Memo chủ yếu kêu gọi nhân viên tiết kiệm giấy in trong văn phòng.",
+      "distractors": [
+       "Máy in tầng hai chỉ được nhắc về cài đặt in hai mặt mặc định.",
+       "Bốn mươi hộp là lượng giấy đã dùng tháng trước, không phải đơn đặt hàng.",
+       "Khách hàng chỉ được nhắc trong trường hợp cần in một mặt."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What should staff do before printing a long document?",
+     "options": [
+      "Ask the facilities team for permission",
+      "Check it carefully on the screen first",
+      "Print every page on both sides",
+      "Send it to a client by email"
+     ],
+     "answer": 1,
+     "cue": "check it carefully on your screen",
+     "explain": {
+      "correct": "Bài dặn kiểm tra kỹ tài liệu trên màn hình trước khi in.",
+      "distractors": [
+       "Bài không yêu cầu xin phép đội cơ sở vật chất trước khi in.",
+       "In hai mặt là khuyến nghị chung, còn việc cần làm trước là kiểm tra trên màn hình.",
+       "Gửi email cho khách hàng không được nhắc trong memo này."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which of the following is NOT true about the printers?",
+     "options": [
+      "Second-floor printers normally print on both sides.",
+      "Staff may change the setting for a client job.",
+      "Single-sided printing is no longer allowed at all.",
+      "Draft copies may use paper printed on one side."
+     ],
+     "answer": 2,
+     "cue": "you can change the setting for that job only",
+     "explain": {
+      "correct": "In một mặt vẫn được phép khi cần cho khách, nên khẳng định cấm hẳn là sai.",
+      "distractors": [
+       "Bài nói rõ máy in tầng hai mặc định in hai mặt.",
+       "Bài cho phép đổi cài đặt cho riêng công việc của khách hàng.",
+       "Bản nháp được in trên giấy đã dùng một mặt theo memo."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-077",
+   "level": "B2",
+   "kind": "text-chain",
+   "title": "Sorry About the Appointment Mix-Up",
+   "text": "Priya: Hi everyone, I owe you an apology. I mixed up the dates and told the client our meeting was on Thursday, not Wednesday.\nTom: No harm done, Priya. I have just spoken to the client, and Friday at ten suits them even better.\nElena: That is a relief. I will update the calendar invitation and book the larger meeting room for Friday.\nMarcus: Thanks, Elena. Priya, could you send the revised agenda to the client this afternoon?\nPriya: Of course. I will also confirm the new time in writing so there is no further confusion.\nTom: Perfect. Let us all check the invitation carefully once Elena has sent it to everyone.",
+   "questions": [
+    {
+     "type": "detail",
+     "q": "When will the meeting with the client take place?",
+     "options": [
+      "On Wednesday morning",
+      "On Thursday afternoon",
+      "On Friday at nine",
+      "On Friday at ten"
+     ],
+     "answer": 3,
+     "cue": "Friday at ten suits them even better",
+     "explain": {
+      "correct": "Khách hàng đồng ý họp vào thứ Sáu lúc mười giờ.",
+      "distractors": [
+       "Thứ Tư là ngày họp đúng ban đầu nhưng đã bị nhầm lẫn.",
+       "Thứ Năm là ngày Priya nói nhầm với khách hàng.",
+       "Giờ họp được chốt là mười giờ, không phải chín giờ."
+      ]
+     }
+    },
+    {
+     "type": "chat-intent",
+     "q": "At 10:05, Tom writes, \"No harm done, Priya.\" What does he mean?",
+     "options": [
+      "He is not upset because the problem is solved.",
+      "He wants Priya to apologize to the client.",
+      "He thinks the meeting should be cancelled.",
+      "He is asking Priya to change the agenda."
+     ],
+     "answer": 0,
+     "cue": "No harm done, Priya",
+     "explain": {
+      "correct": "Tom trấn an Priya rằng nhầm lẫn không gây hậu quả gì nghiêm trọng.",
+      "distractors": [
+       "Tom không yêu cầu Priya xin lỗi khách hàng trong tin nhắn này.",
+       "Cuộc họp được dời sang thứ Sáu chứ không bị hủy bỏ.",
+       "Việc gửi chương trình họp sửa đổi là do Marcus đề nghị."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about Elena's next task?",
+     "options": [
+      "She will apologize to the client in writing.",
+      "She will send an updated calendar invitation.",
+      "She will prepare a revised meeting agenda.",
+      "She will speak to the client about Friday."
+     ],
+     "answer": 1,
+     "cue": "I will update the calendar invitation",
+     "explain": {
+      "correct": "Elena nói sẽ cập nhật lời mời lịch và đặt phòng họp lớn hơn.",
+      "distractors": [
+       "Priya là người sẽ xác nhận giờ mới bằng văn bản với khách.",
+       "Chương trình họp sửa đổi do Priya gửi cho khách hàng.",
+       "Tom đã nói chuyện với khách về lịch thứ Sáu rồi."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-078",
+   "level": "B2",
+   "kind": "article",
+   "title": "Evening Course Places Announced",
+   "text": "The Northfield Adult Learning Centre announced the results of its evening course admissions on Monday, ending several weeks of waiting for local applicants. More than 240 people applied for only 120 places on the popular business and computing courses, which begin next month.\n\nSuccessful applicants will receive an email this Friday with details of their class times and the documents they need to bring on the first evening. They must confirm their places by the following Wednesday; any places not confirmed will be offered to people on the waiting list.\n\nCentre director Helen Ward said the high number of applications showed strong demand for flexible study after working hours. She added that a second intake is planned for January, and unsuccessful applicants will be given priority if they apply again.",
+   "questions": [
+    {
+     "type": "main-idea",
+     "q": "What is the article mainly about?",
+     "options": [
+      "A new computing course for local businesses",
+      "The opening of an adult learning centre",
+      "Admission results for evening courses",
+      "Flexible working hours for centre staff"
+     ],
+     "answer": 2,
+     "cue": "announced the results of its evening course admissions",
+     "explain": {
+      "correct": "Bài báo chủ yếu thông báo kết quả tuyển sinh các khoá học buổi tối.",
+      "distractors": [
+       "Khoá máy tính chỉ là một trong các khoá được nhắc tới.",
+       "Trung tâm đã hoạt động, bài không nói về việc khai trương.",
+       "Giờ học linh hoạt sau giờ làm được nhắc, không phải giờ làm của nhân viên."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "What must successful applicants do by the following Wednesday?",
+     "options": [
+      "Bring their documents to the centre",
+      "Pay for their business course",
+      "Apply again for the January intake",
+      "Confirm that they accept their places"
+     ],
+     "answer": 3,
+     "cue": "They must confirm their places by the following Wednesday",
+     "explain": {
+      "correct": "Người trúng tuyển phải xác nhận nhận chỗ trước thứ Tư tuần sau.",
+      "distractors": [
+       "Giấy tờ cần mang theo vào buổi học đầu tiên, không phải trước thứ Tư.",
+       "Bài không nhắc việc thanh toán học phí trước hạn này.",
+       "Đợt tháng Một dành ưu tiên cho người chưa trúng tuyển lần này."
+      ]
+     }
+    },
+    {
+     "type": "vocab",
+     "q": "The word \"intake\" in the article is closest in meaning to",
+     "options": [
+      "a group of students starting a course",
+      "a list of documents for applicants",
+      "a meeting held after working hours",
+      "a place offered to a waiting student"
+     ],
+     "answer": 0,
+     "cue": "a second intake is planned for January",
+     "explain": {
+      "correct": "“Intake” ở đây chỉ đợt học viên mới bắt đầu khoá học.",
+      "distractors": [
+       "Danh sách giấy tờ được nhắc trong email gửi người trúng tuyển.",
+       "Buổi họp sau giờ làm không phải nghĩa của từ này.",
+       "Chỗ trống cho người chờ là việc khác với đợt tuyển sinh."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-079",
+   "level": "C1",
+   "kind": "letter",
+   "title": "Reminder About an Overdue Invoice",
+   "text": "Dear Mr. Alvarez,\n\nI am writing regarding invoice number 2481, issued on April 2 for consulting services provided in March. According to our records, the balance of $3,750 was due on April 30 and remains outstanding.\n\nWe would appreciate payment within seven days of the date of this letter. If payment has already been sent, please disregard this reminder and accept our thanks. Should you have any questions about the charges, our accounts team will be happy to provide a detailed breakdown.\n\nPlease note that, under the terms of our agreement, interest may be charged on amounts that remain unpaid more than thirty days after the due date. We value our working relationship and hope this matter can be resolved promptly.\n\nYours sincerely,\nRachel Donovan\nAccounts Manager",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the letter?",
+     "options": [
+      "To offer consulting services for March",
+      "To request payment of an overdue invoice",
+      "To explain a new agreement with a client",
+      "To thank a client for a recent payment"
+     ],
+     "answer": 1,
+     "cue": "was due on April 30 and remains outstanding",
+     "explain": {
+      "correct": "Thư nhắc thanh toán hoá đơn đã quá hạn còn nợ 3.750 đô la.",
+      "distractors": [
+       "Dịch vụ tư vấn tháng Ba đã được cung cấp và lập hoá đơn rồi.",
+       "Điều khoản hợp đồng chỉ được nhắc về lãi chậm thanh toán.",
+       "Thư chỉ cảm ơn trong trường hợp khách đã gửi tiền rồi."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "Within what period does the writer request payment?",
+     "options": [
+      "Within thirty days of the due date",
+      "By April 30 of this year",
+      "Within seven days of the letter",
+      "Before the end of March"
+     ],
+     "answer": 2,
+     "cue": "payment within seven days of the date of this letter",
+     "explain": {
+      "correct": "Người viết đề nghị thanh toán trong bảy ngày kể từ ngày thư.",
+      "distractors": [
+       "Ba mươi ngày là mốc bắt đầu tính lãi chậm trả theo hợp đồng.",
+       "Ngày 30 tháng Tư là hạn thanh toán gốc đã qua.",
+       "Tháng Ba là thời gian cung cấp dịch vụ tư vấn."
+      ]
+     }
+    },
+    {
+     "type": "inference",
+     "q": "What can be inferred about the writer's attitude?",
+     "options": [
+      "She intends to end the business relationship.",
+      "She believes the invoice amount is incorrect.",
+      "She has already charged interest on the balance.",
+      "She wants to resolve the matter without conflict."
+     ],
+     "answer": 3,
+     "cue": "hope this matter can be resolved promptly",
+     "explain": {
+      "correct": "Người viết trân trọng quan hệ hợp tác và mong giải quyết nhanh chóng, êm thấm.",
+      "distractors": [
+       "Thư không nói sẽ chấm dứt quan hệ kinh doanh với khách hàng.",
+       "Người viết sẵn sàng giải trình chi tiết, không thừa nhận hoá đơn sai.",
+       "Lãi chỉ có thể bị tính nếu quá ba mươi ngày sau hạn trả."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "T7-080",
+   "level": "B2",
+   "kind": "announcement",
+   "title": "Farewell Gift for Mrs. Chen",
+   "text": "ANNOUNCEMENT: Farewell Gift Collection\n\nAs many of you know, Mrs. Chen from the accounts department will retire at the end of this month after twenty-five years with the company. To thank her for her long service, we are collecting contributions toward a farewell gift.\n\nA collection envelope is available at the front desk until Friday, June 14. Giving is entirely voluntary, and any amount is welcome. If you have an idea for a suitable gift, please write it on the suggestion sheet beside the envelope; a small group will choose the gift next week.\n\nWe will present the gift at a farewell lunch in the staff canteen on Mrs. Chen's final day. Everyone is warmly invited to join us and wish her well.",
+   "questions": [
+    {
+     "type": "purpose",
+     "q": "What is the main purpose of the announcement?",
+     "options": [
+      "To organize a farewell gift for a retiring colleague",
+      "To invite staff to apply for an accounts position",
+      "To announce changes in the staff canteen",
+      "To ask employees to work until the end of June"
+     ],
+     "answer": 0,
+     "cue": "we are collecting contributions toward a farewell gift",
+     "explain": {
+      "correct": "Thông báo tổ chức góp tiền mua quà chia tay đồng nghiệp sắp nghỉ hưu.",
+      "distractors": [
+       "Bài không tuyển người cho vị trí nào ở phòng kế toán.",
+       "Căng tin chỉ là nơi tổ chức bữa trưa chia tay.",
+       "Cuối tháng là thời điểm bà Chen nghỉ hưu, không phải yêu cầu làm việc."
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "q": "Where can staff leave their contributions?",
+     "options": [
+      "In the staff canteen",
+      "In an envelope at the front desk",
+      "With the accounts department",
+      "On the suggestion sheet"
+     ],
+     "answer": 1,
+     "cue": "A collection envelope is available at the front desk",
+     "explain": {
+      "correct": "Phong bì quyên góp được đặt ở quầy lễ tân tới ngày 14 tháng Sáu.",
+      "distractors": [
+       "Căng tin là nơi diễn ra bữa trưa chia tay sau này.",
+       "Bà Chen làm ở phòng kế toán, nhưng tiền góp để ở lễ tân.",
+       "Tờ giấy gợi ý dùng để ghi ý tưởng quà tặng."
+      ]
+     }
+    },
+    {
+     "type": "not-true",
+     "q": "Which of the following is NOT true about the collection?",
+     "options": [
+      "Contributing money is voluntary.",
+      "Staff may suggest ideas for the gift.",
+      "Everyone must give the same amount.",
+      "The gift will be presented at a lunch."
+     ],
+     "answer": 2,
+     "cue": "Giving is entirely voluntary, and any amount is welcome",
+     "explain": {
+      "correct": "Bài nói góp tiền hoàn toàn tự nguyện và số tiền nào cũng được hoan nghênh.",
+      "distractors": [
+       "Thông báo khẳng định việc đóng góp là hoàn toàn tự nguyện.",
+       "Nhân viên được ghi ý tưởng quà vào tờ giấy gợi ý.",
+       "Quà sẽ được trao tại bữa trưa chia tay ở căng tin."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
