@@ -1980,7 +1980,7 @@
 | t2s_vi_forsure | 100.0 | 100.0 | banked | 51203977721 |
 | t2s_vi_frenemy | 100.0 | 100.0 | banked | 51213172999 |
 | t2s_vi_fyi | 100.0 | 100.0 | banked | 49208454226 |
-| t2s_vi_gameplan | – | 100.0 | red ×1: short: no render | 51477423408 |
+| t2s_vi_gameplan | – | 100.0 | red ×2: short: no render | 51477423408 |
 | t2s_vi_gettheballrolling | 100.0 | 100.0 | banked | 51203977721 |
 | t2s_vi_goodasnew | 100.0 | 100.0 | banked | 51203977721 |
 | t2s_vi_hitthebooks | 100.0 | 100.0 | banked | 51477423408 |
