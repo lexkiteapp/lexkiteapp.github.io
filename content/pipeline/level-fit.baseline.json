@@ -1,218 +1,77 @@
 {
- "read:food-waste": {
-  "pct": 0.9639,
-  "over": [
-   "basket",
-   "packets"
-  ]
- },
- "read:citizen-science": {
-  "pct": 0.9514,
-  "over": [
-   "distant",
-   "found",
-   "galaxies"
-  ]
- },
- "read:remote-work": {
-  "pct": 0.9927,
-  "over": [
-   "hybrid"
-  ]
- },
- "read:minimalism": {
-  "pct": 0.9852,
-  "over": [
-   "philosophers"
-  ]
- },
- "read:fast-fashion": {
-  "pct": 0.9718,
-  "over": [
-   "dyeing",
-   "sheds",
-   "synthetic"
-  ]
- },
- "read:smart-cities": {
-  "pct": 0.988,
-  "over": [
-   "transparently"
-  ]
- },
- "read:school-gardens": {
-  "pct": 0.967,
-  "over": [
-   "digging",
-   "pupils",
-   "weeds"
-  ]
- },
- "read:libraries-today": {
-  "pct": 0.9955,
-  "over": [
-   "pupils"
-  ]
- },
- "read:daily-walk": {
-  "pct": 0.9811,
-  "over": [
-   "minutes"
-  ]
- },
- "read:street-food": {
-  "pct": 0.9688,
-  "over": [
-   "enjoyable",
-   "minutes",
-   "stalls"
-  ]
- },
- "read:learning-apps": {
-  "pct": 0.9604,
-  "over": [
-   "reminders"
-  ]
- },
- "read:home-recycling": {
-  "pct": 0.9442,
-  "over": [
-   "lids",
-   "peel",
-   "separately"
-  ]
- },
- "read:learning-to-swim": {
-  "pct": 0.9754,
-  "over": [
-   "breathing",
-   "floating"
-  ]
- },
- "read:farmers-market": {
-  "pct": 0.9863,
-  "over": [
-   "minutes"
-  ]
- },
- "read:interview-prep": {
-  "pct": 0.9738,
-  "over": [
-   "interviewer",
-   "interviewers"
-  ]
- },
- "read:at-the-market": {
-  "pct": 0.9839,
-  "over": [
-   "stalls"
-  ]
- },
- "read:my-school-day": {
-  "pct": 0.9836,
-  "over": [
-   "yard"
-  ]
- },
- "read:a2-lost-phone": {
-  "pct": 0.9825,
-  "over": [
-   "found",
-   "minutes"
-  ]
- },
- "read:a2-new-neighbours": {
-  "pct": 0.9947,
-  "over": [
-   "found"
-  ]
- },
  "readtest:gt1#2": {
-  "pct": 0.9822,
+  "pct": 0.9838,
   "over": [
    "alongside"
   ]
  },
  "readtest:gt10#1": {
-  "pct": 0.9658,
+  "pct": 0.9767,
   "over": [
-   "allotments",
-   "halfway",
-   "tenants"
+   "halfway"
   ]
  },
  "readtest:gt2#1": {
-  "pct": 0.9711,
+  "pct": 0.9773,
   "over": [
    "broadband"
   ]
  },
  "readtest:gt3#1": {
-  "pct": 0.9349,
+  "pct": 0.9387,
   "over": [
    "clay",
    "composition",
    "cylinder",
    "noon",
-   "pests",
    "quiz",
    "shed",
    "tutor"
   ]
  },
  "readtest:gt3#2": {
-  "pct": 0.9785,
+  "pct": 0.9814,
   "over": [
    "courtyard",
    "masks"
   ]
  },
- "readtest:gt3#3": {
-  "pct": 0.996,
-  "over": [
-   "locomotives"
-  ]
- },
  "readtest:gt4#1": {
-  "pct": 0.9557,
+  "pct": 0.9609,
   "over": [
    "claws",
    "fitting",
    "lawn",
    "poles",
-   "prescribed",
    "replacement",
    "seasonal"
   ]
  },
  "readtest:gt4#2": {
-  "pct": 0.9781,
+  "pct": 0.9815,
   "over": [
    "alongside",
    "vending"
   ]
  },
  "readtest:gt5#1": {
-  "pct": 0.9673,
+  "pct": 0.969,
   "over": [
    "allowance",
    "beneath",
-   "closure",
-   "instalments"
+   "closure"
   ]
  },
  "readtest:gt5#2": {
-  "pct": 0.9663,
+  "pct": 0.9696,
   "over": [
    "allowance",
-   "fines",
    "mentor",
-   "mentors",
-   "reimbursed"
+   "mentors"
   ]
  },
  "readtest:gt6#1": {
-  "pct": 0.9531,
+  "pct": 0.9547,
   "over": [
    "cancellations",
    "noon",
@@ -233,36 +92,33 @@
   ]
  },
  "readtest:gt7#1": {
-  "pct": 0.9243,
+  "pct": 0.9294,
   "over": [
    "allocated",
    "inland",
    "mobility",
-   "occupants",
    "replacement",
    "residence"
   ]
  },
  "readtest:gt8#1": {
-  "pct": 0.9469,
+  "pct": 0.9519,
   "over": [
    "alongside",
    "cancellation",
-   "garments",
    "hedge",
    "noon",
    "supervises"
   ]
  },
  "readtest:gt8#3": {
-  "pct": 0.9873,
+  "pct": 0.9887,
   "over": [
-   "glasshouses",
-   "reformers"
+   "glasshouses"
   ]
  },
  "readtest:gt9#1": {
-  "pct": 0.9817,
+  "pct": 0.9848,
   "over": [
    "breed"
   ]
@@ -274,20 +130,13 @@
   ]
  },
  "readtest:rt11#1": {
-  "pct": 0.9717,
+  "pct": 0.9812,
   "over": [
-   "cocoons",
    "wearers"
   ]
  },
- "readtest:rt12#1": {
-  "pct": 0.9622,
-  "over": [
-   "termites"
-  ]
- },
  "readtest:rt15#2": {
-  "pct": 0.9796,
+  "pct": 0.984,
   "over": [
    "faded"
   ]
@@ -299,7 +148,7 @@
   ]
  },
  "readtest:rt1#1": {
-  "pct": 0.9078,
+  "pct": 0.9207,
   "over": [
    "agricultural",
    "alongside",
@@ -312,19 +161,16 @@
    "lawns",
    "livestock",
    "neatly",
-   "pollination",
-   "pollinators"
+   "pollination"
   ]
  },
  "readtest:rt10#1": {
-  "pct": 0.9237,
+  "pct": 0.9563,
   "over": [
    "bundles",
    "costly",
    "harvests",
    "nest",
-   "pollinators",
-   "prairies",
    "province",
    "readily",
    "reminder",
@@ -334,7 +180,7 @@
   ]
  },
  "readtest:rt2#1": {
-  "pct": 0.91,
+  "pct": 0.913,
   "over": [
    "alloy",
    "barrels",
@@ -343,14 +189,13 @@
    "hardwood",
    "importantly",
    "protective",
-   "redeveloped",
    "tanker",
    "teu",
    "weathering"
   ]
  },
  "readtest:rt3#1": {
-  "pct": 0.9727,
+  "pct": 0.9756,
   "over": [
    "botanists",
    "ephemerals"
@@ -363,23 +208,22 @@
   ]
  },
  "readtest:rt4#1": {
-  "pct": 0.9346,
+  "pct": 0.9404,
   "over": [
    "circulating",
    "clay",
    "reflection",
-   "rulers",
-   "widened"
+   "rulers"
   ]
  },
  "readtest:rt4#2": {
-  "pct": 0.9615,
+  "pct": 0.9657,
   "over": [
    "hydrologist"
   ]
  },
  "readtest:rt5#1": {
-  "pct": 0.9292,
+  "pct": 0.9366,
   "over": [
    "beneath",
    "conditioning",
@@ -389,11 +233,9 @@
   ]
  },
  "readtest:rt6#1": {
-  "pct": 0.9292,
+  "pct": 0.9366,
   "over": [
    "alongside",
-   "artefact's",
-   "artefacts",
    "composition",
    "crystals",
    "delicate",
@@ -406,13 +248,13 @@
   ]
  },
  "readtest:rt6#2": {
-  "pct": 0.9729,
+  "pct": 0.9741,
   "over": [
    "hydrologist"
   ]
  },
  "readtest:rt7#1": {
-  "pct": 0.9526,
+  "pct": 0.9581,
   "over": [
    "atomic",
    "crystal",
@@ -424,15 +266,14 @@
   ]
  },
  "readtest:rt7#2": {
-  "pct": 0.9667,
+  "pct": 0.9694,
   "over": [
    "oceanographer"
   ]
  },
  "readtest:rt8#1": {
-  "pct": 0.9298,
+  "pct": 0.9337,
   "over": [
-   "accustomed",
    "copper",
    "emperor",
    "merchant",
@@ -445,24 +286,21 @@
   ]
  },
  "readtest:rt9#1": {
-  "pct": 0.9209,
+  "pct": 0.9302,
   "over": [
    "caution",
    "clay",
    "consistency",
    "distinctive",
-   "enzymes",
    "fermentation",
    "gut",
    "purely",
-   "residues",
    "sake",
-   "soy",
-   "strains"
+   "soy"
   ]
  },
  "readtest:rt9#2": {
-  "pct": 0.974,
+  "pct": 0.9767,
   "over": [
    "biologically",
    "cholera"
@@ -474,32 +312,20 @@
    "tutor"
   ]
  },
- "listen:t6p2": {
-  "pct": 0.992,
-  "over": [
-   "glasshouses"
-  ]
- },
- "listen:t7p2": {
-  "pct": 0.9979,
-  "over": [
-   "crags"
-  ]
- },
  "listen:t11p1": {
-  "pct": 0.9677,
+  "pct": 0.9693,
   "over": [
    "confirmation"
   ]
  },
  "listen:t12p1": {
-  "pct": 0.9861,
+  "pct": 0.9877,
   "over": [
    "plugs"
   ]
  },
  "listen:t13p1": {
-  "pct": 0.9873,
+  "pct": 0.9921,
   "over": [
    "juniper"
   ]
@@ -511,33 +337,33 @@
   ]
  },
  "listen:t14p1": {
-  "pct": 0.968,
+  "pct": 0.9695,
   "over": [
    "staffing"
   ]
  },
  "listen:t15p1": {
-  "pct": 0.9728,
+  "pct": 0.9758,
   "over": [
    "convictions",
    "renew"
   ]
  },
  "listen:t17p1": {
-  "pct": 0.9865,
+  "pct": 0.9895,
   "over": [
    "celery",
    "reassuring"
   ]
  },
  "listen:t18p1": {
-  "pct": 0.982,
+  "pct": 0.9835,
   "over": [
    "confirmation"
   ]
  },
  "listen:t19p1": {
-  "pct": 0.9819,
+  "pct": 0.9849,
   "over": [
    "confirmation",
    "reminder"
@@ -558,9 +384,211 @@
   ]
  },
  "listen:t20p3": {
-  "pct": 0.9967,
+  "pct": 0.9978,
   "over": [
    "unreliability"
+  ]
+ },
+ "cam:a2-t1#rw": {
+  "pct": 0.9759,
+  "over": [
+   "grant",
+   "renew",
+   "stalls",
+   "strict"
+  ]
+ },
+ "cam:a2-t1#listen": {
+  "pct": 0.9872,
+  "over": [
+   "blanket",
+   "excuse"
+  ]
+ },
+ "cam:a2-t2#rw": {
+  "pct": 0.9859,
+  "over": [
+   "chases",
+   "ruby",
+   "shelter",
+   "slide"
+  ]
+ },
+ "cam:a2-t2#listen": {
+  "pct": 0.993,
+  "over": [
+   "penguins"
+  ]
+ },
+ "cam:a2-t3#rw": {
+  "pct": 0.9829,
+  "over": [
+   "envelopes",
+   "stall"
+  ]
+ },
+ "cam:a2-t3#listen": {
+  "pct": 0.9723,
+  "over": [
+   "chess",
+   "excuse",
+   "helmet",
+   "lakeside",
+   "pharmacy",
+   "ruby",
+   "strike"
+  ]
+ },
+ "cam:a2-t4#rw": {
+  "pct": 0.9834,
+  "over": [
+   "council",
+   "float",
+   "helmet",
+   "sue"
+  ]
+ },
+ "cam:a2-t4#listen": {
+  "pct": 0.9759,
+  "over": [
+   "brakes",
+   "fee"
+  ]
+ },
+ "cam:a2-t5#rw": {
+  "pct": 0.9712,
+  "over": [
+   "backward",
+   "cancelled",
+   "chess",
+   "ruby",
+   "sensor"
+  ]
+ },
+ "cam:a2-t5#listen": {
+  "pct": 0.9852,
+  "over": [
+   "kit",
+   "penguins"
+  ]
+ },
+ "cam:a2-t6#rw": {
+  "pct": 0.9872,
+  "over": [
+   "patches"
+  ]
+ },
+ "cam:a2-t6#listen": {
+  "pct": 0.973,
+  "over": [
+   "cardboard",
+   "delay",
+   "delayed",
+   "excuse"
+  ]
+ },
+ "cam:a2-t10#rw": {
+  "pct": 0.9867,
+  "over": [
+   "puzzles",
+   "roses"
+  ]
+ },
+ "cam:a2-t10#listen": {
+  "pct": 0.9772,
+  "over": [
+   "delayed",
+   "excuse",
+   "ruby",
+   "spare"
+  ]
+ },
+ "cam:b1-t1#listen": {
+  "pct": 0.9914,
+  "over": [
+   "lakeside",
+   "reminder"
+  ]
+ },
+ "cam:b1-t2#rw": {
+  "pct": 0.9904,
+  "over": [
+   "landlord"
+  ]
+ },
+ "cam:b1-t2#listen": {
+  "pct": 0.989,
+  "over": [
+   "alongside",
+   "barrels"
+  ]
+ },
+ "cam:b1-t3#rw": {
+  "pct": 0.9923,
+  "over": [
+   "halfway",
+   "noon"
+  ]
+ },
+ "cam:b1-t4#rw": {
+  "pct": 0.9853,
+  "over": [
+   "rental"
+  ]
+ },
+ "cam:b1-t4#listen": {
+  "pct": 0.9921,
+  "over": [
+   "otters"
+  ]
+ },
+ "cam:b1-t5#rw": {
+  "pct": 0.985,
+  "over": [
+   "notifications"
+  ]
+ },
+ "cam:b1-t5#listen": {
+  "pct": 0.9853,
+  "over": [
+   "chess",
+   "reminder"
+  ]
+ },
+ "cam:b1-t6#rw": {
+  "pct": 0.9826,
+  "over": [
+   "swap"
+  ]
+ },
+ "cam:b1-t6#listen": {
+  "pct": 0.9904,
+  "over": [
+   "halfway"
+  ]
+ },
+ "cam:b1-t7#listen": {
+  "pct": 0.9965,
+  "over": [
+   "worthwhile"
+  ]
+ },
+ "cam:b2-t2#rw": {
+  "pct": 0.9929,
+  "over": [
+   "faded"
+  ]
+ },
+ "cam:b2-t4#rw": {
+  "pct": 0.9956,
+  "over": [
+   "unfounded"
+  ]
+ },
+ "cam:b2-t6#listen": {
+  "pct": 0.9926,
+  "over": [
+   "rower"
   ]
  }
 }
