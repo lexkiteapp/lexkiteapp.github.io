@@ -18,14 +18,14 @@
      {
       "n": 1,
       "options": [
-       "harbour",
+       "cherish",
        "foster",
        "sustain",
        "embrace"
       ],
       "a": 2,
       "cue": "anything of consequence",
-      "explain": "'Sustain' means to keep something alive or in existence, which is what the old view said the deep ocean could not do. 'Harbour' and 'foster' are used for feelings or hopes, and 'embrace' does not fit."
+      "explain": "'Sustain' means to keep something alive or in existence, which is what the old view said the deep ocean could not do. 'Cherish' and 'foster' are used for feelings or hopes, and 'embrace' does not fit."
      },
      {
       "n": 2,
@@ -151,8 +151,7 @@
      {
       "n": 12,
       "a": [
-       "however",
-       "whatever"
+       "however"
       ],
       "cue": "different the faces may look",
       "explain": "'However' followed by an adjective means 'no matter how'. It begins the concession."
@@ -171,10 +170,14 @@
        "therefore",
        "thus",
        "hence",
-       "consequently"
+       "consequently",
+       "however",
+       "nevertheless",
+       "nonetheless",
+       "though"
       ],
       "cue": "no single ideal",
-      "explain": "A linking adverb is needed to show that the lack of an ideal follows from what has been said."
+      "explain": "A linking adverb is needed: despite the shared constraint, there is no single ideal."
      },
      {
       "n": 15,
@@ -356,9 +359,7 @@
       "a": [
        "began to ease as",
        "started to ease as",
-       "continued to ease as",
-       "began to ease the more",
-       "started to ease the more"
+       "continued to ease as"
       ],
       "cue": "gradually less nervous",
       "explain": "'Ease' means to become less severe, so 'began to ease as' keeps the idea of gradual change."

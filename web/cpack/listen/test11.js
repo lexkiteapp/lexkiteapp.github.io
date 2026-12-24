@@ -116,7 +116,7 @@ groups: [
 { type: 'mcq', instr: g.LTI[0],
 items: [
 { n: 11, q: 'On which day is the museum now closed?', options: ['Tuesdays', 'Mondays', 'Sundays'], a: 1, cue: 'we are now closed on Mondays instead', explain: 'Bẫy: trước đây bảo tàng đóng cửa thứ 3, nhưng từ mùa xuân đã đổi sang thứ 2. Câu nghe được: “we are now closed on Mondays instead.” → B' },
-{ n: 12, q: 'When is the museum quietest?', options: ['before ten o’clock', 'between ten and twelve', 'after two o’clock'], a: 2, cue: "I'd recommend coming after two o'clock", explain: 'Khoảng 10 đến 12 giờ là lúc các đoàn học sinh đến đông nhất; buổi chiều muộn yên tĩnh hơn.' },
+{ n: 12, q: 'When is the museum quietest?', options: ['before ten o’clock', 'between ten and twelve', 'after two o’clock'], a: 2, cue: "I'd recommend coming after two o'clock", explain: 'Khoảng 10 đến 12 giờ là lúc các đoàn học sinh đến đông nhất; sau 2 giờ chiều yên tĩnh hơn.' },
 { n: 13, q: 'What is true about the lockers?', options: ['A pound coin is needed, but it is returned.', 'The front‑desk personnel retain the keys and do not return them to users.', 'There is a charge of two pounds each time the locker is used.'], a: 0, cue: 'you get the coin back when you unlock it', explain: 'Tủ khóa cần đồng 1 bảng nhưng được trả lại khi mở tủ, nên không mất tiền.' },
 { n: 14, q: 'Where is the café now?', options: ['on the ground floor', 'on the top floor', 'on the first floor'], a: 1, cue: 'it has moved to the top floor', explain: 'Bẫy: quán cà phê trước đây ở tầng trệt cạnh cửa hàng, nhưng đã chuyển lên tầng cao nhất. Câu nghe được: “it has moved to the top floor.” → B' },
 { n: 15, q: 'What is the rule about photography?', options: ['Photographs may be taken without flash.', 'No photographs are allowed.', 'Photographs are allowed only in the entrance hall.'], a: 0, cue: 'All I ask is that you switch off the flash', explain: 'Khách được chụp ảnh cá nhân, chỉ cần tắt đèn flash vì có thể làm hỏng hiện vật cũ. → A' },
@@ -202,9 +202,9 @@ groups: [
 { type: 'mcq', instr: g.LTI[0],
 items: [
 { n: 21, q: 'What first made Maya interested in the topic?', options: ['a documentary she had seen', 'a book on the module reading list', 'letters found by a relative'], a: 2, cue: 'My aunt found a bundle of old letters in her loft', explain: 'Maya tưởng chủ đề đến từ danh sách đọc của môn học, nhưng thực ra là chồng thư cũ dì cô tìm thấy trên gác mái. Câu nghe được: “My aunt found a bundle of old letters in her loft.” → C' },
-{ n: 22, q: 'What is the tutor’s main concern about the working title?', options: ['It is too similar to a published book.', 'It depends on too few sources.', 'It covers too long a period.'], a: 2, cue: "it's simply too wide", explain: 'Tutor nói 100 là quá nhiều cho 10 000 từ. Câu nghe được: “it\'s simply too wide.” → C' },
+{ n: 22, q: 'What is the tutor’s main concern about the working title?', options: ['It is too similar to a published book.', 'It depends on too few sources.', 'It covers too long a period.'], a: 2, cue: "it's simply too wide", explain: 'Tutor nói 100 năm là quá nhiều cho 10 000 từ. Câu nghe được: “it\'s simply too wide.” → C' },
 { n: 23, q: 'What is Daniel’s main difficulty with the archive material?', options: ['The handwriting is hard to read.', 'The archive is a long way away.', 'The archive has limited opening hours.'], a: 0, cue: 'The problem is the handwriting.', explain: 'Bẫy: kho lưu trữ cách xa 50 dặm nhưng tài liệu đã được số hóa nên không cần đi nữa; khó khăn thật sự là chữ viết tay. → A' },
-{ n: 24, q: 'What is the tutor’s attitude to adding a section on the railways?', options: ['She believes it would make the introduction more engaging.', 'She thinks it is tempting but beyond the scope of the project.', 'She feels it ought to be merged with the chapter on bridges.'], a: 1, cue: "That's tempting, but it falls outside your dates", explain: 'Đáp án B đúng vì giáo viên nói “That\'s tempting, but it falls outside your dates”, nghĩa là ý tưởng hấp dẫn nhưng vượt quá thời gian nghiên cứu. Các lựa chọn còn lại không phản ánh lời nói của giáo viên, như cho rằng phần đó sẽ mạnh nhất hoặc thay thế phần kênh đào.' },
+{ n: 24, q: 'What is the tutor’s attitude to adding a section on the railways?', options: ['She believes it would make the introduction more engaging.', 'She thinks it is tempting but beyond the scope of the project.', 'She feels it ought to be merged with the chapter on bridges.'], a: 1, cue: "That's tempting, but it falls outside your dates", explain: 'Đáp án B đúng vì giáo viên nói “That\'s tempting, but it falls outside your dates”, nghĩa là ý tưởng hấp dẫn nhưng vượt quá thời gian nghiên cứu. Các lựa chọn còn lại không phản ánh lời nói của giáo viên, như làm phần mở đầu hấp dẫn hơn hoặc gộp với chương về cầu.' },
 { n: 25, q: 'What is the tutor’s opinion of Maya’s use of a spreadsheet?', options: ['It is acceptable for now, but reference software would be better.', 'It is the most efficient system for managing a study of this size.', 'It is completely unsuitable and should be abandoned immediately.'], a: 0, cue: 'A spreadsheet is workable for now', explain: 'Tutor cho rằng bảng tính tạm dùng được nhưng khuyên chuyển sang phần mềm quản lý tài liệu tham khảo ngay từ đầu. Câu nghe được: “A spreadsheet is workable for now.” → A' },
 ] },
 { type: 'multi', instr: 'Choose TWO letters, A–E.', q: 'Which TWO things does the tutor say the proposal must include?', n: [26, 27],
@@ -416,10 +416,10 @@ groups: [
 { type: 'mcq', instr: g.LTI[0],
 items: [
 { n: 11, q: 'How large is Fernbrook Nature Reserve?', options: ['about 120 hectares', 'about 210 hectares', 'about 340 hectares'], a: 1, cue: 'The reserve covers two hundred and ten hectares.', explain: 'Con số 340 là kế hoạch ban đầu nhưng phần đất nông nghiệp phía bắc không được mua. Câu nghe được: “The reserve covers two hundred and ten hectares.”' },
-{ n: 12, q: 'According to the ranger, the best time to see deer is', options: ['midday when it’s bright.', 'in the early evening.', 'just after sunrise.'], a: 2, cue: 'early morning, just after sunrise', explain: 'Đáp án C đúng vì người bảo vệ nói hươu thường xuất hiện ngay sau khi mặt trời mọc. Đáp án A sai vì vào buổi trưa hươu thường ẩn mình, không phải thời điểm tốt nhất để quan sát.' },
+{ n: 12, q: 'According to the ranger, the best time to see deer is', options: ['midday when it’s bright.', 'in the early evening.', 'just after sunrise.'], a: 2, cue: 'early morning, just after sunrise', explain: 'Đáp án C đúng vì người kiểm lâm nói hươu thường xuất hiện ngay sau khi mặt trời mọc. Đáp án A sai vì vào buổi trưa hươu thường ẩn mình, không phải thời điểm tốt nhất để quan sát.' },
 { n: 13, q: 'Visitors with dogs must', options: ['leave them at the visitor centre.', 'avoid the reserve altogether.', 'keep them on a lead.'], a: 2, cue: 'provided they are kept on a lead', explain: 'Chó được phép đi trên đường chính nếu có dây xích; chỉ khu đầm lầy là cấm hoàn toàn.' },
 { n: 14, q: 'Why is the East Path closed?', options: ['Birds are nesting beside it.', 'It is flooded.', 'Trees are being cut down.'], a: 0, cue: 'a pair of nightjars is nesting beside the path', explain: 'Bẫy: biển báo nói ngập nước nhưng đã lỗi thời; lý do thật là chim đang làm tổ.' },
-{ n: 15, q: 'Visitors who wish to make a donation should', options: ['pay at the ticket kiosk near the entrance.', 'put money in the box at the visitor centre.', 'send a donation via the museum\'s email address.'], a: 1, cue: 'please use the box in the visitor centre', explain: 'Do máy ở bãi đỗ xe không hoạt động, người tham quan được yêu cầu bỏ tiền vào hộp tại trung tâm khách tham quan. Các đáp án khác đề cập đến việc sử dụng máy bãi đỗ hoặc thanh toán trực tuyến, không phù hợp với hướng dẫn, vì vậy sai.' },
+{ n: 15, q: 'Visitors who wish to make a donation should', options: ['pay at the ticket kiosk near the entrance.', 'put money in the box at the visitor centre.', 'send a donation via the museum\'s email address.'], a: 1, cue: 'please use the box in the visitor centre', explain: 'Do máy ở bãi đỗ xe không hoạt động, người tham quan được yêu cầu bỏ tiền vào hộp tại trung tâm khách tham quan. Các đáp án khác (quầy vé ở lối vào, gửi qua email) không được nhắc đến, vì vậy sai.' },
 ] },
 { type: 'match', instr: 'What can visitors see or do at each stop on the walk? Choose FIVE answers from the box and write the correct letter, A–G, next to questions 16–20.',
 options: ['A dragonflies', 'B remains of an old building', 'C picnic tables', 'D rare orchids', 'E a view across the estuary', 'F a chance to see otters', 'G an information board about rocks'],
@@ -510,7 +510,7 @@ script: [
 groups: [
 { type: 'mcq', instr: g.LTI[0],
 items: [
-{ n: 21, q: 'Why do the students choose Tarn Valley rather than Cliffmoor?', options: ['It lies within a ten‑minute bus ride.', 'It has three kinds of rock close together.', 'It appears in the course\'s field guide.'], a: 1, cue: 'you can see sedimentary, igneous and metamorphic rocks all within a couple of kilometres', explain: 'Sinh viên chọn thung lũng Tarn vì ở đó có ba loại đá (trầm tích, igneous, metamorphic) trong vòng vài km; lựa chọn dựa trên khoảng cách (A) hoặc đề xuất trong sách giáo trình (C) không được nhắc tới.' },
+{ n: 21, q: 'Why do the students choose Tarn Valley rather than Cliffmoor?', options: ['It lies within a ten‑minute bus ride.', 'It has three kinds of rock close together.', 'It appears in the course\'s field guide.'], a: 1, cue: 'you can see sedimentary, igneous and metamorphic rocks all within a couple of kilometres', explain: 'Sinh viên chọn thung lũng Tarn vì ở đó có ba loại đá (trầm tích, magma, biến chất) trong vòng vài km; khoảng cách (A) sai vì Tarn Valley xa hơn, còn đề xuất trong sách giáo trình (C) không được nhắc tới.' },
 { n: 22, q: 'How will the group travel to the site?', options: ['by train', 'in private cars', 'by minibus'], a: 2, cue: 'The department has a minibus that we can borrow for the weekend.', explain: 'Ý định ban đầu là đi tàu nhưng ga cách địa điểm đầu tiên 8 km nên đổi sang xe buýt nhỏ của khoa.' },
 { n: 23, q: 'What is Dr Hall’s opinion of the students’ decision to stay in the youth hostel?', options: ['She thinks it is a sensible choice.', 'She is worried about the cost.', 'She would still prefer a campsite.'], a: 0, cue: 'That sounds wise.', explain: 'Cô Hall đồng tình: “That sounds wise.” Cắm trại bị loại vì dự báo mưa to và lạnh; chỉ B&B mới bị cô cho là quá đắt.' },
 { n: 24, q: 'How does Dr Hall regard the risk assessment?', options: ['as a formality that can wait', 'as the most important requirement', 'as something the department will complete'], a: 1, cue: "It's the most important thing, actually.", explain: 'Cô nói thẳng đây là điều quan trọng nhất: “It’s the most important thing, actually.” Bảo hiểm và xe do khoa lo, sinh viên chỉ cần nộp bản đánh giá rủi ro trước cuối tuần sau.' },
@@ -902,7 +902,7 @@ items: [
 items: [
 { n: 36, text: 'Salty waste harms the seabed – the outlet pipe has many tiny ___', a: ['nozzles'], cue: 'a long pipe with many small nozzles', explain: 'Thay vì 1 cửa xả lớn, kỹ sư dùng ống dài có nhiều vòi phun nhỏ để nước muối đậm đặc hòa loãng nhanh hơn.' },
 { n: 37, text: 'Marine animals sucked in – cover the intake pipes with fine ___', a: ['screens'], cue: 'fit fine screens over the intake pipes', explain: 'Các nhà máy lắp lưới lọc mịn trên ống hút và làm chậm dòng nước để sinh vật kịp bơi đi.' },
-{ n: 38, text: 'Carbon dioxide emissions – more plants now run on ___ power', a: ['solar'], cue: 'using solar energy', explain: 'Nhà máy chạy bằng than hoặc khí thải CO2; nhiều nơi nắng chuyển sang dùng năng lượng mặt trời.' },
+{ n: 38, text: 'Carbon dioxide emissions – more plants now run on ___ power', a: ['solar'], cue: 'using solar energy', explain: 'Nhà máy chạy bằng than hoặc khí đốt sẽ thải CO2; nhiều nơi nắng chuyển sang dùng năng lượng mặt trời.' },
 ] },
 { type: 'summary', title: 'The future of desalination', instr: g.LTI[8], limit: 1,
 items: [
@@ -993,7 +993,7 @@ items: [
 { type: 'note', title: 'Other information', instr: g.LTI[4], limit: 2,
 items: [
 { n: 7, text: 'Starting pay: £___ an hour', a: ['11.50', '£11.50', '11.5', '11 50', 'eleven fifty', 'eleven pounds fifty'], cue: 'the rate is eleven pounds fifty an hour', explain: 'Mức 13 bảng chỉ dành cho tài xế xe nâng sau khi qua kiểm tra; anh bắt đầu ở mức nhân viên kho là 11,50 bảng. Câu nghe được: “the rate is eleven pounds fifty an hour.”' },
-{ n: 8, text: 'Temporary staff are paid ___', a: ['weekly', 'every week', 'every Friday', 'week'], cue: 'Temporary staff are paid weekly, every Friday', explain: 'Chỉ nhân viên chính thức mới nhận lương theo tháng. Câu nghe được: “Temporary staff are paid weekly, every Friday.”' },
+{ n: 8, text: 'Temporary staff are paid ___', a: ['weekly', 'every week', 'every Friday'], cue: 'Temporary staff are paid weekly, every Friday', explain: 'Chỉ nhân viên chính thức mới nhận lương theo tháng. Câu nghe được: “Temporary staff are paid weekly, every Friday.”' },
 { n: 9, text: 'Bring your ___ to the interview', a: ['passport'], cue: 'Bring your passport, because we have to take a copy of it for our records.', explain: 'Bằng lái xe một mình thì không đủ làm giấy tờ xác nhận quyền làm việc. Câu nghe được: “Bring your passport, because we have to take a copy of it for our records.”' },
 { n: 10, text: 'Buy your own safety ___', a: ['boots'], cue: 'you need to buy your own safety boots', explain: 'Áo phản quang và mũ bảo hộ do nhà kho cấp; giày bảo hộ phải tự mua. Câu nghe được: “you need to buy your own safety boots.”' },
 ] },
@@ -1207,7 +1207,7 @@ script: [
 groups: [
 { type: 'note', title: 'The history of bridges', instr: g.LTI[4], limit: 2,
 items: [
-{ n: 31, text: 'Before any design existed, people crossed streams on tree trunks and level pieces of ___', a: ['stones'], cue: 'a line of flat stones that could be stepped on', explain: 'Những cây cầu đầu tiên là thân cây đổ và những phiến đá phẳng. Câu nghe được: “a line of flat stones that could be stepped on.”' },
+{ n: 31, text: 'Before any design existed, people crossed streams on tree trunks and level pieces of ___', a: ['stones', 'stone'], cue: 'a line of flat stones that could be stepped on', explain: 'Những cây cầu đầu tiên là thân cây đổ và những phiến đá phẳng. Câu nghe được: “a line of flat stones that could be stepped on.”' },
 { n: 32, text: 'The Romans’ key structural idea was a curved ___', a: ['arch', 'arches'], cue: 'the arch, which pushes the weight outwards and down into the supports', explain: 'Người La Mã hiểu cấu trúc vòm đẩy lực ra ngoài và xuống chân cầu. Câu nghe được: “the arch, which pushes the weight outwards and down into the supports.”' },
 { n: 33, text: 'Roman builders could found piers in rivers because their ___ hardened below the water line', a: ['concrete'], cue: 'a concrete that could set underwater', explain: 'Tro núi lửa trộn vôi tạo ra bê tông đông cứng được dưới nước, giúp làm móng giữa sông. Câu nghe được: “a concrete that could set underwater.”' },
 { n: 34, text: 'Money collected from tenants of ___ on medieval bridges funded maintenance', a: ['shops'], cue: 'the rent from the shops paid for the repair of the bridge', explain: 'Cầu thời trung cổ có nhiều cửa hàng và tiền thuê dùng để sửa cầu. Câu nghe được: “the rent from the shops paid for the repair of the bridge.”' },
@@ -1218,7 +1218,7 @@ items: [
 items: [
 { n: 37, q: 'Why did engineers turn to steel?', options: ['Initially, steel was considered less expensive than iron for manufacturing purposes.', 'It could withstand stretching forces far better.', 'Steel surfaces can be used without any additional coating or paint.'], a: 1, cue: 'because it is far stronger under tension than iron', explain: 'Người nghe nghe rõ rằng lý do các kỹ sư chuyển sang thép là vì thép chịu lực kéo tốt hơn nhiều so với sắt, vì vậy đáp án B đúng; các lựa chọn khác không phản ánh lý do này.' },
 { n: 38, q: 'What did the investigation into the 1879 collapse show?', options: ['The train was travelling too fast.', 'The river current was too strong.', 'The designers had overlooked the force of the wind.'], a: 2, cue: 'the designers had not taken proper account of wind pressure', explain: 'Cầu sập trong bão vì người thiết kế không tính đến áp lực gió. Câu nghe được: “the designers had not taken proper account of wind pressure.”' },
-{ n: 39, q: 'What is the main advantage of a suspension bridge?', options: ['It uses less raw concrete.', 'It requires a smaller workforce.', 'It can bridge great distances.'], a: 2, cue: 'they can span very wide gaps, sometimes more than a kilometre', explain: 'Đáp án đúng là C vì bài nghe nêu rõ cầu treo có thể bắc qua những khoảng cách rất rộng ("span very wide gaps"). Phương án A sai vì chi phí xây dựng và hệ thống neo cáp thực tế rất đắt chứ không rẻ.' },
+{ n: 39, q: 'What is the main advantage of a suspension bridge?', options: ['It uses less raw concrete.', 'It requires a smaller workforce.', 'It can bridge great distances.'], a: 2, cue: 'they can span very wide gaps, sometimes more than a kilometre', explain: 'Đáp án đúng là C vì bài nghe nêu rõ cầu treo có thể bắc qua những khoảng cách rất rộng ("span very wide gaps"). Bài không hề nhắc tới lượng bê tông hay số nhân công.' },
 { n: 40, q: 'How do engineers mainly test modern designs?', options: ['by computer simulation', 'with full-size prototypes', 'in wind tunnels'], a: 0, cue: 'Today most of the testing is done on computers', explain: 'Hầm gió nay chỉ dùng để kiểm tra lần cuối các thiết kế lớn và đặc biệt; mẫu thật kích thước đầy đủ hầu như không được xây. Câu nghe được: “Today most of the testing is done on computers.”' },
 ] },
 ],
@@ -1302,7 +1302,7 @@ items: [
 { n: 3, text: 'Type of car: ___', a: ['estate', 'an estate', 'estate car'], cue: "it's classed as an estate", explain: 'Bẫy: người khác tưởng là hatchback vì phần đuôi xe dốc, nhưng giấy đăng ký ghi là loại estate. Câu nghe được: “it’s classed as an estate.”' },
 { n: 4, text: 'Year of manufacture: ___', a: ['2017', 'two thousand and seventeen', 'two thousand seventeen'], cue: 'It was actually built two years earlier, in 2017.', explain: 'Bẫy: cô mua xe năm 2019 nhưng xe được sản xuất sớm hơn 2 năm. Câu nghe được: “It was actually built two years earlier, in 2017.”' },
 { n: 5, text: 'Annual mileage: ___ miles', a: ['8000', '8,000', 'eight thousand', '8 000'], cue: 'Eight thousand is more like it.', explain: 'Bẫy: trước đây cô chạy khoảng 12 000 dặm, nhưng nay làm việc ở nhà 3 ngày mỗi tuần nên chỉ còn 8 000. Câu nghe được: “Eight thousand is more like it.”' },
-{ n: 6, text: 'The car is kept overnight on the ___', a: ['driveway', 'drive', 'driveway outside the house'], cue: 'now it stays on the driveway', explain: 'Trước kia xe đậu ngoài đường, nhưng năm ngoái nhà lát lại sân trước nên giờ xe để ở lối vào nhà. Câu nghe được: “now it stays on the driveway.”' },
+{ n: 6, text: 'The car is kept overnight on the ___', a: ['driveway', 'drive'], cue: 'now it stays on the driveway', explain: 'Trước kia xe đậu ngoài đường, nhưng năm ngoái nhà lát lại sân trước nên giờ xe để ở lối vào nhà. Câu nghe được: “now it stays on the driveway.”' },
 ] },
 { type: 'note', title: 'The quote', instr: g.LTI[4], limit: 2,
 items: [
@@ -2005,7 +2005,7 @@ items: [
 { n: 21, q: 'What led the students to choose their topic?', options: ['an assignment in a design module', 'a news report about a new hospital', 'a visit during which one of them lost his way'], a: 2, cue: 'he spent nearly twenty minutes just trying to find her ward', explain: 'Môn thiết kế chỉ cho họ phương pháp và tin về bệnh viện mới chỉ là chuyện được đọc qua; ý tưởng bắt nguồn từ việc Yusuf đi lạc khi thăm bà. Câu nghe được: “he spent nearly twenty minutes just trying to find her ward.” → C' },
 { n: 22, q: 'What problem does the tutor see with the observation?', options: ['Too few visitors were watched.', 'It took place at only one time of the week.', 'The visitors knew they were being watched.'], a: 1, cue: 'You tell me you only went on two weekday mornings.', explain: '40 người là đủ; vấn đề là chỉ quan sát vào buổi sáng ngày thường nên thiếu khách đến lần đầu cuối tuần. Câu nghe được: “You tell me you only went on two weekday mornings.” → B' },
 { n: 23, q: 'What is Yusuf’s opinion of the coloured floor lines?', options: ['They make the floor slippery for children.', 'They are the clearest way of guiding people.', 'They require frequent cleaning to stay visible.'], a: 1, cue: 'I think that is the clearest way of guiding people', explain: 'Yusuf ủng hộ các đường kẻ màu vì không cần đọc hay nhớ gì; Freya mới là người nêu lo ngại về người khó phân biệt màu. Câu nghe được: “I think that is the clearest way of guiding people.” → B' },
-{ n: 24, q: 'What does the tutor think about the students’ recommendation to remove all written words from the signs?', options: ['It is a sensible simplification.', 'It would be too expensive to carry out.', 'It overlooks people who rely on words.'], a: 2, cue: 'your recommendation overlooks people who depend on the written words', explain: 'Người cao tuổi thường hiểu chữ dễ hơn hình nên nên giữ chữ và thêm biểu tượng bên cạnh. Câu nghe được: “your recommendation overlooks people who depend on the written words.” → C' },
+{ n: 24, q: 'What does the tutor think about the students’ recommendation to remove all written words from the signs?', options: ['It is a sensible simplification.', 'It would be too expensive to carry out.', 'It overlooks people who rely on words.'], a: 2, cue: 'your recommendation overlooks people who depend on the written words', explain: 'Người cao tuổi thường hiểu chữ dễ hơn hình nên cần giữ chữ và thêm biểu tượng bên cạnh. Câu nghe được: “your recommendation overlooks people who depend on the written words.” → C' },
 ] },
 { type: 'multi', instr: 'Choose TWO letters, A–E.', q: 'Which TWO problems did most visitors mention?', n: [25, 26],
 options: ['A signs hung too high', 'B writing that was too small', 'C unfamiliar medical names for departments', 'D poor lighting', 'E arrows pointing the wrong way'], a: ['B', 'C'], cue: 'The text was far too small.',
@@ -2499,7 +2499,7 @@ items: [
 options: ['A main hall', 'B Room Twelve', 'C library', 'D gymnasium', 'E courtyard', 'F design studio', 'G science block'],
 items: [
 { n: 16, text: 'Orchestra concert', a: 'A', cue: 'That will be in the main hall', explain: 'Buổi hòa nhạc của dàn nhạc trường diễn ra ở hội trường chính. Câu nghe được: “That will be in the main hall.” → A' },
-{ n: 17, text: 'Robot display', a: 'F', cue: 'You will find them in the design studio', explain: 'Các robot do học sinh chế tạo được trưng bày ở phòng thiết kế trên tầng 1 của tòa nhà mới. Câu nghe được: “You will find them in the design studio.” → F' },
+{ n: 17, text: 'Robot display', a: 'F', cue: 'You will find them in the design studio', explain: 'Các robot do học sinh chế tạo được trưng bày ở phòng thiết kế trên tầng 2 (first floor) của tòa nhà mới. Câu nghe được: “You will find them in the design studio.” → F' },
 { n: 18, text: 'Language taster sessions', a: 'B', cue: 'we are running short taster sessions in Room Twelve', explain: 'Các buổi học thử ngoại ngữ diễn ra ở phòng 12. Câu nghe được: “we are running short taster sessions in Room Twelve.” → B' },
 { n: 19, text: 'Chemistry experiments', a: 'G', cue: 'our chemistry teachers will do some experiments in the science block', explain: 'Thí nghiệm hóa học được làm tại khu khoa học. Câu nghe được: “our chemistry teachers will do some experiments in the science block.” → G' },
 { n: 20, text: 'Sports demonstration', a: 'E', cue: 'it will take place in the courtyard instead', explain: 'Bẫy: chương trình in sẵn ghi nhà thể chất (D) nhưng sàn đang được sơn lại nên buổi trình diễn chuyển ra sân trong. Câu nghe được: “it will take place in the courtyard instead.” → E' },
@@ -2665,7 +2665,7 @@ vocab: [
 { w: 'satellite', vi: 'vệ tinh' },
 { w: 'magnetic field', vi: 'từ trường' },
 { w: 'stranded', vi: 'mắc cạn' },
-{ w: 'sonar', vi: 'sóng siêu âm dưới nước' },
+{ w: 'sonar', vi: 'hệ thống định vị bằng sóng âm' },
 { w: 'conservation', vi: 'sự bảo tồn' },
 ],
 });
@@ -2804,7 +2804,7 @@ vocab: [
 { w: 'break-in', vi: 'vụ đột nhập' },
 { w: 'deterrent', vi: 'biện pháp răn đe' },
 { w: 'deadlock', vi: 'ổ khóa chết' },
-{ w: 'neighbourhood watch', vi: 'nhóm tuần tra khu phố' },
+{ w: 'neighbourhood watch', vi: 'nhóm cư dân canh chừng khu phố' },
 { w: 'ground anchor', vi: 'mấu neo gắn xuống sàn' },
 { w: 'padlock', vi: 'khóa móc' },
 { w: 'latch', vi: 'chốt cửa' },
@@ -2946,7 +2946,7 @@ items: [
 ] },
 { type: 'summary', title: 'Meaning, labels and criticism', instr: g.LTI[8], limit: 1,
 items: [
-{ n: 37, text: 'In the fourteenth century the word nice meant ___ rather than pleasant.', a: ['foolish', 'silly'], cue: 'it meant foolish or ignorant', explain: 'Từ nice thế kỷ 14 có nghĩa là ngốc nghếch, trái hẳn nghĩa hiện nay. Câu nghe được: “it meant foolish or ignorant”.' },
+{ n: 37, text: 'In the fourteenth century the word nice meant ___ rather than pleasant.', a: ['foolish', 'silly', 'ignorant'], cue: 'it meant foolish or ignorant', explain: 'Từ nice thế kỷ 14 có nghĩa là ngốc nghếch, trái hẳn nghĩa hiện nay. Câu nghe được: “it meant foolish or ignorant”.' },
 { n: 38, text: 'A meaning no longer used at all is given the label ___ in the entry.', a: ['obsolete'], cue: 'the label editors use is obsolete', explain: 'Nghĩa đã hoàn toàn không còn dùng được gắn nhãn “obsolete”; nghĩa cũ nhưng còn hiểu được có nhãn khác. Câu nghe được: “the label editors use is obsolete”.' },
 { n: 39, text: 'Unlike paper editions, online dictionaries can be ___ several times a year.', a: ['updated', 'revised'], cue: 'can be updated several times a year', explain: 'Từ điển in nhanh lạc hậu, còn từ điển trực tuyến được cập nhật vài lần mỗi năm. Câu nghe được: “can be updated several times a year”.' },
 { n: 40, text: 'Editors reply that a dictionary acts like a ___ that shows the language as it is.', a: ['mirror'], cue: 'a mirror held up to the language', explain: 'Biên tập viên đáp rằng từ điển không phải sách luật hay dấu chuẩn y mà giống tấm gương phản chiếu ngôn ngữ. Câu nghe được: “a mirror held up to the language”.' },

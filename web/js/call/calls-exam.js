@@ -85,7 +85,7 @@ end: 'Thank you for calling. Have a great afternoon!',
 {
 id: 'bakery', em: '🥐', lv: 'A2', exam: 'everyday', who: 'carlos', title: 'At the bakery', role: 'friendly baker',
 words: ['bread', 'loaf', 'fresh', 'slice', 'croissant', 'cake', 'sweet', 'bag', 'change', 'receipt'],
-phrases: [['a loaf of bread', 'one whole bread'], ['freshly baked', 'just made in the oven'], ['could I have…?', 'a polite way to order'], ['keep the change', 'you do not need to give me money back'], ['that’s all, thanks', 'I do not want anything else']],
+phrases: [['a loaf of bread', 'bread in one whole piece'], ['freshly baked', 'just made in the oven'], ['could I have…?', 'a polite way to order'], ['keep the change', 'you do not need to give me money back'], ['that’s all, thanks', 'I do not want anything else']],
 start: 'hi',
 nodes: {
 hi: { m: 'Good morning! Welcome to Sunny Bakery. What can I get you today?', min: 5, kw: ['bread'],

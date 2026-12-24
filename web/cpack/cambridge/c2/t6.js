@@ -13,7 +13,7 @@
         "type": "mcq-gap",
         "instr": "For each question, choose the correct answer.",
         "title": "The noisy history of the playhouse",
-        "text": "The notion that a play is a text to be revered in silence is a surprisingly modern one. In the playhouses of Shakespeare's day, actors often had only their own lines and a few cues to work from, so no two performances (1) from one another in small but real ways. The arrival of gas lighting in the nineteenth century (2) the way for a darkened auditorium and a brightly lit stage, and the habit of watching quietly became so firmly (3) that it now seems entirely natural. Some historians (4) that this hushed attention is the exception rather than the rule. Rowdy crowds who ate, argued and (5) at the actors were once taken for (6) as part of the evening, and attempts to quieten them (7) fierce resistance. Diaries of the period describe spectators who cracked nuts through the great speeches and shouted advice to the hero. (8) to popular belief, the audience did not always want the performance to be heard in peace; it wanted to be part of it.",
+        "text": "The notion that a play is a text to be revered in silence is a surprisingly modern one. In the playhouses of Shakespeare's day, actors often had only their own lines and a few cues to work from, so performances (1) from one another in small but real ways. The arrival of gas lighting in the nineteenth century (2) the way for a darkened auditorium and a brightly lit stage, and the habit of watching quietly became so firmly (3) that it now seems entirely natural. Some historians (4) that this hushed attention is the exception rather than the rule. Rowdy crowds who ate, argued and (5) at the actors were once taken for (6) as part of the evening, and attempts to quieten them (7) fierce resistance. Diaries of the period describe spectators who cracked nuts through the great speeches and shouted advice to the hero. (8) to popular belief, the audience did not always want the performance to be heard in peace; it wanted to be part of it.",
         "items": [
           {
             "n": 1,
@@ -103,13 +103,13 @@
             "n": 8,
             "options": [
               "Opposite",
-              "Counter",
+              "Reverse",
               "Contrary",
               "Adverse"
             ],
             "a": 2,
             "cue": "to popular belief, the audience",
-            "explain": "'Contrary to popular belief' is a fixed phrase. 'Opposite', 'counter' and 'adverse' cannot be followed by 'to' in this way."
+            "explain": "'Contrary to popular belief' is a fixed phrase. 'Opposite', 'reverse' and 'adverse' cannot be followed by 'to' in this way."
           }
         ]
       },
@@ -291,8 +291,7 @@
             "text": "Whatever happens, I will not change my mind about this.\nKEY WORD: MATTER\nI will not change my mind about this, ___ happens.",
             "a": [
               "no matter what",
-              "it does not matter what",
-              "it makes no matter what"
+              "it does not matter what"
             ],
             "cue": "Whatever happens, I will not change my mind about this",
             "explain": "'No matter what' means whatever and is followed by a clause. It keeps the meaning of the original sentence."
@@ -1419,14 +1418,14 @@
                 "text": "Speaker 2",
                 "a": "C",
                 "cue": "I buried an experiment that hadn't worked",
-                "explain": "She once hid a failed experiment but now publishes her failures first."
+                "explain": "He once hid a failed experiment but now publishes his failures first."
               },
               {
                 "n": 28,
                 "text": "Speaker 3",
                 "a": "H",
                 "cue": "an idea nobody can follow doesn't help anyone",
-                "explain": "He learned that being clear matters more than showing off his knowledge."
+                "explain": "She learned that being clear matters more than showing off her knowledge."
               },
               {
                 "n": 29,
