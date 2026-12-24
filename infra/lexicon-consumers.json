@@ -21,6 +21,11 @@
    "via": "loadAllPlus",
    "job": "content-qa.yml (score) + npm test"
   },
+  "scripts/content-qa/vocab-lint.mjs": {
+   "what": "content/qa/vocab-lint.baseline.json – cổng soi từng mục từ (chữ giữ chỗ, ví dụ không chứa từ, nghĩa trùng từ…; kể cả mục mở rộng 20k)",
+   "via": "loadAllPlus",
+   "job": "npm test"
+  },
   "scripts/content-qa/level-fit.mjs": {
    "what": "content/pipeline/LEVEL-FIT.md + level-fit.baseline.json – cổng đúng cấp cho bài đọc/nghe (≥ 95 % từ trong cấp; cấp CEFR kho từ kể cả mục mở rộng 20k)",
    "via": "loadAllPlus",
