@@ -11,17 +11,18 @@
 import fs from 'fs';
 import { missingSegments } from './i18n-english.mjs';
 import { VI, BAD, BAD_ES, INFORMAL } from './lib/i18n-rules.mjs';
-const root = new URL('../web/js/i18n/', import.meta.url), src = new URL('../i18n/ui/', import.meta.url); // en: web/js/i18n · 13 ngôn ngữ: NGUỒN i18n/ui (gói chạy khóa băm kiểm riêng ở dưới)
-const langs = fs.readFileSync(new URL('./i18n-langs.txt', import.meta.url), 'utf8').split('\n').map(s => s.trim()).filter(s => s && !s.startsWith('#'));
-const fixed = JSON.parse(fs.readFileSync(new URL('./i18n-fixed.json', import.meta.url), 'utf8'));
+const R = process.env.LK_I18N_ROOT ? new URL('file://' + process.env.LK_I18N_ROOT.replace(/\/?$/, '/')) : null, S = R ? new URL('scripts/', R) : new URL('./', import.meta.url); // LK_I18N_ROOT: chỉ cho test (mẫu giả); không đặt = chạy repo thật
+const root = R ? new URL('web/js/i18n/', R) : new URL('../web/js/i18n/', import.meta.url), src = R ? new URL('i18n/ui/', R) : new URL('../i18n/ui/', import.meta.url); // en: web/js/i18n · 13 ngôn ngữ: NGUỒN i18n/ui (gói chạy khóa băm kiểm riêng ở dưới)
+const langs = fs.readFileSync(new URL('i18n-langs.txt', S), 'utf8').split('\n').map(s => s.trim()).filter(s => s && !s.startsWith('#'));
+const fixed = JSON.parse(fs.readFileSync(new URL('i18n-fixed.json', S), 'utf8'));
 const load = (f, base = root) => { const g = {}; new Function('self', fs.readFileSync(new URL(f, base), 'utf8'))(g); return g.I18N_DICT; };
 const EN = load('en.js').en;
-const lazyGroups = ((fs.readFileSync(new URL('./build-i18n.sh', import.meta.url), 'utf8').match(/^LAZY="([^"]*)"/m) || [])[1] || '').split(/\s+/).filter(Boolean);
+const lazyGroups = ((fs.readFileSync(new URL('build-i18n.sh', S), 'utf8').match(/^LAZY="([^"]*)"/m) || [])[1] || '').split(/\s+/).filter(Boolean);
 for (const g of lazyGroups) Object.assign(EN, load(`en/${g}.js`).en);
 const vars = s => (String(s).match(/\{[a-zA-Z0-9_]+\}/g) || []).sort().join(',');
 const tags = s => (String(s).match(/<\/?[a-z]+/gi) || []).map(x => x.toLowerCase()).sort().join(',');
 const short = k => String(EN[k]).trim().split(/\s+/).length <= 3 && !/[{<]/.test(EN[k]) && /[a-z]/i.test(EN[k]) && !/^[A-Z0-9 &–-]+$/.test(EN[k]) && !/IELTS|TOEIC|TOEFL|Part|Task/.test(EN[k]); // tên riêng/thuật ngữ thi giữ nguyên tiếng Anh
-const legacy = JSON.parse(fs.readFileSync(new URL('./i18n-register-legacy.json', import.meta.url), 'utf8'));
+const legacy = JSON.parse(fs.readFileSync(new URL('i18n-register-legacy.json', S), 'utf8'));
 let errors = 0; const report = [];
 for (const l of langs) {
   let D;
@@ -56,7 +57,7 @@ if (process.argv.includes('--short')) {
   process.exit(0);
 }
 // Gói chạy (khóa băm) phải khớp nguồn từng chuỗi – lệch là người học thấy bản cũ/thiếu (scripts/lib/i18n-pack.mjs)
-{ const { packAll } = await import('./lib/i18n-pack.mjs'); const r = packAll({ check: true }); const n = r.stale.length + r.removed.length; if (n) { report.push(`✗ gói chạy web/js/i18n lệch nguồn i18n/ui: ${n} tệp (vd. ${[...r.stale, ...r.removed][0]}) – chạy node scripts/i18n-pack.mjs`); errors += n; } }
+if (!R) { const { packAll } = await import('./lib/i18n-pack.mjs'); const r = packAll({ check: true }); const n = r.stale.length + r.removed.length; if (n) { report.push(`✗ gói chạy web/js/i18n lệch nguồn i18n/ui: ${n} tệp (vd. ${[...r.stale, ...r.removed][0]}) – chạy node scripts/i18n-pack.mjs`); errors += n; } }
 console.log(report.join('\n'));
 console.log(errors ? `✗ i18n-qa: ${errors} lỗi bản dịch` : '✓ i18n-qa: mọi ngôn ngữ đủ khóa, đúng biến, không lẫn tiếng, giữ nguyên tiếng Anh mẫu');
 process.exit(errors && process.argv.includes('--strict') ? 1 : 0);
