@@ -1611,14 +1611,14 @@
 | t2s_aesthetic | – | – | red ×2: short: no render; wide: no render | 46288799939 |
 | t2s_afk | 100.0 | 100.0 | banked | 46284878312 |
 | t2s_anytime | 100.0 | 100.0 | banked | 46284878312 |
-| t2s_ar_aesthetic | – | – | red ×1: short: no render; wide: no render | 51697538029 |
+| t2s_ar_aesthetic | – | – | red ×2: short: no render; wide: no render | 51697538029 |
 | t2s_ar_afk | 100.0 | 100.0 | banked | 51697538029 |
 | t2s_ar_anytime | 100.0 | 100.0 | banked | 51697538029 |
 | t2s_ar_basic | 100.0 | 100.0 | banked | 51697538029 |
-| t2s_ar_beef | – | 100.0 | red ×1: short: no render | 51697538029 |
+| t2s_ar_beef | – | 100.0 | red ×2: short: no render | 51697538029 |
 | t2s_ar_bet | 100.0 | 100.0 | banked | 51697538029 |
 | t2s_ar_blowafuse | 100.0 | 100.0 | banked | 51697538029 |
-| t2s_ar_bussin | – | 100.0 | red ×1: short: no render | 51697538029 |
+| t2s_ar_bussin | – | 100.0 | red ×2: short: no render | 51697538029 |
 | t2s_ar_imdead | 100.0 | 100.0 | banked | 51690860793 |
 | t2s_ar_nocap | 100.0 | 100.0 | banked | 51690860793 |
 | t2s_ar_pigout | 100.0 | 100.0 | banked | 51690860793 |
