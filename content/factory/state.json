@@ -176,7 +176,7 @@
   "mcq:narrative-voice-c2#0": 2,
   "mcq:rhetoric-style-ambiguity-c2#0": 2,
   "mcq:the-places-reflexive-b1#0": 2,
-  "mcq:noun-clause-summary-c1#1": 1,
+  "mcq:noun-clause-summary-c1#1": 2,
   "mcq:numbers-data-a2#1": 2,
   "mcq:the-places-reflexive-b1#1": 2,
   "mcq:cleft-sentences-b2#0": 2,
@@ -218,7 +218,7 @@
   "mcq:cleft-sentences-b2#1": 2,
   "mcq:literary-relative-comparison-c2#2": 2,
   "mcq:formal-linkers-c1#2": 1,
-  "mcq:quantity-advanced#2": 1,
+  "mcq:quantity-advanced#2": 2,
   "mcq:present-simple#3": 1,
   "mcq:modal-nuance-c1#1": 1,
   "mcq:articles-generic-names-c2#2": 2,
@@ -229,7 +229,7 @@
   "mcq:rhetoric-style-ambiguity-c2#1": 2,
   "mcq:ellipsis-punctuation-parallel-c1#3": 2,
   "mcq:used-to-would#1": 2,
-  "mcq:future-forms#1": 1,
+  "mcq:future-forms#1": 2,
   "mcq:participle-clauses#1": 2,
   "mcq:rhetoric-style-ambiguity-c2#2": 2,
   "mcq:participle-absolute-c1#1": 2,
@@ -242,14 +242,14 @@
   "mcq:there-is-empty-it#1": 2,
   "mcq:numbers-data-a2#2": 2,
   "mcq:complex-sentences#2": 2,
-  "mcq:sentences-word-order-a1#1": 1,
+  "mcq:sentences-word-order-a1#1": 2,
   "mcq:subjunctive#2": 1,
-  "mcq:want-to-purpose-a2#0": 1,
-  "mcq:subject-verb-agreement#1": 1,
+  "mcq:want-to-purpose-a2#0": 2,
+  "mcq:subject-verb-agreement#1": 2,
   "mcq:ing-ed-adjectives-prepositions#2": 1,
   "mcq:passive-advanced-c1#1": 1,
   "mcq:conditionals-nuance-c2#2": 2,
-  "mcq:wh-questions-a1#2": 1,
+  "mcq:wh-questions-a1#2": 2,
   "mcq:articles-generic-names-c2#1": 1,
   "mcq:modals-obligation-advice#0": 2,
   "mcq:linking-events-a2#1": 1,
@@ -265,7 +265,15 @@
   "mcq:reference-substitution#2": 1,
   "mcq:imperatives-lets-a1#1": 1,
   "mcq:now-and-next-a1#1": 1,
-  "mcq:past-basics-a1#1": 1
+  "mcq:past-basics-a1#1": 1,
+  "mcq:noun-plurals#2": 1,
+  "mcq:now-and-next-a1#2": 1,
+  "mcq:present-perfect-continuous#1": 1,
+  "mcq:would-like-a1#1": 1,
+  "mcq:articles#1": 1,
+  "mcq:conjunctions#1": 1,
+  "mcq:passive-voice#0": 1,
+  "mcq:reported-advanced#1": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -423,6 +431,12 @@
   },
   {
    "at": "2026-12-24",
+   "accepted": {
+    "grammar/mcq": 0
+   }
+  },
+  {
+   "at": "2026-12-25",
    "accepted": {
     "grammar/mcq": 0
    }
