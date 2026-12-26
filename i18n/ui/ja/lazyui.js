@@ -103,6 +103,7 @@
 "Bạn có thể nói:":"こう言えます：",
 "Bạn lần trước: {n}":"前回の自分：{n}",
 "Bạn lỡ quên 1 ngày?":"1日休んでしまいましたか？",
+"Bạn lỡ quên 2 ngày?":"2日お休みしましたか？",
 "Bạn muốn học với cường độ nào?":"どれくらい熱心に勉強したいですか？",
 "Bạn nói":"あなたの発音",
 "Bạn vừa tra vài từ. Với add-on Lexkite, bạn tra được ngay trên mọi trang web mình đọc – miễn phí.":"いくつか単語を調べましたね。無料の Lexkite 拡張機能なら、読んでいるどのサイトでもその場で単語を調べられます。",
