@@ -11,13 +11,14 @@ import path from 'path';
 import { arg, loadJson, loadLedger, downloadCopy } from './lib.mjs';
 
 export const SOURCES = { d1: ['infra/backups/d1-main.json', m => m.items], code: ['infra/backups/code-bundle.json', m => m.items], 'code-inc': ['infra/backups/code-mirror.json', m => m.items] };
-export const mediaKinds = (root = '.') => { const m = loadJson(path.join(root, 'infra/backups/media.json'), {}); return [...Object.keys(m.repos || {}).map(k => 'media-' + k), ...Object.keys(m.releases || {}).map(k => 'gh-' + k)]; };
+const ld = root => (root === '.' ? loadLedger : loadJson);   // root '.' = kho thật: sổ bot đọc từ bot-state; thư mục khác (test) đọc thẳng
+export const mediaKinds = (root = '.') => { const m = ld(root)(path.join(root, 'infra/backups/media.json'), {}); return [...Object.keys(m.repos || {}).map(k => 'media-' + k), ...Object.keys(m.releases || {}).map(k => 'gh-' + k)]; };
 export const itemsOf = (kind, root = '.') => {
   if (SOURCES[kind]) return SOURCES[kind][1]((root === '.' ? loadLedger : loadJson)(path.join(root, SOURCES[kind][0]), { items: [] }));
-  const media = loadJson(path.join(root, 'infra/backups/media.json'), { repos: {}, releases: {} });
+  const media = ld(root)(path.join(root, 'infra/backups/media.json'), { repos: {}, releases: {} });
   if (kind.startsWith('media-')) return (media.repos || {})[kind.slice(6)] || [];      // media-m2 → bundle kho media m2
   if (kind.startsWith('gh-')) return (media.releases || {})[kind.slice(3)] || [];      // gh-<tag> → asset GitHub Release (mỗi asset 1 mục)
-  return ((loadJson(path.join(root, 'infra/backups/releases.json'), { kinds: {} }).kinds || {})[kind]) || [];
+  return ((ld(root)(path.join(root, 'infra/backups/releases.json'), { kinds: {} }).kinds || {})[kind]) || [];
 };
 async function main() {
   const A = process.argv.slice(2), kind = A.find(a => !a.startsWith('--'));

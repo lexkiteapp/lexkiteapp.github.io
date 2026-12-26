@@ -1357,6 +1357,19 @@ export const REG = {
    "lease": true
   },
   {
+   "id": "codemap",
+   "workflow": "codemap.yml",
+   "cron": [
+    "23 5 * * *"
+   ],
+   "priority": "reports",
+   "resources": [],
+   "minutes": 5,
+   "est": {},
+   "lease": false,
+   "_note": "19/12: lưới an toàn của codemap giãn cách 4 giờ (scripts/ci/codemap-gap.mjs): push chỉ sinh lại khi lần commit codemap trước ≥ 4 giờ; lịch hằng ngày + chạy tay luôn sinh"
+  },
+  {
    "id": "code-mirror",
    "workflow": "code-mirror.yml",
    "cron": [

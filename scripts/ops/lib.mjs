@@ -10,7 +10,7 @@ export { arg, sleep, distinctDrives, sha256File, downloadCopy } from '../footage
 export const QUOTA = /quota-guard|d1-budget/;
 export const loadJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 /** Sổ do bot ghi nằm ở nhánh `bot-state` (không làm main đổi – A2 06/12); đọc ở đó trước (cần `git fetch origin bot-state`), không có → bản trong cây làm việc. */
-export const BOT_STATE = 'bot-state', BOT_LEDGERS = ['infra/backups/code-mirror.json'];
+export const BOT_STATE = 'bot-state', BOT_LEDGERS = ['infra/backups/code-mirror.json', 'infra/backups/code-bundle.json', 'infra/backups/d1-main.json', 'infra/backups/media.json', 'infra/backups/offsite.json', 'infra/backups/releases.json'];   // 19/12 (#5b): thêm 5 sổ – mỗi lượt ghi sổ từng là 1 commit bot trên main
 export function loadLedger(f, d, ref = 'refs/remotes/origin/' + BOT_STATE) {
   const rel = path.relative(process.cwd(), path.resolve(f)).split(path.sep).join('/');
   if (BOT_LEDGERS.includes(rel)) { try { return JSON.parse(execFileSync('git', ['show', `${ref}:${rel}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 26 })); } catch { /* chưa có nhánh → bản trong cây */ } }
