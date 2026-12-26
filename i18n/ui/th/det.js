@@ -1,0 +1,28 @@
+/* UI th – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["th"] = Object.assign(D["th"] || {}, {
+"Cao nhất: {s}/160":"สูงสุด: {s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"เลือกคำทั้งหมดที่เป็นคำภาษาอังกฤษจริง คำปลอมดูเหมือนภาษาอังกฤษแต่ไม่มีความหมาย",
+"Các loại câu còn lại sẽ được thêm dần.":"ประเภทข้อสอบอื่นจะทยอยเพิ่มเข้ามา",
+"DET – nghe và gõ lại câu":"DET – ฟังแล้วพิมพ์ประโยค",
+"DET – từ này có thật không: {w}":"DET – คำนี้เป็นคำจริงหรือไม่: {w}",
+"Gõ câu bạn nghe được…":"พิมพ์ประโยคที่ได้ยิน…",
+"Hết lượt nghe":"หมดสิทธิ์ฟังแล้ว",
+"Luyện Duolingo English Test":"ฝึก Duolingo English Test",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"ฟังประโยค แล้วพิมพ์ตามที่ได้ยินให้ตรงที่สุด",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"ฟังแล้วพิมพ์ประโยค – 5 ประโยค ปรับความยากอัตโนมัติ",
+"Nghe lại ({n})":"ฟังอีกครั้ง ({n})",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"แยกคำภาษาอังกฤษจริงกับคำปลอม – 3 รอบ ปรับความยากอัตโนมัติ",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"ฟีเจอร์นี้อยู่ระหว่างทดลอง ยังไม่เปิดให้ทุกคน",
+"Tốt – vòng sau khó hơn":"ดี – รอบหน้ายากขึ้น",
+"Từ giả (không có trong tiếng Anh)":"คำปลอม (ไม่มีในภาษาอังกฤษ)",
+"Từ thật":"คำจริง",
+"Vòng sau sẽ dễ hơn một chút":"รอบหน้าจะง่ายขึ้นเล็กน้อย",
+"Vòng {i}/{n}":"รอบ {i}/{n}",
+"Về trang Luyện DET":"กลับไปหน้าฝึก DET",
+"Về trang Luyện thi":"กลับไปหน้าฝึกสอบ",
+"{r}/{n} câu đúng":"ถูก {r}/{n} ประโยค",
+"{r}/{n} từ phân loại đúng":"จำแนกคำถูก {r}/{n} คำ",
+"Điểm ước tính: {s}/160":"คะแนนโดยประมาณ: {s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"ข้อสอบที่เราเขียนเองและปรับตามระดับของคุณ – ใช้อ้างอิงเท่านั้น ไม่ใช่คะแนนทางการของ Duolingo",
+});
+})(typeof self !== 'undefined' ? self : this);

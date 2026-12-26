@@ -1,0 +1,28 @@
+/* UI zh – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["zh"] = Object.assign(D["zh"] || {}, {
+"Cao nhất: {s}/160":"最高：{s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"选出所有真实存在的英语单词。假词看起来像英语，但没有意义。",
+"Các loại câu còn lại sẽ được thêm dần.":"其余题型将陆续加入。",
+"DET – nghe và gõ lại câu":"DET – 听句子并打出来",
+"DET – từ này có thật không: {w}":"DET – 这是真实存在的单词吗：{w}",
+"Gõ câu bạn nghe được…":"输入你听到的句子…",
+"Hết lượt nghe":"已无可播放次数",
+"Luyện Duolingo English Test":"Duolingo English Test 练习",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"听这句话，然后原样打出你听到的内容。",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"听句子并打出来——5 句，难度自动调整。",
+"Nghe lại ({n})":"再听一次（{n}）",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"分辨真假英语单词——3 轮，难度自动调整。",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"此功能正在测试中，尚未对所有人开放。",
+"Tốt – vòng sau khó hơn":"不错——下一轮更难",
+"Từ giả (không có trong tiếng Anh)":"假词（英语中不存在）",
+"Từ thật":"真词",
+"Vòng sau sẽ dễ hơn một chút":"下一轮会稍微容易一点",
+"Vòng {i}/{n}":"第 {i}/{n} 轮",
+"Về trang Luyện DET":"返回 DET 练习",
+"Về trang Luyện thi":"返回备考页",
+"{r}/{n} câu đúng":"答对 {r}/{n} 句",
+"{r}/{n} từ phân loại đúng":"{r}/{n} 个单词判断正确",
+"Điểm ước tính: {s}/160":"预估分数：{s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"自编题目，会根据你的水平自动调整——仅供参考，不是 Duolingo 官方分数。",
+});
+})(typeof self !== 'undefined' ? self : this);

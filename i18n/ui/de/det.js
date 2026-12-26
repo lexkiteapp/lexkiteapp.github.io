@@ -1,0 +1,28 @@
+/* UI de – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["de"] = Object.assign(D["de"] || {}, {
+"Cao nhất: {s}/160":"Bestwert: {s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"Wählen Sie alle Wörter aus, die echte englische Wörter sind. Falsche Wörter sehen englisch aus, haben aber keine Bedeutung.",
+"Các loại câu còn lại sẽ được thêm dần.":"Weitere Aufgabentypen folgen nach und nach.",
+"DET – nghe và gõ lại câu":"DET – Satz hören und eintippen",
+"DET – từ này có thật không: {w}":"DET – ist das ein echtes Wort: {w}",
+"Gõ câu bạn nghe được…":"Tippen Sie den Satz, den Sie hören …",
+"Hết lượt nghe":"Keine Wiedergaben mehr",
+"Luyện Duolingo English Test":"Duolingo English Test üben",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"Hören Sie den Satz und tippen Sie genau das, was Sie hören.",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"Satz hören und eintippen – 5 Sätze, Schwierigkeit passt sich an.",
+"Nghe lại ({n})":"Nochmal hören ({n})",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"Echte englische Wörter von falschen unterscheiden – 3 Runden, Schwierigkeit passt sich an.",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"Diese Funktion wird noch getestet und ist noch nicht für alle verfügbar.",
+"Tốt – vòng sau khó hơn":"Gut – die nächste Runde ist schwieriger",
+"Từ giả (không có trong tiếng Anh)":"Falsches Wort (gibt es im Englischen nicht)",
+"Từ thật":"Echtes Wort",
+"Vòng sau sẽ dễ hơn một chút":"Die nächste Runde wird etwas leichter",
+"Vòng {i}/{n}":"Runde {i}/{n}",
+"Về trang Luyện DET":"Zurück zum DET-Training",
+"Về trang Luyện thi":"Zurück zur Prüfungsvorbereitung",
+"{r}/{n} câu đúng":"{r}/{n} Sätze richtig",
+"{r}/{n} từ phân loại đúng":"{r}/{n} Wörter richtig eingeordnet",
+"Điểm ước tính: {s}/160":"Geschätzte Punktzahl: {s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"Eigene Aufgaben, die sich Ihrem Niveau anpassen – nur zur Orientierung, kein offizielles Duolingo-Ergebnis.",
+});
+})(typeof self !== 'undefined' ? self : this);
