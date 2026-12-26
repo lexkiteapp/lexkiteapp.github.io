@@ -33,7 +33,8 @@
     if (c.topic === 'mine' || !c.topic) return 'dict';
     return 'library';
   }
-  const forgetting = () => Object.values(state.cards).filter(c => c.srs.reps > 0 && SRS.retention(c.srs) < Math.min(0.85, SRS.retentionTarget - 0.05));
+  // Sắp quên: nhớ THẤP nhất đứng đầu (top-5 / phiên 'forgetting' cứu từ nguy cấp trước); tắt khẩn cfg fgsort='0' → thứ tự cũ
+  const forgetting = () => { const l = Object.values(state.cards).filter(c => c.srs.reps > 0 && SRS.retention(c.srs) < Math.min(0.85, SRS.retentionTarget - 0.05)); return retCfg().fgsort === '0' ? l : l.sort((a, b) => SRS.retention(a.srs) - SRS.retention(b.srs)); };
 
   // ---------- Dữ liệu ----------
   async function load() {
