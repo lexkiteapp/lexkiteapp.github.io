@@ -52,6 +52,19 @@
 | Pages build ≥ 80 %/tháng | Xem §7 (cổng `pages-deploy.yml`, chế độ `hook`/`direct`). |
 | D1 tài khoản 2 ghi ≥ 80 % | Gộp ghi theo lô ở việc nền (drive*, job_runs). |
 
+## 8. Đường Paid → Free (đo 19/12/2026, #3076) – mọi bước xoá/hạ gói là việc của chủ
+Chỉ báo cáo, **không** xoá R2, **không** hạ gói. Trạng thái: `mode=shed`, `r2=frozen`.
+
+| Trần Free | Hiện tại | Cần để về Free |
+|---|---|---|
+| Workers + Functions 100k/ngày | 116,3 % ngoại suy (59.092 sau 12,3 h): pages-functions 36.906 · lexkite-media 12.024 · lexkite-audio 9.902 · kl-studio 153 | ≤ 80k/ngày. Dời media + audio khỏi Worker (§4 dòng 2: CNAME → GitHub Pages + Cache Rule) bớt ≈ 37 % (≈ 116k → ≈ 73k). |
+| R2 10 GB | 9,68 GB (96,8 %); Class A 476.818/1 tr; Class B 868.776/10 tr; ghi đã đóng băng | < 8 GB (80 %). Ứng viên `audio/l` + `audio/w` ≈ 2,15 GB (không phục vụ); `report-shots` 0,49; `kl-print-files` 0,50 (dự án khác). |
+| D1 dung lượng | guard đã đo từ #25 (PR D1 storage) | 5 GB tổng · 500 MB/DB |
+
+**Thứ tự an toàn**: (1) chủ duyệt xoá ứng viên R2 → < 8 GB; (2) chuyển media/audio khỏi Worker, đo 3 ngày liền < 80k; (3) mới hạ Workers Paid → Free. Đảo thứ tự = site chạm trần và Worker trả lỗi.
+
+**Việc chỉ chủ làm**: duyệt xoá R2 (`audio/l`, `audio/w`, `report-shots`; hỏi dự án kl-print về `kl-print-files`) · đổi CNAME/Cache Rule/Origin Rule media+audio (Cloudflare dashboard) · hạ gói Workers · thêm quyền "D1: Read" cho `CF_ANALYTICS_TOKEN`(_2) để guard đo dung lượng D1.
+
 ## 5. Khoá cần thêm (GitHub › Settings › Secrets › Actions)
 1. `CF_ANALYTICS_TOKEN` – tài khoản Cloudflare chính, Custom Token: **Account › Account Analytics › Read** + **Account › Cloudflare Pages › Read**, chỉ tài khoản `e34e14b7…`. (Có thể dùng cùng khoá `lexkite-analytics-read` ở docs/CAPACITY.md §5 nếu thêm quyền Pages Read.)
 2. `CF_ANALYTICS_TOKEN_2` – tài khoản 2, **Account Analytics › Read**.
