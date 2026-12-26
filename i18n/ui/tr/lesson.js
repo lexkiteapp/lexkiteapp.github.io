@@ -20,6 +20,7 @@
 "Chưa rõ – thử lại nhé":"Henüz net değil, tekrar dene",
 "Chạm để nghe":"Dinlemek için dokun",
 "Chạm để nói":"Konuşmak için dokun",
+"Chậm mà chắc nhé":"Yavaş ama sağlam",
 "Chặng học {n}":"Ünite {n}",
 "Chọn từ còn thiếu":"Eksik kelimeyi seç",
 "Chọn từ đúng":"Doğru kelimeyi seç",

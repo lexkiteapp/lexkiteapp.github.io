@@ -20,6 +20,7 @@
 "Chưa rõ – thử lại nhé":"还不太清楚，再试一次吧",
 "Chạm để nghe":"点按收听",
 "Chạm để nói":"点按说话",
+"Chậm mà chắc nhé":"稳扎稳打",
 "Chặng học {n}":"第 {n} 单元",
 "Chọn từ còn thiếu":"选出缺少的词",
 "Chọn từ đúng":"选出正确的词",

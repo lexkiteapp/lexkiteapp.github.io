@@ -20,6 +20,7 @@
 "Chưa rõ – thử lại nhé":"Noch nicht deutlich – versuchen Sie es erneut",
 "Chạm để nghe":"Zum Anhören tippen",
 "Chạm để nói":"Zum Sprechen tippen",
+"Chậm mà chắc nhé":"Langsam, aber sicher",
 "Chặng học {n}":"Einheit {n}",
 "Chọn từ còn thiếu":"Wählen Sie das fehlende Wort",
 "Chọn từ đúng":"Wählen Sie das richtige Wort",
