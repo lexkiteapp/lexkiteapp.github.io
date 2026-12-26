@@ -28,6 +28,11 @@ export function d0Table(x) {
     '| Nhóm | Máy mới 7 ngày | D1 / nhóm | D7 / nhóm | Phút chấm bài/ngày | Phiên/ngày học | Máy·ngày học |', '|---|--:|--:|--:|--:|--:|--:|',
     line('**Tất cả**', x.all), ...sec(x.w, 'tuần '), ...sec(x.p, 'nền tảng '), ...sec(x.l, 'ngôn ngữ '), ...sec(x.f, 'cờ '), '', '_D7 ở bảng này = học đúng ngày thứ 7 (bảng nguồn: D7+ = mở lại từ ngày 7). Phút chấm bài chỉ cộng khoảng giữa hai lần chấm ≤ 90 s – không so thẳng với đích "phiên 5 phút"._'];
 }
+/** Bản gọn số đếm cho sổ tuần (docs/RETENTION.md §10): chỉ số đếm tổng hợp, KHÔNG vid/email/nguồn chi tiết. Đi kèm mỗi tin hằng ngày dưới dạng <!-- fdj:{…} -->. */
+export function compact(d) {
+  const t = (d.src && d.src.total) || {}, a = (d.d0 && d.d0.all) || {}, n = x => (Number.isFinite(x) ? x : 0);
+  return { day: d.day, views: n(d.views), ctas: n(d.ctas), app: n(d.app), fl: n(d.fl), new: n(t.new), fa: n(t.fa), l1: n(t.l1), n1: n(t.n1), d1: n(t.d1), n7: n(t.n7), d7: n(t.d7), mins: a.mins == null ? null : a.mins, spd: a.spd == null ? null : a.spd };
+}
 export function format(d) {
   const L = [`**Phễu ${d.day}** (người thật, so với hôm trước)`, '',
     `- Xem trang /go: **${d.views}** ${arrow(d.views, d.prevViews)} · bấm tải: **${d.ctas}** ${arrow(d.ctas, d.prevCtas)} (${pct(d.ctas, d.views)})`,
@@ -38,7 +43,7 @@ export function format(d) {
   if (d.install && d.install.length) L.push('', '| Cài app | xem lời mời | bấm | tỷ lệ | nút Tải |', '|---|--:|--:|--:|--:|', ...d.install.map(r => `| ${r.plat} | ${r.seen} | ${r.click} | ${r.clickPct == null ? '–' : r.clickPct + '%'} | ${r.btn} |`));
   if (d.share && d.share.open) L.push('', `Chia sẻ (7 ngày): mở thẻ **${d.share.open}** → gửi **${d.share.send}** (${d.share.sendPct == null ? '–' : d.share.sendPct + '%'}) · tải ảnh ${d.share.dl} · mời ${d.share.inv} · về /go từ share/QR/mời **${d.share.views}** → app ${d.share.app} → xong bài đầu ${d.share.fl}`);
   if (d.top && d.top.length) L.push('', 'Kênh/mã đứng đầu (7 ngày): ' + d.top.map(r => `${r.src || '?'}/${r.code || r.camp || '-'} (${r.views}→${r.app}→${r.fl})`).join(' · '));
-  L.push('', '_Lượt cài thật xem ở App Store Connect / Play Console. Chi tiết: Admin › Kênh._', `<!-- fd:${d.day} -->`);
+  L.push('', '_Lượt cài thật xem ở App Store Connect / Play Console. Chi tiết: Admin › Kênh._', `<!-- fd:${d.day} -->`, `<!-- fdj:${JSON.stringify(compact(d))} -->`);
   return L.join('\n');
 }
 async function main() {
