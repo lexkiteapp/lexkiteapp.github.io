@@ -837,6 +837,7 @@
 "Trợ lý viết":"Assistente de escrita",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"Ótimo! É assim que o Lexkite faz as palavras aderirem.",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"Ótimo! Você usou a estrutura desta lição corretamente.",
+"Tuần này bạn nhớ chắc {n} từ":"Nesta semana você lembra bem {n} palavras",
 "Tuần này bạn đã nói {n} từ":"Esta semana você falou {n} palavras",
 "Tuần này chưa có lượt nói – thử nói to 1 câu nhé":"Ainda não falou nesta semana – tente dizer uma frase em voz alta",
 "Tuần này của bạn":"Sua semana",
