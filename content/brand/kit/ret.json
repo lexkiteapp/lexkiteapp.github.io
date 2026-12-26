@@ -1,0 +1,547 @@
+{
+ "_doc": "Kit giữ chân – biểu cảm theo tình huống nhắc học (Muse đợt 17, 10 tình huống × 6 biến thể, nền kem đặc, KHÔNG alpha, vuông). Mỗi id có <h>.webp và <h>.avif, ≤ 6144 B, đẩy bằng vimg-push (kho m4); URL = base + h + .webp|.avif. Khoá = ret-<tình huống>-<1..6>.",
+ "base": "https://media.lexkite.com/vimg/",
+ "count": 60,
+ "items": {
+  "ret-comeback-1": {
+   "h": "14da29d946b2a1d2",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4924,
+   "avif": 3922,
+   "url": "https://media.lexkite.com/vimg/14da29d946b2a1d2.webp"
+  },
+  "ret-comeback-2": {
+   "h": "7b6eead5864cb76b",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5022,
+   "avif": 4053,
+   "url": "https://media.lexkite.com/vimg/7b6eead5864cb76b.webp"
+  },
+  "ret-comeback-3": {
+   "h": "b8abfb56c535e5ed",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5156,
+   "avif": 4063,
+   "url": "https://media.lexkite.com/vimg/b8abfb56c535e5ed.webp"
+  },
+  "ret-comeback-4": {
+   "h": "893cba63fa4c5bc0",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5108,
+   "avif": 4306,
+   "url": "https://media.lexkite.com/vimg/893cba63fa4c5bc0.webp"
+  },
+  "ret-comeback-5": {
+   "h": "5856d07d1a0273e6",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4996,
+   "avif": 3892,
+   "url": "https://media.lexkite.com/vimg/5856d07d1a0273e6.webp"
+  },
+  "ret-comeback-6": {
+   "h": "9a670a441dba0e8d",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5254,
+   "avif": 4140,
+   "url": "https://media.lexkite.com/vimg/9a670a441dba0e8d.webp"
+  },
+  "ret-evening-cheer-1": {
+   "h": "a1e8b0a10dc74a09",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5290,
+   "avif": 4179,
+   "url": "https://media.lexkite.com/vimg/a1e8b0a10dc74a09.webp"
+  },
+  "ret-evening-cheer-2": {
+   "h": "741e6b791dda3348",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 3866,
+   "avif": 3028,
+   "url": "https://media.lexkite.com/vimg/741e6b791dda3348.webp"
+  },
+  "ret-evening-cheer-3": {
+   "h": "4634ad99c5607c87",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5054,
+   "avif": 3895,
+   "url": "https://media.lexkite.com/vimg/4634ad99c5607c87.webp"
+  },
+  "ret-evening-cheer-4": {
+   "h": "09f2e90f14cda9bb",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4214,
+   "avif": 3219,
+   "url": "https://media.lexkite.com/vimg/09f2e90f14cda9bb.webp"
+  },
+  "ret-evening-cheer-5": {
+   "h": "7d870e2f29d9e6d2",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5422,
+   "avif": 4329,
+   "url": "https://media.lexkite.com/vimg/7d870e2f29d9e6d2.webp"
+  },
+  "ret-evening-cheer-6": {
+   "h": "0f873eabae97c81f",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4206,
+   "avif": 3225,
+   "url": "https://media.lexkite.com/vimg/0f873eabae97c81f.webp"
+  },
+  "ret-goal-near-1": {
+   "h": "d186108b86a3dbe2",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5612,
+   "avif": 4259,
+   "url": "https://media.lexkite.com/vimg/d186108b86a3dbe2.webp"
+  },
+  "ret-goal-near-2": {
+   "h": "39f7768f6ef7ce05",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4890,
+   "avif": 3858,
+   "url": "https://media.lexkite.com/vimg/39f7768f6ef7ce05.webp"
+  },
+  "ret-goal-near-3": {
+   "h": "34b7714590fe01d5",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5238,
+   "avif": 4233,
+   "url": "https://media.lexkite.com/vimg/34b7714590fe01d5.webp"
+  },
+  "ret-goal-near-4": {
+   "h": "3d38c9a61489cca9",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 6132,
+   "avif": 4628,
+   "url": "https://media.lexkite.com/vimg/3d38c9a61489cca9.webp"
+  },
+  "ret-goal-near-5": {
+   "h": "581c0cd4157801d9",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5234,
+   "avif": 4138,
+   "url": "https://media.lexkite.com/vimg/581c0cd4157801d9.webp"
+  },
+  "ret-goal-near-6": {
+   "h": "188ffe62bdcd8f36",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4854,
+   "avif": 3909,
+   "url": "https://media.lexkite.com/vimg/188ffe62bdcd8f36.webp"
+  },
+  "ret-lesson-done-1": {
+   "h": "a0a2e17f454c7016",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5800,
+   "avif": 4732,
+   "url": "https://media.lexkite.com/vimg/a0a2e17f454c7016.webp"
+  },
+  "ret-lesson-done-2": {
+   "h": "f13b7708ed082443",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4804,
+   "avif": 3737,
+   "url": "https://media.lexkite.com/vimg/f13b7708ed082443.webp"
+  },
+  "ret-lesson-done-3": {
+   "h": "ad902fe36bb60749",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5086,
+   "avif": 4135,
+   "url": "https://media.lexkite.com/vimg/ad902fe36bb60749.webp"
+  },
+  "ret-lesson-done-4": {
+   "h": "d219e4ebdfb7f12e",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4616,
+   "avif": 3811,
+   "url": "https://media.lexkite.com/vimg/d219e4ebdfb7f12e.webp"
+  },
+  "ret-lesson-done-5": {
+   "h": "c2a02708e0466321",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4710,
+   "avif": 3744,
+   "url": "https://media.lexkite.com/vimg/c2a02708e0466321.webp"
+  },
+  "ret-lesson-done-6": {
+   "h": "dbbf06d1cd3d68cd",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4820,
+   "avif": 3577,
+   "url": "https://media.lexkite.com/vimg/dbbf06d1cd3d68cd.webp"
+  },
+  "ret-morning-spark-1": {
+   "h": "f024a1bfd2bbfba1",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4772,
+   "avif": 3768,
+   "url": "https://media.lexkite.com/vimg/f024a1bfd2bbfba1.webp"
+  },
+  "ret-morning-spark-2": {
+   "h": "ca8c2591fde27965",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5740,
+   "avif": 4534,
+   "url": "https://media.lexkite.com/vimg/ca8c2591fde27965.webp"
+  },
+  "ret-morning-spark-3": {
+   "h": "2db069acf5e6e4b8",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5846,
+   "avif": 4862,
+   "url": "https://media.lexkite.com/vimg/2db069acf5e6e4b8.webp"
+  },
+  "ret-morning-spark-4": {
+   "h": "072e88e7e7451bb2",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5920,
+   "avif": 4705,
+   "url": "https://media.lexkite.com/vimg/072e88e7e7451bb2.webp"
+  },
+  "ret-morning-spark-5": {
+   "h": "4312e078caf8d6e1",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5738,
+   "avif": 4470,
+   "url": "https://media.lexkite.com/vimg/4312e078caf8d6e1.webp"
+  },
+  "ret-morning-spark-6": {
+   "h": "92c9060c98027cf5",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4580,
+   "avif": 3391,
+   "url": "https://media.lexkite.com/vimg/92c9060c98027cf5.webp"
+  },
+  "ret-rank-up-1": {
+   "h": "308b75b3bf08d307",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5390,
+   "avif": 4272,
+   "url": "https://media.lexkite.com/vimg/308b75b3bf08d307.webp"
+  },
+  "ret-rank-up-2": {
+   "h": "7feccf487dd52fe3",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5702,
+   "avif": 5301,
+   "url": "https://media.lexkite.com/vimg/7feccf487dd52fe3.webp"
+  },
+  "ret-rank-up-3": {
+   "h": "426124284aa19812",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5526,
+   "avif": 4277,
+   "url": "https://media.lexkite.com/vimg/426124284aa19812.webp"
+  },
+  "ret-rank-up-4": {
+   "h": "4696dc4036b8a8f0",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5788,
+   "avif": 4660,
+   "url": "https://media.lexkite.com/vimg/4696dc4036b8a8f0.webp"
+  },
+  "ret-rank-up-5": {
+   "h": "00e13c646b03e9da",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5818,
+   "avif": 5389,
+   "url": "https://media.lexkite.com/vimg/00e13c646b03e9da.webp"
+  },
+  "ret-rank-up-6": {
+   "h": "ff078ba2750e9e8b",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5232,
+   "avif": 4188,
+   "url": "https://media.lexkite.com/vimg/ff078ba2750e9e8b.webp"
+  },
+  "ret-streak-cheer-1": {
+   "h": "68e53d9d2deb5a6e",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5466,
+   "avif": 4190,
+   "url": "https://media.lexkite.com/vimg/68e53d9d2deb5a6e.webp"
+  },
+  "ret-streak-cheer-2": {
+   "h": "8b70821cd1d7f8ea",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5684,
+   "avif": 5195,
+   "url": "https://media.lexkite.com/vimg/8b70821cd1d7f8ea.webp"
+  },
+  "ret-streak-cheer-3": {
+   "h": "4e477290f07e8e39",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4916,
+   "avif": 3942,
+   "url": "https://media.lexkite.com/vimg/4e477290f07e8e39.webp"
+  },
+  "ret-streak-cheer-4": {
+   "h": "3646cc046fcad5d2",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4332,
+   "avif": 3361,
+   "url": "https://media.lexkite.com/vimg/3646cc046fcad5d2.webp"
+  },
+  "ret-streak-cheer-5": {
+   "h": "70c9bf522a07f9fb",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5334,
+   "avif": 4197,
+   "url": "https://media.lexkite.com/vimg/70c9bf522a07f9fb.webp"
+  },
+  "ret-streak-cheer-6": {
+   "h": "59a4b1475cdd8f14",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5664,
+   "avif": 4535,
+   "url": "https://media.lexkite.com/vimg/59a4b1475cdd8f14.webp"
+  },
+  "ret-streak-guard-1": {
+   "h": "144860457f33a9fc",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4914,
+   "avif": 3825,
+   "url": "https://media.lexkite.com/vimg/144860457f33a9fc.webp"
+  },
+  "ret-streak-guard-2": {
+   "h": "3c6e259a3932c34d",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5574,
+   "avif": 4469,
+   "url": "https://media.lexkite.com/vimg/3c6e259a3932c34d.webp"
+  },
+  "ret-streak-guard-3": {
+   "h": "bc535791bec6401f",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5036,
+   "avif": 4062,
+   "url": "https://media.lexkite.com/vimg/bc535791bec6401f.webp"
+  },
+  "ret-streak-guard-4": {
+   "h": "d1cb3b3f3aa1443a",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5316,
+   "avif": 4342,
+   "url": "https://media.lexkite.com/vimg/d1cb3b3f3aa1443a.webp"
+  },
+  "ret-streak-guard-5": {
+   "h": "d221f4580dca66da",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5672,
+   "avif": 4621,
+   "url": "https://media.lexkite.com/vimg/d221f4580dca66da.webp"
+  },
+  "ret-streak-guard-6": {
+   "h": "07689d6a59cf3761",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4522,
+   "avif": 3698,
+   "url": "https://media.lexkite.com/vimg/07689d6a59cf3761.webp"
+  },
+  "ret-streak-lost-1": {
+   "h": "07ab9f350a78b720",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4852,
+   "avif": 3739,
+   "url": "https://media.lexkite.com/vimg/07ab9f350a78b720.webp"
+  },
+  "ret-streak-lost-2": {
+   "h": "96973efb205e31f4",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 3944,
+   "avif": 3279,
+   "url": "https://media.lexkite.com/vimg/96973efb205e31f4.webp"
+  },
+  "ret-streak-lost-3": {
+   "h": "2943c9d3f76bc1f5",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4864,
+   "avif": 3784,
+   "url": "https://media.lexkite.com/vimg/2943c9d3f76bc1f5.webp"
+  },
+  "ret-streak-lost-4": {
+   "h": "1eea7cdeb2836c6a",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4488,
+   "avif": 3706,
+   "url": "https://media.lexkite.com/vimg/1eea7cdeb2836c6a.webp"
+  },
+  "ret-streak-lost-5": {
+   "h": "5ae20307f4ad3647",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 3990,
+   "avif": 3159,
+   "url": "https://media.lexkite.com/vimg/5ae20307f4ad3647.webp"
+  },
+  "ret-streak-lost-6": {
+   "h": "5bd9f4e9b3b81996",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4802,
+   "avif": 3845,
+   "url": "https://media.lexkite.com/vimg/5bd9f4e9b3b81996.webp"
+  },
+  "ret-study-reminder-1": {
+   "h": "19a259e7a8f0c827",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5678,
+   "avif": 4772,
+   "url": "https://media.lexkite.com/vimg/19a259e7a8f0c827.webp"
+  },
+  "ret-study-reminder-2": {
+   "h": "a80cc3b0ced33858",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4318,
+   "avif": 3255,
+   "url": "https://media.lexkite.com/vimg/a80cc3b0ced33858.webp"
+  },
+  "ret-study-reminder-3": {
+   "h": "2091456653dceea2",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5810,
+   "avif": 4457,
+   "url": "https://media.lexkite.com/vimg/2091456653dceea2.webp"
+  },
+  "ret-study-reminder-4": {
+   "h": "d8f0631d68cd7232",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 5110,
+   "avif": 3893,
+   "url": "https://media.lexkite.com/vimg/d8f0631d68cd7232.webp"
+  },
+  "ret-study-reminder-5": {
+   "h": "9daea448a1e959cc",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4562,
+   "avif": 3594,
+   "url": "https://media.lexkite.com/vimg/9daea448a1e959cc.webp"
+  },
+  "ret-study-reminder-6": {
+   "h": "69474d9b77511175",
+   "kind": "state",
+   "w": 384,
+   "h_px": 384,
+   "webp": 4938,
+   "avif": 3888,
+   "url": "https://media.lexkite.com/vimg/69474d9b77511175.webp"
+  }
+ }
+}
