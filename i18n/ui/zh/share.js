@@ -1,6 +1,7 @@
 /* UI zh – share (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["zh"] = Object.assign(D["zh"] || {}, {
 "Bài đăng 1:1":"帖子 1:1",
+"Bạn kiên trì thật! Khoe cho bạn bè cùng học nhé?":"真有毅力！分享给朋友，一起学吧？",
 "Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"好友完成第一节课后，你们都能获得 +{xp} XP 和 1 次连续学习保护",
 "Can-do đạt":"达成的 Can-do",
 "Chia sẻ":"分享",
@@ -8,11 +9,13 @@
 "Chứng nhận Can-do {lv}":"Can-do 证书 {lv}",
 "Hôm nay mình đã học bài!":"今天我学习了！",
 "Học từ vựng & luyện thi miễn phí":"免费学词汇、备考",
+"Khoe thành tích":"分享成就",
 "Link mời đã được chép – dán gửi bạn nhé":"邀请链接已复制——粘贴发给好友吧",
 "Làm ly cà phê rồi ôn vài thẻ nhé ☕ – xong là có thành tích để khoe ngay.":"喝杯咖啡，复习几张卡片吧 ☕ – 马上就有成绩可以分享。",
 "Mình vừa đạt {score}/10 bài Can-do {lv} trên Lexkite 🏅 Học miễn phí tại {url}":"我刚在 Lexkite Can-do 测评 {lv} 中拿到 {score}/10 🏅 免费学习：{url}",
 "Mình đang học tiếng Anh miễn phí với Lexkite. Vào học thử 1 phút, hai đứa cùng nhận quà nhé! {url}":"我正在用 Lexkite 免费学英语。试试 1 分钟的小课，我们俩都有奖励！{url}",
 "Mình đang học tiếng Anh mỗi ngày cùng Lexkite 🔥 Học miễn phí tại {url}":"我每天都在用 Lexkite 学英语 🔥 免费学习：{url}",
+"Mốc {n} ngày liên tục!":"连续 {n} 天里程碑！",
 "Mời bạn học cùng":"邀请好友",
 "Não bạn đang ở chế độ nghỉ dưỡng":"你的大脑正在度假模式",
 "Story 9:16":"快拍 9:16",

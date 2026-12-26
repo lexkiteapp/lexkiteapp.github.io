@@ -568,6 +568,7 @@ node scripts/test/share-link.mjs
 node scripts/test/stitch-theme-lint.mjs
 node scripts/test/round-clip.mjs
 node scripts/test/referral.mjs
+node scripts/test/share-moment.mjs
 node scripts/test/pwa-installable.mjs
 node scripts/test/addon-listings.mjs
 node scripts/test/rate-prompt.mjs

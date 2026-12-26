@@ -1,6 +1,7 @@
 /* UI fr – share (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["fr"] = Object.assign(D["fr"] || {}, {
 "Bài đăng 1:1":"Publication 1:1",
+"Bạn kiên trì thật! Khoe cho bạn bè cùng học nhé?":"Quelle persévérance ! Voulez-vous le partager pour que vos amis vous rejoignent ?",
 "Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"Vous et votre ami recevez +{xp} XP et 1 gel de série quand il termine sa première leçon",
 "Can-do đạt":"Can-do réussis",
 "Chia sẻ":"Partager",
@@ -8,11 +9,13 @@
 "Chứng nhận Can-do {lv}":"Certificat Can-do {lv}",
 "Hôm nay mình đã học bài!":"J'ai étudié aujourd'hui !",
 "Học từ vựng & luyện thi miễn phí":"Vocabulaire et préparation aux examens, gratuitement",
+"Khoe thành tích":"Partager mes progrès",
 "Link mời đã được chép – dán gửi bạn nhé":"Lien d’invitation copié – collez-le pour l’envoyer à un ami",
 "Làm ly cà phê rồi ôn vài thẻ nhé ☕ – xong là có thành tích để khoe ngay.":"Prenez un café et révisez quelques cartes ☕ – vous aurez de quoi vous vanter.",
 "Mình vừa đạt {score}/10 bài Can-do {lv} trên Lexkite 🏅 Học miễn phí tại {url}":"Je viens d'obtenir {score}/10 au test Can-do {lv} de Lexkite 🏅 Apprenez gratuitement sur {url}",
 "Mình đang học tiếng Anh miễn phí với Lexkite. Vào học thử 1 phút, hai đứa cùng nhận quà nhé! {url}":"J'apprends l'anglais gratuitement avec Lexkite. Essayez une leçon d’1 minute – nous recevons tous les deux un cadeau ! {url}",
 "Mình đang học tiếng Anh mỗi ngày cùng Lexkite 🔥 Học miễn phí tại {url}":"J'apprends l'anglais chaque jour avec Lexkite 🔥 Apprenez gratuitement sur {url}",
+"Mốc {n} ngày liên tục!":"Cap des {n} jours d’affilée !",
 "Mời bạn học cùng":"Inviter un ami",
 "Não bạn đang ở chế độ nghỉ dưỡng":"Votre cerveau est en mode vacances",
 "Story 9:16":"Story 9:16",

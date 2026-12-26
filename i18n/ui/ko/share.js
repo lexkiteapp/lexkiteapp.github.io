@@ -1,6 +1,7 @@
 /* UI ko – share (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ko"] = Object.assign(D["ko"] || {}, {
 "Bài đăng 1:1":"게시물 1:1",
+"Bạn kiên trì thật! Khoe cho bạn bè cùng học nhé?":"정말 꾸준하시네요! 친구들과 함께 공유할까요?",
 "Bạn và bạn bè cùng nhận +{xp} XP và 1 lượt đóng băng chuỗi khi bạn ấy học xong bài đầu":"친구가 첫 수업을 마치면 둘 다 +{xp} XP와 연속 학습 보호 1회를 받아요",
 "Can-do đạt":"달성한 Can-do",
 "Chia sẻ":"공유",
@@ -8,11 +9,13 @@
 "Chứng nhận Can-do {lv}":"Can-do 인증서 {lv}",
 "Hôm nay mình đã học bài!":"오늘도 공부했어요!",
 "Học từ vựng & luyện thi miễn phí":"무료 어휘 학습 & 시험 준비",
+"Khoe thành tích":"성과 공유",
 "Link mời đã được chép – dán gửi bạn nhé":"초대 링크를 복사했어요 – 친구에게 붙여넣어 보내세요",
 "Làm ly cà phê rồi ôn vài thẻ nhé ☕ – xong là có thành tích để khoe ngay.":"커피 한 잔 하고 카드 몇 장 복습해요 ☕ – 바로 자랑할 성과가 생겨요.",
 "Mình vừa đạt {score}/10 bài Can-do {lv} trên Lexkite 🏅 Học miễn phí tại {url}":"Lexkite Can-do 테스트 {lv}에서 {score}/10을 받았어요 🏅 무료로 배우기: {url}",
 "Mình đang học tiếng Anh miễn phí với Lexkite. Vào học thử 1 phút, hai đứa cùng nhận quà nhé! {url}":"Lexkite로 영어를 무료로 배우고 있어요. 1분 수업을 해 보면 우리 둘 다 선물을 받아요! {url}",
 "Mình đang học tiếng Anh mỗi ngày cùng Lexkite 🔥 Học miễn phí tại {url}":"Lexkite로 매일 영어 공부 중 🔥 무료로 배우기: {url}",
+"Mốc {n} ngày liên tục!":"{n}일 연속 달성!",
 "Mời bạn học cùng":"친구 초대하기",
 "Não bạn đang ở chế độ nghỉ dưỡng":"뇌가 휴가 모드예요",
 "Story 9:16":"스토리 9:16",
