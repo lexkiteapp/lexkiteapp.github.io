@@ -14,3 +14,6 @@
 3. Thứ tự: viết **8 truyện A1 fr** làm mẫu → cổng + gói → ảnh duyệt → mới viết 22 còn lại, rồi pt.
 
 Chi phí ước: 30 truyện × 2 ngôn ngữ ≈ 60 agent viết + 30 agent dịch dòng; làm sau khi duyệt, ≤ 2 lô/ngày.
+
+## Gói Muse chữ cho ja/ko (19/12/2026, ROADMAP-17-12 #16)
+`node scripts/muse/pack-stories.mjs <ja|ko> <ra> 30` → `MUSE-CHU_lang-<tl>-30.zip` (BRIEF.md tiếng Việt, `kiem-tra.py` tự kiểm không phụ thuộc, `MAU-es.json`, `answers/`). Muse trả `answers/stories.json`; nạp: `node scripts/muse/ingest-stories.mjs <zip|thư-mục> <tl> --write` → `content/target/<tl>/stories.json` + `stories-check --min 30` (đỏ → khôi phục) + `stories-pack`. Hiệu quả: "truyện ngắn có câu hỏi" 0/30 → +10 điểm Ngang EN mỗi ngôn ngữ. Test: `scripts/test/muse-stories-pack.mjs`.
