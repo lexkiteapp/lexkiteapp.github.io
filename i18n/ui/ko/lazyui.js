@@ -526,6 +526,7 @@
 "Lượt nói (điểm)":"말하기 횟수(채점)",
 "Lượt {i}/{n}":"{i}/{n}턴",
 "Lượt ôn 14 ngày qua":"리뷰, 지난 14일",
+"Lượt ôn {n} ngày qua":"최근 {n}일 복습",
 "Lượt đóng băng còn lại:":"남은 연속 학습 보호:",
 "Lần {n}: {date}":"모의 {n}: {date}",
 "Lặp lại ngắt quãng (FSRS)":"간격 반복(FSRS)",

@@ -526,6 +526,7 @@
 "Lượt nói (điểm)":"発話回数（採点）",
 "Lượt {i}/{n}":"ターン {i}/{n}",
 "Lượt ôn 14 ngày qua":"過去 14 日間のレビュー",
+"Lượt ôn {n} ngày qua":"復習数（直近 {n} 日）",
 "Lượt đóng băng còn lại:":"残りのストリークフリーズ:",
 "Lần {n}: {date}":"モック {n}: {date}",
 "Lặp lại ngắt quãng (FSRS)":"間隔反復（FSRS）",
