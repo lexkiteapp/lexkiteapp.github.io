@@ -168,7 +168,7 @@
   "mcq:unless-wish-b1#0": 2,
   "mcq:quantity-adjective-comparison-c1#1": 2,
   "mcq:question-tags-a2#1": 2,
-  "mcq:adjectives-very-a1#1": 1,
+  "mcq:adjectives-very-a1#1": 2,
   "mcq:prepositions-movement-time-a2#0": 2,
   "mcq:ing-ed-too-enough-a2#0": 2,
   "mcq:must-have-to-should-a2#0": 2,
@@ -206,7 +206,7 @@
   "mcq:indirect-questions-b1#0": 1,
   "mcq:literary-relative-comparison-c2#0": 2,
   "mcq:past-continuous-stative-a2#0": 2,
-  "mcq:used-to-ever-a2#0": 1,
+  "mcq:used-to-ever-a2#0": 2,
   "mcq:reference-substitution#1": 1,
   "mcq:wh-questions-a1#1": 2,
   "mcq:precision-genre-c2#0": 2,
@@ -219,7 +219,7 @@
   "mcq:literary-relative-comparison-c2#2": 2,
   "mcq:formal-linkers-c1#2": 1,
   "mcq:quantity-advanced#2": 2,
-  "mcq:present-simple#3": 1,
+  "mcq:present-simple#3": 2,
   "mcq:modal-nuance-c1#1": 1,
   "mcq:articles-generic-names-c2#2": 2,
   "mcq:questions#1": 1,
@@ -236,7 +236,7 @@
   "mcq:passive-advanced-c1#0": 2,
   "mcq:hedging#0": 2,
   "mcq:literary-relative-comparison-c2#1": 2,
-  "mcq:narrative-voice-c2#1": 1,
+  "mcq:narrative-voice-c2#1": 2,
   "mcq:word-formation-creative-c2#1": 2,
   "mcq:compound-possessive-a2#1": 2,
   "mcq:there-is-empty-it#1": 2,
@@ -266,14 +266,23 @@
   "mcq:imperatives-lets-a1#1": 1,
   "mcq:now-and-next-a1#1": 1,
   "mcq:past-basics-a1#1": 1,
-  "mcq:noun-plurals#2": 1,
+  "mcq:noun-plurals#2": 2,
   "mcq:now-and-next-a1#2": 1,
   "mcq:present-perfect-continuous#1": 1,
-  "mcq:would-like-a1#1": 1,
-  "mcq:articles#1": 1,
-  "mcq:conjunctions#1": 1,
-  "mcq:passive-voice#0": 1,
-  "mcq:reported-advanced#1": 1
+  "mcq:would-like-a1#1": 2,
+  "mcq:articles#1": 2,
+  "mcq:conjunctions#1": 2,
+  "mcq:passive-voice#0": 2,
+  "mcq:reported-advanced#1": 1,
+  "mcq:prepositions#2": 1,
+  "mcq:noun-clause-summary-c1#3": 1,
+  "mcq:conditionals-2-3#3": 1,
+  "mcq:verb-ing-to-meaning-b2#1": 1,
+  "mcq:alternatives-to-if#1": 1,
+  "mcq:noun-clause-summary-c1#2": 1,
+  "mcq:numbers-data-language#2": 1,
+  "mcq:prepositions#1": 1,
+  "mcq:present-continuous#1": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -437,6 +446,12 @@
   },
   {
    "at": "2026-12-25",
+   "accepted": {
+    "grammar/mcq": 0
+   }
+  },
+  {
+   "at": "2026-12-26",
    "accepted": {
     "grammar/mcq": 0
    }
