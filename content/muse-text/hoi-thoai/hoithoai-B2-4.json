@@ -1,0 +1,1264 @@
+{
+ "dialogues": [
+  {
+   "id": "RP-B2-031",
+   "level": "B2",
+   "theme": "work",
+   "title": "Renegotiating a Supplier Contract",
+   "setting": "You are in a meeting room with a supplier to discuss the supplier contract and reach a workable agreement.",
+   "settingVi": "Bạn đang trong phòng họp với nhà cung cấp để trao đổi về hợp đồng nhà cung cấp.",
+   "ai": {
+    "name": "Olivia",
+    "role": "supplier manager"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for meeting me. How would you like to approach the supplier contract?",
+     "options": [
+      {
+       "text": "I would suggest starting with a longer contract with a fixed price, since it seems the most practical option.",
+       "why": "“I would suggest starting with a longer contract with…” lịch sự, đúng cấu trúc khi nói về hợp đồng nhà cung cấp."
+      },
+      {
+       "text": "I suggest to start with a longer contract with a fixed price because it is most practical option.",
+       "why": "Lỗi ở “I suggest to start with a longer contract with…”: suggest to sai cấu trúc và thiếu mạo từ trong ngữ cảnh hợp đồng nhà cung cấp."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That is one possibility, although there are cost implications. What is your view?",
+     "options": [
+      {
+       "text": "The costs are real, but they should weigh against benefits long-term.",
+       "why": "“The costs are real, but they should weigh against…” chưa đạt vì thiếu dạng bị động và trật tự tính từ sai, dễ gây hiểu lầm về hợp đồng nhà cung cấp."
+      },
+      {
+       "text": "The costs are real, but they should be weighed against the longer-term benefits.",
+       "why": "Câu “The costs are real, but they should be weighed…” tự nhiên và rõ ý trong ngữ cảnh hợp đồng nhà cung cấp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Alternatively, we could consider a shorter contract with flexible volumes. Would that be acceptable?",
+     "options": [
+      {
+       "text": "It could work, provided we set clear conditions and review progress over the next twelve months.",
+       "why": "Chọn “It could work, provided we set clear conditions and…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về hợp đồng nhà cung cấp."
+      },
+      {
+       "text": "It could works, provided we will set conditions clear.",
+       "why": "Câu “It could works, provided we will set conditions clear…” sai hòa hợp và trật tự tính từ; nên tránh khi trao đổi hợp đồng nhà cung cấp."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Who else needs to be involved before we can move forward?",
+     "options": [
+      {
+       "text": "We should consult people affected direct, otherwise plan may faces resistance.",
+       "why": "“We should consult people affected direct, otherwise plan may…” thiếu mạo từ và sai dạng trạng từ/động từ, khiến câu về hợp đồng nhà cung cấp nghe gượng."
+      },
+      {
+       "text": "We should consult the people directly affected, otherwise the plan may face resistance.",
+       "why": "“We should consult the people directly affected, otherwise the…” dùng đúng collocation, nghe như người bản ngữ khi bàn hợp đồng nhà cung cấp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "There is a risk that the timeline is too ambitious. How would you respond?",
+     "options": [
+      {
+       "text": "That is a fair concern, so I would build in a buffer and prioritise the essential steps.",
+       "why": "“That is a fair concern, so I would build…” lịch sự, đúng cấu trúc khi nói về hợp đồng nhà cung cấp."
+      },
+      {
+       "text": "That is fair concern, so I build buffer and prioritise steps essential.",
+       "why": "Lỗi ở “That is fair concern, so I build buffer and…”: thiếu mạo từ, điều kiện và trật tự từ trong ngữ cảnh hợp đồng nhà cung cấp."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What would success look like from your perspective?",
+     "options": [
+      {
+       "text": "Success will means progress steady, with feedbacks from everyone.",
+       "why": "“Success will means progress steady, with feedbacks from everyone…” chưa đạt vì sai hòa hợp và feedback là danh từ không đếm được, dễ gây hiểu lầm về hợp đồng nhà cung cấp."
+      },
+      {
+       "text": "Success would mean steady progress over the next twelve months, with feedback from everyone involved.",
+       "why": "Câu “Success would mean steady progress over the next twelve…” tự nhiên và rõ ý trong ngữ cảnh hợp đồng nhà cung cấp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Shall we agree on the next step before we finish?",
+     "options": [
+      {
+       "text": "Yes — could we include a review clause after six months?",
+       "why": "Chọn “Yes — could we include a review clause after…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về hợp đồng nhà cung cấp."
+      },
+      {
+       "text": "Yes — we must include a review clause after six months immediately without discussion.",
+       "why": "Câu “Yes — we must include a review clause after…” giọng áp đặt, thiếu tinh thần thỏa hiệp; nên tránh khi trao đổi hợp đồng nhà cung cấp."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you, that gives us a clear way forward.",
+     "options": [
+      {
+       "text": "Thank you too. I appreciate you take time talk it through.",
+       "why": "“Thank you too. I appreciate you take time talk…” thiếu -ing và giới từ trong cụm appreciate, khiến câu về hợp đồng nhà cung cấp nghe gượng."
+      },
+      {
+       "text": "Thank you too. I appreciate you taking the time to talk it through.",
+       "why": "“Thank you too. I appreciate you taking the time…” dùng đúng collocation, nghe như người bản ngữ khi bàn hợp đồng nhà cung cấp."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-032",
+   "level": "B2",
+   "theme": "work",
+   "title": "Introducing a Four-Day Week",
+   "setting": "You are in a management meeting to discuss a four-day working week and reach a workable agreement.",
+   "settingVi": "Bạn đang trong cuộc họp quản lý để trao đổi về tuần làm việc bốn ngày.",
+   "ai": {
+    "name": "Lucas",
+    "role": "operations director"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for meeting me. How would you like to approach a four-day working week?",
+     "options": [
+      {
+       "text": "I suggest to start with a three-month pilot in one department because it is most practical option.",
+       "why": "“I suggest to start with a three-month pilot in…” chưa đạt vì suggest to sai cấu trúc và thiếu mạo từ, dễ gây hiểu lầm về tuần làm việc bốn ngày."
+      },
+      {
+       "text": "I would suggest starting with a three-month pilot in one department, since it seems the most practical option.",
+       "why": "Câu “I would suggest starting with a three-month pilot in…” tự nhiên và rõ ý trong ngữ cảnh tuần làm việc bốn ngày."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is one possibility, although there are cost implications. What is your view?",
+     "options": [
+      {
+       "text": "The costs are real, but they should be weighed against the longer-term benefits.",
+       "why": "Chọn “The costs are real, but they should be weighed…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về tuần làm việc bốn ngày."
+      },
+      {
+       "text": "The costs are real, but they should weigh against benefits long-term.",
+       "why": "Câu “The costs are real, but they should weigh against…” thiếu dạng bị động và trật tự tính từ sai; nên tránh khi trao đổi tuần làm việc bốn ngày."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Alternatively, we could consider a company-wide trial straight away. Would that be acceptable?",
+     "options": [
+      {
+       "text": "It could works, provided we will set conditions clear.",
+       "why": "“It could works, provided we will set conditions clear…” sai hòa hợp và trật tự tính từ, khiến câu về tuần làm việc bốn ngày nghe gượng."
+      },
+      {
+       "text": "It could work, provided we set clear conditions and review progress from the next quarter.",
+       "why": "“It could work, provided we set clear conditions and…” dùng đúng collocation, nghe như người bản ngữ khi bàn tuần làm việc bốn ngày."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who else needs to be involved before we can move forward?",
+     "options": [
+      {
+       "text": "We should consult the people directly affected, otherwise the plan may face resistance.",
+       "why": "“We should consult the people directly affected, otherwise the…” lịch sự, đúng cấu trúc khi nói về tuần làm việc bốn ngày."
+      },
+      {
+       "text": "We should consult people affected direct, otherwise plan may faces resistance.",
+       "why": "Lỗi ở “We should consult people affected direct, otherwise plan may…”: thiếu mạo từ và sai dạng trạng từ/động từ trong ngữ cảnh tuần làm việc bốn ngày."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "There is a risk that the timeline is too ambitious. How would you respond?",
+     "options": [
+      {
+       "text": "That is fair concern, so I build buffer and prioritise steps essential.",
+       "why": "“That is fair concern, so I build buffer and…” chưa đạt vì thiếu mạo từ, điều kiện và trật tự từ, dễ gây hiểu lầm về tuần làm việc bốn ngày."
+      },
+      {
+       "text": "That is a fair concern, so I would build in a buffer and prioritise the essential steps.",
+       "why": "Câu “That is a fair concern, so I would build…” tự nhiên và rõ ý trong ngữ cảnh tuần làm việc bốn ngày."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What would success look like from your perspective?",
+     "options": [
+      {
+       "text": "Success would mean steady progress from the next quarter, with feedback from everyone involved.",
+       "why": "Chọn “Success would mean steady progress from the next quarter…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về tuần làm việc bốn ngày."
+      },
+      {
+       "text": "Success will means progress steady, with feedbacks from everyone.",
+       "why": "Câu “Success will means progress steady, with feedbacks from everyone…” sai hòa hợp và feedback là danh từ không đếm được; nên tránh khi trao đổi tuần làm việc bốn ngày."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Shall we agree on the next step before we finish?",
+     "options": [
+      {
+       "text": "Yes — we must measure output rather than hours immediately without discussion.",
+       "why": "“Yes — we must measure output rather than hours…” giọng áp đặt, thiếu tinh thần thỏa hiệp, khiến câu về tuần làm việc bốn ngày nghe gượng."
+      },
+      {
+       "text": "Yes — could we measure output rather than hours?",
+       "why": "“Yes — could we measure output rather than hours?…” dùng đúng collocation, nghe như người bản ngữ khi bàn tuần làm việc bốn ngày."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you, that gives us a clear way forward.",
+     "options": [
+      {
+       "text": "Thank you too. I appreciate you taking the time to talk it through.",
+       "why": "“Thank you too. I appreciate you taking the time…” lịch sự, đúng cấu trúc khi nói về tuần làm việc bốn ngày."
+      },
+      {
+       "text": "Thank you too. I appreciate you take time talk it through.",
+       "why": "Lỗi ở “Thank you too. I appreciate you take time talk…”: thiếu -ing và giới từ trong cụm appreciate trong ngữ cảnh tuần làm việc bốn ngày."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-033",
+   "level": "B2",
+   "theme": "social",
+   "title": "Debating a New Cycling Lane",
+   "setting": "You are at a residents' meeting to discuss a new cycling lane on our street and reach a workable agreement.",
+   "settingVi": "Bạn đang ở cuộc họp cư dân để trao đổi về làn xe đạp mới trên phố.",
+   "ai": {
+    "name": "Sophia",
+    "role": "council officer"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for meeting me. How would you like to approach a new cycling lane on our street?",
+     "options": [
+      {
+       "text": "I would suggest starting with a protected lane with fewer parking spaces, since it seems the most practical option.",
+       "why": "Chọn “I would suggest starting with a protected lane with…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về làn xe đạp mới trên phố."
+      },
+      {
+       "text": "I suggest to start with a protected lane with fewer parking spaces because it is most practical option.",
+       "why": "Câu “I suggest to start with a protected lane with…” suggest to sai cấu trúc và thiếu mạo từ; nên tránh khi trao đổi làn xe đạp mới trên phố."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That is one possibility, although there are cost implications. What is your view?",
+     "options": [
+      {
+       "text": "The costs are real, but they should weigh against benefits long-term.",
+       "why": "“The costs are real, but they should weigh against…” thiếu dạng bị động và trật tự tính từ sai, khiến câu về làn xe đạp mới trên phố nghe gượng."
+      },
+      {
+       "text": "The costs are real, but they should be weighed against the longer-term benefits.",
+       "why": "“The costs are real, but they should be weighed…” dùng đúng collocation, nghe như người bản ngữ khi bàn làn xe đạp mới trên phố."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Alternatively, we could consider a painted lane that keeps the parking. Would that be acceptable?",
+     "options": [
+      {
+       "text": "It could work, provided we set clear conditions and review progress before the summer.",
+       "why": "“It could work, provided we set clear conditions and…” lịch sự, đúng cấu trúc khi nói về làn xe đạp mới trên phố."
+      },
+      {
+       "text": "It could works, provided we will set conditions clear.",
+       "why": "Lỗi ở “It could works, provided we will set conditions clear…”: sai hòa hợp và trật tự tính từ trong ngữ cảnh làn xe đạp mới trên phố."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Who else needs to be involved before we can move forward?",
+     "options": [
+      {
+       "text": "We should consult people affected direct, otherwise plan may faces resistance.",
+       "why": "“We should consult people affected direct, otherwise plan may…” chưa đạt vì thiếu mạo từ và sai dạng trạng từ/động từ, dễ gây hiểu lầm về làn xe đạp mới trên phố."
+      },
+      {
+       "text": "We should consult the people directly affected, otherwise the plan may face resistance.",
+       "why": "Câu “We should consult the people directly affected, otherwise the…” tự nhiên và rõ ý trong ngữ cảnh làn xe đạp mới trên phố."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "There is a risk that the timeline is too ambitious. How would you respond?",
+     "options": [
+      {
+       "text": "That is a fair concern, so I would build in a buffer and prioritise the essential steps.",
+       "why": "Chọn “That is a fair concern, so I would build…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về làn xe đạp mới trên phố."
+      },
+      {
+       "text": "That is fair concern, so I build buffer and prioritise steps essential.",
+       "why": "Câu “That is fair concern, so I build buffer and…” thiếu mạo từ, điều kiện và trật tự từ; nên tránh khi trao đổi làn xe đạp mới trên phố."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What would success look like from your perspective?",
+     "options": [
+      {
+       "text": "Success will means progress steady, with feedbacks from everyone.",
+       "why": "“Success will means progress steady, with feedbacks from everyone…” sai hòa hợp và feedback là danh từ không đếm được, khiến câu về làn xe đạp mới trên phố nghe gượng."
+      },
+      {
+       "text": "Success would mean steady progress before the summer, with feedback from everyone involved.",
+       "why": "“Success would mean steady progress before the summer, with…” dùng đúng collocation, nghe như người bản ngữ khi bàn làn xe đạp mới trên phố."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Shall we agree on the next step before we finish?",
+     "options": [
+      {
+       "text": "Yes — would you consider a trial period first?",
+       "why": "“Yes — would you consider a trial period first?…” lịch sự, đúng cấu trúc khi nói về làn xe đạp mới trên phố."
+      },
+      {
+       "text": "Yes — we must consider a trial period first immediately without discussion.",
+       "why": "Lỗi ở “Yes — we must consider a trial period first…”: giọng áp đặt, thiếu tinh thần thỏa hiệp trong ngữ cảnh làn xe đạp mới trên phố."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you, that gives us a clear way forward.",
+     "options": [
+      {
+       "text": "Thank you too. I appreciate you take time talk it through.",
+       "why": "“Thank you too. I appreciate you take time talk…” chưa đạt vì thiếu -ing và giới từ trong cụm appreciate, dễ gây hiểu lầm về làn xe đạp mới trên phố."
+      },
+      {
+       "text": "Thank you too. I appreciate you taking the time to talk it through.",
+       "why": "Câu “Thank you too. I appreciate you taking the time…” tự nhiên và rõ ý trong ngữ cảnh làn xe đạp mới trên phố."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-034",
+   "level": "B2",
+   "theme": "study",
+   "title": "Designing a Blended Learning Course",
+   "setting": "You are in a university office to discuss a blended learning course and reach a workable agreement.",
+   "settingVi": "Bạn đang trong văn phòng trường đại học để trao đổi về khóa học kết hợp trực tuyến và trực tiếp.",
+   "ai": {
+    "name": "Logan",
+    "role": "programme leader"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for meeting me. How would you like to approach a blended learning course?",
+     "options": [
+      {
+       "text": "I suggest to start with weekly online seminars with monthly workshops because it is most practical option.",
+       "why": "“I suggest to start with weekly online seminars with…” suggest to sai cấu trúc và thiếu mạo từ, khiến câu về khóa học kết hợp trực tuyến và trực tiếp nghe gượng."
+      },
+      {
+       "text": "I would suggest starting with weekly online seminars with monthly workshops, since it seems the most practical option.",
+       "why": "“I would suggest starting with weekly online seminars with…” dùng đúng collocation, nghe như người bản ngữ khi bàn khóa học kết hợp trực tuyến và trực tiếp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is one possibility, although there are cost implications. What is your view?",
+     "options": [
+      {
+       "text": "The costs are real, but they should be weighed against the longer-term benefits.",
+       "why": "“The costs are real, but they should be weighed…” lịch sự, đúng cấu trúc khi nói về khóa học kết hợp trực tuyến và trực tiếp."
+      },
+      {
+       "text": "The costs are real, but they should weigh against benefits long-term.",
+       "why": "Lỗi ở “The costs are real, but they should weigh against…”: thiếu dạng bị động và trật tự tính từ sai trong ngữ cảnh khóa học kết hợp trực tuyến và trực tiếp."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Alternatively, we could consider recorded lectures with weekly tutorials. Would that be acceptable?",
+     "options": [
+      {
+       "text": "It could works, provided we will set conditions clear.",
+       "why": "“It could works, provided we will set conditions clear…” chưa đạt vì sai hòa hợp và trật tự tính từ, dễ gây hiểu lầm về khóa học kết hợp trực tuyến và trực tiếp."
+      },
+      {
+       "text": "It could work, provided we set clear conditions and review progress next semester.",
+       "why": "Câu “It could work, provided we set clear conditions and…” tự nhiên và rõ ý trong ngữ cảnh khóa học kết hợp trực tuyến và trực tiếp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who else needs to be involved before we can move forward?",
+     "options": [
+      {
+       "text": "We should consult the people directly affected, otherwise the plan may face resistance.",
+       "why": "Chọn “We should consult the people directly affected, otherwise the…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về khóa học kết hợp trực tuyến và trực tiếp."
+      },
+      {
+       "text": "We should consult people affected direct, otherwise plan may faces resistance.",
+       "why": "Câu “We should consult people affected direct, otherwise plan may…” thiếu mạo từ và sai dạng trạng từ/động từ; nên tránh khi trao đổi khóa học kết hợp trực tuyến và trực tiếp."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "There is a risk that the timeline is too ambitious. How would you respond?",
+     "options": [
+      {
+       "text": "That is fair concern, so I build buffer and prioritise steps essential.",
+       "why": "“That is fair concern, so I build buffer and…” thiếu mạo từ, điều kiện và trật tự từ, khiến câu về khóa học kết hợp trực tuyến và trực tiếp nghe gượng."
+      },
+      {
+       "text": "That is a fair concern, so I would build in a buffer and prioritise the essential steps.",
+       "why": "“That is a fair concern, so I would build…” dùng đúng collocation, nghe như người bản ngữ khi bàn khóa học kết hợp trực tuyến và trực tiếp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What would success look like from your perspective?",
+     "options": [
+      {
+       "text": "Success would mean steady progress next semester, with feedback from everyone involved.",
+       "why": "“Success would mean steady progress next semester, with feedback…” lịch sự, đúng cấu trúc khi nói về khóa học kết hợp trực tuyến và trực tiếp."
+      },
+      {
+       "text": "Success will means progress steady, with feedbacks from everyone.",
+       "why": "Lỗi ở “Success will means progress steady, with feedbacks from everyone…”: sai hòa hợp và feedback là danh từ không đếm được trong ngữ cảnh khóa học kết hợp trực tuyến và trực tiếp."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Shall we agree on the next step before we finish?",
+     "options": [
+      {
+       "text": "Yes — we must pilot it with one group first immediately without discussion.",
+       "why": "“Yes — we must pilot it with one group…” chưa đạt vì giọng áp đặt, thiếu tinh thần thỏa hiệp, dễ gây hiểu lầm về khóa học kết hợp trực tuyến và trực tiếp."
+      },
+      {
+       "text": "Yes — could we pilot it with one group first?",
+       "why": "Câu “Yes — could we pilot it with one group…” tự nhiên và rõ ý trong ngữ cảnh khóa học kết hợp trực tuyến và trực tiếp."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you, that gives us a clear way forward.",
+     "options": [
+      {
+       "text": "Thank you too. I appreciate you taking the time to talk it through.",
+       "why": "Chọn “Thank you too. I appreciate you taking the time…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về khóa học kết hợp trực tuyến và trực tiếp."
+      },
+      {
+       "text": "Thank you too. I appreciate you take time talk it through.",
+       "why": "Câu “Thank you too. I appreciate you take time talk…” thiếu -ing và giới từ trong cụm appreciate; nên tránh khi trao đổi khóa học kết hợp trực tuyến và trực tiếp."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-035",
+   "level": "B2",
+   "theme": "daily",
+   "title": "Resolving a Shared Kitchen Dispute",
+   "setting": "You are in a shared house kitchen to discuss the shared kitchen rota and reach a workable agreement.",
+   "settingVi": "Bạn đang trong bếp nhà ở chung để trao đổi về lịch dọn bếp chung.",
+   "ai": {
+    "name": "Harper",
+    "role": "flatmate"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for meeting me. How would you like to approach the shared kitchen rota?",
+     "options": [
+      {
+       "text": "I would suggest starting with a weekly rota with named responsibilities, since it seems the most practical option.",
+       "why": "“I would suggest starting with a weekly rota with…” lịch sự, đúng cấu trúc khi nói về lịch dọn bếp chung."
+      },
+      {
+       "text": "I suggest to start with a weekly rota with named responsibilities because it is most practical option.",
+       "why": "Lỗi ở “I suggest to start with a weekly rota with…”: suggest to sai cấu trúc và thiếu mạo từ trong ngữ cảnh lịch dọn bếp chung."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That is one possibility, although there are cost implications. What is your view?",
+     "options": [
+      {
+       "text": "The costs are real, but they should weigh against benefits long-term.",
+       "why": "“The costs are real, but they should weigh against…” chưa đạt vì thiếu dạng bị động và trật tự tính từ sai, dễ gây hiểu lầm về lịch dọn bếp chung."
+      },
+      {
+       "text": "The costs are real, but they should be weighed against the longer-term benefits.",
+       "why": "Câu “The costs are real, but they should be weighed…” tự nhiên và rõ ý trong ngữ cảnh lịch dọn bếp chung."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Alternatively, we could consider a cleaner paid for jointly. Would that be acceptable?",
+     "options": [
+      {
+       "text": "It could work, provided we set clear conditions and review progress from next Monday.",
+       "why": "Chọn “It could work, provided we set clear conditions and…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về lịch dọn bếp chung."
+      },
+      {
+       "text": "It could works, provided we will set conditions clear.",
+       "why": "Câu “It could works, provided we will set conditions clear…” sai hòa hợp và trật tự tính từ; nên tránh khi trao đổi lịch dọn bếp chung."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Who else needs to be involved before we can move forward?",
+     "options": [
+      {
+       "text": "We should consult people affected direct, otherwise plan may faces resistance.",
+       "why": "“We should consult people affected direct, otherwise plan may…” thiếu mạo từ và sai dạng trạng từ/động từ, khiến câu về lịch dọn bếp chung nghe gượng."
+      },
+      {
+       "text": "We should consult the people directly affected, otherwise the plan may face resistance.",
+       "why": "“We should consult the people directly affected, otherwise the…” dùng đúng collocation, nghe như người bản ngữ khi bàn lịch dọn bếp chung."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "There is a risk that the timeline is too ambitious. How would you respond?",
+     "options": [
+      {
+       "text": "That is a fair concern, so I would build in a buffer and prioritise the essential steps.",
+       "why": "“That is a fair concern, so I would build…” lịch sự, đúng cấu trúc khi nói về lịch dọn bếp chung."
+      },
+      {
+       "text": "That is fair concern, so I build buffer and prioritise steps essential.",
+       "why": "Lỗi ở “That is fair concern, so I build buffer and…”: thiếu mạo từ, điều kiện và trật tự từ trong ngữ cảnh lịch dọn bếp chung."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What would success look like from your perspective?",
+     "options": [
+      {
+       "text": "Success will means progress steady, with feedbacks from everyone.",
+       "why": "“Success will means progress steady, with feedbacks from everyone…” chưa đạt vì sai hòa hợp và feedback là danh từ không đếm được, dễ gây hiểu lầm về lịch dọn bếp chung."
+      },
+      {
+       "text": "Success would mean steady progress from next Monday, with feedback from everyone involved.",
+       "why": "Câu “Success would mean steady progress from next Monday, with…” tự nhiên và rõ ý trong ngữ cảnh lịch dọn bếp chung."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Shall we agree on the next step before we finish?",
+     "options": [
+      {
+       "text": "Yes — could we review it after a month?",
+       "why": "Chọn “Yes — could we review it after a month?…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về lịch dọn bếp chung."
+      },
+      {
+       "text": "Yes — we must review it after a month immediately without discussion.",
+       "why": "Câu “Yes — we must review it after a month…” giọng áp đặt, thiếu tinh thần thỏa hiệp; nên tránh khi trao đổi lịch dọn bếp chung."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you, that gives us a clear way forward.",
+     "options": [
+      {
+       "text": "Thank you too. I appreciate you take time talk it through.",
+       "why": "“Thank you too. I appreciate you take time talk…” thiếu -ing và giới từ trong cụm appreciate, khiến câu về lịch dọn bếp chung nghe gượng."
+      },
+      {
+       "text": "Thank you too. I appreciate you taking the time to talk it through.",
+       "why": "“Thank you too. I appreciate you taking the time…” dùng đúng collocation, nghe như người bản ngữ khi bàn lịch dọn bếp chung."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-036",
+   "level": "B2",
+   "theme": "work",
+   "title": "Pitching a Mentoring Programme",
+   "setting": "You are in a human resources office to discuss a mentoring programme for new staff and reach a workable agreement.",
+   "settingVi": "Bạn đang trong phòng nhân sự để trao đổi về chương trình cố vấn cho nhân viên mới.",
+   "ai": {
+    "name": "Henry",
+    "role": "HR manager"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for meeting me. How would you like to approach a mentoring programme for new staff?",
+     "options": [
+      {
+       "text": "I suggest to start with pairing newcomers with experienced colleagues because it is most practical option.",
+       "why": "“I suggest to start with pairing newcomers with experienced…” chưa đạt vì suggest to sai cấu trúc và thiếu mạo từ, dễ gây hiểu lầm về chương trình cố vấn cho nhân viên mới."
+      },
+      {
+       "text": "I would suggest starting with pairing newcomers with experienced colleagues, since it seems the most practical option.",
+       "why": "Câu “I would suggest starting with pairing newcomers with experienced…” tự nhiên và rõ ý trong ngữ cảnh chương trình cố vấn cho nhân viên mới."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is one possibility, although there are cost implications. What is your view?",
+     "options": [
+      {
+       "text": "The costs are real, but they should be weighed against the longer-term benefits.",
+       "why": "Chọn “The costs are real, but they should be weighed…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về chương trình cố vấn cho nhân viên mới."
+      },
+      {
+       "text": "The costs are real, but they should weigh against benefits long-term.",
+       "why": "Câu “The costs are real, but they should weigh against…” thiếu dạng bị động và trật tự tính từ sai; nên tránh khi trao đổi chương trình cố vấn cho nhân viên mới."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Alternatively, we could consider monthly group mentoring sessions. Would that be acceptable?",
+     "options": [
+      {
+       "text": "It could works, provided we will set conditions clear.",
+       "why": "“It could works, provided we will set conditions clear…” sai hòa hợp và trật tự tính từ, khiến câu về chương trình cố vấn cho nhân viên mới nghe gượng."
+      },
+      {
+       "text": "It could work, provided we set clear conditions and review progress over the first six months.",
+       "why": "“It could work, provided we set clear conditions and…” dùng đúng collocation, nghe như người bản ngữ khi bàn chương trình cố vấn cho nhân viên mới."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who else needs to be involved before we can move forward?",
+     "options": [
+      {
+       "text": "We should consult the people directly affected, otherwise the plan may face resistance.",
+       "why": "“We should consult the people directly affected, otherwise the…” lịch sự, đúng cấu trúc khi nói về chương trình cố vấn cho nhân viên mới."
+      },
+      {
+       "text": "We should consult people affected direct, otherwise plan may faces resistance.",
+       "why": "Lỗi ở “We should consult people affected direct, otherwise plan may…”: thiếu mạo từ và sai dạng trạng từ/động từ trong ngữ cảnh chương trình cố vấn cho nhân viên mới."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "There is a risk that the timeline is too ambitious. How would you respond?",
+     "options": [
+      {
+       "text": "That is fair concern, so I build buffer and prioritise steps essential.",
+       "why": "“That is fair concern, so I build buffer and…” chưa đạt vì thiếu mạo từ, điều kiện và trật tự từ, dễ gây hiểu lầm về chương trình cố vấn cho nhân viên mới."
+      },
+      {
+       "text": "That is a fair concern, so I would build in a buffer and prioritise the essential steps.",
+       "why": "Câu “That is a fair concern, so I would build…” tự nhiên và rõ ý trong ngữ cảnh chương trình cố vấn cho nhân viên mới."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What would success look like from your perspective?",
+     "options": [
+      {
+       "text": "Success would mean steady progress over the first six months, with feedback from everyone involved.",
+       "why": "Chọn “Success would mean steady progress over the first six…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về chương trình cố vấn cho nhân viên mới."
+      },
+      {
+       "text": "Success will means progress steady, with feedbacks from everyone.",
+       "why": "Câu “Success will means progress steady, with feedbacks from everyone…” sai hòa hợp và feedback là danh từ không đếm được; nên tránh khi trao đổi chương trình cố vấn cho nhân viên mới."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Shall we agree on the next step before we finish?",
+     "options": [
+      {
+       "text": "Yes — we must could mentors receive brief training first immediately without discussion.",
+       "why": "“Yes — we must could mentors receive brief training…” giọng áp đặt, thiếu tinh thần thỏa hiệp, khiến câu về chương trình cố vấn cho nhân viên mới nghe gượng."
+      },
+      {
+       "text": "Yes — could mentors receive brief training first?",
+       "why": "“Yes — could mentors receive brief training first?…” dùng đúng collocation, nghe như người bản ngữ khi bàn chương trình cố vấn cho nhân viên mới."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you, that gives us a clear way forward.",
+     "options": [
+      {
+       "text": "Thank you too. I appreciate you taking the time to talk it through.",
+       "why": "“Thank you too. I appreciate you taking the time…” lịch sự, đúng cấu trúc khi nói về chương trình cố vấn cho nhân viên mới."
+      },
+      {
+       "text": "Thank you too. I appreciate you take time talk it through.",
+       "why": "Lỗi ở “Thank you too. I appreciate you take time talk…”: thiếu -ing và giới từ trong cụm appreciate trong ngữ cảnh chương trình cố vấn cho nhân viên mới."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-037",
+   "level": "B2",
+   "theme": "service",
+   "title": "Challenging an Unexpected Bank Fee",
+   "setting": "You are at a bank branch to discuss an unexpected bank fee and reach a workable agreement.",
+   "settingVi": "Bạn đang ở chi nhánh ngân hàng để trao đổi về khoản phí ngân hàng bất ngờ.",
+   "ai": {
+    "name": "Ella",
+    "role": "bank manager"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for meeting me. How would you like to approach an unexpected bank fee?",
+     "options": [
+      {
+       "text": "I would suggest starting with refunding the fee in full, since it seems the most practical option.",
+       "why": "Chọn “I would suggest starting with refunding the fee in…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về khoản phí ngân hàng bất ngờ."
+      },
+      {
+       "text": "I suggest to start with refunding the fee in full because it is most practical option.",
+       "why": "Câu “I suggest to start with refunding the fee in…” suggest to sai cấu trúc và thiếu mạo từ; nên tránh khi trao đổi khoản phí ngân hàng bất ngờ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That is one possibility, although there are cost implications. What is your view?",
+     "options": [
+      {
+       "text": "The costs are real, but they should weigh against benefits long-term.",
+       "why": "“The costs are real, but they should weigh against…” thiếu dạng bị động và trật tự tính từ sai, khiến câu về khoản phí ngân hàng bất ngờ nghe gượng."
+      },
+      {
+       "text": "The costs are real, but they should be weighed against the longer-term benefits.",
+       "why": "“The costs are real, but they should be weighed…” dùng đúng collocation, nghe như người bản ngữ khi bàn khoản phí ngân hàng bất ngờ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Alternatively, we could consider waiving future fees for a year. Would that be acceptable?",
+     "options": [
+      {
+       "text": "It could work, provided we set clear conditions and review progress this month.",
+       "why": "“It could work, provided we set clear conditions and…” lịch sự, đúng cấu trúc khi nói về khoản phí ngân hàng bất ngờ."
+      },
+      {
+       "text": "It could works, provided we will set conditions clear.",
+       "why": "Lỗi ở “It could works, provided we will set conditions clear…”: sai hòa hợp và trật tự tính từ trong ngữ cảnh khoản phí ngân hàng bất ngờ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Who else needs to be involved before we can move forward?",
+     "options": [
+      {
+       "text": "We should consult people affected direct, otherwise plan may faces resistance.",
+       "why": "“We should consult people affected direct, otherwise plan may…” chưa đạt vì thiếu mạo từ và sai dạng trạng từ/động từ, dễ gây hiểu lầm về khoản phí ngân hàng bất ngờ."
+      },
+      {
+       "text": "We should consult the people directly affected, otherwise the plan may face resistance.",
+       "why": "Câu “We should consult the people directly affected, otherwise the…” tự nhiên và rõ ý trong ngữ cảnh khoản phí ngân hàng bất ngờ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "There is a risk that the timeline is too ambitious. How would you respond?",
+     "options": [
+      {
+       "text": "That is a fair concern, so I would build in a buffer and prioritise the essential steps.",
+       "why": "Chọn “That is a fair concern, so I would build…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về khoản phí ngân hàng bất ngờ."
+      },
+      {
+       "text": "That is fair concern, so I build buffer and prioritise steps essential.",
+       "why": "Câu “That is fair concern, so I build buffer and…” thiếu mạo từ, điều kiện và trật tự từ; nên tránh khi trao đổi khoản phí ngân hàng bất ngờ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What would success look like from your perspective?",
+     "options": [
+      {
+       "text": "Success will means progress steady, with feedbacks from everyone.",
+       "why": "“Success will means progress steady, with feedbacks from everyone…” sai hòa hợp và feedback là danh từ không đếm được, khiến câu về khoản phí ngân hàng bất ngờ nghe gượng."
+      },
+      {
+       "text": "Success would mean steady progress this month, with feedback from everyone involved.",
+       "why": "“Success would mean steady progress this month, with feedback…” dùng đúng collocation, nghe như người bản ngữ khi bàn khoản phí ngân hàng bất ngờ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Shall we agree on the next step before we finish?",
+     "options": [
+      {
+       "text": "Yes — could you explain how the fee was calculated?",
+       "why": "“Yes — could you explain how the fee was…” lịch sự, đúng cấu trúc khi nói về khoản phí ngân hàng bất ngờ."
+      },
+      {
+       "text": "Yes — we must explain how the fee was calculated immediately without discussion.",
+       "why": "Lỗi ở “Yes — we must explain how the fee was…”: giọng áp đặt, thiếu tinh thần thỏa hiệp trong ngữ cảnh khoản phí ngân hàng bất ngờ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you, that gives us a clear way forward.",
+     "options": [
+      {
+       "text": "Thank you too. I appreciate you take time talk it through.",
+       "why": "“Thank you too. I appreciate you take time talk…” chưa đạt vì thiếu -ing và giới từ trong cụm appreciate, dễ gây hiểu lầm về khoản phí ngân hàng bất ngờ."
+      },
+      {
+       "text": "Thank you too. I appreciate you taking the time to talk it through.",
+       "why": "Câu “Thank you too. I appreciate you taking the time…” tự nhiên và rõ ý trong ngữ cảnh khoản phí ngân hàng bất ngờ."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-038",
+   "level": "B2",
+   "theme": "travel",
+   "title": "Planning a Low-Carbon Holiday",
+   "setting": "You are at a travel agency to discuss a low-carbon holiday and reach a workable agreement.",
+   "settingVi": "Bạn đang ở đại lý du lịch để trao đổi về kỳ nghỉ ít phát thải carbon.",
+   "ai": {
+    "name": "Leo",
+    "role": "travel consultant"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for meeting me. How would you like to approach a low-carbon holiday?",
+     "options": [
+      {
+       "text": "I suggest to start with travelling by train between cities because it is most practical option.",
+       "why": "“I suggest to start with travelling by train between…” suggest to sai cấu trúc và thiếu mạo từ, khiến câu về kỳ nghỉ ít phát thải carbon nghe gượng."
+      },
+      {
+       "text": "I would suggest starting with travelling by train between cities, since it seems the most practical option.",
+       "why": "“I would suggest starting with travelling by train between…” dùng đúng collocation, nghe như người bản ngữ khi bàn kỳ nghỉ ít phát thải carbon."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is one possibility, although there are cost implications. What is your view?",
+     "options": [
+      {
+       "text": "The costs are real, but they should be weighed against the longer-term benefits.",
+       "why": "“The costs are real, but they should be weighed…” lịch sự, đúng cấu trúc khi nói về kỳ nghỉ ít phát thải carbon."
+      },
+      {
+       "text": "The costs are real, but they should weigh against benefits long-term.",
+       "why": "Lỗi ở “The costs are real, but they should weigh against…”: thiếu dạng bị động và trật tự tính từ sai trong ngữ cảnh kỳ nghỉ ít phát thải carbon."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Alternatively, we could consider staying longer in one place. Would that be acceptable?",
+     "options": [
+      {
+       "text": "It could works, provided we will set conditions clear.",
+       "why": "“It could works, provided we will set conditions clear…” chưa đạt vì sai hòa hợp và trật tự tính từ, dễ gây hiểu lầm về kỳ nghỉ ít phát thải carbon."
+      },
+      {
+       "text": "It could work, provided we set clear conditions and review progress next spring.",
+       "why": "Câu “It could work, provided we set clear conditions and…” tự nhiên và rõ ý trong ngữ cảnh kỳ nghỉ ít phát thải carbon."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who else needs to be involved before we can move forward?",
+     "options": [
+      {
+       "text": "We should consult the people directly affected, otherwise the plan may face resistance.",
+       "why": "Chọn “We should consult the people directly affected, otherwise the…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về kỳ nghỉ ít phát thải carbon."
+      },
+      {
+       "text": "We should consult people affected direct, otherwise plan may faces resistance.",
+       "why": "Câu “We should consult people affected direct, otherwise plan may…” thiếu mạo từ và sai dạng trạng từ/động từ; nên tránh khi trao đổi kỳ nghỉ ít phát thải carbon."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "There is a risk that the timeline is too ambitious. How would you respond?",
+     "options": [
+      {
+       "text": "That is fair concern, so I build buffer and prioritise steps essential.",
+       "why": "“That is fair concern, so I build buffer and…” thiếu mạo từ, điều kiện và trật tự từ, khiến câu về kỳ nghỉ ít phát thải carbon nghe gượng."
+      },
+      {
+       "text": "That is a fair concern, so I would build in a buffer and prioritise the essential steps.",
+       "why": "“That is a fair concern, so I would build…” dùng đúng collocation, nghe như người bản ngữ khi bàn kỳ nghỉ ít phát thải carbon."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What would success look like from your perspective?",
+     "options": [
+      {
+       "text": "Success would mean steady progress next spring, with feedback from everyone involved.",
+       "why": "“Success would mean steady progress next spring, with feedback…” lịch sự, đúng cấu trúc khi nói về kỳ nghỉ ít phát thải carbon."
+      },
+      {
+       "text": "Success will means progress steady, with feedbacks from everyone.",
+       "why": "Lỗi ở “Success will means progress steady, with feedbacks from everyone…”: sai hòa hợp và feedback là danh từ không đếm được trong ngữ cảnh kỳ nghỉ ít phát thải carbon."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Shall we agree on the next step before we finish?",
+     "options": [
+      {
+       "text": "Yes — we must compare the emissions of each option immediately without discussion.",
+       "why": "“Yes — we must compare the emissions of each…” chưa đạt vì giọng áp đặt, thiếu tinh thần thỏa hiệp, dễ gây hiểu lầm về kỳ nghỉ ít phát thải carbon."
+      },
+      {
+       "text": "Yes — could we compare the emissions of each option?",
+       "why": "Câu “Yes — could we compare the emissions of each…” tự nhiên và rõ ý trong ngữ cảnh kỳ nghỉ ít phát thải carbon."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you, that gives us a clear way forward.",
+     "options": [
+      {
+       "text": "Thank you too. I appreciate you taking the time to talk it through.",
+       "why": "Chọn “Thank you too. I appreciate you taking the time…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về kỳ nghỉ ít phát thải carbon."
+      },
+      {
+       "text": "Thank you too. I appreciate you take time talk it through.",
+       "why": "Câu “Thank you too. I appreciate you take time talk…” thiếu -ing và giới từ trong cụm appreciate; nên tránh khi trao đổi kỳ nghỉ ít phát thải carbon."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-039",
+   "level": "B2",
+   "theme": "study",
+   "title": "Evaluating an Online Degree",
+   "setting": "You are in a careers office to discuss an online degree programme and reach a workable agreement.",
+   "settingVi": "Bạn đang trong văn phòng hướng nghiệp để trao đổi về chương trình cử nhân trực tuyến.",
+   "ai": {
+    "name": "Lily",
+    "role": "careers adviser"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for meeting me. How would you like to approach an online degree programme?",
+     "options": [
+      {
+       "text": "I would suggest starting with a part-time degree while working, since it seems the most practical option.",
+       "why": "“I would suggest starting with a part-time degree while…” lịch sự, đúng cấu trúc khi nói về chương trình cử nhân trực tuyến."
+      },
+      {
+       "text": "I suggest to start with a part-time degree while working because it is most practical option.",
+       "why": "Lỗi ở “I suggest to start with a part-time degree while…”: suggest to sai cấu trúc và thiếu mạo từ trong ngữ cảnh chương trình cử nhân trực tuyến."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "That is one possibility, although there are cost implications. What is your view?",
+     "options": [
+      {
+       "text": "The costs are real, but they should weigh against benefits long-term.",
+       "why": "“The costs are real, but they should weigh against…” chưa đạt vì thiếu dạng bị động và trật tự tính từ sai, dễ gây hiểu lầm về chương trình cử nhân trực tuyến."
+      },
+      {
+       "text": "The costs are real, but they should be weighed against the longer-term benefits.",
+       "why": "Câu “The costs are real, but they should be weighed…” tự nhiên và rõ ý trong ngữ cảnh chương trình cử nhân trực tuyến."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Alternatively, we could consider a full-time degree with a career break. Would that be acceptable?",
+     "options": [
+      {
+       "text": "It could work, provided we set clear conditions and review progress over the next three years.",
+       "why": "Chọn “It could work, provided we set clear conditions and…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về chương trình cử nhân trực tuyến."
+      },
+      {
+       "text": "It could works, provided we will set conditions clear.",
+       "why": "Câu “It could works, provided we will set conditions clear…” sai hòa hợp và trật tự tính từ; nên tránh khi trao đổi chương trình cử nhân trực tuyến."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Who else needs to be involved before we can move forward?",
+     "options": [
+      {
+       "text": "We should consult people affected direct, otherwise plan may faces resistance.",
+       "why": "“We should consult people affected direct, otherwise plan may…” thiếu mạo từ và sai dạng trạng từ/động từ, khiến câu về chương trình cử nhân trực tuyến nghe gượng."
+      },
+      {
+       "text": "We should consult the people directly affected, otherwise the plan may face resistance.",
+       "why": "“We should consult the people directly affected, otherwise the…” dùng đúng collocation, nghe như người bản ngữ khi bàn chương trình cử nhân trực tuyến."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "There is a risk that the timeline is too ambitious. How would you respond?",
+     "options": [
+      {
+       "text": "That is a fair concern, so I would build in a buffer and prioritise the essential steps.",
+       "why": "“That is a fair concern, so I would build…” lịch sự, đúng cấu trúc khi nói về chương trình cử nhân trực tuyến."
+      },
+      {
+       "text": "That is fair concern, so I build buffer and prioritise steps essential.",
+       "why": "Lỗi ở “That is fair concern, so I build buffer and…”: thiếu mạo từ, điều kiện và trật tự từ trong ngữ cảnh chương trình cử nhân trực tuyến."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "What would success look like from your perspective?",
+     "options": [
+      {
+       "text": "Success will means progress steady, with feedbacks from everyone.",
+       "why": "“Success will means progress steady, with feedbacks from everyone…” chưa đạt vì sai hòa hợp và feedback là danh từ không đếm được, dễ gây hiểu lầm về chương trình cử nhân trực tuyến."
+      },
+      {
+       "text": "Success would mean steady progress over the next three years, with feedback from everyone involved.",
+       "why": "Câu “Success would mean steady progress over the next three…” tự nhiên và rõ ý trong ngữ cảnh chương trình cử nhân trực tuyến."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Shall we agree on the next step before we finish?",
+     "options": [
+      {
+       "text": "Yes — could we check how employers view it?",
+       "why": "Chọn “Yes — could we check how employers view it?…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về chương trình cử nhân trực tuyến."
+      },
+      {
+       "text": "Yes — we must check how employers view it immediately without discussion.",
+       "why": "Câu “Yes — we must check how employers view it…” giọng áp đặt, thiếu tinh thần thỏa hiệp; nên tránh khi trao đổi chương trình cử nhân trực tuyến."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Thank you, that gives us a clear way forward.",
+     "options": [
+      {
+       "text": "Thank you too. I appreciate you take time talk it through.",
+       "why": "“Thank you too. I appreciate you take time talk…” thiếu -ing và giới từ trong cụm appreciate, khiến câu về chương trình cử nhân trực tuyến nghe gượng."
+      },
+      {
+       "text": "Thank you too. I appreciate you taking the time to talk it through.",
+       "why": "“Thank you too. I appreciate you taking the time…” dùng đúng collocation, nghe như người bản ngữ khi bàn chương trình cử nhân trực tuyến."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B2-040",
+   "level": "B2",
+   "theme": "work",
+   "title": "Handling a Difficult Client Call",
+   "setting": "You are in a sales office to discuss a difficult client call and reach a workable agreement.",
+   "settingVi": "Bạn đang trong văn phòng bán hàng để trao đổi về cuộc gọi khó với khách hàng.",
+   "ai": {
+    "name": "Sam",
+    "role": "sales manager"
+   },
+   "turns": [
+    {
+     "ai": "Thanks for meeting me. How would you like to approach a difficult client call?",
+     "options": [
+      {
+       "text": "I suggest to start with offering a revised delivery schedule because it is most practical option.",
+       "why": "“I suggest to start with offering a revised delivery…” chưa đạt vì suggest to sai cấu trúc và thiếu mạo từ, dễ gây hiểu lầm về cuộc gọi khó với khách hàng."
+      },
+      {
+       "text": "I would suggest starting with offering a revised delivery schedule, since it seems the most practical option.",
+       "why": "Câu “I would suggest starting with offering a revised delivery…” tự nhiên và rõ ý trong ngữ cảnh cuộc gọi khó với khách hàng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "That is one possibility, although there are cost implications. What is your view?",
+     "options": [
+      {
+       "text": "The costs are real, but they should be weighed against the longer-term benefits.",
+       "why": "Chọn “The costs are real, but they should be weighed…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về cuộc gọi khó với khách hàng."
+      },
+      {
+       "text": "The costs are real, but they should weigh against benefits long-term.",
+       "why": "Câu “The costs are real, but they should weigh against…” thiếu dạng bị động và trật tự tính từ sai; nên tránh khi trao đổi cuộc gọi khó với khách hàng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Alternatively, we could consider offering a discount on the next order. Would that be acceptable?",
+     "options": [
+      {
+       "text": "It could works, provided we will set conditions clear.",
+       "why": "“It could works, provided we will set conditions clear…” sai hòa hợp và trật tự tính từ, khiến câu về cuộc gọi khó với khách hàng nghe gượng."
+      },
+      {
+       "text": "It could work, provided we set clear conditions and review progress by the end of the week.",
+       "why": "“It could work, provided we set clear conditions and…” dùng đúng collocation, nghe như người bản ngữ khi bàn cuộc gọi khó với khách hàng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Who else needs to be involved before we can move forward?",
+     "options": [
+      {
+       "text": "We should consult the people directly affected, otherwise the plan may face resistance.",
+       "why": "“We should consult the people directly affected, otherwise the…” lịch sự, đúng cấu trúc khi nói về cuộc gọi khó với khách hàng."
+      },
+      {
+       "text": "We should consult people affected direct, otherwise plan may faces resistance.",
+       "why": "Lỗi ở “We should consult people affected direct, otherwise plan may…”: thiếu mạo từ và sai dạng trạng từ/động từ trong ngữ cảnh cuộc gọi khó với khách hàng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "There is a risk that the timeline is too ambitious. How would you respond?",
+     "options": [
+      {
+       "text": "That is fair concern, so I build buffer and prioritise steps essential.",
+       "why": "“That is fair concern, so I build buffer and…” chưa đạt vì thiếu mạo từ, điều kiện và trật tự từ, dễ gây hiểu lầm về cuộc gọi khó với khách hàng."
+      },
+      {
+       "text": "That is a fair concern, so I would build in a buffer and prioritise the essential steps.",
+       "why": "Câu “That is a fair concern, so I would build…” tự nhiên và rõ ý trong ngữ cảnh cuộc gọi khó với khách hàng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "What would success look like from your perspective?",
+     "options": [
+      {
+       "text": "Success would mean steady progress by the end of the week, with feedback from everyone involved.",
+       "why": "Chọn “Success would mean steady progress by the end of…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về cuộc gọi khó với khách hàng."
+      },
+      {
+       "text": "Success will means progress steady, with feedbacks from everyone.",
+       "why": "Câu “Success will means progress steady, with feedbacks from everyone…” sai hòa hợp và feedback là danh từ không đếm được; nên tránh khi trao đổi cuộc gọi khó với khách hàng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Shall we agree on the next step before we finish?",
+     "options": [
+      {
+       "text": "Yes — we must agree on who leads the call immediately without discussion.",
+       "why": "“Yes — we must agree on who leads the…” giọng áp đặt, thiếu tinh thần thỏa hiệp, khiến câu về cuộc gọi khó với khách hàng nghe gượng."
+      },
+      {
+       "text": "Yes — could we agree on who leads the call?",
+       "why": "“Yes — could we agree on who leads the…” dùng đúng collocation, nghe như người bản ngữ khi bàn cuộc gọi khó với khách hàng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Thank you, that gives us a clear way forward.",
+     "options": [
+      {
+       "text": "Thank you too. I appreciate you taking the time to talk it through.",
+       "why": "“Thank you too. I appreciate you taking the time…” lịch sự, đúng cấu trúc khi nói về cuộc gọi khó với khách hàng."
+      },
+      {
+       "text": "Thank you too. I appreciate you take time talk it through.",
+       "why": "Lỗi ở “Thank you too. I appreciate you take time talk…”: thiếu -ing và giới từ trong cụm appreciate trong ngữ cảnh cuộc gọi khó với khách hàng."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  }
+ ]
+}

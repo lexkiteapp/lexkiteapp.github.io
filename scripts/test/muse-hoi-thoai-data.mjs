@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Cổng dữ liệu 120 hội thoại nhập vai A2–C1 (content/muse-text/hoi-thoai/hoithoai-<cấp>-<n>.json, Muse đợt 16/17): 30 hội thoại/cấp,
+// Cổng dữ liệu 240 hội thoại nhập vai A2–C1 (content/muse-text/hoi-thoai/hoithoai-<cấp>-<n>.json, Muse đợt 16/17): 60 hội thoại/cấp,
 // mỗi hội thoại 8 lượt × 2 lựa chọn, đúng 1 đáp án (best 0|1), giải thích tiếng Việt từng lựa chọn; lời giải KHÔNG lặp mẫu
 // (mỗi tệp ≥96% lời giải khác nhau, không lời giải nào lặp quá 6 lần toàn bộ) – lỗi đợt 16 là 16 lời giải duy nhất trên 160.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
@@ -17,6 +17,6 @@ for (const f of fs.readdirSync(D).filter(f => /^hoithoai-.*\.json$/.test(f)).sor
       for (const x of o) { if (!x.text || !VI.test(x.why || '')) errs.push(tag + ': why thiếu/không tiếng Việt'); whys.push(x.why); all[x.why] = (all[x.why] || 0) + 1; } } }
   const u = new Set(whys).size; if (whys.length && u / whys.length < 0.96) errs.push(`${f}: chỉ ${u}/${whys.length} lời giải khác nhau`); }
 for (const [w, n] of Object.entries(all)) if (n > 6) errs.push(`lời giải lặp ${n} lần: ${w}`);
-for (const l of ['A2', 'B1', 'B2', 'C1']) if (cnt[l] !== 30) errs.push(`cấp ${l}: ${cnt[l]} hội thoại ≠ 30`);
+for (const l of ['A2', 'B1', 'B2', 'C1']) if (cnt[l] !== 60) errs.push(`cấp ${l}: ${cnt[l]} hội thoại ≠ 60`);
 if (errs.length) { console.error(`✗ muse-hoi-thoai-data: ${errs.length} lỗi\n` + errs.slice(0, 20).join('\n')); process.exit(1); }
-console.log(`✓ muse-hoi-thoai-data: ${ids.size} hội thoại A2–C1 (30/cấp), 8 lượt × 2 lựa chọn, lời giải không lặp mẫu`);
+console.log(`✓ muse-hoi-thoai-data: ${ids.size} hội thoại A2–C1 (60/cấp), 8 lượt × 2 lựa chọn, lời giải không lặp mẫu`);
