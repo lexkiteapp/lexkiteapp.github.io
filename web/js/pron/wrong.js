@@ -23,6 +23,9 @@
     return { word: String(x && x.w || ''), sounds, generic: !sounds.length };
   }
 
+  /** mouthFor(items gói L1, id âm) → mẹo khẩu hình theo tiếng mẹ đẻ ('' nếu gói chưa có trường mouth_l1 cho âm đó) – dùng ở "Nói thử" khi nói thành từ còn lại */
+  const mouthFor = (l1, id) => { const r = (l1 || []).find(x => x && x[0] === id); return (r && r[7]) || ''; };
+
   /** path(l1 items, prog:{id: điểm tốt nhất}) → { items:[{ id, ipa, best, done }], next: id|null, doneN } – giữ thứ tự gói (dễ → khó do Muse sắp) */
   function path(l1, prog = {}) {
     const items = (l1 || []).map(unpack).map(i => ({ id: i.id, ipa: i.ipa, best: prog[i.id] || 0, done: (prog[i.id] || 0) >= DONE }));
@@ -106,5 +109,5 @@
       panel(pd, { word: { w: (i.pairs[0] || [''])[0], st: 'miss', ph: [], ids: [i.id] }, onUpdate: m => { if (m.st === 'ok') { const p = load(PKEY); p[i.id] = Math.max(p[i.id] || 0, DONE); save(PKEY, p); } } }); });
   }
 
-  g.PronWrong = { ipaOf, detail, path, weekKey, record, weekly, panel, extras, loadL1, GKEY, PKEY, DONE, A2I };
+  g.PronWrong = { ipaOf, detail, mouthFor, path, weekKey, record, weekly, panel, extras, loadL1, GKEY, PKEY, DONE, A2I };
 })(typeof self !== 'undefined' ? self : this);
