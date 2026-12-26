@@ -3,6 +3,18 @@
  * Thi đua XP cùng 30 người học, 6 bậc thăng hạng: Đồng → Kim cương.
  */
 (function () {
+  // 🗓️ Nhóm vắng (< WK_SMALL người thật): bảng gần rỗng không động viên → hiện Thử thách tuần (ROADMAP-17-12 #23). Cùng trạng thái 'vb.wk' + tuần T2→CN với cpack/game/game-end.js (test weekly-league.mjs khóa hai bản khớp).
+  // Tắt khẩn: cfg từ xa `weekly_off` hoặc localStorage 'lk.noweekly' = '1'.
+  const WK_SMALL = 5, WK_GOAL = 3;
+  function wkView(board) {
+    try {
+      if ((board || []).length >= WK_SMALL || localStorage.getItem('lk.noweekly') === '1') return null;
+      const c = JSON.parse(localStorage.getItem('lk.cfg') || 'null'), off = c && c.v && c.v.weekly_off; if (off === true || off === '1' || off === 'true') return null;
+      const x = new Date(); x.setHours(0, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7));
+      const w = x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'), st = JSON.parse(localStorage.getItem('vb.wk') || 'null');
+      return { n: st && st.w === w && Array.isArray(st.g) ? Math.min(st.g.length, WK_GOAL) : 0, goal: WK_GOAL };
+    } catch (e) { return null; }
+  }
   // CSS Bảng xếp hạng (chuyển từ style.css – khung app ≤ 375 KB gz)
   if (!document.getElementById('lgCss')) { const st = document.createElement('style'); st.id = 'lgCss'; st.textContent = `.league-wrap { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; } .league-home-card { margin-top: .6rem; } .league-tier-ic { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; font-size: 1.5rem; flex: none; font-weight: 800; } .league-tier-ic.lg { width: 64px; height: 64px; font-size: 2.2rem; border-radius: 20px; } .league-tier-pill { display: inline-flex; align-items: center; gap: .35rem; padding: .35rem .75rem; border-radius: 999px; font-weight: 700; font-size: .88rem; } .league-rank-badge { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: .78rem; font-weight: 800; background: var(--surface-2); color: var(--text); } .league-result-banner { border-left: 4px solid var(--primary); padding: 1rem 1.2rem; } .league-result-banner.banner-up { border-left-color: var(--good); background: linear-gradient(135deg, var(--good-soft), var(--surface)); } .league-result-banner.banner-down { border-left-color: var(--again); background: linear-gradient(135deg, var(--again-soft), var(--surface)); } .league-hero-card { padding: 1.2rem 1.4rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); } .league-stat-chip { display: flex; flex-direction: column; align-items: flex-end; padding: .35rem .75rem; border-radius: 12px; background: var(--surface-2); } .league-stat-chip b { font-size: 1.2rem; color: var(--text); } .league-board { display: flex; flex-direction: column; padding: .4rem; background: var(--surface); border-radius: var(--radius); border: 1px solid var(--line); overflow: hidden; } .league-row { display: grid; grid-template-columns: 2.8rem 1fr auto 2rem; align-items: center; gap: .6rem; padding: .65rem .85rem; border-radius: 12px; transition: background .12s ease; border-bottom: 1px solid color-mix(in srgb, var(--line) 40%, transparent); min-height: 48px; } .league-row:last-child { border-bottom: 0; } .league-row:hover { background: var(--surface-2); } .league-row.is-me { background: var(--primary-soft); outline: 2px solid var(--primary); outline-offset: -2px; font-weight: 700; z-index: 2; } .league-rank-col { text-align: center; font-weight: 800; font-size: .95rem; } .league-rank-num { display: inline-flex; align-items: center; justify-content: center; min-width: 1.8rem; } .league-rank-num.r1 { color: #f59e0b; font-size: 1.05rem; } .league-rank-num.r2 { color: #94a3b8; font-size: 1rem; } .league-rank-num.r3 { color: #cd7f32; font-size: 1rem; } .league-nick-col { display: flex; align-items: center; min-width: 0; } .league-nick { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .95rem; } .league-xp-col { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: .92rem; } .league-zone-col { text-align: center; } .league-zone-arrow { font-size: .8rem; font-weight: 900; } .league-zone-arrow.up { color: var(--good-text); } .league-zone-arrow.down { color: var(--again-text); } .league-zone-arrow.safe { color: var(--muted); opacity: .5; } .league-zone-divider { display: flex; align-items: center; gap: .5rem; padding: .45rem .85rem; font-size: .75rem; font-weight: 700; letter-spacing: .03em; margin: .25rem 0; border-radius: 8px; } .league-zone-divider.divider-up { background: var(--good-soft); color: var(--good-text); } .league-zone-divider.divider-down { background: var(--again-soft); color: var(--again-text); } .league-zone-divider .lzd-ic { font-size: .8rem; } .league-rules-box ul { margin: .5rem 0; } .league-rules-box li { margin-bottom: .4rem; } @media (max-width: 480px) { .league-row { grid-template-columns: 2.4rem 1fr auto 1.5rem; gap: .4rem; padding: .6rem .65rem; } .league-hero-card { padding: 1rem; } .league-tier-ic.lg { width: 52px; height: 52px; font-size: 1.8rem; } }`; document.head.appendChild(st); }
   const { $, $$, esc, toast } = UI;
@@ -161,6 +173,8 @@
         title: last.move > 0 ? t('Chúc mừng! Bạn đã thăng hạng!') : last.move < 0 ? t('Kết quả tuần trước') : t('Giữ vững thứ hạng!'),
         sub: last.move > 0 ? t('Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và đã thăng hạng lên {tier}!', args) : last.move < 0 ? t('Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và chuyển xuống {tier}. Tuần mới, khởi đầu mới – học đều mỗi ngày là đủ.', args) : t('Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và tiếp tục giữ vững {tier}.', args) });
     }
+    const wk = wkView(board);
+    if (wk) cards.push({ k: 'wk', icon: 'event_available', title: t('Thử thách tuần: {n}/{goal} game khác nhau', { n: wk.n, goal: wk.goal }), sub: t('Nhóm giải đấu còn vắng – hoàn thành thử thách tuần để có mục tiêu ngay'), btn: t('Chọn game'), act: 'wk', aria: t('Chọn game') });
     cards.push({ k: 'cta', icon: 'local_fire_department', title: gapUp ? t('Kiếm +{n} XP để leo hạng', { n: gapUp.toLocaleString() }) : t('Giữ vững vị trí'), sub: (nx && nx.t) || t('Ôn tập thẻ đến hạn'), btn: t('Học ngay'), href: (nx && nx.href) || '#/review', aria: t('Học ngay') + ': ' + ((nx && nx.t) || '') },
       { k: 'nick', icon: 'edit', title: data.member.nick, sub: t('Đổi biệt danh bảng xếp hạng'), btn: t('Đổi'), act: 'nick', aria: t('Đổi biệt danh') },
       { k: 'rules', icon: 'info', title: t('Quy tắc giải đấu tuần'), sub: t('Bảng xếp hạng 30 người học cùng hạng · Cập nhật theo tuần'), btn: t('Xem'), act: 'rules', aria: t('Quy tắc giải đấu tuần') });
@@ -171,6 +185,7 @@
       const b = e.target.closest && e.target.closest('[data-act]'); const a = b && b.getAttribute('data-act'); if (!a) return;
       if (a === 'nick') League.promptChangeNick(data.member.nick);
       else if (a === 'rules') UI.modal(rulesHtml());
+      else if (a === 'wk') location.hash = '#/practice';
       else if (a === 'last') { try { localStorage.setItem('lk.leagueLastSeen', lastKey); } catch (x) { /* bỏ qua */ } const c = b.closest('[data-card]'); if (c) c.remove(); }
     });
   }
@@ -485,7 +500,8 @@
         </div>
       </details>`;
 
-    body.innerHTML = lastBanner + heroCard + boardHtml + rulesBox;
+    const wk = wkView(board), wkCard = wk ? `<section class="card league-wk" style="margin-top:1rem"><b>${UI.icon('trophy')} ${t('Thử thách tuần: {n}/{goal} game khác nhau', { n: wk.n, goal: wk.goal })}</b><p class="muted" style="margin:.3rem 0 .7rem">${t('Nhóm giải đấu còn vắng – hoàn thành thử thách tuần để có mục tiêu ngay')}</p><a class="btn primary" href="#/practice">${t('Chọn game')}</a></section>` : '';
+    body.innerHTML = lastBanner + heroCard + wkCard + boardHtml + rulesBox;
     if (lastBanner) App.need('badges').then(() => window.LKBadge && LKBadge.hydrate(body), () => {});
 
     // Gắn sự kiện nút bỏ thông báo tuần trước
