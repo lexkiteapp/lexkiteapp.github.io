@@ -67,7 +67,21 @@ const items = [
   const set = await K.parseApkg(r.bytes), map = K.guessMap(set);
   ok(set.kind === 'apkg' && set.deck === 'Lexkite::Round trip' && set.columns.join() === K.FIELDS.join(), 'nhập lại: nhận đúng bộ thẻ và tên cột');
   ok(map.word === 0 && map.mean === 2 && map.ex === 4 && map.ipa === 1, 'nhập lại: tự ghép cột Word/Meaning/Example/IPA');
-  const plan = await K.planImport(set, map);
+  const plan = await K.planImport(set, map, { now: NOW });
+  { // giữ lịch ôn FSRS khi nhập lại (ROADMAP #11): thẻ ôn có {s,d} → srs; thẻ mới / thẻ học dở → null (như cũ)
+    const [e0, e1, e2, e3] = plan.entries, s0 = e0.sch, D1 = 86400000;
+    ok(s0 && s0.S === 14.2 && s0.D === 5.3 && s0.interval === 12 && s0.reps === 3 && s0.lapses === 1, 'nhập lại: thẻ ôn giữ S, D, khoảng cách, số lần ôn');
+    ok(Math.abs((s0.due - NOW) / D1 - 5) <= 1 && s0.last <= NOW && s0.last >= NOW - 40 * D1, 'nhập lại: hạn ôn +5 ngày (±1), lần ôn cuối ≤ hiện tại');
+    ok(e1.sch === null && e3.sch && e3.sch.lapses === 2 && Math.abs(e3.sch.due - NOW) <= D1, 'nhập lại: thẻ học dở → thẻ mới; thẻ quên giữ 2 lần quên, đến hạn hôm nay');
+    ok(e2.sch && Math.abs((e2.sch.due - NOW) / D1 + 2) <= 1, 'nhập lại: thẻ quá hạn 2 ngày vẫn quá hạn 2 ngày');
+    const crt = set.crt, bad = [null, { type: 0 }, { type: 2, due: 3650, data: '' }, { type: 2, due: 3650, data: '{"s":0,"d":5}' }, { type: 2, due: 3650, data: '{"s":3,"d":11}' }, { type: 2, due: NaN, data: '{"s":3,"d":5}' }, { type: 2, due: 3650, data: 'x' }];
+    ok(bad.every(x => K.schedToSrs(x, crt, NOW) === null) && K.schedToSrs({ type: 2, due: 3650, data: '{"s":3,"d":5}' }, 0, NOW) === null, 'nhập: thiếu/hỏng trạng thái nhớ hoặc crt → null, không bịa lịch');
+    let seed = 12345; const rnd = () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296, f = [];
+    for (let i = 0; i < 300; i++) { const st = { reps: 1 + Math.floor(rnd() * 20), lapses: Math.floor(rnd() * 4), S: 0.3 + rnd() * 900, D: 1 + rnd() * 9, interval: 1 + Math.floor(rnd() * 800), due: NOW + Math.floor((rnd() - 0.5) * 1600) * D1 };
+      const sc = K.ankiSched(st, NOW, 0, 0.9), b = K.schedToSrs(sc, crt, NOW);
+      if (!b || b.lapses !== st.lapses || b.reps < 1 || Math.abs(b.S - st.S) > 1e-3 || Math.abs(b.D - st.D) > 1e-3 || Math.abs((b.due - st.due) / D1) > 1.01 || b.last > NOW || !(b.ef >= 1.3 && b.ef <= 3.1)) f.push(i); }
+    ok(!f.length, 'thuộc tính 300 thẻ: xuất → nhập giữ S, D, lần quên, hạn (±1 ngày), last ≤ hiện tại' + (f.length ? ' – lỗi ở ' + f.slice(0, 5) : ''));
+  }
   ok(plan.entries.length === 4 && plan.entries.map(e => e.word).join('|') === 'abundant|take & give|naïve café|mitigate', 'round-trip: đủ 4 từ, đúng thứ tự, giữ ký tự đặc biệt');
   ok(plan.entries[0].meaning === 'dồi dào, phong phú' && plan.entries[0].ipa === '/əˈbʌndənt/' && plan.entries[0].ex === 'Fresh fruit is abundant in summer.', 'round-trip: nghĩa, IPA, ví dụ (bỏ thẻ <b>) giống bản gốc');
   ok(plan.entries[1].meaning === 'cho "và" nhận ‹b›' && plan.entries[2].meaning === '天真 – ngây thơ 🙂', 'round-trip: ngoặc kép, Unicode, emoji; dấu < > thành ‹ › (không thành thẻ HTML)');
