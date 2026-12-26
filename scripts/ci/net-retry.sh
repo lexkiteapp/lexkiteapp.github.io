@@ -8,6 +8,8 @@ SLEEPS=(${NET_RETRY_SLEEPS:-${GH_RETRY_SLEEPS:-3 9}})
 N=$((${#SLEEPS[@]} + 1))
 out=$(mktemp "${TMPDIR:-/tmp}/netr.XXXXXX"); trap 'rm -f "$out"' EXIT
 TRANSIENT='HTTP 5[0-9][0-9]|error: 5[0-9][0-9]|returned error: 5[0-9][0-9]|Server Error|Bad Gateway|Service Unavailable|Gateway Time-?out|\b52[0-4]\b.*(Cloudflare|origin)|other side closed|socket hang up|ECONNRESET|ETIMEDOUT|EAI_AGAIN|Connection reset|Connection timed out|Operation timed out|Could not resolve host|Failed to connect|Empty reply from server|Recv failure|RPC failed|early EOF|unexpected disconnect|remote end hung up unexpectedly|TLS handshake timeout|i/o timeout|fetch failed'
+# NET_RETRY_EXTRA: thêm mẫu lỗi tạm riêng của công cụ (vd. Gradle: 'Could not (GET|HEAD|resolve [a-z.:]+)|Failed to fetch maven artifact|Read timed out') – chỉ khớp mẫu mới thử lại, lỗi mã/test vẫn đỏ ngay.
+[ -n "${NET_RETRY_EXTRA:-}" ] && TRANSIENT="$TRANSIENT|$NET_RETRY_EXTRA"
 for i in $(seq 0 $((N - 1))); do
   "$@" >"$out" 2>&1; rc=$?
   cat "$out"
