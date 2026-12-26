@@ -45,6 +45,8 @@ Trước khi chủ bấm: workflow đã có sẵn, không ảnh hưởng gì (ch
 | `web/css/st-*.css` | `build-stitch-css.mjs` | lấy main + sinh lại |
 | `web/<lang>/{privacy,terms,schools,credits}.html` | `build-legal.mjs` | lấy main + sinh lại |
 | `scripts/i18n-fixed.json` | người/bot dịch | gộp 3 bên theo khóa rồi theo ngôn ngữ (`merge3Fixed`); cùng ô khác giá trị → người gỡ |
+| `web/cpack/audio/{audio,s3}-index*.js` | bot âm thanh (ghi cả main lẫn nhánh PR; 21/12 gốc #4787/#4790/#4732) | gộp HỢP khóa (giải nén → hợp → `keyset.encode`); số literal lệch → người gỡ |
+| `web/audio/l/v3-fail.tsv` | `audio-v3/merge.mjs` | gộp 3 bên theo khóa (main + PR thêm − PR bỏ), sắp mặc định |
 | `scripts/test/suite.txt`, `docs/INDEX.md` | người, chỉ thêm dòng | union + khử trùng |
 | `i18n/ui/**` | người/bot dịch | gộp 3 bên theo khóa (`merge3`); cùng sửa một khóa → người gỡ |
 | registry (`REGISTRIES`) | người | giữ dòng mục cả hai phía; trùng khóa → người gỡ |
