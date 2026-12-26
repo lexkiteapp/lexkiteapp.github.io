@@ -24170,6 +24170,494 @@
    "intent": "informational",
    "type": "evergreen",
    "lang": "en"
+  },
+  {
+   "slug": "basic-english-words-for-kids",
+   "keyword": "basic english words for kids",
+   "category": "tu-vung",
+   "tags": [
+    "kids",
+    "vocabulary",
+    "beginners"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/practice/learn",
+    "/en/vocabulary/"
+   ],
+   "angle": "Written for PARENTS and teachers helping a child aged about 5-9 at home: 100 starter words grouped by topic (family, home, food, animals, body, school, colours/numbers, actions), with a one-line tip each group (point and",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "business-english-vocabulary-list",
+   "keyword": "business english vocabulary",
+   "category": "tu-vung",
+   "tags": [
+    "business-english",
+    "vocabulary",
+    "workplace"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/review",
+    "/en/vocabulary/"
+   ],
+   "angle": "About 80 useful words grouped by situation (meetings, deadlines and projects, money and budgets, customers and sales, hiring and teams), each with a short plain-English meaning and a self-invented example; note formal vs",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "collocations-with-make-do-take-have",
+   "keyword": "collocations with make do take have",
+   "category": "tu-vung",
+   "tags": [
+    "collocations",
+    "make-do",
+    "vocabulary"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/review",
+    "/en/vocabulary/"
+   ],
+   "angle": "Go beyond the existing make-vs-do post: organise by the FOUR verbs and by meaning groups (make = create/cause/decide; do = tasks/activities/general; take = a period/an action/transport/a break; have = experiences/meals/s",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "english-chat-messages-at-work",
+   "keyword": "english chat messages at work",
+   "category": "ky-nang",
+   "tags": [
+    "workplace",
+    "writing",
+    "chat"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/write",
+    "/en/vocabulary/"
+   ],
+   "angle": "Writing short chat messages (not emails): the one-line request, adding context, asking for a quick answer, thanking, declining, following up, reacting, tone differences (too blunt vs too formal), abbreviations that are s",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "english-for-daily-standup-meetings",
+   "keyword": "english for daily standup",
+   "category": "ky-nang",
+   "tags": [
+    "standup",
+    "meetings",
+    "it-english"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/write",
+    "/en/vocabulary/"
+   ],
+   "angle": "The three-part update (yesterday / today / blockers) in natural spoken English: past simple vs present perfect for what is done, \"I'm working on\" vs \"I'll be working on\", \"I'm blocked by\", asking for help, estimating (\"s",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "english-for-tour-guides",
+   "keyword": "english for tour guides",
+   "category": "ky-nang",
+   "tags": [
+    "tourism",
+    "speaking",
+    "tour-guide"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/practice/learn",
+    "/en/vocabulary/"
+   ],
+   "angle": "Structuring a stop (where we are / why it matters / one story / what to look at / what next), signposting language, describing places and giving directions in a group, managing time and safety announcements, answering \"I",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "english-for-waiters-and-servers",
+   "keyword": "english for waiters",
+   "category": "ky-nang",
+   "tags": [
+    "hospitality",
+    "restaurant",
+    "speaking"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/practice/learn",
+    "/en/vocabulary/"
+   ],
+   "angle": "Different from the existing ordering-food-as-a-customer post: this is for the STAFF side. Greeting and seating, explaining the menu simply, taking orders and repeating them back, allergy questions (language only, always ",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "english-phrases-for-nurses-and-patients",
+   "keyword": "english phrases for nurses",
+   "category": "ky-nang",
+   "tags": [
+    "nursing-english",
+    "healthcare",
+    "speaking"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/practice/learn",
+    "/en/vocabulary/"
+   ],
+   "angle": "Language only (no medical procedure advice): greeting and checking identity, explaining what will happen, asking about pain and feelings with open then closed questions, giving simple instructions, showing empathy, check",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "english-phrases-for-parents-at-home",
+   "keyword": "english phrases for parents",
+   "category": "ky-nang",
+   "tags": [
+    "parents",
+    "kids",
+    "speaking"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/practice/learn",
+    "/en/vocabulary/"
+   ],
+   "angle": "Short, real phrases a non-native parent can say during routines (morning, meals, play, homework, bedtime, praise, calming down) in English, in tables with a tiny reason (\"why this works\"), plus how to switch languages wi",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "handling-guest-complaints-in-english",
+   "keyword": "handling guest complaints in english",
+   "category": "ky-nang",
+   "tags": [
+    "hospitality",
+    "customer-service",
+    "speaking"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/practice/learn",
+    "/en/vocabulary/"
+   ],
+   "angle": "A four-step pattern: listen and show you heard; apologise for the experience; offer a concrete next step; follow up. Phrase tables for each step with polite and plain versions, softeners (\"I'm afraid\", \"Let me see what I",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "how-to-read-english-documentation",
+   "keyword": "how to read english documentation",
+   "category": "ky-nang",
+   "tags": [
+    "reading",
+    "documentation",
+    "it-english"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/learn",
+    "/#/review",
+    "/en/vocabulary/"
+   ],
+   "angle": "A method for non-native readers: skim headings and the first sentence, find the task verb, parse noun-heavy phrases (right-to-left), recognise modal strength (must / should / may / can), read \"note/warning\" boxes, decode",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "how-to-teach-english-to-kids-at-home",
+   "keyword": "how to teach english to kids at home",
+   "category": "phuong-phap",
+   "tags": [
+    "kids",
+    "parents",
+    "teaching"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/review",
+    "/en/vocabulary/"
+   ],
+   "angle": "Practical plan for a non-native-speaking parent: 15 minutes a day, a weekly rhythm (songs, picture words, story, game, review), picture books and re-reading, labelling the home, simple games (I spy, Simon says, bingo), h",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "it-english-vocabulary-for-developers",
+   "keyword": "it english vocabulary",
+   "category": "tu-vung",
+   "tags": [
+    "it-english",
+    "vocabulary",
+    "software"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/review",
+    "/en/vocabulary/"
+   ],
+   "angle": "Everyday words developers use in stand-ups, code reviews, tickets and chats: bug, fix, ship, deploy, roll back, merge, review, blocker, deadline, scope, estimate, legacy, workaround, trade-off. Group by activity (plannin",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "medical-terminology-prefixes-and-suffixes",
+   "keyword": "medical terminology prefixes and suffixes",
+   "category": "tu-vung",
+   "tags": [
+    "medical-english",
+    "word-parts",
+    "vocabulary"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/review",
+    "/en/vocabulary/"
+   ],
+   "angle": "Teach how to decode long medical words from Greek/Latin parts: roots (cardi-, gastr-, hepat-, neur-, derm-, ophthalm- as examples), prefixes (hyper-/hypo-, brady-/tachy-, peri-/endo-) and suffixes (-itis, -ectomy, -ology",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "phonics-for-kids-guide",
+   "keyword": "phonics for kids",
+   "category": "phat-am",
+   "tags": [
+    "phonics",
+    "kids",
+    "pronunciation"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/practice/learn",
+    "/#/library",
+    "/en/vocabulary/"
+   ],
+   "angle": "For PARENTS of children learning English as another language: what phonics is (letters ↔ sounds), why English spelling is irregular, a sensible order (s a t p i n; short vowels; consonant digraphs sh ch th; long vowels m",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "quantifiers-much-many-few-little",
+   "keyword": "quantifiers in english",
+   "category": "ngu-phap",
+   "tags": [
+    "quantifiers",
+    "countable-nouns",
+    "grammar"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/grammar",
+    "/#/practice/test",
+    "/en/vocabulary/"
+   ],
+   "angle": "Systematic: countable vs uncountable (link to that post), much/many/a lot of/lots of, few/a few vs little/a little (the meaning difference: negative vs positive), some/any, enough/too, plenty of, a number of / an amount ",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "reduced-relative-clauses",
+   "keyword": "reduced relative clauses",
+   "category": "ngu-phap",
+   "tags": [
+    "relative-clauses",
+    "grammar",
+    "participles"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/grammar",
+    "/#/practice/test",
+    "/en/vocabulary/"
+   ],
+   "angle": "Show when \"who/which/that + be\" can be dropped and when it cannot. Cover -ing (active), -ed (passive), prepositional and adjective phrases; compare full vs reduced pairs; explain the rule that the omitted relative pronou",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "reported-questions-in-english",
+   "keyword": "reported questions",
+   "category": "ngu-phap",
+   "tags": [
+    "reported-speech",
+    "questions",
+    "grammar"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/grammar",
+    "/#/practice/test",
+    "/en/vocabulary/"
+   ],
+   "angle": "Yes/no questions with if/whether and wh-questions with normal word order; no question mark; backshift of tenses and time words (with the honest note that backshift is optional when the fact is still true); say/ask/wonder",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "since-for-ago-during-while",
+   "keyword": "since for ago during while",
+   "category": "ngu-phap",
+   "tags": [
+    "prepositions",
+    "time-expressions",
+    "grammar"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/grammar",
+    "/#/practice/test",
+    "/en/vocabulary/"
+   ],
+   "angle": "Give each word its job: since (point in time, present perfect), for (duration), ago (past simple, counted back from now), during (noun, when something happens), while (clause, at the same time), plus by/until/from…to. Co",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "what-age-should-kids-start-learning-english",
+   "keyword": "what age should kids start learning english",
+   "category": "phuong-phap",
+   "tags": [
+    "kids",
+    "parents",
+    "learning-english"
+   ],
+   "shots": [],
+   "routes": [
+    "/#/library",
+    "/#/review",
+    "/en/vocabulary/"
+   ],
+   "angle": "Honest, cautious: avoid false claims and invented studies (\"there is no magic cut-off age\"). Explain what young children do well (accent, play-based input) and what older children do well (literacy, study skills), the im",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "english-conditionals-explained",
+   "keyword": "english conditionals",
+   "category": "ngu-phap",
+   "tags": [
+    "conditionals",
+    "if-clauses",
+    "english-grammar",
+    "mixed-conditionals"
+   ],
+   "shots": [],
+   "routes": [
+    "/en/blog/hedging-in-academic-writing/",
+    "/en/blog/present-perfect-vs-past-simple/",
+    "/en/blog/how-to-write-a-formal-email/",
+    "/en/blog/ielts-writing-task-2-structure/"
+   ],
+   "angle": "Real, unreal and impossible past: english conditionals with forms, clear examples, common mistakes, mixed forms and an eight-question self-check.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "english-verb-tenses-explained",
+   "keyword": "english verb tenses",
+   "category": "ngu-phap",
+   "tags": [
+    "verb-tenses",
+    "english-grammar",
+    "tenses",
+    "timeline"
+   ],
+   "shots": [],
+   "routes": [
+    "/en/blog/ielts-writing-task-2-structure/",
+    "/en/blog/gerunds-and-infinitives/",
+    "/en/blog/present-perfect-vs-past-simple/",
+    "/en/blog/how-to-write-a-formal-email/"
+   ],
+   "angle": "These English verb tenses explained on one timeline show the form, use and main trap of all 12 tenses, with examples and a short decision list.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "how-to-ask-questions-in-english",
+   "keyword": "how to ask questions in english",
+   "category": "ngu-phap",
+   "tags": [
+    "questions",
+    "question-forms",
+    "english-grammar",
+    "word-order"
+   ],
+   "shots": [],
+   "routes": [
+    "/en/blog/present-perfect-vs-past-simple/",
+    "/en/blog/articles-a-an-the-rules/",
+    "/en/blog/connected-speech-in-english/",
+    "/en/blog/how-to-improve-english-listening/"
+   ],
+   "angle": "Learn how to ask questions in english with clear word order for yes/no, wh-, subject, indirect and tag questions, plus polite forms for travel.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
+  },
+  {
+   "slug": "most-common-phrasal-verbs",
+   "keyword": "most common phrasal verbs",
+   "category": "tu-vung",
+   "tags": [
+    "phrasal-verbs",
+    "vocabulary",
+    "everyday-english",
+    "separable"
+   ],
+   "shots": [],
+   "routes": [
+    "/en/blog/commonly-confused-words-in-english/",
+    "/en/blog/idioms-for-ielts-speaking/",
+    "/en/blog/ielts-collocations/",
+    "/en/blog/active-recall-for-vocabulary/"
+   ],
+   "angle": "Sixty everyday verbs grouped by particle: most common phrasal verbs with meanings, examples, formal alternatives and the pronoun rule.",
+   "intent": "informational",
+   "type": "evergreen",
+   "lang": "en"
   }
  ]
 }
