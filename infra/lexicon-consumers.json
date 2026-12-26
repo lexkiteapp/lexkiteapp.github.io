@@ -6,6 +6,11 @@
    "via": "loadExpand",
    "job": "chạy tay/CI khi cần tính lại (WN_DIR = WordNet 3.0 từ nltk_data)"
   },
+  "scripts/lexicon/kho-thieu.mjs": {
+   "what": "content/lexicon/kho-thieu.json – báo cáo + sàn số thiếu (ví dụ yếu, col, syn, ảnh) của từ#loại kể cả mục mở rộng",
+   "via": "loadAllPlus",
+   "job": "chạy tay/CI cổng: node scripts/lexicon/kho-thieu.mjs --check (--write để hạ sàn)"
+  },
   "scripts/lexicon/syn-tier-apply.mjs": {
    "what": "content/lexicon/overrides.json – ghi cột syn (đồng nghĩa phân cấp same|easier|harder) từ content/lexicon/syn-tier.json cho từ#loại chưa có syn (dòng kho gốc + mục mở rộng)",
    "via": "loadAllPlus",
