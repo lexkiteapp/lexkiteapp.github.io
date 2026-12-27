@@ -191,7 +191,7 @@
   "mcq:question-tags-a2#0": 1,
   "mcq:adjective-order-adverbs-b1#0": 2,
   "mcq:adjectives-very-a1#0": 2,
-  "mcq:past-perfect-continuous-b1#1": 1,
+  "mcq:past-perfect-continuous-b1#1": 2,
   "mcq:quantity-adjective-comparison-c1#0": 2,
   "mcq:register-phrasal-idiom-c1#0": 1,
   "mcq:comparing-a2#0": 2,
@@ -217,7 +217,7 @@
   "mcq:want-to-purpose-a2#2": 1,
   "mcq:cleft-sentences-b2#1": 2,
   "mcq:literary-relative-comparison-c2#2": 2,
-  "mcq:formal-linkers-c1#2": 1,
+  "mcq:formal-linkers-c1#2": 2,
   "mcq:quantity-advanced#2": 2,
   "mcq:present-simple#3": 2,
   "mcq:modal-nuance-c1#1": 1,
@@ -250,22 +250,22 @@
   "mcq:passive-advanced-c1#1": 1,
   "mcq:conditionals-nuance-c2#2": 2,
   "mcq:wh-questions-a1#2": 2,
-  "mcq:articles-generic-names-c2#1": 1,
+  "mcq:articles-generic-names-c2#1": 2,
   "mcq:modals-obligation-advice#0": 2,
   "mcq:linking-events-a2#1": 1,
   "mcq:ed-s-endings#1": 2,
   "mcq:noun-plurals#1": 2,
-  "mcq:information-packaging-c2#3": 1,
+  "mcq:information-packaging-c2#3": 2,
   "mcq:conditionals-nuance-c2#1": 1,
   "mcq:information-packaging-c2#1": 2,
-  "mcq:must-have-to-should-a2#2": 1,
+  "mcq:must-have-to-should-a2#2": 2,
   "mcq:literary-relative-comparison-c2#3": 1,
-  "mcq:narrative-voice-c2#3": 1,
-  "mcq:conditionals-2-3#2": 1,
-  "mcq:reference-substitution#2": 1,
+  "mcq:narrative-voice-c2#3": 2,
+  "mcq:conditionals-2-3#2": 2,
+  "mcq:reference-substitution#2": 2,
   "mcq:imperatives-lets-a1#1": 1,
   "mcq:now-and-next-a1#1": 1,
-  "mcq:past-basics-a1#1": 1,
+  "mcq:past-basics-a1#1": 2,
   "mcq:noun-plurals#2": 2,
   "mcq:now-and-next-a1#2": 1,
   "mcq:present-perfect-continuous#1": 1,
@@ -280,9 +280,12 @@
   "mcq:verb-ing-to-meaning-b2#1": 1,
   "mcq:alternatives-to-if#1": 1,
   "mcq:noun-clause-summary-c1#2": 1,
-  "mcq:numbers-data-language#2": 1,
+  "mcq:numbers-data-language#2": 2,
   "mcq:prepositions#1": 1,
-  "mcq:present-continuous#1": 1
+  "mcq:present-continuous#1": 1,
+  "mcq:adverbs-position#2": 1,
+  "mcq:modals-obligation-advice#1": 1,
+  "mcq:may-might-possibility#1": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -452,6 +455,12 @@
   },
   {
    "at": "2026-12-26",
+   "accepted": {
+    "grammar/mcq": 0
+   }
+  },
+  {
+   "at": "2026-12-27",
    "accepted": {
     "grammar/mcq": 0
    }
