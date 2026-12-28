@@ -26500,6 +26500,21 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_de_asap": {
+   "run": "52239039880",
+   "at": "2026-12-28T07:21Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "873ae84f77b659a7",
+    "wide": "eb2c232051f05f7e"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_de_awesome": {
    "run": "52230648268",
    "at": "2026-12-28T06:06Z",
@@ -26516,6 +26531,21 @@
    "publish_block": [
     "cefr"
    ],
+   "tries": 0
+  },
+  "t2s_de_backonmyfeet": {
+   "run": "52239039880",
+   "at": "2026-12-28T07:21Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "87ba75aae5abacad",
+    "wide": "376ce4ed3b9baf4c"
+   },
+   "why": [],
+   "state": "banked",
    "tries": 0
   },
   "t2s_de_backtosquareone": {
@@ -26641,6 +26671,39 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_de_boredstiff": {
+   "run": "52239039880",
+   "at": "2026-12-28T07:21Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "5a8c5fb16daffa0b",
+    "wide": "71d8ce2fdd0ee2e6"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
+  "t2s_de_burnedout": {
+   "run": "52239039880",
+   "at": "2026-12-28T07:21Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "42e9c59d4240ae10",
+    "wide": "7a70cd998435a63d"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_de_bussin": {
    "run": "52230648268",
    "at": "2026-12-28T06:06Z",
@@ -26673,6 +26736,63 @@
    "why": [],
    "state": "banked",
    "tries": 0
+  },
+  "t2s_de_callout": {
+   "run": "52239039880",
+   "at": "2026-12-28T07:21Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "bfc2e47de61b8bf0",
+    "wide": "157a01b4ddfabfa3"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_de_cheap": {
+   "run": "52239039880",
+   "at": "2026-12-28T07:21Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "8f202eb549d9e16c",
+    "wide": "2b4610ea3f1f9d82"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_de_cool": {
+   "run": "52239039880",
+   "at": "2026-12-28T07:21Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "59bdddb2f73b63e1",
+    "wide": "1cf593a90646a466"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_de_dressedtoimpress": {
+   "run": "52239039880",
+   "at": "2026-12-28T07:21Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
   },
   "t2s_de_imdead": {
    "run": "52217878711",
