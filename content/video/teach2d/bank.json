@@ -25239,6 +25239,21 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_ar_imdown": {
+   "run": "52217878711",
+   "at": "2026-12-28T04:22Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "ad00eb83b95ac43f",
+    "wide": "9098f860714a824e"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_ar_itsgiving": {
    "run": "52201140603",
    "at": "2026-12-28T02:02Z",
@@ -26402,6 +26417,111 @@
    "sha": {
     "short": "ed8af710dcfc6516",
     "wide": "54b88ab229ae54ed"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_de_basic": {
+   "run": "52217878711",
+   "at": "2026-12-28T04:22Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "3563bed8491efe38",
+    "wide": "e06f64e324a81881"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_de_beef": {
+   "run": "52217878711",
+   "at": "2026-12-28T04:22Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "adeabf229d7a1c56"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_de_bet": {
+   "run": "52217878711",
+   "at": "2026-12-28T04:22Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "6071ccb60455c11c",
+    "wide": "3b9cbb4b3e312b7a"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_de_imdead": {
+   "run": "52217878711",
+   "at": "2026-12-28T04:22Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "9b63e1b811f9841d",
+    "wide": "014c532abdb98dc5"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_de_nocap": {
+   "run": "52217878711",
+   "at": "2026-12-28T04:22Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "e01938736f08e509",
+    "wide": "225dc1c3a876ac86"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_de_pigout": {
+   "run": "52217878711",
+   "at": "2026-12-28T04:22Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "d5b473129c87011f",
+    "wide": "91361afb508ac521"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_de_salty": {
+   "run": "52217878711",
+   "at": "2026-12-28T04:22Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "ff4cdbdb1790f12e",
+    "wide": "5c9bfd5c6220db5d"
    },
    "why": [],
    "state": "banked",
