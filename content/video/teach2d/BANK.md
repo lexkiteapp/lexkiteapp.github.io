@@ -1780,7 +1780,7 @@
 | t2s_crushingit | 100.0 | 100.0 | banked | 46441770902 |
 | t2s_cutmesomeslack | 100.0 | 100.0 | banked | 46441770902 |
 | t2s_de_ace | 100.0 | 100.0 | banked | 52230648268 |
-| t2s_de_aesthetic | – | – | red ×2: short: no render; wide: no render | 52230648268 |
+| t2s_de_aesthetic | – | – | red ×3: short: no render; wide: no render | 52230648268 |
 | t2s_de_afk | 100.0 | 100.0 | banked | 52224262348 |
 | t2s_de_anytime | 100.0 | 100.0 | banked | 52224262348 |
 | t2s_de_armandaleg | 100.0 | 100.0 | banked | 52230648268 |
