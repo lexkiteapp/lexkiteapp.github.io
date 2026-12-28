@@ -24595,8 +24595,8 @@
    "tries": 0
   },
   "t2s_ar_chinup": {
-   "run": "52201140603",
-   "at": "2026-12-28T02:02Z",
+   "run": "52207551673",
+   "at": "2026-12-28T02:45Z",
    "score": {},
    "sha": {},
    "why": [
@@ -24604,7 +24604,22 @@
     "wide: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
+  },
+  "t2s_ar_chipin": {
+   "run": "52207551673",
+   "at": "2026-12-28T02:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "1270343fdefc93ef",
+    "wide": "5f3f45d7a7952995"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
   },
   "t2s_ar_circleback": {
    "run": "52052092968",
@@ -24933,6 +24948,36 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_ar_epicfail": {
+   "run": "52207551673",
+   "at": "2026-12-28T02:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "750d7e2eabe4be7b",
+    "wide": "a37eb9bde0d770f1"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ar_epicwin": {
+   "run": "52207551673",
+   "at": "2026-12-28T02:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "2fd673d47df6a707",
+    "wide": "ed1910d6a6c59e50"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_ar_fairenough": {
    "run": "52052092968",
    "at": "2026-12-27T04:23Z",
@@ -25025,6 +25070,21 @@
    "why": [],
    "state": "banked",
    "tries": 0
+  },
+  "t2s_ar_gameplan": {
+   "run": "52207551673",
+   "at": "2026-12-28T02:45Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "a39a7277e28947bc"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
   },
   "t2s_ar_gettheballrolling": {
    "run": "52193412686",
@@ -25144,6 +25204,24 @@
    "sha": {
     "short": "5d61b178e3c859de",
     "wide": "8615201afa19b454"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
+  "t2s_ar_ngl": {
+   "run": "52207551673",
+   "at": "2026-12-28T02:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "ace12cf38a369c31",
+    "wide": "dd25b5220a95beff"
    },
    "why": [],
    "state": "banked",
