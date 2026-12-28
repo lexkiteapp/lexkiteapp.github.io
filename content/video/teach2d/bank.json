@@ -26831,8 +26831,8 @@
    "tries": 2
   },
   "t2s_de_bro": {
-   "run": "52270033810",
-   "at": "2026-12-28T10:42Z",
+   "run": "52273364752",
+   "at": "2026-12-28T10:52Z",
    "score": {},
    "sha": {},
    "why": [
@@ -26840,7 +26840,7 @@
     "wide: no render"
    ],
    "state": "failed",
-   "tries": 2
+   "tries": 3
   },
   "t2s_de_bummedout": {
    "run": "52261482613",
@@ -27044,8 +27044,8 @@
    "tries": 0
   },
   "t2s_de_clapback": {
-   "run": "52270033810",
-   "at": "2026-12-28T10:42Z",
+   "run": "52273364752",
+   "at": "2026-12-28T10:52Z",
    "score": {
     "wide": 100.0
    },
@@ -27056,7 +27056,7 @@
     "short: no render"
    ],
    "state": "failed",
-   "tries": 2
+   "tries": 3
   },
   "t2s_de_classact": {
    "run": "52270033810",

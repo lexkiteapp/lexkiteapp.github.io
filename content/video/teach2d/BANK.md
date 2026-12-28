@@ -1805,7 +1805,7 @@
 | t2s_de_boredstiff | 100.0 | 100.0 | banked | 52239039880 |
 | t2s_de_bougie | 100.0 | 100.0 | banked | 52270033810 |
 | t2s_de_brainrot | – | 100.0 | red ×2: short: no render | 52261482613 |
-| t2s_de_bro | – | – | red ×2: short: no render; wide: no render | 52270033810 |
+| t2s_de_bro | – | – | red ×3: short: no render; wide: no render | 52273364752 |
 | t2s_de_bummedout | 100.0 | 100.0 | banked | 52261482613 |
 | t2s_de_bundleup | 100.0 | 100.0 | banked | 52253602489 |
 | t2s_de_burnedout | 100.0 | 100.0 | banked | 52239039880 |
@@ -1819,7 +1819,7 @@
 | t2s_de_cheesy | 100.0 | 100.0 | banked | 52261482613 |
 | t2s_de_chefskiss | 100.0 | 100.0 | banked | 52261482613 |
 | t2s_de_circleback | 100.0 | 100.0 | banked | 52253602489 |
-| t2s_de_clapback | – | 100.0 | red ×2: short: no render | 52270033810 |
+| t2s_de_clapback | – | 100.0 | red ×3: short: no render | 52273364752 |
 | t2s_de_classact | 100.0 | 100.0 | banked | 52270033810 |
 | t2s_de_cooked | 100.0 | 100.0 | banked | 52270033810 |
 | t2s_de_cool | 100.0 | 100.0 | banked | 52239039880 |
