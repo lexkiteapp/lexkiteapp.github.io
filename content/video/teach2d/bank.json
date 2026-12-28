@@ -24333,6 +24333,24 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_ar_bummer": {
+   "run": "52193412686",
+   "at": "2026-12-28T00:57Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "d6cf17c635b3d7ad",
+    "wide": "a8d2b5e4100667d9"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
   "t2s_ar_bundleup": {
    "run": "52052092968",
    "at": "2026-12-27T04:23Z",
@@ -24463,6 +24481,21 @@
    "sha": {
     "short": "51f71b2ac6adcd9b",
     "wide": "0b55a6e4fbc106f2"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ar_catchsomezs": {
+   "run": "52193412686",
+   "at": "2026-12-28T00:57Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "a72cbd806c884fec",
+    "wide": "021c5f6279dfc85b"
    },
    "why": [],
    "state": "banked",
@@ -24735,6 +24768,36 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_ar_cram": {
+   "run": "52193412686",
+   "at": "2026-12-28T00:57Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "15a829affb83e4a4",
+    "wide": "23c967c3480ee93c"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ar_crushingit": {
+   "run": "52193412686",
+   "at": "2026-12-28T00:57Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "ea40e07f96d0a559",
+    "wide": "ad3840a09ab8ec21"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_ar_cutmesomeslack": {
    "run": "52071937395",
    "at": "2026-12-27T07:41Z",
@@ -24749,6 +24812,21 @@
    "why": [],
    "state": "banked",
    "tries": 0
+  },
+  "t2s_ar_doomscroll": {
+   "run": "52193412686",
+   "at": "2026-12-28T00:57Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "38e42f893cd4a333"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
   },
   "t2s_ar_drama": {
    "run": "52066739312",
@@ -24796,6 +24874,21 @@
    "publish_block": [
     "cefr"
    ],
+   "tries": 0
+  },
+  "t2s_ar_dropby": {
+   "run": "52193412686",
+   "at": "2026-12-28T00:57Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "f72df16a429a1597",
+    "wide": "2a9b4fe622fe72de"
+   },
+   "why": [],
+   "state": "banked",
    "tries": 0
   },
   "t2s_ar_fairenough": {
@@ -24853,6 +24946,36 @@
    "sha": {
     "short": "c284ff4730d4f564",
     "wide": "0aa075c0ead6c654"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ar_gettheballrolling": {
+   "run": "52193412686",
+   "at": "2026-12-28T00:57Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "ba83068055e6c7dc",
+    "wide": "7258ad43af9660ce"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ar_goodasnew": {
+   "run": "52193412686",
+   "at": "2026-12-28T00:57Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "004589369c9a9aef",
+    "wide": "709d06ff22942e33"
    },
    "why": [],
    "state": "banked",
