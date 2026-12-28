@@ -26422,6 +26422,66 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_de_aesthetic": {
+   "run": "52224262348",
+   "at": "2026-12-28T05:10Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_de_afk": {
+   "run": "52224262348",
+   "at": "2026-12-28T05:10Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "bac6e064698bad88",
+    "wide": "fb009efaf5f1050b"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
+  "t2s_de_anytime": {
+   "run": "52224262348",
+   "at": "2026-12-28T05:10Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "abb1c883a39f4145",
+    "wide": "3d2b786c458029f6"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_de_backtosquareone": {
+   "run": "52224262348",
+   "at": "2026-12-28T05:10Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "7afe54d313066b08",
+    "wide": "5f18ea99d3ba6cb2"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_de_basic": {
    "run": "52217878711",
    "at": "2026-12-28T04:22Z",
@@ -26437,20 +26497,38 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_de_beatsme": {
+   "run": "52224262348",
+   "at": "2026-12-28T05:10Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "a61179e7324bb79d",
+    "wide": "5fbc48142cffd189"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
   "t2s_de_beef": {
-   "run": "52217878711",
-   "at": "2026-12-28T04:22Z",
+   "run": "52224262348",
+   "at": "2026-12-28T05:10Z",
    "score": {
     "wide": 100.0
    },
    "sha": {
-    "wide": "adeabf229d7a1c56"
+    "wide": "b08f13397007c906"
    },
    "why": [
     "short: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_de_bet": {
    "run": "52217878711",
@@ -26466,6 +26544,36 @@
    "why": [],
    "state": "banked",
    "tries": 0
+  },
+  "t2s_de_blowafuse": {
+   "run": "52224262348",
+   "at": "2026-12-28T05:10Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "9b733006e43f9114",
+    "wide": "5cc3078dc0f8c79b"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_de_bussin": {
+   "run": "52224262348",
+   "at": "2026-12-28T05:10Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "28431e6d24194774"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
   },
   "t2s_de_imdead": {
    "run": "52217878711",
