@@ -1,0 +1,639 @@
+{
+ "date": "2026-12-28",
+ "site": "sc-domain:lexkite.com",
+ "range": {
+  "startDate": "2026-11-28",
+  "endDate": "2026-12-25"
+ },
+ "prevRange": {
+  "startDate": "2026-10-31",
+  "endDate": "2026-11-27"
+ },
+ "rows": {
+  "qpc": 42,
+  "qp": 7,
+  "pageCur": 18,
+  "pagePrev": 32
+ },
+ "thresholds": {
+  "days": 28,
+  "lagDays": 3,
+  "rowLimit": 25000,
+  "maxPages": 20,
+  "gapMinImpr": 50,
+  "matchKw": 0.8,
+  "matchQ": 0.5,
+  "weakPos": 30,
+  "sdMin": 8,
+  "sdMax": 30,
+  "sdMinImpr": 100,
+  "lowCtrRatio": 0.75,
+  "canMinImpr": 50,
+  "canPageMin": 10,
+  "canPageShare": 0.1,
+  "decPrevMin": 100,
+  "decDrop": 0.4,
+  "decAbsMin": 50,
+  "keepDays": 182,
+  "titleMax": 60,
+  "titleMaxCjk": 32,
+  "descMin": 70,
+  "descMax": 160
+ },
+ "totals": {
+  "current": {
+   "clicks": 57,
+   "impressions": 191,
+   "ctr": 0.2984,
+   "position": 5
+  },
+  "previous": {
+   "clicks": 82,
+   "impressions": 225,
+   "ctr": 0.3644,
+   "position": 4.8
+  }
+ },
+ "gaps": [],
+ "striking": [],
+ "cannibal": [],
+ "declines": [
+  {
+   "page": "https://lexkite.com/",
+   "lang": "en",
+   "slug": null,
+   "prevImpressions": 113,
+   "impressions": 13,
+   "change": -0.885,
+   "prevPosition": 2.4,
+   "position": 10.8,
+   "prevClicks": 74,
+   "clicks": 4,
+   "gain": 70,
+   "hint": "Tụt hạng: cập nhật nội dung (factChecked), thêm ví dụ/FAQ, xem đối thủ mới trên các truy vấn chính"
+  }
+ ],
+ "dictQueue": [],
+ "priority": [
+  {
+   "rank": 1,
+   "type": "decline",
+   "lang": "en",
+   "slug": null,
+   "page": "https://lexkite.com/",
+   "gain": 70,
+   "impressions": 13,
+   "position": 10.8,
+   "reason": "Tụt hạng: cập nhật nội dung (factChecked), thêm ví dụ/FAQ, xem đối thủ mới trên các truy vấn chính",
+   "cpmShare": 0,
+   "score": 70
+  }
+ ],
+ "pages": [
+  {
+   "page": "https://lexkite.com/en/",
+   "clicks": 51,
+   "impressions": 97,
+   "position": 2.1
+  },
+  {
+   "page": "https://lexkite.com/ru/",
+   "clicks": 1,
+   "impressions": 15,
+   "position": 4.3
+  },
+  {
+   "page": "https://lexkite.com/",
+   "clicks": 4,
+   "impressions": 13,
+   "position": 10.8
+  },
+  {
+   "page": "https://lexkite.com/fr/",
+   "clicks": 0,
+   "impressions": 13,
+   "position": 5.5
+  },
+  {
+   "page": "https://lexkite.com/pt/",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 28.1
+  },
+  {
+   "page": "https://lexkite.com/ja/",
+   "clicks": 1,
+   "impressions": 6,
+   "position": 1
+  },
+  {
+   "page": "https://lexkite.com/de/",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 16
+  },
+  {
+   "page": "https://lexkite.com/ko/",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 6.2
+  },
+  {
+   "page": "https://lexkite.com/tr/",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 2.8
+  },
+  {
+   "page": "https://lexkite.com/zh/",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 9.2
+  },
+  {
+   "page": "https://lexkite.com/es/",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 10
+  },
+  {
+   "page": "https://lexkite.com/en/vocabulary/dom-it",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 1.7
+  },
+  {
+   "page": "https://lexkite.com/app/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 1
+  },
+  {
+   "page": "https://lexkite.com/en/vocabulary/ex-toefl-lecture",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 1.5
+  },
+  {
+   "page": "https://lexkite.com/en/samples/p51",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "page": "https://lexkite.com/en/vocabulary/culture",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "https://lexkite.com/en/vocabulary/toeic1",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "page": "https://lexkite.com/en/vocabulary/toeic9",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  }
+ ],
+ "cpm": {
+  "tiers": {
+   "high": {
+    "clicks": 22,
+    "impressions": 53,
+    "position": 4.5,
+    "clickShare": 0.386,
+    "imprShare": 0.4344
+   },
+   "vn": {
+    "clicks": 7,
+    "impressions": 12,
+    "position": 1,
+    "clickShare": 0.1228,
+    "imprShare": 0.0984
+   },
+   "other": {
+    "clicks": 28,
+    "impressions": 57,
+    "position": 6.3,
+    "clickShare": 0.4912,
+    "imprShare": 0.4672
+   }
+  },
+  "week": {
+   "cur": {
+    "high": {
+     "clicks": 3,
+     "impressions": 11,
+     "position": 1.4,
+     "clickShare": 0.2,
+     "imprShare": 0.3929
+    },
+    "vn": {
+     "clicks": 1,
+     "impressions": 1,
+     "position": 1,
+     "clickShare": 0.0667,
+     "imprShare": 0.0357
+    },
+    "other": {
+     "clicks": 11,
+     "impressions": 16,
+     "position": 1,
+     "clickShare": 0.7333,
+     "imprShare": 0.5714
+    }
+   },
+   "prev": {
+    "high": {
+     "clicks": 2,
+     "impressions": 9,
+     "position": 1,
+     "clickShare": 0.25,
+     "imprShare": 0.375
+    },
+    "vn": {
+     "clicks": 2,
+     "impressions": 4,
+     "position": 1,
+     "clickShare": 0.25,
+     "imprShare": 0.1667
+    },
+    "other": {
+     "clicks": 4,
+     "impressions": 11,
+     "position": 9.5,
+     "clickShare": 0.5,
+     "imprShare": 0.4583
+    }
+   }
+  },
+  "countries": [
+   {
+    "country": "fra",
+    "tier": "high",
+    "clicks": 15,
+    "impressions": 20,
+    "position": 1.2
+   },
+   {
+    "country": "vnm",
+    "tier": "vn",
+    "clicks": 7,
+    "impressions": 12,
+    "position": 1
+   },
+   {
+    "country": "mng",
+    "tier": "other",
+    "clicks": 7,
+    "impressions": 7,
+    "position": 1
+   },
+   {
+    "country": "uzb",
+    "tier": "other",
+    "clicks": 4,
+    "impressions": 5,
+    "position": 1.2
+   },
+   {
+    "country": "syr",
+    "tier": "other",
+    "clicks": 3,
+    "impressions": 4,
+    "position": 1
+   },
+   {
+    "country": "tur",
+    "tier": "other",
+    "clicks": 3,
+    "impressions": 3,
+    "position": 1
+   },
+   {
+    "country": "chn",
+    "tier": "other",
+    "clicks": 2,
+    "impressions": 2,
+    "position": 1
+   },
+   {
+    "country": "rus",
+    "tier": "other",
+    "clicks": 2,
+    "impressions": 2,
+    "position": 1
+   },
+   {
+    "country": "twn",
+    "tier": "high",
+    "clicks": 2,
+    "impressions": 2,
+    "position": 1
+   },
+   {
+    "country": "irn",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 10,
+    "position": 1
+   },
+   {
+    "country": "nld",
+    "tier": "high",
+    "clicks": 1,
+    "impressions": 6,
+    "position": 1.3
+   },
+   {
+    "country": "dza",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 2,
+    "position": 1
+   },
+   {
+    "country": "gbr",
+    "tier": "high",
+    "clicks": 1,
+    "impressions": 2,
+    "position": 1
+   },
+   {
+    "country": "ind",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 2,
+    "position": 47
+   },
+   {
+    "country": "jpn",
+    "tier": "high",
+    "clicks": 1,
+    "impressions": 2,
+    "position": 1
+   },
+   {
+    "country": "sdn",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 2,
+    "position": 1
+   },
+   {
+    "country": "ita",
+    "tier": "high",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "kaz",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "mdg",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "mys",
+    "tier": "other",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "sgp",
+    "tier": "high",
+    "clicks": 1,
+    "impressions": 1,
+    "position": 1
+   },
+   {
+    "country": "usa",
+    "tier": "high",
+    "clicks": 0,
+    "impressions": 12,
+    "position": 2.4
+   },
+   {
+    "country": "kor",
+    "tier": "high",
+    "clicks": 0,
+    "impressions": 3,
+    "position": 1
+   },
+   {
+    "country": "tha",
+    "tier": "other",
+    "clicks": 0,
+    "impressions": 3,
+    "position": 1
+   },
+   {
+    "country": "bra",
+    "tier": "other",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 42.5
+   },
+   {
+    "country": "deu",
+    "tier": "high",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 44.5
+   },
+   {
+    "country": "lby",
+    "tier": "other",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 1
+   },
+   {
+    "country": "pol",
+    "tier": "other",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 1.5
+   },
+   {
+    "country": "sau",
+    "tier": "high",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 39
+   },
+   {
+    "country": "bgd",
+    "tier": "other",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 56
+   }
+  ]
+ },
+ "thresholdsEffective": {
+  "scale": 0.2,
+  "gapMinImpr": 20,
+  "sdMinImpr": 20,
+  "canMinImpr": 20,
+  "canPageMin": 5,
+  "decPrevMin": 30,
+  "decAbsMin": 15
+ },
+ "noBaseline": false,
+ "weekly": [
+  {
+   "week": "2026-10-26",
+   "days": 2,
+   "clicks": 3,
+   "impressions": 5,
+   "position": 1.4
+  },
+  {
+   "week": "2026-11-02",
+   "days": 7,
+   "clicks": 16,
+   "impressions": 26,
+   "position": 5.62
+  },
+  {
+   "week": "2026-11-09",
+   "days": 7,
+   "clicks": 16,
+   "impressions": 41,
+   "position": 8.9
+  },
+  {
+   "week": "2026-11-16",
+   "days": 7,
+   "clicks": 34,
+   "impressions": 45,
+   "position": 1.4
+  },
+  {
+   "week": "2026-11-23",
+   "days": 7,
+   "clicks": 17,
+   "impressions": 32,
+   "position": 3.75
+  },
+  {
+   "week": "2026-11-30",
+   "days": 7,
+   "clicks": 8,
+   "impressions": 29,
+   "position": 8.66
+  },
+  {
+   "week": "2026-12-07",
+   "days": 7,
+   "clicks": 24,
+   "impressions": 43,
+   "position": 7.12
+  },
+  {
+   "week": "2026-12-14",
+   "days": 7,
+   "clicks": 6,
+   "impressions": 17,
+   "position": 1.12
+  },
+  {
+   "week": "2026-12-21",
+   "days": 5,
+   "clicks": 14,
+   "impressions": 24,
+   "position": 1.08
+  }
+ ],
+ "visits": {
+  "from": "2026-12-01",
+  "to": "2026-12-28",
+  "perDay28": {
+   "search": 19.8,
+   "google": 7.1,
+   "high": 10.5,
+   "vn": 0.5,
+   "other": 8.9
+  },
+  "perDay7": {
+   "search": 14.4,
+   "google": 2.7,
+   "high": 6.3,
+   "vn": 0.4,
+   "other": 7.7
+  },
+  "last7": [
+   {
+    "day": "2026-12-22",
+    "search": 17,
+    "google": 5,
+    "high": 10,
+    "vn": 0,
+    "other": 7
+   },
+   {
+    "day": "2026-12-23",
+    "search": 23,
+    "google": 6,
+    "high": 8,
+    "vn": 1,
+    "other": 14
+   },
+   {
+    "day": "2026-12-24",
+    "search": 15,
+    "google": 3,
+    "high": 7,
+    "vn": 2,
+    "other": 6
+   },
+   {
+    "day": "2026-12-25",
+    "search": 15,
+    "google": 1,
+    "high": 7,
+    "vn": 0,
+    "other": 8
+   },
+   {
+    "day": "2026-12-26",
+    "search": 13,
+    "google": 3,
+    "high": 3,
+    "vn": 0,
+    "other": 10
+   },
+   {
+    "day": "2026-12-27",
+    "search": 11,
+    "google": 0,
+    "high": 6,
+    "vn": 0,
+    "other": 5
+   },
+   {
+    "day": "2026-12-28",
+    "search": 7,
+    "google": 1,
+    "high": 3,
+    "vn": 0,
+    "other": 4
+   }
+  ]
+ },
+ "visitsError": ""
+}
