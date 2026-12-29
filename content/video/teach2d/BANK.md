@@ -1952,7 +1952,7 @@
 | t2s_es_cram | 100.0 | 100.0 | banked | 52411719857 |
 | t2s_es_crushingit | 100.0 | 100.0 | banked | 52411719857 |
 | t2s_es_cutmesomeslack | 100.0 | 100.0 | banked | 52411719857 |
-| t2s_es_doomscroll | – | 100.0 | red ×1: short: no render | 52418980634 |
+| t2s_es_doomscroll | – | 100.0 | red ×2: short: no render | 52418980634 |
 | t2s_es_drama | 100.0 | 100.0 | banked | 52404079315 |
 | t2s_es_dressedtoimpress | 100.0 | 100.0 | banked | 52363508599 |
 | t2s_es_drip | 100.0 | 100.0 | banked | 52386988144 |
