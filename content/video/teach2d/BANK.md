@@ -2009,17 +2009,17 @@
 | t2s_foodie | – | – | red ×2: short: no render; wide: no render | 46522085911 |
 | t2s_forreal | 100.0 | 100.0 | banked | 46873636249 |
 | t2s_forsure | 100.0 | 100.0 | banked | 46465445157 |
-| t2s_fr_aesthetic | – | – | red ×2: short: no render; wide: no render | 52463326641 |
+| t2s_fr_aesthetic | – | – | red ×3: short: no render; wide: no render | 52463326641 |
 | t2s_fr_afk | 100.0 | 100.0 | banked | 52463326641 |
 | t2s_fr_anytime | 100.0 | 100.0 | banked | 52463326641 |
 | t2s_fr_armandaleg | 100.0 | 100.0 | banked | 52463326641 |
 | t2s_fr_backtosquareone | 100.0 | 100.0 | banked | 52463326641 |
 | t2s_fr_basic | 100.0 | 100.0 | banked | 52456714773 |
 | t2s_fr_beatsme | 100.0 | 100.0 | banked | 52463326641 |
-| t2s_fr_beef | – | 100.0 | red ×2: short: no render | 52463326641 |
+| t2s_fr_beef | – | 100.0 | red ×3: short: no render | 52463326641 |
 | t2s_fr_bet | 100.0 | 100.0 | banked | 52456714773 |
 | t2s_fr_blowafuse | 100.0 | 100.0 | banked | 52456714773 |
-| t2s_fr_bussin | – | 100.0 | red ×1: short: no render | 52463326641 |
+| t2s_fr_bussin | – | 100.0 | red ×2: short: no render | 52463326641 |
 | t2s_fr_imdead | 100.0 | 100.0 | banked | 52456714773 |
 | t2s_fr_nocap | 100.0 | 100.0 | banked | 52447614953 |
 | t2s_fr_pigout | 100.0 | 100.0 | banked | 52456714773 |
