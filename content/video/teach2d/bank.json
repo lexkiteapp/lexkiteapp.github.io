@@ -29611,8 +29611,8 @@
    "tries": 0
   },
   "t2s_es_lowblow": {
-   "run": "52447614953",
-   "at": "2026-12-29T05:08Z",
+   "run": "52456714773",
+   "at": "2026-12-29T06:16Z",
    "score": {},
    "sha": {},
    "why": [
@@ -29620,7 +29620,7 @@
     "wide: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_es_makesnosense": {
    "run": "52447614953",
@@ -29958,6 +29958,93 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_fr_aesthetic": {
+   "run": "52456714773",
+   "at": "2026-12-29T06:16Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_fr_basic": {
+   "run": "52456714773",
+   "at": "2026-12-29T06:16Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "e4fc465692aead83",
+    "wide": "1124dbe01a82f2c9"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_fr_beef": {
+   "run": "52456714773",
+   "at": "2026-12-29T06:16Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "27c52c771d42efa3"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_fr_bet": {
+   "run": "52456714773",
+   "at": "2026-12-29T06:16Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "690a13914cc45df2",
+    "wide": "fb8791e37906ca51"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_fr_blowafuse": {
+   "run": "52456714773",
+   "at": "2026-12-29T06:16Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "bc1e4fc2bacb3bb9",
+    "wide": "7152467454d3cb80"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_fr_imdead": {
+   "run": "52456714773",
+   "at": "2026-12-29T06:16Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "32a5244e2a532caa",
+    "wide": "60f9b4a2bb7d1d5d"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_fr_nocap": {
    "run": "52447614953",
    "at": "2026-12-29T05:08Z",
@@ -29968,6 +30055,21 @@
    "sha": {
     "short": "b073f2f63036b640",
     "wide": "30c70cbe395162db"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_fr_pigout": {
+   "run": "52456714773",
+   "at": "2026-12-29T06:16Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "40d921448491f148",
+    "wide": "71834be2177f87f8"
    },
    "why": [],
    "state": "banked",
