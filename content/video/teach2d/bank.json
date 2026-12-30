@@ -31784,6 +31784,93 @@
    "state": "failed",
    "tries": 2
   },
+  "t2s_hi_aesthetic": {
+   "run": "52730785171",
+   "at": "2026-12-30T11:04Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_hi_basic": {
+   "run": "52730785171",
+   "at": "2026-12-30T11:04Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "13bb905b31f3e2ab",
+    "wide": "1c715c60c5758771"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_hi_beef": {
+   "run": "52730785171",
+   "at": "2026-12-30T11:04Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "774464fbd4d2546c"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_hi_bet": {
+   "run": "52730785171",
+   "at": "2026-12-30T11:04Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "39fd969373bdc83f",
+    "wide": "58692d737f95b52f"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_hi_blowafuse": {
+   "run": "52730785171",
+   "at": "2026-12-30T11:04Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "1cd218b2d76ccb46",
+    "wide": "d1c1a64f2523bd08"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_hi_imdead": {
+   "run": "52730785171",
+   "at": "2026-12-30T11:04Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "568a9ea651696c5d",
+    "wide": "e3ed36a03b6e36da"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_hi_nocap": {
    "run": "52720795207",
    "at": "2026-12-30T10:12Z",
@@ -31794,6 +31881,36 @@
    "sha": {
     "short": "d9014a0bdc756527",
     "wide": "93483cd563a1ac1e"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_hi_pigout": {
+   "run": "52730785171",
+   "at": "2026-12-30T11:04Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "bb5b99204f5e383a",
+    "wide": "03985ad77a5be40f"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_hi_salty": {
+   "run": "52730785171",
+   "at": "2026-12-30T11:04Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "565f2d6bac304855",
+    "wide": "9ba6950eeb912643"
    },
    "why": [],
    "state": "banked",
