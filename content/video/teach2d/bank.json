@@ -33058,19 +33058,19 @@
    "tries": 0
   },
   "t2s_hi_gameplan": {
-   "run": "52828529807",
-   "at": "2026-12-30T20:42Z",
+   "run": "52837400488",
+   "at": "2026-12-30T21:38Z",
    "score": {
     "wide": 100.0
    },
    "sha": {
-    "wide": "47bc9a22eeb7c9f8"
+    "wide": "169eb11e9b077ad2"
    },
    "why": [
     "short: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_hi_gettheballrolling": {
    "run": "52812288774",
@@ -33097,6 +33097,21 @@
    "sha": {
     "short": "ee73b9d6b0420161",
     "wide": "de7bba4d5fde2b3b"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_hi_headsup": {
+   "run": "52837400488",
+   "at": "2026-12-30T21:38Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "13db071924f703c2",
+    "wide": "e2eb3a50a796eb5d"
    },
    "why": [],
    "state": "banked",
@@ -33213,6 +33228,36 @@
    ],
    "tries": 0
   },
+  "t2s_hi_lowblow": {
+   "run": "52837400488",
+   "at": "2026-12-30T21:38Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "78be12810eecca83"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_hi_makesnosense": {
+   "run": "52837400488",
+   "at": "2026-12-30T21:38Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "055cf307c75fd208",
+    "wide": "f1917b52b72cc66f"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_hi_ngl": {
    "run": "52819613236",
    "at": "2026-12-30T19:52Z",
@@ -33256,6 +33301,21 @@
    "sha": {
     "short": "bb5b99204f5e383a",
     "wide": "03985ad77a5be40f"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_hi_rainingcatsanddogs": {
+   "run": "52837400488",
+   "at": "2026-12-30T21:38Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "9ed358bcab32ac57",
+    "wide": "49d8b1172cb2ac98"
    },
    "why": [],
    "state": "banked",
@@ -33474,6 +33534,51 @@
    ],
    "state": "failed",
    "tries": 2
+  },
+  "t2s_id_imdead": {
+   "run": "52837400488",
+   "at": "2026-12-30T21:38Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "14d00c42127bfc4b",
+    "wide": "164420f31121425b"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_id_nocap": {
+   "run": "52837400488",
+   "at": "2026-12-30T21:38Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "d4e99d3583322a8f",
+    "wide": "68ad709e054083da"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_id_salty": {
+   "run": "52837400488",
+   "at": "2026-12-30T21:38Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "60e45247a4607f54",
+    "wide": "ebb8cf9620a65731"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
   },
   "t2s_idk": {
    "run": "46810590831",
