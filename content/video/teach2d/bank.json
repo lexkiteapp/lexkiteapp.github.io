@@ -35333,6 +35333,126 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_ja_aesthetic": {
+   "run": "52945775750",
+   "at": "2026-12-31T10:47Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_ja_afk": {
+   "run": "52945775750",
+   "at": "2026-12-31T10:47Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "f8fb9ce985efb9a3",
+    "wide": "a7c27132c1c55fda"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
+  "t2s_ja_anytime": {
+   "run": "52945775750",
+   "at": "2026-12-31T10:47Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "cd56c419dcc70608",
+    "wide": "efc2ca00ca3f7b32"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ja_basic": {
+   "run": "52945775750",
+   "at": "2026-12-31T10:47Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "e9e13f7258047e99",
+    "wide": "d9d983faab5256ce"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ja_beef": {
+   "run": "52945775750",
+   "at": "2026-12-31T10:47Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "9e091d9bec067a4c"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_ja_bet": {
+   "run": "52945775750",
+   "at": "2026-12-31T10:47Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "fe179ddd4e88b03f",
+    "wide": "5c13346a2de40b07"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ja_blowafuse": {
+   "run": "52945775750",
+   "at": "2026-12-31T10:47Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "bff2c612d495dfc3",
+    "wide": "85ae88c48bb30bd7"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ja_bussin": {
+   "run": "52945775750",
+   "at": "2026-12-31T10:47Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "ccd8c4bef1131f22"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
   "t2s_ja_imdead": {
    "run": "52938455448",
    "at": "2026-12-31T10:06Z",
