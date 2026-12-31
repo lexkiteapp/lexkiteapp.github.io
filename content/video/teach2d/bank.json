@@ -35334,8 +35334,8 @@
    "tries": 0
   },
   "t2s_ja_aesthetic": {
-   "run": "52945775750",
-   "at": "2026-12-31T10:47Z",
+   "run": "52952977270",
+   "at": "2026-12-31T11:45Z",
    "score": {},
    "sha": {},
    "why": [
@@ -35343,7 +35343,7 @@
     "wide: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_ja_afk": {
    "run": "52945775750",
@@ -35378,6 +35378,54 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_ja_armandaleg": {
+   "run": "52952977270",
+   "at": "2026-12-31T11:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "b3169093b977e015",
+    "wide": "0dc7fa810f623912"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ja_awesome": {
+   "run": "52952977270",
+   "at": "2026-12-31T11:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "07e2ca841661d857",
+    "wide": "ff2631bda634760b"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
+  "t2s_ja_backtosquareone": {
+   "run": "52952977270",
+   "at": "2026-12-31T11:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "5155da3ee4344597",
+    "wide": "971083c12efd2dd8"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_ja_basic": {
    "run": "52945775750",
    "at": "2026-12-31T10:47Z",
@@ -35393,20 +35441,38 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_ja_beatsme": {
+   "run": "52952977270",
+   "at": "2026-12-31T11:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "98d6bfd90cd39efa",
+    "wide": "a6fcbb17c5d95658"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
   "t2s_ja_beef": {
-   "run": "52945775750",
-   "at": "2026-12-31T10:47Z",
+   "run": "52952977270",
+   "at": "2026-12-31T11:45Z",
    "score": {
     "wide": 100.0
    },
    "sha": {
-    "wide": "9e091d9bec067a4c"
+    "wide": "e7280aefc67b3620"
    },
    "why": [
     "short: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_ja_bet": {
    "run": "52945775750",
@@ -35439,19 +35505,37 @@
    "tries": 0
   },
   "t2s_ja_bussin": {
-   "run": "52945775750",
-   "at": "2026-12-31T10:47Z",
+   "run": "52952977270",
+   "at": "2026-12-31T11:45Z",
    "score": {
+    "short": 100.0,
     "wide": 100.0
    },
    "sha": {
-    "wide": "ccd8c4bef1131f22"
+    "short": "cf143d8f56043b46",
+    "wide": "8a1d5df3415edbe3"
    },
-   "why": [
-    "short: no render"
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
    ],
-   "state": "failed",
    "tries": 1
+  },
+  "t2s_ja_bytheway": {
+   "run": "52952977270",
+   "at": "2026-12-31T11:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "c95f6d856d710dc2",
+    "wide": "b249489aa233e6d0"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
   },
   "t2s_ja_imdead": {
    "run": "52938455448",
