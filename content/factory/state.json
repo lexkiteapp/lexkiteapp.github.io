@@ -193,7 +193,7 @@
   "mcq:adjectives-very-a1#0": 2,
   "mcq:past-perfect-continuous-b1#1": 2,
   "mcq:quantity-adjective-comparison-c1#0": 2,
-  "mcq:register-phrasal-idiom-c1#0": 1,
+  "mcq:register-phrasal-idiom-c1#0": 2,
   "mcq:comparing-a2#0": 2,
   "mcq:word-formation-creative-c2#0": 2,
   "mcq:noun-phrases-articles-b2#0": 2,
@@ -220,7 +220,7 @@
   "mcq:formal-linkers-c1#2": 2,
   "mcq:quantity-advanced#2": 2,
   "mcq:present-simple#3": 2,
-  "mcq:modal-nuance-c1#1": 1,
+  "mcq:modal-nuance-c1#1": 2,
   "mcq:articles-generic-names-c2#2": 2,
   "mcq:questions#1": 2,
   "mcq:verb-complementation-c1#0": 2,
@@ -256,7 +256,7 @@
   "mcq:ed-s-endings#1": 2,
   "mcq:noun-plurals#1": 2,
   "mcq:information-packaging-c2#3": 2,
-  "mcq:conditionals-nuance-c2#1": 1,
+  "mcq:conditionals-nuance-c2#1": 2,
   "mcq:information-packaging-c2#1": 2,
   "mcq:must-have-to-should-a2#2": 2,
   "mcq:literary-relative-comparison-c2#3": 2,
@@ -288,12 +288,12 @@
   "mcq:may-might-possibility#1": 1,
   "mcq:subject-verb-agreement#2": 1,
   "mcq:nouns#3": 1,
-  "mcq:parallel-structure#3": 1,
+  "mcq:parallel-structure#3": 2,
   "mcq:past-continuous#2": 1,
-  "mcq:present-simple#1": 1,
-  "mcq:modals-deduction#1": 1,
+  "mcq:present-simple#1": 2,
+  "mcq:modals-deduction#1": 2,
   "mcq:pronouns-a1#1": 2,
-  "mcq:passive-voice#1": 1,
+  "mcq:passive-voice#1": 2,
   "mcq:ellipsis-punctuation-parallel-c1#2": 2,
   "mcq:as-if-unreal-past#3": 1,
   "mcq:ellipsis-substitution-c2#3": 2,
@@ -302,12 +302,23 @@
   "mcq:numbers-dates-times-a1#2": 2,
   "mcq:can-a1#1": 1,
   "mcq:past-continuous-stative-a2#1": 1,
-  "mcq:future-in-past#3": 1,
+  "mcq:future-in-past#3": 2,
   "mcq:imperatives-suggestions#3": 1,
   "mcq:past-perfect-continuous#2": 1,
   "mcq:linking-events-a2#2": 1,
   "mcq:discourse-register-c2#2": 1,
-  "mcq:concessive-advanced-c1#1": 1
+  "mcq:concessive-advanced-c1#1": 1,
+  "mcq:punctuation#3": 1,
+  "mcq:past-perfect-continuous#1": 1,
+  "mcq:purpose-result#1": 1,
+  "mcq:relative-quantifiers-c1#1": 1,
+  "mcq:tense-nuance-c1#3": 1,
+  "mcq:adverbs-position#3": 1,
+  "mcq:phrasal-verbs-grammar#1": 1,
+  "mcq:ellipsis-substitution-c2#2": 1,
+  "mcq:inversion-range-c2#2": 1,
+  "mcq:formal-linkers-c1#1": 1,
+  "mcq:precision-genre-c2#1": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -501,6 +512,12 @@
   },
   {
    "at": "2026-12-30",
+   "accepted": {
+    "grammar/mcq": 0
+   }
+  },
+  {
+   "at": "2026-12-31",
    "accepted": {
     "grammar/mcq": 0
    }
