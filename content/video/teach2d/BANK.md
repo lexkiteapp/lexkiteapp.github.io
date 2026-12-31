@@ -2367,7 +2367,7 @@
 | t2s_ja_backonmyfeet | 100.0 | 100.0 | banked | 52960136914 |
 | t2s_ja_backtosquareone | 100.0 | 100.0 | banked | 52952977270 |
 | t2s_ja_ballparkfigure | 100.0 | 100.0 | banked | 52973494054 |
-| t2s_ja_banger | – | – | red ×2: short: no render; wide: no render | 52979318027 |
+| t2s_ja_banger | – | – | red ×3: short: no render; wide: no render | 52979318027 |
 | t2s_ja_basic | 100.0 | 100.0 | banked | 52945775750 |
 | t2s_ja_beatsme | 100.0 | 100.0 | banked | 52952977270 |
 | t2s_ja_beef | – | 100.0 | red ×2: short: no render | 52952977270 |
@@ -2381,7 +2381,7 @@
 | t2s_ja_blooper | 100.0 | 100.0 | banked | 52967465441 |
 | t2s_ja_blowafuse | 100.0 | 100.0 | banked | 52945775750 |
 | t2s_ja_boredstiff | 100.0 | 100.0 | banked | 52967465441 |
-| t2s_ja_brainrot | – | 100.0 | red ×2: short: no render | 52979318027 |
+| t2s_ja_brainrot | – | 100.0 | red ×3: short: no render | 52979318027 |
 | t2s_ja_bummedout | 100.0 | 100.0 | banked | 52979318027 |
 | t2s_ja_bundleup | 100.0 | 100.0 | banked | 52973494054 |
 | t2s_ja_burnedout | 100.0 | 100.0 | banked | 52960136914 |
@@ -2393,7 +2393,7 @@
 | t2s_ja_cheatday | 100.0 | 100.0 | banked | 52967465441 |
 | t2s_ja_cheesy | 100.0 | 100.0 | banked | 52979318027 |
 | t2s_ja_circleback | 100.0 | 100.0 | banked | 52979318027 |
-| t2s_ja_clapback | – | – | red ×1: short: no render; wide: no render | 52979318027 |
+| t2s_ja_clapback | – | – | red ×2: short: no render; wide: no render | 52979318027 |
 | t2s_ja_cool | 100.0 | 100.0 | banked | 52960136914 |
 | t2s_ja_countmein | 100.0 | 100.0 | banked | 52973494054 |
 | t2s_ja_dressedtoimpress | 100.0 | 100.0 | banked | 52967465441 |
