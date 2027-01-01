@@ -2521,7 +2521,7 @@
 | t2s_ko_cram | 100.0 | 100.0 | banked | 53091625692 |
 | t2s_ko_crushingit | 100.0 | 100.0 | banked | 53091625692 |
 | t2s_ko_cutmesomeslack | 100.0 | 100.0 | banked | 53086513295 |
-| t2s_ko_doomscroll | – | 100.0 | red ×1: short: no render | 53091625692 |
+| t2s_ko_doomscroll | – | 100.0 | red ×2: short: no render | 53091625692 |
 | t2s_ko_drama | 100.0 | 100.0 | banked | 53081214328 |
 | t2s_ko_dressedtoimpress | 100.0 | 100.0 | banked | 53052725382 |
 | t2s_ko_drip | 100.0 | 100.0 | banked | 53070874271 |
