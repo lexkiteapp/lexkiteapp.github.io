@@ -41154,6 +41154,108 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_ru_aesthetic": {
+   "run": "53194694791",
+   "at": "2027-01-01T20:57Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_ru_basic": {
+   "run": "53194694791",
+   "at": "2027-01-01T20:57Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "f3b856ce7bc5f7a7",
+    "wide": "f5fae38342b8b79a"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ru_beef": {
+   "run": "53194694791",
+   "at": "2027-01-01T20:57Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "45924879c9ff8950"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_ru_bet": {
+   "run": "53194694791",
+   "at": "2027-01-01T20:57Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "d332cfc1b15eae1d",
+    "wide": "253728a98e246eb9"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ru_blowafuse": {
+   "run": "53194694791",
+   "at": "2027-01-01T20:57Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "37a07555427deed1",
+    "wide": "12d1065f38c995a7"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ru_bussin": {
+   "run": "53194694791",
+   "at": "2027-01-01T20:57Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "55a72a942e7e80b8"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_ru_imdead": {
+   "run": "53194694791",
+   "at": "2027-01-01T20:57Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "2b5ecd26ebc5ba11",
+    "wide": "4706b8cafeb880c8"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
   "t2s_ru_nocap": {
    "run": "53189562325",
    "at": "2027-01-01T20:22Z",
@@ -41164,6 +41266,21 @@
    "sha": {
     "short": "9a3343a293edccce",
     "wide": "a6ef1578c940c73a"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ru_salty": {
+   "run": "53194694791",
+   "at": "2027-01-01T20:57Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "26f776844307b1ad",
+    "wide": "6979d5a94f0a6441"
    },
    "why": [],
    "state": "banked",
