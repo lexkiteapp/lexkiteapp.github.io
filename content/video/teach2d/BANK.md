@@ -2626,7 +2626,7 @@
 | t2s_pigout | 100.0 | 100.0 | banked | 46280020668 |
 | t2s_playitbyear | 100.0 | 100.0 | banked | 47125646454 |
 | t2s_popquiz | 100.0 | 100.0 | banked | 46873636249 |
-| t2s_pt_aesthetic | – | – | red ×2: short: no render; wide: no render | 53123894892 |
+| t2s_pt_aesthetic | – | – | red ×3: short: no render; wide: no render | 53123894892 |
 | t2s_pt_afk | 100.0 | 100.0 | banked | 53118124290 |
 | t2s_pt_anytime | 100.0 | 100.0 | banked | 53118124290 |
 | t2s_pt_armandaleg | 100.0 | 100.0 | banked | 53123894892 |
@@ -2634,9 +2634,9 @@
 | t2s_pt_backtosquareone | 100.0 | 100.0 | banked | 53123894892 |
 | t2s_pt_basic | 100.0 | 100.0 | banked | 53118124290 |
 | t2s_pt_beatsme | 100.0 | 100.0 | banked | 53123894892 |
-| t2s_pt_beef | – | 100.0 | red ×2: short: no render; wide: duplicate video | 53123894892 |
+| t2s_pt_beef | – | 100.0 | red ×3: short: no render; wide: duplicate video | 53123894892 |
 | t2s_pt_bet | 100.0 | 100.0 | banked | 53118124290 |
-| t2s_pt_bussin | – | 100.0 | red ×2: short: no render | 53123894892 |
+| t2s_pt_bussin | – | 100.0 | red ×3: short: no render | 53123894892 |
 | t2s_pt_bytheway | 100.0 | 100.0 | banked | 53123894892 |
 | t2s_pt_imdead | 100.0 | 100.0 | banked | 53110543397 |
 | t2s_pt_nocap | 100.0 | 100.0 | banked | 53110543397 |
