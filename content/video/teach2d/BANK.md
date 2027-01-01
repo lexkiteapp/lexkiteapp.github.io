@@ -2552,7 +2552,7 @@
 | t2s_ko_justkidding | 100.0 | 100.0 | banked | 53076760376 |
 | t2s_ko_lame | 100.0 | 100.0 | banked | 53098904673 |
 | t2s_ko_legit | 100.0 | 100.0 | banked | 53086513295 |
-| t2s_ko_lowblow | – | 100.0 | red ×1: short: no render | 53110543397 |
+| t2s_ko_lowblow | – | 100.0 | red ×2: short: no render | 53110543397 |
 | t2s_ko_makesnosense | 100.0 | 100.0 | banked | 53110543397 |
 | t2s_ko_ngl | 100.0 | 100.0 | banked | 53104248572 |
 | t2s_ko_nocap | 100.0 | 100.0 | banked | 53034373828 |
