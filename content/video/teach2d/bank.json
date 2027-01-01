@@ -39461,6 +39461,111 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_pt_aesthetic": {
+   "run": "53118124290",
+   "at": "2027-01-01T10:00Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_pt_afk": {
+   "run": "53118124290",
+   "at": "2027-01-01T10:00Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "1c69321f009eca42",
+    "wide": "35f3b68b85bb72d6"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
+  "t2s_pt_anytime": {
+   "run": "53118124290",
+   "at": "2027-01-01T10:00Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "7a289be8ec97d85d",
+    "wide": "be3ad6bcdd7c6fef"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_pt_basic": {
+   "run": "53118124290",
+   "at": "2027-01-01T10:00Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "585ddc71e9c61b76",
+    "wide": "6f2665486e8a1362"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_pt_beef": {
+   "run": "53118124290",
+   "at": "2027-01-01T10:00Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "0d14270eb6502e47"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_pt_bet": {
+   "run": "53118124290",
+   "at": "2027-01-01T10:00Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "9df65503a3b62f5a",
+    "wide": "80197db6788f034a"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_pt_bussin": {
+   "run": "53118124290",
+   "at": "2027-01-01T10:00Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "f41ecb496a786f13"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
   "t2s_pt_imdead": {
    "run": "53110543397",
    "at": "2027-01-01T08:52Z",
@@ -39486,6 +39591,21 @@
    "sha": {
     "short": "2e962653de8e90c7",
     "wide": "84c69d724ecef862"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_pt_pigout": {
+   "run": "53118124290",
+   "at": "2027-01-01T10:00Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "573c7ce9559b0c57",
+    "wide": "0dc830faf3f6cccd"
    },
    "why": [],
    "state": "banked",
