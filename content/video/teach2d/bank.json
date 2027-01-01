@@ -41155,8 +41155,8 @@
    "tries": 0
   },
   "t2s_ru_aesthetic": {
-   "run": "53194694791",
-   "at": "2027-01-01T20:57Z",
+   "run": "53199705914",
+   "at": "2027-01-01T21:52Z",
    "score": {},
    "sha": {},
    "why": [
@@ -41164,7 +41164,70 @@
     "wide: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
+  },
+  "t2s_ru_afk": {
+   "run": "53199705914",
+   "at": "2027-01-01T21:52Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "5b908b23200ec2a0",
+    "wide": "fff9ee97f692b249"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
+  "t2s_ru_anytime": {
+   "run": "53199705914",
+   "at": "2027-01-01T21:52Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "2178f78dcfdd113c",
+    "wide": "b9d7b4419fe098a7"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ru_armandaleg": {
+   "run": "53199705914",
+   "at": "2027-01-01T21:52Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "182491897e81fd33",
+    "wide": "c07af3c51073692b"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_ru_backtosquareone": {
+   "run": "53199705914",
+   "at": "2027-01-01T21:52Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "a72a2f8243ecc404",
+    "wide": "bddf3204cdba2468"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
   },
   "t2s_ru_basic": {
    "run": "53194694791",
@@ -41181,20 +41244,38 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_ru_beatsme": {
+   "run": "53199705914",
+   "at": "2027-01-01T21:52Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "358a0a62afdf81b8",
+    "wide": "cbc784bbe88d1115"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
   "t2s_ru_beef": {
-   "run": "53194694791",
-   "at": "2027-01-01T20:57Z",
+   "run": "53199705914",
+   "at": "2027-01-01T21:52Z",
    "score": {
     "wide": 100.0
    },
    "sha": {
-    "wide": "45924879c9ff8950"
+    "wide": "9315e066cc855fb6"
    },
    "why": [
     "short: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_ru_bet": {
    "run": "53194694791",
@@ -41227,19 +41308,19 @@
    "tries": 0
   },
   "t2s_ru_bussin": {
-   "run": "53194694791",
-   "at": "2027-01-01T20:57Z",
+   "run": "53199705914",
+   "at": "2027-01-01T21:52Z",
    "score": {
     "wide": 100.0
    },
    "sha": {
-    "wide": "55a72a942e7e80b8"
+    "wide": "2daaa19c59757afb"
    },
    "why": [
     "short: no render"
    ],
    "state": "failed",
-   "tries": 1
+   "tries": 2
   },
   "t2s_ru_imdead": {
    "run": "53194694791",
