@@ -2507,7 +2507,7 @@
 | t2s_ko_cheerup | 100.0 | 100.0 | banked | 53086513295 |
 | t2s_ko_cheesy | 100.0 | 100.0 | banked | 53070874271 |
 | t2s_ko_chefskiss | 100.0 | 100.0 | banked | 53070874271 |
-| t2s_ko_chinup | – | – | red ×2: short: no render; wide: no render | 53104248572 |
+| t2s_ko_chinup | – | – | red ×3: short: no render; wide: no render | 53104248572 |
 | t2s_ko_chipin | 100.0 | 100.0 | banked | 53104248572 |
 | t2s_ko_circleback | 100.0 | 100.0 | banked | 53064805416 |
 | t2s_ko_clapback | – | – | red ×2: short: no render; wide: no render | 53076760376 |
@@ -2540,7 +2540,7 @@
 | t2s_ko_forsure | 100.0 | 100.0 | banked | 53098904673 |
 | t2s_ko_frenemy | 100.0 | 100.0 | banked | 53098904673 |
 | t2s_ko_fyi | 100.0 | 100.0 | banked | 53081214328 |
-| t2s_ko_gameplan | – | 100.0 | red ×1: short: no render | 53104248572 |
+| t2s_ko_gameplan | – | 100.0 | red ×2: short: no render | 53104248572 |
 | t2s_ko_gettheballrolling | 100.0 | 100.0 | banked | 53091625692 |
 | t2s_ko_goodasnew | 100.0 | 100.0 | banked | 53091625692 |
 | t2s_ko_hitthebooks | 100.0 | 100.0 | banked | 53104248572 |
