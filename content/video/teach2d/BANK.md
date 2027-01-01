@@ -2735,17 +2735,17 @@
 | t2s_rentfree | 100.0 | 100.0 | banked | 48909434545 |
 | t2s_roast | 100.0 | 100.0 | banked | 48678623579 |
 | t2s_rockit | 100.0 | 100.0 | banked | 46535785554 |
-| t2s_ru_aesthetic | – | – | red ×2: short: no render; wide: no render | 53199705914 |
+| t2s_ru_aesthetic | – | – | red ×3: short: no render; wide: no render | 53199705914 |
 | t2s_ru_afk | 100.0 | 100.0 | banked | 53199705914 |
 | t2s_ru_anytime | 100.0 | 100.0 | banked | 53199705914 |
 | t2s_ru_armandaleg | 100.0 | 100.0 | banked | 53199705914 |
 | t2s_ru_backtosquareone | 100.0 | 100.0 | banked | 53199705914 |
 | t2s_ru_basic | 100.0 | 100.0 | banked | 53194694791 |
 | t2s_ru_beatsme | 100.0 | 100.0 | banked | 53199705914 |
-| t2s_ru_beef | – | 100.0 | red ×2: short: no render | 53199705914 |
+| t2s_ru_beef | – | 100.0 | red ×3: short: no render | 53199705914 |
 | t2s_ru_bet | 100.0 | 100.0 | banked | 53194694791 |
 | t2s_ru_blowafuse | 100.0 | 100.0 | banked | 53194694791 |
-| t2s_ru_bussin | – | 100.0 | red ×2: short: no render | 53199705914 |
+| t2s_ru_bussin | – | 100.0 | red ×3: short: no render | 53199705914 |
 | t2s_ru_imdead | 100.0 | 100.0 | banked | 53194694791 |
 | t2s_ru_nocap | 100.0 | 100.0 | banked | 53189562325 |
 | t2s_ru_salty | 100.0 | 100.0 | banked | 53194694791 |
