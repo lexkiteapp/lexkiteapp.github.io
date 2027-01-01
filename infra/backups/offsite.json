@@ -5,10 +5,10 @@
   "repo": "mrquyenbkpro/lexkite-backup",
   "files": {
    "d1/lexkite-d1-main.bak.ndjson": {
-    "sha256": "92a70eebea5c4b5734a67bfd18a060d23a92ce9d918445a7fc1b22ce69274304",
-    "size": 6457607,
-    "src": "lexkite-d1-main-20261231.bak.ndjson",
-    "at": "2026-12-31T07:54:29.491Z"
+    "sha256": "2ab387fc01b941a60a53fbe07a83aa2525efc9a2f508bd69ae790c30d97fb03f",
+    "size": 6511064,
+    "src": "lexkite-d1-main-20270101.bak.ndjson",
+    "at": "2027-01-01T08:06:11.140Z"
    },
    "code/full.bundle": {
     "sha256": "d9675f68acb8eac05e429621b30675d80de758d5b48f8949eda0573659733db5",
@@ -3852,5 +3852,5 @@
    }
   }
  },
- "updated": "2026-12-31T07:54:29.949Z"
+ "updated": "2027-01-01T08:06:11.702Z"
 }
