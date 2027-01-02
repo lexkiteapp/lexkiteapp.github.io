@@ -50,6 +50,23 @@
      5
     ],
     "ipaAi": "e xeɾˈsi.o"
+   },
+   "exTr": {
+    "es": "Hago ejercicio todos los días.",
+    "en": "I do exercise every day.",
+    "vi": "Tôi tập thể dục mỗi ngày.",
+    "pt": "Faço exercício todos os dias.",
+    "fr": "Je fais de l'exercice tous les jours.",
+    "de": "Ich mache jeden Tag Sport.",
+    "id": "Saya berolahraga setiap hari.",
+    "th": "ฉันออกกำลังกายทุกวัน",
+    "zh": "我每天都锻炼。",
+    "ja": "毎日運動しています。",
+    "ko": "저는 매일 운동합니다.",
+    "hi": "मैं हर दिन व्यायाम करता हूँ।",
+    "ar": "أمارس الرياضة كل يوم.",
+    "ru": "Я занимаюсь спортом каждый день.",
+    "tr": "Her gün egzersiz yapıyorum."
    }
   },
   {
@@ -92,6 +109,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El pájaro tiene un ala rota.",
+    "en": "The bird has a broken wing.",
+    "vi": "Con chim bị gãy một cánh.",
+    "pt": "O pássaro tem uma asa quebrada.",
+    "fr": "L'oiseau a une aile cassée.",
+    "de": "Der Vogel hat einen gebrochenen Flügel.",
+    "id": "Burung itu memiliki sayap yang patah.",
+    "th": "นกตัวนั้นมีปีกหักหนึ่งข้าง",
+    "zh": "这只鸟有一只翅膀断了。",
+    "ja": "その鳥は片方の翼が折れています。",
+    "ko": "그 새는 날개 하나가 부러져 있습니다.",
+    "hi": "पक्षी का एक पंख टूटा हुआ है।",
+    "ar": "لدى الطائر جناح مكسور.",
+    "ru": "У птицы сломано одно крыло.",
+    "tr": "Kuşun bir kanadı kırık."
    }
   },
   {
@@ -134,6 +168,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El jardín era un paraíso.",
+    "en": "The garden was a paradise.",
+    "vi": "Khu vườn từng là một thiên đường.",
+    "pt": "O jardim era um paraíso.",
+    "fr": "Le jardin était un paradis.",
+    "de": "Der Garten war ein Paradies.",
+    "id": "Taman itu adalah sebuah surga.",
+    "th": "สวนแห่งนั้นเคยเป็นดั่งสวรรค์",
+    "zh": "那座花园曾经是个天堂。",
+    "ja": "その庭は楽園でした。",
+    "ko": "그 정원은 낙원이었습니다.",
+    "hi": "बगीचा एक स्वर्ग था।",
+    "ar": "كانت الحديقة جنة.",
+    "ru": "Сад был раем.",
+    "tr": "Bahçe bir cennetti."
    }
   },
   {
@@ -174,6 +225,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El resultado fue negativo.",
+    "en": "The result was negative.",
+    "vi": "Kết quả là âm tính.",
+    "pt": "O resultado foi negativo.",
+    "fr": "Le résultat était négatif.",
+    "de": "Das Ergebnis war negativ.",
+    "id": "Hasilnya negatif.",
+    "th": "ผลลัพธ์เป็นลบ",
+    "zh": "结果是阴性的。",
+    "ja": "結果は陰性でした。",
+    "ko": "결과는 음성이었습니다.",
+    "hi": "परिणाम नकारात्मक था।",
+    "ar": "كانت النتيجة سلبية.",
+    "ru": "Результат был отрицательным.",
+    "tr": "Sonuç olumsuzdu."
    }
   },
   {
@@ -216,6 +284,23 @@
     ],
     "ipaAi": "iŋkluˈiɾ",
     "ipaEs": "inkluˈiɾ"
+   },
+   "exTr": {
+    "es": "Voy a incluir tu nombre en la lista.",
+    "en": "I will include your name in the list.",
+    "vi": "Tôi sẽ thêm tên bạn vào danh sách.",
+    "pt": "Vou incluir seu nome na lista.",
+    "fr": "Je vais inclure ton nom dans la liste.",
+    "de": "Ich werde deinen Namen in die Liste aufnehmen.",
+    "id": "Saya akan memasukkan namamu ke dalam daftar.",
+    "th": "ฉันจะใส่ชื่อของคุณลงในรายชื่อ",
+    "zh": "我会把你的名字加入名单。",
+    "ja": "あなたの名前をリストに入れます。",
+    "ko": "당신의 이름을 목록에 넣겠습니다.",
+    "hi": "मैं तुम्हारा नाम सूची में शामिल करूँगा।",
+    "ar": "سأدرج اسمك في القائمة.",
+    "ru": "Я включу твоё имя в список.",
+    "tr": "Adını listeye ekleyeceğim."
    }
   },
   {
@@ -259,6 +344,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El diamante es muy valioso.",
+    "en": "The diamond is very valuable.",
+    "vi": "Viên kim cương rất quý giá.",
+    "pt": "O diamante é muito valioso.",
+    "fr": "Le diamant est très précieux.",
+    "de": "Der Diamant ist sehr wertvoll.",
+    "id": "Berlian itu sangat berharga.",
+    "th": "เพชรเม็ดนั้นมีค่ามาก",
+    "zh": "这颗钻石非常珍贵。",
+    "ja": "そのダイヤモンドはとても貴重です。",
+    "ko": "그 다이아몬드는 매우 귀중합니다.",
+    "hi": "हीरा बहुत मूल्यवान है।",
+    "ar": "الألماس ثمين جدًا.",
+    "ru": "Алмаз очень ценен.",
+    "tr": "Elmas çok değerlidir."
    }
   },
   {
@@ -302,6 +404,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Mi carro está en el garaje.",
+    "en": "My car is in the garage.",
+    "vi": "Xe của tôi đang ở trong gara.",
+    "pt": "Meu carro está na garagem.",
+    "fr": "Ma voiture est dans le garage.",
+    "de": "Mein Auto steht in der Garage.",
+    "id": "Mobil saya ada di garasi.",
+    "th": "รถของฉันอยู่ในโรงรถ",
+    "zh": "我的车在车库里。",
+    "ja": "私の車はガレージにあります。",
+    "ko": "제 차는 차고에 있습니다.",
+    "hi": "मेरी कार गैरेज में है।",
+    "ar": "سيارتي في المرآب.",
+    "ru": "Моя машина в гараже.",
+    "tr": "Arabam garajda."
    }
   },
   {
@@ -343,6 +462,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Me apetece una taza de café.",
+    "en": "I feel like having a cup of coffee.",
+    "vi": "Tôi muốn uống một tách cà phê.",
+    "pt": "Estou com vontade de tomar uma xícara de café.",
+    "fr": "J'ai envie d'une tasse de café.",
+    "de": "Ich hätte gern eine Tasse Kaffee.",
+    "id": "Saya ingin minum secangkir kopi.",
+    "th": "ฉันอยากดื่มกาแฟสักถ้วย",
+    "zh": "我想喝一杯咖啡。",
+    "ja": "コーヒーを一杯飲みたいです。",
+    "ko": "커피 한 잔 마시고 싶습니다.",
+    "hi": "मुझे एक कप कॉफ़ी पीने का मन है।",
+    "ar": "أشعر برغبة في تناول فنجان من القهوة.",
+    "ru": "Мне хочется чашечку кофе.",
+    "tr": "Bir fincan kahve içmek istiyorum."
    }
   },
   {
@@ -385,6 +521,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Madrid es la capital de España.",
+    "en": "Madrid is the capital of Spain.",
+    "vi": "Madrid là thủ đô của Tây Ban Nha.",
+    "pt": "Madri é a capital da Espanha.",
+    "fr": "Madrid est la capitale de l'Espagne.",
+    "de": "Madrid ist die Hauptstadt Spaniens.",
+    "id": "Madrid adalah ibu kota Spanyol.",
+    "th": "มาดริดเป็นเมืองหลวงของสเปน",
+    "zh": "马德里是西班牙的首都。",
+    "ja": "マドリードはスペインの首都です。",
+    "ko": "마드리드는 스페인의 수도입니다.",
+    "hi": "मैड्रिड स्पेन की राजधानी है।",
+    "ar": "مدريد هي عاصمة إسبانيا.",
+    "ru": "Мадрид — столица Испании.",
+    "tr": "Madrid, İspanya'nın başkentidir."
    }
   },
   {
@@ -426,6 +579,23 @@
      5
     ],
     "ipaAi": "soljaˈɾjo"
+   },
+   "exTr": {
+    "es": "Se siente solitario en la ciudad.",
+    "en": "He feels lonely in the city.",
+    "vi": "Anh ấy cảm thấy cô đơn trong thành phố.",
+    "pt": "Ele se sente sozinho na cidade.",
+    "fr": "Il se sent seul dans la ville.",
+    "de": "Er fühlt sich in der Stadt einsam.",
+    "id": "Dia merasa kesepian di kota.",
+    "th": "เขารู้สึกโดดเดี่ยวในเมือง",
+    "zh": "他在城市里感到孤独。",
+    "ja": "彼は都会で寂しく感じています。",
+    "ko": "그는 도시에서 외로움을 느낍니다.",
+    "hi": "वह शहर में अकेला महसूस करता है।",
+    "ar": "يشعر بالوحدة في المدينة.",
+    "ru": "Он чувствует себя одиноким в городе.",
+    "tr": "Şehirde kendini yalnız hissediyor."
    }
   },
   {
@@ -468,6 +638,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El gato dio un salto.",
+    "en": "The cat made a jump.",
+    "vi": "Con mèo đã nhảy một cái.",
+    "pt": "O gato deu um salto.",
+    "fr": "Le chat a fait un bond.",
+    "de": "Die Katze machte einen Sprung.",
+    "id": "Kucing itu melompat.",
+    "th": "แมวตัวนั้นกระโดดขึ้น",
+    "zh": "猫跳了一下。",
+    "ja": "猫がジャンプしました。",
+    "ko": "고양이가 점프했습니다.",
+    "hi": "बिल्ली ने छलांग लगाई।",
+    "ar": "قفز القط قفزة.",
+    "ru": "Кот прыгнул.",
+    "tr": "Kedi zıpladı."
    }
   },
   {
@@ -511,6 +698,23 @@
      5
     ],
     "ipaAi": "puβliˈsiðað"
+   },
+   "exTr": {
+    "es": "La publicidad influye en nuestras decisiones.",
+    "en": "Advertising influences our decisions.",
+    "vi": "Quảng cáo ảnh hưởng đến quyết định của chúng ta.",
+    "pt": "A publicidade influencia nossas decisões.",
+    "fr": "La publicité influence nos décisions.",
+    "de": "Werbung beeinflusst unsere Entscheidungen.",
+    "id": "Iklan memengaruhi keputusan kita.",
+    "th": "การโฆษณามีอิทธิพลต่อการตัดสินใจของเรา",
+    "zh": "广告影响我们的决定。",
+    "ja": "広告は私たちの決定に影響を与えます。",
+    "ko": "광고는 우리의 결정에 영향을 미칩니다.",
+    "hi": "विज्ञापन हमारे निर्णयों को प्रभावित करता है।",
+    "ar": "تؤثر الإعلانات في قراراتنا.",
+    "ru": "Реклама влияет на наши решения.",
+    "tr": "Reklam kararlarımızı etkiler."
    }
   },
   {
@@ -551,6 +755,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Este trabajo es temporal.",
+    "en": "This job is temporary.",
+    "vi": "Công việc này là tạm thời.",
+    "pt": "Este trabalho é temporário.",
+    "fr": "Ce travail est temporaire.",
+    "de": "Diese Stelle ist befristet.",
+    "id": "Pekerjaan ini bersifat sementara.",
+    "th": "งานนี้เป็นงานชั่วคราว",
+    "zh": "这份工作是临时的。",
+    "ja": "この仕事は一時的です。",
+    "ko": "이 일은 임시직입니다.",
+    "hi": "यह नौकरी अस्थायी है।",
+    "ar": "هذه الوظيفة مؤقتة.",
+    "ru": "Эта работа временная.",
+    "tr": "Bu iş geçicidir."
    }
   },
   {
@@ -594,6 +815,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El dragón voló sobre el castillo.",
+    "en": "The dragon flew over the castle.",
+    "vi": "Con rồng bay qua lâu đài.",
+    "pt": "O dragão voou sobre o castelo.",
+    "fr": "Le dragon a survolé le château.",
+    "de": "Der Drache flog über das Schloss.",
+    "id": "Naga itu terbang di atas kastel.",
+    "th": "มังกรบินเหนือปราสาท",
+    "zh": "龙飞过城堡上空。",
+    "ja": "ドラゴンは城の上を飛びました。",
+    "ko": "용이 성 위를 날아갔습니다.",
+    "hi": "ड्रैगन महल के ऊपर से उड़ा।",
+    "ar": "طار التنين فوق القلعة.",
+    "ru": "Дракон пролетел над замком.",
+    "tr": "Ejderha kalenin üzerinden uçtu."
    }
   },
   {
@@ -635,6 +873,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Ella decidió fingir estar enferma.",
+    "en": "She decided to pretend to be sick.",
+    "vi": "Cô ấy quyết định giả vờ bị ốm.",
+    "pt": "Ela decidiu fingir que estava doente.",
+    "fr": "Elle a décidé de faire semblant d'être malade.",
+    "de": "Sie beschloss, so zu tun, als wäre sie krank.",
+    "id": "Dia memutuskan untuk berpura-pura sakit.",
+    "th": "เธอตัดสินใจแกล้งทำเป็นป่วย",
+    "zh": "她决定装病。",
+    "ja": "彼女は病気のふりをすることにしました。",
+    "ko": "그녀는 아픈 척하기로 결정했습니다.",
+    "hi": "उसने बीमार होने का नाटक करने का फैसला किया।",
+    "ar": "قررت أن تتظاهر بأنها مريضة.",
+    "ru": "Она решила притвориться больной.",
+    "tr": "Hasta numarası yapmaya karar verdi."
    }
   },
   {
@@ -675,6 +930,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El paisaje es muy atractivo.",
+    "en": "The landscape is very attractive.",
+    "vi": "Phong cảnh rất hấp dẫn.",
+    "pt": "A paisagem é muito atraente.",
+    "fr": "Le paysage est très attrayant.",
+    "de": "Die Landschaft ist sehr reizvoll.",
+    "id": "Pemandangannya sangat menarik.",
+    "th": "ทิวทัศน์สวยงามน่าดึงดูดมาก",
+    "zh": "风景非常迷人。",
+    "ja": "景色はとても魅力的です。",
+    "ko": "풍경이 매우 매력적입니다.",
+    "hi": "दृश्य बहुत आकर्षक है।",
+    "ar": "المنظر الطبيعي جذاب جدًا.",
+    "ru": "Пейзаж очень привлекателен.",
+    "tr": "Manzara çok çekicidir."
    }
   },
   {
@@ -717,6 +989,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Necesito una barra para colgar la ropa.",
+    "en": "I need a bar to hang the clothes.",
+    "vi": "Tôi cần một thanh để treo quần áo.",
+    "pt": "Preciso de uma barra para pendurar as roupas.",
+    "fr": "J'ai besoin d'une barre pour suspendre les vêtements.",
+    "de": "Ich brauche eine Stange, um die Kleidung aufzuhängen.",
+    "id": "Saya membutuhkan sebatang palang untuk menggantung pakaian.",
+    "th": "ฉันต้องการราวสำหรับแขวนเสื้อผ้า",
+    "zh": "我需要一根杆子来挂衣服。",
+    "ja": "服をかけるためのバーが必要です。",
+    "ko": "옷을 걸 막대가 필요합니다.",
+    "hi": "मुझे कपड़े टांगने के लिए एक छड़ चाहिए।",
+    "ar": "أحتاج إلى قضيب لتعليق الملابس.",
+    "ru": "Мне нужна перекладина, чтобы повесить одежду.",
+    "tr": "Giysileri asmak için bir çubuğa ihtiyacım var."
    }
   },
   {
@@ -757,6 +1046,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Tengo quince años.",
+    "en": "I am fifteen years old.",
+    "vi": "Tôi mười lăm tuổi.",
+    "pt": "Tenho quinze anos.",
+    "fr": "J'ai quinze ans.",
+    "de": "Ich bin fünfzehn Jahre alt.",
+    "id": "Umur saya lima belas tahun.",
+    "th": "ฉันอายุสิบห้าปี",
+    "zh": "我十五岁。",
+    "ja": "私は十五歳です。",
+    "ko": "저는 열다섯 살입니다.",
+    "hi": "मैं पंद्रह साल का हूँ।",
+    "ar": "عمري خمسة عشر عامًا.",
+    "ru": "Мне пятнадцать лет.",
+    "tr": "On beş yaşındayım."
    }
   },
   {
@@ -799,6 +1105,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El muro necesita una reparación.",
+    "en": "The wall needs repair.",
+    "vi": "Bức tường cần được sửa chữa.",
+    "pt": "A parede precisa de reparo.",
+    "fr": "Le mur a besoin d'être réparé.",
+    "de": "Die Mauer muss repariert werden.",
+    "id": "Dinding itu perlu diperbaiki.",
+    "th": "กำแพงต้องได้รับการซ่อมแซม",
+    "zh": "这面墙需要修理。",
+    "ja": "その壁は修理が必要です。",
+    "ko": "그 벽은 수리가 필요합니다.",
+    "hi": "दीवार की मरम्मत की आवश्यकता है।",
+    "ar": "يحتاج الجدار إلى إصلاح.",
+    "ru": "Стена нуждается в ремонте.",
+    "tr": "Duvarın tamire ihtiyacı var."
    }
   },
   {
@@ -840,6 +1163,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Las estrellas lucen en el cielo.",
+    "en": "The stars shine in the sky.",
+    "vi": "Những ngôi sao tỏa sáng trên bầu trời.",
+    "pt": "As estrelas brilham no céu.",
+    "fr": "Les étoiles brillent dans le ciel.",
+    "de": "Die Sterne leuchten am Himmel.",
+    "id": "Bintang-bintang bersinar di langit.",
+    "th": "ดวงดาวส่องแสงบนท้องฟ้า",
+    "zh": "星星在天空中闪耀。",
+    "ja": "星が空で輝いています。",
+    "ko": "별들이 하늘에서 빛나고 있습니다.",
+    "hi": "तारे आकाश में चमकते हैं।",
+    "ar": "تلمع النجوم في السماء.",
+    "ru": "Звёзды сияют в небе.",
+    "tr": "Yıldızlar gökyüzünde parlıyor."
    }
   },
   {
@@ -882,6 +1222,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Mi prima vive en México.",
+    "en": "My cousin lives in Mexico.",
+    "vi": "Cô em họ của tôi sống ở Mexico.",
+    "pt": "Minha prima vive no México.",
+    "fr": "Ma cousine vit au Mexique.",
+    "de": "Meine Cousine lebt in Mexiko.",
+    "id": "Sepupu perempuan saya tinggal di Meksiko.",
+    "th": "ลูกพี่ลูกน้องผู้หญิงของฉันอาศัยอยู่ในเม็กซิโก",
+    "zh": "我的表亲住在墨西哥。",
+    "ja": "私のいとこはメキシコに住んでいます。",
+    "ko": "제 사촌은 멕시코에 삽니다.",
+    "hi": "मेरी चचेरी बहन मेक्सिको में रहती है।",
+    "ar": "تعيش ابنة عمي في المكسيك.",
+    "ru": "Моя двоюродная сестра живёт в Мексике.",
+    "tr": "Kuzenim Meksika'da yaşıyor."
    }
   },
   {
@@ -926,6 +1283,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "ɲiˈɲe.ɾa"
+   },
+   "exTr": {
+    "es": "Contraté una niñera para cuidar a mis hijos.",
+    "en": "I hired a nanny to take care of my children.",
+    "vi": "Tôi đã thuê một bảo mẫu để chăm sóc các con tôi.",
+    "pt": "Contratei uma babá para cuidar dos meus filhos.",
+    "fr": "J'ai engagé une nounou pour s'occuper de mes enfants.",
+    "de": "Ich habe ein Kindermädchen eingestellt, um auf meine Kinder aufzupassen.",
+    "id": "Saya mempekerjakan seorang pengasuh untuk merawat anak-anak saya.",
+    "th": "ฉันจ้างพี่เลี้ยงเด็กมาดูแลลูก ๆ ของฉัน",
+    "zh": "我雇了一位保姆来照顾我的孩子。",
+    "ja": "子供たちの世話をするためにベビーシッターを雇いました。",
+    "ko": "아이들을 돌보기 위해 보모를 고용했습니다.",
+    "hi": "मैंने अपने बच्चों की देखभाल के लिए एक आया रखी।",
+    "ar": "وظفت مربية لرعاية أطفالي.",
+    "ru": "Я нанял няню, чтобы она присматривала за моими детьми.",
+    "tr": "Çocuklarıma bakması için bir dadı tuttum."
    }
   },
   {
@@ -968,6 +1342,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Compré un producto nuevo.",
+    "en": "I bought a new product.",
+    "vi": "Tôi đã mua một sản phẩm mới.",
+    "pt": "Comprei um produto novo.",
+    "fr": "J'ai acheté un nouveau produit.",
+    "de": "Ich habe ein neues Produkt gekauft.",
+    "id": "Saya membeli produk baru.",
+    "th": "ฉันซื้อผลิตภัณฑ์ใหม่หนึ่งชิ้น",
+    "zh": "我买了一个新产品。",
+    "ja": "新しい商品を買いました。",
+    "ko": "새 제품을 샀습니다.",
+    "hi": "मैंने एक नया उत्पाद खरीदा।",
+    "ar": "اشتريت منتجًا جديدًا.",
+    "ru": "Я купил новый продукт.",
+    "tr": "Yeni bir ürün satın aldım."
    }
   },
   {
@@ -1010,6 +1401,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Le di un abrazo a mi amiga.",
+    "en": "I gave my friend a hug.",
+    "vi": "Tôi đã ôm cô bạn của mình.",
+    "pt": "Dei um abraço na minha amiga.",
+    "fr": "J'ai fait un câlin à mon amie.",
+    "de": "Ich habe meine Freundin umarmt.",
+    "id": "Saya memeluk teman perempuan saya.",
+    "th": "ฉันกอดเพื่อนผู้หญิงของฉัน",
+    "zh": "我拥抱了我的朋友。",
+    "ja": "女友達を抱きしめました。",
+    "ko": "친구를 안아 주었습니다.",
+    "hi": "मैंने अपनी दोस्त को गले लगाया।",
+    "ar": "عانقت صديقتي.",
+    "ru": "Я обнял свою подругу.",
+    "tr": "Arkadaşıma sarıldım."
    }
   },
   {
@@ -1051,6 +1459,23 @@
      5
     ],
     "ipaAi": "in.teɾ.naˈsjal"
+   },
+   "exTr": {
+    "es": "La empresa es internacional.",
+    "en": "The company is international.",
+    "vi": "Công ty này là công ty quốc tế.",
+    "pt": "A empresa é internacional.",
+    "fr": "L'entreprise est internationale.",
+    "de": "Das Unternehmen ist international.",
+    "id": "Perusahaan itu bersifat internasional.",
+    "th": "บริษัทนี้เป็นบริษัทระดับนานาชาติ",
+    "zh": "这家公司是跨国公司。",
+    "ja": "その会社は国際的です。",
+    "ko": "그 회사는 국제적입니다.",
+    "hi": "कंपनी अंतरराष्ट्रीय है।",
+    "ar": "الشركة دولية.",
+    "ru": "Компания международная.",
+    "tr": "Şirket uluslararasıdır."
    }
   },
   {
@@ -1093,6 +1518,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Quiero un trozo de pastel.",
+    "en": "I want a piece of cake.",
+    "vi": "Tôi muốn một miếng bánh.",
+    "pt": "Quero um pedaço de bolo.",
+    "fr": "Je veux un morceau de gâteau.",
+    "de": "Ich möchte ein Stück Kuchen.",
+    "id": "Saya ingin sepotong kue.",
+    "th": "ฉันต้องการเค้กหนึ่งชิ้น",
+    "zh": "我想要一块蛋糕。",
+    "ja": "ケーキが一切れ欲しいです。",
+    "ko": "케이크 한 조각을 원합니다.",
+    "hi": "मुझे केक का एक टुकड़ा चाहिए।",
+    "ar": "أريد قطعة من الكعكة.",
+    "ru": "Я хочу кусок торта.",
+    "tr": "Bir dilim pasta istiyorum."
    }
   },
   {
@@ -1133,6 +1575,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Voy a repetir la canción.",
+    "en": "I'm going to repeat the song.",
+    "vi": "Tôi sẽ hát lại bài hát.",
+    "pt": "Vou repetir a música.",
+    "fr": "Je vais répéter la chanson.",
+    "de": "Ich werde das Lied wiederholen.",
+    "id": "Saya akan mengulangi lagu itu.",
+    "th": "ฉันจะร้องเพลงนั้นซ้ำ",
+    "zh": "我要再唱一遍这首歌。",
+    "ja": "その歌をもう一度歌います。",
+    "ko": "그 노래를 다시 부르겠습니다.",
+    "hi": "मैं गाना फिर से गाऊँगा।",
+    "ar": "سأكرر الأغنية.",
+    "ru": "Я повторю песню.",
+    "tr": "Şarkıyı tekrarlayacağım."
    }
   },
   {
@@ -1173,6 +1632,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Es una idea razonable.",
+    "en": "It's a reasonable idea.",
+    "vi": "Đó là một ý tưởng hợp lý.",
+    "pt": "É uma ideia razoável.",
+    "fr": "C'est une idée raisonnable.",
+    "de": "Das ist eine vernünftige Idee.",
+    "id": "Itu adalah ide yang masuk akal.",
+    "th": "นั่นเป็นความคิดที่สมเหตุสมผล",
+    "zh": "这是一个合理的想法。",
+    "ja": "それは妥当な考えです。",
+    "ko": "그것은 합리적인 생각입니다.",
+    "hi": "यह एक उचित विचार है।",
+    "ar": "إنها فكرة معقولة.",
+    "ru": "Это разумная идея.",
+    "tr": "Bu mantıklı bir fikir."
    }
   },
   {
@@ -1217,6 +1693,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "βe.sinˈdaɾjo"
+   },
+   "exTr": {
+    "es": "Vivo en un vecindario tranquilo.",
+    "en": "I live in a quiet neighborhood.",
+    "vi": "Tôi sống trong một khu phố yên tĩnh.",
+    "pt": "Moro em um bairro tranquilo.",
+    "fr": "Je vis dans un quartier calme.",
+    "de": "Ich wohne in einer ruhigen Nachbarschaft.",
+    "id": "Saya tinggal di lingkungan yang tenang.",
+    "th": "ฉันอาศัยอยู่ในย่านที่เงียบสงบ",
+    "zh": "我住在一个安静的社区。",
+    "ja": "静かな住宅地に住んでいます。",
+    "ko": "조용한 동네에 살고 있습니다.",
+    "hi": "मैं एक शांत मोहल्ले में रहता हूँ।",
+    "ar": "أعيش في حي هادئ.",
+    "ru": "Я живу в тихом районе.",
+    "tr": "Sakin bir mahallede yaşıyorum."
    }
   },
   {
@@ -1260,6 +1753,23 @@
      5
     ],
     "ipaAi": "peɾ.so.na.liˈðað"
+   },
+   "exTr": {
+    "es": "Su personalidad es muy amable.",
+    "en": "His personality is very friendly.",
+    "vi": "Tính cách của anh ấy rất thân thiện.",
+    "pt": "A personalidade dele é muito amigável.",
+    "fr": "Sa personnalité est très amicale.",
+    "de": "Seine Persönlichkeit ist sehr freundlich.",
+    "id": "Kepribadiannya sangat ramah.",
+    "th": "บุคลิกของเขาเป็นมิตรมาก",
+    "zh": "他的性格非常友好。",
+    "ja": "彼の性格はとても親しみやすいです。",
+    "ko": "그의 성격은 매우 친근합니다.",
+    "hi": "उसका व्यक्तित्व बहुत मिलनसार है।",
+    "ar": "شخصيته ودودة جدًا.",
+    "ru": "У него очень дружелюбный характер.",
+    "tr": "Kişiliği çok arkadaş canlısıdır."
    }
   },
   {
@@ -1303,6 +1813,23 @@
      5
     ],
     "ipaAi": "sjuðaˈna.o"
+   },
+   "exTr": {
+    "es": "El ciudadano votó en las elecciones.",
+    "en": "The citizen voted in the elections.",
+    "vi": "Người công dân đã bỏ phiếu trong cuộc bầu cử.",
+    "pt": "O cidadão votou nas eleições.",
+    "fr": "Le citoyen a voté aux élections.",
+    "de": "Der Bürger hat bei den Wahlen abgestimmt.",
+    "id": "Warga itu memberikan suara dalam pemilihan.",
+    "th": "พลเมืองคนนั้นลงคะแนนในการเลือกตั้ง",
+    "zh": "这位公民在选举中投了票。",
+    "ja": "その市民は選挙で投票しました。",
+    "ko": "그 시민은 선거에서 투표했습니다.",
+    "hi": "नागरिक ने चुनावों में मतदान किया।",
+    "ar": "صوّت المواطن في الانتخابات.",
+    "ru": "Гражданин проголосовал на выборах.",
+    "tr": "Vatandaş seçimlerde oy kullandı."
    }
   },
   {
@@ -1344,6 +1871,23 @@
      5
     ],
     "ipaAi": "desafortunadaˈmente"
+   },
+   "exTr": {
+    "es": "Desafortunadamente, no pudimos ir al concierto.",
+    "en": "Unfortunately, we couldn't go to the concert.",
+    "vi": "Thật không may, chúng tôi không thể đi xem buổi hòa nhạc.",
+    "pt": "Infelizmente, não pudemos ir ao concerto.",
+    "fr": "Malheureusement, nous n'avons pas pu aller au concert.",
+    "de": "Leider konnten wir nicht zum Konzert gehen.",
+    "id": "Sayangnya, kami tidak bisa pergi ke konser.",
+    "th": "น่าเสียดายที่เราไปคอนเสิร์ตไม่ได้",
+    "zh": "不幸的是，我们没能去听音乐会。",
+    "ja": "残念ながら、コンサートに行けませんでした。",
+    "ko": "안타깝게도 콘서트에 갈 수 없었습니다.",
+    "hi": "दुर्भाग्य से, हम संगीत कार्यक्रम में नहीं जा सके।",
+    "ar": "للأسف، لم نتمكن من الذهاب إلى الحفل الموسيقي.",
+    "ru": "К сожалению, мы не смогли пойти на концерт.",
+    "tr": "Ne yazık ki konsere gidemedik."
    }
   },
   {
@@ -1386,6 +1930,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Mi hermana toca la guitarra.",
+    "en": "My sister plays the guitar.",
+    "vi": "Chị gái tôi chơi đàn ghi-ta.",
+    "pt": "Minha irmã toca guitarra.",
+    "fr": "Ma sœur joue de la guitare.",
+    "de": "Meine Schwester spielt Gitarre.",
+    "id": "Kakak perempuan saya bermain gitar.",
+    "th": "พี่สาวของฉันเล่นกีตาร์",
+    "zh": "我姐姐弹吉他。",
+    "ja": "姉はギターを弾きます。",
+    "ko": "제 자매는 기타를 칩니다.",
+    "hi": "मेरी बहन गिटार बजाती है।",
+    "ar": "تعزف أختي على الغيتار.",
+    "ru": "Моя сестра играет на гитаре.",
+    "tr": "Kız kardeşim gitar çalıyor."
    }
   },
   {
@@ -1429,6 +1990,23 @@
      5
     ],
     "ipaAi": "es.tɾaˈxe.ɣja"
+   },
+   "exTr": {
+    "es": "Necesitamos una buena estrategia para ganar el juego.",
+    "en": "We need a good strategy to win the game.",
+    "vi": "Chúng ta cần một chiến lược tốt để thắng trò chơi.",
+    "pt": "Precisamos de uma boa estratégia para vencer o jogo.",
+    "fr": "Nous avons besoin d'une bonne stratégie pour gagner le jeu.",
+    "de": "Wir brauchen eine gute Strategie, um das Spiel zu gewinnen.",
+    "id": "Kita membutuhkan strategi yang baik untuk memenangkan permainan.",
+    "th": "เราต้องการกลยุทธ์ที่ดีเพื่อชนะเกม",
+    "zh": "我们需要一个好策略来赢得比赛。",
+    "ja": "ゲームに勝つためには良い戦略が必要です。",
+    "ko": "게임에서 이기려면 좋은 전략이 필요합니다.",
+    "hi": "खेल जीतने के लिए हमें एक अच्छी रणनीति चाहिए।",
+    "ar": "نحتاج إلى استراتيجية جيدة للفوز باللعبة.",
+    "ru": "Нам нужна хорошая стратегия, чтобы выиграть игру.",
+    "tr": "Oyunu kazanmak için iyi bir stratejiye ihtiyacımız var."
    }
   },
   {
@@ -1472,6 +2050,23 @@
      5
     ],
     "ipaAi": "fɾeˈkwen.sja"
+   },
+   "exTr": {
+    "es": "La frecuencia de los autobuses es cada diez minutos.",
+    "en": "The frequency of the buses is every ten minutes.",
+    "vi": "Tần suất xe buýt là mười phút một chuyến.",
+    "pt": "A frequência dos ônibus é de dez em dez minutos.",
+    "fr": "La fréquence des bus est d'un toutes les dix minutes.",
+    "de": "Die Taktfrequenz der Busse beträgt zehn Minuten.",
+    "id": "Frekuensi bus adalah setiap sepuluh menit.",
+    "th": "ความถี่ของรถบัสคือทุกสิบนาที",
+    "zh": "公交车每十分钟一班。",
+    "ja": "バスは十分ごとに来ます。",
+    "ko": "버스는 십 분마다 옵니다.",
+    "hi": "बसें हर दस मिनट में आती हैं।",
+    "ar": "تأتي الحافلات كل عشر دقائق.",
+    "ru": "Автобусы ходят каждые десять минут.",
+    "tr": "Otobüsler her on dakikada bir gelir."
    }
   },
   {
@@ -1515,6 +2110,23 @@
     "spot": true,
     "ipaAi": "pɾoβiˈðiðo",
     "ipaEs": "pɾoiˈβiðo"
+   },
+   "exTr": {
+    "es": "Está prohibido fumar aquí.",
+    "en": "Smoking is prohibited here.",
+    "vi": "Hút thuốc bị cấm ở đây.",
+    "pt": "É proibido fumar aqui.",
+    "fr": "Il est interdit de fumer ici.",
+    "de": "Rauchen ist hier verboten.",
+    "id": "Merokok dilarang di sini.",
+    "th": "ห้ามสูบบุหรี่ที่นี่",
+    "zh": "这里禁止吸烟。",
+    "ja": "ここでは喫煙が禁止されています。",
+    "ko": "이곳에서는 흡연이 금지되어 있습니다.",
+    "hi": "यहाँ धूम्रपान वर्जित है।",
+    "ar": "التدخين ممنوع هنا.",
+    "ru": "Здесь запрещено курить.",
+    "tr": "Burada sigara içmek yasaktır."
    }
   },
   {
@@ -1558,6 +2170,23 @@
     "spot": true,
     "ipaAi": "kaˈɾaj",
     "ipaEs": "kaˈɾaɪ"
+   },
+   "exTr": {
+    "es": "¡Caray! Olvidé mi cartera.",
+    "en": "Darn! I forgot my wallet.",
+    "vi": "Ôi chết, tôi quên ví rồi!",
+    "pt": "Droga, esqueci minha carteira!",
+    "fr": "Mince, j'ai oublié mon portefeuille !",
+    "de": "Verdammt, ich habe meine Brieftasche vergessen!",
+    "id": "Astaga, saya lupa dompet saya!",
+    "th": "โอ้แย่แล้ว ฉันลืมกระเป๋าสตางค์!",
+    "zh": "糟糕，我忘了带钱包！",
+    "ja": "しまった、財布を忘れた！",
+    "ko": "이런, 지갑을 잊어버렸어요!",
+    "hi": "अरे नहीं, मैं अपना बटुआ भूल गया!",
+    "ar": "يا للأسف، نسيت محفظتي!",
+    "ru": "Чёрт, я забыл свой кошелёк!",
+    "tr": "Kahretsin, cüzdanımı unuttum!"
    }
   },
   {
@@ -1601,6 +2230,23 @@
      5
     ],
     "ipaAi": "peˈtison"
+   },
+   "exTr": {
+    "es": "Hice una petición al director.",
+    "en": "I made a request to the director.",
+    "vi": "Tôi đã gửi một yêu cầu tới giám đốc.",
+    "pt": "Fiz um pedido ao diretor.",
+    "fr": "J'ai fait une demande au directeur.",
+    "de": "Ich habe eine Anfrage an den Direktor gestellt.",
+    "id": "Saya mengajukan permintaan kepada direktur.",
+    "th": "ฉันได้ยื่นคำขอต่อผู้อำนวยการ",
+    "zh": "我向主任提出了一个请求。",
+    "ja": "責任者に要望を出しました。",
+    "ko": "책임자에게 요청을 했습니다.",
+    "hi": "मैंने निदेशक से एक अनुरोध किया।",
+    "ar": "قدمت طلبًا إلى المدير.",
+    "ru": "Я обратился с просьбой к директору.",
+    "tr": "Müdüre bir talepte bulundum."
    }
   },
   {
@@ -1644,6 +2290,23 @@
      5
     ],
     "ipaAi": "pɾesenˈtasion"
+   },
+   "exTr": {
+    "es": "La presentación fue muy clara.",
+    "en": "The presentation was very clear.",
+    "vi": "Bài thuyết trình rất rõ ràng.",
+    "pt": "A apresentação foi muito clara.",
+    "fr": "La présentation était très claire.",
+    "de": "Die Präsentation war sehr klar.",
+    "id": "Presentasinya sangat jelas.",
+    "th": "การนำเสนอชัดเจนมาก",
+    "zh": "演讲非常清楚。",
+    "ja": "プレゼンテーションはとても分かりやすかったです。",
+    "ko": "발표가 매우 명확했습니다.",
+    "hi": "प्रस्तुति बहुत स्पष्ट थी।",
+    "ar": "كان العرض التقديمي واضحًا جدًا.",
+    "ru": "Презентация была очень понятной.",
+    "tr": "Sunum çok açıktı."
    }
   },
   {
@@ -1686,6 +2349,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Necesito coraje para hablar en público.",
+    "en": "I need courage to speak in public.",
+    "vi": "Tôi cần lòng dũng cảm để nói trước công chúng.",
+    "pt": "Preciso de coragem para falar em público.",
+    "fr": "J'ai besoin de courage pour parler en public.",
+    "de": "Ich brauche Mut, um in der Öffentlichkeit zu sprechen.",
+    "id": "Saya membutuhkan keberanian untuk berbicara di depan umum.",
+    "th": "ฉันต้องการความกล้าในการพูดในที่สาธารณะ",
+    "zh": "我需要勇气在公众面前讲话。",
+    "ja": "人前で話す勇気が必要です。",
+    "ko": "대중 앞에서 말할 용기가 필요합니다.",
+    "hi": "मुझे सार्वजनिक रूप से बोलने के लिए साहस चाहिए।",
+    "ar": "أحتاج إلى الشجاعة للتحدث أمام الجمهور.",
+    "ru": "Мне нужна смелость, чтобы выступать публично.",
+    "tr": "Topluluk önünde konuşmak için cesarete ihtiyacım var."
    }
   },
   {
@@ -1726,6 +2406,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Debes obrar con cuidado.",
+    "en": "You must act carefully.",
+    "vi": "Bạn phải hành động cẩn thận.",
+    "pt": "Você deve agir com cuidado.",
+    "fr": "Tu dois agir avec prudence.",
+    "de": "Du musst vorsichtig handeln.",
+    "id": "Kamu harus bertindak dengan hati-hati.",
+    "th": "คุณต้องกระทำอย่างระมัดระวัง",
+    "zh": "你必须谨慎行事。",
+    "ja": "慎重に行動しなければなりません。",
+    "ko": "조심스럽게 행동해야 합니다.",
+    "hi": "तुम्हें सावधानी से काम करना चाहिए।",
+    "ar": "يجب أن تتصرف بحذر.",
+    "ru": "Ты должен действовать осторожно.",
+    "tr": "Dikkatli davranmalısın."
    }
   },
   {
@@ -1768,6 +2465,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Mi camarada me ayudó en la tarea.",
+    "en": "My comrade helped me with the homework.",
+    "vi": "Đồng chí của tôi đã giúp tôi làm bài tập về nhà.",
+    "pt": "Meu camarada me ajudou com a lição de casa.",
+    "fr": "Mon camarade m'a aidé pour mes devoirs.",
+    "de": "Mein Kamerad hat mir bei den Hausaufgaben geholfen.",
+    "id": "Kawan saya membantu saya mengerjakan pekerjaan rumah.",
+    "th": "สหายของฉันช่วยฉันทำการบ้าน",
+    "zh": "我的同志帮我做作业。",
+    "ja": "仲間が宿題を手伝ってくれました。",
+    "ko": "내 동지가 숙제를 도와주었습니다.",
+    "hi": "मेरे साथी ने गृहकार्य में मेरी मदद की।",
+    "ar": "ساعدني رفيقي في الواجب المنزلي.",
+    "ru": "Мой товарищ помог мне с домашним заданием.",
+    "tr": "Yoldaşım ödevimde bana yardım etti."
    }
   },
   {
@@ -1810,6 +2524,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Ella hizo una confesión importante.",
+    "en": "She made an important confession.",
+    "vi": "Cô ấy đã đưa ra một lời thú nhận quan trọng.",
+    "pt": "Ela fez uma confissão importante.",
+    "fr": "Elle a fait une confession importante.",
+    "de": "Sie legte ein wichtiges Geständnis ab.",
+    "id": "Dia membuat pengakuan penting.",
+    "th": "เธอสารภาพเรื่องสำคัญ",
+    "zh": "她做了一个重要的坦白。",
+    "ja": "彼女は重要な告白をしました。",
+    "ko": "그녀는 중요한 고백을 했습니다.",
+    "hi": "उसने एक महत्वपूर्ण स्वीकारोक्ति की।",
+    "ar": "أدلت باعتراف مهم.",
+    "ru": "Она сделала важное признание.",
+    "tr": "Önemli bir itirafta bulundu."
    }
   },
   {
@@ -1851,6 +2582,23 @@
      5
     ],
     "ipaAi": "desnuˈdaɾ"
+   },
+   "exTr": {
+    "es": "Voy a desnudar al bebé.",
+    "en": "I am going to undress the baby.",
+    "vi": "Tôi sẽ cởi quần áo cho em bé.",
+    "pt": "Vou despir o bebê.",
+    "fr": "Je vais déshabiller le bébé.",
+    "de": "Ich werde das Baby ausziehen.",
+    "id": "Saya akan melepaskan pakaian bayi itu.",
+    "th": "ฉันจะถอดเสื้อผ้าให้ทารก",
+    "zh": "我要给宝宝脱衣服。",
+    "ja": "赤ちゃんの服を脱がせます。",
+    "ko": "아기의 옷을 벗기겠습니다.",
+    "hi": "मैं बच्चे के कपड़े उतारूँगा।",
+    "ar": "سأخلع ملابس الطفل.",
+    "ru": "Я раздену младенца.",
+    "tr": "Bebeğin kıyafetlerini çıkaracağım."
    }
   },
   {
@@ -1893,6 +2641,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El payaso hizo reír a los niños.",
+    "en": "The clown made the children laugh.",
+    "vi": "Chú hề đã làm lũ trẻ cười.",
+    "pt": "O palhaço fez as crianças rirem.",
+    "fr": "Le clown a fait rire les enfants.",
+    "de": "Der Clown brachte die Kinder zum Lachen.",
+    "id": "Badut itu membuat anak-anak tertawa.",
+    "th": "ตัวตลกทำให้เด็ก ๆ หัวเราะ",
+    "zh": "小丑把孩子们逗笑了。",
+    "ja": "ピエロは子供たちを笑わせました。",
+    "ko": "광대가 아이들을 웃게 했습니다.",
+    "hi": "जोकर ने बच्चों को हँसाया।",
+    "ar": "جعل المهرج الأطفال يضحكون.",
+    "ru": "Клоун рассмешил детей.",
+    "tr": "Palyaço çocukları güldürdü."
    }
   },
   {
@@ -1935,6 +2700,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Un rayo cayó en el árbol.",
+    "en": "A lightning bolt fell on the tree.",
+    "vi": "Một tia sét đã đánh vào cái cây.",
+    "pt": "Um raio caiu na árvore.",
+    "fr": "La foudre est tombée sur l'arbre.",
+    "de": "Ein Blitz schlug in den Baum ein.",
+    "id": "Petir menyambar pohon itu.",
+    "th": "ฟ้าผ่าลงที่ต้นไม้",
+    "zh": "一道闪电击中了那棵树。",
+    "ja": "雷が木に落ちました。",
+    "ko": "번개가 나무에 떨어졌습니다.",
+    "hi": "पेड़ पर बिजली गिरी।",
+    "ar": "ضربت صاعقة الشجرة.",
+    "ru": "Молния ударила в дерево.",
+    "tr": "Ağaca yıldırım düştü."
    }
   },
   {
@@ -1977,6 +2759,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El político dio un discurso.",
+    "en": "The politician gave a speech.",
+    "vi": "Chính trị gia đã có một bài phát biểu.",
+    "pt": "O político fez um discurso.",
+    "fr": "Le politicien a prononcé un discours.",
+    "de": "Der Politiker hielt eine Rede.",
+    "id": "Politisi itu menyampaikan pidato.",
+    "th": "นักการเมืองกล่าวสุนทรพจน์",
+    "zh": "这位政治家发表了演讲。",
+    "ja": "政治家は演説をしました。",
+    "ko": "정치인이 연설을 했습니다.",
+    "hi": "राजनेता ने भाषण दिया।",
+    "ar": "ألقى السياسي خطابًا.",
+    "ru": "Политик выступил с речью.",
+    "tr": "Siyasetçi bir konuşma yaptı."
    }
   },
   {
@@ -2019,6 +2818,23 @@
     ],
     "ipaAi": "kon.βenˈsi.ðo",
     "ipaEs": "kombenˈsiðo"
+   },
+   "exTr": {
+    "es": "Estoy convencido de que es verdad.",
+    "en": "I am convinced that it is true.",
+    "vi": "Tôi tin chắc rằng điều đó là thật.",
+    "pt": "Estou convencido de que é verdade.",
+    "fr": "Je suis convaincu que c'est vrai.",
+    "de": "Ich bin überzeugt, dass es wahr ist.",
+    "id": "Saya yakin bahwa itu benar.",
+    "th": "ฉันมั่นใจว่านั่นเป็นความจริง",
+    "zh": "我确信这是真的。",
+    "ja": "それが本当だと確信しています。",
+    "ko": "그것이 사실이라고 확신합니다.",
+    "hi": "मुझे यकीन है कि यह सच है।",
+    "ar": "أنا مقتنع بأن هذا صحيح.",
+    "ru": "Я убеждён, что это правда.",
+    "tr": "Bunun doğru olduğuna eminim."
    }
   },
   {
@@ -2061,6 +2877,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El italiano estudia español.",
+    "en": "The Italian studies Spanish.",
+    "vi": "Người Ý học tiếng Tây Ban Nha.",
+    "pt": "O italiano estuda espanhol.",
+    "fr": "L'Italien étudie l'espagnol.",
+    "de": "Der Italiener lernt Spanisch.",
+    "id": "Orang Italia itu belajar bahasa Spanyol.",
+    "th": "ชาวอิตาลีคนนั้นเรียนภาษาสเปน",
+    "zh": "这位意大利人学习西班牙语。",
+    "ja": "イタリア人はスペイン語を勉強しています。",
+    "ko": "이탈리아 사람은 스페인어를 공부합니다.",
+    "hi": "इतालवी स्पेनिश पढ़ता है।",
+    "ar": "يدرس الإيطالي اللغة الإسبانية.",
+    "ru": "Итальянец изучает испанский язык.",
+    "tr": "İtalyan İspanyolca öğreniyor."
    }
   },
   {
@@ -2103,6 +2936,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El impacto del terremoto fue enorme.",
+    "en": "The earthquake's impact was huge.",
+    "vi": "Tác động của trận động đất rất lớn.",
+    "pt": "O impacto do terremoto foi enorme.",
+    "fr": "L'impact du tremblement de terre a été énorme.",
+    "de": "Die Auswirkungen des Erdbebens waren enorm.",
+    "id": "Dampak gempa bumi itu sangat besar.",
+    "th": "ผลกระทบของแผ่นดินไหวรุนแรงมาก",
+    "zh": "地震的影响非常大。",
+    "ja": "地震の影響は甚大でした。",
+    "ko": "지진의 영향은 엄청났습니다.",
+    "hi": "भूकंप का प्रभाव बहुत बड़ा था।",
+    "ar": "كان تأثير الزلزال هائلًا.",
+    "ru": "Последствия землетрясения были огромными.",
+    "tr": "Depremin etkisi çok büyüktü."
    }
   },
   {
@@ -2147,6 +2997,23 @@
     ],
     "spot": true,
     "ipaAi": "su.friˈmi.mjen.to"
+   },
+   "exTr": {
+    "es": "El sufrimiento de los pacientes es grande.",
+    "en": "The patients' suffering is great.",
+    "vi": "Nỗi đau khổ của các bệnh nhân rất lớn.",
+    "pt": "O sofrimento dos pacientes é grande.",
+    "fr": "La souffrance des patients est grande.",
+    "de": "Das Leiden der Patienten ist groß.",
+    "id": "Penderitaan para pasien sangat besar.",
+    "th": "ความทุกข์ทรมานของผู้ป่วยนั้นมากมาย",
+    "zh": "病人们的痛苦很大。",
+    "ja": "患者たちの苦しみは大きいです。",
+    "ko": "환자들의 고통은 큽니다.",
+    "hi": "मरीजों की पीड़ा बहुत बड़ी है।",
+    "ar": "معاناة المرضى كبيرة.",
+    "ru": "Страдания пациентов велики.",
+    "tr": "Hastaların acısı büyüktür."
    }
   },
   {
@@ -2188,6 +3055,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "es": "Mi hermano está soltero.",
+    "en": "My brother is single.",
+    "vi": "Anh trai tôi còn độc thân.",
+    "pt": "Meu irmão é solteiro.",
+    "fr": "Mon frère est célibataire.",
+    "de": "Mein Bruder ist ledig.",
+    "id": "Saudara laki-laki saya masih lajang.",
+    "th": "พี่ชายของฉันยังโสดอยู่",
+    "zh": "我哥哥还是单身。",
+    "ja": "私の兄は独身です。",
+    "ko": "제 형은 아직 결혼하지 않았습니다.",
+    "hi": "मेरा भाई अविवाहित है।",
+    "ar": "أخي أعزب.",
+    "ru": "Мой брат не женат.",
+    "tr": "Erkek kardeşim bekâr."
    }
   },
   {
@@ -2232,6 +3116,23 @@
     ],
     "ipaAi": "in.fluˈen.sja",
     "ipaEs": "imˈfluɛnsja"
+   },
+   "exTr": {
+    "es": "La música tiene mucha influencia en la cultura.",
+    "en": "Music has a lot of influence on culture.",
+    "vi": "Âm nhạc có ảnh hưởng lớn đến văn hóa.",
+    "pt": "A música tem muita influência na cultura.",
+    "fr": "La musique a beaucoup d'influence sur la culture.",
+    "de": "Musik hat großen Einfluss auf die Kultur.",
+    "id": "Musik memiliki pengaruh besar terhadap budaya.",
+    "th": "ดนตรีมีอิทธิพลอย่างมากต่อวัฒนธรรม",
+    "zh": "音乐对文化有很大的影响。",
+    "ja": "音楽は文化に大きな影響を与えています。",
+    "ko": "음악은 문화에 큰 영향을 미칩니다.",
+    "hi": "संगीत का संस्कृति पर बहुत प्रभाव होता है।",
+    "ar": "للموسيقى تأثير كبير في الثقافة.",
+    "ru": "Музыка оказывает большое влияние на культуру.",
+    "tr": "Müziğin kültür üzerinde büyük etkisi vardır."
    }
   },
   {
@@ -2274,6 +3175,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El cantante canta una canción.",
+    "en": "The singer sings a song.",
+    "vi": "Ca sĩ đang hát một bài hát.",
+    "pt": "O cantor canta uma música.",
+    "fr": "Le chanteur chante une chanson.",
+    "de": "Der Sänger singt ein Lied.",
+    "id": "Penyanyi itu menyanyikan sebuah lagu.",
+    "th": "นักร้องกำลังร้องเพลงหนึ่งเพลง",
+    "zh": "歌手正在唱一首歌。",
+    "ja": "歌手が歌を歌っています。",
+    "ko": "가수가 노래를 부릅니다.",
+    "hi": "गायक एक गीत गा रहा है।",
+    "ar": "يغني المغني أغنية.",
+    "ru": "Певец поёт песню.",
+    "tr": "Şarkıcı bir şarkı söylüyor."
    }
   },
   {
@@ -2317,6 +3235,23 @@
      5
     ],
     "ipaAi": "tɾaˈsjon"
+   },
+   "exTr": {
+    "es": "La traición de su amigo lo dejó triste.",
+    "en": "His friend's betrayal left him sad.",
+    "vi": "Sự phản bội của bạn khiến anh ấy buồn.",
+    "pt": "A traição do amigo o deixou triste.",
+    "fr": "La trahison de son ami l'a rendu triste.",
+    "de": "Der Verrat seines Freundes machte ihn traurig.",
+    "id": "Pengkhianatan temannya membuatnya sedih.",
+    "th": "การทรยศของเพื่อนทำให้เขาเสียใจ",
+    "zh": "朋友的背叛让他很伤心。",
+    "ja": "友人の裏切りで彼は悲しくなりました。",
+    "ko": "친구의 배신으로 그는 슬퍼졌습니다.",
+    "hi": "उसके दोस्त के विश्वासघात ने उसे दुखी कर दिया।",
+    "ar": "جعلته خيانة صديقه حزينًا.",
+    "ru": "Предательство друга опечалило его.",
+    "tr": "Arkadaşının ihaneti onu üzdü."
    }
   },
   {
@@ -2360,6 +3295,23 @@
      5
     ],
     "ipaAi": "se.meˈtɾio"
+   },
+   "exTr": {
+    "es": "El cementerio está al final de la calle.",
+    "en": "The cemetery is at the end of the street.",
+    "vi": "Nghĩa trang ở cuối con phố.",
+    "pt": "O cemitério fica no fim da rua.",
+    "fr": "Le cimetière se trouve au bout de la rue.",
+    "de": "Der Friedhof ist am Ende der Straße.",
+    "id": "Pemakaman itu berada di ujung jalan.",
+    "th": "สุสานอยู่สุดถนน",
+    "zh": "墓地在街道的尽头。",
+    "ja": "墓地は通りの突き当たりにあります。",
+    "ko": "묘지는 길 끝에 있습니다.",
+    "hi": "कब्रिस्तान सड़क के अंत में है।",
+    "ar": "تقع المقبرة في نهاية الشارع.",
+    "ru": "Кладбище находится в конце улицы.",
+    "tr": "Mezarlık sokağın sonunda."
    }
   },
   {
@@ -2402,6 +3354,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El pozo tiene agua fresca.",
+    "en": "The well has fresh water.",
+    "vi": "Giếng có nước mát lành.",
+    "pt": "O poço tem água fresca.",
+    "fr": "Le puits a de l'eau fraîche.",
+    "de": "Der Brunnen hat frisches Wasser.",
+    "id": "Sumur itu memiliki air segar.",
+    "th": "บ่อน้ำมีน้ำเย็นสดชื่น",
+    "zh": "井里有清新的水。",
+    "ja": "井戸には新鮮な水があります。",
+    "ko": "우물에는 신선한 물이 있습니다.",
+    "hi": "कुएँ में ताज़ा पानी है।",
+    "ar": "في البئر ماء عذب.",
+    "ru": "В колодце свежая вода.",
+    "tr": "Kuyuda taze su var."
    }
   },
   {
@@ -2443,6 +3412,23 @@
      5
     ],
     "ipaAi": "plaˈne.a"
+   },
+   "exTr": {
+    "es": "Vamos a planear la fiesta.",
+    "en": "We are going to plan the party.",
+    "vi": "Chúng ta sẽ lên kế hoạch cho bữa tiệc.",
+    "pt": "Vamos planejar a festa.",
+    "fr": "Nous allons planifier la fête.",
+    "de": "Wir werden die Party planen.",
+    "id": "Kita akan merencanakan pesta itu.",
+    "th": "เราจะวางแผนงานปาร์ตี้",
+    "zh": "我们要策划这个派对。",
+    "ja": "私たちはパーティーを計画します。",
+    "ko": "우리는 파티를 계획할 거예요.",
+    "hi": "हम पार्टी की योजना बनाने जा रहे हैं।",
+    "ar": "سنخطط للحفلة.",
+    "ru": "Мы собираемся спланировать вечеринку.",
+    "tr": "Partiyi planlayacağız."
    }
   },
   {
@@ -2485,6 +3471,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La tragedia conmovió a todos.",
+    "en": "The tragedy moved everyone.",
+    "vi": "Bi kịch đã làm mọi người xúc động.",
+    "pt": "A tragédia comoveu a todos.",
+    "fr": "La tragédie a ému tout le monde.",
+    "de": "Die Tragödie hat alle bewegt.",
+    "id": "Tragedi itu mengharukan semua orang.",
+    "th": "โศกนาฏกรรมทำให้ทุกคนสะเทือนใจ",
+    "zh": "这场悲剧感动了所有人。",
+    "ja": "その悲劇は皆の心を動かしました。",
+    "ko": "그 비극은 모두를 감동시켰습니다.",
+    "hi": "त्रासदी ने सबको भावुक कर दिया।",
+    "ar": "حرّكت المأساة مشاعر الجميع.",
+    "ru": "Трагедия тронула всех.",
+    "tr": "Trajedi herkesi duygulandırdı."
    }
   },
   {
@@ -2527,6 +3530,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "floˈɾi.do"
+   },
+   "exTr": {
+    "es": "El jardín es muy florido.",
+    "en": "The garden is very flowery.",
+    "vi": "Khu vườn có rất nhiều hoa.",
+    "pt": "O jardim é muito florido.",
+    "fr": "Le jardin est très fleuri.",
+    "de": "Der Garten ist sehr blumenreich.",
+    "id": "Taman itu sangat berbunga.",
+    "th": "สวนเต็มไปด้วยดอกไม้มากมาย",
+    "zh": "花园里花开得很多。",
+    "ja": "庭には花がたくさん咲いています。",
+    "ko": "정원에 꽃이 아주 많습니다.",
+    "hi": "बगीचा बहुत फूलों से भरा है।",
+    "ar": "الحديقة مليئة بالزهور.",
+    "ru": "Сад утопает в цветах.",
+    "tr": "Bahçe çok çiçekli."
    }
   },
   {
@@ -2571,6 +3591,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "paˈtɾuʝa"
+   },
+   "exTr": {
+    "es": "La patrulla de la policía pasó por la esquina.",
+    "en": "The police patrol passed the corner.",
+    "vi": "Đội tuần tra của cảnh sát đã đi qua góc phố.",
+    "pt": "A patrulha da polícia passou pela esquina.",
+    "fr": "La patrouille de police est passée au coin de la rue.",
+    "de": "Die Polizeistreife fuhr um die Ecke.",
+    "id": "Patroli polisi melewati sudut jalan itu.",
+    "th": "รถสายตรวจตำรวจผ่านหัวมุมถนนไป",
+    "zh": "警察巡逻队经过了街角。",
+    "ja": "警察のパトロールが角を通り過ぎました。",
+    "ko": "경찰 순찰대가 모퉁이를 지나갔습니다.",
+    "hi": "पुलिस गश्ती दल कोने से गुज़रा।",
+    "ar": "مرت دورية الشرطة عند الزاوية.",
+    "ru": "Полицейский патруль проехал мимо угла.",
+    "tr": "Polis devriyesi köşeden geçti."
    }
   },
   {
@@ -2614,6 +3651,23 @@
      5
     ],
     "ipaAi": "pɾodeðiˈmjento"
+   },
+   "exTr": {
+    "es": "El procedimiento es sencillo.",
+    "en": "The procedure is simple.",
+    "vi": "Quy trình rất đơn giản.",
+    "pt": "O procedimento é simples.",
+    "fr": "La procédure est simple.",
+    "de": "Das Verfahren ist einfach.",
+    "id": "Prosedurnya sederhana.",
+    "th": "ขั้นตอนนั้นง่าย",
+    "zh": "程序很简单。",
+    "ja": "手順は簡単です。",
+    "ko": "절차는 간단합니다.",
+    "hi": "प्रक्रिया सरल है।",
+    "ar": "الإجراء بسيط.",
+    "ru": "Процедура проста.",
+    "tr": "Prosedür basit."
    }
   },
   {
@@ -2657,6 +3711,23 @@
      5
     ],
     "ipaAi": "biˈʝete"
+   },
+   "exTr": {
+    "es": "Necesito un billete de veinte pesos.",
+    "en": "I need a twenty-peso bill.",
+    "vi": "Tôi cần một tờ hai mươi peso.",
+    "pt": "Preciso de uma nota de vinte pesos.",
+    "fr": "J'ai besoin d'un billet de vingt pesos.",
+    "de": "Ich brauche einen Zwanzig-Peso-Schein.",
+    "id": "Saya butuh uang kertas dua puluh peso.",
+    "th": "ฉันต้องการธนบัตรยี่สิบเปโซหนึ่งใบ",
+    "zh": "我需要一张二十比索的钞票。",
+    "ja": "20ペソ札が1枚必要です。",
+    "ko": "20페소 지폐 한 장이 필요합니다.",
+    "hi": "मुझे बीस पेसो का एक नोट चाहिए।",
+    "ar": "أحتاج إلى ورقة نقدية من فئة عشرين بيزو.",
+    "ru": "Мне нужна купюра в двадцать песо.",
+    "tr": "Yirmi peso değerinde bir banknota ihtiyacım var."
    }
   },
   {
@@ -2698,6 +3769,23 @@
      5
     ],
     "ipaAi": "pɾesˈtado"
+   },
+   "exTr": {
+    "es": "El libro está prestado.",
+    "en": "The book is borrowed.",
+    "vi": "Cuốn sách đang được cho mượn.",
+    "pt": "O livro está emprestado.",
+    "fr": "Le livre est emprunté.",
+    "de": "Das Buch ist ausgeliehen.",
+    "id": "Buku itu sedang dipinjam.",
+    "th": "หนังสือเล่มนั้นถูกยืมไปแล้ว",
+    "zh": "这本书已经被借走了。",
+    "ja": "その本は貸し出されています。",
+    "ko": "그 책은 대출 중입니다.",
+    "hi": "किताब उधार दी गई है।",
+    "ar": "الكتاب مُعار.",
+    "ru": "Книга находится на руках у читателя.",
+    "tr": "Kitap ödünç verilmiş."
    }
   },
   {
@@ -2742,6 +3830,23 @@
     ],
     "ipaAi": "ˈbejsbol",
     "ipaEs": "ˈbeisβol"
+   },
+   "exTr": {
+    "es": "Juego béisbol los fines de semana.",
+    "en": "I play baseball on weekends.",
+    "vi": "Tôi chơi bóng chày vào cuối tuần.",
+    "pt": "Jogo beisebol nos fins de semana.",
+    "fr": "Je joue au baseball le week-end.",
+    "de": "Ich spiele am Wochenende Baseball.",
+    "id": "Saya bermain bisbol pada akhir pekan.",
+    "th": "ฉันเล่นเบสบอลในวันหยุดสุดสัปดาห์",
+    "zh": "我周末打棒球。",
+    "ja": "週末に野球をします。",
+    "ko": "저는 주말에 야구를 합니다.",
+    "hi": "मैं सप्ताहांत में बेसबॉल खेलता हूँ।",
+    "ar": "ألعب البيسبول في عطلات نهاية الأسبوع.",
+    "ru": "Я играю в бейсбол по выходным.",
+    "tr": "Hafta sonları beyzbol oynarım."
    }
   },
   {
@@ -2785,6 +3890,23 @@
      5
     ],
     "ipaAi": "koˈneʝo"
+   },
+   "exTr": {
+    "es": "El conejo come zanahorias.",
+    "en": "The rabbit eats carrots.",
+    "vi": "Con thỏ ăn cà rốt.",
+    "pt": "O coelho come cenouras.",
+    "fr": "Le lapin mange des carottes.",
+    "de": "Das Kaninchen frisst Karotten.",
+    "id": "Kelinci itu makan wortel.",
+    "th": "กระต่ายกินแครอท",
+    "zh": "兔子吃胡萝卜。",
+    "ja": "ウサギはニンジンを食べます。",
+    "ko": "토끼는 당근을 먹습니다.",
+    "hi": "खरगोश गाजर खाता है।",
+    "ar": "يأكل الأرنب الجزر.",
+    "ru": "Кролик ест морковь.",
+    "tr": "Tavşan havuç yer."
    }
   },
   {
@@ -2828,6 +3950,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Me gusta leer fantasía.",
+    "en": "I like to read fantasy.",
+    "vi": "Tôi thích đọc truyện giả tưởng.",
+    "pt": "Gosto de ler fantasia.",
+    "fr": "J'aime lire de la fantasy.",
+    "de": "Ich lese gern Fantasy.",
+    "id": "Saya suka membaca fantasi.",
+    "th": "ฉันชอบอ่านแฟนตาซี",
+    "zh": "我喜欢读奇幻小说。",
+    "ja": "ファンタジーを読むのが好きです。",
+    "ko": "저는 판타지를 읽는 것을 좋아합니다.",
+    "hi": "मुझे फैंटेसी पढ़ना पसंद है।",
+    "ar": "أحب قراءة الفانتازيا.",
+    "ru": "Я люблю читать фэнтези.",
+    "tr": "Fantastik kitaplar okumayı severim."
    }
   },
   {
@@ -2872,6 +4011,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "spot": true
+   },
+   "exTr": {
+    "es": "El secuestro fue reportado a la policía.",
+    "en": "The kidnapping was reported to the police.",
+    "vi": "Vụ bắt cóc đã được báo cho cảnh sát.",
+    "pt": "O sequestro foi relatado à polícia.",
+    "fr": "L'enlèvement a été signalé à la police.",
+    "de": "Die Entführung wurde der Polizei gemeldet.",
+    "id": "Penculikan itu telah dilaporkan ke polisi.",
+    "th": "การลักพาตัวถูกรายงานต่อตำรวจแล้ว",
+    "zh": "这起绑架案已报告给警方。",
+    "ja": "その誘拐は警察に通報されました。",
+    "ko": "그 납치 사건은 경찰에 신고되었습니다.",
+    "hi": "अपहरण की सूचना पुलिस को दी गई।",
+    "ar": "تم الإبلاغ عن الاختطاف للشرطة.",
+    "ru": "О похищении сообщили в полицию.",
+    "tr": "Kaçırılma olayı polise bildirildi."
    }
   },
   {
@@ -2916,6 +4072,23 @@
     ],
     "ipaAi": "siɣ.ni.fiˈka.ðo",
     "ipaEs": "siɡnifiˈkaðo"
+   },
+   "exTr": {
+    "es": "¿Cuál es el significado de esta palabra?",
+    "en": "What is the meaning of this word?",
+    "vi": "Từ này có nghĩa là gì?",
+    "pt": "Qual é o significado desta palavra?",
+    "fr": "Que signifie ce mot ?",
+    "de": "Was bedeutet dieses Wort?",
+    "id": "Apa arti kata ini?",
+    "th": "คำนี้มีความหมายว่าอะไร?",
+    "zh": "这个词是什么意思？",
+    "ja": "この言葉の意味は何ですか。",
+    "ko": "이 단어의 뜻은 무엇입니까?",
+    "hi": "इस शब्द का अर्थ क्या है?",
+    "ar": "ما معنى هذه الكلمة؟",
+    "ru": "Что означает это слово?",
+    "tr": "Bu kelimenin anlamı nedir?"
    }
   },
   {
@@ -2957,6 +4130,23 @@
      5
     ],
     "ipaAi": "siŋˈkwen.ta"
+   },
+   "exTr": {
+    "es": "Tengo cincuenta años.",
+    "en": "I am fifty years old.",
+    "vi": "Tôi năm mươi tuổi.",
+    "pt": "Tenho cinquenta anos.",
+    "fr": "J'ai cinquante ans.",
+    "de": "Ich bin fünfzig Jahre alt.",
+    "id": "Umur saya lima puluh tahun.",
+    "th": "ฉันอายุห้าสิบปี",
+    "zh": "我五十岁了。",
+    "ja": "私は50歳です。",
+    "ko": "저는 쉰 살입니다.",
+    "hi": "मेरी उम्र पचास साल है।",
+    "ar": "عمري خمسون عامًا.",
+    "ru": "Мне пятьдесят лет.",
+    "tr": "Elli yaşındayım."
    }
   },
   {
@@ -2997,6 +4187,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Es un regalo apropiado.",
+    "en": "It is an appropriate gift.",
+    "vi": "Đó là một món quà phù hợp.",
+    "pt": "É um presente apropriado.",
+    "fr": "C'est un cadeau approprié.",
+    "de": "Es ist ein passendes Geschenk.",
+    "id": "Itu hadiah yang pantas.",
+    "th": "นั่นเป็นของขวัญที่เหมาะสม",
+    "zh": "这是一份合适的礼物。",
+    "ja": "それはふさわしい贈り物です。",
+    "ko": "적절한 선물입니다.",
+    "hi": "यह एक उपयुक्त उपहार है।",
+    "ar": "إنها هدية مناسبة.",
+    "ru": "Это подходящий подарок.",
+    "tr": "Uygun bir hediye."
    }
   },
   {
@@ -3037,6 +4244,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Quiero alcanzar mis metas.",
+    "en": "I want to reach my goals.",
+    "vi": "Tôi muốn đạt được mục tiêu của mình.",
+    "pt": "Quero alcançar meus objetivos.",
+    "fr": "Je veux atteindre mes objectifs.",
+    "de": "Ich möchte meine Ziele erreichen.",
+    "id": "Saya ingin mencapai tujuan saya.",
+    "th": "ฉันต้องการบรรลุเป้าหมายของฉัน",
+    "zh": "我想实现我的目标。",
+    "ja": "目標を達成したいです。",
+    "ko": "제 목표를 달성하고 싶습니다.",
+    "hi": "मैं अपने लक्ष्य हासिल करना चाहता हूँ।",
+    "ar": "أريد تحقيق أهدافي.",
+    "ru": "Я хочу достичь своих целей.",
+    "tr": "Hedeflerime ulaşmak istiyorum."
    }
   },
   {
@@ -3080,6 +4304,23 @@
      5
     ],
     "ipaAi": "kon.taˈsjon"
+   },
+   "exTr": {
+    "es": "La continuación de la historia será interesante.",
+    "en": "The continuation of the story will be interesting.",
+    "vi": "Phần tiếp theo của câu chuyện sẽ rất thú vị.",
+    "pt": "A continuação da história será interessante.",
+    "fr": "La suite de l'histoire sera intéressante.",
+    "de": "Die Fortsetzung der Geschichte wird interessant sein.",
+    "id": "Kelanjutan cerita itu akan menarik.",
+    "th": "ตอนต่อไปของเรื่องจะน่าสนใจ",
+    "zh": "故事的续篇会很有趣。",
+    "ja": "物語の続きは面白くなるでしょう。",
+    "ko": "이야기의 다음 부분은 흥미로울 것입니다.",
+    "hi": "कहानी का अगला भाग दिलचस्प होगा।",
+    "ar": "ستكون تكملة القصة مثيرة للاهتمام.",
+    "ru": "Продолжение истории будет интересным.",
+    "tr": "Hikâyenin devamı ilginç olacak."
    }
   },
   {
@@ -3121,6 +4362,23 @@
      5
     ],
     "ipaAi": "okuˈtaɾ"
+   },
+   "exTr": {
+    "es": "No debes ocultar la verdad.",
+    "en": "You must not hide the truth.",
+    "vi": "Bạn không được che giấu sự thật.",
+    "pt": "Você não deve esconder a verdade.",
+    "fr": "Tu ne dois pas cacher la vérité.",
+    "de": "Du darfst die Wahrheit nicht verbergen.",
+    "id": "Kamu tidak boleh menyembunyikan kebenaran.",
+    "th": "คุณต้องไม่ปกปิดความจริง",
+    "zh": "你不应该隐瞒真相。",
+    "ja": "真実を隠してはいけません。",
+    "ko": "진실을 숨겨서는 안 됩니다.",
+    "hi": "तुम्हें सच नहीं छिपाना चाहिए।",
+    "ar": "يجب ألا تخفي الحقيقة.",
+    "ru": "Ты не должен скрывать правду.",
+    "tr": "Gerçeği saklamamalısın."
    }
   },
   {
@@ -3164,6 +4422,23 @@
      5
     ],
     "ipaAi": "elekɾiˈsiðað"
+   },
+   "exTr": {
+    "es": "La electricidad es esencial en la vida moderna.",
+    "en": "Electricity is essential in modern life.",
+    "vi": "Điện rất thiết yếu trong cuộc sống hiện đại.",
+    "pt": "A eletricidade é essencial na vida moderna.",
+    "fr": "L'électricité est essentielle dans la vie moderne.",
+    "de": "Elektrizität ist im modernen Leben unverzichtbar.",
+    "id": "Listrik sangat penting dalam kehidupan modern.",
+    "th": "ไฟฟ้าเป็นสิ่งจำเป็นในชีวิตสมัยใหม่",
+    "zh": "电力在现代生活中必不可少。",
+    "ja": "電気は現代生活に欠かせません。",
+    "ko": "전기는 현대 생활에 필수적입니다.",
+    "hi": "आधुनिक जीवन में बिजली आवश्यक है।",
+    "ar": "الكهرباء ضرورية في الحياة الحديثة.",
+    "ru": "Электричество необходимо в современной жизни.",
+    "tr": "Elektrik modern yaşamda vazgeçilmezdir."
    }
   },
   {
@@ -3207,6 +4482,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "es": "Este examen es un reto para mí.",
+    "en": "This exam is a challenge for me.",
+    "vi": "Kỳ thi này là một thử thách đối với tôi.",
+    "pt": "Este exame é um desafio para mim.",
+    "fr": "Cet examen est un défi pour moi.",
+    "de": "Diese Prüfung ist eine Herausforderung für mich.",
+    "id": "Ujian ini adalah tantangan bagi saya.",
+    "th": "การสอบนี้เป็นความท้าทายสำหรับฉัน",
+    "zh": "这次考试对我来说是一个挑战。",
+    "ja": "この試験は私にとって挑戦です。",
+    "ko": "이 시험은 저에게 도전입니다.",
+    "hi": "यह परीक्षा मेरे लिए एक चुनौती है।",
+    "ar": "هذا الامتحان تحدٍّ بالنسبة لي.",
+    "ru": "Этот экзамен — испытание для меня.",
+    "tr": "Bu sınav benim için bir zorluk."
    }
   },
   {
@@ -3251,6 +4543,23 @@
     ],
     "ipaAi": "alˈde.a",
     "ipaEs": "alˈðea"
+   },
+   "exTr": {
+    "es": "La aldea está rodeada de montañas.",
+    "en": "The village is surrounded by mountains.",
+    "vi": "Ngôi làng được bao quanh bởi núi.",
+    "pt": "A aldeia é cercada por montanhas.",
+    "fr": "Le village est entouré de montagnes.",
+    "de": "Das Dorf ist von Bergen umgeben.",
+    "id": "Desa itu dikelilingi pegunungan.",
+    "th": "หมู่บ้านถูกล้อมรอบด้วยภูเขา",
+    "zh": "村庄被群山环绕。",
+    "ja": "村は山々に囲まれています。",
+    "ko": "마을은 산으로 둘러싸여 있습니다.",
+    "hi": "गाँव पहाड़ों से घिरा हुआ है।",
+    "ar": "القرية محاطة بالجبال.",
+    "ru": "Деревня окружена горами.",
+    "tr": "Köy dağlarla çevrili."
    }
   },
   {
@@ -3295,6 +4604,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "tɾa.diˈsjon"
+   },
+   "exTr": {
+    "es": "La tradición mexicana incluye el Día de los Muertos.",
+    "en": "Mexican tradition includes the Day of the Dead.",
+    "vi": "Truyền thống Mexico bao gồm Ngày của người chết.",
+    "pt": "A tradição mexicana inclui o Dia dos Mortos.",
+    "fr": "La tradition mexicaine comprend le Jour des morts.",
+    "de": "Die mexikanische Tradition umfasst den Tag der Toten.",
+    "id": "Tradisi Meksiko mencakup Hari Orang Mati.",
+    "th": "ประเพณีเม็กซิกันรวมถึงวันแห่งความตาย",
+    "zh": "墨西哥传统包括亡灵节。",
+    "ja": "メキシコの伝統には死者の日が含まれます。",
+    "ko": "멕시코 전통에는 죽은 자의 날이 포함됩니다.",
+    "hi": "मैक्सिकन परंपरा में मृतकों का दिन शामिल है।",
+    "ar": "يشمل التقليد المكسيكي يوم الموتى.",
+    "ru": "Мексиканская традиция включает День мёртвых.",
+    "tr": "Meksika geleneği Ölüler Günü'nü içerir."
    }
   },
   {
@@ -3337,6 +4663,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Desde la cima se ve todo el valle.",
+    "en": "From the summit you can see the whole valley.",
+    "vi": "Từ đỉnh núi có thể nhìn thấy toàn bộ thung lũng.",
+    "pt": "Do cume, vê-se todo o vale.",
+    "fr": "Du sommet, on voit toute la vallée.",
+    "de": "Vom Gipfel aus sieht man das ganze Tal.",
+    "id": "Dari puncak, seluruh lembah terlihat.",
+    "th": "จากยอดเขาสามารถมองเห็นหุบเขาทั้งหมด",
+    "zh": "从山顶可以看到整个山谷。",
+    "ja": "頂上からは谷全体が見えます。",
+    "ko": "정상에서는 계곡 전체가 보입니다.",
+    "hi": "चोटी से पूरी घाटी दिखाई देती है।",
+    "ar": "من القمة يمكن رؤية الوادي بأكمله.",
+    "ru": "С вершины видна вся долина.",
+    "tr": "Zirveden bütün vadi görünür."
    }
   },
   {
@@ -3377,6 +4720,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Mi cumpleaños es el once de mayo.",
+    "en": "My birthday is on May eleventh.",
+    "vi": "Sinh nhật của tôi là ngày mười một tháng năm.",
+    "pt": "Meu aniversário é no dia onze de maio.",
+    "fr": "Mon anniversaire est le onze mai.",
+    "de": "Mein Geburtstag ist am elften Mai.",
+    "id": "Ulang tahun saya tanggal sebelas Mei.",
+    "th": "วันเกิดของฉันคือวันที่สิบเอ็ดพฤษภาคม",
+    "zh": "我的生日是五月十一日。",
+    "ja": "私の誕生日は5月11日です。",
+    "ko": "제 생일은 5월 11일입니다.",
+    "hi": "मेरा जन्मदिन ग्यारह मई को है।",
+    "ar": "عيد ميلادي في الحادي عشر من مايو.",
+    "ru": "Мой день рождения — одиннадцатого мая.",
+    "tr": "Doğum günüm on bir Mayıs'ta."
    }
   },
   {
@@ -3420,6 +4780,23 @@
      5
     ],
     "ipaAi": "teɾoˈɾis.ta"
+   },
+   "exTr": {
+    "es": "La policía arrestó a un terrorista.",
+    "en": "The police arrested a terrorist.",
+    "vi": "Cảnh sát đã bắt giữ một kẻ khủng bố.",
+    "pt": "A polícia prendeu um terrorista.",
+    "fr": "La police a arrêté un terroriste.",
+    "de": "Die Polizei hat einen Terroristen festgenommen.",
+    "id": "Polisi menangkap seorang teroris.",
+    "th": "ตำรวจจับกุมผู้ก่อการร้ายคนหนึ่ง",
+    "zh": "警察逮捕了一名恐怖分子。",
+    "ja": "警察はテロリストを逮捕しました。",
+    "ko": "경찰은 테러리스트를 체포했습니다.",
+    "hi": "पुलिस ने एक आतंकवादी को गिरफ्तार किया।",
+    "ar": "اعتقلت الشرطة إرهابيًا.",
+    "ru": "Полиция арестовала террориста.",
+    "tr": "Polis bir teröristi tutukladı."
    }
   },
   {
@@ -3462,6 +4839,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El término 'cultura' tiene varios significados.",
+    "en": "The term 'culture' has several meanings.",
+    "vi": "Thuật ngữ 'văn hóa' có nhiều ý nghĩa.",
+    "pt": "O termo 'cultura' tem vários significados.",
+    "fr": "Le terme « culture » a plusieurs significations.",
+    "de": "Der Begriff „Kultur“ hat mehrere Bedeutungen.",
+    "id": "Istilah 'budaya' memiliki beberapa arti.",
+    "th": "คำว่า 'วัฒนธรรม' มีหลายความหมาย",
+    "zh": "“文化”这个词有多种含义。",
+    "ja": "「文化」という言葉にはいくつかの意味があります。",
+    "ko": "'문화'라는 용어는 여러 가지 의미를 가지고 있습니다.",
+    "hi": "'संस्कृति' शब्द के कई अर्थ हैं।",
+    "ar": "لمصطلح «الثقافة» معانٍ عدة.",
+    "ru": "Термин «культура» имеет несколько значений.",
+    "tr": "'Kültür' teriminin birkaç anlamı vardır."
    }
   },
   {
@@ -3503,6 +4897,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "es": "El gas puede explotar si se calienta.",
+    "en": "The gas can explode if heated.",
+    "vi": "Khí có thể phát nổ nếu bị đun nóng.",
+    "pt": "O gás pode explodir se for aquecido.",
+    "fr": "Le gaz peut exploser s'il est chauffé.",
+    "de": "Gas kann explodieren, wenn es erhitzt wird.",
+    "id": "Gas bisa meledak jika dipanaskan.",
+    "th": "แก๊สอาจระเบิดได้หากได้รับความร้อน",
+    "zh": "气体受热可能会爆炸。",
+    "ja": "ガスは熱せられると爆発することがあります。",
+    "ko": "가스는 가열되면 폭발할 수 있습니다.",
+    "hi": "गैस गर्म होने पर फट सकती है।",
+    "ar": "قد ينفجر الغاز إذا سُخّن.",
+    "ru": "Газ может взорваться при нагревании.",
+    "tr": "Gaz ısıtılırsa patlayabilir."
    }
   },
   {
@@ -3546,6 +4957,23 @@
      5
     ],
     "ipaAi": "ˈnu.be"
+   },
+   "exTr": {
+    "es": "Una nube gris cubría el cielo.",
+    "en": "A gray cloud covered the sky.",
+    "vi": "Một đám mây xám che phủ bầu trời.",
+    "pt": "Uma nuvem cinzenta cobria o céu.",
+    "fr": "Un nuage gris couvrait le ciel.",
+    "de": "Eine graue Wolke bedeckte den Himmel.",
+    "id": "Awan abu-abu menutupi langit.",
+    "th": "เมฆสีเทาปกคลุมท้องฟ้า",
+    "zh": "一朵灰色的云遮住了天空。",
+    "ja": "灰色の雲が空を覆っていました。",
+    "ko": "회색 구름이 하늘을 덮고 있었습니다.",
+    "hi": "एक धूसर बादल ने आकाश को ढक लिया था।",
+    "ar": "غطت سحابة رمادية السماء.",
+    "ru": "Серая туча закрывала небо.",
+    "tr": "Gri bir bulut gökyüzünü kaplıyordu."
    }
   },
   {
@@ -3589,6 +5017,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "es": "Los niños fueron al circo el sábado.",
+    "en": "The children went to the circus on Saturday.",
+    "vi": "Bọn trẻ đã đi xem xiếc vào thứ Bảy.",
+    "pt": "As crianças foram ao circo no sábado.",
+    "fr": "Les enfants sont allés au cirque samedi.",
+    "de": "Die Kinder gingen am Samstag in den Zirkus.",
+    "id": "Anak-anak pergi ke sirkus pada hari Sabtu.",
+    "th": "เด็กๆ ไปคณะละครสัตว์ในวันเสาร์",
+    "zh": "孩子们星期六去了马戏团。",
+    "ja": "子どもたちは土曜日にサーカスへ行きました。",
+    "ko": "아이들은 토요일에 서커스에 갔습니다.",
+    "hi": "बच्चे शनिवार को सर्कस गए।",
+    "ar": "ذهب الأطفال إلى السيرك يوم السبت.",
+    "ru": "Дети ходили в цирк в субботу.",
+    "tr": "Çocuklar cumartesi günü sirke gitti."
    }
   },
   {
@@ -3630,6 +5075,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Él es muy cumplido y respetuoso.",
+    "en": "He is very courteous and respectful.",
+    "vi": "Anh ấy rất lịch sự và tôn trọng người khác.",
+    "pt": "Ele é muito cortês e respeitoso.",
+    "fr": "Il est très courtois et respectueux.",
+    "de": "Er ist sehr höflich und respektvoll.",
+    "id": "Dia sangat sopan dan hormat.",
+    "th": "เขาเป็นคนสุภาพและให้เกียรติผู้อื่นมาก",
+    "zh": "他非常有礼貌，也很尊重人。",
+    "ja": "彼はとても礼儀正しく、敬意を持っています。",
+    "ko": "그는 매우 정중하고 존중심이 많습니다.",
+    "hi": "वह बहुत शिष्ट और सम्मानजनक है।",
+    "ar": "إنه مهذب ومحترم جدًا.",
+    "ru": "Он очень вежлив и уважителен.",
+    "tr": "Çok nazik ve saygılıdır."
    }
   },
   {
@@ -3670,6 +5132,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Voy a encargar una pizza.",
+    "en": "I'm going to order a pizza.",
+    "vi": "Tôi sẽ đặt một chiếc pizza.",
+    "pt": "Vou pedir uma pizza.",
+    "fr": "Je vais commander une pizza.",
+    "de": "Ich werde eine Pizza bestellen.",
+    "id": "Saya akan memesan pizza.",
+    "th": "ฉันจะสั่งพิซซ่า",
+    "zh": "我要订一个披萨。",
+    "ja": "ピザを注文します。",
+    "ko": "피자를 주문하겠습니다.",
+    "hi": "मैं एक पिज़्ज़ा ऑर्डर करने जा रहा हूँ।",
+    "ar": "سأطلب بيتزا.",
+    "ru": "Я собираюсь заказать пиццу.",
+    "tr": "Bir pizza sipariş edeceğim."
    }
   },
   {
@@ -3710,6 +5189,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Estoy agradecido por tu ayuda.",
+    "en": "I am grateful for your help.",
+    "vi": "Tôi rất biết ơn sự giúp đỡ của bạn.",
+    "pt": "Estou grato pela sua ajuda.",
+    "fr": "Je suis reconnaissant pour ton aide.",
+    "de": "Ich bin dankbar für deine Hilfe.",
+    "id": "Saya berterima kasih atas bantuanmu.",
+    "th": "ฉันรู้สึกขอบคุณสำหรับความช่วยเหลือของคุณ",
+    "zh": "我很感谢你的帮助。",
+    "ja": "あなたの助けに感謝しています。",
+    "ko": "당신의 도움에 감사합니다.",
+    "hi": "मैं आपकी मदद के लिए आभारी हूँ।",
+    "ar": "أنا ممتن لمساعدتك.",
+    "ru": "Я благодарен за твою помощь.",
+    "tr": "Yardımın için minnettarım."
    }
   },
   {
@@ -3753,6 +5249,23 @@
      5
     ],
     "ipaAi": "sa.kɾiˈfi.si.o"
+   },
+   "exTr": {
+    "es": "El sacrificio fue necesario.",
+    "en": "The sacrifice was necessary.",
+    "vi": "Sự hy sinh là cần thiết.",
+    "pt": "O sacrifício foi necessário.",
+    "fr": "Le sacrifice était nécessaire.",
+    "de": "Das Opfer war notwendig.",
+    "id": "Pengorbanan itu diperlukan.",
+    "th": "การเสียสละเป็นสิ่งจำเป็น",
+    "zh": "牺牲是必要的。",
+    "ja": "犠牲は必要でした。",
+    "ko": "희생이 필요했습니다.",
+    "hi": "बलिदान आवश्यक था।",
+    "ar": "كانت التضحية ضرورية.",
+    "ru": "Жертва была необходима.",
+    "tr": "Fedakârlık gerekliydi."
    }
   },
   {
@@ -3796,6 +5309,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "es": "La destrucción del edificio fue total.",
+    "en": "The destruction of the building was total.",
+    "vi": "Tòa nhà bị phá hủy hoàn toàn.",
+    "pt": "A destruição do edifício foi total.",
+    "fr": "La destruction du bâtiment a été totale.",
+    "de": "Die Zerstörung des Gebäudes war vollständig.",
+    "id": "Kehancuran gedung itu total.",
+    "th": "การทำลายอาคารเป็นไปอย่างสมบูรณ์",
+    "zh": "这座建筑被完全摧毁了。",
+    "ja": "建物の破壊は完全でした。",
+    "ko": "건물의 파괴는 완전했습니다.",
+    "hi": "इमारत का विनाश पूर्ण था।",
+    "ar": "كان دمار المبنى كليًا.",
+    "ru": "Разрушение здания было полным.",
+    "tr": "Binanın yıkımı tamdı."
    }
   },
   {
@@ -3839,6 +5369,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Sentí mucho terror en la película.",
+    "en": "I felt a lot of terror in the movie.",
+    "vi": "Tôi cảm thấy rất sợ hãi khi xem bộ phim.",
+    "pt": "Senti muito terror no filme.",
+    "fr": "J'ai ressenti beaucoup de terreur pendant le film.",
+    "de": "Ich empfand große Angst bei dem Film.",
+    "id": "Saya merasa sangat takut saat menonton film itu.",
+    "th": "ฉันรู้สึกหวาดกลัวมากขณะดูภาพยนตร์",
+    "zh": "看这部电影时我感到非常恐惧。",
+    "ja": "その映画で強い恐怖を感じました。",
+    "ko": "그 영화를 보면서 큰 공포를 느꼈습니다.",
+    "hi": "फिल्म में मुझे बहुत डर लगा।",
+    "ar": "شعرت برعب شديد أثناء الفيلم.",
+    "ru": "Я испытал сильный ужас во время фильма.",
+    "tr": "Filmde büyük bir korku hissettim."
    }
   },
   {
@@ -3881,6 +5428,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El texto es muy interesante.",
+    "en": "The text is very interesting.",
+    "vi": "Văn bản rất thú vị.",
+    "pt": "O texto é muito interessante.",
+    "fr": "Le texte est très intéressant.",
+    "de": "Der Text ist sehr interessant.",
+    "id": "Teks itu sangat menarik.",
+    "th": "ข้อความนี้น่าสนใจมาก",
+    "zh": "这篇文本很有趣。",
+    "ja": "その文章はとても面白いです。",
+    "ko": "그 글은 매우 흥미롭습니다.",
+    "hi": "पाठ बहुत दिलचस्प है।",
+    "ar": "النص مثير للاهتمام جدًا.",
+    "ru": "Текст очень интересный.",
+    "tr": "Metin çok ilginç."
    }
   },
   {
@@ -3923,6 +5487,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El olvido es parte de la vida.",
+    "en": "Forgetting is part of life.",
+    "vi": "Quên lãng là một phần của cuộc sống.",
+    "pt": "O esquecimento faz parte da vida.",
+    "fr": "L'oubli fait partie de la vie.",
+    "de": "Vergessen ist ein Teil des Lebens.",
+    "id": "Lupa adalah bagian dari hidup.",
+    "th": "การลืมเป็นส่วนหนึ่งของชีวิต",
+    "zh": "遗忘是生活的一部分。",
+    "ja": "忘れることは人生の一部です。",
+    "ko": "잊는 것은 삶의 일부입니다.",
+    "hi": "भूलना जीवन का हिस्सा है।",
+    "ar": "النسيان جزء من الحياة.",
+    "ru": "Забывание — часть жизни.",
+    "tr": "Unutmak hayatın bir parçasıdır."
    }
   },
   {
@@ -3965,6 +5546,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Desde la colina se ve el mar.",
+    "en": "From the hill you can see the sea.",
+    "vi": "Từ ngọn đồi có thể nhìn thấy biển.",
+    "pt": "Da colina, vê-se o mar.",
+    "fr": "De la colline, on voit la mer.",
+    "de": "Vom Hügel aus sieht man das Meer.",
+    "id": "Dari bukit, laut terlihat.",
+    "th": "จากเนินเขาสามารถมองเห็นทะเลได้",
+    "zh": "从山丘上可以看到大海。",
+    "ja": "丘からは海が見えます。",
+    "ko": "언덕에서는 바다가 보입니다.",
+    "hi": "पहाड़ी से समुद्र दिखाई देता है।",
+    "ar": "من التل يمكن رؤية البحر.",
+    "ru": "С холма видно море.",
+    "tr": "Tepeden deniz görünür."
    }
   },
   {
@@ -4006,6 +5604,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "¿Por qué siempre bromeas?",
+    "en": "Why are you always joking?",
+    "vi": "Sao bạn lúc nào cũng đùa vậy?",
+    "pt": "Por que você está sempre brincando?",
+    "fr": "Pourquoi plaisantes-tu toujours ?",
+    "de": "Warum scherzt du immer?",
+    "id": "Mengapa kamu selalu bercanda?",
+    "th": "ทำไมคุณถึงชอบล้อเล่นอยู่เสมอ?",
+    "zh": "你为什么总是开玩笑？",
+    "ja": "なぜいつも冗談を言うのですか。",
+    "ko": "왜 항상 농담을 합니까?",
+    "hi": "तुम हमेशा मज़ाक क्यों करते हो?",
+    "ar": "لماذا تمزح دائمًا؟",
+    "ru": "Почему ты всегда шутишь?",
+    "tr": "Neden her zaman şaka yapıyorsun?"
    }
   },
   {
@@ -4047,6 +5662,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Llevo un estilo de vida sano.",
+    "en": "I lead a healthy lifestyle.",
+    "vi": "Tôi có lối sống lành mạnh.",
+    "pt": "Levo um estilo de vida saudável.",
+    "fr": "Je mène un mode de vie sain.",
+    "de": "Ich führe einen gesunden Lebensstil.",
+    "id": "Saya menjalani gaya hidup sehat.",
+    "th": "ฉันใช้ชีวิตอย่างมีสุขภาพดี",
+    "zh": "我过着健康的生活方式。",
+    "ja": "健康的な生活を送っています。",
+    "ko": "저는 건강한 생활 방식을 유지합니다.",
+    "hi": "मैं स्वस्थ जीवनशैली अपनाता हूँ।",
+    "ar": "أعيش أسلوب حياة صحيًا.",
+    "ru": "Я веду здоровый образ жизни.",
+    "tr": "Sağlıklı bir yaşam tarzım var."
    }
   },
   {
@@ -4087,6 +5719,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "¿Puedes notar la diferencia?",
+    "en": "Can you notice the difference?",
+    "vi": "Bạn có nhận ra sự khác biệt không?",
+    "pt": "Você consegue notar a diferença?",
+    "fr": "Peux-tu remarquer la différence ?",
+    "de": "Kannst du den Unterschied bemerken?",
+    "id": "Bisakah kamu melihat perbedaannya?",
+    "th": "คุณสังเกตเห็นความแตกต่างไหม?",
+    "zh": "你能注意到区别吗？",
+    "ja": "違いに気づきますか。",
+    "ko": "차이를 알아차릴 수 있습니까?",
+    "hi": "क्या तुम अंतर महसूस कर सकते हो?",
+    "ar": "هل يمكنك ملاحظة الفرق؟",
+    "ru": "Ты можешь заметить разницу?",
+    "tr": "Farkı fark edebilir misin?"
    }
   },
   {
@@ -4127,6 +5776,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Voy a lanzar la pelota.",
+    "en": "I'm going to throw the ball.",
+    "vi": "Tôi sẽ ném quả bóng.",
+    "pt": "Vou lançar a bola.",
+    "fr": "Je vais lancer la balle.",
+    "de": "Ich werde den Ball werfen.",
+    "id": "Saya akan melempar bola itu.",
+    "th": "ฉันจะโยนลูกบอล",
+    "zh": "我要扔球。",
+    "ja": "ボールを投げます。",
+    "ko": "공을 던지겠습니다.",
+    "hi": "मैं गेंद फेंकने जा रहा हूँ।",
+    "ar": "سأرمي الكرة.",
+    "ru": "Я собираюсь бросить мяч.",
+    "tr": "Topu atacağım."
    }
   },
   {
@@ -4167,6 +5833,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Necesito cubrir la mesa con un mantel.",
+    "en": "I need to cover the table with a tablecloth.",
+    "vi": "Tôi cần phủ khăn lên bàn.",
+    "pt": "Preciso cobrir a mesa com uma toalha.",
+    "fr": "Je dois couvrir la table d'une nappe.",
+    "de": "Ich muss den Tisch mit einer Tischdecke bedecken.",
+    "id": "Saya perlu menutupi meja dengan taplak.",
+    "th": "ฉันต้องคลุมโต๊ะด้วยผ้าปูโต๊ะ",
+    "zh": "我需要用桌布盖住桌子。",
+    "ja": "テーブルにテーブルクロスをかける必要があります。",
+    "ko": "식탁보로 탁자를 덮어야 합니다.",
+    "hi": "मुझे मेज़ को मेज़पोश से ढकना है।",
+    "ar": "أحتاج إلى تغطية الطاولة بمفرش.",
+    "ru": "Мне нужно накрыть стол скатертью.",
+    "tr": "Masayı bir masa örtüsüyle örtmem gerekiyor."
    }
   },
   {
@@ -4209,6 +5892,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Estamos en la segunda fase del proyecto.",
+    "en": "We are in the second phase of the project.",
+    "vi": "Chúng ta đang ở giai đoạn hai của dự án.",
+    "pt": "Estamos na segunda fase do projeto.",
+    "fr": "Nous sommes dans la deuxième phase du projet.",
+    "de": "Wir sind in der zweiten Phase des Projekts.",
+    "id": "Kita berada di fase kedua proyek.",
+    "th": "เราอยู่ในระยะที่สองของโครงการ",
+    "zh": "我们正处于项目的第二阶段。",
+    "ja": "プロジェクトの第2段階にいます。",
+    "ko": "우리는 프로젝트의 두 번째 단계에 있습니다.",
+    "hi": "हम परियोजना के दूसरे चरण में हैं।",
+    "ar": "نحن في المرحلة الثانية من المشروع.",
+    "ru": "Мы на втором этапе проекта.",
+    "tr": "Projenin ikinci aşamasındayız."
    }
   },
   {
@@ -4253,6 +5953,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "ma.kiˈʝa.xe"
+   },
+   "exTr": {
+    "es": "Me gusta su maquillaje.",
+    "en": "I like her makeup.",
+    "vi": "Tôi thích cách trang điểm của cô ấy.",
+    "pt": "Gosto da maquiagem dela.",
+    "fr": "J'aime son maquillage.",
+    "de": "Mir gefällt ihr Make-up.",
+    "id": "Saya suka riasannya.",
+    "th": "ฉันชอบการแต่งหน้าของเธอ",
+    "zh": "我喜欢她的妆容。",
+    "ja": "彼女のメイクが好きです。",
+    "ko": "그녀의 화장이 마음에 듭니다.",
+    "hi": "मुझे उसका मेकअप पसंद है।",
+    "ar": "يعجبني مكياجها.",
+    "ru": "Мне нравится её макияж.",
+    "tr": "Makyajını beğeniyorum."
    }
   },
   {
@@ -4294,6 +6011,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El carro policial pasó rápido.",
+    "en": "The police car passed quickly.",
+    "vi": "Xe cảnh sát chạy qua rất nhanh.",
+    "pt": "O carro da polícia passou rapidamente.",
+    "fr": "La voiture de police est passée rapidement.",
+    "de": "Das Polizeiauto fuhr schnell vorbei.",
+    "id": "Mobil polisi melintas dengan cepat.",
+    "th": "รถตำรวจแล่นผ่านไปอย่างรวดเร็ว",
+    "zh": "警车迅速驶过。",
+    "ja": "パトカーが速く通り過ぎた。",
+    "ko": "경찰차가 빠르게 지나갔다.",
+    "hi": "पुलिस की गाड़ी तेज़ी से गुज़र गई।",
+    "ar": "مرت سيارة الشرطة بسرعة.",
+    "ru": "Полицейская машина быстро проехала мимо.",
+    "tr": "Polis arabası hızla geçti."
    }
   },
   {
@@ -4336,6 +6070,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La armada enemiga se acercó a la costa.",
+    "en": "The enemy fleet approached the coast.",
+    "vi": "Hạm đội địch tiến gần bờ biển.",
+    "pt": "A frota inimiga aproximou-se da costa.",
+    "fr": "La flotte ennemie s'est approchée de la côte.",
+    "de": "Die feindliche Flotte näherte sich der Küste.",
+    "id": "Armada musuh mendekati pantai.",
+    "th": "กองเรือข้าศึกเข้าใกล้ชายฝั่ง",
+    "zh": "敌方舰队逼近了海岸。",
+    "ja": "敵の艦隊が海岸に近づいた。",
+    "ko": "적 함대가 해안에 접근했다.",
+    "hi": "दुश्मन का बेड़ा तट के पास आ गया।",
+    "ar": "اقترب أسطول العدو من الساحل.",
+    "ru": "Вражеский флот приблизился к берегу.",
+    "tr": "Düşman filosu kıyıya yaklaştı."
    }
   },
   {
@@ -4378,6 +6129,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Esa película es una porquería.",
+    "en": "That movie is trash.",
+    "vi": "Bộ phim đó dở tệ.",
+    "pt": "Esse filme é um lixo.",
+    "fr": "Ce film est nul.",
+    "de": "Dieser Film ist Müll.",
+    "id": "Film itu sampah.",
+    "th": "หนังเรื่องนั้นห่วยมาก",
+    "zh": "那部电影烂透了。",
+    "ja": "あの映画はひどい。",
+    "ko": "그 영화는 쓰레기야.",
+    "hi": "वह फ़िल्म बेकार है।",
+    "ar": "ذلك الفيلم رديء جدًا.",
+    "ru": "Этот фильм — мусор.",
+    "tr": "O film berbat."
    }
   },
   {
@@ -4418,6 +6186,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Necesito superar mis miedos.",
+    "en": "I need to overcome my fears.",
+    "vi": "Tôi cần vượt qua nỗi sợ của mình.",
+    "pt": "Preciso superar meus medos.",
+    "fr": "Je dois surmonter mes peurs.",
+    "de": "Ich muss meine Ängste überwinden.",
+    "id": "Saya perlu mengatasi rasa takut saya.",
+    "th": "ฉันต้องเอาชนะความกลัวของตัวเอง",
+    "zh": "我需要克服自己的恐惧。",
+    "ja": "自分の恐怖を克服する必要がある。",
+    "ko": "나는 내 두려움을 극복해야 한다.",
+    "hi": "मुझे अपने डर पर काबू पाना है।",
+    "ar": "أحتاج إلى التغلب على مخاوفي.",
+    "ru": "Мне нужно преодолеть свои страхи.",
+    "tr": "Korkularımı yenmem gerekiyor."
    }
   },
   {
@@ -4462,6 +6247,23 @@
     ],
     "ipaAi": "ˈsweɾðo",
     "ipaEs": "ˈswelðo"
+   },
+   "exTr": {
+    "es": "Mi sueldo aumenta cada año.",
+    "en": "My salary increases each year.",
+    "vi": "Lương của tôi tăng mỗi năm.",
+    "pt": "Meu salário aumenta a cada ano.",
+    "fr": "Mon salaire augmente chaque année.",
+    "de": "Mein Gehalt steigt jedes Jahr.",
+    "id": "Gaji saya naik setiap tahun.",
+    "th": "เงินเดือนของฉันเพิ่มขึ้นทุกปี",
+    "zh": "我的工资每年都在涨。",
+    "ja": "私の給料は毎年上がる。",
+    "ko": "내 월급은 매년 오른다.",
+    "hi": "मेरा वेतन हर साल बढ़ता है।",
+    "ar": "يزداد راتبي كل عام.",
+    "ru": "Моя зарплата растёт каждый год.",
+    "tr": "Maaşım her yıl artıyor."
    }
   },
   {
@@ -4505,6 +6307,23 @@
      5
     ],
     "ipaAi": "tesˈtiˈmjono"
+   },
+   "exTr": {
+    "es": "El testimonio fue convincente.",
+    "en": "The testimony was convincing.",
+    "vi": "Lời khai rất thuyết phục.",
+    "pt": "O depoimento foi convincente.",
+    "fr": "Le témoignage était convaincant.",
+    "de": "Die Aussage war überzeugend.",
+    "id": "Kesaksian itu meyakinkan.",
+    "th": "คำให้การนั้นน่าเชื่อถือมาก",
+    "zh": "证词很有说服力。",
+    "ja": "その証言には説得力があった。",
+    "ko": "그 증언은 설득력이 있었다.",
+    "hi": "गवाही बहुत विश्वसनीय थी।",
+    "ar": "كانت الشهادة مقنعة.",
+    "ru": "Показания были убедительными.",
+    "tr": "Tanıklık ikna ediciydi."
    }
   },
   {
@@ -4547,6 +6366,23 @@
     ],
     "spot": true,
     "ipaAi": "iŋˈkomo"
+   },
+   "exTr": {
+    "es": "El asiento es incómodo.",
+    "en": "The seat is uncomfortable.",
+    "vi": "Chiếc ghế này ngồi không thoải mái.",
+    "pt": "O assento é desconfortável.",
+    "fr": "Le siège est inconfortable.",
+    "de": "Der Sitz ist unbequem.",
+    "id": "Kursinya tidak nyaman.",
+    "th": "ที่นั่งไม่สบาย",
+    "zh": "这个座位坐着不舒服。",
+    "ja": "その座席は座り心地が悪い。",
+    "ko": "그 좌석은 불편하다.",
+    "hi": "सीट आरामदायक नहीं है।",
+    "ar": "المقعد غير مريح.",
+    "ru": "Сиденье неудобное.",
+    "tr": "Koltuk rahatsız."
    }
   },
   {
@@ -4589,6 +6425,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El libro está al costado de la mesa.",
+    "en": "The book is at the side of the table.",
+    "vi": "Quyển sách ở bên cạnh bàn.",
+    "pt": "O livro está ao lado da mesa.",
+    "fr": "Le livre est à côté de la table.",
+    "de": "Das Buch liegt an der Seite des Tisches.",
+    "id": "Buku itu ada di samping meja.",
+    "th": "หนังสืออยู่ข้างโต๊ะ",
+    "zh": "书在桌子旁边。",
+    "ja": "本はテーブルの横にある。",
+    "ko": "책은 테이블 옆에 있다.",
+    "hi": "किताब मेज़ के बगल में है।",
+    "ar": "الكتاب بجانب الطاولة.",
+    "ru": "Книга находится сбоку от стола.",
+    "tr": "Kitap masanın yanında."
    }
   },
   {
@@ -4630,6 +6483,23 @@
      5
     ],
     "ipaAi": "a.paˈɣar"
+   },
+   "exTr": {
+    "es": "Voy a apagar la luz.",
+    "en": "I am going to turn off the light.",
+    "vi": "Tôi sắp tắt đèn.",
+    "pt": "Vou apagar a luz.",
+    "fr": "Je vais éteindre la lumière.",
+    "de": "Ich werde das Licht ausschalten.",
+    "id": "Saya akan mematikan lampu.",
+    "th": "ฉันจะปิดไฟ",
+    "zh": "我要关灯了。",
+    "ja": "明かりを消すところだ。",
+    "ko": "불을 끌 거야.",
+    "hi": "मैं बत्ती बंद करने वाला हूँ।",
+    "ar": "سأطفئ النور.",
+    "ru": "Я собираюсь выключить свет.",
+    "tr": "Işığı kapatacağım."
    }
   },
   {
@@ -4673,6 +6543,23 @@
      5
     ],
     "ipaAi": "ˈdi.a.na"
+   },
+   "exTr": {
+    "es": "El arquero disparó a la diana.",
+    "en": "The archer shot at the target.",
+    "vi": "Cung thủ bắn vào bia.",
+    "pt": "O arqueiro atirou no alvo.",
+    "fr": "L'archer a tiré sur la cible.",
+    "de": "Der Bogenschütze schoss auf die Zielscheibe.",
+    "id": "Pemanah itu menembak sasaran.",
+    "th": "นักธนูยิงไปที่เป้า",
+    "zh": "弓箭手朝靶子射了一箭。",
+    "ja": "弓の射手が的に矢を放った。",
+    "ko": "궁수가 과녁을 향해 쐈다.",
+    "hi": "तीरंदाज़ ने निशाने पर तीर चलाया।",
+    "ar": "أطلق الرامي السهم على الهدف.",
+    "ru": "Лучник выстрелил по мишени.",
+    "tr": "Okçu hedefe ateş etti."
    }
   },
   {
@@ -4715,6 +6602,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Necesito renovar mi pasaporte.",
+    "en": "I need to renew my passport.",
+    "vi": "Tôi cần gia hạn hộ chiếu.",
+    "pt": "Preciso renovar meu passaporte.",
+    "fr": "Je dois renouveler mon passeport.",
+    "de": "Ich muss meinen Reisepass erneuern.",
+    "id": "Saya perlu memperpanjang paspor saya.",
+    "th": "ฉันต้องต่ออายุหนังสือเดินทาง",
+    "zh": "我需要更新护照。",
+    "ja": "パスポートを更新する必要がある。",
+    "ko": "여권을 갱신해야 한다.",
+    "hi": "मुझे अपना पासपोर्ट नवीनीकृत करना है।",
+    "ar": "أحتاج إلى تجديد جواز سفري.",
+    "ru": "Мне нужно обновить паспорт.",
+    "tr": "Pasaportumu yenilemem gerekiyor."
    }
   },
   {
@@ -4757,6 +6661,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Recuerdo mi infancia con alegría.",
+    "en": "I remember my childhood with joy.",
+    "vi": "Tôi nhớ về tuổi thơ của mình với niềm vui.",
+    "pt": "Lembro-me da minha infância com alegria.",
+    "fr": "Je me souviens de mon enfance avec joie.",
+    "de": "Ich erinnere mich mit Freude an meine Kindheit.",
+    "id": "Saya mengenang masa kecil saya dengan gembira.",
+    "th": "ฉันนึกถึงวัยเด็กของตัวเองอย่างมีความสุข",
+    "zh": "我满怀喜悦地回忆起自己的童年。",
+    "ja": "子供の頃を楽しく思い出す。",
+    "ko": "나는 어린 시절을 기쁘게 떠올린다.",
+    "hi": "मैं अपने बचपन को खुशी से याद करता हूँ।",
+    "ar": "أتذكر طفولتي بفرح.",
+    "ru": "Я с радостью вспоминаю своё детство.",
+    "tr": "Çocukluğumu sevinçle hatırlıyorum."
    }
   },
   {
@@ -4801,6 +6722,23 @@
     ],
     "ipaAi": "re.beˈɾen.do",
     "wikt": "từ loại n ↔ adj"
+   },
+   "exTr": {
+    "es": "El reverendo dio un sermón inspirador.",
+    "en": "The reverend gave an inspiring sermon.",
+    "vi": "Vị mục sư đã giảng một bài thuyết giảng truyền cảm hứng.",
+    "pt": "O reverendo fez um sermão inspirador.",
+    "fr": "Le révérend a prononcé un sermon inspirant.",
+    "de": "Der Pfarrer hielt eine inspirierende Predigt.",
+    "id": "Pendeta itu menyampaikan khotbah yang menginspirasi.",
+    "th": "ท่านศาสนาจารย์กล่าวคำเทศนาที่สร้างแรงบันดาลใจ",
+    "zh": "牧师做了一场鼓舞人心的布道。",
+    "ja": "牧師は感動的な説教をした。",
+    "ko": "목사는 감동적인 설교를 했다.",
+    "hi": "पादरी ने प्रेरणादायक उपदेश दिया।",
+    "ar": "ألقى القس عظة ملهمة.",
+    "ru": "Священник произнёс вдохновляющую проповедь.",
+    "tr": "Rahip ilham verici bir vaaz verdi."
    }
   },
   {
@@ -4843,6 +6781,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "kon.si.deˈɾaɾ"
+   },
+   "exTr": {
+    "es": "Debes considerar todas las opciones.",
+    "en": "You must consider all the options.",
+    "vi": "Bạn phải cân nhắc mọi lựa chọn.",
+    "pt": "Você deve considerar todas as opções.",
+    "fr": "Tu dois envisager toutes les options.",
+    "de": "Du musst alle Möglichkeiten in Betracht ziehen.",
+    "id": "Kamu harus mempertimbangkan semua pilihan.",
+    "th": "คุณต้องพิจารณาทุกทางเลือก",
+    "zh": "你必须考虑所有选项。",
+    "ja": "すべての選択肢を検討しなければならない。",
+    "ko": "모든 선택지를 고려해야 한다.",
+    "hi": "तुम्हें सभी विकल्पों पर विचार करना चाहिए।",
+    "ar": "يجب أن تنظر في جميع الخيارات.",
+    "ru": "Ты должен рассмотреть все варианты.",
+    "tr": "Tüm seçenekleri değerlendirmelisin."
    }
   },
   {
@@ -4883,6 +6838,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Tengo que lidiar con mucho trabajo.",
+    "en": "I have to deal with a lot of work.",
+    "vi": "Tôi phải xử lý rất nhiều công việc.",
+    "pt": "Tenho de lidar com muito trabalho.",
+    "fr": "Je dois gérer beaucoup de travail.",
+    "de": "Ich muss mit viel Arbeit zurechtkommen.",
+    "id": "Saya harus menangani banyak pekerjaan.",
+    "th": "ฉันต้องจัดการงานมากมาย",
+    "zh": "我得处理很多工作。",
+    "ja": "たくさんの仕事に対処しなければならない。",
+    "ko": "많은 일을 처리해야 한다.",
+    "hi": "मुझे बहुत सारे काम से निपटना है।",
+    "ar": "عليّ التعامل مع الكثير من العمل.",
+    "ru": "Мне приходится справляться с большим объёмом работы.",
+    "tr": "Bir sürü işle uğraşmak zorundayım."
    }
   },
   {
@@ -4926,6 +6898,23 @@
      5
     ],
     "ipaAi": "senˈten.sja"
+   },
+   "exTr": {
+    "es": "El juez dictó la sentencia ayer.",
+    "en": "The judge issued the sentence yesterday.",
+    "vi": "Thẩm phán đã tuyên án hôm qua.",
+    "pt": "O juiz proferiu a sentença ontem.",
+    "fr": "Le juge a prononcé la sentence hier.",
+    "de": "Der Richter verkündete gestern das Urteil.",
+    "id": "Hakim menjatuhkan hukuman kemarin.",
+    "th": "ผู้พิพากษาตัดสินคดีเมื่อวานนี้",
+    "zh": "法官昨天宣判了。",
+    "ja": "裁判官は昨日判決を言い渡した。",
+    "ko": "판사는 어제 판결을 내렸다.",
+    "hi": "न्यायाधीश ने कल सज़ा सुनाई।",
+    "ar": "أصدر القاضي الحكم أمس.",
+    "ru": "Судья вчера вынес приговор.",
+    "tr": "Hâkim dün hükmü açıkladı."
    }
   },
   {
@@ -4966,6 +6955,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Es un candidato ideal para el trabajo.",
+    "en": "He is an ideal candidate for the job.",
+    "vi": "Anh ấy là ứng viên lý tưởng cho công việc này.",
+    "pt": "Ele é um candidato ideal para o trabalho.",
+    "fr": "C'est un candidat idéal pour le poste.",
+    "de": "Er ist ein idealer Kandidat für die Stelle.",
+    "id": "Dia kandidat ideal untuk pekerjaan itu.",
+    "th": "เขาเป็นผู้สมัครที่เหมาะที่สุดสำหรับงานนี้",
+    "zh": "他是这份工作的理想人选。",
+    "ja": "彼はその仕事に理想的な候補者だ。",
+    "ko": "그는 그 일에 이상적인 후보자다.",
+    "hi": "वह इस नौकरी के लिए आदर्श उम्मीदवार है।",
+    "ar": "إنه مرشح مثالي للوظيفة.",
+    "ru": "Он идеальный кандидат на эту работу.",
+    "tr": "O, bu iş için ideal bir aday."
    }
   },
   {
@@ -5009,6 +7015,23 @@
      5
     ],
     "ipaAi": "reˈsiðen.sja"
+   },
+   "exTr": {
+    "es": "Vivo en una residencia cerca del centro.",
+    "en": "I live in a residence near downtown.",
+    "vi": "Tôi sống trong một khu nhà ở gần trung tâm.",
+    "pt": "Moro numa residência perto do centro.",
+    "fr": "Je vis dans une résidence près du centre-ville.",
+    "de": "Ich wohne in einer Wohnanlage in der Nähe des Stadtzentrums.",
+    "id": "Saya tinggal di sebuah tempat tinggal dekat pusat kota.",
+    "th": "ฉันอาศัยอยู่ในที่พักใกล้ตัวเมือง",
+    "zh": "我住在市中心附近的一处住所。",
+    "ja": "私は中心部の近くにある住居に住んでいる。",
+    "ko": "나는 도심 근처의 거처에 살고 있다.",
+    "hi": "मैं शहर के केंद्र के पास एक आवास में रहता हूँ।",
+    "ar": "أعيش في مسكن قرب وسط المدينة.",
+    "ru": "Я живу в резиденции недалеко от центра города.",
+    "tr": "Şehir merkezine yakın bir konutta yaşıyorum."
    }
   },
   {
@@ -5052,6 +7075,23 @@
      5
     ],
     "ipaAi": "ɡeˈre.ro"
+   },
+   "exTr": {
+    "es": "Mi abuelo fue un guerrero valiente.",
+    "en": "My grandfather was a brave warrior.",
+    "vi": "Ông tôi là một chiến binh dũng cảm.",
+    "pt": "Meu avô foi um guerreiro corajoso.",
+    "fr": "Mon grand-père était un guerrier courageux.",
+    "de": "Mein Großvater war ein tapferer Krieger.",
+    "id": "Kakek saya adalah seorang prajurit yang berani.",
+    "th": "ปู่ของฉันเป็นนักรบผู้กล้าหาญ",
+    "zh": "我祖父是一位勇敢的战士。",
+    "ja": "私の祖父は勇敢な戦士だった。",
+    "ko": "내 할아버지는 용감한 전사였다.",
+    "hi": "मेरे दादा एक बहादुर योद्धा थे।",
+    "ar": "كان جدي محاربًا شجاعًا.",
+    "ru": "Мой дед был храбрым воином.",
+    "tr": "Büyükbabam cesur bir savaşçıydı."
    }
   },
   {
@@ -5093,6 +7133,23 @@
      5
     ],
     "ipaAi": "enɡaˈɲaɾ"
+   },
+   "exTr": {
+    "es": "No deberías engañar a tus amigos.",
+    "en": "You shouldn't deceive your friends.",
+    "vi": "Bạn không nên lừa dối bạn bè.",
+    "pt": "Você não deveria enganar seus amigos.",
+    "fr": "Tu ne devrais pas tromper tes amis.",
+    "de": "Du solltest deine Freunde nicht täuschen.",
+    "id": "Kamu tidak seharusnya menipu teman-temanmu.",
+    "th": "คุณไม่ควรหลอกลวงเพื่อน",
+    "zh": "你不应该欺骗朋友。",
+    "ja": "友達をだますべきではない。",
+    "ko": "친구들을 속이면 안 된다.",
+    "hi": "तुम्हें अपने दोस्तों को धोखा नहीं देना चाहिए।",
+    "ar": "لا ينبغي أن تخدع أصدقاءك.",
+    "ru": "Тебе не следует обманывать друзей.",
+    "tr": "Arkadaşlarını kandırmamalısın."
    }
   },
   {
@@ -5135,6 +7192,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La recepción del hotel está en el primer piso.",
+    "en": "The hotel reception is on the first floor.",
+    "vi": "Quầy lễ tân khách sạn ở tầng một.",
+    "pt": "A receção do hotel fica no primeiro andar.",
+    "fr": "La réception de l'hôtel est au premier étage.",
+    "de": "Die Hotelrezeption befindet sich im ersten Stock.",
+    "id": "Resepsionis hotel ada di lantai satu.",
+    "th": "แผนกต้อนรับของโรงแรมอยู่ชั้นหนึ่ง",
+    "zh": "酒店前台在一楼。",
+    "ja": "ホテルの受付は一階にある。",
+    "ko": "호텔 접수처는 일층에 있다.",
+    "hi": "होटल का रिसेप्शन पहली मंज़िल पर है।",
+    "ar": "مكتب استقبال الفندق في الطابق الأول.",
+    "ru": "Стойка регистрации отеля находится на первом этаже.",
+    "tr": "Otelin resepsiyonu birinci katta."
    }
   },
   {
@@ -5176,6 +7250,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Francamente, no me gusta esa idea.",
+    "en": "Frankly, I don't like that idea.",
+    "vi": "Thẳng thắn mà nói, tôi không thích ý tưởng đó.",
+    "pt": "Francamente, não gosto dessa ideia.",
+    "fr": "Franchement, je n'aime pas cette idée.",
+    "de": "Ehrlich gesagt gefällt mir diese Idee nicht.",
+    "id": "Terus terang, saya tidak suka ide itu.",
+    "th": "พูดตรง ๆ ฉันไม่ชอบความคิดนั้น",
+    "zh": "说实话，我不喜欢那个想法。",
+    "ja": "正直に言って、その考えは好きではない。",
+    "ko": "솔직히 말해서 그 생각이 마음에 들지 않는다.",
+    "hi": "सच कहूँ तो मुझे वह विचार पसंद नहीं है।",
+    "ar": "بصراحة، لا تعجبني تلك الفكرة.",
+    "ru": "Честно говоря, мне не нравится эта идея.",
+    "tr": "Açıkçası o fikri beğenmiyorum."
    }
   },
   {
@@ -5219,6 +7310,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Me puse el guante antes de salir al frío.",
+    "en": "I put on the glove before going out into the cold.",
+    "vi": "Tôi đeo găng tay trước khi ra ngoài trời lạnh.",
+    "pt": "Coloquei a luva antes de sair para o frio.",
+    "fr": "J'ai mis mon gant avant de sortir dans le froid.",
+    "de": "Ich zog den Handschuh an, bevor ich in die Kälte hinausging.",
+    "id": "Saya memakai sarung tangan sebelum keluar ke udara dingin.",
+    "th": "ฉันสวมถุงมือก่อนออกไปข้างนอกที่อากาศหนาว",
+    "zh": "我在出门到寒冷的户外之前戴上了手套。",
+    "ja": "寒い外へ出る前に手袋をはめた。",
+    "ko": "추운 밖으로 나가기 전에 장갑을 꼈다.",
+    "hi": "ठंड में बाहर जाने से पहले मैंने दस्ताना पहना।",
+    "ar": "ارتديت القفاز قبل الخروج إلى البرد.",
+    "ru": "Я надел перчатку, прежде чем выйти на холод.",
+    "tr": "Soğuğa çıkmadan önce eldiveni giydim."
    }
   },
   {
@@ -5261,6 +7369,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El vampiro apareció en la película.",
+    "en": "The vampire appeared in the movie.",
+    "vi": "Ma cà rồng xuất hiện trong bộ phim.",
+    "pt": "O vampiro apareceu no filme.",
+    "fr": "Le vampire est apparu dans le film.",
+    "de": "Der Vampir erschien im Film.",
+    "id": "Vampir itu muncul dalam film.",
+    "th": "แวมไพร์ปรากฏตัวในภาพยนตร์",
+    "zh": "吸血鬼出现在电影里。",
+    "ja": "映画に吸血鬼が登場した。",
+    "ko": "영화에 뱀파이어가 등장했다.",
+    "hi": "फ़िल्म में पिशाच दिखाई दिया।",
+    "ar": "ظهر مصاص الدماء في الفيلم.",
+    "ru": "Вампир появился в фильме.",
+    "tr": "Vampir filmde göründü."
    }
   },
   {
@@ -5303,6 +7428,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Compré una docena de huevos.",
+    "en": "I bought a dozen eggs.",
+    "vi": "Tôi đã mua một tá trứng.",
+    "pt": "Comprei uma dúzia de ovos.",
+    "fr": "J'ai acheté une douzaine d'œufs.",
+    "de": "Ich kaufte ein Dutzend Eier.",
+    "id": "Saya membeli selusin telur.",
+    "th": "ฉันซื้อไข่หนึ่งโหล",
+    "zh": "我买了一打鸡蛋。",
+    "ja": "卵を一ダース買った。",
+    "ko": "달걀 한 다스를 샀다.",
+    "hi": "मैंने एक दर्जन अंडे खरीदे।",
+    "ar": "اشتريت دزينة من البيض.",
+    "ru": "Я купил дюжину яиц.",
+    "tr": "Bir düzine yumurta aldım."
    }
   },
   {
@@ -5347,6 +7489,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "spot": true
+   },
+   "exTr": {
+    "es": "Recibí mi comisión por la venta.",
+    "en": "I received my commission for the sale.",
+    "vi": "Tôi đã nhận tiền hoa hồng từ việc bán hàng.",
+    "pt": "Recebi minha comissão pela venda.",
+    "fr": "J'ai reçu ma commission pour la vente.",
+    "de": "Ich erhielt meine Provision für den Verkauf.",
+    "id": "Saya menerima komisi saya atas penjualan itu.",
+    "th": "ฉันได้รับค่าคอมมิชชันจากการขาย",
+    "zh": "我收到了这笔销售的佣金。",
+    "ja": "販売に対する手数料を受け取った。",
+    "ko": "판매에 대한 수수료를 받았다.",
+    "hi": "मुझे बिक्री के लिए अपना कमीशन मिला।",
+    "ar": "تلقيت عمولتي عن عملية البيع.",
+    "ru": "Я получил свою комиссию за продажу.",
+    "tr": "Satış için komisyonumu aldım."
    }
   },
   {
@@ -5390,6 +7549,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El guerrero llevaba una lanza.",
+    "en": "The warrior carried a spear.",
+    "vi": "Chiến binh mang theo một cây giáo.",
+    "pt": "O guerreiro carregava uma lança.",
+    "fr": "Le guerrier portait une lance.",
+    "de": "Der Krieger trug einen Speer.",
+    "id": "Prajurit itu membawa sebuah tombak.",
+    "th": "นักรบถือหอกอยู่",
+    "zh": "战士拿着一支长矛。",
+    "ja": "戦士は槍を持っていた。",
+    "ko": "전사는 창을 들고 있었다.",
+    "hi": "योद्धा के पास एक भाला था।",
+    "ar": "كان المحارب يحمل رمحًا.",
+    "ru": "Воин нёс копьё.",
+    "tr": "Savaşçı bir mızrak taşıyordu."
    }
   },
   {
@@ -5433,6 +7609,23 @@
      5
     ],
     "ipaAi": "ˈfaʝa"
+   },
+   "exTr": {
+    "es": "Hay una falla en el motor.",
+    "en": "There is a fault in the engine.",
+    "vi": "Động cơ bị lỗi.",
+    "pt": "Há uma falha no motor.",
+    "fr": "Il y a un défaut dans le moteur.",
+    "de": "Es gibt einen Fehler im Motor.",
+    "id": "Ada kerusakan pada mesin.",
+    "th": "มีข้อบกพร่องในเครื่องยนต์",
+    "zh": "发动机有故障。",
+    "ja": "エンジンに故障がある。",
+    "ko": "엔진에 결함이 있다.",
+    "hi": "इंजन में खराबी है।",
+    "ar": "هناك عطل في المحرك.",
+    "ru": "В двигателе есть неисправность.",
+    "tr": "Motorda bir arıza var."
    }
   },
   {
@@ -5476,6 +7669,23 @@
      5
     ],
     "ipaAi": "mul.tiˈðað"
+   },
+   "exTr": {
+    "es": "La multitud aplaudió al cantante.",
+    "en": "The crowd applauded the singer.",
+    "vi": "Đám đông vỗ tay cho ca sĩ.",
+    "pt": "A multidão aplaudiu o cantor.",
+    "fr": "La foule a applaudi le chanteur.",
+    "de": "Die Menge applaudierte dem Sänger.",
+    "id": "Kerumunan itu bertepuk tangan untuk penyanyi.",
+    "th": "ฝูงชนปรบมือให้นักร้อง",
+    "zh": "人群为歌手鼓掌。",
+    "ja": "群衆は歌手に拍手を送った。",
+    "ko": "군중은 가수에게 박수를 보냈다.",
+    "hi": "भीड़ ने गायक के लिए तालियाँ बजाईं।",
+    "ar": "صفق الجمهور للمغني.",
+    "ru": "Толпа аплодировала певцу.",
+    "tr": "Kalabalık şarkıcıyı alkışladı."
    }
   },
   {
@@ -5516,6 +7726,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Tiene un talento potencial.",
+    "en": "He has potential talent.",
+    "vi": "Anh ấy có tài năng tiềm ẩn.",
+    "pt": "Ele tem um talento potencial.",
+    "fr": "Il a un talent potentiel.",
+    "de": "Er hat potenzielles Talent.",
+    "id": "Dia memiliki bakat potensial.",
+    "th": "เขามีพรสวรรค์ที่ซ่อนอยู่",
+    "zh": "他有潜在的才能。",
+    "ja": "彼には潜在的な才能がある。",
+    "ko": "그는 잠재적인 재능이 있다.",
+    "hi": "उसमें संभावित प्रतिभा है।",
+    "ar": "لديه موهبة كامنة.",
+    "ru": "У него есть потенциальный талант.",
+    "tr": "Onun potansiyel bir yeteneği var."
    }
   },
   {
@@ -5558,6 +7785,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Mi rutina diaria incluye ejercicio.",
+    "en": "My daily routine includes exercise.",
+    "vi": "Thói quen hằng ngày của tôi bao gồm tập thể dục.",
+    "pt": "Minha rotina diária inclui exercício.",
+    "fr": "Ma routine quotidienne comprend de l'exercice.",
+    "de": "Meine tägliche Routine umfasst Sport.",
+    "id": "Rutinitas harian saya mencakup olahraga.",
+    "th": "กิจวัตรประจำวันของฉันรวมถึงการออกกำลังกาย",
+    "zh": "我的日常安排包括锻炼。",
+    "ja": "私の日課には運動が含まれている。",
+    "ko": "내 일상 루틴에는 운동이 포함되어 있다.",
+    "hi": "मेरी दिनचर्या में व्यायाम शामिल है।",
+    "ar": "يشمل روتيني اليومي ممارسة الرياضة.",
+    "ru": "Мой ежедневный распорядок включает физические упражнения.",
+    "tr": "Günlük rutinim egzersizi içeriyor."
    }
   },
   {
@@ -5599,6 +7843,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El problema se resolvió técnicamente.",
+    "en": "The problem was solved technically.",
+    "vi": "Vấn đề đã được giải quyết về mặt kỹ thuật.",
+    "pt": "O problema foi resolvido tecnicamente.",
+    "fr": "Le problème a été résolu techniquement.",
+    "de": "Das Problem wurde technisch gelöst.",
+    "id": "Masalah itu diselesaikan secara teknis.",
+    "th": "ปัญหาได้รับการแก้ไขในทางเทคนิค",
+    "zh": "这个问题在技术上已经解决了。",
+    "ja": "その問題は技術的に解決された。",
+    "ko": "그 문제는 기술적으로 해결되었다.",
+    "hi": "समस्या तकनीकी रूप से हल हो गई।",
+    "ar": "تم حل المشكلة من الناحية التقنية.",
+    "ru": "Проблема была решена технически.",
+    "tr": "Sorun teknik olarak çözüldü."
    }
   },
   {
@@ -5640,6 +7901,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El entrenamiento físico es importante.",
+    "en": "Physical training is important.",
+    "vi": "Việc rèn luyện thể chất rất quan trọng.",
+    "pt": "O treino físico é importante.",
+    "fr": "L'entraînement physique est important.",
+    "de": "Körperliches Training ist wichtig.",
+    "id": "Latihan fisik itu penting.",
+    "th": "การฝึกฝนร่างกายเป็นสิ่งสำคัญ",
+    "zh": "体能训练很重要。",
+    "ja": "身体のトレーニングは重要だ。",
+    "ko": "신체 훈련은 중요하다.",
+    "hi": "शारीरिक प्रशिक्षण महत्वपूर्ण है।",
+    "ar": "التدريب البدني مهم.",
+    "ru": "Физическая подготовка важна.",
+    "tr": "Fiziksel antrenman önemlidir."
    }
   },
   {
@@ -5682,6 +7960,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El progreso del proyecto es rápido.",
+    "en": "The progress of the project is fast.",
+    "vi": "Tiến độ của dự án rất nhanh.",
+    "pt": "O progresso do projeto é rápido.",
+    "fr": "L'avancement du projet est rapide.",
+    "de": "Der Fortschritt des Projekts ist schnell.",
+    "id": "Kemajuan proyek itu cepat.",
+    "th": "ความคืบหน้าของโครงการเป็นไปอย่างรวดเร็ว",
+    "zh": "项目进展很快。",
+    "ja": "プロジェクトの進捗は速い。",
+    "ko": "프로젝트의 진행 속도가 빠르다.",
+    "hi": "परियोजना की प्रगति तेज़ है।",
+    "ar": "تقدم المشروع سريع.",
+    "ru": "Прогресс проекта быстрый.",
+    "tr": "Projenin ilerlemesi hızlı."
    }
   },
   {
@@ -5725,6 +8020,23 @@
     "spot": true,
     "ipaAi": "fasɪˈnante",
     "ipaEs": "fasiˈnante"
+   },
+   "exTr": {
+    "es": "La película es fascinante.",
+    "en": "The movie is fascinating.",
+    "vi": "Bộ phim thật hấp dẫn.",
+    "pt": "O filme é fascinante.",
+    "fr": "Le film est fascinant.",
+    "de": "Der Film ist faszinierend.",
+    "id": "Film itu sangat menarik.",
+    "th": "ภาพยนตร์เรื่องนี้น่าหลงใหล",
+    "zh": "这部电影很吸引人。",
+    "ja": "その映画は魅力的だ。",
+    "ko": "그 영화는 매혹적이다.",
+    "hi": "फ़िल्म बहुत दिलचस्प है।",
+    "ar": "الفيلم رائع ومشوق.",
+    "ru": "Фильм увлекательный.",
+    "tr": "Film büyüleyici."
    }
   },
   {
@@ -5767,6 +8079,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Me gusta la ensalada.",
+    "en": "I like the salad.",
+    "vi": "Tôi thích món salad.",
+    "pt": "Eu gosto da salada.",
+    "fr": "J'aime la salade.",
+    "de": "Ich mag den Salat.",
+    "id": "Saya suka salad.",
+    "th": "ฉันชอบสลัด",
+    "zh": "我喜欢沙拉。",
+    "ja": "サラダが好きだ。",
+    "ko": "나는 샐러드를 좋아한다.",
+    "hi": "मुझे सलाद पसंद है।",
+    "ar": "أحب السلطة.",
+    "ru": "Мне нравится салат.",
+    "tr": "Salatayı severim."
    }
   },
   {
@@ -5810,6 +8139,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "es": "El tubo está roto.",
+    "en": "The tube is broken.",
+    "vi": "Ống bị vỡ.",
+    "pt": "O tubo está quebrado.",
+    "fr": "Le tube est cassé.",
+    "de": "Das Rohr ist kaputt.",
+    "id": "Tabung itu rusak.",
+    "th": "หลอดแตก",
+    "zh": "管子坏了。",
+    "ja": "チューブが壊れている。",
+    "ko": "튜브가 깨졌다.",
+    "hi": "ट्यूब टूटी हुई है।",
+    "ar": "الأنبوب مكسور.",
+    "ru": "Трубка сломана.",
+    "tr": "Tüp kırık."
    }
   },
   {
@@ -5852,6 +8198,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "es": "Fija el cuadro a la pared.",
+    "en": "Fix the picture to the wall.",
+    "vi": "Hãy cố định bức tranh lên tường.",
+    "pt": "Fixe o quadro na parede.",
+    "fr": "Fixe le tableau au mur.",
+    "de": "Befestige das Bild an der Wand.",
+    "id": "Pasang lukisan itu di dinding.",
+    "th": "ติดรูปภาพไว้บนผนัง",
+    "zh": "把画固定在墙上。",
+    "ja": "絵を壁に固定して。",
+    "ko": "그림을 벽에 고정해.",
+    "hi": "तस्वीर को दीवार पर लगाओ।",
+    "ar": "ثبّت اللوحة على الحائط.",
+    "ru": "Прикрепи картину к стене.",
+    "tr": "Resmi duvara sabitle."
    }
   },
   {
@@ -5895,6 +8258,23 @@
      5
     ],
     "ipaAi": "estasjonaˈmjento"
+   },
+   "exTr": {
+    "es": "El estacionamiento está lleno.",
+    "en": "The parking lot is full.",
+    "vi": "Bãi đỗ xe đã đầy.",
+    "pt": "O estacionamento está cheio.",
+    "fr": "Le parking est plein.",
+    "de": "Der Parkplatz ist voll.",
+    "id": "Tempat parkirnya penuh.",
+    "th": "ลานจอดรถเต็มแล้ว",
+    "zh": "停车场满了。",
+    "ja": "駐車場は満車だ。",
+    "ko": "주차장이 꽉 찼다.",
+    "hi": "पार्किंग स्थल भरा हुआ है।",
+    "ar": "موقف السيارات ممتلئ.",
+    "ru": "Парковка заполнена.",
+    "tr": "Otopark dolu."
    }
   },
   {
@@ -5938,6 +8318,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El cañón es muy profundo.",
+    "en": "The canyon is very deep.",
+    "vi": "Hẻm núi rất sâu.",
+    "pt": "O cânion é muito profundo.",
+    "fr": "Le canyon est très profond.",
+    "de": "Die Schlucht ist sehr tief.",
+    "id": "Ngarai itu sangat dalam.",
+    "th": "หุบเขาลึกมาก",
+    "zh": "峡谷非常深。",
+    "ja": "峡谷はとても深い。",
+    "ko": "협곡은 매우 깊다.",
+    "hi": "घाटी बहुत गहरी है।",
+    "ar": "الوادي عميق جدًا.",
+    "ru": "Каньон очень глубокий.",
+    "tr": "Kanyon çok derin."
    }
   },
   {
@@ -5980,6 +8377,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Yo voto en las elecciones.",
+    "en": "I vote in the elections.",
+    "vi": "Tôi đi bỏ phiếu trong các cuộc bầu cử.",
+    "pt": "Eu voto nas eleições.",
+    "fr": "Je vote aux élections.",
+    "de": "Ich stimme bei den Wahlen ab.",
+    "id": "Saya memberikan suara dalam pemilihan.",
+    "th": "ฉันลงคะแนนเสียงในการเลือกตั้ง",
+    "zh": "我在选举中投票。",
+    "ja": "私は選挙で投票する。",
+    "ko": "나는 선거에서 투표한다.",
+    "hi": "मैं चुनावों में मतदान करता हूँ।",
+    "ar": "أصوت في الانتخابات.",
+    "ru": "Я голосую на выборах.",
+    "tr": "Seçimlerde oy kullanırım."
    }
   },
   {
@@ -6021,6 +8435,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Quiero ofrecer ayuda.",
+    "en": "I want to offer help.",
+    "vi": "Tôi muốn giúp đỡ.",
+    "pt": "Quero oferecer ajuda.",
+    "fr": "Je veux offrir mon aide.",
+    "de": "Ich möchte Hilfe anbieten.",
+    "id": "Saya ingin menawarkan bantuan.",
+    "th": "ฉันอยากเสนอความช่วยเหลือ",
+    "zh": "我想提供帮助。",
+    "ja": "助けを申し出たい。",
+    "ko": "도움을 주고 싶다.",
+    "hi": "मैं मदद की पेशकश करना चाहता हूँ।",
+    "ar": "أريد أن أعرض المساعدة.",
+    "ru": "Я хочу предложить помощь.",
+    "tr": "Yardım teklif etmek istiyorum."
    }
   },
   {
@@ -6063,6 +8494,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El esclavo trabajaba en la plantación.",
+    "en": "The slave worked on the plantation.",
+    "vi": "Người nô lệ làm việc trên đồn điền.",
+    "pt": "O escravo trabalhava na plantação.",
+    "fr": "L'esclave travaillait dans la plantation.",
+    "de": "Der Sklave arbeitete auf der Plantage.",
+    "id": "Budak itu bekerja di perkebunan.",
+    "th": "ทาสทำงานในไร่",
+    "zh": "奴隶在种植园里干活。",
+    "ja": "奴隷は農園で働いていた。",
+    "ko": "노예는 농장에서 일했다.",
+    "hi": "गुलाम बागान में काम करता था।",
+    "ar": "كان العبد يعمل في المزرعة.",
+    "ru": "Раб работал на плантации.",
+    "tr": "Köle plantasyonda çalışıyordu."
    }
   },
   {
@@ -6106,6 +8554,23 @@
      5
     ],
     "ipaAi": "reˈpor.te"
+   },
+   "exTr": {
+    "es": "El reporte muestra los resultados.",
+    "en": "The report shows the results.",
+    "vi": "Báo cáo cho thấy các kết quả.",
+    "pt": "O relatório mostra os resultados.",
+    "fr": "Le rapport montre les résultats.",
+    "de": "Der Bericht zeigt die Ergebnisse.",
+    "id": "Laporan itu menunjukkan hasilnya.",
+    "th": "รายงานแสดงผลลัพธ์",
+    "zh": "报告显示了结果。",
+    "ja": "レポートには結果が示されている。",
+    "ko": "보고서에는 결과가 나와 있다.",
+    "hi": "रिपोर्ट परिणाम दिखाती है।",
+    "ar": "يُظهر التقرير النتائج.",
+    "ru": "Отчёт показывает результаты.",
+    "tr": "Rapor sonuçları gösteriyor."
    }
   },
   {
@@ -6149,6 +8614,23 @@
      5
     ],
     "ipaAi": "enˈkaɾɣa.do"
+   },
+   "exTr": {
+    "es": "El encargado abrió la puerta.",
+    "en": "The person in charge opened the door.",
+    "vi": "Người phụ trách đã mở cửa.",
+    "pt": "O responsável abriu a porta.",
+    "fr": "Le responsable a ouvert la porte.",
+    "de": "Der Verantwortliche öffnete die Tür.",
+    "id": "Orang yang bertanggung jawab membuka pintu.",
+    "th": "ผู้รับผิดชอบเปิดประตู",
+    "zh": "负责人打开了门。",
+    "ja": "担当者がドアを開けた。",
+    "ko": "담당자가 문을 열었다.",
+    "hi": "प्रभारी व्यक्ति ने दरवाज़ा खोला।",
+    "ar": "فتح المسؤول الباب.",
+    "ru": "Ответственный открыл дверь.",
+    "tr": "Sorumlu kişi kapıyı açtı."
    }
   },
   {
@@ -6191,6 +8673,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Me gusta el drama de esa serie.",
+    "en": "I like the drama of that series.",
+    "vi": "Tôi thích yếu tố kịch tính của loạt phim đó.",
+    "pt": "Gosto do drama daquela série.",
+    "fr": "J'aime le drame de cette série.",
+    "de": "Ich mag das Drama dieser Serie.",
+    "id": "Saya suka drama dalam serial itu.",
+    "th": "ฉันชอบความดราม่าของซีรีส์เรื่องนั้น",
+    "zh": "我喜欢那部剧的剧情。",
+    "ja": "あのシリーズのドラマが好きだ。",
+    "ko": "나는 그 시리즈의 드라마를 좋아한다.",
+    "hi": "मुझे उस शृंखला का नाटक पसंद है।",
+    "ar": "أحب دراما ذلك المسلسل.",
+    "ru": "Мне нравится драма этого сериала.",
+    "tr": "O dizinin dramasını seviyorum."
    }
   },
   {
@@ -6233,6 +8732,23 @@
     ],
     "ipaAi": "inkonˈsen.te",
     "ipaEs": "inkonˈsjɛnte"
+   },
+   "exTr": {
+    "es": "Quedó inconsciente después del golpe.",
+    "en": "He was left unconscious after the blow.",
+    "vi": "Anh ấy bất tỉnh sau cú đánh.",
+    "pt": "Ele ficou inconsciente depois do golpe.",
+    "fr": "Il est resté inconscient après le coup.",
+    "de": "Er blieb nach dem Schlag bewusstlos.",
+    "id": "Dia pingsan setelah pukulan itu.",
+    "th": "เขาหมดสติหลังจากถูกตี",
+    "zh": "他挨打后昏了过去。",
+    "ja": "彼は打撃の後、意識を失った。",
+    "ko": "그는 맞은 뒤 의식을 잃었다.",
+    "hi": "वह चोट के बाद बेहोश हो गया।",
+    "ar": "فقد الوعي بعد الضربة.",
+    "ru": "Он потерял сознание после удара.",
+    "tr": "Darbeden sonra baygın kaldı."
    }
   },
   {
@@ -6276,6 +8792,23 @@
      5
     ],
     "ipaAi": "es.taðu.niˈðen.se"
+   },
+   "exTr": {
+    "es": "Mi amigo es estadounidense.",
+    "en": "My friend is American.",
+    "vi": "Bạn tôi là người Mỹ.",
+    "pt": "Meu amigo é americano.",
+    "fr": "Mon ami est américain.",
+    "de": "Mein Freund ist Amerikaner.",
+    "id": "Teman saya orang Amerika.",
+    "th": "เพื่อนของฉันเป็นชาวอเมริกัน",
+    "zh": "我的朋友是美国人。",
+    "ja": "私の友人はアメリカ人だ。",
+    "ko": "내 친구는 미국인이다.",
+    "hi": "मेरा दोस्त अमेरिकी है।",
+    "ar": "صديقي أمريكي.",
+    "ru": "Мой друг — американец.",
+    "tr": "Arkadaşım Amerikalı."
    }
   },
   {
@@ -6318,6 +8851,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "konfunˈðiðo"
+   },
+   "exTr": {
+    "es": "Estoy confundido.",
+    "en": "I am confused.",
+    "vi": "Tôi đang bối rối.",
+    "pt": "Estou confuso.",
+    "fr": "Je suis confus.",
+    "de": "Ich bin verwirrt.",
+    "id": "Saya bingung.",
+    "th": "ฉันสับสน",
+    "zh": "我很困惑。",
+    "ja": "混乱している。",
+    "ko": "나는 혼란스럽다.",
+    "hi": "मैं उलझन में हूँ।",
+    "ar": "أنا مرتبك.",
+    "ru": "Я запутался.",
+    "tr": "Kafam karışık."
    }
   },
   {
@@ -6359,6 +8909,23 @@
      5
     ],
     "ipaAi": "inforˈmaðo"
+   },
+   "exTr": {
+    "es": "Estoy bien informado sobre el tema.",
+    "en": "I am well informed about the topic.",
+    "vi": "Tôi nắm rõ thông tin về chủ đề này.",
+    "pt": "Estou bem informado sobre o tema.",
+    "fr": "Je suis bien informé sur le sujet.",
+    "de": "Ich bin gut über das Thema informiert.",
+    "id": "Saya cukup tahu tentang topik itu.",
+    "th": "ฉันรู้ข้อมูลเกี่ยวกับหัวข้อนี้เป็นอย่างดี",
+    "zh": "我对这个话题了解得很清楚。",
+    "ja": "その話題についてよく知っている。",
+    "ko": "나는 그 주제에 대해 잘 알고 있다.",
+    "hi": "मुझे इस विषय की अच्छी जानकारी है।",
+    "ar": "أنا على اطلاع جيد بالموضوع.",
+    "ru": "Я хорошо осведомлён об этой теме.",
+    "tr": "Bu konu hakkında iyi bilgiliyim."
    }
   },
   {
@@ -6401,6 +8968,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Exploramos una cueva en la montaña.",
+    "en": "We explored a cave in the mountain.",
+    "vi": "Chúng tôi đã khám phá một hang động trên núi.",
+    "pt": "Exploramos uma caverna na montanha.",
+    "fr": "Nous avons exploré une grotte dans la montagne.",
+    "de": "Wir haben eine Höhle im Gebirge erkundet.",
+    "id": "Kami menjelajahi sebuah gua di gunung.",
+    "th": "พวกเราสำรวจถ้ำแห่งหนึ่งบนภูเขา",
+    "zh": "我们在山里探索了一个山洞。",
+    "ja": "私たちは山にある洞窟を探検しました。",
+    "ko": "우리는 산에 있는 동굴을 탐험했습니다.",
+    "hi": "हमने पहाड़ में एक गुफा की खोज की।",
+    "ar": "استكشفنا كهفًا في الجبل.",
+    "ru": "Мы исследовали пещеру в горах.",
+    "tr": "Dağda bir mağarayı keşfettik."
    }
   },
   {
@@ -6444,6 +9028,23 @@
      5
     ],
     "ipaAi": "mateˈmatikɐs"
+   },
+   "exTr": {
+    "es": "Me gustan las matemáticas.",
+    "en": "I like mathematics.",
+    "vi": "Tôi thích môn toán.",
+    "pt": "Gosto de matemática.",
+    "fr": "J'aime les mathématiques.",
+    "de": "Ich mag Mathematik.",
+    "id": "Saya suka matematika.",
+    "th": "ฉันชอบคณิตศาสตร์",
+    "zh": "我喜欢数学。",
+    "ja": "私は数学が好きです。",
+    "ko": "나는 수학을 좋아합니다.",
+    "hi": "मुझे गणित पसंद है।",
+    "ar": "أحب الرياضيات.",
+    "ru": "Мне нравится математика.",
+    "tr": "Matematiği severim."
    }
   },
   {
@@ -6484,6 +9085,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Puedes eliminar el archivo.",
+    "en": "You can delete the file.",
+    "vi": "Bạn có thể xóa tệp.",
+    "pt": "Você pode excluir o arquivo.",
+    "fr": "Tu peux supprimer le fichier.",
+    "de": "Du kannst die Datei löschen.",
+    "id": "Kamu bisa menghapus berkas itu.",
+    "th": "คุณสามารถลบไฟล์ได้",
+    "zh": "你可以删除这个文件。",
+    "ja": "そのファイルを削除できます。",
+    "ko": "파일을 삭제할 수 있습니다.",
+    "hi": "तुम फ़ाइल हटा सकते हो।",
+    "ar": "يمكنك حذف الملف.",
+    "ru": "Ты можешь удалить файл.",
+    "tr": "Dosyayı silebilirsin."
    }
   },
   {
@@ -6525,6 +9143,23 @@
      5
     ],
     "ipaAi": "kawˈsaɾ"
+   },
+   "exTr": {
+    "es": "El ruido puede causar estrés.",
+    "en": "The noise can cause stress.",
+    "vi": "Tiếng ồn có thể gây căng thẳng.",
+    "pt": "O ruído pode causar estresse.",
+    "fr": "Le bruit peut causer du stress.",
+    "de": "Lärm kann Stress verursachen.",
+    "id": "Kebisingan dapat menyebabkan stres.",
+    "th": "เสียงดังอาจทำให้เกิดความเครียด",
+    "zh": "噪音会引起压力。",
+    "ja": "騒音はストレスの原因になります。",
+    "ko": "소음은 스트레스를 유발할 수 있습니다.",
+    "hi": "शोर से तनाव हो सकता है।",
+    "ar": "يمكن أن يسبب الضجيج التوتر.",
+    "ru": "Шум может вызывать стресс.",
+    "tr": "Gürültü strese neden olabilir."
    }
   },
   {
@@ -6566,6 +9201,23 @@
      5
     ],
     "ipaAi": "biɣiˈlaɾ"
+   },
+   "exTr": {
+    "es": "Debes vigilar a los niños.",
+    "en": "You must watch the children.",
+    "vi": "Bạn phải trông chừng trẻ em.",
+    "pt": "Você deve vigiar as crianças.",
+    "fr": "Tu dois surveiller les enfants.",
+    "de": "Du musst auf die Kinder aufpassen.",
+    "id": "Kamu harus mengawasi anak-anak.",
+    "th": "คุณต้องดูแลเด็ก ๆ",
+    "zh": "你必须照看孩子们。",
+    "ja": "子どもたちを見守らなければなりません。",
+    "ko": "아이들을 지켜봐야 합니다.",
+    "hi": "तुम्हें बच्चों पर नजर रखनी चाहिए।",
+    "ar": "يجب أن تراقب الأطفال.",
+    "ru": "Ты должен присматривать за детьми.",
+    "tr": "Çocuklara göz kulak olmalısın."
    }
   },
   {
@@ -6608,6 +9260,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Esta función sirve para guardar el archivo.",
+    "en": "This function is used to save the file.",
+    "vi": "Chức năng này dùng để lưu tệp.",
+    "pt": "Esta função serve para salvar o arquivo.",
+    "fr": "Cette fonction sert à enregistrer le fichier.",
+    "de": "Diese Funktion dient zum Speichern der Datei.",
+    "id": "Fungsi ini digunakan untuk menyimpan berkas.",
+    "th": "ฟังก์ชันนี้ใช้สำหรับบันทึกไฟล์",
+    "zh": "这个功能用于保存文件。",
+    "ja": "この機能はファイルを保存するために使います。",
+    "ko": "이 기능은 파일을 저장하는 데 사용됩니다.",
+    "hi": "यह फ़ंक्शन फ़ाइल सहेजने के लिए है।",
+    "ar": "تُستخدم هذه الوظيفة لحفظ الملف.",
+    "ru": "Эта функция служит для сохранения файла.",
+    "tr": "Bu işlev dosyayı kaydetmek için kullanılır."
    }
   },
   {
@@ -6650,6 +9319,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La lectura es importante para aprender.",
+    "en": "Reading is important for learning.",
+    "vi": "Việc đọc rất quan trọng để học tập.",
+    "pt": "A leitura é importante para aprender.",
+    "fr": "La lecture est importante pour apprendre.",
+    "de": "Lesen ist wichtig zum Lernen.",
+    "id": "Membaca penting untuk belajar.",
+    "th": "การอ่านสำคัญต่อการเรียนรู้",
+    "zh": "阅读对学习很重要。",
+    "ja": "読書は学ぶために大切です。",
+    "ko": "읽기는 배우는 데 중요합니다.",
+    "hi": "पढ़ना सीखने के लिए महत्वपूर्ण है।",
+    "ar": "القراءة مهمة للتعلم.",
+    "ru": "Чтение важно для обучения.",
+    "tr": "Okumak öğrenmek için önemlidir."
    }
   },
   {
@@ -6692,6 +9378,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Me gusta practicar deporte los fines de semana.",
+    "en": "I like to play sports on weekends.",
+    "vi": "Tôi thích chơi thể thao vào cuối tuần.",
+    "pt": "Gosto de praticar esporte nos fins de semana.",
+    "fr": "J'aime faire du sport le week-end.",
+    "de": "Ich treibe am Wochenende gern Sport.",
+    "id": "Saya suka berolahraga di akhir pekan.",
+    "th": "ฉันชอบเล่นกีฬาในวันหยุดสุดสัปดาห์",
+    "zh": "我喜欢在周末做运动。",
+    "ja": "私は週末にスポーツをするのが好きです。",
+    "ko": "나는 주말에 운동하는 것을 좋아합니다.",
+    "hi": "मुझे सप्ताहांत में खेल खेलना पसंद है।",
+    "ar": "أحب ممارسة الرياضة في عطلات نهاية الأسبوع.",
+    "ru": "Я люблю заниматься спортом по выходным.",
+    "tr": "Hafta sonları spor yapmayı severim."
    }
   },
   {
@@ -6734,6 +9437,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La fuga del prisionero fue rápida.",
+    "en": "The prisoner's escape was swift.",
+    "vi": "Cuộc trốn thoát của tù nhân diễn ra rất nhanh.",
+    "pt": "A fuga do prisioneiro foi rápida.",
+    "fr": "L'évasion du prisonnier a été rapide.",
+    "de": "Die Flucht des Gefangenen war schnell.",
+    "id": "Pelarian tahanan itu berlangsung cepat.",
+    "th": "การหลบหนีของนักโทษเกิดขึ้นอย่างรวดเร็ว",
+    "zh": "囚犯的逃跑非常迅速。",
+    "ja": "囚人の脱走は素早かったです。",
+    "ko": "죄수의 탈출은 빨랐습니다.",
+    "hi": "कैदी का भागना बहुत तेज़ था।",
+    "ar": "كان هروب السجين سريعًا.",
+    "ru": "Побег заключённого был быстрым.",
+    "tr": "Mahkûmun kaçışı hızlıydı."
    }
   },
   {
@@ -6777,6 +9497,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Necesito cambiar un dólar.",
+    "en": "I need to exchange a dollar.",
+    "vi": "Tôi cần đổi một đô la.",
+    "pt": "Preciso trocar um dólar.",
+    "fr": "Je dois échanger un dollar.",
+    "de": "Ich muss einen Dollar wechseln.",
+    "id": "Saya perlu menukar satu dolar.",
+    "th": "ฉันต้องแลกเงินหนึ่งดอลลาร์",
+    "zh": "我需要兑换一美元。",
+    "ja": "1ドルを両替する必要があります。",
+    "ko": "1달러를 환전해야 합니다.",
+    "hi": "मुझे एक डॉलर बदलना है।",
+    "ar": "أحتاج إلى صرف دولار واحد.",
+    "ru": "Мне нужно обменять один доллар.",
+    "tr": "Bir dolar bozdurmam gerekiyor."
    }
   },
   {
@@ -6820,6 +9557,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "La cabina del avión estaba cómoda.",
+    "en": "The airplane cabin was comfortable.",
+    "vi": "Khoang máy bay rất thoải mái.",
+    "pt": "A cabine do avião estava confortável.",
+    "fr": "La cabine de l'avion était confortable.",
+    "de": "Die Flugzeugkabine war bequem.",
+    "id": "Kabin pesawat itu nyaman.",
+    "th": "ห้องโดยสารของเครื่องบินสะดวกสบาย",
+    "zh": "飞机客舱很舒适。",
+    "ja": "飛行機の客室は快適でした。",
+    "ko": "비행기 객실은 편안했습니다.",
+    "hi": "विमान का केबिन आरामदायक था।",
+    "ar": "كانت مقصورة الطائرة مريحة.",
+    "ru": "Салон самолёта был удобным.",
+    "tr": "Uçak kabini rahattı."
    }
   },
   {
@@ -6862,6 +9616,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Me gusta tomar champán en las celebraciones.",
+    "en": "I like to drink champagne at celebrations.",
+    "vi": "Tôi thích uống sâm panh trong các buổi ăn mừng.",
+    "pt": "Gosto de tomar champanhe nas comemorações.",
+    "fr": "J'aime boire du champagne lors des fêtes.",
+    "de": "Ich trinke bei Feiern gern Champagner.",
+    "id": "Saya suka minum sampanye saat perayaan.",
+    "th": "ฉันชอบดื่มแชมเปญในงานฉลอง",
+    "zh": "我喜欢在庆祝时喝香槟。",
+    "ja": "私はお祝いのときにシャンパンを飲むのが好きです。",
+    "ko": "나는 축하 행사에서 샴페인을 마시는 것을 좋아합니다.",
+    "hi": "मुझे उत्सवों में शैंपेन पीना पसंद है।",
+    "ar": "أحب شرب الشمبانيا في الاحتفالات.",
+    "ru": "Я люблю пить шампанское на праздниках.",
+    "tr": "Kutlamalarda şampanya içmeyi severim."
    }
   },
   {
@@ -6904,6 +9675,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Me duele la oreja.",
+    "en": "My ear hurts.",
+    "vi": "Tai tôi đau.",
+    "pt": "Minha orelha dói.",
+    "fr": "J'ai mal à l'oreille.",
+    "de": "Mein Ohr tut weh.",
+    "id": "Telinga saya sakit.",
+    "th": "ฉันเจ็บหู",
+    "zh": "我耳朵疼。",
+    "ja": "耳が痛いです。",
+    "ko": "귀가 아픕니다.",
+    "hi": "मेरे कान में दर्द है।",
+    "ar": "أذني تؤلمني.",
+    "ru": "У меня болит ухо.",
+    "tr": "Kulağım ağrıyor."
    }
   },
   {
@@ -6947,6 +9735,23 @@
      5
     ],
     "ipaAi": "tes.taˈmen.to"
+   },
+   "exTr": {
+    "es": "Mi abuelo dejó su testamento.",
+    "en": "My grandfather left his will.",
+    "vi": "Ông tôi đã để lại di chúc.",
+    "pt": "Meu avô deixou seu testamento.",
+    "fr": "Mon grand-père a laissé son testament.",
+    "de": "Mein Großvater hat sein Testament hinterlassen.",
+    "id": "Kakek saya meninggalkan surat wasiatnya.",
+    "th": "ปู่ของฉันทิ้งพินัยกรรมไว้",
+    "zh": "我爷爷留下了他的遗嘱。",
+    "ja": "祖父は遺言書を残しました。",
+    "ko": "할아버지는 유언장을 남기셨습니다.",
+    "hi": "मेरे दादा ने अपनी वसीयत छोड़ी।",
+    "ar": "ترك جدي وصيته.",
+    "ru": "Мой дедушка оставил своё завещание.",
+    "tr": "Dedem vasiyetini bıraktı."
    }
   },
   {
@@ -6988,6 +9793,23 @@
      5
     ],
     "ipaAi": "ek.stɾe.maˈðamɛn.te"
+   },
+   "exTr": {
+    "es": "Hace extremadamente calor hoy.",
+    "en": "It is extremely hot today.",
+    "vi": "Hôm nay trời cực kỳ nóng.",
+    "pt": "Hoje está extremamente quente.",
+    "fr": "Il fait extrêmement chaud aujourd'hui.",
+    "de": "Heute ist es extrem heiß.",
+    "id": "Hari ini sangat panas.",
+    "th": "วันนี้อากาศร้อนมากเป็นพิเศษ",
+    "zh": "今天非常热。",
+    "ja": "今日はとても暑いです。",
+    "ko": "오늘은 몹시 덥습니다.",
+    "hi": "आज बेहद गर्मी है।",
+    "ar": "الجو حار للغاية اليوم.",
+    "ru": "Сегодня чрезвычайно жарко.",
+    "tr": "Bugün aşırı sıcak."
    }
   },
   {
@@ -7030,6 +9852,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La materia de matemáticas es difícil.",
+    "en": "The math subject is difficult.",
+    "vi": "Môn toán khó.",
+    "pt": "A matéria de matemática é difícil.",
+    "fr": "La matière de mathématiques est difficile.",
+    "de": "Das Fach Mathematik ist schwierig.",
+    "id": "Mata pelajaran matematika itu sulit.",
+    "th": "วิชาคณิตศาสตร์ยาก",
+    "zh": "数学这门课很难。",
+    "ja": "数学の科目は難しいです。",
+    "ko": "수학 과목은 어렵습니다.",
+    "hi": "गणित का विषय कठिन है।",
+    "ar": "مادة الرياضيات صعبة.",
+    "ru": "Предмет математики сложный.",
+    "tr": "Matematik dersi zor."
    }
   },
   {
@@ -7072,6 +9911,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Lleva casco cuando conduces moto.",
+    "en": "Wear a helmet when you ride a motorcycle.",
+    "vi": "Hãy đội mũ bảo hiểm khi lái xe máy.",
+    "pt": "Use capacete quando andar de moto.",
+    "fr": "Porte un casque quand tu conduis une moto.",
+    "de": "Trage einen Helm, wenn du Motorrad fährst.",
+    "id": "Pakailah helm saat mengendarai sepeda motor.",
+    "th": "สวมหมวกกันน็อกเมื่อขี่รถจักรยานยนต์",
+    "zh": "骑摩托车时要戴头盔。",
+    "ja": "バイクに乗るときはヘルメットをかぶってください。",
+    "ko": "오토바이를 탈 때는 헬멧을 쓰세요.",
+    "hi": "मोटरसाइकिल चलाते समय हेलमेट पहनो।",
+    "ar": "ارتدِ خوذة عندما تقود الدراجة النارية.",
+    "ru": "Надевай шлем, когда едешь на мотоцикле.",
+    "tr": "Motosiklet sürerken kask tak."
    }
   },
   {
@@ -7113,6 +9969,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Los niños deben formar una fila.",
+    "en": "The children must form a line.",
+    "vi": "Trẻ em phải xếp thành một hàng.",
+    "pt": "As crianças devem formar uma fila.",
+    "fr": "Les enfants doivent former une file.",
+    "de": "Die Kinder müssen eine Reihe bilden.",
+    "id": "Anak-anak harus membentuk barisan.",
+    "th": "เด็ก ๆ ต้องเข้าแถว",
+    "zh": "孩子们必须排成一列。",
+    "ja": "子どもたちは列を作らなければなりません。",
+    "ko": "아이들은 줄을 서야 합니다.",
+    "hi": "बच्चों को एक कतार बनानी चाहिए।",
+    "ar": "يجب أن يشكل الأطفال صفًا.",
+    "ru": "Дети должны выстроиться в ряд.",
+    "tr": "Çocuklar bir sıra oluşturmalı."
    }
   },
   {
@@ -7156,6 +10029,23 @@
      5
     ],
     "ipaAi": "aˈɣenda"
+   },
+   "exTr": {
+    "es": "Tengo una agenda muy llena esta semana.",
+    "en": "I have a very full schedule this week.",
+    "vi": "Tuần này lịch trình của tôi rất kín.",
+    "pt": "Tenho uma agenda muito cheia esta semana.",
+    "fr": "J'ai un emploi du temps très chargé cette semaine.",
+    "de": "Ich habe diese Woche einen sehr vollen Terminkalender.",
+    "id": "Jadwal saya sangat padat minggu ini.",
+    "th": "สัปดาห์นี้ตารางของฉันแน่นมาก",
+    "zh": "我这周的日程很满。",
+    "ja": "今週は予定がとても詰まっています。",
+    "ko": "이번 주는 일정이 매우 빡빡합니다.",
+    "hi": "इस सप्ताह मेरा कार्यक्रम बहुत भरा है।",
+    "ar": "لدي جدول مزدحم جدًا هذا الأسبوع.",
+    "ru": "У меня на этой неделе очень плотный график.",
+    "tr": "Bu hafta programım çok yoğun."
    }
   },
   {
@@ -7197,6 +10087,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "¡Qué película tan fabulosa!",
+    "en": "What a fabulous movie!",
+    "vi": "Bộ phim thật tuyệt vời!",
+    "pt": "Que filme fabuloso!",
+    "fr": "Quel film fabuleux !",
+    "de": "Was für ein fantastischer Film!",
+    "id": "Film yang luar biasa!",
+    "th": "ภาพยนตร์เรื่องนี้ยอดเยี่ยมมาก!",
+    "zh": "多么精彩的电影啊！",
+    "ja": "なんて素晴らしい映画でしょう！",
+    "ko": "정말 멋진 영화예요!",
+    "hi": "क्या शानदार फिल्म है!",
+    "ar": "يا له من فيلم رائع!",
+    "ru": "Какой замечательный фильм!",
+    "tr": "Ne harika bir film!"
    }
   },
   {
@@ -7239,6 +10146,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Mi cumpleaños es en junio.",
+    "en": "My birthday is in June.",
+    "vi": "Sinh nhật của tôi vào tháng sáu.",
+    "pt": "Meu aniversário é em junho.",
+    "fr": "Mon anniversaire est en juin.",
+    "de": "Mein Geburtstag ist im Juni.",
+    "id": "Ulang tahun saya pada bulan Juni.",
+    "th": "วันเกิดของฉันอยู่ในเดือนมิถุนายน",
+    "zh": "我的生日在六月。",
+    "ja": "私の誕生日は6月です。",
+    "ko": "내 생일은 6월입니다.",
+    "hi": "मेरा जन्मदिन जून में है।",
+    "ar": "عيد ميلادي في يونيو.",
+    "ru": "Мой день рождения в июне.",
+    "tr": "Doğum günüm haziran ayında."
    }
   },
   {
@@ -7279,6 +10203,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Voy a realizar el proyecto mañana.",
+    "en": "I will carry out the project tomorrow.",
+    "vi": "Ngày mai tôi sẽ thực hiện dự án.",
+    "pt": "Vou realizar o projeto amanhã.",
+    "fr": "Je vais réaliser le projet demain.",
+    "de": "Ich werde das Projekt morgen durchführen.",
+    "id": "Saya akan melaksanakan proyek itu besok.",
+    "th": "ฉันจะดำเนินโครงการในวันพรุ่งนี้",
+    "zh": "我明天将开展这个项目。",
+    "ja": "明日そのプロジェクトを実行します。",
+    "ko": "내일 그 프로젝트를 실행하겠습니다.",
+    "hi": "मैं कल परियोजना पूरी करूँगा।",
+    "ar": "سأنفذ المشروع غدًا.",
+    "ru": "Я реализую проект завтра.",
+    "tr": "Projeyi yarın gerçekleştireceğim."
    }
   },
   {
@@ -7321,6 +10262,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El mago lanzó un hechizo.",
+    "en": "The magician cast a spell.",
+    "vi": "Phù thủy đã niệm một câu thần chú.",
+    "pt": "O mágico lançou um feitiço.",
+    "fr": "Le magicien a lancé un sort.",
+    "de": "Der Zauberer sprach einen Zauber aus.",
+    "id": "Penyihir itu melontarkan mantra.",
+    "th": "นักมายากลร่ายมนตร์",
+    "zh": "魔术师施了一个魔法。",
+    "ja": "魔法使いは呪文を唱えました。",
+    "ko": "마법사는 주문을 외웠습니다.",
+    "hi": "जादूगर ने एक मंत्र डाला।",
+    "ar": "ألقى الساحر تعويذة.",
+    "ru": "Волшебник произнёс заклинание.",
+    "tr": "Sihirbaz bir büyü yaptı."
    }
   },
   {
@@ -7363,6 +10321,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Necesito mejorar mi respiración al correr.",
+    "en": "I need to improve my breathing while running.",
+    "vi": "Tôi cần cải thiện hơi thở khi chạy.",
+    "pt": "Preciso melhorar minha respiração ao correr.",
+    "fr": "Je dois améliorer ma respiration en courant.",
+    "de": "Ich muss meine Atmung beim Laufen verbessern.",
+    "id": "Saya perlu memperbaiki pernapasan saat berlari.",
+    "th": "ฉันต้องปรับการหายใจขณะวิ่งให้ดีขึ้น",
+    "zh": "我需要改善跑步时的呼吸。",
+    "ja": "走るときの呼吸を改善する必要があります。",
+    "ko": "달릴 때 호흡을 개선해야 합니다.",
+    "hi": "मुझे दौड़ते समय अपनी सांस सुधारनी है।",
+    "ar": "أحتاج إلى تحسين تنفسي أثناء الجري.",
+    "ru": "Мне нужно улучшить дыхание во время бега.",
+    "tr": "Koşarken nefesimi iyileştirmem gerekiyor."
    }
   },
   {
@@ -7403,6 +10378,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El clima es extremo en el desierto.",
+    "en": "The weather is extreme in the desert.",
+    "vi": "Khí hậu ở sa mạc rất khắc nghiệt.",
+    "pt": "O clima é extremo no deserto.",
+    "fr": "Le climat est extrême dans le désert.",
+    "de": "Das Klima in der Wüste ist extrem.",
+    "id": "Iklim di gurun sangat ekstrem.",
+    "th": "สภาพอากาศในทะเลทรายรุนแรงมาก",
+    "zh": "沙漠的气候很极端。",
+    "ja": "砂漠の気候は過酷です。",
+    "ko": "사막의 기후는 극단적입니다.",
+    "hi": "रेगिस्तान में जलवायु अत्यंत कठोर है।",
+    "ar": "المناخ قاسٍ في الصحراء.",
+    "ru": "Климат в пустыне экстремальный.",
+    "tr": "Çölde iklim çok sert."
    }
   },
   {
@@ -7444,6 +10436,23 @@
      5
     ],
     "ipaAi": "ek.stɾa.oɾ.diˈna.ɾjo"
+   },
+   "exTr": {
+    "es": "Fue un día extraordinario.",
+    "en": "It was an extraordinary day.",
+    "vi": "Đó là một ngày phi thường.",
+    "pt": "Foi um dia extraordinário.",
+    "fr": "Ce fut une journée extraordinaire.",
+    "de": "Es war ein außergewöhnlicher Tag.",
+    "id": "Itu adalah hari yang luar biasa.",
+    "th": "มันเป็นวันที่พิเศษมาก",
+    "zh": "那是非凡的一天。",
+    "ja": "素晴らしい一日でした。",
+    "ko": "특별한 하루였습니다.",
+    "hi": "वह एक असाधारण दिन था।",
+    "ar": "كان يومًا استثنائيًا.",
+    "ru": "Это был необыкновенный день.",
+    "tr": "Olağanüstü bir gündü."
    }
   },
   {
@@ -7485,6 +10494,23 @@
      5
     ],
     "ipaAi": "auˈtɛn.ti.ko"
+   },
+   "exTr": {
+    "es": "Este queso es auténtico de Oaxaca.",
+    "en": "This cheese is authentic from Oaxaca.",
+    "vi": "Phô mai này là đặc sản chính gốc từ Oaxaca.",
+    "pt": "Este queijo é autêntico de Oaxaca.",
+    "fr": "Ce fromage est authentique d'Oaxaca.",
+    "de": "Dieser Käse ist ein echtes Produkt aus Oaxaca.",
+    "id": "Keju ini asli dari Oaxaca.",
+    "th": "ชีสนี้เป็นของแท้จากโออาซากา",
+    "zh": "这种奶酪是来自瓦哈卡的正宗产品。",
+    "ja": "このチーズはオアハカ産の本物です。",
+    "ko": "이 치즈는 오아하카산 정통 치즈입니다.",
+    "hi": "यह पनीर ओआहाका का असली है।",
+    "ar": "هذا الجبن أصيل من واهاكا.",
+    "ru": "Этот сыр настоящий, из Оахаки.",
+    "tr": "Bu peynir Oaxaca'ya özgü gerçek bir peynirdir."
    }
   },
   {
@@ -7529,6 +10555,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "is.toˈri.al"
+   },
+   "exTr": {
+    "es": "Revisé mi historial médico antes de la cita.",
+    "en": "I reviewed my medical record before the appointment.",
+    "vi": "Tôi đã xem hồ sơ y tế của mình trước cuộc hẹn.",
+    "pt": "Revisei meu histórico médico antes da consulta.",
+    "fr": "J'ai consulté mon dossier médical avant le rendez-vous.",
+    "de": "Ich habe vor dem Termin meine Krankenakte überprüft.",
+    "id": "Saya memeriksa riwayat medis saya sebelum janji temu.",
+    "th": "ฉันตรวจประวัติทางการแพทย์ของฉันก่อนนัดหมาย",
+    "zh": "我在预约前查看了我的医疗记录。",
+    "ja": "予約の前に自分の医療記録を確認しました。",
+    "ko": "예약 전에 내 의료 기록을 확인했습니다.",
+    "hi": "मैंने नियुक्ति से पहले अपना चिकित्सा रिकॉर्ड देखा।",
+    "ar": "راجعت سجلي الطبي قبل الموعد.",
+    "ru": "Я проверил свою медицинскую карту перед приёмом.",
+    "tr": "Randevudan önce sağlık kaydımı inceledim."
    }
   },
   {
@@ -7572,6 +10615,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El tigre duerme bajo la sombra de los árboles.",
+    "en": "The tiger sleeps under the shade of the trees.",
+    "vi": "Con hổ ngủ dưới bóng cây.",
+    "pt": "O tigre dorme sob a sombra das árvores.",
+    "fr": "Le tigre dort à l'ombre des arbres.",
+    "de": "Der Tiger schläft im Schatten der Bäume.",
+    "id": "Harimau itu tidur di bawah naungan pepohonan.",
+    "th": "เสือนอนใต้ร่มเงาของต้นไม้",
+    "zh": "老虎在树荫下睡觉。",
+    "ja": "トラは木陰で眠っています。",
+    "ko": "호랑이는 나무 그늘 아래에서 잡니다.",
+    "hi": "बाघ पेड़ों की छाया में सोता है।",
+    "ar": "ينام النمر تحت ظل الأشجار.",
+    "ru": "Тигр спит в тени деревьев.",
+    "tr": "Kaplan ağaçların gölgesinde uyur."
    }
   },
   {
@@ -7612,6 +10672,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La vaca va a parir mañana.",
+    "en": "The cow will give birth tomorrow.",
+    "vi": "Con bò sẽ đẻ vào ngày mai.",
+    "pt": "A vaca vai parir amanhã.",
+    "fr": "La vache va mettre bas demain.",
+    "de": "Die Kuh wird morgen kalben.",
+    "id": "Sapi itu akan melahirkan besok.",
+    "th": "วัวจะคลอดลูกในวันพรุ่งนี้",
+    "zh": "这头母牛明天要生小牛。",
+    "ja": "牛は明日出産します。",
+    "ko": "소는 내일 새끼를 낳을 것입니다.",
+    "hi": "गाय कल बच्चे को जन्म देगी।",
+    "ar": "ستلد البقرة غدًا.",
+    "ru": "Корова завтра отелится.",
+    "tr": "İnek yarın doğuracak."
    }
   },
   {
@@ -7652,6 +10729,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El clima está seco.",
+    "en": "The weather is dry.",
+    "vi": "Thời tiết khô ráo.",
+    "pt": "O clima está seco.",
+    "fr": "Le temps est sec.",
+    "de": "Das Wetter ist trocken.",
+    "id": "Cuacanya kering.",
+    "th": "อากาศแห้ง",
+    "zh": "天气干燥。",
+    "ja": "天気は乾燥しています。",
+    "ko": "날씨가 건조합니다.",
+    "hi": "मौसम सूखा है।",
+    "ar": "الطقس جاف.",
+    "ru": "Погода сухая.",
+    "tr": "Hava kuru."
    }
   },
   {
@@ -7693,6 +10787,23 @@
      5
     ],
     "ipaAi": "saˈɣɾado"
+   },
+   "exTr": {
+    "es": "El lugar es sagrado.",
+    "en": "The place is sacred.",
+    "vi": "Nơi này là nơi linh thiêng.",
+    "pt": "O lugar é sagrado.",
+    "fr": "Le lieu est sacré.",
+    "de": "Der Ort ist heilig.",
+    "id": "Tempat itu suci.",
+    "th": "สถานที่แห่งนี้ศักดิ์สิทธิ์",
+    "zh": "这个地方是神圣的。",
+    "ja": "その場所は神聖です。",
+    "ko": "그 장소는 신성합니다.",
+    "hi": "वह स्थान पवित्र है।",
+    "ar": "المكان مقدس.",
+    "ru": "Это место священно.",
+    "tr": "Bu yer kutsaldır."
    }
   },
   {
@@ -7736,6 +10847,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El monte está cubierto de nieve.",
+    "en": "The mountain is covered in snow.",
+    "vi": "Ngọn núi phủ đầy tuyết.",
+    "pt": "O monte está coberto de neve.",
+    "fr": "La montagne est couverte de neige.",
+    "de": "Der Berg ist mit Schnee bedeckt.",
+    "id": "Gunung itu tertutup salju.",
+    "th": "ภูเขาปกคลุมด้วยหิมะ",
+    "zh": "山上覆盖着雪。",
+    "ja": "山は雪に覆われています。",
+    "ko": "산은 눈으로 덮여 있습니다.",
+    "hi": "पहाड़ बर्फ से ढका है।",
+    "ar": "الجبل مغطى بالثلج.",
+    "ru": "Гора покрыта снегом.",
+    "tr": "Dağ karla kaplı."
    }
   },
   {
@@ -7778,6 +10906,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Mi hijo quiere un juguete nuevo.",
+    "en": "My son wants a new toy.",
+    "vi": "Con trai tôi muốn một món đồ chơi mới.",
+    "pt": "Meu filho quer um brinquedo novo.",
+    "fr": "Mon fils veut un nouveau jouet.",
+    "de": "Mein Sohn möchte ein neues Spielzeug.",
+    "id": "Anak laki-laki saya ingin mainan baru.",
+    "th": "ลูกชายของฉันอยากได้ของเล่นใหม่",
+    "zh": "我儿子想要一个新玩具。",
+    "ja": "息子は新しいおもちゃが欲しいです。",
+    "ko": "내 아들은 새 장난감을 원합니다.",
+    "hi": "मेरा बेटा एक नया खिलौना चाहता है।",
+    "ar": "يريد ابني لعبة جديدة.",
+    "ru": "Мой сын хочет новую игрушку.",
+    "tr": "Oğlum yeni bir oyuncak istiyor."
    }
   },
   {
@@ -7820,6 +10965,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El pasajero bajó del autobús.",
+    "en": "The passenger got off the bus.",
+    "vi": "Hành khách đã xuống xe buýt.",
+    "pt": "O passageiro desceu do ônibus.",
+    "fr": "Le passager est descendu du bus.",
+    "de": "Der Fahrgast stieg aus dem Bus aus.",
+    "id": "Penumpang itu turun dari bus.",
+    "th": "ผู้โดยสารลงจากรถบัส",
+    "zh": "乘客下了公共汽车。",
+    "ja": "乗客はバスを降りました。",
+    "ko": "승객은 버스에서 내렸습니다.",
+    "hi": "यात्री बस से उतरा।",
+    "ar": "نزل الراكب من الحافلة.",
+    "ru": "Пассажир вышел из автобуса.",
+    "tr": "Yolcu otobüsten indi."
    }
   },
   {
@@ -7863,6 +11025,23 @@
      5
     ],
     "ipaAi": "deβi.liˈðað"
+   },
+   "exTr": {
+    "es": "Tengo una debilidad por el chocolate.",
+    "en": "I have a weakness for chocolate.",
+    "vi": "Tôi có điểm yếu là mê sô cô la.",
+    "pt": "Tenho uma fraqueza por chocolate.",
+    "fr": "J'ai un faible pour le chocolat.",
+    "de": "Ich habe eine Schwäche für Schokolade.",
+    "id": "Saya punya kelemahan terhadap cokelat.",
+    "th": "ฉันอดใจกับช็อกโกแลตไม่ได้",
+    "zh": "我对巧克力情有独钟。",
+    "ja": "私はチョコレートに目がありません。",
+    "ko": "나는 초콜릿에 약합니다.",
+    "hi": "मुझे चॉकलेट बहुत पसंद है।",
+    "ar": "لدي ضعف تجاه الشوكولاتة.",
+    "ru": "У меня слабость к шоколаду.",
+    "tr": "Çikolataya karşı bir zaafım var."
    }
   },
   {
@@ -7905,6 +11084,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Él lleva una corbata azul.",
+    "en": "He is wearing a blue tie.",
+    "vi": "Anh ấy đeo cà vạt màu xanh dương.",
+    "pt": "Ele usa uma gravata azul.",
+    "fr": "Il porte une cravate bleue.",
+    "de": "Er trägt eine blaue Krawatte.",
+    "id": "Dia memakai dasi biru.",
+    "th": "เขาสวมเนกไทสีน้ำเงิน",
+    "zh": "他系着一条蓝领带。",
+    "ja": "彼は青いネクタイをしています。",
+    "ko": "그는 파란 넥타이를 매고 있습니다.",
+    "hi": "वह नीली टाई पहने है।",
+    "ar": "يرتدي ربطة عنق زرقاء.",
+    "ru": "Он носит синий галстук.",
+    "tr": "Mavi bir kravat takıyor."
    }
   },
   {
@@ -7947,6 +11143,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El soldado vive en el cuartel.",
+    "en": "The soldier lives in the barracks.",
+    "vi": "Người lính sống trong doanh trại.",
+    "pt": "O soldado vive no quartel.",
+    "fr": "Le soldat vit dans la caserne.",
+    "de": "Der Soldat lebt in der Kaserne.",
+    "id": "Prajurit itu tinggal di barak.",
+    "th": "ทหารอาศัยอยู่ในค่ายทหาร",
+    "zh": "士兵住在兵营里。",
+    "ja": "兵士は兵舎に住んでいます。",
+    "ko": "군인은 막사에서 삽니다.",
+    "hi": "सैनिक बैरक में रहता है।",
+    "ar": "يعيش الجندي في الثكنة.",
+    "ru": "Солдат живёт в казарме.",
+    "tr": "Asker kışlada yaşar."
    }
   },
   {
@@ -7987,6 +11200,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Vamos a cazar conejos en el bosque.",
+    "en": "We are going to hunt rabbits in the forest.",
+    "vi": "Chúng ta sẽ đi săn thỏ trong rừng.",
+    "pt": "Vamos caçar coelhos na floresta.",
+    "fr": "Nous allons chasser des lapins dans la forêt.",
+    "de": "Wir werden im Wald Kaninchen jagen.",
+    "id": "Kita akan berburu kelinci di hutan.",
+    "th": "เราจะไปล่ากระต่ายในป่า",
+    "zh": "我们要去森林里猎兔子。",
+    "ja": "森でウサギを狩るつもりです。",
+    "ko": "우리는 숲에서 토끼를 사냥할 것입니다.",
+    "hi": "हम जंगल में खरगोशों का शिकार करेंगे।",
+    "ar": "سنصطاد الأرانب في الغابة.",
+    "ru": "Мы будем охотиться на кроликов в лесу.",
+    "tr": "Ormanda tavşan avlayacağız."
    }
   },
   {
@@ -8030,6 +11260,23 @@
     ],
     "ipaAi": "konβenˈseɾ",
     "ipaEs": "kombenˈseɾ"
+   },
+   "exTr": {
+    "es": "Yo convenzo a mis amigos de estudiar.",
+    "en": "I convince my friends to study.",
+    "vi": "Tôi thuyết phục bạn bè học tập.",
+    "pt": "Convenço meus amigos a estudar.",
+    "fr": "Je convaincs mes amis d'étudier.",
+    "de": "Ich überzeuge meine Freunde zu lernen.",
+    "id": "Saya meyakinkan teman-teman saya untuk belajar.",
+    "th": "ฉันชักชวนเพื่อน ๆ ให้เรียนหนังสือ",
+    "zh": "我劝朋友们学习。",
+    "ja": "私は友達に勉強するよう説得します。",
+    "ko": "나는 친구들에게 공부하라고 설득합니다.",
+    "hi": "मैं अपने दोस्तों को पढ़ने के लिए मनाता हूँ।",
+    "ar": "أقنع أصدقائي بالدراسة.",
+    "ru": "Я убеждаю друзей учиться.",
+    "tr": "Arkadaşlarımı ders çalışmaya ikna ederim."
    }
   },
   {
@@ -8073,6 +11320,23 @@
      5
     ],
     "ipaAi": "ˈroʝo"
+   },
+   "exTr": {
+    "es": "Compré un rollo de papel para la impresora.",
+    "en": "I bought a roll of paper for the printer.",
+    "vi": "Tôi đã mua một cuộn giấy cho máy in.",
+    "pt": "Comprei um rolo de papel para a impressora.",
+    "fr": "J'ai acheté un rouleau de papier pour l'imprimante.",
+    "de": "Ich habe eine Papierrolle für den Drucker gekauft.",
+    "id": "Saya membeli gulungan kertas untuk printer.",
+    "th": "ฉันซื้อกระดาษม้วนหนึ่งสำหรับเครื่องพิมพ์",
+    "zh": "我买了一卷打印纸。",
+    "ja": "プリンター用の紙を1巻買いました。",
+    "ko": "프린터용 종이 한 롤을 샀습니다.",
+    "hi": "मैंने प्रिंटर के लिए कागज़ का एक रोल खरीदा।",
+    "ar": "اشتريت لفة ورق للطابعة.",
+    "ru": "Я купил рулон бумаги для принтера.",
+    "tr": "Yazıcı için bir rulo kâğıt aldım."
    }
   },
   {
@@ -8113,6 +11377,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El terreno es parejo y fácil de caminar.",
+    "en": "The ground is even and easy to walk on.",
+    "vi": "Mặt đất bằng phẳng và dễ đi.",
+    "pt": "O terreno é plano e fácil de caminhar.",
+    "fr": "Le terrain est plat et facile à parcourir.",
+    "de": "Der Boden ist eben und leicht zu begehen.",
+    "id": "Tanahnya rata dan mudah dilalui.",
+    "th": "พื้นดินเรียบและเดินง่าย",
+    "zh": "地面平坦，很容易走。",
+    "ja": "地面は平らで歩きやすいです。",
+    "ko": "땅이 평평해서 걷기 쉽습니다.",
+    "hi": "जमीन समतल है और चलना आसान है।",
+    "ar": "الأرض مستوية وسهلة المشي.",
+    "ru": "Земля ровная, по ней легко ходить.",
+    "tr": "Zemin düz ve yürümesi kolay."
    }
   },
   {
@@ -8153,6 +11434,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El contrato tiene una cláusula condicional.",
+    "en": "The contract has a conditional clause.",
+    "vi": "Hợp đồng có một điều khoản có điều kiện.",
+    "pt": "O contrato tem uma cláusula condicional.",
+    "fr": "Le contrat contient une clause conditionnelle.",
+    "de": "Der Vertrag enthält eine Bedingungsklausel.",
+    "id": "Kontrak itu memiliki klausul bersyarat.",
+    "th": "สัญญามีข้อกำหนดแบบมีเงื่อนไข",
+    "zh": "合同中有一项条件条款。",
+    "ja": "契約には条件条項があります。",
+    "ko": "계약서에는 조건 조항이 있습니다.",
+    "hi": "अनुबंध में एक सशर्त धारा है।",
+    "ar": "يحتوي العقد على شرط مشروط.",
+    "ru": "В договоре есть условная оговорка.",
+    "tr": "Sözleşmede şartlı bir madde var."
    }
   },
   {
@@ -8195,6 +11493,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Da un giro a la derecha en la esquina.",
+    "en": "Make a right turn at the corner.",
+    "vi": "Hãy rẽ phải ở góc đường.",
+    "pt": "Vire à direita na esquina.",
+    "fr": "Tourne à droite au coin.",
+    "de": "Biege an der Ecke rechts ab.",
+    "id": "Belok kanan di sudut jalan.",
+    "th": "เลี้ยวขวาที่หัวมุมถนน",
+    "zh": "在拐角处右转。",
+    "ja": "角を右に曲がってください。",
+    "ko": "모퉁이에서 오른쪽으로 도세요.",
+    "hi": "कोने पर दाएँ मुड़ो।",
+    "ar": "انعطف يمينًا عند الزاوية.",
+    "ru": "Поверни направо на углу.",
+    "tr": "Köşede sağa dön."
    }
   },
   {
@@ -8236,6 +11551,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El carro es gris y combina con todo.",
+    "en": "The car is gray and matches everything.",
+    "vi": "Chiếc xe màu xám và hợp với mọi thứ.",
+    "pt": "O carro é cinza e combina com tudo.",
+    "fr": "La voiture est grise et va avec tout.",
+    "de": "Das Auto ist grau und passt zu allem.",
+    "id": "Mobil itu abu-abu dan cocok dengan semuanya.",
+    "th": "รถคันนี้สีเทาและเข้ากับทุกอย่าง",
+    "zh": "这辆车是灰色的，和什么都搭配。",
+    "ja": "その車は灰色で何にでも合います。",
+    "ko": "그 차는 회색이라 모든 것과 잘 어울립니다.",
+    "hi": "कार ग्रे है और हर चीज से मेल खाती है।",
+    "ar": "السيارة رمادية وتناسب كل شيء.",
+    "ru": "Машина серая и подходит ко всему.",
+    "tr": "Araba gri ve her şeyle uyumlu."
    }
   },
   {
@@ -8278,6 +11610,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Necesitamos un refuerzo para sostener el techo.",
+    "en": "We need a reinforcement to support the roof.",
+    "vi": "Chúng ta cần một vật gia cố để đỡ mái nhà.",
+    "pt": "Precisamos de um reforço para sustentar o telhado.",
+    "fr": "Nous avons besoin d'un renfort pour soutenir le toit.",
+    "de": "Wir brauchen eine Verstärkung, um das Dach zu stützen.",
+    "id": "Kita membutuhkan penguat untuk menopang atap.",
+    "th": "เราต้องการสิ่งเสริมความแข็งแรงเพื่อรองรับหลังคา",
+    "zh": "我们需要加固物来支撑屋顶。",
+    "ja": "屋根を支えるための補強が必要です。",
+    "ko": "지붕을 지탱할 보강재가 필요합니다.",
+    "hi": "हमें छत को सहारा देने के लिए मजबूती चाहिए।",
+    "ar": "نحتاج إلى دعامة لدعم السقف.",
+    "ru": "Нам нужно усиление, чтобы поддержать крышу.",
+    "tr": "Çatıyı desteklemek için bir takviyeye ihtiyacımız var."
    }
   },
   {
@@ -8319,6 +11668,23 @@
      5
     ],
     "ipaAi": "koˈɣar"
+   },
+   "exTr": {
+    "es": "Voy a colgar la ropa.",
+    "en": "I am going to hang the clothes.",
+    "vi": "Tôi sẽ phơi quần áo.",
+    "pt": "Vou pendurar as roupas.",
+    "fr": "Je vais étendre les vêtements.",
+    "de": "Ich werde die Kleidung aufhängen.",
+    "id": "Saya akan menjemur pakaian.",
+    "th": "ฉันจะตากเสื้อผ้า",
+    "zh": "我要晾衣服。",
+    "ja": "服を干します。",
+    "ko": "옷을 널겠습니다.",
+    "hi": "मैं कपड़े टाँगूँगा।",
+    "ar": "سأعلق الملابس.",
+    "ru": "Я повешу одежду.",
+    "tr": "Giysileri asacağım."
    }
   },
   {
@@ -8361,6 +11727,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El plazo para entregar el proyecto es el viernes.",
+    "en": "The deadline to submit the project is Friday.",
+    "vi": "Hạn nộp dự án là thứ sáu.",
+    "pt": "O prazo para entregar o projeto é sexta-feira.",
+    "fr": "La date limite pour remettre le projet est vendredi.",
+    "de": "Die Frist für die Abgabe des Projekts ist Freitag.",
+    "id": "Batas waktu penyerahan proyek adalah hari Jumat.",
+    "th": "กำหนดส่งโครงการคือวันศุกร์",
+    "zh": "提交项目的截止日期是星期五。",
+    "ja": "プロジェクト提出の期限は金曜日です。",
+    "ko": "프로젝트 제출 기한은 금요일입니다.",
+    "hi": "परियोजना जमा करने की समय सीमा शुक्रवार है।",
+    "ar": "الموعد النهائي لتسليم المشروع هو يوم الجمعة.",
+    "ru": "Срок сдачи проекта — пятница.",
+    "tr": "Projeyi teslim etme süresi cuma günüdür."
    }
   },
   {
@@ -8402,6 +11785,23 @@
      5
     ],
     "ipaAi": "fo.toɣɾaˈfi.aɾ"
+   },
+   "exTr": {
+    "es": "Me gusta fotografiar paisajes.",
+    "en": "I like to photograph landscapes.",
+    "vi": "Tôi thích chụp ảnh phong cảnh.",
+    "pt": "Gosto de fotografar paisagens.",
+    "fr": "J'aime photographier des paysages.",
+    "de": "Ich fotografiere gern Landschaften.",
+    "id": "Saya suka memotret pemandangan.",
+    "th": "ฉันชอบถ่ายภาพทิวทัศน์",
+    "zh": "我喜欢拍摄风景。",
+    "ja": "私は風景を撮影するのが好きです。",
+    "ko": "나는 풍경을 사진 찍는 것을 좋아합니다.",
+    "hi": "मुझे परिदृश्यों की तस्वीरें लेना पसंद है।",
+    "ar": "أحب تصوير المناظر الطبيعية.",
+    "ru": "Я люблю фотографировать пейзажи.",
+    "tr": "Manzaraları fotoğraflamayı severim."
    }
   },
   {
@@ -8445,6 +11845,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Mi padre está planeando su retiro.",
+    "en": "My father is planning his retirement.",
+    "vi": "Bố tôi đang lên kế hoạch nghỉ hưu.",
+    "pt": "Meu pai está planejando sua aposentadoria.",
+    "fr": "Mon père prépare sa retraite.",
+    "de": "Mein Vater plant seinen Ruhestand.",
+    "id": "Ayah saya sedang merencanakan pensiunnya.",
+    "th": "พ่อของฉันกำลังวางแผนเกษียณ",
+    "zh": "我父亲正在计划退休。",
+    "ja": "父は退職を計画しています。",
+    "ko": "아버지는 은퇴를 계획하고 계십니다.",
+    "hi": "मेरे पिता अपनी सेवानिवृत्ति की योजना बना रहे हैं।",
+    "ar": "يخطط والدي لتقاعده.",
+    "ru": "Мой отец планирует выход на пенсию.",
+    "tr": "Babam emekliliğini planlıyor."
    }
   },
   {
@@ -8487,6 +11904,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El horario de la clase es a las ocho.",
+    "en": "The class schedule is at eight.",
+    "vi": "Giờ học của lớp là lúc tám giờ.",
+    "pt": "O horário da aula é às oito horas.",
+    "fr": "L'horaire du cours est à huit heures.",
+    "de": "Die Unterrichtszeit ist um acht Uhr.",
+    "id": "Jadwal kelasnya pukul delapan.",
+    "th": "ตารางเรียนของชั้นเรียนคือแปดโมง",
+    "zh": "这节课的时间是八点。",
+    "ja": "授業の時間は八時です。",
+    "ko": "수업 시간은 여덟 시입니다.",
+    "hi": "कक्षा का समय आठ बजे है।",
+    "ar": "موعد الدرس في الساعة الثامنة.",
+    "ru": "Занятие проходит в восемь часов.",
+    "tr": "Ders saat sekizdedir."
    }
   },
   {
@@ -8529,6 +11963,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La alfombra es azul.",
+    "en": "The carpet is blue.",
+    "vi": "Tấm thảm màu xanh dương.",
+    "pt": "O tapete é azul.",
+    "fr": "Le tapis est bleu.",
+    "de": "Der Teppich ist blau.",
+    "id": "Karpet itu berwarna biru.",
+    "th": "พรมเป็นสีน้ำเงิน",
+    "zh": "地毯是蓝色的。",
+    "ja": "カーペットは青いです。",
+    "ko": "카펫은 파란색입니다.",
+    "hi": "कालीन नीला है।",
+    "ar": "السجادة زرقاء.",
+    "ru": "Ковёр синий.",
+    "tr": "Halı mavidir."
    }
   },
   {
@@ -8571,6 +12022,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "iˌden.ti.fiˈkaɾ"
+   },
+   "exTr": {
+    "es": "Necesito identificar al culpable.",
+    "en": "I need to identify the culprit.",
+    "vi": "Tôi cần xác định thủ phạm.",
+    "pt": "Preciso identificar o culpado.",
+    "fr": "Je dois identifier le coupable.",
+    "de": "Ich muss den Schuldigen identifizieren.",
+    "id": "Saya perlu mengidentifikasi pelakunya.",
+    "th": "ฉันต้องระบุตัวผู้กระทำผิด",
+    "zh": "我需要找出罪犯。",
+    "ja": "犯人を特定する必要があります。",
+    "ko": "범인을 밝혀내야 합니다.",
+    "hi": "मुझे अपराधी की पहचान करनी है।",
+    "ar": "أحتاج إلى التعرف على الجاني.",
+    "ru": "Мне нужно установить виновного.",
+    "tr": "Suçluyu tespit etmem gerekiyor."
    }
   },
   {
@@ -8612,6 +12080,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Necesito un dato preciso.",
+    "en": "I need precise data.",
+    "vi": "Tôi cần một dữ liệu chính xác.",
+    "pt": "Preciso de um dado preciso.",
+    "fr": "J'ai besoin d'une donnée précise.",
+    "de": "Ich brauche eine genaue Angabe.",
+    "id": "Saya membutuhkan data yang tepat.",
+    "th": "ฉันต้องการข้อมูลที่แม่นยำ",
+    "zh": "我需要一个准确的数据。",
+    "ja": "正確なデータが必要です。",
+    "ko": "정확한 자료가 필요합니다.",
+    "hi": "मुझे सटीक जानकारी चाहिए।",
+    "ar": "أحتاج إلى معلومة دقيقة.",
+    "ru": "Мне нужны точные данные.",
+    "tr": "Kesin bir bilgiye ihtiyacım var."
    }
   },
   {
@@ -8654,6 +12139,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El anciano camina con ayuda.",
+    "en": "The elderly man walks with help.",
+    "vi": "Ông cụ đi lại cần người giúp đỡ.",
+    "pt": "O idoso caminha com ajuda.",
+    "fr": "Le vieil homme marche avec de l'aide.",
+    "de": "Der alte Mann geht mit Hilfe.",
+    "id": "Pria tua itu berjalan dengan bantuan.",
+    "th": "ชายชราเดินโดยมีคนช่วย",
+    "zh": "老人走路需要人帮忙。",
+    "ja": "老人は助けを借りて歩きます。",
+    "ko": "노인은 도움을 받아 걷습니다.",
+    "hi": "बुज़ुर्ग व्यक्ति सहायता से चलते हैं।",
+    "ar": "يمشي الرجل المسن بمساعدة.",
+    "ru": "Пожилой мужчина ходит с помощью.",
+    "tr": "Yaşlı adam yardımla yürüyor."
    }
   },
   {
@@ -8696,6 +12198,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El petróleo es un recurso importante.",
+    "en": "Oil is an important resource.",
+    "vi": "Dầu mỏ là một tài nguyên quan trọng.",
+    "pt": "O petróleo é um recurso importante.",
+    "fr": "Le pétrole est une ressource importante.",
+    "de": "Erdöl ist eine wichtige Ressource.",
+    "id": "Minyak bumi adalah sumber daya yang penting.",
+    "th": "น้ำมันเป็นทรัพยากรที่สำคัญ",
+    "zh": "石油是一种重要的资源。",
+    "ja": "石油は重要な資源です。",
+    "ko": "석유는 중요한 자원입니다.",
+    "hi": "पेट्रोलियम एक महत्वपूर्ण संसाधन है।",
+    "ar": "النفط مورد مهم.",
+    "ru": "Нефть — важный ресурс.",
+    "tr": "Petrol önemli bir kaynaktır."
    }
   },
   {
@@ -8739,6 +12258,23 @@
      5
     ],
     "ipaAi": "ˈraŋgo"
+   },
+   "exTr": {
+    "es": "Su rango en la empresa es alto.",
+    "en": "His rank in the company is high.",
+    "vi": "Cấp bậc của anh ấy trong công ty rất cao.",
+    "pt": "O cargo dele na empresa é alto.",
+    "fr": "Son rang dans l'entreprise est élevé.",
+    "de": "Sein Rang in der Firma ist hoch.",
+    "id": "Jabatannya di perusahaan itu tinggi.",
+    "th": "ตำแหน่งของเขาในบริษัทสูง",
+    "zh": "他在公司的职级很高。",
+    "ja": "彼の会社での地位は高いです。",
+    "ko": "회사에서 그의 직급은 높습니다.",
+    "hi": "कंपनी में उनका पद ऊँचा है।",
+    "ar": "منصبه في الشركة عالٍ.",
+    "ru": "Его должность в компании высокая.",
+    "tr": "Şirketteki konumu yüksektir."
    }
   },
   {
@@ -8780,6 +12316,23 @@
      5
     ],
     "ipaAi": "malˈβa.do"
+   },
+   "exTr": {
+    "es": "El lobo es malvado.",
+    "en": "The wolf is evil.",
+    "vi": "Con sói rất độc ác.",
+    "pt": "O lobo é malvado.",
+    "fr": "Le loup est méchant.",
+    "de": "Der Wolf ist böse.",
+    "id": "Serigala itu jahat.",
+    "th": "หมาป่าชั่วร้าย",
+    "zh": "狼很邪恶。",
+    "ja": "オオカミは邪悪です。",
+    "ko": "늑대는 사악합니다.",
+    "hi": "भेड़िया दुष्ट है।",
+    "ar": "الذئب شرير.",
+    "ru": "Волк злой.",
+    "tr": "Kurt kötüdür."
    }
   },
   {
@@ -8821,6 +12374,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Ellos van a defender sus derechos.",
+    "en": "They are going to defend their rights.",
+    "vi": "Họ sẽ bảo vệ quyền của mình.",
+    "pt": "Eles vão defender seus direitos.",
+    "fr": "Ils vont défendre leurs droits.",
+    "de": "Sie werden ihre Rechte verteidigen.",
+    "id": "Mereka akan membela hak-hak mereka.",
+    "th": "พวกเขาจะปกป้องสิทธิของตน",
+    "zh": "他们将捍卫自己的权利。",
+    "ja": "彼らは自分たちの権利を守るつもりです。",
+    "ko": "그들은 자신들의 권리를 지킬 것입니다.",
+    "hi": "वे अपने अधिकारों की रक्षा करेंगे।",
+    "ar": "سيدافعون عن حقوقهم.",
+    "ru": "Они будут защищать свои права.",
+    "tr": "Haklarını savunacaklar."
    }
   },
   {
@@ -8864,6 +12434,23 @@
      5
     ],
     "ipaAi": "ˈxaw.la"
+   },
+   "exTr": {
+    "es": "La jaula está vacía.",
+    "en": "The cage is empty.",
+    "vi": "Cái lồng trống rỗng.",
+    "pt": "A gaiola está vazia.",
+    "fr": "La cage est vide.",
+    "de": "Der Käfig ist leer.",
+    "id": "Sangkar itu kosong.",
+    "th": "กรงว่างเปล่า",
+    "zh": "笼子是空的。",
+    "ja": "檻は空っぽです。",
+    "ko": "케이지가 비어 있습니다.",
+    "hi": "पिंजरा खाली है।",
+    "ar": "القفص فارغ.",
+    "ru": "Клетка пуста.",
+    "tr": "Kafes boştur."
    }
   },
   {
@@ -8906,6 +12493,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El comentario fue útil.",
+    "en": "The comment was useful.",
+    "vi": "Bình luận đó rất hữu ích.",
+    "pt": "O comentário foi útil.",
+    "fr": "Le commentaire a été utile.",
+    "de": "Der Kommentar war nützlich.",
+    "id": "Komentar itu bermanfaat.",
+    "th": "ความคิดเห็นนั้นมีประโยชน์",
+    "zh": "这条评论很有用。",
+    "ja": "そのコメントは役に立ちました。",
+    "ko": "그 댓글은 도움이 되었습니다.",
+    "hi": "टिप्पणी उपयोगी थी।",
+    "ar": "كان التعليق مفيدًا.",
+    "ru": "Комментарий был полезным.",
+    "tr": "Yorum faydalıydı."
    }
   },
   {
@@ -8948,6 +12552,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La dosis es de cinco miligramos.",
+    "en": "The dose is five milligrams.",
+    "vi": "Liều lượng là năm miligam.",
+    "pt": "A dose é de cinco miligramas.",
+    "fr": "La dose est de cinq milligrammes.",
+    "de": "Die Dosis beträgt fünf Milligramm.",
+    "id": "Dosisnya lima miligram.",
+    "th": "ขนาดยาคือห้ามิลลิกรัม",
+    "zh": "剂量是五毫克。",
+    "ja": "用量は五ミリグラムです。",
+    "ko": "용량은 오 밀리그램입니다.",
+    "hi": "खुराक पाँच मिलीग्राम है।",
+    "ar": "الجرعة خمسة مليغرامات.",
+    "ru": "Доза составляет пять миллиграммов.",
+    "tr": "Doz beş miligramdır."
    }
   },
   {
@@ -8990,6 +12611,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El cartel anuncia la película.",
+    "en": "The poster announces the movie.",
+    "vi": "Tấm áp phích giới thiệu bộ phim.",
+    "pt": "O cartaz anuncia o filme.",
+    "fr": "L'affiche annonce le film.",
+    "de": "Das Plakat kündigt den Film an.",
+    "id": "Poster itu mengumumkan film tersebut.",
+    "th": "โปสเตอร์ประกาศภาพยนตร์เรื่องนั้น",
+    "zh": "海报在宣传这部电影。",
+    "ja": "ポスターはその映画を宣伝しています。",
+    "ko": "포스터가 그 영화를 알리고 있습니다.",
+    "hi": "पोस्टर फिल्म की घोषणा करता है।",
+    "ar": "الملصق يعلن عن الفيلم.",
+    "ru": "Плакат анонсирует фильм.",
+    "tr": "Afiş filmi duyuruyor."
    }
   },
   {
@@ -9031,6 +12669,23 @@
      5
     ],
     "ipaAi": "kaɾˈɣar"
+   },
+   "exTr": {
+    "es": "Voy a cargar las cajas en el camión.",
+    "en": "I am going to load the boxes onto the truck.",
+    "vi": "Tôi sẽ chất các thùng lên xe tải.",
+    "pt": "Vou carregar as caixas no caminhão.",
+    "fr": "Je vais charger les caisses dans le camion.",
+    "de": "Ich werde die Kisten auf den Lastwagen laden.",
+    "id": "Saya akan memuat kotak-kotak itu ke truk.",
+    "th": "ฉันจะยกกล่องขึ้นรถบรรทุก",
+    "zh": "我要把箱子装上卡车。",
+    "ja": "箱をトラックに積むつもりです。",
+    "ko": "상자들을 트럭에 실을 것입니다.",
+    "hi": "मैं बक्सों को ट्रक में लादूँगा।",
+    "ar": "سأحمل الصناديق على الشاحنة.",
+    "ru": "Я загружу ящики в грузовик.",
+    "tr": "Kutuları kamyona yükleyeceğim."
    }
   },
   {
@@ -9073,6 +12728,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El postre está delicioso.",
+    "en": "The dessert is delicious.",
+    "vi": "Món tráng miệng rất ngon.",
+    "pt": "A sobremesa está deliciosa.",
+    "fr": "Le dessert est délicieux.",
+    "de": "Das Dessert ist köstlich.",
+    "id": "Makanan penutupnya lezat.",
+    "th": "ของหวานอร่อยมาก",
+    "zh": "甜点很好吃。",
+    "ja": "デザートはとてもおいしいです。",
+    "ko": "디저트가 맛있습니다.",
+    "hi": "मिठाई बहुत स्वादिष्ट है।",
+    "ar": "الحلوى لذيذة.",
+    "ru": "Десерт очень вкусный.",
+    "tr": "Tatlı çok lezzetlidir."
    }
   },
   {
@@ -9116,6 +12788,23 @@
      5
     ],
     "spot": true
+   },
+   "exTr": {
+    "es": "La escala del mapa es de 1:10000.",
+    "en": "The map's scale is 1:10000.",
+    "vi": "Tỷ lệ của bản đồ là 1:10000.",
+    "pt": "A escala do mapa é de 1:10000.",
+    "fr": "L'échelle de la carte est de 1:10000.",
+    "de": "Der Maßstab der Karte ist 1:10000.",
+    "id": "Skala peta itu 1:10000.",
+    "th": "มาตราส่วนของแผนที่คือ 1:10000",
+    "zh": "地图的比例尺是1:10000。",
+    "ja": "地図の縮尺は1:10000です。",
+    "ko": "지도의 축척은 1:10000입니다.",
+    "hi": "मानचित्र का पैमाना 1:10000 है।",
+    "ar": "مقياس الخريطة هو 1:10000.",
+    "ru": "Масштаб карты — 1:10000.",
+    "tr": "Haritanın ölçeği 1:10000'dir."
    }
   },
   {
@@ -9156,6 +12845,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Es un amigo fiel.",
+    "en": "He is a faithful friend.",
+    "vi": "Anh ấy là một người bạn trung thành.",
+    "pt": "Ele é um amigo fiel.",
+    "fr": "C'est un ami fidèle.",
+    "de": "Er ist ein treuer Freund.",
+    "id": "Dia adalah teman yang setia.",
+    "th": "เขาเป็นเพื่อนที่ซื่อสัตย์",
+    "zh": "他是一个忠诚的朋友。",
+    "ja": "彼は忠実な友人です。",
+    "ko": "그는 충실한 친구입니다.",
+    "hi": "वह एक वफ़ादार दोस्त है।",
+    "ar": "إنه صديق وفي.",
+    "ru": "Он верный друг.",
+    "tr": "O sadık bir arkadaştır."
    }
   },
   {
@@ -9199,6 +12905,23 @@
      5
     ],
     "ipaAi": "embaˈxa.ðor"
+   },
+   "exTr": {
+    "es": "El embajador llegó ayer.",
+    "en": "The ambassador arrived yesterday.",
+    "vi": "Đại sứ đã đến hôm qua.",
+    "pt": "O embaixador chegou ontem.",
+    "fr": "L'ambassadeur est arrivé hier.",
+    "de": "Der Botschafter kam gestern an.",
+    "id": "Duta besar itu tiba kemarin.",
+    "th": "เอกอัครราชทูตมาถึงเมื่อวานนี้",
+    "zh": "大使昨天到了。",
+    "ja": "大使は昨日到着しました。",
+    "ko": "대사는 어제 도착했습니다.",
+    "hi": "राजदूत कल आए।",
+    "ar": "وصل السفير أمس.",
+    "ru": "Посол прибыл вчера.",
+    "tr": "Büyükelçi dün geldi."
    }
   },
   {
@@ -9241,6 +12964,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La población de la ciudad crece.",
+    "en": "The city's population is growing.",
+    "vi": "Dân số của thành phố đang tăng.",
+    "pt": "A população da cidade está crescendo.",
+    "fr": "La population de la ville augmente.",
+    "de": "Die Bevölkerung der Stadt wächst.",
+    "id": "Populasi kota itu bertambah.",
+    "th": "ประชากรของเมืองกำลังเพิ่มขึ้น",
+    "zh": "这座城市的人口在增长。",
+    "ja": "その都市の人口は増えています。",
+    "ko": "그 도시의 인구가 늘고 있습니다.",
+    "hi": "शहर की जनसंख्या बढ़ रही है।",
+    "ar": "سكان المدينة يزدادون.",
+    "ru": "Население города растёт.",
+    "tr": "Şehrin nüfusu artıyor."
    }
   },
   {
@@ -9281,6 +13021,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Necesitamos nivelar el terreno.",
+    "en": "We need to level the ground.",
+    "vi": "Chúng ta cần san phẳng mặt đất.",
+    "pt": "Precisamos nivelar o terreno.",
+    "fr": "Nous devons niveler le terrain.",
+    "de": "Wir müssen den Boden ebnen.",
+    "id": "Kita perlu meratakan tanah itu.",
+    "th": "เราต้องปรับระดับพื้นดิน",
+    "zh": "我们需要把地面整平。",
+    "ja": "土地を平らにする必要があります。",
+    "ko": "땅을 평평하게 해야 합니다.",
+    "hi": "हमें ज़मीन समतल करनी है।",
+    "ar": "نحتاج إلى تسوية الأرض.",
+    "ru": "Нам нужно выровнять землю.",
+    "tr": "Araziyi düzleştirmemiz gerekiyor."
    }
   },
   {
@@ -9325,6 +13082,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "ˈpawo"
+   },
+   "exTr": {
+    "es": "El pavo está en el horno.",
+    "en": "The turkey is in the oven.",
+    "vi": "Con gà tây đang ở trong lò nướng.",
+    "pt": "O peru está no forno.",
+    "fr": "La dinde est dans le four.",
+    "de": "Der Truthahn ist im Ofen.",
+    "id": "Kalkun itu ada di dalam oven.",
+    "th": "ไก่งวงอยู่ในเตาอบ",
+    "zh": "火鸡在烤箱里。",
+    "ja": "七面鳥はオーブンの中にあります。",
+    "ko": "칠면조가 오븐 안에 있습니다.",
+    "hi": "टर्की ओवन में है।",
+    "ar": "الديك الرومي في الفرن.",
+    "ru": "Индейка в духовке.",
+    "tr": "Hindi fırındadır."
    }
   },
   {
@@ -9368,6 +13142,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El origen del río es la montaña.",
+    "en": "The river's source is the mountain.",
+    "vi": "Nguồn của dòng sông là ngọn núi.",
+    "pt": "A origem do rio é a montanha.",
+    "fr": "La source de la rivière est la montagne.",
+    "de": "Die Quelle des Flusses ist der Berg.",
+    "id": "Sumber sungai itu adalah gunung.",
+    "th": "ต้นน้ำของแม่น้ำคือภูเขา",
+    "zh": "这条河的源头是那座山。",
+    "ja": "川の源は山です。",
+    "ko": "강의 발원지는 산입니다.",
+    "hi": "नदी का उद्गम पहाड़ है।",
+    "ar": "منبع النهر هو الجبل.",
+    "ru": "Исток реки — гора.",
+    "tr": "Nehrin kaynağı dağdır."
    }
   },
   {
@@ -9411,6 +13202,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Me hice un tatuaje nuevo.",
+    "en": "I got a new tattoo.",
+    "vi": "Tôi vừa xăm một hình xăm mới.",
+    "pt": "Fiz uma tatuagem nova.",
+    "fr": "Je me suis fait un nouveau tatouage.",
+    "de": "Ich habe mir ein neues Tattoo machen lassen.",
+    "id": "Saya membuat tato baru.",
+    "th": "ฉันสักลายใหม่",
+    "zh": "我纹了一个新纹身。",
+    "ja": "新しいタトゥーを入れました。",
+    "ko": "새 문신을 했습니다.",
+    "hi": "मैंने नया टैटू बनवाया है।",
+    "ar": "حصلت على وشم جديد.",
+    "ru": "У меня новая татуировка.",
+    "tr": "Yeni bir dövme yaptırdım."
    }
   },
   {
@@ -9454,6 +13262,23 @@
      5
     ],
     "ipaAi": "panˈdiʝa"
+   },
+   "exTr": {
+    "es": "La pandilla controla el barrio.",
+    "en": "The gang controls the neighborhood.",
+    "vi": "Băng nhóm kiểm soát khu phố.",
+    "pt": "A gangue controla o bairro.",
+    "fr": "Le gang contrôle le quartier.",
+    "de": "Die Bande kontrolliert das Viertel.",
+    "id": "Geng itu menguasai lingkungan tersebut.",
+    "th": "แก๊งควบคุมย่านนั้น",
+    "zh": "这个帮派控制着这个街区。",
+    "ja": "そのギャングはその地区を支配しています。",
+    "ko": "그 갱단은 그 동네를 지배하고 있습니다.",
+    "hi": "गिरोह मोहल्ले पर नियंत्रण रखता है।",
+    "ar": "العصابة تسيطر على الحي.",
+    "ru": "Банда контролирует район.",
+    "tr": "Çete mahalleyi kontrol ediyor."
    }
   },
   {
@@ -9495,6 +13320,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Me agrada la música clásica.",
+    "en": "I like classical music.",
+    "vi": "Tôi thích nhạc cổ điển.",
+    "pt": "Gosto de música clássica.",
+    "fr": "J'aime la musique classique.",
+    "de": "Mir gefällt klassische Musik.",
+    "id": "Saya menyukai musik klasik.",
+    "th": "ฉันชอบดนตรีคลาสสิก",
+    "zh": "我喜欢古典音乐。",
+    "ja": "クラシック音楽が好きです。",
+    "ko": "저는 클래식 음악을 좋아합니다.",
+    "hi": "मुझे शास्त्रीय संगीत पसंद है।",
+    "ar": "تعجبني الموسيقى الكلاسيكية.",
+    "ru": "Мне нравится классическая музыка.",
+    "tr": "Klasik müziği severim."
    }
   },
   {
@@ -9537,6 +13379,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La onda de sonido viaja por el aire.",
+    "en": "The sound wave travels through the air.",
+    "vi": "Sóng âm truyền qua không khí.",
+    "pt": "A onda sonora viaja pelo ar.",
+    "fr": "L'onde sonore se propage dans l'air.",
+    "de": "Die Schallwelle bewegt sich durch die Luft.",
+    "id": "Gelombang suara merambat melalui udara.",
+    "th": "คลื่นเสียงเดินทางผ่านอากาศ",
+    "zh": "声波在空气中传播。",
+    "ja": "音波は空気中を伝わります。",
+    "ko": "음파는 공기를 통해 이동합니다.",
+    "hi": "ध्वनि तरंग हवा में चलती है।",
+    "ar": "تنتقل الموجة الصوتية عبر الهواء.",
+    "ru": "Звуковая волна распространяется по воздуху.",
+    "tr": "Ses dalgası havada ilerler."
    }
   },
   {
@@ -9579,6 +13438,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El duque asistió al evento.",
+    "en": "The duke attended the event.",
+    "vi": "Công tước đã tham dự sự kiện.",
+    "pt": "O duque participou do evento.",
+    "fr": "Le duc a assisté à l'événement.",
+    "de": "Der Herzog nahm an der Veranstaltung teil.",
+    "id": "Adipati itu menghadiri acara tersebut.",
+    "th": "ดยุกเข้าร่วมงานนั้น",
+    "zh": "公爵出席了活动。",
+    "ja": "公爵はその行事に出席しました。",
+    "ko": "공작은 그 행사에 참석했습니다.",
+    "hi": "ड्यूक कार्यक्रम में शामिल हुए।",
+    "ar": "حضر الدوق الحدث.",
+    "ru": "Герцог посетил мероприятие.",
+    "tr": "Dük etkinliğe katıldı."
    }
   },
   {
@@ -9621,6 +13497,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El rey se sentó en el trono.",
+    "en": "The king sat on the throne.",
+    "vi": "Nhà vua ngồi lên ngai vàng.",
+    "pt": "O rei se sentou no trono.",
+    "fr": "Le roi s'est assis sur le trône.",
+    "de": "Der König setzte sich auf den Thron.",
+    "id": "Raja duduk di takhta.",
+    "th": "พระราชาทรงประทับบนบัลลังก์",
+    "zh": "国王坐在了王座上。",
+    "ja": "王は玉座に座りました。",
+    "ko": "왕은 왕좌에 앉았습니다.",
+    "hi": "राजा सिंहासन पर बैठा।",
+    "ar": "جلس الملك على العرش.",
+    "ru": "Король сел на трон.",
+    "tr": "Kral tahta oturdu."
    }
   },
   {
@@ -9663,6 +13556,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Su canto es muy bonito.",
+    "en": "His singing is very beautiful.",
+    "vi": "Tiếng hát của anh ấy rất hay.",
+    "pt": "O canto dele é muito bonito.",
+    "fr": "Son chant est très beau.",
+    "de": "Sein Gesang ist sehr schön.",
+    "id": "Nyanyiannya sangat indah.",
+    "th": "เสียงร้องของเขาสวยงามมาก",
+    "zh": "他的歌声非常动听。",
+    "ja": "彼の歌声はとても美しいです。",
+    "ko": "그의 노래는 매우 아름답습니다.",
+    "hi": "उसका गाना बहुत सुंदर है।",
+    "ar": "غناؤه جميل جدًا.",
+    "ru": "Его пение очень красиво.",
+    "tr": "Şarkısı çok güzeldir."
    }
   },
   {
@@ -9706,6 +13616,23 @@
      5
     ],
     "ipaAi": "aumenˈto"
+   },
+   "exTr": {
+    "es": "Hubo un aumento de precios.",
+    "en": "There was a price increase.",
+    "vi": "Đã có một đợt tăng giá.",
+    "pt": "Houve um aumento de preços.",
+    "fr": "Il y a eu une augmentation des prix.",
+    "de": "Es gab eine Preiserhöhung.",
+    "id": "Terjadi kenaikan harga.",
+    "th": "มีการขึ้นราคา",
+    "zh": "价格上涨了。",
+    "ja": "価格の上昇がありました。",
+    "ko": "가격 인상이 있었습니다.",
+    "hi": "कीमतों में वृद्धि हुई।",
+    "ar": "حدثت زيادة في الأسعار.",
+    "ru": "Произошло повышение цен.",
+    "tr": "Fiyatlarda artış oldu."
    }
   },
   {
@@ -9746,6 +13673,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Él quiere esconder el regalo.",
+    "en": "He wants to hide the gift.",
+    "vi": "Anh ấy muốn giấu món quà.",
+    "pt": "Ele quer esconder o presente.",
+    "fr": "Il veut cacher le cadeau.",
+    "de": "Er möchte das Geschenk verstecken.",
+    "id": "Dia ingin menyembunyikan hadiah itu.",
+    "th": "เขาต้องการซ่อนของขวัญ",
+    "zh": "他想把礼物藏起来。",
+    "ja": "彼はプレゼントを隠したいと思っています。",
+    "ko": "그는 선물을 숨기고 싶어 합니다.",
+    "hi": "वह उपहार छिपाना चाहता है।",
+    "ar": "يريد إخفاء الهدية.",
+    "ru": "Он хочет спрятать подарок.",
+    "tr": "Hediyeyi saklamak istiyor."
    }
   },
   {
@@ -9789,6 +13733,23 @@
      5
     ],
     "ipaAi": "taˈʝeɾ"
+   },
+   "exTr": {
+    "es": "Mañana tengo un taller de pintura.",
+    "en": "Tomorrow I have a painting workshop.",
+    "vi": "Ngày mai tôi có một buổi học vẽ.",
+    "pt": "Amanhã tenho uma oficina de pintura.",
+    "fr": "Demain, j'ai un atelier de peinture.",
+    "de": "Morgen habe ich einen Workshop zum Malen.",
+    "id": "Besok saya ada lokakarya melukis.",
+    "th": "พรุ่งนี้ฉันมีเวิร์กช็อปวาดภาพ",
+    "zh": "明天我有一个绘画工作坊。",
+    "ja": "明日、絵画のワークショップがあります。",
+    "ko": "내일 그림 워크숍이 있습니다.",
+    "hi": "कल मेरी चित्रकला कार्यशाला है।",
+    "ar": "غدًا لدي ورشة رسم.",
+    "ru": "Завтра у меня мастер-класс по живописи.",
+    "tr": "Yarın resim atölyem var."
    }
   },
   {
@@ -9831,6 +13792,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Octubre es mi mes favorito.",
+    "en": "October is my favorite month.",
+    "vi": "Tháng Mười là tháng yêu thích của tôi.",
+    "pt": "Outubro é meu mês favorito.",
+    "fr": "Octobre est mon mois préféré.",
+    "de": "Oktober ist mein Lieblingsmonat.",
+    "id": "Oktober adalah bulan favorit saya.",
+    "th": "ตุลาคมเป็นเดือนโปรดของฉัน",
+    "zh": "十月是我最喜欢的月份。",
+    "ja": "十月は私の一番好きな月です。",
+    "ko": "시월은 제가 가장 좋아하는 달입니다.",
+    "hi": "अक्टूबर मेरा पसंदीदा महीना है।",
+    "ar": "أكتوبر هو شهري المفضل.",
+    "ru": "Октябрь — мой любимый месяц.",
+    "tr": "Ekim en sevdiğim aydır."
    }
   },
   {
@@ -9872,6 +13850,23 @@
      5
     ],
     "ipaAi": "beˈsar"
+   },
+   "exTr": {
+    "es": "Voy a besar a mi madre.",
+    "en": "I am going to kiss my mother.",
+    "vi": "Tôi sẽ hôn mẹ.",
+    "pt": "Vou beijar minha mãe.",
+    "fr": "Je vais embrasser ma mère.",
+    "de": "Ich werde meine Mutter küssen.",
+    "id": "Saya akan mencium ibu saya.",
+    "th": "ฉันจะจูบแม่ของฉัน",
+    "zh": "我要亲吻我的妈妈。",
+    "ja": "母にキスをするつもりです。",
+    "ko": "어머니께 입을 맞출 것입니다.",
+    "hi": "मैं अपनी माँ को चूमूँगा।",
+    "ar": "سأقبل أمي.",
+    "ru": "Я поцелую свою маму.",
+    "tr": "Annemi öpeceğim."
    }
   },
   {
@@ -9912,6 +13907,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Necesito lavar los platos.",
+    "en": "I need to wash the dishes.",
+    "vi": "Tôi cần rửa bát đĩa.",
+    "pt": "Preciso lavar os pratos.",
+    "fr": "Je dois laver la vaisselle.",
+    "de": "Ich muss das Geschirr spülen.",
+    "id": "Saya perlu mencuci piring.",
+    "th": "ฉันต้องล้างจาน",
+    "zh": "我需要洗碗。",
+    "ja": "皿を洗う必要があります。",
+    "ko": "접시를 씻어야 합니다.",
+    "hi": "मुझे बर्तन धोने हैं।",
+    "ar": "أحتاج إلى غسل الأطباق.",
+    "ru": "Мне нужно помыть посуду.",
+    "tr": "Bulaşıkları yıkamam gerekiyor."
    }
   },
   {
@@ -9953,6 +13965,23 @@
      5
     ],
     "wikt": "từ loại pron ↔ det/noun"
+   },
+   "exTr": {
+    "es": "El libro cuyo autor es famoso.",
+    "en": "The book whose author is famous.",
+    "vi": "Cuốn sách mà tác giả của nó nổi tiếng.",
+    "pt": "O livro cujo autor é famoso.",
+    "fr": "Le livre dont l'auteur est célèbre.",
+    "de": "Das Buch, dessen Autor berühmt ist.",
+    "id": "Buku yang penulisnya terkenal itu.",
+    "th": "หนังสือที่ผู้เขียนมีชื่อเสียง",
+    "zh": "那本作者很有名的书。",
+    "ja": "著者が有名な本です。",
+    "ko": "저자가 유명한 책입니다.",
+    "hi": "वह किताब जिसका लेखक प्रसिद्ध है।",
+    "ar": "الكتاب الذي مؤلفه مشهور.",
+    "ru": "Книга, автор которой знаменит.",
+    "tr": "Yazarı ünlü olan kitap."
    }
   },
   {
@@ -9994,6 +14023,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Este ejercicio es difícil.",
+    "en": "This exercise is difficult.",
+    "vi": "Bài tập này khó.",
+    "pt": "Este exercício é difícil.",
+    "fr": "Cet exercice est difficile.",
+    "de": "Diese Übung ist schwierig.",
+    "id": "Latihan ini sulit.",
+    "th": "แบบฝึกหัดนี้ยาก",
+    "zh": "这个练习很难。",
+    "ja": "この練習は難しいです。",
+    "ko": "이 연습 문제는 어렵습니다.",
+    "hi": "यह अभ्यास कठिन है।",
+    "ar": "هذا التمرين صعب.",
+    "ru": "Это упражнение трудное.",
+    "tr": "Bu alıştırma zordur."
    }
   },
   {
@@ -10035,6 +14081,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Es una película muy emocional.",
+    "en": "It is a very emotional movie.",
+    "vi": "Đây là một bộ phim rất cảm động.",
+    "pt": "É um filme muito emocionante.",
+    "fr": "C'est un film très émouvant.",
+    "de": "Es ist ein sehr emotionaler Film.",
+    "id": "Ini film yang sangat mengharukan.",
+    "th": "เป็นภาพยนตร์ที่ซาบซึ้งมาก",
+    "zh": "这是一部非常感人的电影。",
+    "ja": "とても感動的な映画です。",
+    "ko": "매우 감동적인 영화입니다.",
+    "hi": "यह बहुत भावुक फिल्म है।",
+    "ar": "إنه فيلم مؤثر جدًا.",
+    "ru": "Это очень эмоциональный фильм.",
+    "tr": "Çok duygusal bir filmdir."
    }
   },
   {
@@ -10076,6 +14139,23 @@
      5
     ],
     "ipaAi": "aˈɣaɾaɾ"
+   },
+   "exTr": {
+    "es": "Voy a agarrar el libro de la mesa.",
+    "en": "I'm going to grab the book from the table.",
+    "vi": "Tôi sẽ lấy cuốn sách trên bàn.",
+    "pt": "Vou pegar o livro da mesa.",
+    "fr": "Je vais prendre le livre sur la table.",
+    "de": "Ich werde das Buch vom Tisch nehmen.",
+    "id": "Saya akan mengambil buku dari meja.",
+    "th": "ฉันจะหยิบหนังสือจากโต๊ะ",
+    "zh": "我要拿桌子上的书。",
+    "ja": "テーブルから本を取るつもりです。",
+    "ko": "탁자에서 책을 집을 것입니다.",
+    "hi": "मैं मेज़ से किताब उठाऊँगा।",
+    "ar": "سآخذ الكتاب من الطاولة.",
+    "ru": "Я возьму книгу со стола.",
+    "tr": "Masadaki kitabı alacağım."
    }
   },
   {
@@ -10120,6 +14200,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "konˈðe.na"
+   },
+   "exTr": {
+    "es": "La condena fue de cinco años de prisión.",
+    "en": "The sentence was five years in prison.",
+    "vi": "Bản án là năm năm tù.",
+    "pt": "A sentença foi de cinco anos de prisão.",
+    "fr": "La peine a été de cinq ans de prison.",
+    "de": "Die Strafe betrug fünf Jahre Gefängnis.",
+    "id": "Hukumannya lima tahun penjara.",
+    "th": "โทษจำคุกคือห้าปี",
+    "zh": "判决是五年监禁。",
+    "ja": "刑は五年の懲役でした。",
+    "ko": "형량은 징역 오 년이었습니다.",
+    "hi": "सज़ा पाँच साल की कैद थी।",
+    "ar": "كانت العقوبة السجن خمس سنوات.",
+    "ru": "Приговор составил пять лет тюрьмы.",
+    "tr": "Ceza beş yıl hapisti."
    }
   },
   {
@@ -10163,6 +14260,23 @@
      5
     ],
     "ipaAi": "po.tenˈsja"
+   },
+   "exTr": {
+    "es": "La potencia del motor es alta.",
+    "en": "The engine's power is high.",
+    "vi": "Công suất của động cơ rất cao.",
+    "pt": "A potência do motor é alta.",
+    "fr": "La puissance du moteur est élevée.",
+    "de": "Die Leistung des Motors ist hoch.",
+    "id": "Tenaga mesinnya tinggi.",
+    "th": "กำลังของเครื่องยนต์สูง",
+    "zh": "发动机的功率很高。",
+    "ja": "エンジンの出力は高いです。",
+    "ko": "엔진의 출력이 높습니다.",
+    "hi": "इंजन की शक्ति अधिक है।",
+    "ar": "قوة المحرك عالية.",
+    "ru": "Мощность двигателя высокая.",
+    "tr": "Motorun gücü yüksektir."
    }
   },
   {
@@ -10204,6 +14318,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Estoy emocionado por el concierto.",
+    "en": "I am excited about the concert.",
+    "vi": "Tôi rất hào hứng về buổi hòa nhạc.",
+    "pt": "Estou animado com o concerto.",
+    "fr": "Je suis très enthousiaste à l'idée du concert.",
+    "de": "Ich freue mich sehr auf das Konzert.",
+    "id": "Saya bersemangat menyambut konser itu.",
+    "th": "ฉันตื่นเต้นกับคอนเสิร์ต",
+    "zh": "我对这场音乐会感到很兴奋。",
+    "ja": "コンサートが楽しみで興奮しています。",
+    "ko": "콘서트 때문에 설렙니다.",
+    "hi": "मैं संगीत कार्यक्रम को लेकर उत्साहित हूँ।",
+    "ar": "أنا متحمس للحفل الموسيقي.",
+    "ru": "Я взволнован перед концертом.",
+    "tr": "Konser için heyecanlıyım."
    }
   },
   {
@@ -10246,6 +14377,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La receta del pastel es fácil.",
+    "en": "The cake recipe is easy.",
+    "vi": "Công thức làm bánh rất dễ.",
+    "pt": "A receita do bolo é fácil.",
+    "fr": "La recette du gâteau est facile.",
+    "de": "Das Kuchenrezept ist einfach.",
+    "id": "Resep kue itu mudah.",
+    "th": "สูตรเค้กทำง่าย",
+    "zh": "蛋糕的食谱很简单。",
+    "ja": "ケーキのレシピは簡単です。",
+    "ko": "케이크 조리법은 쉽습니다.",
+    "hi": "केक की विधि आसान है।",
+    "ar": "وصفة الكعكة سهلة.",
+    "ru": "Рецепт торта простой.",
+    "tr": "Kek tarifi kolaydır."
    }
   },
   {
@@ -10289,6 +14437,23 @@
      5
     ],
     "ipaAi": "ˈnor.ma"
+   },
+   "exTr": {
+    "es": "Esta norma se aplica a todos.",
+    "en": "This rule applies to everyone.",
+    "vi": "Quy định này áp dụng cho mọi người.",
+    "pt": "Esta regra se aplica a todos.",
+    "fr": "Cette règle s'applique à tout le monde.",
+    "de": "Diese Regel gilt für alle.",
+    "id": "Aturan ini berlaku untuk semua orang.",
+    "th": "กฎนี้ใช้กับทุกคน",
+    "zh": "这条规则适用于所有人。",
+    "ja": "この規則は全員に適用されます。",
+    "ko": "이 규칙은 모두에게 적용됩니다.",
+    "hi": "यह नियम सभी पर लागू होता है।",
+    "ar": "تنطبق هذه القاعدة على الجميع.",
+    "ru": "Это правило распространяется на всех.",
+    "tr": "Bu kural herkes için geçerlidir."
    }
   },
   {
@@ -10332,6 +14497,23 @@
      5
     ],
     "ipaAi": "konˈɣɾe.so"
+   },
+   "exTr": {
+    "es": "El congreso aprobó una nueva ley.",
+    "en": "The congress passed a new law.",
+    "vi": "Quốc hội đã thông qua một đạo luật mới.",
+    "pt": "O congresso aprovou uma nova lei.",
+    "fr": "Le congrès a adopté une nouvelle loi.",
+    "de": "Der Kongress verabschiedete ein neues Gesetz.",
+    "id": "Kongres mengesahkan undang-undang baru.",
+    "th": "สภาผ่านกฎหมายใหม่",
+    "zh": "国会通过了一项新法律。",
+    "ja": "議会は新しい法律を可決しました。",
+    "ko": "의회는 새로운 법을 통과시켰습니다.",
+    "hi": "कांग्रेस ने नया कानून पारित किया।",
+    "ar": "أقر الكونغرس قانونًا جديدًا.",
+    "ru": "Конгресс принял новый закон.",
+    "tr": "Kongre yeni bir yasa kabul etti."
    }
   },
   {
@@ -10374,6 +14556,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La capa de nieve cubría la montaña.",
+    "en": "The layer of snow covered the mountain.",
+    "vi": "Lớp tuyết phủ kín ngọn núi.",
+    "pt": "A camada de neve cobria a montanha.",
+    "fr": "La couche de neige recouvrait la montagne.",
+    "de": "Die Schneeschicht bedeckte den Berg.",
+    "id": "Lapisan salju menutupi gunung itu.",
+    "th": "ชั้นหิมะปกคลุมภูเขา",
+    "zh": "积雪覆盖着山。",
+    "ja": "雪の層が山を覆っていました。",
+    "ko": "눈 층이 산을 덮고 있었습니다.",
+    "hi": "बर्फ़ की परत पहाड़ को ढके हुए थी।",
+    "ar": "كانت طبقة الثلج تغطي الجبل.",
+    "ru": "Слой снега покрывал гору.",
+    "tr": "Kar tabakası dağı kaplıyordu."
    }
   },
   {
@@ -10414,6 +14613,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El espectáculo fue mágico.",
+    "en": "The show was magical.",
+    "vi": "Buổi biểu diễn thật kỳ diệu.",
+    "pt": "O espetáculo foi mágico.",
+    "fr": "Le spectacle était magique.",
+    "de": "Die Vorstellung war magisch.",
+    "id": "Pertunjukan itu ajaib.",
+    "th": "การแสดงนั้นมหัศจรรย์",
+    "zh": "这场演出太神奇了。",
+    "ja": "そのショーは魔法のようでした。",
+    "ko": "그 공연은 마법 같았습니다.",
+    "hi": "प्रदर्शन जादुई था।",
+    "ar": "كان العرض ساحرًا.",
+    "ru": "Представление было волшебным.",
+    "tr": "Gösteri büyüleyiciydi."
    }
   },
   {
@@ -10456,6 +14672,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El beneficio de estudiar es aprender.",
+    "en": "The benefit of studying is learning.",
+    "vi": "Lợi ích của việc học tập là thu nhận kiến thức.",
+    "pt": "O benefício de estudar é aprender.",
+    "fr": "L'avantage d'étudier, c'est d'apprendre.",
+    "de": "Der Nutzen des Studierens ist das Lernen.",
+    "id": "Manfaat belajar adalah mendapatkan ilmu.",
+    "th": "ประโยชน์ของการเรียนคือการได้เรียนรู้",
+    "zh": "学习的好处是获得知识。",
+    "ja": "勉強する利点は学ぶことです。",
+    "ko": "공부하는 것의 이점은 배우는 것입니다.",
+    "hi": "पढ़ाई का लाभ सीखना है।",
+    "ar": "فائدة الدراسة هي التعلم.",
+    "ru": "Польза учёбы — в получении знаний.",
+    "tr": "Çalışmanın faydası öğrenmektir."
    }
   },
   {
@@ -10498,6 +14731,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El período de estudio fue de dos semanas.",
+    "en": "The study period was two weeks.",
+    "vi": "Thời gian học là hai tuần.",
+    "pt": "O período de estudo foi de duas semanas.",
+    "fr": "La période d'étude a duré deux semaines.",
+    "de": "Die Lernzeit betrug zwei Wochen.",
+    "id": "Masa belajarnya dua minggu.",
+    "th": "ช่วงเวลาเรียนคือสองสัปดาห์",
+    "zh": "学习期为两周。",
+    "ja": "勉強期間は二週間でした。",
+    "ko": "공부 기간은 두 주였습니다.",
+    "hi": "अध्ययन की अवधि दो सप्ताह थी।",
+    "ar": "كانت فترة الدراسة أسبوعين.",
+    "ru": "Период учёбы составил две недели.",
+    "tr": "Çalışma süresi iki haftaydı."
    }
   },
   {
@@ -10541,6 +14791,23 @@
      5
     ],
     "ipaAi": "fɾaˈu.ðe"
+   },
+   "exTr": {
+    "es": "El fraude bancario es un delito.",
+    "en": "Bank fraud is a crime.",
+    "vi": "Gian lận ngân hàng là một tội phạm.",
+    "pt": "A fraude bancária é um crime.",
+    "fr": "La fraude bancaire est un délit.",
+    "de": "Bankbetrug ist eine Straftat.",
+    "id": "Penipuan perbankan adalah tindak pidana.",
+    "th": "การฉ้อโกงธนาคารเป็นอาชญากรรม",
+    "zh": "银行欺诈是犯罪行为。",
+    "ja": "銀行詐欺は犯罪です。",
+    "ko": "은행 사기는 범죄입니다.",
+    "hi": "बैंक धोखाधड़ी एक अपराध है।",
+    "ar": "الاحتيال المصرفي جريمة.",
+    "ru": "Банковское мошенничество — преступление.",
+    "tr": "Banka dolandırıcılığı bir suçtur."
    }
   },
   {
@@ -10583,6 +14850,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El sector agrícola necesita inversión.",
+    "en": "The agricultural sector needs investment.",
+    "vi": "Ngành nông nghiệp cần đầu tư.",
+    "pt": "O setor agrícola precisa de investimento.",
+    "fr": "Le secteur agricole a besoin d'investissements.",
+    "de": "Der Agrarsektor braucht Investitionen.",
+    "id": "Sektor pertanian membutuhkan investasi.",
+    "th": "ภาคการเกษตรต้องการการลงทุน",
+    "zh": "农业部门需要投资。",
+    "ja": "農業部門には投資が必要です。",
+    "ko": "농업 분야는 투자가 필요하다.",
+    "hi": "कृषि क्षेत्र को निवेश की आवश्यकता है।",
+    "ar": "يحتاج القطاع الزراعي إلى استثمار.",
+    "ru": "Сельскохозяйственный сектор нуждается в инвестициях.",
+    "tr": "Tarım sektörü yatırıma ihtiyaç duyuyor."
    }
   },
   {
@@ -10626,6 +14910,23 @@
      5
     ],
     "ipaAi": "ɡɾa.ðu.aˈsjon"
+   },
+   "exTr": {
+    "es": "Su graduación será en junio.",
+    "en": "His graduation will be in June.",
+    "vi": "Lễ tốt nghiệp của anh ấy sẽ diễn ra vào tháng Sáu.",
+    "pt": "A formatura dele será em junho.",
+    "fr": "Sa remise de diplôme aura lieu en juin.",
+    "de": "Seine Abschlussfeier findet im Juni statt.",
+    "id": "Wisudanya akan berlangsung pada bulan Juni.",
+    "th": "พิธีสำเร็จการศึกษาของเขาจะจัดในเดือนมิถุนายน",
+    "zh": "他的毕业典礼将在六月举行。",
+    "ja": "彼の卒業式は6月に行われます。",
+    "ko": "그의 졸업식은 6월에 열릴 것이다.",
+    "hi": "उसका स्नातक समारोह जून में होगा।",
+    "ar": "سيكون حفل تخرجه في يونيو.",
+    "ru": "Его выпускной будет в июне.",
+    "tr": "Mezuniyeti haziran ayında olacak."
    }
   },
   {
@@ -10670,6 +14971,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "ko.reˈðor"
+   },
+   "exTr": {
+    "es": "El corredor ganó la carrera.",
+    "en": "The runner won the race.",
+    "vi": "Vận động viên chạy đã thắng cuộc đua.",
+    "pt": "O corredor venceu a corrida.",
+    "fr": "Le coureur a gagné la course.",
+    "de": "Der Läufer gewann das Rennen.",
+    "id": "Pelari itu memenangkan perlombaan.",
+    "th": "นักวิ่งชนะการแข่งขัน",
+    "zh": "这位跑步者赢得了比赛。",
+    "ja": "そのランナーはレースに勝ちました。",
+    "ko": "그 주자는 경주에서 이겼다.",
+    "hi": "धावक ने दौड़ जीत ली।",
+    "ar": "فاز العداء بالسباق.",
+    "ru": "Бегун выиграл забег.",
+    "tr": "Koşucu yarışı kazandı."
    }
   },
   {
@@ -10713,6 +15031,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Mi nieto juega en el parque.",
+    "en": "My grandson plays in the park.",
+    "vi": "Cháu trai của tôi chơi trong công viên.",
+    "pt": "Meu neto brinca no parque.",
+    "fr": "Mon petit-fils joue dans le parc.",
+    "de": "Mein Enkel spielt im Park.",
+    "id": "Cucu laki-laki saya bermain di taman.",
+    "th": "หลานชายของฉันเล่นอยู่ในสวนสาธารณะ",
+    "zh": "我的孙子在公园里玩。",
+    "ja": "私の孫は公園で遊んでいます。",
+    "ko": "내 손자는 공원에서 논다.",
+    "hi": "मेरा पोता पार्क में खेलता है।",
+    "ar": "يلعب حفيدي في الحديقة.",
+    "ru": "Мой внук играет в парке.",
+    "tr": "Torunum parkta oynuyor."
    }
   },
   {
@@ -10757,6 +15092,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El perro movió sus patas.",
+    "en": "The dog moved its legs.",
+    "vi": "Con chó cử động các chân của nó.",
+    "pt": "O cachorro moveu as patas.",
+    "fr": "Le chien a bougé ses pattes.",
+    "de": "Der Hund bewegte seine Beine.",
+    "id": "Anjing itu menggerakkan kaki-kakinya.",
+    "th": "สุนัขขยับขาของมัน",
+    "zh": "狗动了动它的腿。",
+    "ja": "犬は足を動かしました。",
+    "ko": "개는 다리를 움직였다.",
+    "hi": "कुत्ते ने अपने पैर हिलाए।",
+    "ar": "حرّك الكلب أرجله.",
+    "ru": "Собака пошевелила лапами.",
+    "tr": "Köpek bacaklarını hareket ettirdi."
    }
   },
   {
@@ -10800,6 +15152,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Una célula es la unidad básica de la vida.",
+    "en": "A cell is the basic unit of life.",
+    "vi": "Tế bào là đơn vị cơ bản của sự sống.",
+    "pt": "Uma célula é a unidade básica da vida.",
+    "fr": "Une cellule est l'unité de base de la vie.",
+    "de": "Eine Zelle ist die Grundeinheit des Lebens.",
+    "id": "Sel adalah unit dasar kehidupan.",
+    "th": "เซลล์เป็นหน่วยพื้นฐานของชีวิต",
+    "zh": "细胞是生命的基本单位。",
+    "ja": "細胞は生命の基本単位です。",
+    "ko": "세포는 생명의 기본 단위이다.",
+    "hi": "कोशिका जीवन की मूल इकाई है।",
+    "ar": "الخلية هي الوحدة الأساسية للحياة.",
+    "ru": "Клетка — основная единица жизни.",
+    "tr": "Hücre, yaşamın temel birimidir."
    }
   },
   {
@@ -10843,6 +15212,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El león persigue a su presa.",
+    "en": "The lion chases its prey.",
+    "vi": "Sư tử đuổi theo con mồi của nó.",
+    "pt": "O leão persegue sua presa.",
+    "fr": "Le lion poursuit sa proie.",
+    "de": "Der Löwe jagt seine Beute.",
+    "id": "Singa itu mengejar mangsanya.",
+    "th": "สิงโตไล่ล่าเหยื่อของมัน",
+    "zh": "狮子追逐它的猎物。",
+    "ja": "ライオンは獲物を追いかけます。",
+    "ko": "사자는 먹이를 쫓는다.",
+    "hi": "शेर अपने शिकार का पीछा करता है।",
+    "ar": "يطارد الأسد فريسته.",
+    "ru": "Лев преследует свою добычу.",
+    "tr": "Aslan avını kovalıyor."
    }
   },
   {
@@ -10884,6 +15270,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Me gusta sonreír cuando estoy contento.",
+    "en": "I like to smile when I'm happy.",
+    "vi": "Tôi thích mỉm cười khi vui.",
+    "pt": "Gosto de sorrir quando estou feliz.",
+    "fr": "J'aime sourire quand je suis heureux.",
+    "de": "Ich lächle gern, wenn ich glücklich bin.",
+    "id": "Saya suka tersenyum saat senang.",
+    "th": "ฉันชอบยิ้มเมื่อมีความสุข",
+    "zh": "我开心时喜欢微笑。",
+    "ja": "嬉しいとき、私は微笑むのが好きです。",
+    "ko": "나는 행복할 때 미소 짓는 것을 좋아한다.",
+    "hi": "जब मैं खुश होता हूँ तो मुझे मुस्कुराना अच्छा लगता है।",
+    "ar": "أحب أن أبتسم عندما أكون سعيدًا.",
+    "ru": "Я люблю улыбаться, когда я счастлив.",
+    "tr": "Mutlu olduğumda gülümsemeyi severim."
    }
   },
   {
@@ -10927,6 +15330,23 @@
      5
     ],
     "ipaAi": "a.liˈmen.to"
+   },
+   "exTr": {
+    "es": "El alimento está en la nevera.",
+    "en": "The food is in the fridge.",
+    "vi": "Thức ăn ở trong tủ lạnh.",
+    "pt": "A comida está na geladeira.",
+    "fr": "La nourriture est dans le réfrigérateur.",
+    "de": "Das Essen ist im Kühlschrank.",
+    "id": "Makanan itu ada di kulkas.",
+    "th": "อาหารอยู่ในตู้เย็น",
+    "zh": "食物在冰箱里。",
+    "ja": "食べ物は冷蔵庫の中にあります。",
+    "ko": "음식은 냉장고에 있다.",
+    "hi": "खाना फ्रिज में है।",
+    "ar": "الطعام في الثلاجة.",
+    "ru": "Еда в холодильнике.",
+    "tr": "Yemek buzdolabında."
    }
   },
   {
@@ -10969,6 +15389,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Necesitamos revisar el presupuesto del proyecto.",
+    "en": "We need to review the project's budget.",
+    "vi": "Chúng ta cần xem lại ngân sách của dự án.",
+    "pt": "Precisamos revisar o orçamento do projeto.",
+    "fr": "Nous devons examiner le budget du projet.",
+    "de": "Wir müssen das Budget des Projekts überprüfen.",
+    "id": "Kita perlu meninjau anggaran proyek.",
+    "th": "เราต้องทบทวนงบประมาณของโครงการ",
+    "zh": "我们需要审查项目预算。",
+    "ja": "プロジェクトの予算を見直す必要があります。",
+    "ko": "프로젝트 예산을 검토해야 한다.",
+    "hi": "हमें परियोजना के बजट की समीक्षा करनी है।",
+    "ar": "نحتاج إلى مراجعة ميزانية المشروع.",
+    "ru": "Нам нужно пересмотреть бюджет проекта.",
+    "tr": "Projenin bütçesini gözden geçirmemiz gerekiyor."
    }
   },
   {
@@ -11012,6 +15449,23 @@
      5
     ],
     "ipaAi": "u.bi.kaˈsjon"
+   },
+   "exTr": {
+    "es": "¿Cuál es la ubicación del hotel?",
+    "en": "What is the hotel's location?",
+    "vi": "Khách sạn nằm ở đâu?",
+    "pt": "Qual é a localização do hotel?",
+    "fr": "Où se trouve l'hôtel ?",
+    "de": "Wo befindet sich das Hotel?",
+    "id": "Di mana lokasi hotel itu?",
+    "th": "โรงแรมตั้งอยู่ที่ไหน",
+    "zh": "酒店的位置在哪里？",
+    "ja": "ホテルの場所はどこですか？",
+    "ko": "호텔의 위치는 어디입니까?",
+    "hi": "होटल कहाँ स्थित है?",
+    "ar": "ما موقع الفندق؟",
+    "ru": "Где находится отель?",
+    "tr": "Otelin konumu nerede?"
    }
   },
   {
@@ -11054,6 +15508,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Esta es la última etapa del proyecto.",
+    "en": "This is the final stage of the project.",
+    "vi": "Đây là giai đoạn cuối cùng của dự án.",
+    "pt": "Esta é a etapa final do projeto.",
+    "fr": "C'est la dernière étape du projet.",
+    "de": "Dies ist die letzte Phase des Projekts.",
+    "id": "Ini adalah tahap terakhir proyek.",
+    "th": "นี่คือขั้นตอนสุดท้ายของโครงการ",
+    "zh": "这是项目的最后阶段。",
+    "ja": "これはプロジェクトの最終段階です。",
+    "ko": "이것은 프로젝트의 마지막 단계이다.",
+    "hi": "यह परियोजना का अंतिम चरण है।",
+    "ar": "هذه هي المرحلة الأخيرة من المشروع.",
+    "ru": "Это последний этап проекта.",
+    "tr": "Bu, projenin son aşamasıdır."
    }
   },
   {
@@ -11096,6 +15567,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Me gusta la fruta fresca.",
+    "en": "I like fresh fruit.",
+    "vi": "Tôi thích trái cây tươi.",
+    "pt": "Gosto de fruta fresca.",
+    "fr": "J'aime les fruits frais.",
+    "de": "Ich mag frisches Obst.",
+    "id": "Saya suka buah segar.",
+    "th": "ฉันชอบผลไม้สด",
+    "zh": "我喜欢新鲜水果。",
+    "ja": "私は新鮮な果物が好きです。",
+    "ko": "나는 신선한 과일을 좋아한다.",
+    "hi": "मुझे ताज़े फल पसंद हैं।",
+    "ar": "أحب الفاكهة الطازجة.",
+    "ru": "Я люблю свежие фрукты.",
+    "tr": "Taze meyveyi severim."
    }
   },
   {
@@ -11139,6 +15627,23 @@
      5
     ],
     "ipaAi": "de.saˈrroʝo"
+   },
+   "exTr": {
+    "es": "El desarrollo económico es clave.",
+    "en": "Economic development is key.",
+    "vi": "Phát triển kinh tế là yếu tố then chốt.",
+    "pt": "O desenvolvimento econômico é fundamental.",
+    "fr": "Le développement économique est essentiel.",
+    "de": "Wirtschaftliche Entwicklung ist entscheidend.",
+    "id": "Pembangunan ekonomi adalah kunci.",
+    "th": "การพัฒนาเศรษฐกิจเป็นสิ่งสำคัญ",
+    "zh": "经济发展是关键。",
+    "ja": "経済発展は重要です。",
+    "ko": "경제 발전이 핵심이다.",
+    "hi": "आर्थिक विकास महत्वपूर्ण है।",
+    "ar": "التنمية الاقتصادية أساسية.",
+    "ru": "Экономическое развитие имеет ключевое значение.",
+    "tr": "Ekonomik kalkınma çok önemlidir."
    }
   },
   {
@@ -11181,6 +15686,23 @@
      5
     ],
     "ipaAi": "βo.miˈtaɾ"
+   },
+   "exTr": {
+    "es": "Yo vomité después de la fiesta.",
+    "en": "I vomited after the party.",
+    "vi": "Tôi đã nôn sau bữa tiệc.",
+    "pt": "Vomitei depois da festa.",
+    "fr": "J'ai vomi après la fête.",
+    "de": "Ich habe mich nach der Party übergeben.",
+    "id": "Saya muntah setelah pesta.",
+    "th": "ฉันอาเจียนหลังจากงานปาร์ตี้",
+    "zh": "派对后我吐了。",
+    "ja": "パーティーの後、私は吐きました。",
+    "ko": "나는 파티 후에 토했다.",
+    "hi": "पार्टी के बाद मुझे उल्टी हुई।",
+    "ar": "تقيأت بعد الحفلة.",
+    "ru": "Меня вырвало после вечеринки.",
+    "tr": "Partiden sonra kustum."
    }
   },
   {
@@ -11223,6 +15745,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "La pesca es popular en la costa.",
+    "en": "Fishing is popular on the coast.",
+    "vi": "Câu cá rất phổ biến ở vùng ven biển.",
+    "pt": "A pesca é popular na costa.",
+    "fr": "La pêche est populaire sur la côte.",
+    "de": "Angeln ist an der Küste beliebt.",
+    "id": "Memancing populer di pesisir.",
+    "th": "การตกปลาเป็นที่นิยมตามชายฝั่ง",
+    "zh": "捕鱼在沿海地区很受欢迎。",
+    "ja": "釣りは海岸で人気があります。",
+    "ko": "해안에서는 낚시가 인기 있다.",
+    "hi": "तट पर मछली पकड़ना लोकप्रिय है।",
+    "ar": "صيد الأسماك شائع على الساحل.",
+    "ru": "Рыбалка популярна на побережье.",
+    "tr": "Balıkçılık kıyıda popülerdir."
    }
   },
   {
@@ -11267,6 +15806,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "iˈdʝoma"
+   },
+   "exTr": {
+    "es": "El idioma español es muy útil.",
+    "en": "The Spanish language is very useful.",
+    "vi": "Tiếng Tây Ban Nha rất hữu ích.",
+    "pt": "A língua espanhola é muito útil.",
+    "fr": "La langue espagnole est très utile.",
+    "de": "Die spanische Sprache ist sehr nützlich.",
+    "id": "Bahasa Spanyol sangat berguna.",
+    "th": "ภาษาสเปนมีประโยชน์มาก",
+    "zh": "西班牙语非常有用。",
+    "ja": "スペイン語はとても役に立ちます。",
+    "ko": "스페인어는 매우 유용하다.",
+    "hi": "स्पेनिश भाषा बहुत उपयोगी है।",
+    "ar": "اللغة الإسبانية مفيدة جدًا.",
+    "ru": "Испанский язык очень полезен.",
+    "tr": "İspanyolca çok faydalıdır."
    }
   },
   {
@@ -11310,6 +15866,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Le dio su bendición al matrimonio.",
+    "en": "He gave his blessing to the marriage.",
+    "vi": "Anh ấy đã chúc phúc cho cuộc hôn nhân.",
+    "pt": "Ele deu sua bênção ao casamento.",
+    "fr": "Il a donné sa bénédiction au mariage.",
+    "de": "Er gab der Ehe seinen Segen.",
+    "id": "Dia memberikan restunya untuk pernikahan itu.",
+    "th": "เขาให้พรแก่การแต่งงานนั้น",
+    "zh": "他为这段婚姻送上了祝福。",
+    "ja": "彼はその結婚に祝福を与えました。",
+    "ko": "그는 그 결혼에 축복을 주었다.",
+    "hi": "उसने विवाह को अपना आशीर्वाद दिया।",
+    "ar": "منح بركته للزواج.",
+    "ru": "Он дал своё благословение на брак.",
+    "tr": "Evliliğe kutsamasını verdi."
    }
   },
   {
@@ -11353,6 +15926,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "Sentí compasión por los niños.",
+    "en": "I felt compassion for the children.",
+    "vi": "Tôi cảm thấy thương cảm cho những đứa trẻ.",
+    "pt": "Senti compaixão pelas crianças.",
+    "fr": "J'ai ressenti de la compassion pour les enfants.",
+    "de": "Ich empfand Mitgefühl für die Kinder.",
+    "id": "Saya merasa iba kepada anak-anak itu.",
+    "th": "ฉันรู้สึกสงสารเด็ก ๆ",
+    "zh": "我对孩子们感到同情。",
+    "ja": "私は子供たちに同情を感じました。",
+    "ko": "나는 아이들에게 연민을 느꼈다.",
+    "hi": "मुझे बच्चों के लिए करुणा महसूस हुई।",
+    "ar": "شعرت بالشفقة على الأطفال.",
+    "ru": "Я почувствовал сострадание к детям.",
+    "tr": "Çocuklara karşı şefkat hissettim."
    }
   },
   {
@@ -11397,6 +15987,23 @@
     ],
     "fixed": "openai/gpt-oss-120b",
     "ipaAi": "ka.saˈdor"
+   },
+   "exTr": {
+    "es": "El cazador disparó al ciervo.",
+    "en": "The hunter shot the deer.",
+    "vi": "Thợ săn đã bắn con hươu.",
+    "pt": "O caçador atirou no veado.",
+    "fr": "Le chasseur a tiré sur le cerf.",
+    "de": "Der Jäger schoss auf den Hirsch.",
+    "id": "Pemburu itu menembak rusa.",
+    "th": "นายพรานยิงกวาง",
+    "zh": "猎人向鹿开枪。",
+    "ja": "狩人は鹿を撃ちました。",
+    "ko": "사냥꾼은 사슴을 쐈다.",
+    "hi": "शिकारी ने हिरण को गोली मारी।",
+    "ar": "أطلق الصياد النار على الغزال.",
+    "ru": "Охотник выстрелил в оленя.",
+    "tr": "Avcı geyiğe ateş etti."
    }
   },
   {
@@ -11440,6 +16047,23 @@
      5
     ],
     "fixed": "openai/gpt-oss-120b"
+   },
+   "exTr": {
+    "es": "El arco está colgado en la pared.",
+    "en": "The bow is hanging on the wall.",
+    "vi": "Cây cung được treo trên tường.",
+    "pt": "O arco está pendurado na parede.",
+    "fr": "L'arc est accroché au mur.",
+    "de": "Der Bogen hängt an der Wand.",
+    "id": "Busur itu tergantung di dinding.",
+    "th": "คันธนูแขวนอยู่บนผนัง",
+    "zh": "弓挂在墙上。",
+    "ja": "弓は壁に掛かっています。",
+    "ko": "활이 벽에 걸려 있다.",
+    "hi": "धनुष दीवार पर टंगा है।",
+    "ar": "القوس معلق على الحائط.",
+    "ru": "Лук висит на стене.",
+    "tr": "Yay duvarda asılı."
    }
   },
   {
@@ -11482,6 +16106,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Tiene mucha fama en su ciudad.",
+    "en": "He/she has a lot of fame in his/her city.",
+    "vi": "Anh ấy rất nổi tiếng trong thành phố của mình.",
+    "pt": "Ele tem muita fama em sua cidade.",
+    "fr": "Il est très célèbre dans sa ville.",
+    "de": "Er ist in seiner Stadt sehr berühmt.",
+    "id": "Dia sangat terkenal di kotanya.",
+    "th": "เขามีชื่อเสียงมากในเมืองของเขา",
+    "zh": "他在自己的城市里很有名。",
+    "ja": "彼は自分の街でとても有名です。",
+    "ko": "그는 자기 도시에서 매우 유명하다.",
+    "hi": "वह अपने शहर में बहुत प्रसिद्ध है।",
+    "ar": "إنه مشهور جدًا في مدينته.",
+    "ru": "Он очень известен в своём городе.",
+    "tr": "Kendi şehrinde çok ünlüdür."
    }
   },
   {
@@ -11522,6 +16163,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "El terreno es muy plano.",
+    "en": "The terrain is very flat.",
+    "vi": "Địa hình rất bằng phẳng.",
+    "pt": "O terreno é muito plano.",
+    "fr": "Le terrain est très plat.",
+    "de": "Das Gelände ist sehr flach.",
+    "id": "Medannya sangat datar.",
+    "th": "ภูมิประเทศราบเรียบมาก",
+    "zh": "地形非常平坦。",
+    "ja": "地形はとても平らです。",
+    "ko": "지형이 매우 평평하다.",
+    "hi": "भूभाग बहुत समतल है।",
+    "ar": "التضاريس مسطحة جدًا.",
+    "ru": "Местность очень плоская.",
+    "tr": "Arazi çok düz."
    }
   },
   {
@@ -11564,6 +16222,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Me gusta el maíz en la sopa.",
+    "en": "I like corn in the soup.",
+    "vi": "Tôi thích ngô trong súp.",
+    "pt": "Gosto de milho na sopa.",
+    "fr": "J'aime le maïs dans la soupe.",
+    "de": "Ich mag Mais in der Suppe.",
+    "id": "Saya suka jagung dalam sup.",
+    "th": "ฉันชอบข้าวโพดในซุป",
+    "zh": "我喜欢汤里的玉米。",
+    "ja": "私はスープに入ったトウモロコシが好きです。",
+    "ko": "나는 수프에 든 옥수수를 좋아한다.",
+    "hi": "मुझे सूप में मक्का पसंद है।",
+    "ar": "أحب الذرة في الحساء.",
+    "ru": "Я люблю кукурузу в супе.",
+    "tr": "Çorbada mısırı severim."
    }
   },
   {
@@ -11606,6 +16281,23 @@
      5,
      5
     ]
+   },
+   "exTr": {
+    "es": "Necesito un remedio para el dolor.",
+    "en": "I need a remedy for the pain.",
+    "vi": "Tôi cần một phương thuốc cho cơn đau.",
+    "pt": "Preciso de um remédio para a dor.",
+    "fr": "J'ai besoin d'un remède contre la douleur.",
+    "de": "Ich brauche ein Mittel gegen die Schmerzen.",
+    "id": "Saya butuh obat untuk rasa sakit ini.",
+    "th": "ฉันต้องการยาสำหรับความเจ็บปวด",
+    "zh": "我需要一种止痛药。",
+    "ja": "痛みのための薬が必要です。",
+    "ko": "통증에 대한 약이 필요하다.",
+    "hi": "मुझे दर्द के लिए दवा चाहिए।",
+    "ar": "أحتاج إلى علاج للألم.",
+    "ru": "Мне нужно средство от боли.",
+    "tr": "Ağrı için bir ilaca ihtiyacım var."
    }
   },
   {
@@ -11647,6 +16339,23 @@
      5
     ],
     "ipaAi": "ako.stumˈβɾa.o"
+   },
+   "exTr": {
+    "es": "Estoy acostumbrado al clima frío.",
+    "en": "I am used to the cold weather.",
+    "vi": "Tôi đã quen với thời tiết lạnh.",
+    "pt": "Estou acostumado ao clima frio.",
+    "fr": "Je suis habitué au temps froid.",
+    "de": "Ich bin an kaltes Wetter gewöhnt.",
+    "id": "Saya terbiasa dengan cuaca dingin.",
+    "th": "ฉันชินกับอากาศหนาว",
+    "zh": "我习惯了寒冷的天气。",
+    "ja": "私は寒い天気に慣れています。",
+    "ko": "나는 추운 날씨에 익숙하다.",
+    "hi": "मुझे ठंडे मौसम की आदत है।",
+    "ar": "أنا معتاد على الطقس البارد.",
+    "ru": "Я привык к холодной погоде.",
+    "tr": "Soğuk havaya alışkınım."
    }
   }
  ]
