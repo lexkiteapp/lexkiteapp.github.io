@@ -103,6 +103,7 @@
 "Bạn có thể nói:":"Kamu bisa bilang:",
 "Bạn lần trước: {n}":"Kamu terakhir kali: {n}",
 "Bạn lỡ quên 1 ngày?":"Terlewat sehari?",
+"Bạn lỡ quên 2 ngày?":"Terlewat dua hari?",
 "Bạn muốn học với cường độ nào?":"Seberapa intens Anda ingin belajar?",
 "Bạn nói":"Anda mengucapkan",
 "Bạn vừa tra vài từ. Với add-on Lexkite, bạn tra được ngay trên mọi trang web mình đọc – miễn phí.":"Kamu sudah mencari beberapa kata. Dengan ekstensi Lexkite yang gratis, kamu bisa mencari arti kata langsung di situs mana pun yang kamu baca.",
