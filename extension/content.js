@@ -527,7 +527,7 @@
       // Chỉ hiện nhóm có nội dung THẤY ĐƯỢC: nghĩa Việt chỉ hiện ở chế độ tiếng Việt → giao diện khác bỏ nhóm chỉ có nghĩa Việt (tránh tiêu đề "verb" trống)
       const shown = groups.filter(x => x.defs.length || (x.vi.length && ML() === 'vi')).slice(0, 3);
       const hasEx = shown.some(x => x.defs.some(d => d.ex));
-      const defs = shown.map(x => `<div class="pg">${posLabel(x.pos) ? `<span class="chip">${esc(posLabel(x.pos))}</span>` : ''}${x.vi.length && ML() === 'vi' ? `<span class="pvi">${esc(x.vi.join(', '))}</span>` : ''}${x.defs.map(d => `<div class="pdef">${linkify(d.def)}${d.ex ? `<span class="pex">“${linkify(d.ex, e.word)}” <button class="spk mini" data-text="${esc(d.ex)}" title="${tx('Nghe câu ví dụ')}">🔊</button></span>` : ''}</div>`).join('')}</div>`).join('');
+      const defs = shown.map(x => `<div class="pg">${posLabel(x.pos) ? `<span class="chip">${esc(posLabel(x.pos))}</span>` : ''}${x.vi.length && ML() === 'vi' ? `<span class="pvi">${esc(x.vi.join(', '))}</span>` : ''}${x.defs.map(d => `<div class="pdef">${linkify(d.def)}${d.ex ? `<span class="pex">“${linkify(d.ex, e.word)}” <button class="spk mini" data-text="${esc(d.ex)}" title="${tx('Nghe câu ví dụ')}" aria-label="${tx('Nghe câu ví dụ')}">🔊</button></span>` : ''}</div>`).join('')}</div>`).join('');
       const ctxHtml = context ? linkify(context, word) : '';
       const showImg = !!(e.image && /^https:\/\//.test(e.image) && !badImg.has(imgKey(e)));
       const credit = e.imageCredit && e.imageCredit.text && /^https?:\/\//.test(e.imageCredit.link || '') ? e.imageCredit : null;
@@ -535,23 +535,23 @@
         <div class="head">
           ${showImg ? `<div class="pic"><img src="${esc(e.image)}" alt="${esc(e.word)}" referrerpolicy="no-referrer"><button class="noimg" title="${tx('Ảnh không đúng – ẩn ảnh này')}" aria-label="${tx('Ảnh không đúng – ẩn ảnh này')}">✕</button>${credit ? `<a class="pcredit" href="${esc(credit.link)}" target="_blank" rel="noopener noreferrer" title="${esc(credit.text)}" aria-label="${esc(credit.text)}">i</a>` : ''}</div>` : e.emoji ? `<div class="pic">${esc(e.emoji)}</div>` : ''}
           <div class="mw0">
-            <div>${hist.length ? `<button class="back" title="${tx('Quay lại từ trước')}">←</button>` : ''}<span class="w">${esc(e.word)}</span>${e.pos && posLabel(toEn(e.pos)) ? `<span class="chip">${esc(UI_LANG === 'vi' ? e.pos : posLabel(toEn(e.pos)))}</span>` : ''}${e.level ? `<span class="chip lv" title="CEFR">${esc(e.level)}</span>` : ''}${saved || didSave ? `<span class="chip inDeck">${tx('✓ Đã trong sổ thẻ')}</span>` : ''}</div>
+            <div>${hist.length ? `<button class="back" title="${tx('Quay lại từ trước')}" aria-label="${tx('Quay lại từ trước')}">←</button>` : ''}<span class="w">${esc(e.word)}</span>${e.pos && posLabel(toEn(e.pos)) ? `<span class="chip">${esc(UI_LANG === 'vi' ? e.pos : posLabel(toEn(e.pos)))}</span>` : ''}${e.level ? `<span class="chip lv" title="CEFR">${esc(e.level)}</span>` : ''}${saved || didSave ? `<span class="chip inDeck">${tx('✓ Đã trong sổ thẻ')}</span>` : ''}</div>
             <div class="ipa">${esc(e.ipa || '')}${e.ipaUS && e.ipaUS !== e.ipa ? ` · <span title="${tx('Anh–Mỹ')}">${esc(e.ipaUS)}</span>` : ''}</div>
-            <div class="spks"><button class="spk" data-acc="en-GB" title="${tx('Nghe giọng Anh–Anh (phím P)')}">🔊 UK</button><button class="spk" data-acc="en-US" title="${tx('Nghe giọng Anh–Mỹ')}">🔊 US</button><button class="spk" data-slow title="${tx('Nghe chậm')}">🐢</button></div>
+            <div class="spks"><button class="spk" data-acc="en-GB" title="${tx('Nghe giọng Anh–Anh (phím P)')}">🔊 UK</button><button class="spk" data-acc="en-US" title="${tx('Nghe giọng Anh–Mỹ')}">🔊 US</button><button class="spk" data-slow title="${tx('Nghe chậm')}" aria-label="${tx('Nghe chậm')}">🐢</button></div>
             <div class="vi" dir="auto">${ML() === 'vi' ? esc(viMain(e, shown)) : esc(mlW)}</div>
           </div>
         </div>
         <div class="body">
           ${defs || (e.def ? `<div class="def">${linkify(e.def)}</div>` : '')}
           ${note && UI_LANG === 'vi' ? `<div class="wn-x"><div>💡 ${esc(note.m)}</div><div>⚠️ ${esc(note.e)}</div></div>` : ''}
-          ${e.ex && !hasEx ? `<div class="ex">“${linkify(e.ex, e.word)}” <button class="spk mini" data-text="${esc(e.ex)}" title="${tx('Nghe câu ví dụ')}">🔊</button></div>` : ''}
-          ${ctxHtml ? `<div class="ctx"><b>${tx('📌 Ngữ cảnh sẽ lưu')}</b> <button class="spk mini" data-text="${esc(context)}" title="${tx('Nghe cả câu')}">🔊</button><button class="spk mini" data-text="${esc(context)}" data-rate="0.65" title="${tx('Nghe chậm')}">🐢</button><br>${ctxHtml}<div class="ctxvi ex mt4">${ctxVi ? FLAG(ML()) + ' ' + esc(ctxVi) : ML() === 'en' || ctxDone ? '' : tx('⏳ Đang dịch câu…')}</div></div>` : ''}
+          ${e.ex && !hasEx ? `<div class="ex">“${linkify(e.ex, e.word)}” <button class="spk mini" data-text="${esc(e.ex)}" title="${tx('Nghe câu ví dụ')}" aria-label="${tx('Nghe câu ví dụ')}">🔊</button></div>` : ''}
+          ${ctxHtml ? `<div class="ctx"><b>${tx('📌 Ngữ cảnh sẽ lưu')}</b> <button class="spk mini" data-text="${esc(context)}" title="${tx('Nghe cả câu')}" aria-label="${tx('Nghe cả câu')}">🔊</button><button class="spk mini" data-text="${esc(context)}" data-rate="0.65" title="${tx('Nghe chậm')}" aria-label="${tx('Nghe chậm')}">🐢</button><br>${ctxHtml}<div class="ctxvi ex mt4">${ctxVi ? FLAG(ML()) + ' ' + esc(ctxVi) : ML() === 'en' || ctxDone ? '' : tx('⏳ Đang dịch câu…')}</div></div>` : ''}
           ${e.partial ? '<div class="sk w50 mt8"></div>' : ''}
         </div>
         <div class="foot">
           <button class="btn p" id="save" ${didSave || (saved && !context) ? 'disabled' : ''}>${didSave ? tx('✓ Đã lưu vào flashcard') : saved ? (context ? tx('+ Thêm ngữ cảnh') : tx('✓ Đã lưu')) : tx('+ Lưu flashcard')}</button>
           <button class="btn" id="more">${tx('Chi tiết')}</button>${/^[a-z][a-z'-]*$/i.test(e.word) ? `<button class="btn" id="usage" title="${tx('Giới từ đi kèm, to-V/V-ing, trạng từ, từ dễ nhầm')}">📘 ${tx('Cách dùng')}</button>` : ''}
-          <button class="x" id="close" title="${tx('Đóng (Esc)')}">×</button>
+          <button class="x" id="close" title="${tx('Đóng (Esc)')}" aria-label="${tx('Đóng (Esc)')}">×</button>
         </div>`);
       const img = b.querySelector('.pic img');
       // Ảnh bị chặn bởi CSP của trang (img-src chỉ cho tên miền của trang, nhiều trang chặn cả data:) → service worker tải ảnh,
@@ -613,14 +613,14 @@
       const shown = proper ? capW : word;
       b.innerHTML = H(`
         <div class="head"><div class="pic">${proper ? '📍' : multi ? '💬' : '📘'}</div><div class="mw0">
-          <div>${hist.length ? `<button class="back" title="${tx('Quay lại')}">←</button>` : ''}<span class="w">${esc(shown)}</span><span class="chip">${tx(proper ? 'tên riêng' : multi ? 'cụm từ' : 'từ')}</span></div>
-          <div class="spks"><button class="spk" data-say="1">${tx('🔊 Nghe')}</button><button class="spk" data-slow>🐢</button></div>
+          <div>${hist.length ? `<button class="back" title="${tx('Quay lại')}" aria-label="${tx('Quay lại')}">←</button>` : ''}<span class="w">${esc(shown)}</span><span class="chip">${tx(proper ? 'tên riêng' : multi ? 'cụm từ' : 'từ')}</span></div>
+          <div class="spks"><button class="spk" data-say="1">${tx('🔊 Nghe')}</button><button class="spk" data-slow title="${tx('Nghe chậm')}" aria-label="${tx('Nghe chậm')}">🐢</button></div>
           <div class="vi">${esc(vi || '—')}</div></div></div>
         <div class="body">
           ${multi ? `<div class="def"><b>${tx('Tra từng từ:')}</b> ${word.split(/\s+/).map(x => `<span class="lw chipw" data-w="${esc(x)}">${esc(x)}</span>`).join(' ')}</div>` : `<div class="def">${proper ? tx('Tên riêng (địa danh, người, tổ chức…) – không có trong từ điển phổ thông.') : tx('Chưa có trong từ điển – đã dịch tự động.')}</div>`}
-          ${context ? `<div class="ctx"><b>${tx('📌 Ngữ cảnh')}</b> <button class="spk mini" data-text="${esc(context)}" title="${tx('Nghe cả câu')}">🔊</button><button class="spk mini" data-text="${esc(context)}" data-rate="0.65" title="${tx('Nghe chậm')}">🐢</button><br>${linkify(context, word)}<div class="ctxvi ex mt4">${ctxVi ? FLAG(ML()) + ' ' + esc(ctxVi) : ''}</div></div>` : ''}
+          ${context ? `<div class="ctx"><b>${tx('📌 Ngữ cảnh')}</b> <button class="spk mini" data-text="${esc(context)}" title="${tx('Nghe cả câu')}" aria-label="${tx('Nghe cả câu')}">🔊</button><button class="spk mini" data-text="${esc(context)}" data-rate="0.65" title="${tx('Nghe chậm')}" aria-label="${tx('Nghe chậm')}">🐢</button><br>${linkify(context, word)}<div class="ctxvi ex mt4">${ctxVi ? FLAG(ML()) + ' ' + esc(ctxVi) : ''}</div></div>` : ''}
         </div>
-        <div class="foot"><button class="btn p" id="save">${multi ? tx('+ Lưu cụm từ') : tx('+ Lưu từ')}</button><button class="x" id="close" title="${tx('Đóng (Esc)')}">×</button></div>`);
+        <div class="foot"><button class="btn p" id="save">${multi ? tx('+ Lưu cụm từ') : tx('+ Lưu từ')}</button><button class="x" id="close" title="${tx('Đóng (Esc)')}" aria-label="${tx('Đóng (Esc)')}">×</button></div>`);
       b.querySelector('[data-say]').onclick = () => speak(word, '', accent);
       b.querySelector('[data-slow]').onclick = () => speak(word, '', accent, .55);
       b.querySelectorAll('.spk[data-text]').forEach(x => x.onclick = () => speak(x.dataset.text, '', accent, +(x.dataset.rate || 0.95)));
