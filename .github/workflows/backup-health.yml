@@ -10,7 +10,7 @@ on:
     - cron: '50 7 * * *'
     - cron: '20 9 1 * *'
 concurrency: { group: backup-health, cancel-in-progress: false }
-permissions: { contents: read }
+permissions: { contents: read, actions: write }   # actions: write chỉ để --heal dispatch workflow sao lưu bị cron bỏ lượt (docs/BACKUP.md §2)
 jobs:
   health:
     if: ${{ github.repository == 'lexkiteapp/lexkiteapp.github.io' }}
@@ -26,8 +26,9 @@ jobs:
         run: git fetch -q origin +refs/heads/bot-state:refs/remotes/origin/bot-state || true
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
-      - name: Kiểm tuổi bản sao lưu (mọi sổ)
-        run: node scripts/ops/backup-health.mjs --stale
+      - name: Kiểm tuổi bản sao lưu (mọi sổ) + tự dispatch workflow của sổ quá hạn (vẫn báo đỏ)
+        env: { GITHUB_TOKEN: '${{ github.token }}' }
+        run: node scripts/ops/backup-health.mjs --stale --heal
       - name: Cài huggingface_hub (diễn tập bản sao Hugging Face)
         if: ${{ !cancelled() && env.LX_DRILL == 'true' && env.HF_TOKEN != '' }}
         timeout-minutes: 5

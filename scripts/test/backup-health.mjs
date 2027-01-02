@@ -3,7 +3,7 @@
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
-import { staleness, STALE } from '../ops/backup-health.mjs';
+import { staleness, STALE, healPlan, heal } from '../ops/backup-health.mjs';
 import { pausedStale } from '../ops/lib.mjs';
 
 let n = 0, bad = 0;
@@ -29,7 +29,7 @@ ok(backups.every(f => STALE.some(s => s.file === 'infra/backups/' + f)), 'mọi 
 const y = fs.readFileSync('.github/workflows/backup-health.yml', 'utf8');
 ok(/cron: '50 7 \* \* \*'/.test(y) && /cron: '20 9 1 \* \*'/.test(y), 'backup-health.yml: hằng ngày (tuổi) + ngày 1 hằng tháng (diễn tập)');
 ok(/backup-health\.mjs --drill/.test(y) && /d1-restore\.mjs --latest --api --drill/.test(y), 'backup-health.yml: diễn tập mã + media + bản phát hành + D1');
-ok(/permissions: \{ contents: read \}/.test(y), 'backup-health.yml: chỉ đọc repo');
+ok(/permissions: \{ contents: read, actions: write \}/.test(y) && !/contents: write/.test(y), 'backup-health.yml: repo chỉ đọc (contents: read); actions: write chỉ để --heal dispatch');
 // sao lưu file riêng tư (ACCOUNTS.local.md) – mã hoá/giải mã khứ hồi với khoá giả, sai AAD/khoá → lỗi
 {
   const { seal, open } = await import('../ops/private-backup.mjs'), k = Buffer.alloc(32, 7), body = Buffer.from('| dịch vụ | email |\n'.repeat(50));
@@ -62,6 +62,18 @@ ok(/permissions: \{ contents: read \}/.test(y), 'backup-health.yml: chỉ đọc
   ok(/private=True/.test(py) && /KHÔNG private/.test(py) && /super_squash_history/.test(py), 'hf_put.py: repo PRIVATE (dừng nếu không) + gộp lịch sử');
   ok(/except EntryNotFoundError:/.test(py), 'hf_put.py rm: file đã không còn = đã xoá (idempotent)');
   ok(/HF_TOKEN: '\$\{\{ secrets\.HF_TOKEN \}\}'/.test(y) && !/echo[^\n]*HF_TOKEN/.test(y), 'offsite-sync.yml: token chỉ qua secret, không in');
+}
+// Tự chữa (ROADMAP-17-12 #25): sổ quá hạn → dispatch đúng workflow sản xuất, không trùng, lỗi 1 file không chặn file khác
+{
+  ok(STALE.every(r => r.run && fs.existsSync('.github/workflows/' + r.run)), 'mọi luật STALE có run trỏ tới workflow tồn tại');
+  const res = [{ ok: false, run: 'a.yml' }, { ok: false, run: 'a.yml' }, { ok: true, run: 'b.yml' }, { ok: false }, { ok: false, run: 'c.yml' }];
+  ok(healPlan(res).join() === 'a.yml,c.yml', 'healPlan: chỉ sổ hỏng, bỏ trùng, bỏ mục không có run');
+  const sent = [], api = { runs: async f => f === 'c.yml' ? [{ id: 9, status: 'queued', head_branch: 'main', created_at: new Date().toISOString() }] : [], dispatch: async (f, ref) => { if (f === 'x.yml') throw new Error('403'); sent.push(f + '@' + ref); return {}; } };
+  const h = await heal(['a.yml', 'c.yml', 'x.yml', 'd.yml'], api);
+  ok(sent.join() === 'a.yml@main,d.yml@main', 'heal: dispatch ref main, bỏ file đã có lượt chạy, lỗi x.yml không chặn d.yml');
+  ok(h.length === 4 && h[1].sent === false && h[2].sent === false && /403/.test(h[2].why), 'heal: báo lý do từng file (trùng / lỗi)');
+  const y = fs.readFileSync('.github/workflows/backup-health.yml', 'utf8');
+  ok(/actions: write/.test(y) && /--stale --heal/.test(y) && /GITHUB_TOKEN: '\$\{\{ github\.token \}\}'/.test(y), 'backup-health.yml: --heal + actions: write + token qua env');
 }
 console.log(bad ? `✗ backup-health: ${bad}/${n} lỗi` : `✓ backup-health: ${n} kiểm tra`);
 process.exit(bad ? 1 : 0);
