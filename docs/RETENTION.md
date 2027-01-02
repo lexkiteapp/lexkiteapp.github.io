@@ -68,3 +68,9 @@ Widget riêng 2×2 "chuỗi + giáo viên" với 3 biểu cảm (vui/lo/ngủ) �
 ## 9. Việc chờ anh quyết
 1. ~~% bật cờ~~ – chủ duyệt 27/10: `ret_pct = 10`, đo D7 rồi mới tăng.
 2. Cứu chuỗi bằng video quảng cáo (có sẵn) có trái luật "quảng cáo chỉ cho mỹ phẩm" không? Đề xuất: giữ khiên miễn phí, bỏ đường quảng cáo khi bật `ret` (cần anh OK vì là đổi tính năng cũ).
+
+## 10. Số đo phễu & báo cáo tuần (ROADMAP-17-12 #1)
+Nguồn số (đã có, không thêm theo dõi): `vid_attr` (máy mới, câu đầu `fl`, xong bài 1 `l1`, chia sẻ `sh`, `d1`/`d7`) + `d0_day` (D1/D7/phút theo nhóm cờ) → `/api/funnel-digest` → tin hằng ngày 08:05 (issue nhãn `growth-funnel`).
+Mỗi tin kèm `<!-- fdj:{…} -->` = chỉ SỐ ĐẾM tổng hợp (không vid/email). `funnel-report.mjs` gom 7 ngày liên tiếp → bảng **ngày × (máy mới · câu đầu · xong bài 1 · D1 · D7+)** + "điểm gãy lớn nhất" (bước tỉ lệ thấp nhất đủ mẫu ≥ 30 máy) + 3 ngưỡng cảnh báo: câu đầu ≥ 30 %, D1 ≥ 15 %, D7+ ≥ 8 % (chỉ được nâng; thiếu mẫu → "chưa đủ mẫu", thiếu ngày → bỏ lượt, không điền số giả). 1 tin/tuần ISO (`<!-- fw:… -->`).
+Cổng `scripts/test/funnel-measure.mjs`: mốc đo còn đủ máy khách → máy chủ → bảng digest, workflow còn chạy hằng ngày, ngưỡng không hạ. Mốc cũ 6/12: D1 21 %, D7 16 %; số mới có sau ≥ 7 ngày tin `fdj` đầu tiên.
+
