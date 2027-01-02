@@ -19,5 +19,8 @@ for (const l of LANGS) {
 }
 ok(!/[&?]c=/.test(SC.link('day', 'link', 'bad code!')) && !/[&?]c=/.test(SC.link('day', 'link', 'x'.repeat(41))), 'mã không hợp lệ phải bị bỏ');
 ok(SC.kindOf({ streak: 5 }) === 'streak' && SC.kindOf({ streak: 1, acc: 90 }) === 'result' && SC.kindOf({ streak: 0, today: 20, goal: 20 }) === 'goal' && SC.kindOf({ streak: 0, today: 3, goal: 20 }) === 'day', 'kindOf sai');
+// thẻ mốc chuỗi: đúng 7/30/100 ngày → kind m7/m30/m100 (đo riêng), liên kết/QR vẫn ≤ 62 byte
+ok(SC.kindOf({ streak: 7 }) === 'm7' && SC.kindOf({ streak: 30, acc: 90 }) === 'm30' && SC.kindOf({ streak: 100 }) === 'm100' && SC.kindOf({ streak: 8 }) === 'streak' && SC.kindOf({ streak: 6 }) === 'streak', 'kindOf mốc chuỗi sai');
+for (const k of ['m7', 'm30', 'm100']) ok(new TextEncoder().encode(SC.link(k, 'qr')).length <= 62 && /utm_campaign=m\d+/.test(SC.link(k, 'link')), 'link mốc ' + k);
 if (errs.length) { console.error('✗ share-link:\n' + errs.map(e => ' - ' + e).join('\n')); process.exit(1); }
 console.log(`✓ share-link: ${n} kiểm, 0 lỗi`);

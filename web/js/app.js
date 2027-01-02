@@ -1100,6 +1100,7 @@ App.jaGx = {}; App.koGx = {}; App.zhGx = {}; App.fiGx = {}; App.ptGx = {}; App.p
     later(() => manifest().then(() => Promise.all(BUNDLES.voice.map(f => fetch(f).catch(() => {})))).then(() => App.calm(() => { App.need('voice').catch(() => {}); App.need('klocal').catch(() => {}); })).catch(() => {})); /* giọng Kokoro cho phát âm từ ở mọi trang: SAU lần vẽ đầu… APP-NOTES §82 */
     applyFreeze().then(() => setTimeout(() => idlep().then(() => App.offerRescue()).catch(() => {}), 1500)).catch(() => {}); // cứu chuỗi: js/rare-actions.js (gói idlep, BA9)
     later(() => App.need('install').catch(() => {})); // 📲 mời cài app (chỉ sau khi đã học, js/install-sheet.js)
+    later(() => App.need('shmoment').catch(() => {})); // 🏆 khoe mốc chuỗi 7/30/100 ngày (js/share-moment.js, tắt khẩn vb.flag.shms / cfg shms)
     later(() => App.need('remind').then(() => Remind.start()).catch(() => {})); // ⏰ nhắc học (js/remind.js, docs/REMINDERS.md)
     // sync+d0 lười: có tài khoản → ngay, khách → rảnh; bấm [data-acct] sớm → chờ
     let acct = null; try { acct = localStorage.getItem('lk.acct'); } catch (e) { /* bỏ qua */ }
