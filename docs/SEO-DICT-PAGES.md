@@ -221,3 +221,6 @@ Trước: en 148/200, vi 180/200 đạt ngưỡng (điểm ≥ 70 và ≥ 150 ch
 
 ## 22. Lô b25–b27 (+750 từ, 3/12/2026)
 Nguồn mới: cổng từ đồng gốc (docs/SEO-ARCH.md §4c, `content/dict/add/cognates.json`) mở hàng đợi ext 2 → 1.042 từ. `words/en/vi-b{25,26,27}[a-o].json` (15 × 50, agent soạn + tự rà, `check.py` OK 15/15). **Số đo (build-web.sh thật):** sitemap words en 3.370 → 3.790, vi 3.464 → 3.934; pool-ext 5.969 → 6.719; dist 16.209 → 16.988 file (trần 18.000, còn 1.012 → đây là lô cuối trước ngưỡng headroom 1.000; lô sau cần chuyển en sang R2 như vi, §13).
+
+## 19. Gói MUSE CHỮ đợt 18 – làm giàu EN theo NGSL/AWL (19/12/2026)
+`node scripts/muse/pack-enrich.mjs <ra> 300` → `MUSE-CHU_d18_enrich-en_300.zip` (6 phần × 50 từ từ `enrich-queue.mjs`, từ NGSL/AWL xếp trước, BRIEF.md tiếng Việt, mẫu). Muse trả `answers/part-NN.json`; nạp: `node scripts/muse/ingest-enrich.mjs <zip|thư-mục> --write` → `content/dict/enrich/en-b29NN.json` + chạy cổng `dict-enrich --lang en` (đỏ → tự gỡ lô). Test: `scripts/test/muse-enrich-pack.mjs` (ngưỡng brief = ngưỡng cổng). Bài đọc B1–C1 (60) và hội thoại A2–C1 (120) đã đủ từ đợt 16/17 → không soạn thêm.

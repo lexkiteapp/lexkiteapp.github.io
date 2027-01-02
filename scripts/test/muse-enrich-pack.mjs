@@ -1,0 +1,20 @@
+// Gói MUSE CHỮ đợt 18 (scripts/muse/pack-enrich.mjs + ingest-enrich.mjs): hàm thuần + brief khớp cổng dict-enrich + mẫu của brief đạt đúng cổng. Không mạng.
+import fs from 'node:fs';
+import { pick, parts, listWords, brief, SAMPLE, NOTE, EX, PART } from '../muse/pack-enrich.mjs';
+import { merge, nextBatch } from '../muse/ingest-enrich.mjs';
+let n = 0, bad = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.error('✗ ' + m); } };
+const gate = fs.readFileSync('scripts/test/dict-enrich.mjs', 'utf8');
+ok(gate.includes(`NOTE_WORDS = [${NOTE.join(', ')}]`) && gate.includes(`EX_LEN = [${EX.join(', ')}]`), 'ngưỡng trong brief = ngưỡng cổng dict-enrich (trôi lệch thì sửa cả hai)');
+const b = brief(300, 6); ok(b.includes(`${NOTE[0]}–${NOTE[1]} chữ`) && b.includes(`${EX[0]}–${EX[1]} ký tự`) && /collocation/.test(b) && /mở đầu/.test(b), 'brief nêu độ dài, collocation và quy tắc không lặp mở đầu');
+const L = listWords(); ok(L.get('the') === 'NGSL' && L.size > 2000, 'listWords đọc NGSL/AWL từ web/cpack/lib');
+const q = [{ word: 'zzz' }, { word: 'about' }, { word: 'drop out of it' }, { word: 'dubious' }, { word: 'analyse' }];
+const lists = new Map([['about', 'NGSL'], ['analyse', 'AWL']]), p = pick(q, lists, 3);
+ok(p.map(x => x.word).join() === 'about,analyse,zzz', 'pick: NGSL/AWL lên đầu giữ thứ tự, bỏ cụm ≥3 từ, cắt n');
+ok(parts(Array.from({ length: 120 }, (_, i) => i)).map(x => x.length).join() === [PART, PART, 20].join(), 'parts: chia phần 50');
+const allowed = new Set(['dubious', 'due to']), m = merge([{ Dubious: SAMPLE.dubious, nope: SAMPLE.dubious, 'due to': { n: 1 } }, { dubious: SAMPLE.dubious }], allowed, new Set());
+ok(Object.keys(m.out).join() === 'dubious' && m.skipped.length === 3, 'merge: chỉ nhận từ trong tập, bỏ sai dạng và trùng');
+ok(Object.keys(merge([{ dubious: SAMPLE.dubious }], allowed, new Set(['dubious'])).out).length === 0, 'merge: không ghi đè từ đã có');
+ok(nextBatch(['en-b2810.json', 'en-b2901.json', 'en-b2903.json', 'fr-b2905.json']) === 'en-b2904.json' && nextBatch([]) === 'en-b2901.json', 'nextBatch: số kế tiếp, không đụng lô cũ');
+const wc = s => s.split(/\s+/).length;
+ok(Object.values(SAMPLE).every(v => wc(v.n) >= NOTE[0] && wc(v.n) <= NOTE[1] && v.x.length >= 2 && v.x.every(e => e[0].length >= EX[0] && e[0].length <= EX[1])), 'mẫu trong brief đạt ngưỡng');
+console.log(bad ? `✗ muse-enrich-pack: ${bad}/${n} lỗi` : `✓ muse-enrich-pack: ${n} kiểm tra`); process.exit(bad ? 1 : 0);

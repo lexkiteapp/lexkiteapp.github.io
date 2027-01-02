@@ -689,6 +689,7 @@ node scripts/test/why-l1-data.mjs
 node scripts/test/muse-bai-doc-data.mjs
 node scripts/test/muse-toeic-reading-data.mjs
 node scripts/test/muse-hoi-thoai-data.mjs
+node scripts/test/muse-enrich-pack.mjs
 node scripts/test/opt-letter.mjs
 node scripts/test/usage-vi-data.mjs
 node scripts/test/xplan.mjs
