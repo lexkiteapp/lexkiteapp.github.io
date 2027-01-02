@@ -11,6 +11,7 @@
 | Workers tài khoản 2 | 100.000 lượt/ngày | GraphQL (khoá tài khoản 2) |
 | D1 `lexkite-sync` | 5 tr dòng đọc · 100k dòng ghi/ngày | `d1AnalyticsAdaptiveGroups` (lọc databaseId) |
 | D1 `lexkite-internal` (tài khoản 2) | 5 tr đọc · 100k ghi/ngày | như trên |
+| D1 dung lượng (mọi DB, cả 2 tài khoản) | 5 GB tổng · 500 MB/DB | REST `d1/database` (`file_size`, cần quyền D1: Read; thiếu quyền → ghi 'skipped', không đỏ) |
 | Pages build | 500/tháng (commit `[CF-Pages-Skip]` không tính) | Pages API deployments |
 | Pages file/bản | 20.000 | chặn lúc build (`build-web.sh` cảnh báo > 15.000, chặn > 19.500) |
 | R2 | 10 GB · Class A 1 tr · Class B 10 tr/tháng | `r2StorageAdaptiveGroups`, `r2OperationsAdaptiveGroups` |

@@ -67,6 +67,15 @@ export async function cfRealtime(tok, acct, now, fetcher = fetch) {
 
 /** Đếm build Pages từ đầu tháng (UTC). Commit có [CF-Pages-Skip] không build → không đếm; Direct Upload (wrangler, trigger ad_hoc) không dùng
  *  hệ build Cloudflare → không đếm (docs/FREE-TIER.md §7). Dừng khi gặp bản trước đầu tháng. */
+/** Dung lượng D1 (REST, cần quyền "D1: Read"): tổng mọi DB + DB lớn nhất so với trần Free 5 GB / 500 MB. Lỗi → ném (main ghi vào skipped, không đỏ). */
+export async function d1Storage(tok, acct, { second = false } = {}, fetcher = fetch) {
+  const r = await fetcher(`https://api.cloudflare.com/client/v4/accounts/${acct}/d1/database?per_page=100`, { headers: { Authorization: 'Bearer ' + tok } });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || !j.success || !Array.isArray(j.result)) throw new Error(`d1 list ${r.status}`);
+  const dbs = j.result.map(d => ({ name: d.name, size: +d.file_size || 0 })), big = dbs.reduce((m, d) => (d.size > m.size ? d : m), { name: '-', size: 0 }), k = second ? 'd1b_' : 'd1_';
+  return [{ key: k + 'storage', value: dbs.reduce((a, d) => a + d.size, 0), note: `${dbs.length} DB` }, { key: k + 'db', value: big.size, note: big.name }];
+}
+
 export async function pagesBuilds(tok, acct, project, now, fetcher = fetch, maxPages = 100) {
   const start = dayOf(now).slice(0, 8) + '01';
   let n = 0, preview = 0, total = 0, direct = 0;
@@ -130,10 +139,12 @@ async function main() {
   if (tok && acct) {
     try { usage.push(...cfUsage(await cfGraphql(tok, acct, now))); } catch (e) { errors.push('Cloudflare GraphQL: ' + e.message); }
     try { usage.push(...(await cfRealtime(tok, acct, now))); } catch (e) { skipped.push(`Durable Objects/TURN: ${e.message} (Cộng đồng chưa bật – đợt 3/5)`); }
+    try { usage.push(...(await d1Storage(tok, acct))); } catch (e) { skipped.push(`D1 dung lượng: ${e.message} (khoá cần thêm quyền "D1: Read")`); }
     try { usage.push({ key: 'pages_builds', ...(await pagesBuilds(tok, acct, 'lexkite', now)) }); } catch (e) { skipped.push(`Pages build/tháng: ${e.message} (khoá cần thêm quyền "Cloudflare Pages: Read")`); }
   } else skipped.push('Cloudflare tài khoản chính: chưa có secret CF_ANALYTICS_TOKEN (Account Analytics: Read + Cloudflare Pages: Read) – docs/FREE-TIER.md §5');
   const tok2 = env.CF_ANALYTICS_TOKEN_2, acct2 = String(env.CF_ACCOUNT_2 || '').replace(/[^a-f0-9]/gi, '');
-  if (tok2 && acct2) { try { usage.push(...cfUsage(await cfGraphql(tok2, acct2, now), { second: true })); } catch (e) { errors.push('Cloudflare GraphQL tài khoản 2: ' + e.message); } }
+  if (tok2 && acct2) { try { usage.push(...cfUsage(await cfGraphql(tok2, acct2, now), { second: true })); } catch (e) { errors.push('Cloudflare GraphQL tài khoản 2: ' + e.message); }
+    try { usage.push(...(await d1Storage(tok2, acct2, { second: true }))); } catch (e) { skipped.push(`D1 dung lượng tài khoản 2: ${e.message} (khoá cần thêm quyền "D1: Read")`); } }
   else skipped.push('Cloudflare tài khoản 2: chưa có secret CF_ANALYTICS_TOKEN_2 – docs/FREE-TIER.md §5');
   if (env.GITHUB_TOKEN) { try { usage.push(...(await githubUsage(env.GITHUB_TOKEN, now))); } catch (e) { errors.push('GitHub API: ' + e.message); } }
   else skipped.push('GitHub: thiếu GITHUB_TOKEN');
