@@ -56,7 +56,7 @@ export function raiseFloors(floors, rows, seen) { // seen (tuỳ chọn, đối 
 export function checkFloors(floors, rows) { const bad = []; for (const r of rows) { const f = floors[r.id]; if (f == null) continue; if (r.lexkite == null) bad.push(`${r.id}: mất số đo (sàn ${f})`); else if (r.lexkite + 1e-9 < f) bad.push(`${r.id}: ${r.lexkite} < sàn ${f}`); } return bad; }
 
 // ---------- đo từng trục (tĩnh, không mạng) ----------
-function whyLangs() { // ngôn ngữ có "why" trong content/explain/*.json + web/js/explain/**.json + gold bank (en)
+export function whyLangs() { // ngôn ngữ có "why" trong content/explain/*.json + web/js/explain/**.json + gold bank (en)
   const cnt = {}; const add = (l, n = 1) => { cnt[l] = (cnt[l] || 0) + n; };
   const scan = o => { if (!o || typeof o !== 'object') return; for (const [k, v] of Object.entries(o)) { if (/^[a-z]{2}$/.test(k) && v && typeof v === 'object' && typeof v.why === 'string' && v.why.trim()) add(k); else scan(v); } };
   for (const f of ls('content/explain').filter(f => f.endsWith('.json'))) scan(json('content/explain/' + f));
