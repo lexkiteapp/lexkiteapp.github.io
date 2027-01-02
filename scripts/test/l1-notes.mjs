@@ -38,7 +38,8 @@ for (const l of LANGS) {
           if (l !== 'vi' && VI.test(lf)) err.push(`${at}: l1Form lẫn tiếng Việt`);
           // máy kiểm: lời giải phải TRÍCH một đoạn của câu L1 trong l1Form; gloss phải chứa ≥ 50% từ của câu sai
           const nt = x => String(x).toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean), lt = new Set(nt(lf));
-          if (![...why.matchAll(/[«“"]([^»”"]{2,60})[»”"]/g)].some(m => { const t = nt(m[1]); return t.length && t.filter(y => lt.has(y)).length / t.length >= 0.8; })) err.push(`${at}: lời giải không trích đoạn nào của câu L1 trong l1Form`);
+          const flat = lf.replace(/\s+/g, ''); // ja·zh·th viết liền (không cách từ): "trích" = chuỗi con của câu mẹ đẻ (scripts/muse-text/why-rules.mjs cùng luật)
+          if (![...why.matchAll(/[«“"]([^»”"]{2,60})[»”"]/g)].some(m => { if (['ja', 'zh', 'th'].includes(l)) { const q = m[1].replace(/\s+/g, ''); return q.length >= 2 && flat.includes(q); } const t = nt(m[1]); return t.length && t.filter(y => lt.has(y)).length / t.length >= 0.8; })) err.push(`${at}: lời giải không trích đoạn nào của câu L1 trong l1Form`);
           const gl = new Set(nt((f.match(/→\s*"([^"]+)"/) || [])[1] || '').flatMap(y => y.split('-'))), wt = nt(bad).filter(y => /[a-z0-9]/.test(y));
           if (wt.filter(y => gl.has(y)).length / wt.length < 0.5) err.push(`${at}: gloss không khớp câu sai ("${bad}")`);
           if (norm(lf) === norm(bad) || norm(lf) === norm(good)) err.push(`${at}: l1Form phải là câu tiếng mẹ đẻ, không phải câu tiếng Anh`);
