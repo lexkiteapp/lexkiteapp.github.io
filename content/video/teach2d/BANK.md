@@ -2846,7 +2846,7 @@
 | t2s_takethel | 100.0 | 100.0 | banked | 48227101651 |
 | t2s_teacherspet | 100.0 | 100.0 | banked | 48213776016 |
 | t2s_th_ace | 100.0 | 100.0 | banked | 53260187381 |
-| t2s_th_aesthetic | – | – | red ×2: short: no render; wide: no render | 53260187381 |
+| t2s_th_aesthetic | – | – | red ×3: short: no render; wide: no render | 53260187381 |
 | t2s_th_afk | 100.0 | 100.0 | banked | 53253907800 |
 | t2s_th_anytime | 100.0 | 100.0 | banked | 53253907800 |
 | t2s_th_armandaleg | 100.0 | 100.0 | banked | 53260187381 |
@@ -2854,11 +2854,11 @@
 | t2s_th_backtosquareone | 100.0 | 100.0 | banked | 53253907800 |
 | t2s_th_basic | 100.0 | 100.0 | banked | 53249732862 |
 | t2s_th_beatsme | 100.0 | 100.0 | banked | 53253907800 |
-| t2s_th_beef | – | 100.0 | red ×2: short: no render; wide: duplicate video | 53260187381 |
+| t2s_th_beef | – | 100.0 | red ×3: short: no render; wide: duplicate video | 53260187381 |
 | t2s_th_bet | 100.0 | 100.0 | banked | 53249732862 |
 | t2s_th_bigmood | 100.0 | 100.0 | banked | 53260187381 |
 | t2s_th_blowafuse | 100.0 | 100.0 | banked | 53253907800 |
-| t2s_th_bussin | – | 100.0 | red ×2: short: no render | 53260187381 |
+| t2s_th_bussin | – | 100.0 | red ×3: short: no render | 53260187381 |
 | t2s_th_bytheway | 100.0 | 100.0 | banked | 53260187381 |
 | t2s_th_imdead | 100.0 | 100.0 | banked | 53249732862 |
 | t2s_th_nocap | 100.0 | 100.0 | banked | 53249732862 |
