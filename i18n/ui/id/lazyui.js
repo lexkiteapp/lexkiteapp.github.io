@@ -837,6 +837,7 @@
 "Trợ lý viết":"Asisten menulis",
 "Tuyệt vời! Đó chính là cách Lexkite giúp bạn nhớ lâu.":"Hebat! Begitulah cara Lexkite membuat kata-kata melekat.",
 "Tuyệt! Bạn đã dùng đúng cấu trúc của bài.":"Besar! Anda menggunakan struktur pelajaran ini dengan benar.",
+"Tuần này bạn nhớ chắc {n} từ":"Minggu ini kamu mengingat kuat {n} kata",
 "Tuần này bạn đã nói {n} từ":"Minggu ini Anda sudah mengucapkan {n} kata",
 "Tuần này chưa có lượt nói – thử nói to 1 câu nhé":"Minggu ini belum ada latihan bicara – coba ucapkan satu kalimat dengan lantang",
 "Tuần này của bạn":"Mingguanmu",
