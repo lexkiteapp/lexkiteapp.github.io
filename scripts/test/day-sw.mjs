@@ -1,0 +1,37 @@
+// Test vòng ngày có NÓI (ROADMAP-17-12 #2): chọn câu, chấm từng từ, tắt phần nói, cờ + chèn bước vào kế hoạch ngày. Offline: không mạng, không micro.
+// Chạy: node scripts/test/day-sw.mjs
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+import { appSrc } from './lib/app-src.mjs';
+let n = 0; const ok = (c, m) => { n++; assert.ok(c, m); };
+
+const ctx = { self: {} }; ctx.globalThis = ctx.self; vm.createContext(ctx);
+vm.runInContext(fs.readFileSync('web/js/day-sw.js', 'utf8'), ctx);
+const D = ctx.self.DaySW;
+const W = [{ word: 'salary', ex: 'Her salary is paid every month.' }, { word: 'afford', ex: 'We can afford it.' }, { word: 'x', ex: 'Hi' }, { word: 'late', ex: 'I am never late for work, honestly speaking to you today, and really, truly, so.' }];
+// pickSay
+ok(D.pickSay(W, 1).word === 'salary' && D.pickSay(W, 2).word === 'afford', 'pickSay: xoay theo ngày, câu 4–12 từ chứa từ');
+ok(D.pickSay(W, 3).word === 'salary', 'pickSay: vòng lại, bỏ câu quá ngắn/dài');
+ok(D.pickSay([], 1) === null && D.pickSay([{ word: 'a', ex: 'No match here at all' }], 1) !== null, 'pickSay: rỗng → null; câu không chứa từ vẫn dùng khi không có câu tốt hơn');
+// gradeSay
+const al = [{ w: 'Her', ok: true }, { w: 'salary', ok: false }, { w: 'is', ok: true }, { w: 'paid', ok: true }, { w: 'every', ok: true }, { w: 'month.', ok: true }];
+let r = D.gradeSay(al);
+ok(r.ok && r.right === 5 && r.total === 6 && r.miss.join() === 'salary' && r.items.length === 1 && r.items[0].w === 'salary', 'gradeSay: 5/6 đạt, nêu đúng từ sai');
+r = D.gradeSay(al.map((x, i) => ({ ...x, ok: i === 0 })));
+ok(!r.ok && r.items.length === 3 && r.miss.length === 5, 'gradeSay: đúng 1/6 không đạt, phản hồi ≤ 3 điểm');
+ok(!D.gradeSay([]).ok && !D.gradeSay(null).ok, 'gradeSay: rỗng không đạt');
+// sayOff
+ok(D.sayOff(JSON.stringify({ speak: 2000 }), 1000) && !D.sayOff(JSON.stringify({ speak: 500 }), 1000) && !D.sayOff('hỏng{', 1) && !D.sayOff(null, 1), 'sayOff: tắt 1 giờ, hết hạn, JSON hỏng');
+
+// path-day.js: cờ + bước trong kế hoạch (nguồn)
+const pd = fs.readFileSync('web/js/path-day.js', 'utf8');
+ok(/const dswOn = /.test(pd) && /lk\.cfg/.test(pd) && /flag\.dsw/.test(pd), 'path-day: cờ dsw (kill switch lk.cfg.v.dsw + vb.flag.dsw)');
+ok(/swSteps\(d, sk, X\)/.test(pd) && /'#\/dsay\/' \+ d\.n, 'spoken'/.test(pd), 'path-day: bước nói chèn vào plan(), xong khi bộ đếm spoken tăng');
+ok(/d\.n < 2 \|\| speakOff\(\)/.test(pd) && /s\.ext === 'spoken'/.test(pd), 'path-day: ngày 1, tắt phần nói, bước gói đã là nói → không chèn');
+// đăng ký route/bundle/i18n/tts
+ok(/dsay: \['words', 'dsw'\]/.test(appSrc()), 'app.js: ROUTE_BUNDLE dsay');
+ok(/dsw: \['js\/i18n\/en\/dsw\.js', 'js\/speak\/score\.js', 'js\/day-sw\.js'\]/.test(fs.readFileSync('web/js/bundles.js', 'utf8')), 'bundles.js: dsw');
+ok(JSON.parse(fs.readFileSync('scripts/audio/tts-sites.json', 'utf8')).sites['web/js/day-sw.js'], 'tts-sites: day-sw.js đã khai');
+ok(/UI\.speak\(/.test(fs.readFileSync('web/js/day-sw.js', 'utf8')) && !/speechSynthesis/.test(fs.readFileSync('web/js/day-sw.js', 'utf8')), 'day-sw: mọi phát âm qua UI.speak');
+console.log(`✓ day-sw: ${n} kiểm`);
