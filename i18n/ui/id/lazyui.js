@@ -526,6 +526,7 @@
 "Lượt nói (điểm)":"Latihan bicara (dinilai)",
 "Lượt {i}/{n}":"Giliran {i}/{n}",
 "Lượt ôn 14 ngày qua":"Ulasan, 14 hari terakhir",
+"Lượt ôn {n} ngày qua":"Ulasan, {n} hari terakhir",
 "Lượt đóng băng còn lại:":"Sisa pembeku rentetan:",
 "Lần {n}: {date}":"Mengejek {n}: {date}",
 "Lặp lại ngắt quãng (FSRS)":"Pengulangan berjarak (FSRS)",
