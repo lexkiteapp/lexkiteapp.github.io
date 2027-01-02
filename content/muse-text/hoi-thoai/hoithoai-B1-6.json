@@ -1,0 +1,1264 @@
+{
+ "dialogues": [
+  {
+   "id": "RP-B1-051",
+   "level": "B1",
+   "theme": "daily",
+   "title": "Choosing Utilities for a Flat",
+   "setting": "You are on the phone with a utility company to discuss utilities for your new flat.",
+   "settingVi": "Bạn đang đang gọi điện cho công ty điện nước để trao đổi về điện nước cho căn hộ mới.",
+   "ai": {
+    "name": "Olivia",
+    "role": "utility adviser"
+   },
+   "turns": [
+    {
+     "ai": "Hello, thanks for coming in. What can I do for you today?",
+     "options": [
+      {
+       "text": "I was hoping to discuss utilities for my new flat, if you have a moment.",
+       "why": "“I was hoping to discuss utilities for my new…” lịch sự, đúng cấu trúc khi nói về điện nước cho căn hộ mới."
+      },
+      {
+       "text": "I hope discuss utilities for my new flat now if you have moment.",
+       "why": "Lỗi ở “I hope discuss utilities for my new flat now…”: thiếu to và mạo từ, câu nghe cụt trong ngữ cảnh điện nước cho căn hộ mới."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Certainly. We could look at the fixed monthly tariff, or would the flexible tariff suit you better?",
+     "options": [
+      {
+       "text": "I think the fixed monthly tariff will suits me more better.",
+       "why": "“I think the fixed monthly tariff will suits me…” chưa đạt vì sai hòa hợp và dùng so sánh kép more better, dễ gây hiểu lầm về điện nước cho căn hộ mới."
+      },
+      {
+       "text": "I think the fixed monthly tariff would suit me better, actually.",
+       "why": "Câu “I think the fixed monthly tariff would suit me…” tự nhiên và rõ ý trong ngữ cảnh điện nước cho căn hộ mới."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "When were you thinking of starting?",
+     "options": [
+      {
+       "text": "I was thinking of starting from the first of next month, if that works for you.",
+       "why": "Chọn “I was thinking of starting from the first of…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về điện nước cho căn hộ mới."
+      },
+      {
+       "text": "I was thinking to start in from the first of next month if it work.",
+       "why": "Câu “I was thinking to start in from the first…” sai cấu trúc thinking of và hòa hợp động từ; nên tránh khi trao đổi điện nước cho căn hộ mới."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "There is a small deposit to pay at the beginning. Is that all right?",
+     "options": [
+      {
+       "text": "That sound reasonable. Explain me exactly what I need do.",
+       "why": "“That sound reasonable. Explain me exactly what I need…” sai hòa hợp và trật tự câu hỏi gián tiếp, khiến câu về điện nước cho căn hộ mới nghe gượng."
+      },
+      {
+       "text": "That sounds reasonable. Could you explain exactly what I need to do?",
+       "why": "“That sounds reasonable. Could you explain exactly what I…” dùng đúng collocation, nghe như người bản ngữ khi bàn điện nước cho căn hộ mới."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I should warn you that places fill up quickly at this time of year.",
+     "options": [
+      {
+       "text": "Thanks for letting me know. In that case, I would like to book today.",
+       "why": "“Thanks for letting me know. In that case, I…” lịch sự, đúng cấu trúc khi nói về điện nước cho căn hộ mới."
+      },
+      {
+       "text": "Thanks for tell me. In that case I like book today.",
+       "why": "Lỗi ở “Thanks for tell me. In that case I like…”: thiếu -ing sau for và thiếu to sau like trong ngữ cảnh điện nước cho căn hộ mới."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Would you like me to note down any special requests?",
+     "options": [
+      {
+       "text": "Yes, please — you must estimate the winter bill.",
+       "why": "“Yes, please — you must estimate the winter bill…” chưa đạt vì dùng must khiến yêu cầu nghe như mệnh lệnh, dễ gây hiểu lầm về điện nước cho căn hộ mới."
+      },
+      {
+       "text": "Yes, please — could you estimate the winter bill?",
+       "why": "Câu “Yes, please — could you estimate the winter bill?…” tự nhiên và rõ ý trong ngữ cảnh điện nước cho căn hộ mới."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Let me just check: utilities for my new flat, starting from the first of next month. Have I got that right?",
+     "options": [
+      {
+       "text": "Yes, that is exactly right. Thanks for checking.",
+       "why": "Chọn “Yes, that is exactly right. Thanks for checking…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về điện nước cho căn hộ mới."
+      },
+      {
+       "text": "Yes, that is exactly right. Thanks for check.",
+       "why": "Câu “Yes, that is exactly right. Thanks for check…” thiếu -ing sau giới từ for; nên tránh khi trao đổi điện nước cho căn hộ mới."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Perfect. We will confirm everything by email later today.",
+     "options": [
+      {
+       "text": "That will be great. Thanks you very much for help.",
+       "why": "“That will be great. Thanks you very much for…” thanks you sai và thiếu your trước help, khiến câu về điện nước cho căn hộ mới nghe gượng."
+      },
+      {
+       "text": "That would be great. Thanks very much for your help.",
+       "why": "“That would be great. Thanks very much for your…” dùng đúng collocation, nghe như người bản ngữ khi bàn điện nước cho căn hộ mới."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-052",
+   "level": "B1",
+   "theme": "social",
+   "title": "Discussing a Film Festival",
+   "setting": "You are at a cinema café to discuss the local film festival.",
+   "settingVi": "Bạn đang ở quán cà phê rạp chiếu phim để trao đổi về lễ hội phim địa phương.",
+   "ai": {
+    "name": "Lucas",
+    "role": "friend"
+   },
+   "turns": [
+    {
+     "ai": "Hello, thanks for coming in. What can I do for you today?",
+     "options": [
+      {
+       "text": "I hope discuss the local film festival now if you have moment.",
+       "why": "“I hope discuss the local film festival now if…” chưa đạt vì thiếu to và mạo từ, câu nghe cụt, dễ gây hiểu lầm về lễ hội phim địa phương."
+      },
+      {
+       "text": "I was hoping to discuss the local film festival, if you have a moment.",
+       "why": "Câu “I was hoping to discuss the local film festival…” tự nhiên và rõ ý trong ngữ cảnh lễ hội phim địa phương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Certainly. We could look at the documentary programme, or would the short film programme suit you better?",
+     "options": [
+      {
+       "text": "I think the documentary programme would suit me better, actually.",
+       "why": "Chọn “I think the documentary programme would suit me better…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về lễ hội phim địa phương."
+      },
+      {
+       "text": "I think the documentary programme will suits me more better.",
+       "why": "Câu “I think the documentary programme will suits me more…” sai hòa hợp và dùng so sánh kép more better; nên tránh khi trao đổi lễ hội phim địa phương."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "When were you thinking of starting?",
+     "options": [
+      {
+       "text": "I was thinking to start in next weekend if it work.",
+       "why": "“I was thinking to start in next weekend if…” sai cấu trúc thinking of và hòa hợp động từ, khiến câu về lễ hội phim địa phương nghe gượng."
+      },
+      {
+       "text": "I was thinking of starting next weekend, if that works for you.",
+       "why": "“I was thinking of starting next weekend, if that…” dùng đúng collocation, nghe như người bản ngữ khi bàn lễ hội phim địa phương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "There is a cancellation policy you should be aware of. Is that all right?",
+     "options": [
+      {
+       "text": "That sounds reasonable. Could you explain exactly what I need to do?",
+       "why": "“That sounds reasonable. Could you explain exactly what I…” lịch sự, đúng cấu trúc khi nói về lễ hội phim địa phương."
+      },
+      {
+       "text": "That sound reasonable. Explain me exactly what I need do.",
+       "why": "Lỗi ở “That sound reasonable. Explain me exactly what I need…”: sai hòa hợp và trật tự câu hỏi gián tiếp trong ngữ cảnh lễ hội phim địa phương."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I should warn you that places fill up quickly at this time of year.",
+     "options": [
+      {
+       "text": "Thanks for tell me. In that case I like book today.",
+       "why": "“Thanks for tell me. In that case I like…” chưa đạt vì thiếu -ing sau for và thiếu to sau like, dễ gây hiểu lầm về lễ hội phim địa phương."
+      },
+      {
+       "text": "Thanks for letting me know. In that case, I would like to book today.",
+       "why": "Câu “Thanks for letting me know. In that case, I…” tự nhiên và rõ ý trong ngữ cảnh lễ hội phim địa phương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Would you like me to note down any special requests?",
+     "options": [
+      {
+       "text": "Yes, please — could we book tickets in advance?",
+       "why": "Chọn “Yes, please — could we book tickets in advance?…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về lễ hội phim địa phương."
+      },
+      {
+       "text": "Yes, please — you must book tickets in advance.",
+       "why": "Câu “Yes, please — you must book tickets in advance…” dùng must khiến yêu cầu nghe như mệnh lệnh; nên tránh khi trao đổi lễ hội phim địa phương."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Let me just check: the local film festival, starting next weekend. Have I got that right?",
+     "options": [
+      {
+       "text": "Yes, that is exactly right. Thanks for check.",
+       "why": "“Yes, that is exactly right. Thanks for check…” thiếu -ing sau giới từ for, khiến câu về lễ hội phim địa phương nghe gượng."
+      },
+      {
+       "text": "Yes, that is exactly right. Thanks for checking.",
+       "why": "“Yes, that is exactly right. Thanks for checking…” dùng đúng collocation, nghe như người bản ngữ khi bàn lễ hội phim địa phương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Perfect. We will confirm everything by email later today.",
+     "options": [
+      {
+       "text": "That would be great. Thanks very much for your help.",
+       "why": "“That would be great. Thanks very much for your…” lịch sự, đúng cấu trúc khi nói về lễ hội phim địa phương."
+      },
+      {
+       "text": "That will be great. Thanks you very much for help.",
+       "why": "Lỗi ở “That will be great. Thanks you very much for…”: thanks you sai và thiếu your trước help trong ngữ cảnh lễ hội phim địa phương."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-053",
+   "level": "B1",
+   "theme": "daily",
+   "title": "Arranging Pet Sitting",
+   "setting": "You are at a neighbour's home to discuss pet sitting while I travel.",
+   "settingVi": "Bạn đang ở nhà hàng xóm để trao đổi về trông thú cưng khi bạn đi xa.",
+   "ai": {
+    "name": "Sophia",
+    "role": "neighbour"
+   },
+   "turns": [
+    {
+     "ai": "Hello, thanks for coming in. What can I do for you today?",
+     "options": [
+      {
+       "text": "I was hoping to discuss pet sitting while I travel, if you have a moment.",
+       "why": "Chọn “I was hoping to discuss pet sitting while I…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về trông thú cưng khi bạn đi xa."
+      },
+      {
+       "text": "I hope discuss pet sitting while I travel now if you have moment.",
+       "why": "Câu “I hope discuss pet sitting while I travel now…” thiếu to và mạo từ, câu nghe cụt; nên tránh khi trao đổi trông thú cưng khi bạn đi xa."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Certainly. We could look at feeding the cat twice a day, or would walking the dog in the morning suit you better?",
+     "options": [
+      {
+       "text": "I think feeding the cat twice a day will suits me more better.",
+       "why": "“I think feeding the cat twice a day will…” sai hòa hợp và dùng so sánh kép more better, khiến câu về trông thú cưng khi bạn đi xa nghe gượng."
+      },
+      {
+       "text": "I think feeding the cat twice a day would suit me better, actually.",
+       "why": "“I think feeding the cat twice a day would…” dùng đúng collocation, nghe như người bản ngữ khi bàn trông thú cưng khi bạn đi xa."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "When were you thinking of starting?",
+     "options": [
+      {
+       "text": "I was thinking of starting during my holiday next month, if that works for you.",
+       "why": "“I was thinking of starting during my holiday next…” lịch sự, đúng cấu trúc khi nói về trông thú cưng khi bạn đi xa."
+      },
+      {
+       "text": "I was thinking to start in during my holiday next month if it work.",
+       "why": "Lỗi ở “I was thinking to start in during my holiday…”: sai cấu trúc thinking of và hòa hợp động từ trong ngữ cảnh trông thú cưng khi bạn đi xa."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "You will need to bring some identification with you. Is that all right?",
+     "options": [
+      {
+       "text": "That sound reasonable. Explain me exactly what I need do.",
+       "why": "“That sound reasonable. Explain me exactly what I need…” chưa đạt vì sai hòa hợp và trật tự câu hỏi gián tiếp, dễ gây hiểu lầm về trông thú cưng khi bạn đi xa."
+      },
+      {
+       "text": "That sounds reasonable. Could you explain exactly what I need to do?",
+       "why": "Câu “That sounds reasonable. Could you explain exactly what I…” tự nhiên và rõ ý trong ngữ cảnh trông thú cưng khi bạn đi xa."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I should warn you that places fill up quickly at this time of year.",
+     "options": [
+      {
+       "text": "Thanks for letting me know. In that case, I would like to book today.",
+       "why": "Chọn “Thanks for letting me know. In that case, I…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về trông thú cưng khi bạn đi xa."
+      },
+      {
+       "text": "Thanks for tell me. In that case I like book today.",
+       "why": "Câu “Thanks for tell me. In that case I like…” thiếu -ing sau for và thiếu to sau like; nên tránh khi trao đổi trông thú cưng khi bạn đi xa."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Would you like me to note down any special requests?",
+     "options": [
+      {
+       "text": "Yes, please — you must leave you a spare key.",
+       "why": "“Yes, please — you must leave you a spare…” dùng must khiến yêu cầu nghe như mệnh lệnh, khiến câu về trông thú cưng khi bạn đi xa nghe gượng."
+      },
+      {
+       "text": "Yes, please — could I leave you a spare key?",
+       "why": "“Yes, please — could I leave you a spare…” dùng đúng collocation, nghe như người bản ngữ khi bàn trông thú cưng khi bạn đi xa."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Let me just check: pet sitting while I travel, starting during my holiday next month. Have I got that right?",
+     "options": [
+      {
+       "text": "Yes, that is exactly right. Thanks for checking.",
+       "why": "“Yes, that is exactly right. Thanks for checking…” lịch sự, đúng cấu trúc khi nói về trông thú cưng khi bạn đi xa."
+      },
+      {
+       "text": "Yes, that is exactly right. Thanks for check.",
+       "why": "Lỗi ở “Yes, that is exactly right. Thanks for check…”: thiếu -ing sau giới từ for trong ngữ cảnh trông thú cưng khi bạn đi xa."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Perfect. We will confirm everything by email later today.",
+     "options": [
+      {
+       "text": "That will be great. Thanks you very much for help.",
+       "why": "“That will be great. Thanks you very much for…” chưa đạt vì thanks you sai và thiếu your trước help, dễ gây hiểu lầm về trông thú cưng khi bạn đi xa."
+      },
+      {
+       "text": "That would be great. Thanks very much for your help.",
+       "why": "Câu “That would be great. Thanks very much for your…” tự nhiên và rõ ý trong ngữ cảnh trông thú cưng khi bạn đi xa."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-054",
+   "level": "B1",
+   "theme": "health",
+   "title": "Joining a Yoga Class",
+   "setting": "You are at a yoga studio to discuss joining a yoga class.",
+   "settingVi": "Bạn đang ở studio yoga để trao đổi về tham gia lớp yoga.",
+   "ai": {
+    "name": "Logan",
+    "role": "yoga teacher"
+   },
+   "turns": [
+    {
+     "ai": "Hello, thanks for coming in. What can I do for you today?",
+     "options": [
+      {
+       "text": "I hope discuss joining a yoga class now if you have moment.",
+       "why": "“I hope discuss joining a yoga class now if…” thiếu to và mạo từ, câu nghe cụt, khiến câu về tham gia lớp yoga nghe gượng."
+      },
+      {
+       "text": "I was hoping to discuss joining a yoga class, if you have a moment.",
+       "why": "“I was hoping to discuss joining a yoga class…” dùng đúng collocation, nghe như người bản ngữ khi bàn tham gia lớp yoga."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Certainly. We could look at the gentle morning class, or would the stronger evening class suit you better?",
+     "options": [
+      {
+       "text": "I think the gentle morning class would suit me better, actually.",
+       "why": "“I think the gentle morning class would suit me…” lịch sự, đúng cấu trúc khi nói về tham gia lớp yoga."
+      },
+      {
+       "text": "I think the gentle morning class will suits me more better.",
+       "why": "Lỗi ở “I think the gentle morning class will suits me…”: sai hòa hợp và dùng so sánh kép more better trong ngữ cảnh tham gia lớp yoga."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "When were you thinking of starting?",
+     "options": [
+      {
+       "text": "I was thinking to start in twice a week if it work.",
+       "why": "“I was thinking to start in twice a week…” chưa đạt vì sai cấu trúc thinking of và hòa hợp động từ, dễ gây hiểu lầm về tham gia lớp yoga."
+      },
+      {
+       "text": "I was thinking of starting twice a week, if that works for you.",
+       "why": "Câu “I was thinking of starting twice a week, if…” tự nhiên và rõ ý trong ngữ cảnh tham gia lớp yoga."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "The schedule may change slightly depending on demand. Is that all right?",
+     "options": [
+      {
+       "text": "That sounds reasonable. Could you explain exactly what I need to do?",
+       "why": "Chọn “That sounds reasonable. Could you explain exactly what I…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về tham gia lớp yoga."
+      },
+      {
+       "text": "That sound reasonable. Explain me exactly what I need do.",
+       "why": "Câu “That sound reasonable. Explain me exactly what I need…” sai hòa hợp và trật tự câu hỏi gián tiếp; nên tránh khi trao đổi tham gia lớp yoga."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I should warn you that places fill up quickly at this time of year.",
+     "options": [
+      {
+       "text": "Thanks for tell me. In that case I like book today.",
+       "why": "“Thanks for tell me. In that case I like…” thiếu -ing sau for và thiếu to sau like, khiến câu về tham gia lớp yoga nghe gượng."
+      },
+      {
+       "text": "Thanks for letting me know. In that case, I would like to book today.",
+       "why": "“Thanks for letting me know. In that case, I…” dùng đúng collocation, nghe như người bản ngữ khi bàn tham gia lớp yoga."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Would you like me to note down any special requests?",
+     "options": [
+      {
+       "text": "Yes, please — could you recommend a mat for beginners?",
+       "why": "“Yes, please — could you recommend a mat for…” lịch sự, đúng cấu trúc khi nói về tham gia lớp yoga."
+      },
+      {
+       "text": "Yes, please — you must recommend a mat for beginners.",
+       "why": "Lỗi ở “Yes, please — you must recommend a mat for…”: dùng must khiến yêu cầu nghe như mệnh lệnh trong ngữ cảnh tham gia lớp yoga."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Let me just check: joining a yoga class, starting twice a week. Have I got that right?",
+     "options": [
+      {
+       "text": "Yes, that is exactly right. Thanks for check.",
+       "why": "“Yes, that is exactly right. Thanks for check…” chưa đạt vì thiếu -ing sau giới từ for, dễ gây hiểu lầm về tham gia lớp yoga."
+      },
+      {
+       "text": "Yes, that is exactly right. Thanks for checking.",
+       "why": "Câu “Yes, that is exactly right. Thanks for checking…” tự nhiên và rõ ý trong ngữ cảnh tham gia lớp yoga."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Perfect. We will confirm everything by email later today.",
+     "options": [
+      {
+       "text": "That would be great. Thanks very much for your help.",
+       "why": "Chọn “That would be great. Thanks very much for your…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về tham gia lớp yoga."
+      },
+      {
+       "text": "That will be great. Thanks you very much for help.",
+       "why": "Câu “That will be great. Thanks you very much for…” thanks you sai và thiếu your trước help; nên tránh khi trao đổi tham gia lớp yoga."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-055",
+   "level": "B1",
+   "theme": "social",
+   "title": "Buying Concert Tickets Together",
+   "setting": "You are at a concert hall box office to discuss concert tickets for Saturday.",
+   "settingVi": "Bạn đang ở quầy vé phòng hòa nhạc để trao đổi về vé hòa nhạc thứ Bảy.",
+   "ai": {
+    "name": "Harper",
+    "role": "box office assistant"
+   },
+   "turns": [
+    {
+     "ai": "Hello, thanks for coming in. What can I do for you today?",
+     "options": [
+      {
+       "text": "I was hoping to discuss concert tickets for Saturday, if you have a moment.",
+       "why": "“I was hoping to discuss concert tickets for Saturday…” lịch sự, đúng cấu trúc khi nói về vé hòa nhạc thứ Bảy."
+      },
+      {
+       "text": "I hope discuss concert tickets for Saturday now if you have moment.",
+       "why": "Lỗi ở “I hope discuss concert tickets for Saturday now if…”: thiếu to và mạo từ, câu nghe cụt trong ngữ cảnh vé hòa nhạc thứ Bảy."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Certainly. We could look at seats near the front, or would cheaper seats upstairs suit you better?",
+     "options": [
+      {
+       "text": "I think seats near the front will suits me more better.",
+       "why": "“I think seats near the front will suits me…” chưa đạt vì sai hòa hợp và dùng so sánh kép more better, dễ gây hiểu lầm về vé hòa nhạc thứ Bảy."
+      },
+      {
+       "text": "I think seats near the front would suit me better, actually.",
+       "why": "Câu “I think seats near the front would suit me…” tự nhiên và rõ ý trong ngữ cảnh vé hòa nhạc thứ Bảy."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "When were you thinking of starting?",
+     "options": [
+      {
+       "text": "I was thinking of starting this Saturday evening, if that works for you.",
+       "why": "Chọn “I was thinking of starting this Saturday evening, if…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về vé hòa nhạc thứ Bảy."
+      },
+      {
+       "text": "I was thinking to start in this Saturday evening if it work.",
+       "why": "Câu “I was thinking to start in this Saturday evening…” sai cấu trúc thinking of và hòa hợp động từ; nên tránh khi trao đổi vé hòa nhạc thứ Bảy."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "We usually confirm the details in writing first. Is that all right?",
+     "options": [
+      {
+       "text": "That sound reasonable. Explain me exactly what I need do.",
+       "why": "“That sound reasonable. Explain me exactly what I need…” sai hòa hợp và trật tự câu hỏi gián tiếp, khiến câu về vé hòa nhạc thứ Bảy nghe gượng."
+      },
+      {
+       "text": "That sounds reasonable. Could you explain exactly what I need to do?",
+       "why": "“That sounds reasonable. Could you explain exactly what I…” dùng đúng collocation, nghe như người bản ngữ khi bàn vé hòa nhạc thứ Bảy."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I should warn you that places fill up quickly at this time of year.",
+     "options": [
+      {
+       "text": "Thanks for letting me know. In that case, I would like to book today.",
+       "why": "“Thanks for letting me know. In that case, I…” lịch sự, đúng cấu trúc khi nói về vé hòa nhạc thứ Bảy."
+      },
+      {
+       "text": "Thanks for tell me. In that case I like book today.",
+       "why": "Lỗi ở “Thanks for tell me. In that case I like…”: thiếu -ing sau for và thiếu to sau like trong ngữ cảnh vé hòa nhạc thứ Bảy."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Would you like me to note down any special requests?",
+     "options": [
+      {
+       "text": "Yes, please — you must collect the tickets at the door.",
+       "why": "“Yes, please — you must collect the tickets at…” chưa đạt vì dùng must khiến yêu cầu nghe như mệnh lệnh, dễ gây hiểu lầm về vé hòa nhạc thứ Bảy."
+      },
+      {
+       "text": "Yes, please — could we collect the tickets at the door?",
+       "why": "Câu “Yes, please — could we collect the tickets at…” tự nhiên và rõ ý trong ngữ cảnh vé hòa nhạc thứ Bảy."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Let me just check: concert tickets for Saturday, starting this Saturday evening. Have I got that right?",
+     "options": [
+      {
+       "text": "Yes, that is exactly right. Thanks for checking.",
+       "why": "Chọn “Yes, that is exactly right. Thanks for checking…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về vé hòa nhạc thứ Bảy."
+      },
+      {
+       "text": "Yes, that is exactly right. Thanks for check.",
+       "why": "Câu “Yes, that is exactly right. Thanks for check…” thiếu -ing sau giới từ for; nên tránh khi trao đổi vé hòa nhạc thứ Bảy."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Perfect. We will confirm everything by email later today.",
+     "options": [
+      {
+       "text": "That will be great. Thanks you very much for help.",
+       "why": "“That will be great. Thanks you very much for…” thanks you sai và thiếu your trước help, khiến câu về vé hòa nhạc thứ Bảy nghe gượng."
+      },
+      {
+       "text": "That would be great. Thanks very much for your help.",
+       "why": "“That would be great. Thanks very much for your…” dùng đúng collocation, nghe như người bản ngữ khi bàn vé hòa nhạc thứ Bảy."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-056",
+   "level": "B1",
+   "theme": "daily",
+   "title": "Discussing Ways to Save Money",
+   "setting": "You are at a bank branch to discuss saving money each month.",
+   "settingVi": "Bạn đang ở chi nhánh ngân hàng để trao đổi về tiết kiệm tiền mỗi tháng.",
+   "ai": {
+    "name": "Henry",
+    "role": "bank adviser"
+   },
+   "turns": [
+    {
+     "ai": "Hello, thanks for coming in. What can I do for you today?",
+     "options": [
+      {
+       "text": "I hope discuss saving money each month now if you have moment.",
+       "why": "“I hope discuss saving money each month now if…” chưa đạt vì thiếu to và mạo từ, câu nghe cụt, dễ gây hiểu lầm về tiết kiệm tiền mỗi tháng."
+      },
+      {
+       "text": "I was hoping to discuss saving money each month, if you have a moment.",
+       "why": "Câu “I was hoping to discuss saving money each month…” tự nhiên và rõ ý trong ngữ cảnh tiết kiệm tiền mỗi tháng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Certainly. We could look at an automatic monthly transfer, or would a separate savings account suit you better?",
+     "options": [
+      {
+       "text": "I think an automatic monthly transfer would suit me better, actually.",
+       "why": "Chọn “I think an automatic monthly transfer would suit me…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về tiết kiệm tiền mỗi tháng."
+      },
+      {
+       "text": "I think an automatic monthly transfer will suits me more better.",
+       "why": "Câu “I think an automatic monthly transfer will suits me…” sai hòa hợp và dùng so sánh kép more better; nên tránh khi trao đổi tiết kiệm tiền mỗi tháng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "When were you thinking of starting?",
+     "options": [
+      {
+       "text": "I was thinking to start in over the next year if it work.",
+       "why": "“I was thinking to start in over the next…” sai cấu trúc thinking of và hòa hợp động từ, khiến câu về tiết kiệm tiền mỗi tháng nghe gượng."
+      },
+      {
+       "text": "I was thinking of starting over the next year, if that works for you.",
+       "why": "“I was thinking of starting over the next year…” dùng đúng collocation, nghe như người bản ngữ khi bàn tiết kiệm tiền mỗi tháng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "There is a small deposit to pay at the beginning. Is that all right?",
+     "options": [
+      {
+       "text": "That sounds reasonable. Could you explain exactly what I need to do?",
+       "why": "“That sounds reasonable. Could you explain exactly what I…” lịch sự, đúng cấu trúc khi nói về tiết kiệm tiền mỗi tháng."
+      },
+      {
+       "text": "That sound reasonable. Explain me exactly what I need do.",
+       "why": "Lỗi ở “That sound reasonable. Explain me exactly what I need…”: sai hòa hợp và trật tự câu hỏi gián tiếp trong ngữ cảnh tiết kiệm tiền mỗi tháng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I should warn you that places fill up quickly at this time of year.",
+     "options": [
+      {
+       "text": "Thanks for tell me. In that case I like book today.",
+       "why": "“Thanks for tell me. In that case I like…” chưa đạt vì thiếu -ing sau for và thiếu to sau like, dễ gây hiểu lầm về tiết kiệm tiền mỗi tháng."
+      },
+      {
+       "text": "Thanks for letting me know. In that case, I would like to book today.",
+       "why": "Câu “Thanks for letting me know. In that case, I…” tự nhiên và rõ ý trong ngữ cảnh tiết kiệm tiền mỗi tháng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Would you like me to note down any special requests?",
+     "options": [
+      {
+       "text": "Yes, please — could you explain the interest rate?",
+       "why": "Chọn “Yes, please — could you explain the interest rate?…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về tiết kiệm tiền mỗi tháng."
+      },
+      {
+       "text": "Yes, please — you must explain the interest rate.",
+       "why": "Câu “Yes, please — you must explain the interest rate…” dùng must khiến yêu cầu nghe như mệnh lệnh; nên tránh khi trao đổi tiết kiệm tiền mỗi tháng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Let me just check: saving money each month, starting over the next year. Have I got that right?",
+     "options": [
+      {
+       "text": "Yes, that is exactly right. Thanks for check.",
+       "why": "“Yes, that is exactly right. Thanks for check…” thiếu -ing sau giới từ for, khiến câu về tiết kiệm tiền mỗi tháng nghe gượng."
+      },
+      {
+       "text": "Yes, that is exactly right. Thanks for checking.",
+       "why": "“Yes, that is exactly right. Thanks for checking…” dùng đúng collocation, nghe như người bản ngữ khi bàn tiết kiệm tiền mỗi tháng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Perfect. We will confirm everything by email later today.",
+     "options": [
+      {
+       "text": "That would be great. Thanks very much for your help.",
+       "why": "“That would be great. Thanks very much for your…” lịch sự, đúng cấu trúc khi nói về tiết kiệm tiền mỗi tháng."
+      },
+      {
+       "text": "That will be great. Thanks you very much for help.",
+       "why": "Lỗi ở “That will be great. Thanks you very much for…”: thanks you sai và thiếu your trước help trong ngữ cảnh tiết kiệm tiền mỗi tháng."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-057",
+   "level": "B1",
+   "theme": "social",
+   "title": "Planning a Language Exchange Meeting",
+   "setting": "You are at a language café to discuss a language exchange meeting.",
+   "settingVi": "Bạn đang ở quán cà phê ngôn ngữ để trao đổi về buổi trao đổi ngôn ngữ.",
+   "ai": {
+    "name": "Ella",
+    "role": "language partner"
+   },
+   "turns": [
+    {
+     "ai": "Hello, thanks for coming in. What can I do for you today?",
+     "options": [
+      {
+       "text": "I was hoping to discuss a language exchange meeting, if you have a moment.",
+       "why": "Chọn “I was hoping to discuss a language exchange meeting…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về buổi trao đổi ngôn ngữ."
+      },
+      {
+       "text": "I hope discuss a language exchange meeting now if you have moment.",
+       "why": "Câu “I hope discuss a language exchange meeting now if…” thiếu to và mạo từ, câu nghe cụt; nên tránh khi trao đổi buổi trao đổi ngôn ngữ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Certainly. We could look at practising conversation over coffee, or would studying grammar together first suit you better?",
+     "options": [
+      {
+       "text": "I think practising conversation over coffee will suits me more better.",
+       "why": "“I think practising conversation over coffee will suits me…” sai hòa hợp và dùng so sánh kép more better, khiến câu về buổi trao đổi ngôn ngữ nghe gượng."
+      },
+      {
+       "text": "I think practising conversation over coffee would suit me better, actually.",
+       "why": "“I think practising conversation over coffee would suit me…” dùng đúng collocation, nghe như người bản ngữ khi bàn buổi trao đổi ngôn ngữ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "When were you thinking of starting?",
+     "options": [
+      {
+       "text": "I was thinking of starting every Wednesday evening, if that works for you.",
+       "why": "“I was thinking of starting every Wednesday evening, if…” lịch sự, đúng cấu trúc khi nói về buổi trao đổi ngôn ngữ."
+      },
+      {
+       "text": "I was thinking to start in every Wednesday evening if it work.",
+       "why": "Lỗi ở “I was thinking to start in every Wednesday evening…”: sai cấu trúc thinking of và hòa hợp động từ trong ngữ cảnh buổi trao đổi ngôn ngữ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "There is a cancellation policy you should be aware of. Is that all right?",
+     "options": [
+      {
+       "text": "That sound reasonable. Explain me exactly what I need do.",
+       "why": "“That sound reasonable. Explain me exactly what I need…” chưa đạt vì sai hòa hợp và trật tự câu hỏi gián tiếp, dễ gây hiểu lầm về buổi trao đổi ngôn ngữ."
+      },
+      {
+       "text": "That sounds reasonable. Could you explain exactly what I need to do?",
+       "why": "Câu “That sounds reasonable. Could you explain exactly what I…” tự nhiên và rõ ý trong ngữ cảnh buổi trao đổi ngôn ngữ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I should warn you that places fill up quickly at this time of year.",
+     "options": [
+      {
+       "text": "Thanks for letting me know. In that case, I would like to book today.",
+       "why": "Chọn “Thanks for letting me know. In that case, I…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về buổi trao đổi ngôn ngữ."
+      },
+      {
+       "text": "Thanks for tell me. In that case I like book today.",
+       "why": "Câu “Thanks for tell me. In that case I like…” thiếu -ing sau for và thiếu to sau like; nên tránh khi trao đổi buổi trao đổi ngôn ngữ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Would you like me to note down any special requests?",
+     "options": [
+      {
+       "text": "Yes, please — you must take turns choosing topics.",
+       "why": "“Yes, please — you must take turns choosing topics…” dùng must khiến yêu cầu nghe như mệnh lệnh, khiến câu về buổi trao đổi ngôn ngữ nghe gượng."
+      },
+      {
+       "text": "Yes, please — could we take turns choosing topics?",
+       "why": "“Yes, please — could we take turns choosing topics?…” dùng đúng collocation, nghe như người bản ngữ khi bàn buổi trao đổi ngôn ngữ."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Let me just check: a language exchange meeting, starting every Wednesday evening. Have I got that right?",
+     "options": [
+      {
+       "text": "Yes, that is exactly right. Thanks for checking.",
+       "why": "“Yes, that is exactly right. Thanks for checking…” lịch sự, đúng cấu trúc khi nói về buổi trao đổi ngôn ngữ."
+      },
+      {
+       "text": "Yes, that is exactly right. Thanks for check.",
+       "why": "Lỗi ở “Yes, that is exactly right. Thanks for check…”: thiếu -ing sau giới từ for trong ngữ cảnh buổi trao đổi ngôn ngữ."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Perfect. We will confirm everything by email later today.",
+     "options": [
+      {
+       "text": "That will be great. Thanks you very much for help.",
+       "why": "“That will be great. Thanks you very much for…” chưa đạt vì thanks you sai và thiếu your trước help, dễ gây hiểu lầm về buổi trao đổi ngôn ngữ."
+      },
+      {
+       "text": "That would be great. Thanks very much for your help.",
+       "why": "Câu “That would be great. Thanks very much for your…” tự nhiên và rõ ý trong ngữ cảnh buổi trao đổi ngôn ngữ."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-058",
+   "level": "B1",
+   "theme": "social",
+   "title": "Asking About Volunteer Shifts",
+   "setting": "You are at a charity shop to discuss volunteer shifts at the charity shop.",
+   "settingVi": "Bạn đang ở cửa hàng từ thiện để trao đổi về ca tình nguyện ở cửa hàng từ thiện.",
+   "ai": {
+    "name": "Leo",
+    "role": "shop manager"
+   },
+   "turns": [
+    {
+     "ai": "Hello, thanks for coming in. What can I do for you today?",
+     "options": [
+      {
+       "text": "I hope discuss volunteer shifts at the charity shop now if you have moment.",
+       "why": "“I hope discuss volunteer shifts at the charity shop…” thiếu to và mạo từ, câu nghe cụt, khiến câu về ca tình nguyện ở cửa hàng từ thiện nghe gượng."
+      },
+      {
+       "text": "I was hoping to discuss volunteer shifts at the charity shop, if you have a moment.",
+       "why": "“I was hoping to discuss volunteer shifts at the…” dùng đúng collocation, nghe như người bản ngữ khi bàn ca tình nguyện ở cửa hàng từ thiện."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Certainly. We could look at the Saturday morning shift, or would the weekday afternoon shift suit you better?",
+     "options": [
+      {
+       "text": "I think the Saturday morning shift would suit me better, actually.",
+       "why": "“I think the Saturday morning shift would suit me…” lịch sự, đúng cấu trúc khi nói về ca tình nguyện ở cửa hàng từ thiện."
+      },
+      {
+       "text": "I think the Saturday morning shift will suits me more better.",
+       "why": "Lỗi ở “I think the Saturday morning shift will suits me…”: sai hòa hợp và dùng so sánh kép more better trong ngữ cảnh ca tình nguyện ở cửa hàng từ thiện."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "When were you thinking of starting?",
+     "options": [
+      {
+       "text": "I was thinking to start in from next week if it work.",
+       "why": "“I was thinking to start in from next week…” chưa đạt vì sai cấu trúc thinking of và hòa hợp động từ, dễ gây hiểu lầm về ca tình nguyện ở cửa hàng từ thiện."
+      },
+      {
+       "text": "I was thinking of starting from next week, if that works for you.",
+       "why": "Câu “I was thinking of starting from next week, if…” tự nhiên và rõ ý trong ngữ cảnh ca tình nguyện ở cửa hàng từ thiện."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "You will need to bring some identification with you. Is that all right?",
+     "options": [
+      {
+       "text": "That sounds reasonable. Could you explain exactly what I need to do?",
+       "why": "Chọn “That sounds reasonable. Could you explain exactly what I…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về ca tình nguyện ở cửa hàng từ thiện."
+      },
+      {
+       "text": "That sound reasonable. Explain me exactly what I need do.",
+       "why": "Câu “That sound reasonable. Explain me exactly what I need…” sai hòa hợp và trật tự câu hỏi gián tiếp; nên tránh khi trao đổi ca tình nguyện ở cửa hàng từ thiện."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I should warn you that places fill up quickly at this time of year.",
+     "options": [
+      {
+       "text": "Thanks for tell me. In that case I like book today.",
+       "why": "“Thanks for tell me. In that case I like…” thiếu -ing sau for và thiếu to sau like, khiến câu về ca tình nguyện ở cửa hàng từ thiện nghe gượng."
+      },
+      {
+       "text": "Thanks for letting me know. In that case, I would like to book today.",
+       "why": "“Thanks for letting me know. In that case, I…” dùng đúng collocation, nghe như người bản ngữ khi bàn ca tình nguyện ở cửa hàng từ thiện."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Would you like me to note down any special requests?",
+     "options": [
+      {
+       "text": "Yes, please — could you show me how the till works?",
+       "why": "“Yes, please — could you show me how the…” lịch sự, đúng cấu trúc khi nói về ca tình nguyện ở cửa hàng từ thiện."
+      },
+      {
+       "text": "Yes, please — you must show me how the till works.",
+       "why": "Lỗi ở “Yes, please — you must show me how the…”: dùng must khiến yêu cầu nghe như mệnh lệnh trong ngữ cảnh ca tình nguyện ở cửa hàng từ thiện."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Let me just check: volunteer shifts at the charity shop, starting from next week. Have I got that right?",
+     "options": [
+      {
+       "text": "Yes, that is exactly right. Thanks for check.",
+       "why": "“Yes, that is exactly right. Thanks for check…” chưa đạt vì thiếu -ing sau giới từ for, dễ gây hiểu lầm về ca tình nguyện ở cửa hàng từ thiện."
+      },
+      {
+       "text": "Yes, that is exactly right. Thanks for checking.",
+       "why": "Câu “Yes, that is exactly right. Thanks for checking…” tự nhiên và rõ ý trong ngữ cảnh ca tình nguyện ở cửa hàng từ thiện."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Perfect. We will confirm everything by email later today.",
+     "options": [
+      {
+       "text": "That would be great. Thanks very much for your help.",
+       "why": "Chọn “That would be great. Thanks very much for your…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về ca tình nguyện ở cửa hàng từ thiện."
+      },
+      {
+       "text": "That will be great. Thanks you very much for help.",
+       "why": "Câu “That will be great. Thanks you very much for…” thanks you sai và thiếu your trước help; nên tránh khi trao đổi ca tình nguyện ở cửa hàng từ thiện."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-059",
+   "level": "B1",
+   "theme": "work",
+   "title": "Preparing Presentation Slides",
+   "setting": "You are in an office meeting room to discuss slides for our presentation.",
+   "settingVi": "Bạn đang trong phòng họp văn phòng để trao đổi về slide thuyết trình.",
+   "ai": {
+    "name": "Lily",
+    "role": "colleague"
+   },
+   "turns": [
+    {
+     "ai": "Hello, thanks for coming in. What can I do for you today?",
+     "options": [
+      {
+       "text": "I was hoping to discuss slides for our presentation, if you have a moment.",
+       "why": "“I was hoping to discuss slides for our presentation…” lịch sự, đúng cấu trúc khi nói về slide thuyết trình."
+      },
+      {
+       "text": "I hope discuss slides for our presentation now if you have moment.",
+       "why": "Lỗi ở “I hope discuss slides for our presentation now if…”: thiếu to và mạo từ, câu nghe cụt trong ngữ cảnh slide thuyết trình."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Certainly. We could look at a clear chart of the results, or would photos of the project first suit you better?",
+     "options": [
+      {
+       "text": "I think a clear chart of the results will suits me more better.",
+       "why": "“I think a clear chart of the results will…” chưa đạt vì sai hòa hợp và dùng so sánh kép more better, dễ gây hiểu lầm về slide thuyết trình."
+      },
+      {
+       "text": "I think a clear chart of the results would suit me better, actually.",
+       "why": "Câu “I think a clear chart of the results would…” tự nhiên và rõ ý trong ngữ cảnh slide thuyết trình."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "When were you thinking of starting?",
+     "options": [
+      {
+       "text": "I was thinking of starting for tomorrow's meeting, if that works for you.",
+       "why": "Chọn “I was thinking of starting for tomorrow's meeting, if…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về slide thuyết trình."
+      },
+      {
+       "text": "I was thinking to start in for tomorrow's meeting if it work.",
+       "why": "Câu “I was thinking to start in for tomorrow's meeting…” sai cấu trúc thinking of và hòa hợp động từ; nên tránh khi trao đổi slide thuyết trình."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "The schedule may change slightly depending on demand. Is that all right?",
+     "options": [
+      {
+       "text": "That sound reasonable. Explain me exactly what I need do.",
+       "why": "“That sound reasonable. Explain me exactly what I need…” sai hòa hợp và trật tự câu hỏi gián tiếp, khiến câu về slide thuyết trình nghe gượng."
+      },
+      {
+       "text": "That sounds reasonable. Could you explain exactly what I need to do?",
+       "why": "“That sounds reasonable. Could you explain exactly what I…” dùng đúng collocation, nghe như người bản ngữ khi bàn slide thuyết trình."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I should warn you that places fill up quickly at this time of year.",
+     "options": [
+      {
+       "text": "Thanks for letting me know. In that case, I would like to book today.",
+       "why": "“Thanks for letting me know. In that case, I…” lịch sự, đúng cấu trúc khi nói về slide thuyết trình."
+      },
+      {
+       "text": "Thanks for tell me. In that case I like book today.",
+       "why": "Lỗi ở “Thanks for tell me. In that case I like…”: thiếu -ing sau for và thiếu to sau like trong ngữ cảnh slide thuyết trình."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Would you like me to note down any special requests?",
+     "options": [
+      {
+       "text": "Yes, please — you must check the spelling on the final slide.",
+       "why": "“Yes, please — you must check the spelling on…” chưa đạt vì dùng must khiến yêu cầu nghe như mệnh lệnh, dễ gây hiểu lầm về slide thuyết trình."
+      },
+      {
+       "text": "Yes, please — could you check the spelling on the final slide?",
+       "why": "Câu “Yes, please — could you check the spelling on…” tự nhiên và rõ ý trong ngữ cảnh slide thuyết trình."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Let me just check: slides for our presentation, starting for tomorrow's meeting. Have I got that right?",
+     "options": [
+      {
+       "text": "Yes, that is exactly right. Thanks for checking.",
+       "why": "Chọn “Yes, that is exactly right. Thanks for checking…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về slide thuyết trình."
+      },
+      {
+       "text": "Yes, that is exactly right. Thanks for check.",
+       "why": "Câu “Yes, that is exactly right. Thanks for check…” thiếu -ing sau giới từ for; nên tránh khi trao đổi slide thuyết trình."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Perfect. We will confirm everything by email later today.",
+     "options": [
+      {
+       "text": "That will be great. Thanks you very much for help.",
+       "why": "“That will be great. Thanks you very much for…” thanks you sai và thiếu your trước help, khiến câu về slide thuyết trình nghe gượng."
+      },
+      {
+       "text": "That would be great. Thanks very much for your help.",
+       "why": "“That would be great. Thanks very much for your…” dùng đúng collocation, nghe như người bản ngữ khi bàn slide thuyết trình."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-B1-060",
+   "level": "B1",
+   "theme": "daily",
+   "title": "Discussing Local Market Prices",
+   "setting": "You are at a local market to discuss prices at the local market.",
+   "settingVi": "Bạn đang ở chợ địa phương để trao đổi về giá cả ở chợ địa phương.",
+   "ai": {
+    "name": "Sam",
+    "role": "market trader"
+   },
+   "turns": [
+    {
+     "ai": "Hello, thanks for coming in. What can I do for you today?",
+     "options": [
+      {
+       "text": "I hope discuss prices at the local market now if you have moment.",
+       "why": "“I hope discuss prices at the local market now…” chưa đạt vì thiếu to và mạo từ, câu nghe cụt, dễ gây hiểu lầm về giá cả ở chợ địa phương."
+      },
+      {
+       "text": "I was hoping to discuss prices at the local market, if you have a moment.",
+       "why": "Câu “I was hoping to discuss prices at the local…” tự nhiên và rõ ý trong ngữ cảnh giá cả ở chợ địa phương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Certainly. We could look at buying vegetables in season, or would buying larger packs to save money suit you better?",
+     "options": [
+      {
+       "text": "I think buying vegetables in season would suit me better, actually.",
+       "why": "Chọn “I think buying vegetables in season would suit me…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về giá cả ở chợ địa phương."
+      },
+      {
+       "text": "I think buying vegetables in season will suits me more better.",
+       "why": "Câu “I think buying vegetables in season will suits me…” sai hòa hợp và dùng so sánh kép more better; nên tránh khi trao đổi giá cả ở chợ địa phương."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "When were you thinking of starting?",
+     "options": [
+      {
+       "text": "I was thinking to start in each week if it work.",
+       "why": "“I was thinking to start in each week if…” sai cấu trúc thinking of và hòa hợp động từ, khiến câu về giá cả ở chợ địa phương nghe gượng."
+      },
+      {
+       "text": "I was thinking of starting each week, if that works for you.",
+       "why": "“I was thinking of starting each week, if that…” dùng đúng collocation, nghe như người bản ngữ khi bàn giá cả ở chợ địa phương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "We usually confirm the details in writing first. Is that all right?",
+     "options": [
+      {
+       "text": "That sounds reasonable. Could you explain exactly what I need to do?",
+       "why": "“That sounds reasonable. Could you explain exactly what I…” lịch sự, đúng cấu trúc khi nói về giá cả ở chợ địa phương."
+      },
+      {
+       "text": "That sound reasonable. Explain me exactly what I need do.",
+       "why": "Lỗi ở “That sound reasonable. Explain me exactly what I need…”: sai hòa hợp và trật tự câu hỏi gián tiếp trong ngữ cảnh giá cả ở chợ địa phương."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I should warn you that places fill up quickly at this time of year.",
+     "options": [
+      {
+       "text": "Thanks for tell me. In that case I like book today.",
+       "why": "“Thanks for tell me. In that case I like…” chưa đạt vì thiếu -ing sau for và thiếu to sau like, dễ gây hiểu lầm về giá cả ở chợ địa phương."
+      },
+      {
+       "text": "Thanks for letting me know. In that case, I would like to book today.",
+       "why": "Câu “Thanks for letting me know. In that case, I…” tự nhiên và rõ ý trong ngữ cảnh giá cả ở chợ địa phương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Would you like me to note down any special requests?",
+     "options": [
+      {
+       "text": "Yes, please — could you recommend what is cheapest today?",
+       "why": "Chọn “Yes, please — could you recommend what is cheapest…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về giá cả ở chợ địa phương."
+      },
+      {
+       "text": "Yes, please — you must recommend what is cheapest today.",
+       "why": "Câu “Yes, please — you must recommend what is cheapest…” dùng must khiến yêu cầu nghe như mệnh lệnh; nên tránh khi trao đổi giá cả ở chợ địa phương."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Let me just check: prices at the local market, starting each week. Have I got that right?",
+     "options": [
+      {
+       "text": "Yes, that is exactly right. Thanks for check.",
+       "why": "“Yes, that is exactly right. Thanks for check…” thiếu -ing sau giới từ for, khiến câu về giá cả ở chợ địa phương nghe gượng."
+      },
+      {
+       "text": "Yes, that is exactly right. Thanks for checking.",
+       "why": "“Yes, that is exactly right. Thanks for checking…” dùng đúng collocation, nghe như người bản ngữ khi bàn giá cả ở chợ địa phương."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Perfect. We will confirm everything by email later today.",
+     "options": [
+      {
+       "text": "That would be great. Thanks very much for your help.",
+       "why": "“That would be great. Thanks very much for your…” lịch sự, đúng cấu trúc khi nói về giá cả ở chợ địa phương."
+      },
+      {
+       "text": "That will be great. Thanks you very much for help.",
+       "why": "Lỗi ở “That will be great. Thanks you very much for…”: thanks you sai và thiếu your trước help trong ngữ cảnh giá cả ở chợ địa phương."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  }
+ ]
+}

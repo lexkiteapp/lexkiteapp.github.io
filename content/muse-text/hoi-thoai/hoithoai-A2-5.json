@@ -1,0 +1,1264 @@
+{
+ "dialogues": [
+  {
+   "id": "RP-A2-041",
+   "level": "A2",
+   "theme": "service",
+   "title": "Choosing a Table Outside",
+   "setting": "You are at a small café to discuss a table outside.",
+   "settingVi": "Bạn đang ở một quán cà phê nhỏ để trao đổi về bàn ngoài trời.",
+   "ai": {
+    "name": "Olivia",
+    "role": "waiter"
+   },
+   "turns": [
+    {
+     "ai": "Hello! How can I help you today?",
+     "options": [
+      {
+       "text": "I would like to ask about a table outside, please.",
+       "why": "Chọn “I would like to ask about a table outside…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về bàn ngoài trời."
+      },
+      {
+       "text": "I want ask about a table outside now.",
+       "why": "Câu “I want ask about a table outside now…” thiếu to sau want và nghe cộc; nên tránh khi trao đổi bàn ngoài trời."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. Would you prefer the table under the tree or the table near the door?",
+     "options": [
+      {
+       "text": "I prefers the table under the tree please.",
+       "why": "“I prefers the table under the tree please…” sai hòa hợp chủ ngữ–động từ với prefers, khiến câu về bàn ngoài trời nghe gượng."
+      },
+      {
+       "text": "I would prefer the table under the tree, please.",
+       "why": "“I would prefer the table under the tree, please…” dùng đúng collocation, nghe như người bản ngữ khi bàn bàn ngoài trời."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "When do you need it?",
+     "options": [
+      {
+       "text": "I need it at lunchtime.",
+       "why": "“I need it at lunchtime…” lịch sự, đúng cấu trúc khi nói về bàn ngoài trời."
+      },
+      {
+       "text": "I need it in at lunchtime.",
+       "why": "Lỗi ở “I need it in at lunchtime…”: dùng sai giới từ chỉ thời gian trong ngữ cảnh bàn ngoài trời."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Please bring your ID card with you, just in case.",
+     "options": [
+      {
+       "text": "No problem. Is there anything else I should brings?",
+       "why": "“No problem. Is there anything else I should brings?…” chưa đạt vì thêm s thừa sau should, dễ gây hiểu lầm về bàn ngoài trời."
+      },
+      {
+       "text": "No problem. Is there anything else I should bring?",
+       "why": "Câu “No problem. Is there anything else I should bring?…” tự nhiên và rõ ý trong ngữ cảnh bàn ngoài trời."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I am sorry, but there may be a short wait.",
+     "options": [
+      {
+       "text": "That is fine. I can wait a few minutes.",
+       "why": "Chọn “That is fine. I can wait a few minutes…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về bàn ngoài trời."
+      },
+      {
+       "text": "That is no fine. I cannot waits.",
+       "why": "Câu “That is no fine. I cannot waits…” phủ định và động từ đều sai, giọng cũng gắt; nên tránh khi trao đổi bàn ngoài trời."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Is there anything else I can do for you?",
+     "options": [
+      {
+       "text": "Yes, you can have a menu in English for me now.",
+       "why": "“Yes, you can have a menu in English for…” bỏ cấu trúc yêu cầu lịch sự, nghe như ra lệnh, khiến câu về bàn ngoài trời nghe gượng."
+      },
+      {
+       "text": "Yes, could we have a menu in English, please?",
+       "why": "“Yes, could we have a menu in English, please?…” dùng đúng collocation, nghe như người bản ngữ khi bàn bàn ngoài trời."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "So that is a table outside, needed at lunchtime. Is that right?",
+     "options": [
+      {
+       "text": "Yes, that is right. Thank you.",
+       "why": "“Yes, that is right. Thank you…” lịch sự, đúng cấu trúc khi nói về bàn ngoài trời."
+      },
+      {
+       "text": "Yes, right that is. Thank you.",
+       "why": "Lỗi ở “Yes, right that is. Thank you…”: trật tự từ bị đảo ngược trong ngữ cảnh bàn ngoài trời."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Great, we will see you then. Goodbye!",
+     "options": [
+      {
+       "text": "Thanks you very much. Goodbye!",
+       "why": "“Thanks you very much. Goodbye!…” chưa đạt vì thanks you sai cấu trúc cảm ơn, dễ gây hiểu lầm về bàn ngoài trời."
+      },
+      {
+       "text": "Thank you very much. Goodbye!",
+       "why": "Câu “Thank you very much. Goodbye!…” tự nhiên và rõ ý trong ngữ cảnh bàn ngoài trời."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-042",
+   "level": "A2",
+   "theme": "study",
+   "title": "Asking About Course Fees",
+   "setting": "You are at a language school office to discuss the course fees.",
+   "settingVi": "Bạn đang ở văn phòng trường ngoại ngữ để trao đổi về học phí khóa học.",
+   "ai": {
+    "name": "Lucas",
+    "role": "school secretary"
+   },
+   "turns": [
+    {
+     "ai": "Hello! How can I help you today?",
+     "options": [
+      {
+       "text": "I want ask about the course fees now.",
+       "why": "“I want ask about the course fees now…” thiếu to sau want và nghe cộc, khiến câu về học phí khóa học nghe gượng."
+      },
+      {
+       "text": "I would like to ask about the course fees, please.",
+       "why": "“I would like to ask about the course fees…” dùng đúng collocation, nghe như người bản ngữ khi bàn học phí khóa học."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course. Would you prefer the evening course or the weekend course?",
+     "options": [
+      {
+       "text": "I would prefer the evening course, please.",
+       "why": "“I would prefer the evening course, please…” lịch sự, đúng cấu trúc khi nói về học phí khóa học."
+      },
+      {
+       "text": "I prefers the evening course please.",
+       "why": "Lỗi ở “I prefers the evening course please…”: sai hòa hợp chủ ngữ–động từ với prefers trong ngữ cảnh học phí khóa học."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "When do you need it?",
+     "options": [
+      {
+       "text": "I need it in next month.",
+       "why": "“I need it in next month…” chưa đạt vì dùng sai giới từ chỉ thời gian, dễ gây hiểu lầm về học phí khóa học."
+      },
+      {
+       "text": "I need it next month.",
+       "why": "Câu “I need it next month…” tự nhiên và rõ ý trong ngữ cảnh học phí khóa học."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "You can pay by card or in cash, whichever is easier.",
+     "options": [
+      {
+       "text": "No problem. Is there anything else I should bring?",
+       "why": "Chọn “No problem. Is there anything else I should bring?…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về học phí khóa học."
+      },
+      {
+       "text": "No problem. Is there anything else I should brings?",
+       "why": "Câu “No problem. Is there anything else I should brings?…” thêm s thừa sau should; nên tránh khi trao đổi học phí khóa học."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I am sorry, but there may be a short wait.",
+     "options": [
+      {
+       "text": "That is no fine. I cannot waits.",
+       "why": "“That is no fine. I cannot waits…” phủ định và động từ đều sai, giọng cũng gắt, khiến câu về học phí khóa học nghe gượng."
+      },
+      {
+       "text": "That is fine. I can wait a few minutes.",
+       "why": "“That is fine. I can wait a few minutes…” dùng đúng collocation, nghe như người bản ngữ khi bàn học phí khóa học."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Is there anything else I can do for you?",
+     "options": [
+      {
+       "text": "Yes, could I pay in two parts, please?",
+       "why": "“Yes, could I pay in two parts, please?…” lịch sự, đúng cấu trúc khi nói về học phí khóa học."
+      },
+      {
+       "text": "Yes, you can pay in two parts for me now.",
+       "why": "Lỗi ở “Yes, you can pay in two parts for me…”: bỏ cấu trúc yêu cầu lịch sự, nghe như ra lệnh trong ngữ cảnh học phí khóa học."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "So that is the course fees, needed next month. Is that right?",
+     "options": [
+      {
+       "text": "Yes, right that is. Thank you.",
+       "why": "“Yes, right that is. Thank you…” chưa đạt vì trật tự từ bị đảo ngược, dễ gây hiểu lầm về học phí khóa học."
+      },
+      {
+       "text": "Yes, that is right. Thank you.",
+       "why": "Câu “Yes, that is right. Thank you…” tự nhiên và rõ ý trong ngữ cảnh học phí khóa học."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Great, we will see you then. Goodbye!",
+     "options": [
+      {
+       "text": "Thank you very much. Goodbye!",
+       "why": "Chọn “Thank you very much. Goodbye!…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về học phí khóa học."
+      },
+      {
+       "text": "Thanks you very much. Goodbye!",
+       "why": "Câu “Thanks you very much. Goodbye!…” thanks you sai cấu trúc cảm ơn; nên tránh khi trao đổi học phí khóa học."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-043",
+   "level": "A2",
+   "theme": "shopping",
+   "title": "Finding Milk in the Supermarket",
+   "setting": "You are in a supermarket to discuss a carton of milk.",
+   "settingVi": "Bạn đang trong siêu thị để trao đổi về hộp sữa.",
+   "ai": {
+    "name": "Sophia",
+    "role": "shop assistant"
+   },
+   "turns": [
+    {
+     "ai": "Hello! How can I help you today?",
+     "options": [
+      {
+       "text": "I would like to ask about a carton of milk, please.",
+       "why": "“I would like to ask about a carton of…” lịch sự, đúng cấu trúc khi nói về hộp sữa."
+      },
+      {
+       "text": "I want ask about a carton of milk now.",
+       "why": "Lỗi ở “I want ask about a carton of milk now…”: thiếu to sau want và nghe cộc trong ngữ cảnh hộp sữa."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. Would you prefer the low-fat milk or the whole milk?",
+     "options": [
+      {
+       "text": "I prefers the low-fat milk please.",
+       "why": "“I prefers the low-fat milk please…” chưa đạt vì sai hòa hợp chủ ngữ–động từ với prefers, dễ gây hiểu lầm về hộp sữa."
+      },
+      {
+       "text": "I would prefer the low-fat milk, please.",
+       "why": "Câu “I would prefer the low-fat milk, please…” tự nhiên và rõ ý trong ngữ cảnh hộp sữa."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "When do you need it?",
+     "options": [
+      {
+       "text": "I need it for breakfast tomorrow.",
+       "why": "Chọn “I need it for breakfast tomorrow…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về hộp sữa."
+      },
+      {
+       "text": "I need it in for breakfast tomorrow.",
+       "why": "Câu “I need it in for breakfast tomorrow…” dùng sai giới từ chỉ thời gian; nên tránh khi trao đổi hộp sữa."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Please come about ten minutes early so we have enough time.",
+     "options": [
+      {
+       "text": "No problem. Is there anything else I should brings?",
+       "why": "“No problem. Is there anything else I should brings?…” thêm s thừa sau should, khiến câu về hộp sữa nghe gượng."
+      },
+      {
+       "text": "No problem. Is there anything else I should bring?",
+       "why": "“No problem. Is there anything else I should bring?…” dùng đúng collocation, nghe như người bản ngữ khi bàn hộp sữa."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I am sorry, but there may be a short wait.",
+     "options": [
+      {
+       "text": "That is fine. I can wait a few minutes.",
+       "why": "“That is fine. I can wait a few minutes…” lịch sự, đúng cấu trúc khi nói về hộp sữa."
+      },
+      {
+       "text": "That is no fine. I cannot waits.",
+       "why": "Lỗi ở “That is no fine. I cannot waits…”: phủ định và động từ đều sai, giọng cũng gắt trong ngữ cảnh hộp sữa."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Is there anything else I can do for you?",
+     "options": [
+      {
+       "text": "Yes, you can show me the smaller cartons for me now.",
+       "why": "“Yes, you can show me the smaller cartons for…” chưa đạt vì bỏ cấu trúc yêu cầu lịch sự, nghe như ra lệnh, dễ gây hiểu lầm về hộp sữa."
+      },
+      {
+       "text": "Yes, could you show me the smaller cartons, please?",
+       "why": "Câu “Yes, could you show me the smaller cartons, please?…” tự nhiên và rõ ý trong ngữ cảnh hộp sữa."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "So that is a carton of milk, needed for breakfast tomorrow. Is that right?",
+     "options": [
+      {
+       "text": "Yes, that is right. Thank you.",
+       "why": "Chọn “Yes, that is right. Thank you…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về hộp sữa."
+      },
+      {
+       "text": "Yes, right that is. Thank you.",
+       "why": "Câu “Yes, right that is. Thank you…” trật tự từ bị đảo ngược; nên tránh khi trao đổi hộp sữa."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Great, we will see you then. Goodbye!",
+     "options": [
+      {
+       "text": "Thanks you very much. Goodbye!",
+       "why": "“Thanks you very much. Goodbye!…” thanks you sai cấu trúc cảm ơn, khiến câu về hộp sữa nghe gượng."
+      },
+      {
+       "text": "Thank you very much. Goodbye!",
+       "why": "“Thank you very much. Goodbye!…” dùng đúng collocation, nghe như người bản ngữ khi bàn hộp sữa."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-044",
+   "level": "A2",
+   "theme": "social",
+   "title": "Checking Park Opening Times",
+   "setting": "You are at a park entrance to discuss the park opening times.",
+   "settingVi": "Bạn đang ở cổng công viên để trao đổi về giờ mở cửa công viên.",
+   "ai": {
+    "name": "Logan",
+    "role": "park attendant"
+   },
+   "turns": [
+    {
+     "ai": "Hello! How can I help you today?",
+     "options": [
+      {
+       "text": "I want ask about the park opening times now.",
+       "why": "“I want ask about the park opening times now…” chưa đạt vì thiếu to sau want và nghe cộc, dễ gây hiểu lầm về giờ mở cửa công viên."
+      },
+      {
+       "text": "I would like to ask about the park opening times, please.",
+       "why": "Câu “I would like to ask about the park opening…” tự nhiên và rõ ý trong ngữ cảnh giờ mở cửa công viên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course. Would you prefer the morning opening or the evening closing?",
+     "options": [
+      {
+       "text": "I would prefer the morning opening, please.",
+       "why": "Chọn “I would prefer the morning opening, please…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về giờ mở cửa công viên."
+      },
+      {
+       "text": "I prefers the morning opening please.",
+       "why": "Câu “I prefers the morning opening please…” sai hòa hợp chủ ngữ–động từ với prefers; nên tránh khi trao đổi giờ mở cửa công viên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "When do you need it?",
+     "options": [
+      {
+       "text": "I need it in this Sunday.",
+       "why": "“I need it in this Sunday…” dùng sai giới từ chỉ thời gian, khiến câu về giờ mở cửa công viên nghe gượng."
+      },
+      {
+       "text": "I need it this Sunday.",
+       "why": "“I need it this Sunday…” dùng đúng collocation, nghe như người bản ngữ khi bàn giờ mở cửa công viên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Please keep your receipt until everything is finished.",
+     "options": [
+      {
+       "text": "No problem. Is there anything else I should bring?",
+       "why": "“No problem. Is there anything else I should bring?…” lịch sự, đúng cấu trúc khi nói về giờ mở cửa công viên."
+      },
+      {
+       "text": "No problem. Is there anything else I should brings?",
+       "why": "Lỗi ở “No problem. Is there anything else I should brings?…”: thêm s thừa sau should trong ngữ cảnh giờ mở cửa công viên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I am sorry, but there may be a short wait.",
+     "options": [
+      {
+       "text": "That is no fine. I cannot waits.",
+       "why": "“That is no fine. I cannot waits…” chưa đạt vì phủ định và động từ đều sai, giọng cũng gắt, dễ gây hiểu lầm về giờ mở cửa công viên."
+      },
+      {
+       "text": "That is fine. I can wait a few minutes.",
+       "why": "Câu “That is fine. I can wait a few minutes…” tự nhiên và rõ ý trong ngữ cảnh giờ mở cửa công viên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Is there anything else I can do for you?",
+     "options": [
+      {
+       "text": "Yes, could we bring a picnic blanket, please?",
+       "why": "Chọn “Yes, could we bring a picnic blanket, please?…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về giờ mở cửa công viên."
+      },
+      {
+       "text": "Yes, you can bring a picnic blanket for me now.",
+       "why": "Câu “Yes, you can bring a picnic blanket for me…” bỏ cấu trúc yêu cầu lịch sự, nghe như ra lệnh; nên tránh khi trao đổi giờ mở cửa công viên."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "So that is the park opening times, needed this Sunday. Is that right?",
+     "options": [
+      {
+       "text": "Yes, right that is. Thank you.",
+       "why": "“Yes, right that is. Thank you…” trật tự từ bị đảo ngược, khiến câu về giờ mở cửa công viên nghe gượng."
+      },
+      {
+       "text": "Yes, that is right. Thank you.",
+       "why": "“Yes, that is right. Thank you…” dùng đúng collocation, nghe như người bản ngữ khi bàn giờ mở cửa công viên."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Great, we will see you then. Goodbye!",
+     "options": [
+      {
+       "text": "Thank you very much. Goodbye!",
+       "why": "“Thank you very much. Goodbye!…” lịch sự, đúng cấu trúc khi nói về giờ mở cửa công viên."
+      },
+      {
+       "text": "Thanks you very much. Goodbye!",
+       "why": "Lỗi ở “Thanks you very much. Goodbye!…”: thanks you sai cấu trúc cảm ơn trong ngữ cảnh giờ mở cửa công viên."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-045",
+   "level": "A2",
+   "theme": "shopping",
+   "title": "Buying Football Boots",
+   "setting": "You are in a sports shop to discuss a pair of football boots.",
+   "settingVi": "Bạn đang trong cửa hàng thể thao để trao đổi về đôi giày đá bóng.",
+   "ai": {
+    "name": "Harper",
+    "role": "shop assistant"
+   },
+   "turns": [
+    {
+     "ai": "Hello! How can I help you today?",
+     "options": [
+      {
+       "text": "I would like to ask about a pair of football boots, please.",
+       "why": "Chọn “I would like to ask about a pair of…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về đôi giày đá bóng."
+      },
+      {
+       "text": "I want ask about a pair of football boots now.",
+       "why": "Câu “I want ask about a pair of football boots…” thiếu to sau want và nghe cộc; nên tránh khi trao đổi đôi giày đá bóng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. Would you prefer the black boots or the blue boots?",
+     "options": [
+      {
+       "text": "I prefers the black boots please.",
+       "why": "“I prefers the black boots please…” sai hòa hợp chủ ngữ–động từ với prefers, khiến câu về đôi giày đá bóng nghe gượng."
+      },
+      {
+       "text": "I would prefer the black boots, please.",
+       "why": "“I would prefer the black boots, please…” dùng đúng collocation, nghe như người bản ngữ khi bàn đôi giày đá bóng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "When do you need it?",
+     "options": [
+      {
+       "text": "I need it for Saturday's match.",
+       "why": "“I need it for Saturday's match…” lịch sự, đúng cấu trúc khi nói về đôi giày đá bóng."
+      },
+      {
+       "text": "I need it in for Saturday's match.",
+       "why": "Lỗi ở “I need it in for Saturday's match…”: dùng sai giới từ chỉ thời gian trong ngữ cảnh đôi giày đá bóng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "We may need to check a few details with you first.",
+     "options": [
+      {
+       "text": "No problem. Is there anything else I should brings?",
+       "why": "“No problem. Is there anything else I should brings?…” chưa đạt vì thêm s thừa sau should, dễ gây hiểu lầm về đôi giày đá bóng."
+      },
+      {
+       "text": "No problem. Is there anything else I should bring?",
+       "why": "Câu “No problem. Is there anything else I should bring?…” tự nhiên và rõ ý trong ngữ cảnh đôi giày đá bóng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I am sorry, but there may be a short wait.",
+     "options": [
+      {
+       "text": "That is fine. I can wait a few minutes.",
+       "why": "Chọn “That is fine. I can wait a few minutes…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về đôi giày đá bóng."
+      },
+      {
+       "text": "That is no fine. I cannot waits.",
+       "why": "Câu “That is no fine. I cannot waits…” phủ định và động từ đều sai, giọng cũng gắt; nên tránh khi trao đổi đôi giày đá bóng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Is there anything else I can do for you?",
+     "options": [
+      {
+       "text": "Yes, you can try a larger size for me now.",
+       "why": "“Yes, you can try a larger size for me…” bỏ cấu trúc yêu cầu lịch sự, nghe như ra lệnh, khiến câu về đôi giày đá bóng nghe gượng."
+      },
+      {
+       "text": "Yes, could I try a larger size, please?",
+       "why": "“Yes, could I try a larger size, please?…” dùng đúng collocation, nghe như người bản ngữ khi bàn đôi giày đá bóng."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "So that is a pair of football boots, needed for Saturday's match. Is that right?",
+     "options": [
+      {
+       "text": "Yes, that is right. Thank you.",
+       "why": "“Yes, that is right. Thank you…” lịch sự, đúng cấu trúc khi nói về đôi giày đá bóng."
+      },
+      {
+       "text": "Yes, right that is. Thank you.",
+       "why": "Lỗi ở “Yes, right that is. Thank you…”: trật tự từ bị đảo ngược trong ngữ cảnh đôi giày đá bóng."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Great, we will see you then. Goodbye!",
+     "options": [
+      {
+       "text": "Thanks you very much. Goodbye!",
+       "why": "“Thanks you very much. Goodbye!…” chưa đạt vì thanks you sai cấu trúc cảm ơn, dễ gây hiểu lầm về đôi giày đá bóng."
+      },
+      {
+       "text": "Thank you very much. Goodbye!",
+       "why": "Câu “Thank you very much. Goodbye!…” tự nhiên và rõ ý trong ngữ cảnh đôi giày đá bóng."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-046",
+   "level": "A2",
+   "theme": "service",
+   "title": "Buying a Phone Charger",
+   "setting": "You are in an electronics shop to discuss a charger for your phone.",
+   "settingVi": "Bạn đang trong cửa hàng điện tử để trao đổi về sạc điện thoại.",
+   "ai": {
+    "name": "Henry",
+    "role": "shop assistant"
+   },
+   "turns": [
+    {
+     "ai": "Hello! How can I help you today?",
+     "options": [
+      {
+       "text": "I want ask about a charger for my phone now.",
+       "why": "“I want ask about a charger for my phone…” thiếu to sau want và nghe cộc, khiến câu về sạc điện thoại nghe gượng."
+      },
+      {
+       "text": "I would like to ask about a charger for my phone, please.",
+       "why": "“I would like to ask about a charger for…” dùng đúng collocation, nghe như người bản ngữ khi bàn sạc điện thoại."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course. Would you prefer the fast charger or the standard charger?",
+     "options": [
+      {
+       "text": "I would prefer the fast charger, please.",
+       "why": "“I would prefer the fast charger, please…” lịch sự, đúng cấu trúc khi nói về sạc điện thoại."
+      },
+      {
+       "text": "I prefers the fast charger please.",
+       "why": "Lỗi ở “I prefers the fast charger please…”: sai hòa hợp chủ ngữ–động từ với prefers trong ngữ cảnh sạc điện thoại."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "When do you need it?",
+     "options": [
+      {
+       "text": "I need it in tonight.",
+       "why": "“I need it in tonight…” chưa đạt vì dùng sai giới từ chỉ thời gian, dễ gây hiểu lầm về sạc điện thoại."
+      },
+      {
+       "text": "I need it tonight.",
+       "why": "Câu “I need it tonight…” tự nhiên và rõ ý trong ngữ cảnh sạc điện thoại."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Please bring your ID card with you, just in case.",
+     "options": [
+      {
+       "text": "No problem. Is there anything else I should bring?",
+       "why": "Chọn “No problem. Is there anything else I should bring?…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về sạc điện thoại."
+      },
+      {
+       "text": "No problem. Is there anything else I should brings?",
+       "why": "Câu “No problem. Is there anything else I should brings?…” thêm s thừa sau should; nên tránh khi trao đổi sạc điện thoại."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I am sorry, but there may be a short wait.",
+     "options": [
+      {
+       "text": "That is no fine. I cannot waits.",
+       "why": "“That is no fine. I cannot waits…” phủ định và động từ đều sai, giọng cũng gắt, khiến câu về sạc điện thoại nghe gượng."
+      },
+      {
+       "text": "That is fine. I can wait a few minutes.",
+       "why": "“That is fine. I can wait a few minutes…” dùng đúng collocation, nghe như người bản ngữ khi bàn sạc điện thoại."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Is there anything else I can do for you?",
+     "options": [
+      {
+       "text": "Yes, could you test it for me, please?",
+       "why": "“Yes, could you test it for me, please?…” lịch sự, đúng cấu trúc khi nói về sạc điện thoại."
+      },
+      {
+       "text": "Yes, you can test it for me for me now.",
+       "why": "Lỗi ở “Yes, you can test it for me for me…”: bỏ cấu trúc yêu cầu lịch sự, nghe như ra lệnh trong ngữ cảnh sạc điện thoại."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "So that is a charger for my phone, needed tonight. Is that right?",
+     "options": [
+      {
+       "text": "Yes, right that is. Thank you.",
+       "why": "“Yes, right that is. Thank you…” chưa đạt vì trật tự từ bị đảo ngược, dễ gây hiểu lầm về sạc điện thoại."
+      },
+      {
+       "text": "Yes, that is right. Thank you.",
+       "why": "Câu “Yes, that is right. Thank you…” tự nhiên và rõ ý trong ngữ cảnh sạc điện thoại."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Great, we will see you then. Goodbye!",
+     "options": [
+      {
+       "text": "Thank you very much. Goodbye!",
+       "why": "Chọn “Thank you very much. Goodbye!…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về sạc điện thoại."
+      },
+      {
+       "text": "Thanks you very much. Goodbye!",
+       "why": "Câu “Thanks you very much. Goodbye!…” thanks you sai cấu trúc cảm ơn; nên tránh khi trao đổi sạc điện thoại."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-047",
+   "level": "A2",
+   "theme": "service",
+   "title": "Asking for a Hair Wash",
+   "setting": "You are at a hair salon to discuss a hair wash.",
+   "settingVi": "Bạn đang ở tiệm tóc để trao đổi về dịch vụ gội đầu.",
+   "ai": {
+    "name": "Ella",
+    "role": "hairdresser"
+   },
+   "turns": [
+    {
+     "ai": "Hello! How can I help you today?",
+     "options": [
+      {
+       "text": "I would like to ask about a hair wash, please.",
+       "why": "“I would like to ask about a hair wash…” lịch sự, đúng cấu trúc khi nói về dịch vụ gội đầu."
+      },
+      {
+       "text": "I want ask about a hair wash now.",
+       "why": "Lỗi ở “I want ask about a hair wash now…”: thiếu to sau want và nghe cộc trong ngữ cảnh dịch vụ gội đầu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. Would you prefer the gentle shampoo or the scented shampoo?",
+     "options": [
+      {
+       "text": "I prefers the gentle shampoo please.",
+       "why": "“I prefers the gentle shampoo please…” chưa đạt vì sai hòa hợp chủ ngữ–động từ với prefers, dễ gây hiểu lầm về dịch vụ gội đầu."
+      },
+      {
+       "text": "I would prefer the gentle shampoo, please.",
+       "why": "Câu “I would prefer the gentle shampoo, please…” tự nhiên và rõ ý trong ngữ cảnh dịch vụ gội đầu."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "When do you need it?",
+     "options": [
+      {
+       "text": "I need it before the haircut.",
+       "why": "Chọn “I need it before the haircut…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về dịch vụ gội đầu."
+      },
+      {
+       "text": "I need it in before the haircut.",
+       "why": "Câu “I need it in before the haircut…” dùng sai giới từ chỉ thời gian; nên tránh khi trao đổi dịch vụ gội đầu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "You can pay by card or in cash, whichever is easier.",
+     "options": [
+      {
+       "text": "No problem. Is there anything else I should brings?",
+       "why": "“No problem. Is there anything else I should brings?…” thêm s thừa sau should, khiến câu về dịch vụ gội đầu nghe gượng."
+      },
+      {
+       "text": "No problem. Is there anything else I should bring?",
+       "why": "“No problem. Is there anything else I should bring?…” dùng đúng collocation, nghe như người bản ngữ khi bàn dịch vụ gội đầu."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I am sorry, but there may be a short wait.",
+     "options": [
+      {
+       "text": "That is fine. I can wait a few minutes.",
+       "why": "“That is fine. I can wait a few minutes…” lịch sự, đúng cấu trúc khi nói về dịch vụ gội đầu."
+      },
+      {
+       "text": "That is no fine. I cannot waits.",
+       "why": "Lỗi ở “That is no fine. I cannot waits…”: phủ định và động từ đều sai, giọng cũng gắt trong ngữ cảnh dịch vụ gội đầu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Is there anything else I can do for you?",
+     "options": [
+      {
+       "text": "Yes, you can dry my hair afterwards for me now.",
+       "why": "“Yes, you can dry my hair afterwards for me…” chưa đạt vì bỏ cấu trúc yêu cầu lịch sự, nghe như ra lệnh, dễ gây hiểu lầm về dịch vụ gội đầu."
+      },
+      {
+       "text": "Yes, could you dry my hair afterwards, please?",
+       "why": "Câu “Yes, could you dry my hair afterwards, please?…” tự nhiên và rõ ý trong ngữ cảnh dịch vụ gội đầu."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "So that is a hair wash, needed before the haircut. Is that right?",
+     "options": [
+      {
+       "text": "Yes, that is right. Thank you.",
+       "why": "Chọn “Yes, that is right. Thank you…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về dịch vụ gội đầu."
+      },
+      {
+       "text": "Yes, right that is. Thank you.",
+       "why": "Câu “Yes, right that is. Thank you…” trật tự từ bị đảo ngược; nên tránh khi trao đổi dịch vụ gội đầu."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Great, we will see you then. Goodbye!",
+     "options": [
+      {
+       "text": "Thanks you very much. Goodbye!",
+       "why": "“Thanks you very much. Goodbye!…” thanks you sai cấu trúc cảm ơn, khiến câu về dịch vụ gội đầu nghe gượng."
+      },
+      {
+       "text": "Thank you very much. Goodbye!",
+       "why": "“Thank you very much. Goodbye!…” dùng đúng collocation, nghe như người bản ngữ khi bàn dịch vụ gội đầu."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-048",
+   "level": "A2",
+   "theme": "travel",
+   "title": "Asking About Taxi Luggage",
+   "setting": "You are beside a taxi to discuss your luggage in the taxi.",
+   "settingVi": "Bạn đang bên cạnh một chiếc taxi để trao đổi về hành lý trên taxi.",
+   "ai": {
+    "name": "Leo",
+    "role": "taxi driver"
+   },
+   "turns": [
+    {
+     "ai": "Hello! How can I help you today?",
+     "options": [
+      {
+       "text": "I want ask about my luggage in the taxi now.",
+       "why": "“I want ask about my luggage in the taxi…” chưa đạt vì thiếu to sau want và nghe cộc, dễ gây hiểu lầm về hành lý trên taxi."
+      },
+      {
+       "text": "I would like to ask about my luggage in the taxi, please.",
+       "why": "Câu “I would like to ask about my luggage in…” tự nhiên và rõ ý trong ngữ cảnh hành lý trên taxi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course. Would you prefer the large suitcase or the small bag?",
+     "options": [
+      {
+       "text": "I would prefer the large suitcase, please.",
+       "why": "Chọn “I would prefer the large suitcase, please…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về hành lý trên taxi."
+      },
+      {
+       "text": "I prefers the large suitcase please.",
+       "why": "Câu “I prefers the large suitcase please…” sai hòa hợp chủ ngữ–động từ với prefers; nên tránh khi trao đổi hành lý trên taxi."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "When do you need it?",
+     "options": [
+      {
+       "text": "I need it in at the airport.",
+       "why": "“I need it in at the airport…” dùng sai giới từ chỉ thời gian, khiến câu về hành lý trên taxi nghe gượng."
+      },
+      {
+       "text": "I need it at the airport.",
+       "why": "“I need it at the airport…” dùng đúng collocation, nghe như người bản ngữ khi bàn hành lý trên taxi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Please come about ten minutes early so we have enough time.",
+     "options": [
+      {
+       "text": "No problem. Is there anything else I should bring?",
+       "why": "“No problem. Is there anything else I should bring?…” lịch sự, đúng cấu trúc khi nói về hành lý trên taxi."
+      },
+      {
+       "text": "No problem. Is there anything else I should brings?",
+       "why": "Lỗi ở “No problem. Is there anything else I should brings?…”: thêm s thừa sau should trong ngữ cảnh hành lý trên taxi."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I am sorry, but there may be a short wait.",
+     "options": [
+      {
+       "text": "That is no fine. I cannot waits.",
+       "why": "“That is no fine. I cannot waits…” chưa đạt vì phủ định và động từ đều sai, giọng cũng gắt, dễ gây hiểu lầm về hành lý trên taxi."
+      },
+      {
+       "text": "That is fine. I can wait a few minutes.",
+       "why": "Câu “That is fine. I can wait a few minutes…” tự nhiên và rõ ý trong ngữ cảnh hành lý trên taxi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Is there anything else I can do for you?",
+     "options": [
+      {
+       "text": "Yes, could you open the boot for me, please?",
+       "why": "Chọn “Yes, could you open the boot for me, please?…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về hành lý trên taxi."
+      },
+      {
+       "text": "Yes, you can open the boot for me for me now.",
+       "why": "Câu “Yes, you can open the boot for me for…” bỏ cấu trúc yêu cầu lịch sự, nghe như ra lệnh; nên tránh khi trao đổi hành lý trên taxi."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "So that is my luggage in the taxi, needed at the airport. Is that right?",
+     "options": [
+      {
+       "text": "Yes, right that is. Thank you.",
+       "why": "“Yes, right that is. Thank you…” trật tự từ bị đảo ngược, khiến câu về hành lý trên taxi nghe gượng."
+      },
+      {
+       "text": "Yes, that is right. Thank you.",
+       "why": "“Yes, that is right. Thank you…” dùng đúng collocation, nghe như người bản ngữ khi bàn hành lý trên taxi."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Great, we will see you then. Goodbye!",
+     "options": [
+      {
+       "text": "Thank you very much. Goodbye!",
+       "why": "“Thank you very much. Goodbye!…” lịch sự, đúng cấu trúc khi nói về hành lý trên taxi."
+      },
+      {
+       "text": "Thanks you very much. Goodbye!",
+       "why": "Lỗi ở “Thanks you very much. Goodbye!…”: thanks you sai cấu trúc cảm ơn trong ngữ cảnh hành lý trên taxi."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-049",
+   "level": "A2",
+   "theme": "shopping",
+   "title": "Ordering Birthday Flowers",
+   "setting": "You are at a flower shop to discuss flowers for a birthday.",
+   "settingVi": "Bạn đang ở tiệm hoa để trao đổi về hoa sinh nhật.",
+   "ai": {
+    "name": "Lily",
+    "role": "florist"
+   },
+   "turns": [
+    {
+     "ai": "Hello! How can I help you today?",
+     "options": [
+      {
+       "text": "I would like to ask about flowers for a birthday, please.",
+       "why": "Chọn “I would like to ask about flowers for a…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về hoa sinh nhật."
+      },
+      {
+       "text": "I want ask about flowers for a birthday now.",
+       "why": "Câu “I want ask about flowers for a birthday now…” thiếu to sau want và nghe cộc; nên tránh khi trao đổi hoa sinh nhật."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Of course. Would you prefer the yellow roses or the white lilies?",
+     "options": [
+      {
+       "text": "I prefers the yellow roses please.",
+       "why": "“I prefers the yellow roses please…” sai hòa hợp chủ ngữ–động từ với prefers, khiến câu về hoa sinh nhật nghe gượng."
+      },
+      {
+       "text": "I would prefer the yellow roses, please.",
+       "why": "“I would prefer the yellow roses, please…” dùng đúng collocation, nghe như người bản ngữ khi bàn hoa sinh nhật."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "When do you need it?",
+     "options": [
+      {
+       "text": "I need it tomorrow afternoon.",
+       "why": "“I need it tomorrow afternoon…” lịch sự, đúng cấu trúc khi nói về hoa sinh nhật."
+      },
+      {
+       "text": "I need it in tomorrow afternoon.",
+       "why": "Lỗi ở “I need it in tomorrow afternoon…”: dùng sai giới từ chỉ thời gian trong ngữ cảnh hoa sinh nhật."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Please keep your receipt until everything is finished.",
+     "options": [
+      {
+       "text": "No problem. Is there anything else I should brings?",
+       "why": "“No problem. Is there anything else I should brings?…” chưa đạt vì thêm s thừa sau should, dễ gây hiểu lầm về hoa sinh nhật."
+      },
+      {
+       "text": "No problem. Is there anything else I should bring?",
+       "why": "Câu “No problem. Is there anything else I should bring?…” tự nhiên và rõ ý trong ngữ cảnh hoa sinh nhật."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "I am sorry, but there may be a short wait.",
+     "options": [
+      {
+       "text": "That is fine. I can wait a few minutes.",
+       "why": "Chọn “That is fine. I can wait a few minutes…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về hoa sinh nhật."
+      },
+      {
+       "text": "That is no fine. I cannot waits.",
+       "why": "Câu “That is no fine. I cannot waits…” phủ định và động từ đều sai, giọng cũng gắt; nên tránh khi trao đổi hoa sinh nhật."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Is there anything else I can do for you?",
+     "options": [
+      {
+       "text": "Yes, you can add a birthday card for me now.",
+       "why": "“Yes, you can add a birthday card for me…” bỏ cấu trúc yêu cầu lịch sự, nghe như ra lệnh, khiến câu về hoa sinh nhật nghe gượng."
+      },
+      {
+       "text": "Yes, could you add a birthday card, please?",
+       "why": "“Yes, could you add a birthday card, please?…” dùng đúng collocation, nghe như người bản ngữ khi bàn hoa sinh nhật."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "So that is flowers for a birthday, needed tomorrow afternoon. Is that right?",
+     "options": [
+      {
+       "text": "Yes, that is right. Thank you.",
+       "why": "“Yes, that is right. Thank you…” lịch sự, đúng cấu trúc khi nói về hoa sinh nhật."
+      },
+      {
+       "text": "Yes, right that is. Thank you.",
+       "why": "Lỗi ở “Yes, right that is. Thank you…”: trật tự từ bị đảo ngược trong ngữ cảnh hoa sinh nhật."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "Great, we will see you then. Goodbye!",
+     "options": [
+      {
+       "text": "Thanks you very much. Goodbye!",
+       "why": "“Thanks you very much. Goodbye!…” chưa đạt vì thanks you sai cấu trúc cảm ơn, dễ gây hiểu lầm về hoa sinh nhật."
+      },
+      {
+       "text": "Thank you very much. Goodbye!",
+       "why": "Câu “Thank you very much. Goodbye!…” tự nhiên và rõ ý trong ngữ cảnh hoa sinh nhật."
+      }
+     ],
+     "best": 1
+    }
+   ]
+  },
+  {
+   "id": "RP-A2-050",
+   "level": "A2",
+   "theme": "study",
+   "title": "Asking About Cooking Ingredients",
+   "setting": "You are at a cooking school to discuss the ingredients for the lesson.",
+   "settingVi": "Bạn đang ở trường dạy nấu ăn để trao đổi về nguyên liệu buổi học.",
+   "ai": {
+    "name": "Sam",
+    "role": "cooking teacher"
+   },
+   "turns": [
+    {
+     "ai": "Hello! How can I help you today?",
+     "options": [
+      {
+       "text": "I want ask about the ingredients for the lesson now.",
+       "why": "“I want ask about the ingredients for the lesson…” thiếu to sau want và nghe cộc, khiến câu về nguyên liệu buổi học nghe gượng."
+      },
+      {
+       "text": "I would like to ask about the ingredients for the lesson, please.",
+       "why": "“I would like to ask about the ingredients for…” dùng đúng collocation, nghe như người bản ngữ khi bàn nguyên liệu buổi học."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Of course. Would you prefer the vegetable dish or the chicken dish?",
+     "options": [
+      {
+       "text": "I would prefer the vegetable dish, please.",
+       "why": "“I would prefer the vegetable dish, please…” lịch sự, đúng cấu trúc khi nói về nguyên liệu buổi học."
+      },
+      {
+       "text": "I prefers the vegetable dish please.",
+       "why": "Lỗi ở “I prefers the vegetable dish please…”: sai hòa hợp chủ ngữ–động từ với prefers trong ngữ cảnh nguyên liệu buổi học."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "When do you need it?",
+     "options": [
+      {
+       "text": "I need it in on Friday evening.",
+       "why": "“I need it in on Friday evening…” chưa đạt vì dùng sai giới từ chỉ thời gian, dễ gây hiểu lầm về nguyên liệu buổi học."
+      },
+      {
+       "text": "I need it on Friday evening.",
+       "why": "Câu “I need it on Friday evening…” tự nhiên và rõ ý trong ngữ cảnh nguyên liệu buổi học."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "We may need to check a few details with you first.",
+     "options": [
+      {
+       "text": "No problem. Is there anything else I should bring?",
+       "why": "Chọn “No problem. Is there anything else I should bring?…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về nguyên liệu buổi học."
+      },
+      {
+       "text": "No problem. Is there anything else I should brings?",
+       "why": "Câu “No problem. Is there anything else I should brings?…” thêm s thừa sau should; nên tránh khi trao đổi nguyên liệu buổi học."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "I am sorry, but there may be a short wait.",
+     "options": [
+      {
+       "text": "That is no fine. I cannot waits.",
+       "why": "“That is no fine. I cannot waits…” phủ định và động từ đều sai, giọng cũng gắt, khiến câu về nguyên liệu buổi học nghe gượng."
+      },
+      {
+       "text": "That is fine. I can wait a few minutes.",
+       "why": "“That is fine. I can wait a few minutes…” dùng đúng collocation, nghe như người bản ngữ khi bàn nguyên liệu buổi học."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Is there anything else I can do for you?",
+     "options": [
+      {
+       "text": "Yes, could I bring my own apron, please?",
+       "why": "“Yes, could I bring my own apron, please?…” lịch sự, đúng cấu trúc khi nói về nguyên liệu buổi học."
+      },
+      {
+       "text": "Yes, you can bring my own apron for me now.",
+       "why": "Lỗi ở “Yes, you can bring my own apron for me…”: bỏ cấu trúc yêu cầu lịch sự, nghe như ra lệnh trong ngữ cảnh nguyên liệu buổi học."
+      }
+     ],
+     "best": 0
+    },
+    {
+     "ai": "So that is the ingredients for the lesson, needed on Friday evening. Is that right?",
+     "options": [
+      {
+       "text": "Yes, right that is. Thank you.",
+       "why": "“Yes, right that is. Thank you…” chưa đạt vì trật tự từ bị đảo ngược, dễ gây hiểu lầm về nguyên liệu buổi học."
+      },
+      {
+       "text": "Yes, that is right. Thank you.",
+       "why": "Câu “Yes, that is right. Thank you…” tự nhiên và rõ ý trong ngữ cảnh nguyên liệu buổi học."
+      }
+     ],
+     "best": 1
+    },
+    {
+     "ai": "Great, we will see you then. Goodbye!",
+     "options": [
+      {
+       "text": "Thank you very much. Goodbye!",
+       "why": "Chọn “Thank you very much. Goodbye!…” vì diễn đạt chuẩn, giữ giọng nhã nhặn về nguyên liệu buổi học."
+      },
+      {
+       "text": "Thanks you very much. Goodbye!",
+       "why": "Câu “Thanks you very much. Goodbye!…” thanks you sai cấu trúc cảm ơn; nên tránh khi trao đổi nguyên liệu buổi học."
+      }
+     ],
+     "best": 0
+    }
+   ]
+  }
+ ]
+}
