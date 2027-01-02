@@ -1,5 +1,5 @@
 {
- "_doc": "Ảnh Kit giữ chân (Muse đợt 13, 320 ảnh, nền kem đặc, KHÔNG alpha; tách nền sau bằng matte-pro nếu cần). Mỗi id có <h>.webp và <h>.avif, ≤ 6144 B, đẩy bằng vimg-push (kho m4); URL = base + h + '.webp'|'.avif'. kind: pose|outfit|badge|chest|state|celebrate. w/h_px = kích thước điểm ảnh; celebrate (sc-*) là 4:3.",
+ "_doc": "Ảnh Kit giữ chân (Muse đợt 13, 320 ảnh, nền kem đặc, KHÔNG alpha; tách nền sau bằng matte-pro nếu cần). Mỗi id có <h>.webp và <h>.avif, ≤ 6144 B, đẩy bằng vimg-push (kho m4); URL = base + h + '.webp'|'.avif'. kind: pose|outfit|badge|chest|state|celebrate. w/h_px = kích thước điểm ảnh; celebrate (sc-*) là 4:3. | Muse đợt 21 (+42 ảnh 4:3, 384×288, nền kem, mascot én): kind badge|level|onboard|topic|state – khoá = tên tệp (badge-7-day-streak, level-a1, onboard-pick-topic, topic-food, empty-history, error-server, share-streak, streak-lost…).",
  "base": "https://media.lexkite.com/vimg/",
  "items": {
   "ach-100-words": {
@@ -2890,7 +2890,385 @@
    "webp": 5982,
    "avif": 4700,
    "url": "https://media.lexkite.com/vimg/b6ffd313626593d3.webp"
+  },
+  "badge-1000-words": {
+   "h": "3a58ea9ac1b83371",
+   "kind": "badge",
+   "w": 384,
+   "h_px": 288,
+   "webp": 5994,
+   "avif": 4639,
+   "url": "https://media.lexkite.com/vimg/3a58ea9ac1b83371.webp"
+  },
+  "badge-30-day-streak": {
+   "h": "1dfabf6cec2b61f7",
+   "kind": "badge",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4346,
+   "avif": 2924,
+   "url": "https://media.lexkite.com/vimg/1dfabf6cec2b61f7.webp"
+  },
+  "badge-7-day-streak": {
+   "h": "872f8c16621e0075",
+   "kind": "badge",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3614,
+   "avif": 3161,
+   "url": "https://media.lexkite.com/vimg/872f8c16621e0075.webp"
+  },
+  "badge-early-bird": {
+   "h": "ed2f367eef64f7da",
+   "kind": "badge",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3432,
+   "avif": 2387,
+   "url": "https://media.lexkite.com/vimg/ed2f367eef64f7da.webp"
+  },
+  "badge-night-owl": {
+   "h": "6532b2f9cc04ddab",
+   "kind": "badge",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3950,
+   "avif": 2455,
+   "url": "https://media.lexkite.com/vimg/6532b2f9cc04ddab.webp"
+  },
+  "badge-perfect-lesson": {
+   "h": "a058bd7ffdfe7921",
+   "kind": "badge",
+   "w": 384,
+   "h_px": 288,
+   "webp": 5008,
+   "avif": 3254,
+   "url": "https://media.lexkite.com/vimg/a058bd7ffdfe7921.webp"
+  },
+  "badge-quiz-master": {
+   "h": "45b453978a9247d0",
+   "kind": "badge",
+   "w": 384,
+   "h_px": 288,
+   "webp": 5736,
+   "avif": 4490,
+   "url": "https://media.lexkite.com/vimg/45b453978a9247d0.webp"
+  },
+  "badge-speaking-star": {
+   "h": "cc5a1384e3c7020e",
+   "kind": "badge",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3622,
+   "avif": 1917,
+   "url": "https://media.lexkite.com/vimg/cc5a1384e3c7020e.webp"
+  },
+  "level-a1": {
+   "h": "afa01aac2b90ff51",
+   "kind": "level",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4498,
+   "avif": 3188,
+   "url": "https://media.lexkite.com/vimg/afa01aac2b90ff51.webp"
+  },
+  "level-a2": {
+   "h": "ca67fd875123da1a",
+   "kind": "level",
+   "w": 384,
+   "h_px": 288,
+   "webp": 2912,
+   "avif": 2313,
+   "url": "https://media.lexkite.com/vimg/ca67fd875123da1a.webp"
+  },
+  "level-b1": {
+   "h": "5b94273a80671883",
+   "kind": "level",
+   "w": 384,
+   "h_px": 288,
+   "webp": 2806,
+   "avif": 1670,
+   "url": "https://media.lexkite.com/vimg/5b94273a80671883.webp"
+  },
+  "level-b2": {
+   "h": "3be6c4b9be433c56",
+   "kind": "level",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3010,
+   "avif": 1956,
+   "url": "https://media.lexkite.com/vimg/3be6c4b9be433c56.webp"
+  },
+  "level-c1": {
+   "h": "51a37427dc380378",
+   "kind": "level",
+   "w": 384,
+   "h_px": 288,
+   "webp": 2142,
+   "avif": 1410,
+   "url": "https://media.lexkite.com/vimg/51a37427dc380378.webp"
+  },
+  "level-c2": {
+   "h": "9e246f13dd6b976a",
+   "kind": "level",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4034,
+   "avif": 2593,
+   "url": "https://media.lexkite.com/vimg/9e246f13dd6b976a.webp"
+  },
+  "onboard-5-notifications": {
+   "h": "891eaa82e28ea7a7",
+   "kind": "onboard",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4218,
+   "avif": 2736,
+   "url": "https://media.lexkite.com/vimg/891eaa82e28ea7a7.webp"
+  },
+  "onboard-6-ready": {
+   "h": "0f6788e1912849af",
+   "kind": "onboard",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4770,
+   "avif": 3468,
+   "url": "https://media.lexkite.com/vimg/0f6788e1912849af.webp"
+  },
+  "onboard-pick-topic": {
+   "h": "3d61b3bedb72a375",
+   "kind": "onboard",
+   "w": 384,
+   "h_px": 288,
+   "webp": 5844,
+   "avif": 4700,
+   "url": "https://media.lexkite.com/vimg/3d61b3bedb72a375.webp"
+  },
+  "onboard-placement-test": {
+   "h": "0887340a93406791",
+   "kind": "onboard",
+   "w": 384,
+   "h_px": 288,
+   "webp": 5284,
+   "avif": 3798,
+   "url": "https://media.lexkite.com/vimg/0887340a93406791.webp"
+  },
+  "topic-daily-life": {
+   "h": "4f11511d1a9b4d64",
+   "kind": "topic",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3794,
+   "avif": 2915,
+   "url": "https://media.lexkite.com/vimg/4f11511d1a9b4d64.webp"
+  },
+  "topic-food": {
+   "h": "dffba955c08b349a",
+   "kind": "topic",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4624,
+   "avif": 3153,
+   "url": "https://media.lexkite.com/vimg/dffba955c08b349a.webp"
+  },
+  "topic-health": {
+   "h": "974061df8345cf4a",
+   "kind": "topic",
+   "w": 384,
+   "h_px": 288,
+   "webp": 5094,
+   "avif": 3011,
+   "url": "https://media.lexkite.com/vimg/974061df8345cf4a.webp"
+  },
+  "topic-study": {
+   "h": "a8bf4a3d55fb53d3",
+   "kind": "topic",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4312,
+   "avif": 3055,
+   "url": "https://media.lexkite.com/vimg/a8bf4a3d55fb53d3.webp"
+  },
+  "topic-travel": {
+   "h": "c9777e7355a6a286",
+   "kind": "topic",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3594,
+   "avif": 2562,
+   "url": "https://media.lexkite.com/vimg/c9777e7355a6a286.webp"
+  },
+  "topic-work": {
+   "h": "5dd9c0025ec3b13a",
+   "kind": "topic",
+   "w": 384,
+   "h_px": 288,
+   "webp": 5086,
+   "avif": 3914,
+   "url": "https://media.lexkite.com/vimg/5dd9c0025ec3b13a.webp"
+  },
+  "badge-100-words": {
+   "h": "fb2309cae69e3ac0",
+   "kind": "badge",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4742,
+   "avif": 3749,
+   "url": "https://media.lexkite.com/vimg/fb2309cae69e3ac0.webp"
+  },
+  "badge-earned": {
+   "h": "d356337fd1808d08",
+   "kind": "badge",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3956,
+   "avif": 2563,
+   "url": "https://media.lexkite.com/vimg/d356337fd1808d08.webp"
+  },
+  "badge-first-lesson": {
+   "h": "bc5c4493dfe4c4aa",
+   "kind": "badge",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3960,
+   "avif": 2858,
+   "url": "https://media.lexkite.com/vimg/bc5c4493dfe4c4aa.webp"
+  },
+  "badge-slot-empty": {
+   "h": "f820ca5883318cd7",
+   "kind": "badge",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4216,
+   "avif": 2980,
+   "url": "https://media.lexkite.com/vimg/f820ca5883318cd7.webp"
+  },
+  "empty-history": {
+   "h": "7ba12aebf8c5145e",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3772,
+   "avif": 2569,
+   "url": "https://media.lexkite.com/vimg/7ba12aebf8c5145e.webp"
+  },
+  "empty-leaderboard": {
+   "h": "fff7d9a831f6dad7",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4084,
+   "avif": 2576,
+   "url": "https://media.lexkite.com/vimg/fff7d9a831f6dad7.webp"
+  },
+  "empty-notifications": {
+   "h": "257bab2d1609ea36",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3526,
+   "avif": 2423,
+   "url": "https://media.lexkite.com/vimg/257bab2d1609ea36.webp"
+  },
+  "error-not-found": {
+   "h": "f89c1f8b87ec9461",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3970,
+   "avif": 2799,
+   "url": "https://media.lexkite.com/vimg/f89c1f8b87ec9461.webp"
+  },
+  "error-server": {
+   "h": "d241fde78735c1a1",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3920,
+   "avif": 2709,
+   "url": "https://media.lexkite.com/vimg/d241fde78735c1a1.webp"
+  },
+  "maintenance": {
+   "h": "f23dfc6b4f86488f",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3548,
+   "avif": 2462,
+   "url": "https://media.lexkite.com/vimg/f23dfc6b4f86488f.webp"
+  },
+  "share-daily-goal": {
+   "h": "b90c692f4f5a7532",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4660,
+   "avif": 2954,
+   "url": "https://media.lexkite.com/vimg/b90c692f4f5a7532.webp"
+  },
+  "share-level-up": {
+   "h": "5ee22f78f834b12d",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4086,
+   "avif": 2778,
+   "url": "https://media.lexkite.com/vimg/5ee22f78f834b12d.webp"
+  },
+  "share-streak": {
+   "h": "9b268287e594ae55",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 5092,
+   "avif": 3316,
+   "url": "https://media.lexkite.com/vimg/9b268287e594ae55.webp"
+  },
+  "share-word-of-day": {
+   "h": "bbd539fa21f3f61e",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4286,
+   "avif": 2913,
+   "url": "https://media.lexkite.com/vimg/bbd539fa21f3f61e.webp"
+  },
+  "streak-lost": {
+   "h": "9e7a0598325b5cb8",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3154,
+   "avif": 2318,
+   "url": "https://media.lexkite.com/vimg/9e7a0598325b5cb8.webp"
+  },
+  "streak-saved": {
+   "h": "f8de89920e8d4b46",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4728,
+   "avif": 3126,
+   "url": "https://media.lexkite.com/vimg/f8de89920e8d4b46.webp"
+  },
+  "update-available": {
+   "h": "45bb15d0d9955788",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 3982,
+   "avif": 2675,
+   "url": "https://media.lexkite.com/vimg/45bb15d0d9955788.webp"
+  },
+  "welcome-back": {
+   "h": "f8e37c65eb0670d3",
+   "kind": "state",
+   "w": 384,
+   "h_px": 288,
+   "webp": 4830,
+   "avif": 3321,
+   "url": "https://media.lexkite.com/vimg/f8e37c65eb0670d3.webp"
   }
  },
- "count": 321
+ "count": 363
 }
