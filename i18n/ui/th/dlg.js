@@ -1,0 +1,25 @@
+/* UI th – dlg (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["th"] = Object.assign(D["th"] || {}, {
+"Bạn hiểu đúng {n}/{m} lượt":"คุณเข้าใจถูก {n}/{m} ครั้ง",
+"Bạn nói":"คุณพูดว่า",
+"Bỏ qua phần nói":"ข้ามการพูด",
+"Chưa nghe rõ – thử lại gần mic hơn.":"ฟังไม่ชัด – ลองอีกครั้งโดยเข้าใกล้ไมค์",
+"Chưa sao – nghe chậm rồi nói lại nhé.":"ไม่เป็นไร – ฟังช้า ๆ แล้วพูดอีกครั้ง",
+"Chưa đúng – câu hợp lý hơn được tô xanh.":"ยังไม่ถูก – คำตอบที่เหมาะกว่าไฮไลต์เป็นสีเขียว",
+"Chọn câu đáp":"เลือกคำตอบ",
+"Chọn tình huống khác":"เลือกสถานการณ์อื่น",
+"Gần rồi! Nghe lại mẫu rồi thử thêm lần nữa.":"ใกล้แล้ว! ฟังตัวอย่างอีกครั้งแล้วลองใหม่",
+"Hiện chữ":"แสดงข้อความ",
+"Không dùng được mic – chuyển sang nghe và đọc theo.":"ไมโครโฟนใช้งานไม่ได้ – สลับเป็นการฟังและอ่านตาม",
+"Không tải được hội thoại. Thử lại sau.":"โหลดบทสนทนาไม่ได้ ลองใหม่ภายหลัง",
+"Lượt {n}/{m}":"ครั้งที่ {n}/{m}",
+"Nghe rồi chọn câu đáp hợp lý nhất.":"ฟังแล้วเลือกคำตอบที่เหมาะสมที่สุด",
+"Nói câu đúng":"พูดคำตอบที่ถูก",
+"Nói theo ngay bây giờ…":"พูดพร้อมตอนนี้...",
+"Rất tốt – nghe tự nhiên!":"เยี่ยม – ฟังเป็นธรรมชาติ!",
+"Xong hội thoại!":"จบบทสนทนาแล้ว!",
+"Đã nói {n} câu":"พูดแล้ว {n} ประโยค",
+"Đúng rồi!":"ถูกต้อง!",
+"Ẩn chữ":"ซ่อนข้อความ",
+});
+})(typeof self !== 'undefined' ? self : this);

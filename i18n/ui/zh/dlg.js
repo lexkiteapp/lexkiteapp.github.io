@@ -1,0 +1,25 @@
+/* UI zh – dlg (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["zh"] = Object.assign(D["zh"] || {}, {
+"Bạn hiểu đúng {n}/{m} lượt":"你听懂了 {n}/{m} 轮",
+"Bạn nói":"你说的是",
+"Bỏ qua phần nói":"跳过跟读",
+"Chưa nghe rõ – thử lại gần mic hơn.":"没听清——靠近麦克风再试一次。",
+"Chưa sao – nghe chậm rồi nói lại nhé.":"没关系——慢速听一遍再说。",
+"Chưa đúng – câu hợp lý hơn được tô xanh.":"还不对——更合理的回答已标成绿色。",
+"Chọn câu đáp":"选择回答",
+"Chọn tình huống khác":"选择其他场景",
+"Gần rồi! Nghe lại mẫu rồi thử thêm lần nữa.":"差一点！再听一遍示范再试一次。",
+"Hiện chữ":"显示文字",
+"Không dùng được mic – chuyển sang nghe và đọc theo.":"麦克风不可用 – 切换到边听边读。",
+"Không tải được hội thoại. Thử lại sau.":"无法加载对话，请稍后再试。",
+"Lượt {n}/{m}":"第 {n}/{m} 轮",
+"Nghe rồi chọn câu đáp hợp lý nhất.":"听完后选择最合理的回答。",
+"Nói câu đúng":"说出正确的回答",
+"Nói theo ngay bây giờ…":"现在一起说吧……",
+"Rất tốt – nghe tự nhiên!":"很好——听起来很自然！",
+"Xong hội thoại!":"对话完成！",
+"Đã nói {n} câu":"说了 {n} 句",
+"Đúng rồi!":"答对了！",
+"Ẩn chữ":"隐藏文字",
+});
+})(typeof self !== 'undefined' ? self : this);

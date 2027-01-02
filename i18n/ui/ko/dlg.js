@@ -1,0 +1,25 @@
+/* UI ko – dlg (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ko"] = Object.assign(D["ko"] || {}, {
+"Bạn hiểu đúng {n}/{m} lượt":"{n}/{m}번 정확히 이해했어요",
+"Bạn nói":"내 발음",
+"Bỏ qua phần nói":"말하기 건너뛰기",
+"Chưa nghe rõ – thử lại gần mic hơn.":"잘 들리지 않았어요. 마이크에 더 가까이 대고 다시 해 보세요.",
+"Chưa sao – nghe chậm rồi nói lại nhé.":"괜찮아요. 천천히 듣고 다시 말해 보세요.",
+"Chưa đúng – câu hợp lý hơn được tô xanh.":"아직 아니에요. 더 알맞은 대답이 초록색으로 표시돼요.",
+"Chọn câu đáp":"대답 고르기",
+"Chọn tình huống khác":"다른 상황 선택",
+"Gần rồi! Nghe lại mẫu rồi thử thêm lần nữa.":"거의 다 왔어요! 예시를 다시 듣고 한 번 더 해 보세요.",
+"Hiện chữ":"텍스트 보기",
+"Không dùng được mic – chuyển sang nghe và đọc theo.":"마이크를 사용할 수 없습니다. 듣기 및 읽기로 전환됩니다.",
+"Không tải được hội thoại. Thử lại sau.":"대화를 불러오지 못했어요. 나중에 다시 시도해 주세요.",
+"Lượt {n}/{m}":"{n}/{m}번째 차례",
+"Nghe rồi chọn câu đáp hợp lý nhất.":"듣고 가장 알맞은 대답을 고르세요.",
+"Nói câu đúng":"정답 대답 말하기",
+"Nói theo ngay bây giờ…":"지금 함께 이야기해 보세요…",
+"Rất tốt – nghe tự nhiên!":"아주 좋아요. 자연스럽게 들렸어요!",
+"Xong hội thoại!":"대화 완료!",
+"Đã nói {n} câu":"{n}문장 말했어요",
+"Đúng rồi!":"정답!",
+"Ẩn chữ":"글 숨기기",
+});
+})(typeof self !== 'undefined' ? self : this);
