@@ -1,0 +1,28 @@
+/* UI id – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["id"] = Object.assign(D["id"] || {}, {
+"Cao nhất: {s}/160":"Terbaik: {s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"Pilih semua kata yang merupakan kata bahasa Inggris asli. Kata palsu terlihat seperti bahasa Inggris tetapi tidak punya arti.",
+"Các loại câu còn lại sẽ được thêm dần.":"Jenis soal lainnya akan ditambahkan bertahap.",
+"DET – nghe và gõ lại câu":"DET – dengarkan dan ketik kalimat",
+"DET – từ này có thật không: {w}":"DET – apakah ini kata asli: {w}",
+"Gõ câu bạn nghe được…":"Ketik kalimat yang Anda dengar…",
+"Hết lượt nghe":"Putaran habis",
+"Luyện Duolingo English Test":"Latihan Duolingo English Test",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"Dengarkan kalimatnya, lalu ketik persis apa yang Anda dengar.",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"Dengarkan lalu ketik kalimatnya – 5 kalimat, tingkat kesulitan otomatis.",
+"Nghe lại ({n})":"Dengar lagi ({n})",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"Bedakan kata bahasa Inggris asli dan palsu – 3 ronde, tingkat kesulitan otomatis.",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"Fitur ini masih diuji dan belum dibuka untuk semua orang.",
+"Tốt – vòng sau khó hơn":"Bagus – ronde berikutnya lebih sulit",
+"Từ giả (không có trong tiếng Anh)":"Kata palsu (tidak ada dalam bahasa Inggris)",
+"Từ thật":"Kata asli",
+"Vòng sau sẽ dễ hơn một chút":"Ronde berikutnya akan sedikit lebih mudah",
+"Vòng {i}/{n}":"Ronde {i}/{n}",
+"Về trang Luyện DET":"Kembali ke latihan DET",
+"Về trang Luyện thi":"Kembali ke latihan ujian",
+"{r}/{n} câu đúng":"{r}/{n} kalimat benar",
+"{r}/{n} từ phân loại đúng":"{r}/{n} kata diklasifikasikan dengan benar",
+"Điểm ước tính: {s}/160":"Perkiraan skor: {s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"Soal buatan sendiri yang menyesuaikan level Anda – hanya sebagai acuan, bukan skor resmi Duolingo.",
+});
+})(typeof self !== 'undefined' ? self : this);

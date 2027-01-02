@@ -1,0 +1,28 @@
+/* UI fr – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["fr"] = Object.assign(D["fr"] || {}, {
+"Cao nhất: {s}/160":"Meilleur : {s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"Sélectionnez tous les mots qui existent vraiment en anglais. Les faux mots ressemblent à de l’anglais mais n’ont aucun sens.",
+"Các loại câu còn lại sẽ được thêm dần.":"D’autres types de questions seront ajoutés progressivement.",
+"DET – nghe và gõ lại câu":"DET – écoutez et tapez la phrase",
+"DET – từ này có thật không: {w}":"DET – ce mot existe-t-il : {w}",
+"Gõ câu bạn nghe được…":"Tapez la phrase que vous entendez…",
+"Hết lượt nghe":"Plus d’écoutes",
+"Luyện Duolingo English Test":"Entraînement au Duolingo English Test",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"Écoutez la phrase, puis tapez exactement ce que vous entendez.",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"Écoutez et tapez la phrase : 5 phrases, difficulté automatique.",
+"Nghe lại ({n})":"Réécouter ({n})",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"Distinguez les vrais mots anglais des faux : 3 manches, difficulté automatique.",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"Cette fonction est en test et n’est pas encore ouverte à tous.",
+"Tốt – vòng sau khó hơn":"Bien : la manche suivante est plus difficile",
+"Từ giả (không có trong tiếng Anh)":"Faux mot (n’existe pas en anglais)",
+"Từ thật":"Mot réel",
+"Vòng sau sẽ dễ hơn một chút":"La manche suivante sera un peu plus facile",
+"Vòng {i}/{n}":"Manche {i}/{n}",
+"Về trang Luyện DET":"Retour à l’entraînement DET",
+"Về trang Luyện thi":"Retour à la préparation aux examens",
+"{r}/{n} câu đúng":"{r}/{n} phrases correctes",
+"{r}/{n} từ phân loại đúng":"{r}/{n} mots classés correctement",
+"Điểm ước tính: {s}/160":"Score estimé : {s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"Questions originales qui s’adaptent à votre niveau : à titre indicatif, ce n’est pas un score officiel Duolingo.",
+});
+})(typeof self !== 'undefined' ? self : this);

@@ -1,0 +1,28 @@
+/* UI es – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["es"] = Object.assign(D["es"] || {}, {
+"Cao nhất: {s}/160":"Mejor: {s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"Selecciona todas las palabras que sean palabras reales del inglés. Las falsas parecen inglesas pero no significan nada.",
+"Các loại câu còn lại sẽ được thêm dần.":"Iremos añadiendo más tipos de preguntas.",
+"DET – nghe và gõ lại câu":"DET – escucha y escribe la frase",
+"DET – từ này có thật không: {w}":"DET – ¿es una palabra real?: {w}",
+"Gõ câu bạn nghe được…":"Escribe la frase que oyes…",
+"Hết lượt nghe":"Sin reproducciones",
+"Luyện Duolingo English Test":"Práctica del Duolingo English Test",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"Escucha la frase y escribe exactamente lo que oigas.",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"Escucha y escribe la frase: 5 frases, dificultad automática.",
+"Nghe lại ({n})":"Escuchar de nuevo ({n})",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"Distingue palabras reales del inglés de las falsas: 3 rondas, dificultad automática.",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"Esta función está en pruebas y aún no está abierta a todos.",
+"Tốt – vòng sau khó hơn":"Bien: la siguiente ronda es más difícil",
+"Từ giả (không có trong tiếng Anh)":"Palabra falsa (no existe en inglés)",
+"Từ thật":"Palabra real",
+"Vòng sau sẽ dễ hơn một chút":"La siguiente ronda será un poco más fácil",
+"Vòng {i}/{n}":"Ronda {i}/{n}",
+"Về trang Luyện DET":"Volver a la práctica de DET",
+"Về trang Luyện thi":"Volver a la preparación de exámenes",
+"{r}/{n} câu đúng":"{r}/{n} frases correctas",
+"{r}/{n} từ phân loại đúng":"{r}/{n} palabras clasificadas correctamente",
+"Điểm ước tính: {s}/160":"Puntuación estimada: {s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"Preguntas propias que se adaptan a tu nivel: solo orientativo, no es una puntuación oficial de Duolingo.",
+});
+})(typeof self !== 'undefined' ? self : this);

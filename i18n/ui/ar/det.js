@@ -1,0 +1,28 @@
+/* UI ar – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ar"] = Object.assign(D["ar"] || {}, {
+"Cao nhất: {s}/160":"الأفضل: {s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"اختر كل الكلمات التي هي كلمات إنجليزية حقيقية. الكلمات المزيفة تبدو إنجليزية لكن لا معنى لها.",
+"Các loại câu còn lại sẽ được thêm dần.":"ستُضاف أنواع الأسئلة الأخرى تدريجيًا.",
+"DET – nghe và gõ lại câu":"DET – استمع واكتب الجملة",
+"DET – từ này có thật không: {w}":"DET – هل هذه كلمة حقيقية: {w}",
+"Gõ câu bạn nghe được…":"اكتب الجملة التي سمعتها…",
+"Hết lượt nghe":"انتهت مرات الاستماع",
+"Luyện Duolingo English Test":"التدرّب على اختبار Duolingo English Test",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"استمع إلى الجملة ثم اكتب ما سمعته بالضبط.",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"استمع واكتب الجملة – 5 جمل وصعوبة تتكيّف تلقائيًا.",
+"Nghe lại ({n})":"استمع مرة أخرى ({n})",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"ميّز الكلمات الإنجليزية الحقيقية من المزيفة – 3 جولات وصعوبة تتكيّف تلقائيًا.",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"هذه الميزة قيد التجربة وليست متاحة للجميع بعد.",
+"Tốt – vòng sau khó hơn":"جيد – الجولة التالية أصعب",
+"Từ giả (không có trong tiếng Anh)":"كلمة مزيفة (غير موجودة في الإنجليزية)",
+"Từ thật":"كلمة حقيقية",
+"Vòng sau sẽ dễ hơn một chút":"ستكون الجولة التالية أسهل قليلًا",
+"Vòng {i}/{n}":"الجولة {i}/{n}",
+"Về trang Luyện DET":"العودة إلى تدريب DET",
+"Về trang Luyện thi":"العودة إلى التدرّب على الاختبارات",
+"{r}/{n} câu đúng":"{r}/{n} جمل صحيحة",
+"{r}/{n} từ phân loại đúng":"تم تصنيف {r}/{n} كلمة بشكل صحيح",
+"Điểm ước tính: {s}/160":"الدرجة التقديرية: {s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"أسئلة من إعدادنا تتكيّف مع مستواك – للاستئناس فقط وليست درجة رسمية من Duolingo.",
+});
+})(typeof self !== 'undefined' ? self : this);

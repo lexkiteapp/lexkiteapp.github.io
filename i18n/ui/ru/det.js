@@ -1,0 +1,28 @@
+/* UI ru – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ru"] = Object.assign(D["ru"] || {}, {
+"Cao nhất: {s}/160":"Лучший: {s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"Выберите все слова, которые существуют в английском. Ненастоящие слова выглядят как английские, но ничего не значат.",
+"Các loại câu còn lại sẽ được thêm dần.":"Остальные типы заданий будут добавляться постепенно.",
+"DET – nghe và gõ lại câu":"DET – прослушайте и напечатайте предложение",
+"DET – từ này có thật không: {w}":"DET – существует ли это слово: {w}",
+"Gõ câu bạn nghe được…":"Введите услышанное предложение…",
+"Hết lượt nghe":"Прослушивания закончились",
+"Luyện Duolingo English Test":"Подготовка к Duolingo English Test",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"Прослушайте предложение и введите ровно то, что услышали.",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"Слушайте и печатайте предложения – 5 предложений, сложность подстраивается.",
+"Nghe lại ({n})":"Прослушать ещё раз ({n})",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"Отличайте настоящие английские слова от выдуманных – 3 раунда, сложность подстраивается.",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"Эта функция тестируется и пока доступна не всем.",
+"Tốt – vòng sau khó hơn":"Хорошо – следующий раунд сложнее",
+"Từ giả (không có trong tiếng Anh)":"Выдуманное слово (в английском нет)",
+"Từ thật":"Настоящее слово",
+"Vòng sau sẽ dễ hơn một chút":"Следующий раунд будет немного проще",
+"Vòng {i}/{n}":"Раунд {i}/{n}",
+"Về trang Luyện DET":"Назад к практике DET",
+"Về trang Luyện thi":"Назад к подготовке к экзаменам",
+"{r}/{n} câu đúng":"Верно предложений: {r}/{n}",
+"{r}/{n} từ phân loại đúng":"Верно определено слов: {r}/{n}",
+"Điểm ước tính: {s}/160":"Ориентировочный балл: {s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"Собственные задания, подстраивающиеся под ваш уровень, – только для ориентира, это не официальный балл Duolingo.",
+});
+})(typeof self !== 'undefined' ? self : this);

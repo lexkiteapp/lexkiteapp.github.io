@@ -1,0 +1,28 @@
+/* UI tr – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["tr"] = Object.assign(D["tr"] || {}, {
+"Cao nhất: {s}/160":"En iyi: {s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"Gerçek İngilizce olan tüm kelimeleri seçin. Sahte kelimeler İngilizce gibi görünür ama anlamı yoktur.",
+"Các loại câu còn lại sẽ được thêm dần.":"Diğer soru türleri zamanla eklenecek.",
+"DET – nghe và gõ lại câu":"DET – cümleyi dinleyip yazın",
+"DET – từ này có thật không: {w}":"DET – gerçek bir kelime mi: {w}",
+"Gõ câu bạn nghe được…":"Duyduğunuz cümleyi yazın…",
+"Hết lượt nghe":"Dinleme hakkı bitti",
+"Luyện Duolingo English Test":"Duolingo English Test çalışması",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"Cümleyi dinleyin ve duyduğunuzu aynen yazın.",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"Cümleyi dinleyip yazın – 5 cümle, zorluk otomatik ayarlanır.",
+"Nghe lại ({n})":"Tekrar dinle ({n})",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"Gerçek ve sahte İngilizce kelimeleri ayırt edin – 3 tur, zorluk otomatik ayarlanır.",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"Bu özellik test aşamasında ve henüz herkese açık değil.",
+"Tốt – vòng sau khó hơn":"İyi – sonraki tur daha zor",
+"Từ giả (không có trong tiếng Anh)":"Sahte kelime (İngilizcede yok)",
+"Từ thật":"Gerçek kelime",
+"Vòng sau sẽ dễ hơn một chút":"Sonraki tur biraz daha kolay olacak",
+"Vòng {i}/{n}":"Tur {i}/{n}",
+"Về trang Luyện DET":"DET çalışmasına dön",
+"Về trang Luyện thi":"Sınav çalışmasına dön",
+"{r}/{n} câu đúng":"{r}/{n} cümle doğru",
+"{r}/{n} từ phân loại đúng":"{r}/{n} kelime doğru sınıflandırıldı",
+"Điểm ước tính: {s}/160":"Tahmini puan: {s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"Kendi hazırladığımız, seviyenize uyum sağlayan sorular – yalnızca bilgi amaçlıdır, resmî Duolingo puanı değildir.",
+});
+})(typeof self !== 'undefined' ? self : this);

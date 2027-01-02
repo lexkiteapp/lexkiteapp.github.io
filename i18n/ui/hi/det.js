@@ -1,0 +1,28 @@
+/* UI hi – det (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
+(function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["hi"] = Object.assign(D["hi"] || {}, {
+"Cao nhất: {s}/160":"सर्वश्रेष्ठ: {s}/160",
+"Chọn tất cả những từ là từ tiếng Anh thật. Từ giả nhìn giống tiếng Anh nhưng không có nghĩa.":"वे सभी शब्द चुनें जो असली अंग्रेज़ी शब्द हैं। नकली शब्द अंग्रेज़ी जैसे दिखते हैं पर उनका कोई अर्थ नहीं होता।",
+"Các loại câu còn lại sẽ được thêm dần.":"बाकी प्रश्न-प्रकार धीरे-धीरे जोड़े जाएँगे।",
+"DET – nghe và gõ lại câu":"DET – वाक्य सुनकर टाइप करें",
+"DET – từ này có thật không: {w}":"DET – क्या यह असली शब्द है: {w}",
+"Gõ câu bạn nghe được…":"जो वाक्य सुना वह टाइप करें…",
+"Hết lượt nghe":"सुनने के मौके खत्म",
+"Luyện Duolingo English Test":"Duolingo English Test अभ्यास",
+"Nghe câu rồi gõ lại đúng những gì bạn nghe được.":"वाक्य सुनें और जो सुनाई दे ठीक वही टाइप करें।",
+"Nghe câu rồi gõ lại – 5 câu, độ khó tự điều chỉnh.":"वाक्य सुनकर टाइप करें – 5 वाक्य, कठिनाई अपने आप बदलती है।",
+"Nghe lại ({n})":"फिर सुनें ({n})",
+"Phân biệt từ tiếng Anh thật và từ giả – 3 vòng, độ khó tự điều chỉnh.":"असली और नकली अंग्रेज़ी शब्द पहचानें – 3 राउंड, कठिनाई अपने आप बदलती है।",
+"Tính năng đang thử nghiệm, chưa mở cho mọi người.":"यह सुविधा परीक्षण में है और अभी सभी के लिए खुली नहीं है।",
+"Tốt – vòng sau khó hơn":"बढ़िया – अगला राउंड कठिन होगा",
+"Từ giả (không có trong tiếng Anh)":"नकली शब्द (अंग्रेज़ी में नहीं है)",
+"Từ thật":"असली शब्द",
+"Vòng sau sẽ dễ hơn một chút":"अगला राउंड थोड़ा आसान होगा",
+"Vòng {i}/{n}":"राउंड {i}/{n}",
+"Về trang Luyện DET":"DET अभ्यास पर लौटें",
+"Về trang Luyện thi":"परीक्षा अभ्यास पर लौटें",
+"{r}/{n} câu đúng":"{r}/{n} वाक्य सही",
+"{r}/{n} từ phân loại đúng":"{r}/{n} शब्द सही वर्गीकृत",
+"Điểm ước tính: {s}/160":"अनुमानित स्कोर: {s}/160",
+"Đề tự soạn, thích ứng theo năng lực – chỉ để tham khảo, không phải điểm chính thức của Duolingo.":"हमारे अपने प्रश्न जो आपके स्तर के अनुसार बदलते हैं – केवल संदर्भ के लिए, Duolingo का आधिकारिक स्कोर नहीं।",
+});
+})(typeof self !== 'undefined' ? self : this);
