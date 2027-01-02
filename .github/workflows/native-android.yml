@@ -64,6 +64,7 @@ jobs:
           restore-keys: robolectric-${{ runner.os }}-
       - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4.4.3
         with: { gradle-version: '8.14.3' }
+      # 21/12: #4711–#4714 đỏ riêng `android` do tải plugin/artifact Gradle (roborazzi, robolectric) lỗi mạng → thử lại ≤ 3 lần (20 s, 60 s) CHỈ khi log khớp mẫu mạng; lỗi test/ảnh lệch vẫn đỏ ngay (scripts/ci/net-retry.sh NET_RETRY_EXTRA)
       - name: Test (chuẩn + snapshot)
         working-directory: native/android
         run: |
@@ -73,17 +74,17 @@ jobs:
             echo "::warning::Ảnh snapshot chuẩn $N/631 → ghi ảnh thiếu rồi kiểm lại; tải artifact native-android-snapshots, chạy node scripts/native/pull-baselines.mjs --push rồi commit native/snapshots.lock.json"
             KEEP="$RUNNER_TEMP/keep"; mkdir -p "$KEEP"
             [ "$LX_IN1" = "true" ] || cp app/src/test/snapshots/*.png "$KEEP/" 2>/dev/null || true
-            gradle --no-daemon -q :app:recordRoborazziDebug
+            NET_RETRY_EXTRA='Could not (GET|HEAD|download)|Could not resolve (all|com\.|org\.|io\.|androidx)|Failed to fetch maven artifact|Read timed out|PluginResolutionException|Connection refused|Remote host terminated' NET_RETRY_SLEEPS='20 60' bash scripts/ci/net-retry.sh gradle --no-daemon -q :app:recordRoborazziDebug
             cp "$KEEP"/*.png app/src/test/snapshots/ 2>/dev/null || true
           fi
-          gradle --no-daemon :app:verifyRoborazziDebug
+          NET_RETRY_EXTRA='Could not (GET|HEAD|download)|Could not resolve (all|com\.|org\.|io\.|androidx)|Failed to fetch maven artifact|Read timed out|PluginResolutionException|Connection refused|Remote host terminated' NET_RETRY_SLEEPS='20 60' bash scripts/ci/net-retry.sh gradle --no-daemon :app:verifyRoborazziDebug
           test "$(ls app/src/test/snapshots/*.png | wc -l)" -ge 497 || { echo "::error::thiếu ảnh snapshot"; exit 1; }
         env:
           LX_IN1: ${{ inputs.record }}
       - name: Build APK debug + release (R8 + shrink, không ký, không tải mapping)
         working-directory: native/android
         env: { LEXKITE_CRASHLYTICS_UPLOAD: '0' }
-        run: gradle --no-daemon :app:assembleDebug :app:assembleRelease && ls -la app/build/outputs/apk/debug/ app/build/outputs/apk/release/
+        run: NET_RETRY_EXTRA='Could not (GET|HEAD|download)|Could not resolve (all|com\.|org\.|io\.|androidx)|Failed to fetch maven artifact|Read timed out|PluginResolutionException|Connection refused|Remote host terminated' NET_RETRY_SLEEPS='20 60' bash scripts/ci/net-retry.sh gradle --no-daemon :app:assembleDebug :app:assembleRelease && ls -la app/build/outputs/apk/debug/ app/build/outputs/apk/release/
       - uses: actions/upload-artifact@v4
         if: always()
         with:
