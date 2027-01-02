@@ -49,16 +49,18 @@
       return;
     }
     const list = all.filter(u => u.kind === kind);
-    let i = 0;
+    let i = 0, over = false, clk = null; // ⏱ Mini-test 10 phút (#/rtype/<dạng>?mini=10, docs/specs/exam-mini-test-srs.md): một đồng hồ ExamClock cho cả phiên, hết giờ tự nộp, câu sai vào Sổ lỗi sai
+    const mini = /[?&]mini=10\b/.test(location.hash) && !!window.ExamClock; if (mini) ExamClock.clear('mini10');
     const show = () => {
       if (i >= list.length) { view.innerHTML = `<div class="study-wrap"><div class="card celebrate empty"><div class="em" data-lkbd="perfect_lesson" data-s="72" aria-hidden="true">🎉</div><h2>${t('Đã làm hết dạng “{k}”', { k: esc(KIND()[kind][1]) })}</h2><div class="row center"><a class="btn primary" href="#/rtype">${t('Chọn dạng khác')}</a><a class="btn" href="#/mock">${t('Thi thử đầy đủ')}</a></div></div></div>`; App.need('badges').then(() => window.LKBadge && LKBadge.hydrate(view), () => {}); return; }
       const u = list[i], ex = (window.READ_EXPLAIN || {})[u.t.id] || {};
-      view.innerHTML = `<a href="#/rtype" class="small">← ${t('Các dạng câu hỏi')}</a>
+      view.innerHTML = `${mini ? '<div id="miniClk"></div>' : ''}<a href="#/rtype" class="small">← ${t('Các dạng câu hỏi')}</a>
         <div class="row between" style="margin:.5rem 0"><h2 style="margin:0">${KIND()[kind][0]} ${esc(KIND()[kind][1])}</h2><span class="chip">${t('Nhóm {i}/{n}', { i: i + 1, n: list.length })}</span></div>
         ${window.QT ? `<div style="margin-bottom:.8rem">${QT.box(QT.kindOf(u.g), true)}</div>` : `<div class="tip small" style="margin-bottom:.8rem">💡 ${esc(KIND()[kind][2])}</div>`}
         <div class="mk-read"><div class="card mk-pass"><h3 style="margin-top:0">${esc(u.p.title)}</h3>${u.p.paras.map(x => `<p data-para="${esc(x.k)}"><b class="mk-pk">${esc(x.k)}</b> ${esc(x.t)}</p>`).join('')}</div>
         <div class="card mk-qs" id="rq">${QE.questionsHtml({ groups: [u.g] })}<div class="row" style="margin-top:1rem"><button class="btn primary" id="rSub">${t('Kiểm tra')}</button><button class="btn" id="rNext" hidden>${t('Nhóm tiếp')} →</button></div><div id="rRes" style="margin-top:.8rem"></div></div></div>`;
       QE.bind($('#rq'));
+      if (mini) { if (clk) clk.stop(); clk = ExamClock.mount($('#miniClk'), { key: 'mini10', secs: 600, fresh: i === 0, name: t('Mini-test 10 phút'), onEnd: () => { over = true; toast(t('Hết 10 phút – bài đã được tự nộp')); const b = $('#rSub'); if (b && !b.hidden) b.click(); } }); }
       $('#rSub').onclick = async () => {
         const res = QE.collect({ groups: [u.g] }, $('#rq'));
         const mark = n => { const r = res[n]; if (!r || !r.cue) return; const pEl = $$('.mk-pass p').find(x => x.textContent.includes(r.cue)); if (pEl) { pEl.innerHTML = pEl.innerHTML.replace(esc(r.cue), `<mark class="uhl">${esc(r.cue)}</mark>`); pEl.scrollIntoView({ block: 'center', behavior: 'smooth' }); } };
@@ -73,7 +75,7 @@
         $('#rRes').innerHTML = `<div class="feedback ${right / tot >= 0.75 ? 'ok' : 'no'}" style="position:static">${t('<b>{r}/{n} câu đúng</b> · tỉ lệ tích lũy dạng này: {p}%', { r: right, n: tot, p: Math.round(state.game.rtype[kind].r / state.game.rtype[kind].t * 100) })}</div>`;
         $('#rSub').hidden = true; $('#rNext').hidden = false;
       };
-      $('#rNext').onclick = () => { i++; show(); window.scrollTo({ top: 0 }); };
+      $('#rNext').onclick = () => { if (over) { if (clk) clk.stop(); location.hash = '#/qstats'; return; } i++; show(); window.scrollTo({ top: 0 }); };
     };
     show();
   };

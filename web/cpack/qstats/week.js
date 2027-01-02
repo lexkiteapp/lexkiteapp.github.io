@@ -13,8 +13,9 @@
   };
   // Dạng yếu nhất (đã làm ≥3 câu, <75% đúng) trong mọi kỹ năng → thẻ đầu trang với nút ôn 10 phút
   const weakest = () => { let w; for (const [key, v] of Object.entries(((g.App.state.game || {}).qstat) || {})) { const [sk, k] = key.split(':'); if (!g.QT.SKILL()[sk] || v.t < 3 || v.r / v.t >= .75) continue; if (!w || v.r / v.t < w.v.r / w.v.t) w = { sk, k, v }; } return w; };
+  const rt = w => w.sk === 'ir' && /^#\/rtype\//.test(g.QT.practiceLink(w.sk, w.k)); // Reading theo dạng: đồng hồ ExamClock trong bài (rtype.js ?mini=10, hết giờ tự nộp); kỹ năng khác: chip nổi như cũ
   const card = () => { const w = weakest(); if (!w) return ''; const p = Math.round(w.v.r / w.v.t * 100), N = g.QT.NAME;
-    return `<div class="card" style="margin-bottom:1rem"><h3 style="margin:0">⏱ ${t('Ôn 10 phút: dạng yếu nhất của bạn')}</h3><p class="small"><span translate="no">${esc(g.QT.SKILL()[w.sk][1])} · ${esc(N[w.k] || w.k)}</span> – ${t('đúng {p}% ({n} câu). Dành 10 phút luyện riêng dạng này.', { p, n: w.v.t })}</p><a class="btn" data-mini href="${g.QT.practiceLink(w.sk, w.k)}">${t('Bắt đầu ôn 10 phút')}</a></div>`; };
+    return `<div class="card" style="margin-bottom:1rem"><h3 style="margin:0">⏱ ${t('Ôn 10 phút: dạng yếu nhất của bạn')}</h3><p class="small"><span translate="no">${esc(g.QT.SKILL()[w.sk][1])} · ${esc(N[w.k] || w.k)}</span> – ${t('đúng {p}% ({n} câu). Dành 10 phút luyện riêng dạng này.', { p, n: w.v.t })}</p><a class="btn" ${rt(w) ? '' : 'data-mini '}href="${g.QT.practiceLink(w.sk, w.k)}${rt(w) ? '?mini=10' : ''}">${t('Bắt đầu ôn 10 phút')}</a></div>`; };
   // Đồng hồ 10 phút: chip nổi ở body (sống qua các route SPA), không âm thanh/không ép; hết giờ chỉ hiện lời nhắn + link xem tiến bộ
   const mini = () => { const old = document.getElementById('qsMini'); if (old) old.remove(); const end = Date.now() + 6e5, el = document.createElement('div'); el.id = 'qsMini'; el.className = 'qs-mini';
     el.innerHTML = `<b>⏱ <span id="qsMiniT">10:00</span></b><button type="button" aria-label="${esc(t('Dừng đếm giờ'))}">✕</button>`; document.body.appendChild(el);

@@ -58,4 +58,6 @@
 "Bắt đầu ôn 10 phút": "Start a 10-minute review",
 "Dừng đếm giờ": "Stop the timer",
 "Hết 10 phút! Xem tiến bộ của bạn": "10 minutes are up! See your progress",
+"Mini-test 10 phút": "10-minute mini-test",
+"Hết 10 phút – bài đã được tự nộp": "10 minutes are up – your answers were submitted",
 }); })(typeof self !== 'undefined' ? self : this);
