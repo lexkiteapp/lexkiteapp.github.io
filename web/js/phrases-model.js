@@ -39,7 +39,7 @@
 
   routes.model = function (id) {
     const m = (window.MODELS || []).find(x => x.id === id);
-    if (!m) { view.innerHTML = `<div class="card empty"><div class="em">${UI.icon('file-text')}</div>${t('Chưa có bài mẫu này.')}</div>`; return; }
+    if (!m) { view.innerHTML = `<div class="card empty"><div class="em">${UI.icon('file-text')}</div>${t('Chưa có bài mẫu này.')}<div style="margin-top:1rem"><a class="btn ghost back" href="#/skills">← ${t('Quay lại')}</a></div></div>`; return; }
     const p2 = m.task === 2 ? (window.WRITE_PROMPTS || []).find(p => p.id === m.ref) : null;
     const d1 = m.task === 1 && App.task1 ? App.task1.SETS.find(x => x.id === m.ref) : null;
     const gl = m.task === 'gt' ? (window.GT_LETTERS || []).find(x => x.id === m.ref) : null; // IELTS General – viết thư
