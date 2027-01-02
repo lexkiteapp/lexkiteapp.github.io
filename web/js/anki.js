@@ -437,16 +437,17 @@ hr#answer{border:0;height:0;margin:0}
     try { for (const d of Object.values(JSON.parse(col.decks || '{}'))) decks[d.id] = d.name; } catch (e) { /* bỏ qua */ }
     if (!Object.keys(decks).length && tables.includes('decks')) for (const d of db.rows('decks')) decks[d.id] = String(d.name || '').replace(/\x1f/g, '::');
     const deckOfNote = {};
-    for (const c of db.rows('cards') || []) if (deckOfNote[c.nid] == null) deckOfNote[c.nid] = c.odid || c.did;
+    const schOfNote = {};
+    for (const c of db.rows('cards') || []) if (deckOfNote[c.nid] == null) { deckOfNote[c.nid] = c.odid || c.did; schOfNote[c.nid] = { type: c.type, due: c.due, ivl: c.ivl, reps: c.reps, lapses: c.lapses, factor: c.factor, data: c.data }; }
     // Kiểu ghi chú phổ biến nhất → cột cho bước ghép
     const cnt = {}; for (const n of notes) cnt[n.mid] = (cnt[n.mid] || 0) + 1;
     const mainMid = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a])[0];
     const deckCnt = {}; for (const n of notes) { const dn = decks[deckOfNote[n.id]]; if (dn) deckCnt[dn] = (deckCnt[dn] || 0) + 1; }
     const deck = Object.keys(deckCnt).sort((a, b) => deckCnt[b] - deckCnt[a]).filter(d => d !== 'Default')[0] || '';
-    const rows = notes.map(n => ({ cells: String(n.flds || '').split('\x1f'), tags: String(n.tags || '').trim().split(/\s+/).filter(Boolean), deck: decks[deckOfNote[n.id]] || '' }));
+    const rows = notes.map(n => ({ cells: String(n.flds || '').split('\x1f'), tags: String(n.tags || '').trim().split(/\s+/).filter(Boolean), deck: decks[deckOfNote[n.id]] || '', sch: schOfNote[n.id] }));
     const fields = (models[mainMid] || {}).fields || [];
     const width = Math.max(fields.length, ...rows.slice(0, 500).map(r => r.cells.length), 0);
-    return { kind: 'apkg', deck, html: true, columns: Array.from({ length: width }, (_, i) => fields[i] || ''), tagsIdx: -1, rows, models: Object.values(models).map(m => m.name), media: z.has('media') };
+    return { kind: 'apkg', deck, html: true, columns: Array.from({ length: width }, (_, i) => fields[i] || ''), tagsIdx: -1, crt: +col.crt || 0, rows, models: Object.values(models).map(m => m.name), media: z.has('media') };
   }
 
   // Đoán cột: từ / nghĩa / ví dụ / phiên âm
@@ -465,8 +466,18 @@ hr#answer{border:0;height:0;margin:0}
     return { word, mean, ex, ipa };
   }
 
+  // Lịch ôn của Anki → trạng thái FSRS của Lexkite. Chỉ khi thẻ đã vào ôn (type 2) VÀ có trạng thái nhớ FSRS (data {s,d}: do Lexkite xuất hoặc Anki bật FSRS); khác → null (thẻ mới như cũ).
+  function schedToSrs(sch, crt, now) {
+    if (!sch || sch.type !== 2 || !(crt > 0)) return null;
+    let m; try { m = JSON.parse(sch.data || ''); } catch (e) { return null; }
+    if (!m || !(m.s > 0 && m.s < 36500) || !(m.d >= 1 && m.d <= 10) || !Number.isFinite(sch.due)) return null;
+    const lapses = Math.max(0, Math.min(999, sch.lapses | 0)), left = Math.max(-3650, Math.min(3650, sch.due - Math.floor((now / 1000 - crt - 4 * 3600) / 86400))), ivl = Math.max(1, Math.min(3650, sch.ivl | 0 || Math.round(m.s)));
+    const due = now + left * DAY;
+    return { reps: Math.max(1, (sch.reps | 0) - lapses), lapses, S: m.s, D: m.d, interval: ivl, due, last: Math.min(now, due - ivl * DAY), step: 0, ef: Math.min(3.1, Math.max(1.3, (+sch.factor || 2500) / 1000)) };
+  }
+
   // Lập danh sách thẻ sẽ nhập (chia lô, nhường luồng chính, hủy được). existing: Set khóa từ đã có.
-  async function planImport(set, map, { existing = new Set(), keyOf = s => s.toLowerCase().replace(/\s+/g, ' ').trim(), chunk = 500, onProgress, isCancelled, limit = 20000 } = {}) {
+  async function planImport(set, map, { now = Date.now(), existing = new Set(), keyOf = s => s.toLowerCase().replace(/\s+/g, ' ').trim(), chunk = 500, onProgress, isCancelled, limit = 20000 } = {}) {
     const out = [], seen = new Set(); let dup = 0, invalid = 0, i = 0;
     const cell = (r, k) => k >= 0 && k < r.cells.length ? (set.html ? htmlToText(r.cells[k]) : htmlToText(String(r.cells[k]).replace(/</g, '&lt;'))) : '';
     for (const r of set.rows) {
@@ -478,12 +489,13 @@ hr#answer{border:0;height:0;margin:0}
       if (existing.has(key) || seen.has(key)) { dup++; continue; }
       if (out.length >= limit) { invalid++; continue; }
       seen.add(key);
-      out.push({ word, key, meaning: cell(r, map.mean).slice(0, 300), ex: cell(r, map.ex).slice(0, 400), ipa: cell(r, map.ipa).slice(0, 80), tags: r.tags || [] });
+      out.push({ word, key, meaning: cell(r, map.mean).slice(0, 300), ex: cell(r, map.ex).slice(0, 400), ipa: cell(r, map.ipa).slice(0, 80), tags: r.tags || [], sch: r.sch ? schedToSrs(r.sch, set.crt, now) : null });
     }
     if (onProgress) onProgress(1);
     return { cancelled: false, entries: out, dup, invalid };
   }
 
+  const keepSch = () => { try { return JSON.parse(localStorage.getItem('lk.cfg') || '{}').v.ankiKeep !== '0'; } catch (e) { return true; } };
   let zstdP = null;
   const loadZstd = () => zstdP || (zstdP = g.fzstd ? Promise.resolve(g.fzstd)
     : typeof document === 'undefined' && typeof require === 'function' ? Promise.resolve(require(__dirname + '/vendor/fzstd.js'))
@@ -496,7 +508,7 @@ hr#answer{border:0;height:0;margin:0}
     return parseDelimited(await file.text());
   }
 
-  const AnkiKit = { crc32, zipWrite, zipOpen, sqliteWrite, sqliteOpen, htmlToText, decodeEntities, escHtml, parseDelimited, parseApkg, parseFile, guessMap, planImport, buildApkg, buildAnkiText, buildCsv, ankiSched, ankiDay, guidOf, MODEL_ID, FIELDS, CRT_BACK };
+  const AnkiKit = { crc32, zipWrite, zipOpen, sqliteWrite, sqliteOpen, htmlToText, decodeEntities, escHtml, parseDelimited, parseApkg, parseFile, guessMap, planImport, schedToSrs, buildApkg, buildAnkiText, buildCsv, ankiSched, ankiDay, guidOf, MODEL_ID, FIELDS, CRT_BACK };
   g.AnkiKit = AnkiKit;
   if (typeof module !== 'undefined' && module.exports) module.exports = AnkiKit;
   if (typeof document === 'undefined' || !g.UI) return;
@@ -758,6 +770,7 @@ hr#answer{border:0;height:0;margin:0}
         if (!L && !entry.ipa) delete entry.ipa;
         const card = C.make(entry, { deck, added: now - list.length + i, note: L && e.meaning ? e.meaning : '' });
         if (!L && e.ex) card.ex = e.ex;
+        if (e.sch && keepSch()) card.srs = { ...card.srs, ...e.sch }; // giữ lịch ôn FSRS của bộ Anki (tắt khẩn cfg ankiKeep='0')
         map[e.key] = card; delete del[e.key];
       }
       if (cancelled()) throw err('cancel');
