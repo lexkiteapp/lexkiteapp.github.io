@@ -16,9 +16,9 @@
     return out;
   }
   /** Từ của hôm nay: ưu tiên 5 chữ, rồi 4, 6; chọn theo (ngày|nguồn) trên danh sách đã sắp → ổn định trong ngày. */
-  function pick(list, seed) {
+  function pick(list, seed, lvl = 0) {   // lvl: -1 = từ ngắn (4 chữ) trước, +1 = từ dài (6 chữ) trước, 0 = 5 chữ như cũ (độ khó thích ứng – cpack/game/adapt.js)
     const uniq = [...new Map(list.map(w => [key(w.word), w])).values()].filter(w => /^[a-z]{4,6}$/.test(key(w.word)));
-    for (const L of [5, 4, 6]) {
+    for (const L of lvl < 0 ? [4, 5, 6] : lvl > 0 ? [6, 5, 4] : [5, 4, 6]) {
       const c = uniq.filter(w => key(w.word).length === L).sort((a, b) => (key(a.word) < key(b.word) ? -1 : 1));
       if (c.length) return c[hash(seed) % c.length];
     }
@@ -97,7 +97,7 @@
     const d0 = day(), sk = 'lk.wd.' + d0 + '.' + (src || 'deck'), ls = g.localStorage;
     let S = null; try { S = JSON.parse(ls.getItem(sk) || 'null'); } catch (e) { /* bỏ qua */ }
     try { for (let i = ls.length - 1; i >= 0; i--) { const k = ls.key(i); if (k && k.indexOf('lk.wd.') === 0 && k.indexOf('lk.wd.' + d0 + '.') !== 0 && k !== 'lk.wd.stats') ls.removeItem(k); } } catch (e) { /* bỏ qua */ }
-    if (!S) { const w = pick(list, d0 + '|' + (src || 'deck')); if (!w) return emptySource(src); S = { ans: key(w.word), rows: [], hint: 0, over: 0, rewarded: 0 }; }
+    if (!S) { const w = pick(list, d0 + '|' + (src || 'deck'), g.GameAdapt ? g.GameAdapt.level('wordle', 0.4, 0.8) : 0); if (!w) return emptySource(src); S = { ans: key(w.word), rows: [], hint: 0, over: 0, rewarded: 0 }; }
     const ans = S.ans, L = ans.length, card = list.find(w => key(w.word) === ans) || { word: ans };
     const save = () => { try { ls.setItem(sk, JSON.stringify(S)); } catch (e) { /* bỏ qua */ } };
     let cur = '', busy = false, root, flipRow = -1;
@@ -173,7 +173,7 @@
       const win = S.over === 'w', tries = S.rows.length;
       let stats; try { stats = JSON.parse(ls.getItem('lk.wd.stats') || 'null'); } catch (e) { /* bỏ qua */ }
       if (!S.rewarded) {
-        S.rewarded = 1; stats = bump(stats, d0, win, tries); try { ls.setItem('lk.wd.stats', JSON.stringify(stats)); } catch (e) { /* bỏ qua */ } save();
+        S.rewarded = 1; if (g.GameAdapt) g.GameAdapt.record('wordle', win ? 1 : 0); stats = bump(stats, d0, win, tries); try { ls.setItem('lk.wd.stats', JSON.stringify(stats)); } catch (e) { /* bỏ qua */ } save();
         const xp = win ? g.Game.xpFor('game', { right: TRIES - tries + 1, total: TRIES, hints: S.hint ? 1 : 0 }) : g.Game.xpFor('game', { right: 0, total: TRIES });
         await App.reward({ quizzes: 1, wordle: 1, perfect: win && tries <= 2 ? 1 : 0, xp }); await grade(win);
         S.xp = xp; save();
