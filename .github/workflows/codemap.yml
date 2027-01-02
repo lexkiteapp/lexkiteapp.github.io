@@ -14,6 +14,8 @@ on:
       - '.github/workflows/**'
       - 'package.json'
   workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * *'   # lưới an toàn: push bị giãn cách (codemap-gap.mjs) có thể bỏ sót lượt cuối khi mã đứng yên
 concurrency: { group: codemap, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:
@@ -25,8 +27,17 @@ jobs:
         with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }   # đẩy main qua SSH khoá deploy (ruleset) – docs/CI-RUNNERS.md › required-gate
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      # 19/12 (ROADMAP-17-12 #5b): 58 commit codemap/95 giờ → push chỉ sinh lại khi commit codemap trước ≥ 4 giờ (lịch hằng ngày + chạy tay luôn sinh)
+      - name: Giãn cách (bỏ qua nếu vừa sinh < 4 giờ)
+        id: gap
+        env: { GH_TOKEN: '${{ github.token }}', EVENT: '${{ github.event_name }}', REPO: '${{ github.repository }}' }
+        run: |
+          LAST=$(curl -sf -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$REPO/commits?path=docs/codemap.json&sha=main&per_page=1" | node -e 'try{console.log(JSON.parse(require("fs").readFileSync(0,"utf8"))[0].commit.committer.date)}catch(e){}') || true
+          LAST="$LAST" node scripts/ci/codemap-gap.mjs
       - name: Sinh bản đồ
+        if: ${{ steps.gap.outputs.skip != '1' }}
         run: node scripts/codemap.mjs
       - name: Ghi vào main nếu đổi
+        if: ${{ steps.gap.outputs.skip != '1' }}
         run: |
           bash scripts/ci/push-main.sh "codemap #${{ github.run_number }}: cập nhật bản đồ mã nguồn" docs/CODEMAP.md docs/codemap.json

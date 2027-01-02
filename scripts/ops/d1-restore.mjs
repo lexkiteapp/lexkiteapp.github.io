@@ -8,7 +8,7 @@ import path from 'path';
 import { webcrypto } from 'crypto';
 import zlib from 'zlib';
 import { driveApi } from '../video/library.mjs';
-import { arg, downloadCopy, loadJson, summary, alert } from './lib.mjs';
+import { arg, downloadCopy, loadLedger, summary, alert } from './lib.mjs';
 
 const A = process.argv.slice(2), has = f => A.includes('--' + f);
 const unb64 = s => Buffer.from(s, 'base64');
@@ -42,7 +42,7 @@ async function main() {
   if (has('api')) opener = async (t, o) => (await driveApi('backup_open', { table: t, iv: o.iv, ct: o.ct })).page;
   else { const kv = process.env[arg(A, 'key-env', 'DRIVE_ENC_KEY')]; if (!kv) { console.error('Thiếu khoá: đặt biến môi trường (mặc định DRIVE_ENC_KEY) hoặc dùng --api'); process.exit(2); } opener = (t, o) => openOffline(kv, t, o); }
   if (has('latest')) {
-    const man = loadJson(path.resolve(arg(A, 'manifest', 'infra/backups/d1-main.json')), { items: [] }), it = man.items[0];
+    const man = loadLedger(path.resolve(arg(A, 'manifest', 'infra/backups/d1-main.json')), { items: [] }), it = man.items[0];
     if (!it) { console.error('Sổ chưa có bản sao lưu nào'); process.exit(2); }
     file = path.join(path.resolve(arg(A, 'out', 'out/d1-restore')), it.name);
     let ok = false; const cps = it.copies || [], first = +arg(A, 'copy', 0);
