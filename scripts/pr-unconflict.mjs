@@ -23,6 +23,7 @@ import { REGISTRIES } from './lib/fmt-registry.mjs';
 import { loadDictFile, writeSrc } from './lib/i18n-pack.mjs';
 import { writeFixed } from './lib/fixed-json.mjs';
 import { GEN_DIRS, isGenerated } from './lib/generated.mjs';
+import * as KS from './sentence-audio/keyset.mjs';
 import { ghJson, ghList, GhError } from './ci/gh-api.mjs';
 
 const REGISTRY_FILES = [...new Set(REGISTRIES.map(r => r.file))];
@@ -52,6 +53,9 @@ export const DICT_FILES = f => /^i18n\/ui\/.+\.js$/.test(f); // nguồn dịch: 
 export const ENTRY_LINE = /^\s*(\/\/.*|("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|[A-Za-z_$][\w$]*)\s*:.*,(\s*\/\/.*)?)$/;
 export const DATA_JSON = /^web\/(?:i18n\/content|packs)\/[a-z]{2,3}\.json$/; // dữ liệu dịch/nghĩa từ một dòng/ngôn ngữ (bot dịch dần, không dựng lại tất định được) → gộp 3 bên theo khóa
 export const FIXED_JSON = 'scripts/i18n-fixed.json'; // bản dịch tay: gộp 3 bên theo khóa/ngôn ngữ (scripts/lib/fixed-json.mjs)
+// 21/12: chỉ mục âm thanh (tập khóa nén Rice) + sổ trượt audio-v3 do bot ghi lên CẢ main lẫn nhánh PR ("Âm thanh: thêm giọng Kokoro cho nhánh") → mỗi lần main đổi là PR dirty (#4787/#4790/#4732 kẹt needs-rebase).
+// Gộp HỢP khóa (giải nén → hợp → nén lại bằng chính keyset.encode), sổ trượt gộp 3 bên theo khóa. Số khóa literal khác nhau giữa hai phía → null (người gỡ).
+export const KEYSET = /^web\/cpack\/audio\/(?:audio|s3)-index(?:-\d+)?\.js$/, FAIL_TSV = 'web/audio/l/v3-fail.tsv';
 export const ACTIVE_H = 24, MAX = 4;
 
 /** Kế hoạch gỡ cho danh sách tệp xung đột: null nếu có tệp ngoài danh sách tự gỡ. */
@@ -63,6 +67,8 @@ export function plan(conflicted) {
     else if (UNION.includes(f)) out.push({ f, how: 'union' });
     else if (DICT_FILES(f)) out.push({ f, how: 'dict3' });
     else if (f === FIXED_JSON) out.push({ f, how: 'json3' });
+    else if (KEYSET.test(f)) out.push({ f, how: 'keyset' });
+    else if (f === FAIL_TSV) out.push({ f, how: 'fail3' });
     else if (DATA_JSON.test(f)) out.push({ f, how: 'data3' });
     else if (ENTRY_FILES(f)) out.push({ f, how: 'entries' });
     else return null;
@@ -79,6 +85,23 @@ export function merge3(base, ours, theirs) {
     if (k in ours) out[k] = ours[k]; else delete out[k];
   }
   return out;
+}
+
+const KS_LIT = /"([A-Za-z0-9+/]*)",(\d+),(\d+)\)/g;
+/** Gộp hai bản tệp chỉ mục khóa audio (thuần): lấy cấu trúc của main (t), thay từng literal nén bằng HỢP khóa của hai phía. null nếu số literal khác nhau. */
+export function mergeKeysetText(o, t, { encode, decode }) {
+  const lo = [...o.matchAll(KS_LIT)], lt = [...t.matchAll(KS_LIT)];
+  if (!lt.length || lo.length !== lt.length) return null;
+  let i = 0;
+  return t.replace(KS_LIT, (_m, s, k, n) => { const a = lo[i++], u = new Set([...decode({ s, k: +k, n: +n }), ...decode({ s: a[1], k: +a[2], n: +a[3] })]), e = encode(u); return `"${e.s}",${e.k},${e.n})`; });
+}
+/** Gộp 3 bên sổ trượt audio-v3 (dòng đầu = tiêu đề; mỗi dòng `khóa\tlý do`): lấy main, áp khóa PR thêm/bỏ so với gốc; cùng khóa khác lý do → bản main; sắp như merge.mjs (sort mặc định). */
+export function mergeFailTsv(b, o, t) {
+  const rows = x => { const L = x.split('\n'); return { head: L[0], m: new Map(L.slice(1).filter(Boolean).map(l => [l.split('\t')[0], l])) }; };
+  const [B, O, T] = [rows(b), rows(o), rows(t)], m = new Map(T.m);
+  for (const k of O.m.keys()) if (!B.m.has(k) && !m.has(k)) m.set(k, O.m.get(k));
+  for (const k of B.m.keys()) if (!O.m.has(k)) m.delete(k);
+  return T.head + '\n' + [...m.values()].sort().join('\n') + '\n';
 }
 
 /** Gộp 3 bên i18n-fixed.json: theo khóa, rồi theo ngôn ngữ trong khóa (hai PR thêm bản dịch khác ngôn ngữ cho cùng chữ gốc vẫn gộp được). null nếu cùng sửa một ô khác nhau. */
@@ -203,6 +226,14 @@ export function applySteps(steps) {
       const nk = x => Object.keys(x).length;
       if (nk(d) < 0.9 * Math.max(nk(o), nk(t))) return `${f} kết quả gộp mất khóa bất thường – người gỡ`;
       fs.writeFileSync(f, JSON.stringify(Object.fromEntries([...Object.keys(t), ...Object.keys(d)].filter((k, i, a) => k in d && a.indexOf(k) === i).map(k => [k, d[k]]))));
+    } else if (how === 'keyset' || how === 'fail3') { // chỉ mục khóa audio: hợp khóa · sổ trượt audio-v3: gộp 3 bên theo khóa
+      const show = k => { const x = tryGit('show', `:${k}:${f}`); return x.ok ? x.out + '\n' : ''; };
+      const [b, o, t] = [show(1), show(2), show(3)];
+      let r = null;
+      if (how === 'fail3') r = t && o ? mergeFailTsv(b, o, t) : null;
+      else if (t && o) r = mergeKeysetText(o, t, KS);
+      if (r === null) return `${f} gộp hợp khóa không được (cấu trúc hai phía khác nhau)`;
+      fs.writeFileSync(f, r);
     } else if (how === 'entries') {
       const t = mergeEntries(fs.readFileSync(f, 'utf8'));
       if (t === null) return `${f} xung đột ngoài dòng mục (sửa cùng chỗ)`;
