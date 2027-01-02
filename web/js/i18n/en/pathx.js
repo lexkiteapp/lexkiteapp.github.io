@@ -88,5 +88,7 @@ D.en = Object.assign(D.en || {}, {
 "Lộ trình đã sẵn sàng! Bước cuối: bài kiểm tra 5 phút để xếp đúng chặng – bỏ qua cũng được.": "Your path is ready! Last step: a 5-minute test to place you at the right stage – you can skip it.",
 "Bài 3 phút: ôn nhanh 6 từ": "3-minute lesson: quick review of 6 words",
 "Vừa đủ giữ nhịp học hôm nay – xong là xong": "Just enough to keep today's rhythm – done when it's done",
+"Hội thoại nghe-hiểu": "Listening conversation",
+"Nghe, chọn câu đáp rồi nói lại": "Listen, choose a reply, then say it",
 });
 })(typeof self !== 'undefined' ? self : this);
