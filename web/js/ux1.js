@@ -248,13 +248,14 @@
   }
   // 🏆 Giải đấu thật (Sync.league): vá chữ vào [data-lg]; chưa tham gia → thẻ ẩn.
   async function fillLeague(root, legacy) {
-    let v = null;
+    let v = null, sp = false;
     try { await App.need('league'); if (window.Sync && Sync.authed) await Sync.authed(); if (window.Sync && Sync.user && Sync.league && window.League) { const res = await Sync.league('me');
-      if (res && res.member) { const me = (res.board || []).find(x => x.me), tr = League.tier(res.member.tier);
+      if (res && res.member && League.isSparse && League.isSparse(res.board)) v = null, sp = true; // giải đấu rỗng: thu gọn (thẻ chờ ở league.js)
+      else if (res && res.member) { const me = (res.board || []).find(x => x.me), tr = League.tier(res.member.tier);
         v = { tier: tr.name(), rank: t('Hạng #{r}/{n}', { r: me ? me.rank : '–', n: (res.board || []).length || 30 }), zone: me && me.zone === 'up' ? '▲ ' + t('Vùng thăng hạng') : me && me.zone === 'down' ? '▼ ' + t('Vùng xuống hạng') : '● ' + t('Vùng an toàn'), left: League.timeRemaining ? League.timeRemaining(res.week && res.week.end) : '' }; } } } catch (e) { v = lgGet(); }
     ls.set('lk.ux1.lg', v ? JSON.stringify(v) : '');
     if (!root.isConnected) return;
-    const c = v || (legacy ? null : lgInvite()); // cột phải có thẻ cũ thay vào; Hôm nay luôn còn lối vào
+    const c = v || (legacy || sp ? null : lgInvite()); // cột phải có thẻ cũ thay vào; Hôm nay luôn còn lối vào
     root.querySelectorAll('[data-lg]').forEach(el => { const f = el.getAttribute('data-lg'); if (f === 'card') { el.classList.toggle('hidden', !c); el.classList.toggle('flex', !!c); } else if (c && c[f] != null) el.textContent = c[f]; });
     if (!v && legacy && window.League && League.renderHomeCard) League.renderHomeCard(legacy);
   }

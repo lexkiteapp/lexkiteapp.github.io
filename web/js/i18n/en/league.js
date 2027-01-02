@@ -111,4 +111,8 @@
 'Giữ vững vị trí': 'Hold your spot',
 'Top {n} lên': 'Top {n} advance to',
 'Top {n} giữ hạng': 'Top {n} stay in',
+"Đang chờ thêm người học: {n}/{m}": "Waiting for more learners: {n}/{m}",
+"Giải đấu sẽ mở khi đủ người học": "The league opens once enough learners join",
+"Cần {m} người thật trong nhóm để xếp hạng công bằng. Hiện có {n}. XP của bạn vẫn được ghi lại.": "{m} real people are needed in the group for a fair ranking. {n} so far. Your XP is still being recorded.",
+"Mời bạn cùng học": "Invite friends to learn together",
 }); })(typeof self !== 'undefined' ? self : this);
