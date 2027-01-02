@@ -38,3 +38,17 @@ import fs from 'node:fs';
 assert.ok(!/noHq:\s*!!o\.voice/.test(fs.readFileSync('web/js/lesson/teacher.js', 'utf8')), 'web/js/lesson/teacher.js: dự phòng không được bỏ qua giọng Kokoro (noHq)');
 // Commit chỉ mục 1 dòng khi nhiều workflow cùng ghi (scripts/ci/commit-regen.sh)
 await import('./commit-regen.mjs');
+// --list: danh sách cụ thể phần thiếu (nhóm·giọng·loại·chữ·khóa) khớp ĐÚNG số "thiếu" của bảng độ phủ → chia Kokoro/giọng người không lệch số
+{
+  const { measure, missingList } = await import('../audio/coverage.mjs'), m = await measure(), rows = await missingList();
+  assert.equal(rows.length, Object.values(m).reduce((a, x) => a + x.missing, 0), 'missingList khớp tổng thiếu của measure');
+  assert.ok(rows.every(r => r.length === 5 && r[4]), 'mỗi dòng đủ 5 cột và có khóa');
+}
+// Loại trừ khỏi mẫu số: đúng 4 mục ký hiệu, khớp nguyên văn, mỗi mục kèm lý do; không mở rộng bừa
+{
+  const { EXCLUDED } = await import('../audio/coverage.mjs'), { collect } = await import('../sentence-audio/corpus.mjs'), { jobs } = collect();
+  assert.deepEqual(EXCLUDED.map(e => e[0]), ['help → assist', 'harm → harmful', 'wide → widen;', 'employed → unemployed;'], 'danh sách loại trừ cố định');
+  assert.ok(EXCLUDED.every(e => e[1] === 'ký hiệu/không đọc được'), 'mỗi mục có lý do');
+  const hit = [...jobs.values()].filter(j => EXCLUDED.some(e => e[0] === (j.text || '').replace(/\s+/g, ' '))).length;
+  assert.ok(hit <= EXCLUDED.length * 2, `số khóa loại trừ (${hit}) ≤ 4 mục × 2 giọng`);
+}
